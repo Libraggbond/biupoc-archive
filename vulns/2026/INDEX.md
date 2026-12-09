@@ -1,6 +1,6 @@
 # 2026 年漏洞归档
 
-共 **2856** 条，其中 **1462** 条含公开 PoC。
+共 **2857** 条，其中 **1463** 条含公开 PoC。
 
 | 收录日期 | CVE | 标题 | 等级 | 类型 | 产品 | PoC |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2860,3 +2860,4 @@
 | 2026-12-08 | - | [ttyd-unauth: ttyd - Unauthenticated Web Terminal](2026_ttyd-unauth-ttyd-unauthenticated-web-terminal.md) | 高危 | - | ttyd | ✅ |
 | 2026-12-08 | - | [上海慧寻网络科技有限公司慧寻蓝牙智能系统存在信息泄露漏洞](2026_上海慧寻网络科技有限公司慧寻蓝牙智能系统存在信息泄露漏洞.md) | 高危 | 信息泄漏 | - | — |
 | 2026-12-09 | - | [中華電信｜HiCOS PKI Smart Card - OS Command Injection](2026_中華電信-hicos-pki-smart-card-os-command-injection.md) | 高危 | - | - | — |
+| 2026-12-09 | - | [浪潮GSP企业管理软件 GSPUpdaterWebService.asmx 反序列化漏洞（GetDownloadItemsByUnitIDs）](2026_浪潮gsp企业管理软件-gspupdaterwebservice-反序列化漏洞.md) | 严重 | 反序列化漏洞 | 浪潮GSP企业管理软件 | ✅ |

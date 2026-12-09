@@ -175,6 +175,9 @@ def main():
 ├── pocs/
 │   └── <年份>/
 │       └── <漏洞>.yaml|.http|...   # 可直接使用的独立 PoC 载荷
+├── CHANGELOG.md        # 归档变动记录
+├── local/
+│   └── records.jsonl   # 本地手工补录（重跑 parse.py 不会被覆盖）
 ├── urls.txt             # 抓取清单（源站 sitemap 全量 URL）
 └── scripts/
     ├── crawl.py         # 站点抓取（可断点续爬）

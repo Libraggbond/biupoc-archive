@@ -18,7 +18,7 @@ import unicodedata
 import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CACHE = os.path.join(ROOT, "cache")
+CACHE = os.path.join(ROOT, os.environ.get("CACHE_DIR", "cache"))
 TAG_RE = re.compile(r"(?s)<[^>]+>")
 WS_RE = re.compile(r"[ \t]+")
 TITLE_PREFIX_RE = re.compile(r"^CVE-\d{4}-\d{4,7}\s*[:：-]\s*", re.I)
@@ -235,6 +235,36 @@ def parse_page(path: str) -> dict | None:
     return rec
 
 
+def merge_local_records(records: list) -> list:
+    """Append hand-authored records from local/records.jsonl.
+
+    Local records are never regenerated from the cache, so a re-parse keeps
+    hand-written analysis intact.
+    """
+    path = os.path.join(ROOT, "local", "records.jsonl")
+    if not os.path.exists(path):
+        return records
+    seen = {r["token"] for r in records}
+    seen_ids = {r["id"] for r in records}
+    added = 0
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            if not line.strip():
+                continue
+            rec = json.loads(line)
+            if rec["token"] in seen or rec["id"] in seen_ids:
+                continue
+            rec["source_local"] = True
+            rec.setdefault("year", year_of(rec))
+            rec.setdefault("file", f"vulns/{rec['year']}/{rec['id']}.md")
+            records.append(rec)
+            seen.add(rec["token"])
+            seen_ids.add(rec["id"])
+            added += 1
+    print(f"local records merged: {added}")
+    return records
+
+
 def infer_vendors(records: list) -> None:
     """Fill missing vendors from an unambiguous product->vendor map.
 
@@ -423,6 +453,7 @@ def main():
         rec["file"] = f"vulns/{rec['year']}/{name}.md"
         records.append(rec)
 
+    records = merge_local_records(records)
     infer_vendors(records)
     records.sort(key=lambda r: (r["year"], r["id"]))
     print(f"parsed {len(records)} records ({dup} name collisions)")
@@ -432,10 +463,11 @@ def main():
         for r in records:
             # Payload bytes live in pocs/; the index keeps a path instead of a copy.
             lean = {k: v for k, v in r.items() if k != "poc_code"}
-            lean["has_poc"] = bool(r["poc_code"])
+            lean["has_poc"] = bool(r.get("poc_code") or r.get("has_poc"))
             lean["poc_file"] = (
-                f"pocs/{r['year']}/{r['id']}.{LANG_EXT.get(r['poc_language'], 'txt')}"
-                if r["poc_code"] else ""
+                r.get("poc_file")
+                or f"pocs/{r['year']}/{r['id']}.{LANG_EXT.get(r['poc_language'], 'txt')}"
+                if lean["has_poc"] else ""
             )
             fh.write(json.dumps(lean, ensure_ascii=False) + "\n")
 
@@ -449,6 +481,8 @@ def main():
 
     made_poc = 0
     for r in records:
+        if r.get("source_local"):
+            continue  # hand-authored record: keep its markdown and payload as-is
         d = os.path.join(ROOT, "vulns", r["year"])
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(ROOT, r["file"]), "w", encoding="utf-8") as fh:

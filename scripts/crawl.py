@@ -12,7 +12,7 @@ import httpx
 
 BASE = "https://poc.biu.life"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CACHE = os.path.join(ROOT, "cache")
+CACHE = os.path.join(ROOT, os.environ.get("CACHE_DIR", "cache"))
 URLS = os.path.join(ROOT, "urls.txt")
 CONCURRENCY = int(os.environ.get("CONC", "24"))
 # The host env carries NO_PROXY entries such as "[::1]" that httpx cannot parse,

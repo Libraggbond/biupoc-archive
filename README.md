@@ -10,8 +10,8 @@
 
 | 指标 | 数量 |
 | --- | --- |
-| 漏洞条目 | **31928** |
-| 含公开 PoC | **10951** |
+| 漏洞条目 | **31929** |
+| 含公开 PoC | **10952** |
 | 覆盖 CVE 编号 | **7247** |
 | 时间跨度 | 1999 – 2026（另有 477 条源站未标日期） |
 
@@ -19,7 +19,7 @@
 
 | 年份 | 条目数 | 含 PoC |
 | --- | --- | --- |
-| [2026](vulns/2026/INDEX.md) | 2856 | 1462 |
+| [2026](vulns/2026/INDEX.md) | 2857 | 1463 |
 | [2025](vulns/2025/INDEX.md) | 8615 | 5103 |
 | [2024](vulns/2024/INDEX.md) | 7485 | 956 |
 | [2023](vulns/2023/INDEX.md) | 3616 | 701 |
@@ -54,7 +54,7 @@
 
 | 等级 | 数量 |
 | --- | --- |
-| 严重 | 4410 |
+| 严重 | 4411 |
 | 高危 | 19072 |
 | 中危 | 7237 |
 | 低危 | 1102 |
@@ -64,7 +64,7 @@
 | 语言/格式 | 数量 |
 | --- | --- |
 | `yaml` | 10126 |
-| `http` | 825 |
+| `http` | 826 |
 
 ### 高频漏洞类型 Top 15
 
@@ -127,6 +127,9 @@
 ├── pocs/
 │   └── <年份>/
 │       └── <漏洞>.yaml|.http|...   # 可直接使用的独立 PoC 载荷
+├── CHANGELOG.md        # 归档变动记录
+├── local/
+│   └── records.jsonl   # 本地手工补录（重跑 parse.py 不会被覆盖）
 ├── urls.txt             # 抓取清单（源站 sitemap 全量 URL）
 └── scripts/
     ├── crawl.py         # 站点抓取（可断点续爬）
@@ -173,7 +176,7 @@ high = [r for r in recs if r["severity"] in ("高危", "严重") and r["poc_code
 
 ## 按厂商检索
 
-同一厂商的记录可能分散在 `用友NC`、`用友U8 Cloud`、`用友GRP-U8` 等不同产品名下，归档时统一归一化到 `vendor` 字段（当前 **18458** 条记录可归到 **2466** 个厂商）。
+同一厂商的记录可能分散在 `用友NC`、`用友U8 Cloud`、`用友GRP-U8` 等不同产品名下，归档时统一归一化到 `vendor` 字段（当前 **18459** 条记录可归到 **2466** 个厂商）。
 
 **方式一：命令行（推荐）**
 
@@ -205,10 +208,11 @@ df[df.vendor == "用友"].sort_values("published", ascending=False).head()
 
 | `vendor_source` | 含义 | 数量 |
 | --- | --- | --- |
-| `inferred.alias` | 别名表推断 | 9191 |
+| `inferred.alias` | 别名表推断 | 9181 |
 | `poc.metadata.vendor` | PoC metadata.vendor（直接读取） | 5178 |
-| `inferred.product-map` | 产品 → 厂商映射推断 | 4022 |
+| `inferred.product-map` | 产品 → 厂商映射推断 | 4032 |
 | `poc.cpe` | PoC CPE（直接读取） | 67 |
+| `local` | local | 1 |
 
 - `poc.metadata.vendor` / `poc.cpe`：PoC 载荷自带，最可信。
 - `inferred.product-map`：由「产品 → 厂商」一对一映射推断，映射表仅由前两类记录构成。
@@ -237,7 +241,7 @@ df[df.vendor == "用友"].sort_values("published", ascending=False).head()
 
 ## 数据完整性说明
 
-- 抓取范围：站点 `sitemap-vulns.xml` 全部分页 + 各年度 RSS，合计 31928 条唯一记录。
+- 抓取范围：站点 `sitemap-vulns.xml` 全部分页 + 各年度 RSS，合计 31929 条唯一记录。
 - 原始页面已缓存为 HTML 后离线解析，解析器对 `PoC` 占位页（`None yet. Search at …`）做了剔除，`poc` 状态与是否存在载荷文件严格一致。
 - 标记为 `Not yet public` 的条目在源站同样没有公开载荷，本项目不补写、不臆造 PoC。
 - 少数条目在源站没有发布日期，归档到 `vulns/unknown/`。
