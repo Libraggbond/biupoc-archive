@@ -1,8 +1,8 @@
 vendor,entries,with_poc,cve_count,years,index
 用友,1495,190,7,2021-2026,vendors/用友.md
-wordpress,1096,272,328,2008-2026,vendors/wordpress.md
+wordpress,1097,272,329,2008-2026,vendors/wordpress.md
 apache,860,324,218,2000-2026,vendors/apache.md
-microsoft,796,282,223,2000-2026,vendors/microsoft.md
+microsoft,797,282,224,2000-2026,vendors/microsoft.md
 泛微,448,95,7,2021-2026,vendors/泛微.md
 金和,295,58,5,2021-2026,vendors/金和.md
 php,241,13,35,2005-2026,vendors/php.md

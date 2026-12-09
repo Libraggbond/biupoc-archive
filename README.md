@@ -10,18 +10,18 @@
 
 | 指标 | 数量 |
 | --- | --- |
-| 漏洞条目 | **31929** |
+| 漏洞条目 | **31932** |
 | 含公开 PoC | **10952** |
-| 覆盖 CVE 编号 | **7247** |
+| 覆盖 CVE 编号 | **7248** |
 | 时间跨度 | 1999 – 2026（另有 477 条源站未标日期） |
 
 ### 按年份
 
 | 年份 | 条目数 | 含 PoC |
 | --- | --- | --- |
-| [2026](vulns/2026/INDEX.md) | 2857 | 1463 |
+| [2026](vulns/2026/INDEX.md) | 2859 | 1463 |
 | [2025](vulns/2025/INDEX.md) | 8615 | 5103 |
-| [2024](vulns/2024/INDEX.md) | 7485 | 956 |
+| [2024](vulns/2024/INDEX.md) | 7486 | 956 |
 | [2023](vulns/2023/INDEX.md) | 3616 | 701 |
 | [2022](vulns/2022/INDEX.md) | 2060 | 635 |
 | [2021](vulns/2021/INDEX.md) | 3691 | 624 |
@@ -54,9 +54,9 @@
 
 | 等级 | 数量 |
 | --- | --- |
-| 严重 | 4411 |
-| 高危 | 19072 |
-| 中危 | 7237 |
+| 严重 | 4412 |
+| 高危 | 19073 |
+| 中危 | 7238 |
 | 低危 | 1102 |
 
 ### PoC 载荷格式
@@ -176,7 +176,7 @@ high = [r for r in recs if r["severity"] in ("高危", "严重") and r["poc_code
 
 ## 按厂商检索
 
-同一厂商的记录可能分散在 `用友NC`、`用友U8 Cloud`、`用友GRP-U8` 等不同产品名下，归档时统一归一化到 `vendor` 字段（当前 **18459** 条记录可归到 **2466** 个厂商）。
+同一厂商的记录可能分散在 `用友NC`、`用友U8 Cloud`、`用友GRP-U8` 等不同产品名下，归档时统一归一化到 `vendor` 字段（当前 **18461** 条记录可归到 **2466** 个厂商）。
 
 **方式一：命令行（推荐）**
 
@@ -208,7 +208,7 @@ df[df.vendor == "用友"].sort_values("published", ascending=False).head()
 
 | `vendor_source` | 含义 | 数量 |
 | --- | --- | --- |
-| `inferred.alias` | 别名表推断 | 9181 |
+| `inferred.alias` | 别名表推断 | 9183 |
 | `poc.metadata.vendor` | PoC metadata.vendor（直接读取） | 5178 |
 | `inferred.product-map` | 产品 → 厂商映射推断 | 4032 |
 | `poc.cpe` | PoC CPE（直接读取） | 67 |
@@ -218,7 +218,7 @@ df[df.vendor == "用友"].sort_values("published", ascending=False).head()
 - `inferred.product-map`：由「产品 → 厂商」一对一映射推断，映射表仅由前两类记录构成。
 - `inferred.alias`：来自可编辑的别名表 [`scripts/vendor_aliases.json`](scripts/vendor_aliases.json)，覆盖常见厂商（用友/泛微/致远/金和/蓝凌/海康/大华…）。
 - 源站对大多数中文产品不提供厂商字段，别名表是主要来源；别名表可自行扩充后重跑 `parse.py`。
-- 仍识别不到的记录（约 13470 条）请用 `--product` 或 `--keyword` 检索。
+- 仍识别不到的记录（约 13471 条）请用 `--product` 或 `--keyword` 检索。
 
 ## 单条记录格式
 
@@ -241,7 +241,7 @@ df[df.vendor == "用友"].sort_values("published", ascending=False).head()
 
 ## 数据完整性说明
 
-- 抓取范围：站点 `sitemap-vulns.xml` 全部分页 + 各年度 RSS，合计 31929 条唯一记录。
+- 抓取范围：站点 `sitemap-vulns.xml` 全部分页 + 各年度 RSS，合计 31932 条唯一记录。
 - 原始页面已缓存为 HTML 后离线解析，解析器对 `PoC` 占位页（`None yet. Search at …`）做了剔除，`poc` 状态与是否存在载荷文件严格一致。
 - 标记为 `Not yet public` 的条目在源站同样没有公开载荷，本项目不补写、不臆造 PoC。
 - 少数条目在源站没有发布日期，归档到 `vulns/unknown/`。

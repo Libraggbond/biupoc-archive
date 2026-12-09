@@ -1,6 +1,6 @@
 # 厂商：wordpress
 
-共 **1096** 条漏洞，其中 **272** 条含公开 PoC，覆盖 **328** 个 CVE，年份 2008–2026。
+共 **1097** 条漏洞，其中 **272** 条含公开 PoC，覆盖 **329** 个 CVE，年份 2008–2026。
 
 [← 返回厂商总览](README.md)
 
@@ -908,6 +908,7 @@
 | 2025-10-17 | CVE-2015-10139 | [（CVE-2015-10139）WPLMS WordPress主题权限提升漏洞](../vulns/2015/CVE-2015-10139_cve-2015-10139-wplms-wordpress主题权限提升漏洞.md) | 高危 | wordpress_learning_management_system_ | — |
 | 2025-10-24 | CVE-2012-10020 | [（CVE-2012-10020）WordPress FoxyPress插件任意文件上传漏洞](../vulns/2012/CVE-2012-10020_cve-2012-10020-wordpress-foxypress插件任意文件上传漏洞.md) | 高危 | foxypress | — |
 | 2025-10-24 | CVE-2015-10137 | [（CVE-2015-10137）WordPress Contact Form With File Upload插件任意文件上传漏洞](../vulns/2015/CVE-2015-10137_cve-2015-10137-wordpress-contact-form-with-file-upload插件任意文件上传漏洞.md) | 高危 | website_contact_form_with_file_upload | — |
+| 2025-11-07 | CVE-2024-10486 | [WordPress Google for WooCommerce /wp-content/plugins/google-listings-and-ads/vendor/googleads/google-ads-php/scripts/print_php_information.php 信息泄露漏洞（CVE-2024-10486）](../vulns/2024/CVE-2024-10486_wordpress-google-for-woocommerce-wp-content-plugins-google-listings-and-ads-vendor-googlea.md) | 中危 | WordPress Google | — |
 | 2025-11-14 | CVE-2025-11749 | [CVE-2025-11749: WordPress AI Engine Plugin - Token Exposure](../vulns/2025/CVE-2025-11749_wordpress-ai-engine-plugin-token-exposure.md) | 高危 | WordPress AI Engine Plugin | ✅ |
 | 2025-11-14 | CVE-2025-6440 | [WordPress WooCommerce Designer Pro 插件 /wp-admin/admin-ajax.php wcdp_save_canvas_design_ajax 文件上传漏洞（CVE-2025-6440）](../vulns/2025/CVE-2025-6440_wordpress-woocommerce-designer-pro-插件-wp-admin-admin-ajax-php-wcdp-save-canvas-design-ajax.md) | 严重 | WordPress WooCommerce Designer Pro | — |
 | 2025-11-18 | - | [WordPress Kognetiks Chatbot for WordPress <= 2.0.0 任意文件上传漏洞](../vulns/2025/2025_wordpress-kognetiks-chatbot-for-wordpress-2-0-0-任意文件上传漏洞.md) | 严重 | WordPress | — |

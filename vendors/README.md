@@ -1,6 +1,6 @@
 # 厂商索引
 
-按 PoC 元数据（`metadata.vendor` / CVE CPE）标准化后的厂商维度检索，共 **2466** 个厂商、**18459** 条漏洞。
+按 PoC 元数据（`metadata.vendor` / CVE CPE）标准化后的厂商维度检索，共 **2466** 个厂商、**18461** 条漏洞。
 
 厂商信息来自两条渠道：一是 PoC 载荷自带的 `metadata.vendor` 或 CPE，二是由「产品 → 厂商」无歧义映射推断（记录里的 `vendor_source` 字段标明来源）。没有厂商信息的条目仍可按 `product` 字段检索。
 
@@ -9,9 +9,9 @@
 | 厂商 | 条目 | 含 PoC | CVE 数 |
 | --- | --- | --- | --- |
 | [用友](用友.md) | 1495 | 190 | 7 |
-| [wordpress](wordpress.md) | 1096 | 272 | 328 |
+| [wordpress](wordpress.md) | 1097 | 272 | 329 |
 | [apache](apache.md) | 860 | 324 | 218 |
-| [microsoft](microsoft.md) | 796 | 282 | 223 |
+| [microsoft](microsoft.md) | 797 | 282 | 224 |
 | [泛微](泛微.md) | 448 | 95 | 7 |
 | [金和](金和.md) | 295 | 58 | 5 |
 | [php](php.md) | 241 | 13 | 35 |

@@ -1,6 +1,6 @@
 # 厂商：microsoft
 
-共 **796** 条漏洞，其中 **282** 条含公开 PoC，覆盖 **223** 个 CVE，年份 2000–2026。
+共 **797** 条漏洞，其中 **282** 条含公开 PoC，覆盖 **224** 个 CVE，年份 2000–2026。
 
 [← 返回厂商总览](README.md)
 
@@ -802,3 +802,4 @@
 | 2026-11-29 | CVE-2026-50522 | [CVE-2026-50522: Microsoft SharePoint Server - Remote Code Execution](../vulns/2026/CVE-2026-50522_microsoft-sharepoint-server-remote-code-execution.md) | 高危 | sharepoint_server | ✅ |
 | 2026-11-29 | CVE-2026-56164 | [CVE-2026-56164: Microsoft Office SharePoint - Broken Access Control](../vulns/2026/CVE-2026-56164_microsoft-office-sharepoint-broken-access-control.md) | 高危 | sharepoint_server | ✅ |
 | 2026-11-29 | CVE-2026-63520 | [CVE-2026-63520: Microsoft Office SharePoint - Remote Code Execution](../vulns/2026/CVE-2026-63520_microsoft-office-sharepoint-remote-code-execution.md) | 高危 | sharepoint_server | ✅ |
+| 2026-12-09 | CVE-2026-142748 | [Microsoft .NET Framework 代码执行漏洞（CVE-2026-142748）](../vulns/2026/CVE-2026-142748_microsoft-net-framework-代码执行漏洞-cve-2026-142748.md) | 严重 | - | — |

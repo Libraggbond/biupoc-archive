@@ -1,6 +1,6 @@
 # 2024 年漏洞归档
 
-共 **7485** 条，其中 **956** 条含公开 PoC。
+共 **7486** 条，其中 **956** 条含公开 PoC。
 
 | 收录日期 | CVE | 标题 | 等级 | 类型 | 产品 | PoC |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7270,6 +7270,7 @@
 | 2025-11-03 | CVE-2024-20419 | [思科智能软件管理On-Prem /backend/settings/oauth_adfs?hostname=polar 权限绕过漏洞（CVE-2024-20419）](CVE-2024-20419_思科智能软件管理on-prem-backend-settings-oauth-adfs-hostname-polar-权限绕过漏洞-cve-2024-20419.md) | 严重 | 权限绕过 | 思科智能软件管理 | — |
 | 2025-11-07 | CVE-2024-0799 | [CVE-2024-0799: Arcserve Unified Data Protection - Authentication Bypass](CVE-2024-0799_arcserve-unified-data-protection-authentication-bypass.md) | 高危 | - | Arcserve Unified Data Protection | ✅ |
 | 2025-11-07 | CVE-2024-0801 | [CVE-2024-0801: Arcserve Unified Data Protection - Unauthenticated DoS in ASNative.dll](CVE-2024-0801_arcserve-unified-data-protection-unauthenticated-dos-in-asnative-dll.md) | 高危 | - | Arcserve Unified Data Protection | ✅ |
+| 2025-11-07 | CVE-2024-10486 | [WordPress Google for WooCommerce /wp-content/plugins/google-listings-and-ads/vendor/googleads/google-ads-php/scripts/print_php_information.php 信息泄露漏洞（CVE-2024-10486）](CVE-2024-10486_wordpress-google-for-woocommerce-wp-content-plugins-google-listings-and-ads-vendor-googlea.md) | 中危 | 信息泄露 | WordPress Google | — |
 | 2025-11-11 | CVE-2024-50857 | [CVE-2024-50857: GestioIP - Reflected Cross-Site Scripting](CVE-2024-50857_gestioip-reflected-cross-site-scripting.md) | 中危 | - | GestioIP | ✅ |
 | 2025-11-11 | CVE-2024-53900 | [CVE-2024-53900: Mongoose < 8.8.3 - Remote Code Execution](CVE-2024-53900_mongoose-8-8-3-remote-code-execution.md) | 高危 | - | Mongoose | ✅ |
 | 2025-11-14 | CVE-2024-8852 | [CVE-2024-8852: All-in-One WP Migration < 7.87 - Unauthenticated Information Disclosure](CVE-2024-8852_all-in-one-wp-migration-7-87-unauthenticated-information-disclosure.md) | 中危 | - | All-in-One WP Migration | ✅ |
