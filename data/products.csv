@@ -7,21 +7,21 @@ windows,177,12,microsoft|palo alto
 用友u8 cloud,142,14,用友
 亿赛通电子文档安全管理系统,141,10,apache|oracle
 通达oa,140,10,oracle|通达
-d-link,139,6,dlink
+d-link,139,6,d-link
 gin,120,0,apache|cisco|microsoft|nginx|openfire|wordpress|泛微|浪潮|致远
 万户oa,106,11,万户
 shop++,98,0,adobe|wordpress
 用友u8+,96,2,用友
 joomla,87,20,chillcreations|chris_simon|gelembjuk|gohigheris|harmistechnology|joomla|joomlamart|joomlart|lispeltuut|realtyna|wordpress
 泛微oa,86,5,泛微
-蓝凌ekp,83,28,landray
+蓝凌ekp,83,28,蓝凌
 用友grp-u8,78,11,用友
 xwiki,73,28,xwiki
 大华智慧园区综合管理平台,70,10,大华
 oracle,69,1,oracle
 gitlab,68,13,gitlab
 apache ofbiz,66,25,apache
-蓝凌eis智慧协同平台,62,15,landray
+蓝凌eis智慧协同平台,62,15,蓝凌
 金蝶oa,61,0,金蝶
 adobe coldfusion,60,18,adobe
 jenkins,57,13,jenkins
@@ -119,7 +119,7 @@ splunk,24,2,splunk
 flowise,23,12,flowiseai
 ftp,23,2,wordpress
 laravel,23,11,facade|laravel
-nacos,23,10,alibaba
+nacos,23,10,阿里云
 terramaster tos,23,9,terra-master
 明源云erp,23,6,明源云
 瑞友天翼应用虚拟化系统,23,1,瑞友天翼
@@ -132,7 +132,7 @@ pbootcms,22,3,pbootcms
 紫光电子档案管理系统,22,6,紫光
 红帆oa,22,5,红帆
 atlassian jira,21,6,atlassian
-hikvision,21,7,hikvision
+hikvision,21,7,海康威视
 kkfileview,21,6,keking
 redis,21,6,apache|redis
 用友fe,21,0,用友
@@ -145,7 +145,7 @@ siteserver cms,20,0,
 美特crm,20,2,美特
 锐捷eg易网关,20,0,锐捷
 74cms,19,7,74cms
-alibaba nacos,19,3,alibaba
+alibaba nacos,19,3,阿里云
 emq,19,0,apache
 microsoft exchange server,19,5,microsoft
 microsoft sharepoint,19,9,microsoft
@@ -282,7 +282,7 @@ apache kylin,11,3,apache
 astrbot,11,3,astrbot|astrbotdevs|soulter
 azure,11,7,microsoft
 crawl4ai,11,7,unclecode
-e-cology,11,4,weaver
+e-cology,11,4,泛微
 ec2,11,11,
 elfinder,11,6,std42|studio-42
 eyoucms,11,2,eyoucms
@@ -330,7 +330,7 @@ cuppa cms,10,9,cuppacms
 discourse,10,7,discourse
 dolibarr,10,4,dolibarr
 domainmod,10,10,domainmod
-fastjson,10,9,alibaba
+fastjson,10,9,阿里云
 fortinet fortiweb,10,3,fortinet
 h3c imc,10,3,
 i doc view,10,2,
@@ -351,10 +351,10 @@ phpmyfaq,10,8,phpmyfaq
 sonarqube,10,5,sonarsource
 spip,10,3,spip
 strongsoft灾害预警系统,10,0,
-ueditor,10,5,baidu
+ueditor,10,5,百度
 unibox,10,0,
 vmware vcenter,10,7,vmware
-weaver e-cology,10,7,weaver
+weaver e-cology,10,7,泛微
 万能门店小程序,10,1,
 万能门店小程序管理系统,10,0,
 中远麒麟堡垒机,10,0,
@@ -561,7 +561,7 @@ tp-link,7,2,tp-link
 unraid,7,1,unraid
 xampp,7,1,
 yearning,7,2,yearning
-yonyou nc,7,3,yonyou
+yonyou nc,7,3,用友
 万oa,7,0,万户
 三汇smg网关管理软件,7,0,
 中成科信票务管理平台,7,2,
@@ -612,7 +612,7 @@ dokuwiki,6,3,dokuwiki
 dotnetnuke,6,3,dnnsoftware
 dst-admin,6,0,
 dzzoffice,6,3,dzzoffice
-e-office,6,1,weaver
+e-office,6,1,泛微
 earcms,6,1,
 ech0,6,2,lin-snow
 emerge e3,6,2,nortekcontrol
@@ -767,7 +767,7 @@ combodo itop,5,1,combodo
 commvault,5,3,
 connectwise screenconnect,5,1,connectwise
 copyparty,5,4,copyparty_project
-d-link nas,5,3,dlink
+d-link nas,5,3,d-link
 d-link無線路由器,5,0,d-link
 datart,5,1,datart
 docassemble,5,1,
@@ -1128,7 +1128,7 @@ rg-bcr600w_firmware,4,0,锐捷
 robustel r1510,4,0,
 rocket.chat,4,3,rocket.chat
 ruckus wireless,4,1,
-ruijie rg-uac,4,4,ruijie
+ruijie rg-uac,4,4,锐捷
 ruoyi,4,0,ruoyi
 ruvarhrm,4,0,
 sabnzbd,4,2,sabnzbd
@@ -1184,8 +1184,8 @@ vtiger crm,4,3,
 vue,4,0,ruoyi
 w3 total cache,4,4,boldgrid
 wanhu oa,4,3,万户
-weaver e-office,4,2,weaver
-weaver oa,4,1,weaver
+weaver e-office,4,2,泛微
+weaver oa,4,1,泛微
 webkul qloapps,4,3,webkul
 windows_server_2012,4,0,microsoft
 windows_server_2022,4,0,microsoft
@@ -1197,7 +1197,7 @@ wso2 api manager,4,1,wso2
 wso2 management,4,1,wso2
 wvp视频平台,4,1,
 yapi,4,0,
-yonyou ufida erp-nc v5.0,4,4,yonyou
+yonyou ufida erp-nc v5.0,4,4,用友
 zerof web server 2.0,4,2,zerof
 zimaos,4,3,zimaos|zimaspace
 zte光猫,4,0,中兴
@@ -1370,7 +1370,7 @@ ctm-one,3,0,
 cuppa cms v1.0,3,3,cuppacms
 cyberwisdom wizbank,3,0,
 d-link dsl6740c,3,0,d-link
-d-link routers,3,3,dlink
+d-link routers,3,3,d-link
 dagu,3,3,dagu|dagu-org|dagucloud
 dahua,3,2,大华
 davinci,3,0,apache
@@ -2156,9 +2156,9 @@ custom 404 pro,2,2,kunalnagar
 cxcms,2,1,
 cz loan management,2,1,team-contriverz
 d-link di-7003gv2,2,0,d-link
-d-link dir-823x,2,1,dlink
-d-link dns-320,2,2,dlink
-d-link network attached storage,2,2,dlink
+d-link dir-823x,2,1,d-link
+d-link dns-320,2,2,d-link
+d-link network attached storage,2,2,d-link
 d-linknas,2,2,d-link
 dahan jcms,2,0,
 dahua eims,2,2,大华
@@ -2375,7 +2375,7 @@ hsort,2,0,
 ht mega,2,2,hastech|hasthemes
 http file server,2,2,rejetto
 http_file_server,2,2,rejetto
-huawei hg532e,2,2,huawei
+huawei hg532e,2,2,华为
 hunk companion,2,2,themehunk
 ibm bigfix platform,2,1,ibm
 ibm informix web datablade,2,0,
@@ -2614,7 +2614,7 @@ novel-plus,2,0,
 novell iprint client,2,0,
 novell zenworks,2,0,
 novnc,2,2,
-ns asg,2,2,netentsec
+ns asg,2,2,网康
 ns-asg应用安全网关,2,0,网康
 nsfocus,2,2,绿盟
 nukeviet,2,0,
@@ -2766,7 +2766,7 @@ rpi摄像头控制软件,2,0,
 rstudio,2,0,
 rudder server,2,1,rudderstack
 ruijie eweb,2,1,锐捷
-ruijie rg-ew1200g router,2,2,ruijie|ruijienetworks
+ruijie rg-ew1200g router,2,2,ruijienetworks|锐捷
 ruijie router,2,0,锐捷
 ruijie smartweb,2,2,锐捷
 rundeck,2,1,pagerduty
@@ -3120,7 +3120,7 @@ zoho manageengine opmanager,2,2,zohocorp
 zoho manageengine servicedesk plus,2,2,zohocorp
 zoo management system,2,1,
 zoo_management_system,2,0,
-zte mf971r,2,1,zte
+zte mf971r,2,1,中兴
 zxecs ebg2800,2,0,
 zyxel nas326 firmware,2,2,zyxel
 万uezoffice,2,0,万户
@@ -5160,37 +5160,37 @@ cybrotech cybrohttpserver,1,1,cybrotech
 d-link ac,1,1,d-link
 d-link ac centralized management system,1,1,d-link
 d-link ac集中管理平台,1,0,d-link
-d-link central wifi manager cwm,1,1,dlink
-d-link central wifimanager,1,1,dlink
-d-link d-view 8 v2.0.1.28,1,1,dlink
+d-link central wifi manager cwm,1,1,d-link
+d-link central wifimanager,1,1,d-link
+d-link d-view 8 v2.0.1.28,1,1,d-link
 d-link dap-1325,1,1,d-link
-d-link dap-1620,1,1,dlink
+d-link dap-1620,1,1,d-link
 d-link dap-2020,1,1,d-link
-d-link dar-8000-10,1,1,dlink
-d-link dcs-2530l dcs-2670l,1,1,dlink
+d-link dar-8000-10,1,1,d-link
+d-link dcs-2530l dcs-2670l,1,1,d-link
 d-link dcs-960l,1,0,d-link
 d-link di-704,1,0,d-link
 d-link dir 845l,1,0,d-link
-d-link dir-3040,1,1,dlink
-d-link dir-600m,1,1,dlink
-d-link dir-605,1,1,dlink
-d-link dir-610 devices,1,1,dlink
-d-link dir-615,1,1,dlink
+d-link dir-3040,1,1,d-link
+d-link dir-600m,1,1,d-link
+d-link dir-605,1,1,d-link
+d-link dir-610 devices,1,1,d-link
+d-link dir-615,1,1,d-link
 d-link dir-645,1,0,d-link
 d-link dir-803,1,1,d-link
-d-link dir-816l,1,1,dlink
-d-link dir-816l 2.x,1,1,dlink
-d-link dir-845l,1,1,dlink
+d-link dir-816l,1,1,d-link
+d-link dir-816l 2.x,1,1,d-link
+d-link dir-845l,1,1,d-link
 d-link dir-852,1,0,d-link
 d-link dir-859,1,1,d-link
-d-link dir-868l 817lw,1,1,dlink
+d-link dir-868l 817lw,1,1,d-link
 d-link dir-878,1,0,d-link
-d-link dir820la1_fw105b03,1,1,dlink
-d-link dir850 et850-1.08trb03,1,1,dlink
+d-link dir820la1_fw105b03,1,1,d-link
+d-link dir850 et850-1.08trb03,1,1,d-link
 d-link dns,1,0,d-link
-d-link dns series,1,1,dlink
+d-link dns series,1,1,d-link
 d-link dns sharecenter,1,0,d-link
-d-link dsl 2888a,1,1,dlink
+d-link dsl 2888a,1,1,d-link
 d-link dsl-28881a,1,1,d-link
 d-link dsl2600u,1,1,d-link
 d-link dvg-n5402sp,1,1,d-link
@@ -5204,7 +5204,7 @@ dahua bitmap,1,1,大华
 dahua dss,1,1,大华
 dahua dss attachment,1,1,大华
 dahua eims capture handle,1,1,大华
-dahua icc,1,1,dahua
+dahua icc,1,1,大华
 dahua icc readpic file read,1,1,大华
 dahua intelligent iot,1,1,大华
 dahua ipc vth vto devices,1,1,大华
@@ -5540,7 +5540,7 @@ dynamodb,1,0,
 dynatrace token,1,1,
 e message,1,0,
 e office,1,1,泛微
-e weaver signature down load,1,1,weaver
+e weaver signature down load,1,1,泛微
 e weavers,1,0,泛微
 e-bridge,1,0,泛微
 e-cology oa,1,0,泛微
@@ -5555,7 +5555,7 @@ e-mobile,1,1,泛微
 e-mobile client.do,1,1,泛微
 e-sic software livre cms,1,0,
 e-weaver e-office webservice upload fileupload,1,0,泛微
-e-weaver sptmforportalthumbnail,1,1,weaver
+e-weaver sptmforportalthumbnail,1,1,泛微
 e-weaver泛微协同办公软件,1,0,泛微
 e-zkeco iclock,1,1,
 e3全渠道配置中心,1,0,
@@ -5608,13 +5608,13 @@ eclipse theia ide,1,1,
 eclipsebirt,1,0,
 ecology 8,1,0,
 ecology 9,1,1,
-ecology execforstr,1,1,weaver
+ecology execforstr,1,1,泛微
 ecology mobile plugin checkserver sqli,1,1,泛微
 ecology oa,1,0,泛微
 ecology springframework,1,1,
 ecology-oa,1,1,泛微
 ecology-oa-byxml-xxe,1,1,
-ecology-oa-file,1,1,weaver
+ecology-oa-file,1,1,泛微
 ecommecewebsite,1,0,
 ecommerce-website,1,0,
 econtrata,1,0,
@@ -6748,7 +6748,7 @@ hikvision files upload,1,0,海康威视
 hikvision hybrid san,1,0,海康威视
 hikvision hybrid san cluster storage,1,0,海康威视
 hikvision intercom service,1,1,海康威视
-hikvision ip,1,1,hikvision
+hikvision ip,1,1,海康威视
 hikvision ivms 4200,1,0,海康威视
 hikvision spon ip网络对讲广播系统,1,0,海康威视
 hikvision springboot env actuator,1,1,海康威视
@@ -6880,9 +6880,9 @@ huatianoa8000,1,1,
 huawei,1,0,华为
 huawei auth http server,1,1,华为
 huawei cv81-wdm fw,1,0,华为
-huawei firewall,1,1,huawei
+huawei firewall,1,1,华为
 huawei fusioncompute,1,0,华为
-huawei hg255s,1,1,huawei
+huawei hg255s,1,1,华为
 huawei hg532系列路由器,1,0,华为
 huawei hg630 2 router,1,0,华为
 huawei hg659,1,1,华为
@@ -7070,9 +7070,9 @@ inoutschoolservice,1,0,
 insecure cipher suites enabled,1,1,
 insecure powershell execution policy,1,1,
 insecure-cors-configuration,1,1,
-inspur clusterengine 4,1,1,inspur
-inspur clusterengine 4.0,1,1,inspur
-inspur clusterengine v4 sysshell,1,1,inspur
+inspur clusterengine 4,1,1,浪潮
+inspur clusterengine 4.0,1,1,浪潮
+inspur clusterengine v4 sysshell,1,1,浪潮
 inspur clusterengine v4.0,1,1,浪潮
 instantcms,1,0,
 instawp_connect,1,1,instawp
@@ -7687,9 +7687,9 @@ lakefs,1,1,lakefs
 laminasproject,1,1,getlaminas
 landing page builder,1,1,pluginops
 landray eis,1,1,蓝凌
-landray ekp,1,1,landray
+landray ekp,1,1,蓝凌
 landray oa,1,1,蓝凌
-landray-oa,1,1,landray
+landray-oa,1,1,蓝凌
 landray蓝凌智慧协同平台,1,0,蓝凌
 lanemonitor getvideo,1,1,
 langchain-chatchat,1,1,chatchat-space
@@ -8394,7 +8394,7 @@ netdoit,1,0,
 netentsec ngfw,1,1,网康
 netentsec ns asg,1,1,网康
 netentsec ns-asg,1,0,网康
-netentsec ns-icg,1,1,netentsec
+netentsec ns-icg,1,1,网康
 netflow analyzer,1,1,zohocorp
 netgain em,1,0,
 netgainemit,1,0,
@@ -8636,9 +8636,9 @@ o2oa open,1,0,
 o2oa企业及团队办公平台,1,1,
 o2oa企业通用办公平台,1,0,
 oa 9,1,1,
-oa e-cology,1,1,weaver
-oa e-office,1,1,weaver
-oa e-office jquery,1,1,weaver
+oa e-cology,1,1,泛微
+oa e-office,1,1,泛微
+oa e-office jquery,1,1,泛微
 oa e-office lazyuploadify,1,1,泛微
 oa jc6,1,0,金和
 oak框架,1,0,
@@ -9676,9 +9676,9 @@ ruijie networks switch,1,1,锐捷
 ruijie networks-eweb network management system,1,1,锐捷
 ruijie rg eg web mis,1,1,锐捷
 ruijie rg uac,1,1,锐捷
-ruijie rg uac unified internet behavior management audit system,1,1,ruijie
+ruijie rg uac unified internet behavior management audit system,1,1,锐捷
 ruijie rg-ew1200g,1,0,锐捷
-ruijie rg-nbs2009g-p,1,1,ruijie
+ruijie rg-nbs2009g-p,1,1,锐捷
 ruijie smartweb management system,1,1,锐捷
 ruijie switch web management system,1,1,锐捷
 ruijie-eg-cli-rce,1,1,锐捷
@@ -9751,7 +9751,7 @@ san host utilities,1,0,microsoft
 sandboxjs sandboxjs,1,0,
 sangfor application login,1,1,深信服
 sangfor log center,1,1,深信服
-sangfor next gen application firewall,1,1,sangfor
+sangfor next gen application firewall,1,1,深信服
 sangfor osm,1,1,深信服
 sangfor reporter,1,0,深信服
 sangfor sslvpn,1,1,深信服
@@ -11300,20 +11300,20 @@ weak ssl tls,1,1,
 weak-csp-detect,1,1,
 weasyprint,1,0,
 weave scope,1,0,
-weaver,1,1,weaver
-weaver checkserver,1,1,weaver
-weaver e-cology hrmcareer,1,1,weaver
-weaver e-cology ktreeuploadaction,1,1,weaver
+weaver,1,1,泛微
+weaver checkserver,1,1,泛微
+weaver e-cology hrmcareer,1,1,泛微
+weaver e-cology ktreeuploadaction,1,1,泛微
 weaver e-office 9.5,1,0,泛微
 weaver ebridge,1,1,泛微
 weaver login sessionkey,1,1,泛微
-weaver oa workrelate,1,1,weaver
+weaver oa workrelate,1,1,泛微
 weaver oa workrelate file upload,1,0,泛微
-weaver oa xmlrpcservlet,1,1,weaver
-weaver office server file upload,1,1,weaver
-weaver uploadify,1,1,weaver
+weaver oa xmlrpcservlet,1,1,泛微
+weaver office server file upload,1,1,泛微
+weaver uploadify,1,1,泛微
 weaver-ebridge,1,1,泛微
-weaver-officeserver,1,1,weaver
+weaver-officeserver,1,1,泛微
 weaviate exposure,1,1,
 web page test,1,1,webpagetest
 web smile,1,0,
@@ -12373,22 +12373,22 @@ yonyou fe template of taohong manager,1,1,用友
 yonyou ksoa,1,1,用友
 yonyou maportal,1,1,用友
 yonyou mobsm,1,1,用友
-yonyou nc baseapp,1,1,yonyou
+yonyou nc baseapp,1,1,用友
 yonyou nc cloud iupdate service,1,1,用友
 yonyou nc filereceiveservlet,1,1,用友
 yonyou nc monitors servlet,1,0,用友
-yonyou nc ncmessageservlet,1,1,yonyou
+yonyou nc ncmessageservlet,1,1,用友
 yonyou nc portalsesinittoolservice,1,1,用友
-yonyou nc servicedispatcher servlet,1,1,yonyou
+yonyou nc servicedispatcher servlet,1,1,用友
 yonyou nc-cloud,1,1,用友
 yonyou u8,1,1,用友
-yonyou u8 13.0,1,1,yonyou
+yonyou u8 13.0,1,1,用友
 yonyou u8 oa,1,0,用友
 yonyou ufida erp nc,1,0,用友
 yonyou ufida grp-u8,1,1,用友
-yonyou ufidanc portal,1,1,yonyou
+yonyou ufidanc portal,1,1,用友
 yonyou-nc-cloud-uapjs-rce,1,1,用友
-yonyou-nc-grouptemplet-fileupload,1,1,yonyou
+yonyou-nc-grouptemplet-fileupload,1,1,用友
 yonyou-nc-portal,1,0,用友
 yonyou-nccloud,1,1,用友
 yonyou-u8-crm,1,1,用友
@@ -12503,7 +12503,7 @@ zope,1,0,
 zrlog,1,0,
 zsh,1,1,
 zstack clound,1,0,
-zte cable modem,1,1,zte
+zte cable modem,1,1,中兴
 zte corp,1,0,中兴
 zte router panel,1,1,中兴
 zte webgui ix350,1,0,中兴

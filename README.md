@@ -173,7 +173,7 @@ high = [r for r in recs if r["severity"] in ("高危", "严重") and r["poc_code
 
 ## 按厂商检索
 
-同一厂商的记录可能分散在 `用友NC`、`用友U8 Cloud`、`用友GRP-U8` 等不同产品名下，归档时统一归一化到 `vendor` 字段（当前 **18458** 条记录可归到 **2480** 个厂商）。
+同一厂商的记录可能分散在 `用友NC`、`用友U8 Cloud`、`用友GRP-U8` 等不同产品名下，归档时统一归一化到 `vendor` 字段（当前 **18458** 条记录可归到 **2466** 个厂商）。
 
 **方式一：命令行（推荐）**
 
@@ -188,7 +188,7 @@ python3 scripts/search.py --cve CVE-2021-44228 --json      # 机器可读
 
 **方式二：直接浏览**
 
-- [`vendors/README.md`](vendors/README.md)：厂商总览表（条目数 ≥ 3 的 707 个厂商，按数量排序）
+- [`vendors/README.md`](vendors/README.md)：厂商总览表（条目数 ≥ 3 的 696 个厂商，按数量排序）
 - `vendors/<厂商>.md`：该厂商全部漏洞的表格，直接链到详情与 PoC
 
 **方式三：表格过滤**

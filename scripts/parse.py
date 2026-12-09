@@ -286,6 +286,16 @@ def infer_vendors(records: list) -> None:
                     break
         print(f"vendor inferred from alias table: {alias_filled}")
 
+        # 3) collapse English / pinyin vendor names onto their canonical form
+        canon = {k.lower(): v for k, v in (table.get("_canonical") or {}).items()}
+        merged = 0
+        for r in records:
+            target = canon.get((r["vendor"] or "").lower())
+            if target and r["vendor"] != target:
+                r["vendor"] = target
+                merged += 1
+        print(f"vendor names canonicalised: {merged}")
+
 
 def year_of(rec: dict) -> str:
     if rec["cve"]:

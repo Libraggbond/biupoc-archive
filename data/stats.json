@@ -91,7 +91,7 @@
     "http": 825
   },
   "vendor_records": 18458,
-  "vendor_count": 2480,
+  "vendor_count": 2466,
   "vendor_sources": {
     "inferred.alias": 9191,
     "poc.metadata.vendor": 5178,

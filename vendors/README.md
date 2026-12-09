@@ -1,41 +1,41 @@
 # 厂商索引
 
-按 PoC 元数据（`metadata.vendor` / CVE CPE）标准化后的厂商维度检索，共 **2480** 个厂商、**18458** 条漏洞。
+按 PoC 元数据（`metadata.vendor` / CVE CPE）标准化后的厂商维度检索，共 **2466** 个厂商、**18458** 条漏洞。
 
 厂商信息来自两条渠道：一是 PoC 载荷自带的 `metadata.vendor` 或 CPE，二是由「产品 → 厂商」无歧义映射推断（记录里的 `vendor_source` 字段标明来源）。没有厂商信息的条目仍可按 `product` 字段检索。
 
-下表列出条目数 ≥ 3 的 707 个厂商，完整清单见 [`data/vendors.csv`](../data/vendors.csv)。
+下表列出条目数 ≥ 3 的 696 个厂商，完整清单见 [`data/vendors.csv`](../data/vendors.csv)。
 
 | 厂商 | 条目 | 含 PoC | CVE 数 |
 | --- | --- | --- | --- |
-| [用友](用友.md) | 1478 | 177 | 3 |
+| [用友](用友.md) | 1495 | 190 | 7 |
 | [wordpress](wordpress.md) | 1096 | 272 | 328 |
 | [apache](apache.md) | 860 | 324 | 218 |
 | [microsoft](microsoft.md) | 796 | 282 | 223 |
-| [泛微](泛微.md) | 397 | 64 | 6 |
+| [泛微](泛微.md) | 448 | 95 | 7 |
 | [金和](金和.md) | 295 | 58 | 5 |
 | [php](php.md) | 241 | 13 | 35 |
+| [d-link](d-link.md) | 233 | 54 | 94 |
 | [万户](万户.md) | 226 | 35 | 1 |
 | [oracle](oracle.md) | 225 | 85 | 76 |
-| [大华](大华.md) | 220 | 36 | 4 |
-| [锐捷](锐捷.md) | 191 | 27 | 15 |
+| [大华](大华.md) | 221 | 37 | 4 |
+| [锐捷](锐捷.md) | 198 | 34 | 16 |
+| [蓝凌](蓝凌.md) | 186 | 51 | 3 |
+| [海康威视](海康威视.md) | 184 | 25 | 7 |
 | [adobe](adobe.md) | 181 | 67 | 66 |
 | [vmware](vmware.md) | 176 | 68 | 54 |
 | [金蝶](金蝶.md) | 174 | 21 | 0 |
-| [dlink](dlink.md) | 172 | 36 | 76 |
 | [cisco](cisco.md) | 165 | 46 | 62 |
-| [海康威视](海康威视.md) | 162 | 17 | 6 |
 | [通达](通达.md) | 153 | 19 | 11 |
 | [atlassian](atlassian.md) | 149 | 63 | 47 |
-| [landray](landray.md) | 147 | 45 | 2 |
-| [深信服](深信服.md) | 132 | 36 | 3 |
+| [深信服](深信服.md) | 133 | 37 | 3 |
 | [宏景](宏景.md) | 131 | 10 | 1 |
 | [致远](致远.md) | 129 | 30 | 3 |
 | [东胜](东胜.md) | 121 | 29 | 0 |
 | [joomla](joomla.md) | 116 | 41 | 29 |
 | [孚盟云](孚盟云.md) | 110 | 22 | 0 |
 | [totolink](totolink.md) | 98 | 20 | 50 |
-| [网康](网康.md) | 93 | 4 | 13 |
+| [网康](网康.md) | 96 | 7 | 13 |
 | [jeecg](jeecg.md) | 91 | 27 | 16 |
 | [xwiki](xwiki.md) | 91 | 40 | 44 |
 | [apple](apple.md) | 89 | 2 | 43 |
@@ -45,14 +45,14 @@
 | [ivanti](ivanti.md) | 82 | 29 | 35 |
 | [spring](spring.md) | 82 | 14 | 14 |
 | [汉王](汉王.md) | 78 | 6 | 0 |
-| [浪潮](浪潮.md) | 75 | 10 | 1 |
+| [浪潮](浪潮.md) | 78 | 13 | 1 |
 | [jenkins](jenkins.md) | 73 | 27 | 22 |
 | [netgear](netgear.md) | 73 | 22 | 25 |
+| [阿里云](阿里云.md) | 71 | 35 | 5 |
 | [天融信](天融信.md) | 69 | 6 | 0 |
 | [广联达](广联达.md) | 67 | 12 | 0 |
 | [citrix](citrix.md) | 63 | 29 | 29 |
 | [grafana](grafana.md) | 63 | 23 | 17 |
-| [d-link](d-link.md) | 61 | 18 | 25 |
 | [tp-link](tp-link.md) | 59 | 11 | 16 |
 | [postgresql](postgresql.md) | 57 | 51 | 1 |
 | [飞企互联](飞企互联.md) | 56 | 2 | 0 |
@@ -60,8 +60,6 @@
 | [vbulletin](vbulletin.md) | 53 | 12 | 10 |
 | [天地伟业](天地伟业.md) | 53 | 21 | 0 |
 | [帆软](帆软.md) | 53 | 11 | 0 |
-| [alibaba](alibaba.md) | 52 | 22 | 5 |
-| [weaver](weaver.md) | 51 | 31 | 4 |
 | [dedecms](dedecms.md) | 48 | 20 | 20 |
 | [f5](f5.md) | 48 | 20 | 10 |
 | [geoserver](geoserver.md) | 47 | 8 | 14 |
@@ -72,19 +70,18 @@
 | [索贝](索贝.md) | 45 | 9 | 0 |
 | [fit2cloud](fit2cloud.md) | 44 | 13 | 20 |
 | [wavlink](wavlink.md) | 44 | 23 | 27 |
+| [华为](华为.md) | 44 | 14 | 4 |
 | [华天动力](华天动力.md) | 44 | 6 | 0 |
 | [红帆](红帆.md) | 44 | 12 | 0 |
 | [明源云](明源云.md) | 43 | 12 | 0 |
 | [djangoproject](djangoproject.md) | 42 | 6 | 7 |
 | [jeewms](jeewms.md) | 41 | 2 | 1 |
 | [metinfo](metinfo.md) | 40 | 7 | 4 |
-| [华为](华为.md) | 40 | 10 | 3 |
 | [天问](天问.md) | 40 | 6 | 0 |
 | [浙大恩特](浙大恩特.md) | 40 | 5 | 0 |
 | [dataease](dataease.md) | 39 | 11 | 15 |
 | [igniterealtime](igniterealtime.md) | 39 | 7 | 3 |
 | [mingsoft](mingsoft.md) | 39 | 11 | 10 |
-| [蓝凌](蓝凌.md) | 39 | 6 | 2 |
 | [laravel](laravel.md) | 38 | 26 | 10 |
 | [九思](九思.md) | 38 | 10 | 0 |
 | [易宝](易宝.md) | 37 | 6 | 0 |
@@ -116,6 +113,7 @@
 | [瑞友天翼](瑞友天翼.md) | 28 | 3 | 0 |
 | [solarwinds](solarwinds.md) | 27 | 15 | 15 |
 | [东方通](东方通.md) | 27 | 2 | 1 |
+| [中兴](中兴.md) | 27 | 4 | 4 |
 | [赛蓝](赛蓝.md) | 27 | 4 | 0 |
 | [paloaltonetworks](paloaltonetworks.md) | 26 | 16 | 14 |
 | [pbootcms](pbootcms.md) | 26 | 5 | 2 |
@@ -126,14 +124,12 @@
 | [keking](keking.md) | 24 | 9 | 7 |
 | [nginx](nginx.md) | 24 | 15 | 6 |
 | [thimpress](thimpress.md) | 24 | 21 | 21 |
-| [中兴](中兴.md) | 24 | 2 | 2 |
 | [深科特](深科特.md) | 24 | 3 | 0 |
 | [美特](美特.md) | 24 | 3 | 0 |
 | [ibm](ibm.md) | 23 | 16 | 11 |
 | [terra-master](terra-master.md) | 23 | 9 | 6 |
 | [74cms](74cms.md) | 22 | 9 | 7 |
 | [elasticsearch](elasticsearch.md) | 22 | 9 | 6 |
-| [hikvision](hikvision.md) | 22 | 8 | 4 |
 | [icewarp](icewarp.md) | 22 | 16 | 14 |
 | [sap](sap.md) | 22 | 21 | 15 |
 | [友加畅捷](友加畅捷.md) | 22 | 2 | 0 |
@@ -147,7 +143,6 @@
 | [sigb](sigb.md) | 19 | 8 | 5 |
 | [xstream_project](xstream_project.md) | 19 | 10 | 11 |
 | [安恒](安恒.md) | 19 | 6 | 0 |
-| [阿里云](阿里云.md) | 19 | 13 | 0 |
 | [crmeb](crmeb.md) | 18 | 3 | 4 |
 | [elastic](elastic.md) | 18 | 10 | 3 |
 | [finecms](finecms.md) | 18 | 3 | 2 |
@@ -163,7 +158,6 @@
 | [sysaid](sysaid.md) | 17 | 7 | 7 |
 | [tongda2000](tongda2000.md) | 17 | 12 | 1 |
 | [yeswiki](yeswiki.md) | 17 | 14 | 10 |
-| [yonyou](yonyou.md) | 17 | 13 | 5 |
 | [启明星辰](启明星辰.md) | 17 | 3 | 0 |
 | [山大鲁能](山大鲁能.md) | 17 | 0 | 0 |
 | [minio](minio.md) | 16 | 8 | 4 |
@@ -206,6 +200,7 @@
 | [webkul](webkul.md) | 12 | 11 | 7 |
 | [zeroshell](zeroshell.md) | 12 | 4 | 3 |
 | [zoneland](zoneland.md) | 12 | 5 | 1 |
+| [百度](百度.md) | 12 | 7 | 0 |
 | [10web](10web.md) | 11 | 10 | 9 |
 | [advantech](advantech.md) | 11 | 8 | 6 |
 | [articatech](articatech.md) | 11 | 5 | 5 |
@@ -222,7 +217,6 @@
 | [phpmyfaq](phpmyfaq.md) | 11 | 9 | 8 |
 | [saltstack](saltstack.md) | 11 | 4 | 5 |
 | [unclecode](unclecode.md) | 11 | 7 | 7 |
-| [baidu](baidu.md) | 10 | 5 | 0 |
 | [car_rental_management_system_project](car_rental_management_system_project.md) | 10 | 8 | 7 |
 | [churchcrm](churchcrm.md) | 10 | 9 | 6 |
 | [dotcms](dotcms.md) | 10 | 4 | 3 |
@@ -309,7 +303,6 @@
 | [open-emr](open-emr.md) | 7 | 7 | 5 |
 | [proftpd](proftpd.md) | 7 | 6 | 7 |
 | [rubyonrails](rubyonrails.md) | 7 | 7 | 4 |
-| [ruijie](ruijie.md) | 7 | 7 | 2 |
 | [smartbear](smartbear.md) | 7 | 6 | 6 |
 | [snapcreek](snapcreek.md) | 7 | 7 | 5 |
 | [spotweb_project](spotweb_project.md) | 7 | 7 | 7 |
@@ -480,7 +473,6 @@
 | [harmistechnology](harmistechnology.md) | 4 | 4 | 4 |
 | [heateor](heateor.md) | 4 | 4 | 3 |
 | [homebrew](homebrew.md) | 4 | 3 | 2 |
-| [huawei](huawei.md) | 4 | 4 | 1 |
 | [humansignal](humansignal.md) | 4 | 4 | 4 |
 | [ilias](ilias.md) | 4 | 2 | 1 |
 | [impresscms](impresscms.md) | 4 | 2 | 4 |
@@ -606,7 +598,6 @@
 | [hongdian](hongdian.md) | 3 | 3 | 3 |
 | [hoppscotch](hoppscotch.md) | 3 | 3 | 3 |
 | [infoblox](infoblox.md) | 3 | 3 | 3 |
-| [inspur](inspur.md) | 3 | 3 | 1 |
 | [iqonic](iqonic.md) | 3 | 3 | 3 |
 | [iqonicdesign](iqonicdesign.md) | 3 | 2 | 2 |
 | [issabel](issabel.md) | 3 | 3 | 3 |
@@ -643,7 +634,6 @@
 | [n8n](n8n.md) | 3 | 3 | 2 |
 | [najeebmedia](najeebmedia.md) | 3 | 3 | 3 |
 | [netalertx](netalertx.md) | 3 | 1 | 2 |
-| [netentsec](netentsec.md) | 3 | 3 | 0 |
 | [netfortris](netfortris.md) | 3 | 3 | 3 |
 | [nodered](nodered.md) | 3 | 3 | 1 |
 | [odude](odude.md) | 3 | 2 | 2 |
@@ -714,4 +704,3 @@
 | [wpfastestcache](wpfastestcache.md) | 3 | 2 | 3 |
 | [wpswings](wpswings.md) | 3 | 3 | 3 |
 | [yzmcms](yzmcms.md) | 3 | 2 | 1 |
-| [zte](zte.md) | 3 | 2 | 2 |

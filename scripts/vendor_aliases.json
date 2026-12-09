@@ -487,5 +487,32 @@
   ],
   "minio": [
     "minio"
-  ]
+  ],
+  "_canonical": {
+    "inspur": "浪潮",
+    "yonyou": "用友",
+    "weaver": "泛微",
+    "landray": "蓝凌",
+    "dahua": "大华",
+    "hikvision": "海康威视",
+    "ruijie": "锐捷",
+    "sangfor": "深信服",
+    "netentsec": "网康",
+    "huawei": "华为",
+    "zte": "中兴",
+    "alibaba": "阿里云",
+    "baidu": "百度",
+    "dlink": "d-link",
+    "kingdee": "金蝶",
+    "seeyon": "致远",
+    "fanruan": "帆软",
+    "zentao": "禅道",
+    "topsec": "天融信",
+    "nsfocus": "绿盟",
+    "qianxin": "奇安信",
+    "venustech": "启明星辰",
+    "dbappsecurity": "安恒",
+    "tencent": "腾讯",
+    "xiaomi": "小米"
+  }
 }
