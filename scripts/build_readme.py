@@ -74,10 +74,15 @@ def main():
         f"| {k} | {v} |" for k, v in sorted(sev.items(), key=lambda kv: SEV_ORDER.index(kv[0]) if kv[0] in SEV_ORDER else 99)
     )
     poc_by_year = {y: sum(1 for r in recs if r["year"] == y and r.get("has_poc")) for y in years}
+    ordered_years = sorted((y for y in years if y.isdigit()), reverse=True)
+    if "unknown" in years:
+        ordered_years.append("unknown")
     year_rows = "\n".join(
-        f"| [{y}](vulns/{y}/INDEX.md) | {years[y]} | {poc_by_year[y]} |"
-        for y in sorted(years, reverse=True)
+        f"| [{y}](vulns/{y}/INDEX.md) | {years[y]} | {poc_by_year[y]} |" for y in ordered_years
     )
+    span_years = [y for y in years if y.isdigit() and int(y) >= 1990]  # 1900-01-01 is a source-data outlier
+    span = f"{min(span_years)} – {max(span_years)}"
+    undated = years.get("unknown", 0)
     type_rows = "\n".join(f"| {md_escape(k)} | {v} |" for k, v in types.most_common(15) if k)
     prod_rows = "\n".join(f"| {md_escape(k)} | {v} |" for k, v in prods.most_common(15) if k)
     lang_rows = "\n".join(f"| `{k}` | {v} |" for k, v in langs.most_common())
@@ -97,7 +102,7 @@ def main():
 | 漏洞条目 | **{len(recs)}** |
 | 含公开 PoC | **{len(with_poc)}** |
 | 覆盖 CVE 编号 | **{len(cves)}** |
-| 时间跨度 | {min(years)} – {max(years)} |
+| 时间跨度 | {span}{f'（另有 {undated} 条源站未标日期）' if undated else ''} |
 
 ### 按年份
 
