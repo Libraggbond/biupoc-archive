@@ -1,0 +1,9 @@
+POST /api/tokens HTTP/1.1
+Host: 
+Content-Type: application/json
+Content-Length: 54
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.6 Safari/605.1.15
+Connection: close
+Accept-Encoding: gzip
+
+{"identity": "admin@example.com","secret": "changeme"}

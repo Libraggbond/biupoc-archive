@@ -1,0 +1,2 @@
+GET /api/remote_register?remote_token=eyJ1aWQiOjEsInBob25lIjoiIiwibmlja25hbWUiOiJ6enFheCIsImF2YXRhciI6IiIsIm5vd19tb25leSI6MCwiaW50ZWdyYWwiOjAsImV4cCI6MH0= HTTP/1.1
+Host:

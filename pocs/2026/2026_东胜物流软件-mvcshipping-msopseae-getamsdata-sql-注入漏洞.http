@@ -1,0 +1,10 @@
+POST /MvcShipping/MsOpSeae/GetAmsData HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 25
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: close
+
+condition=1<@@VERSION--+-

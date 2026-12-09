@@ -1,0 +1,1 @@
+GET /MvcShipping/MsAnnounce/GetData?handle=edit&condition=+1+%3C@@VERSION-- HTTP/1.1

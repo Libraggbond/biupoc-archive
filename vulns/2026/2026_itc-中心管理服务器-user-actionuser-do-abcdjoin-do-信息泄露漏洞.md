@@ -1,0 +1,48 @@
+---
+title: itC 中心管理服务器 /user/actionUser.do;abcdjoin.do 信息泄露漏洞
+cve: ''
+severity: 高危
+type: 信息泄露
+product: itC中心管理服务器
+published: '2026-05-15'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/i2_3sOoeF4Vdam1q4x1Iuh-J78yeXDOVaicq4wwYjY6M5kY367nX44yZKQ42uFPMKq_emcnJyGhhaQfMlv_NsvhOAtMgj5ru62cIvh2kFZ5UzguKmUI-wNWTNIMFq9Rkim7GVgo
+references:
+- https://www.cnvd.org.cn/flaw/show/CNVD-2024-41835
+- https://avd.aliyun.com/detail?id=AVD-2025-1773406
+- https://www.ddpoc.com/DVB-2024-7765.html
+- https://www.ddpoc.com/DVB-2024-7473.html
+- https://github.com/zan8in/wy876-POC
+---
+
+# itC 中心管理服务器 /user/actionUser.do;abcdjoin.do 信息泄露漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/i2_3sOoeF4Vdam1q4x1Iuh-J78yeXDOVaicq4wwYjY6M5kY367nX44yZKQ42uFPMKq_emcnJyGhhaQfMlv_NsvhOAtMgj5ru62cIvh2kFZ5UzguKmUI-wNWTNIMFq9Rkim7GVgo) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **漏洞类型**：信息泄露
+- **影响产品**：itC中心管理服务器
+- **收录日期**：2026-05-15
+- **PoC 状态**：Not yet public
+
+## 描述
+
+itC中心管理服务器是一款用于视频会议系统的集中管理平台，提供设备管理、用户管理、会议管理等功能，广泛应用于政府、企业、教育等行业的视频会议系统中。itC中心管理服务器 /user/actionUser.do;abcdjoin.do 接口存在信息泄露漏洞，未授权访问者可通过该接口获取管理员密码等敏感信息。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://www.cnvd.org.cn/flaw/show/CNVD-2024-41835
+- https://avd.aliyun.com/detail?id=AVD-2025-1773406
+- https://www.ddpoc.com/DVB-2024-7765.html
+- https://www.ddpoc.com/DVB-2024-7473.html
+- https://github.com/zan8in/wy876-POC

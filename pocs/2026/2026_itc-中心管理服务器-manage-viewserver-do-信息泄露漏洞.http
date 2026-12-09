@@ -1,0 +1,1 @@
+GET /manage/viewServer.do?type=4 HTTP/1.1

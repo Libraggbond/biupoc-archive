@@ -1,0 +1,9 @@
+POST /rpc.php HTTP/1.1
+Host: 
+Content-Type: application/json
+Content-Length: 111
+User-Agent: Mozilla/5.0 (ZZ; Linux x86_64; rv:126.0) Gecko/20100101 Firefox/126.0
+Accept-Encoding: gzip
+Connection: close
+
+{"service":"Session","method":"login","params":{"username":"admin","password":"openmediavault"},"options":null}

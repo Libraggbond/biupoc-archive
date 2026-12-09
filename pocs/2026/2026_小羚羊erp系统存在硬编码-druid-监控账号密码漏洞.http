@@ -1,0 +1,5 @@
+POST /xlyEntry/druid/submitLogin HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+loginUsername=xly&loginPassword=666666

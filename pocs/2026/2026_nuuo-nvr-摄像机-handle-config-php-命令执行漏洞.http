@@ -1,0 +1,1 @@
+GET /handle_config.php?log=;id; HTTP/1.1

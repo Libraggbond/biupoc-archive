@@ -1,0 +1,5 @@
+POST /form/exportConfigByHttp HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+Download_config=%E5%AF%BC%E5%87%BA

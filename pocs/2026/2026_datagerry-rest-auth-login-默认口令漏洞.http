@@ -1,0 +1,9 @@
+POST /rest/auth/login HTTP/1.1
+Host: 
+Content-Type: application/json
+Content-Length: 40
+User-Agent: Mozilla/5.0 (X11; Linux i686; rv:1.9.6.20) Gecko/ Firefox/3.6.15
+Connection: close
+Accept-Encoding: gzip
+
+{"user_name":"admin","password":"admin"}

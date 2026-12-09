@@ -1,0 +1,6 @@
+POST /CommMng/Print/GetPrintInfo HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 45
+
+type=test&sql1=&sql2=&sql3=&sql4=&sql5=&sql6=
