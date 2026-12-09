@@ -3,7 +3,7 @@ title: 百度 UEditor .net版本 /net/controller.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
-vendor: baidu
+vendor: 百度
 product: UEditor
 published: '2024-06-07'
 poc: Not yet public

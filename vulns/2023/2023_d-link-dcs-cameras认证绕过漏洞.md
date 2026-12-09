@@ -3,7 +3,7 @@ title: D-Link DCS Cameras认证绕过漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2023-08-04'
 poc: Not yet public

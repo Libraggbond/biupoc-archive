@@ -3,7 +3,7 @@ title: 蓝凌OA /ui-ext/ 匿名路径存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2023-08-23'
 poc: Not yet public

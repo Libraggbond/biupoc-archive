@@ -3,7 +3,7 @@ title: 'ecology-verifyquicklogin-auth-bypass: Weaver e-cology verifyquicklogin.j
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Weaver e-cology
 published: '2025-08-01'
 poc: Public

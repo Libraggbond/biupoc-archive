@@ -3,7 +3,7 @@ title: 蓝凌OA SysZonePersonInfo 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2024-07-25'
 poc: Not yet public

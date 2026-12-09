@@ -3,7 +3,7 @@ title: D-Link NAS scan_dsk.cgi 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2025-01-22 11:49:55'
 poc: Not yet public

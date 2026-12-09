@@ -3,7 +3,7 @@ title: Weaver E-Office 存在SQL注入漏洞 (CNVD-2022-43246)
 cve: ''
 severity: 高危
 type: SQL注入
-vendor: weaver
+vendor: 泛微
 product: E-Office
 published: '2024-07-24'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: 蓝凌OA getLoginSessionId.html 后台登录绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2023-06-06'
 poc: Not yet public

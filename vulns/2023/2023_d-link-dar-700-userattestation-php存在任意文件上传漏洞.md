@@ -3,7 +3,7 @@ title: D-Link DAR-700 userattestation.php存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2023-10-11'
 poc: Not yet public

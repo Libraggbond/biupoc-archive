@@ -3,7 +3,7 @@ title: 'weaver-e-cology-validate-sqli: Weaver e-cology Validate.JSP - SQL Inject
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Weaver e-cology
 published: '2025-08-01'
 poc: Public

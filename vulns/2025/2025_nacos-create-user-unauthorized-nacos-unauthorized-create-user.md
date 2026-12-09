@@ -3,7 +3,7 @@ title: 'nacos-create-user-unauthorized: Nacos Unauthorized Create User'
 cve: ''
 severity: 高危
 type: ''
-vendor: alibaba
+vendor: 阿里云
 product: nacos
 published: '2025-08-01'
 poc: Public

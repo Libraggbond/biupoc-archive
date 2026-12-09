@@ -3,7 +3,7 @@ title: D-Link DWL-2600AP admin.cgi 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2024-02-29'
 poc: Not yet public

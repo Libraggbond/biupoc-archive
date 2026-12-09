@@ -3,7 +3,7 @@ title: 蓝凌EKP /third/im/kk/webparts/getGzhInfo.jsp 服务器端请求伪造�
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2025-12-12'
 poc: Not yet public

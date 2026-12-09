@@ -3,7 +3,7 @@ title: 'yonyou-nc-ncmessageservlet-rce: UFIDA NC NCMessageServlet - Deserializat
 cve: ''
 severity: 高危
 type: ''
-vendor: yonyou
+vendor: 用友
 product: Yonyou NC NCMessageServlet
 published: '2025-08-01'
 poc: Public

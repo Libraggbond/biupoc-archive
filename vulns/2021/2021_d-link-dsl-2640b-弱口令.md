@@ -3,7 +3,7 @@ title: D-Link DSL 2640B-弱口令
 cve: ''
 severity: 中危
 type: 弱口令
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2021-01-19'
 poc: Not yet public

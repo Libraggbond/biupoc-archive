@@ -3,7 +3,7 @@ title: 'nacos-v3-auth-scope-bypass: Nacos 3.x - Unauthenticated Admin Takeover'
 cve: ''
 severity: 高危
 type: ''
-vendor: alibaba
+vendor: 阿里云
 product: nacos
 published: '2026-09-16'
 poc: Public

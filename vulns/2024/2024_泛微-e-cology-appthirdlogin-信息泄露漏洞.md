@@ -3,7 +3,7 @@ title: 泛微 e-cology appThirdLogin 信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
-vendor: weaver
+vendor: 泛微
 product: e-cology
 published: '2024-08-20'
 poc: Not yet public

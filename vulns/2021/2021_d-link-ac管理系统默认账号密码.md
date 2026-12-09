@@ -3,7 +3,7 @@ title: D-Link AC管理系统默认账号密码
 cve: ''
 severity: 高危
 type: 弱口令
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2021-05-31'
 poc: Not yet public

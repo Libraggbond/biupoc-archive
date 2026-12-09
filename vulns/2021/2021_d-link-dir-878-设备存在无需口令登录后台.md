@@ -3,7 +3,7 @@ title: D-Link DIR-878 设备存在无需口令登录后台
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2021-12-30'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: 'landray-oa-syssearchmain-rce: Landray sysSearchMain.do RCE'
 cve: ''
 severity: 高危
 type: ''
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2025-08-01'
 poc: Public

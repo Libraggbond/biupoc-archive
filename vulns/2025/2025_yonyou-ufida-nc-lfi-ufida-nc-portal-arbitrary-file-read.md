@@ -3,7 +3,7 @@ title: 'yonyou-ufida-nc-lfi: UFIDA NC Portal - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
-vendor: yonyou
+vendor: 用友
 product: yonyou ufidanc portal
 published: '2025-08-01'
 poc: Public

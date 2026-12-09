@@ -3,7 +3,7 @@ title: D-Link ShareCenterDNS-320system_mgr.cgi远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2021-06-30'
 poc: Not yet public

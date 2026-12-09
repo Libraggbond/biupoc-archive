@@ -3,7 +3,7 @@ title: 泛微 E-Office getFolderZtreeNodes.php SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
-vendor: weaver
+vendor: 泛微
 product: E-Office
 published: '2024-04-26'
 poc: Not yet public

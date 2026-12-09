@@ -3,7 +3,7 @@ title: HIKVISION 流媒体管理服务器 弱口令
 cve: ''
 severity: 高危
 type: 弱口令
-vendor: hikvision
+vendor: 海康威视
 product: HIKVISION
 published: '2021-03-29'
 poc: Not yet public

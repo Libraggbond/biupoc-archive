@@ -3,7 +3,7 @@ title: 多款Hikvision产品安全漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
-vendor: hikvision
+vendor: 海康威视
 product: Hikvision
 published: '2017-05-06'
 poc: Not yet public

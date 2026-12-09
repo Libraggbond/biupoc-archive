@@ -3,7 +3,7 @@ title: 'huawei-HG532e-default-login: Huawei HG532e Default Credential'
 cve: ''
 severity: 高危
 type: ''
-vendor: huawei
+vendor: 华为
 product: Huawei HG532e
 published: '2025-08-01'
 poc: Public

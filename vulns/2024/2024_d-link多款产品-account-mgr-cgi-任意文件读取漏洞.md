@@ -3,7 +3,7 @@ title: D-Link多款产品 account_mgr.cgi 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2024-11-08'
 poc: Not yet public

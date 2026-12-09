@@ -3,7 +3,7 @@ title: Nacos /v1/cs/ops/data/removal 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
-vendor: alibaba
+vendor: 阿里云
 product: Nacos
 published: '2024-07-15'
 poc: Not yet public

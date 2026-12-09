@@ -3,7 +3,7 @@ title: D-Link wireless getcfg.php WBR产品存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2021-11-29'
 poc: Not yet public

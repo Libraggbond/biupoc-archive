@@ -3,7 +3,7 @@ title: UEditor 编辑器 /ueditor/index.html 未授权访问漏洞（CNVD-2019-0
 cve: ''
 severity: 高危
 type: 未授权访问
-vendor: baidu
+vendor: 百度
 product: UEditor
 published: '2025-08-29'
 poc: Not yet public

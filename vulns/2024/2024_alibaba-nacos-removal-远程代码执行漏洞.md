@@ -3,7 +3,7 @@ title: Alibaba Nacos removal 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
-vendor: alibaba
+vendor: 阿里云
 product: Alibaba Nacos
 published: '2024-07-18'
 poc: Not yet public

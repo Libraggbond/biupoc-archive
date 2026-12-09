@@ -3,7 +3,7 @@ title: Nacos未授权下载配置信息
 cve: ''
 severity: 高危
 type: 信息泄漏
-vendor: alibaba
+vendor: 阿里云
 product: Nacos
 published: '2024-06-05'
 poc: Public

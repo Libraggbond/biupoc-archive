@@ -3,7 +3,7 @@ title: 蓝凌EIS智慧协同平台 /UniformEntry.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,HW-2024
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2024-08-07'
 poc: Not yet public

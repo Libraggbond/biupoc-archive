@@ -3,7 +3,7 @@ title: 'sangfor-nextgen-lfi: Sangfor Next Gen Application Firewall - Arbitary Fi
 cve: ''
 severity: 高危
 type: ''
-vendor: sangfor
+vendor: 深信服
 product: Sangfor Next Gen Application Firewall
 published: '2025-08-01'
 poc: Public

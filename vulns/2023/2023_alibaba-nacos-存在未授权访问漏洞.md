@@ -3,7 +3,7 @@ title: Alibaba Nacos 存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
-vendor: alibaba
+vendor: 阿里云
 product: Alibaba Nacos
 published: '2023-10-12'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: 蓝凌OA XMLDecoder反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2021-07-01'
 poc: Not yet public

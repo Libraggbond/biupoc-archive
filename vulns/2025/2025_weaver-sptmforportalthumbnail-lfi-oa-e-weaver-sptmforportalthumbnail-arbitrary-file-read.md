@@ -3,7 +3,7 @@ title: 'weaver-sptmforportalthumbnail-lfi: OA E-Weaver SptmForPortalThumbnail - 
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: E-Weaver SptmForPortalThumbnail
 published: '2025-08-01'
 poc: Public

@@ -3,7 +3,7 @@ title: 'weaver-ecology9-filedownloadlocation-sqli: Weaver E-cology 9.x FileDownl
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Weaver E-cology
 published: '2025-08-01'
 poc: Public

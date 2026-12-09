@@ -3,7 +3,7 @@ title: Weaver OA weaver.common.Ctrl
 cve: ''
 severity: 严重
 type: RCE
-vendor: weaver
+vendor: 泛微
 product: Weaver OA
 published: '2023-08-13'
 poc: Not yet public

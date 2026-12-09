@@ -3,7 +3,7 @@ title: D-Link DAR-8000 importhtml.php SQL注入导致远程命令执行漏洞（
 cve: ''
 severity: 严重
 type: 远程命令执行
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2021-12-09'
 poc: Not yet public

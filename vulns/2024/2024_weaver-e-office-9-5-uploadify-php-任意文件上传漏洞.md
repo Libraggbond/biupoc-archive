@@ -3,7 +3,7 @@ title: Weaver E-Office 9.5 uploadify.php 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Weaver E-Office
 published: '2024-02-07'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: D-Link Central WiFi Manager CWM100 username 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2024-06-21'
 poc: Not yet public

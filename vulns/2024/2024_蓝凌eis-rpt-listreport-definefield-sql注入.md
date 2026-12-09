@@ -3,7 +3,7 @@ title: 蓝凌EIS rpt-listreport-definefield sql注入
 cve: ''
 severity: 高危
 type: SQL注入
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2024-03-01'
 poc: Not yet public

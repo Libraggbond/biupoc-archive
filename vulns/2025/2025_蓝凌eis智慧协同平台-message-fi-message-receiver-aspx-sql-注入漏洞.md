@@ -3,7 +3,7 @@ title: 蓝凌EIS智慧协同平台 /Message/fi_message_receiver.aspx SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2025-01-10'
 poc: Public

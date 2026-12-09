@@ -3,7 +3,7 @@ title: 蓝凌OA custom.jsp任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2021-05-10'
 poc: Not yet public

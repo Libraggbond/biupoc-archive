@@ -3,7 +3,7 @@ title: 蓝凌OA 金格组件 /jg_service.jsp 路径存在任意文件写入
 cve: ''
 severity: 严重
 type: 文件写入
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2023-08-22'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: 泛微网络 e-cology H2JDBC 需授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: ''
-vendor: weaver
+vendor: 泛微
 product: e-cology
 published: '2024-08-20'
 poc: Not yet public

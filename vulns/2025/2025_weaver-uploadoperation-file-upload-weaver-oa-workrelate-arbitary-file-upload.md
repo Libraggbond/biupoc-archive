@@ -3,7 +3,7 @@ title: 'weaver-uploadoperation-file-upload: Weaver OA Workrelate - Arbitary File
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Weaver OA Workrelate
 published: '2025-08-01'
 poc: Public

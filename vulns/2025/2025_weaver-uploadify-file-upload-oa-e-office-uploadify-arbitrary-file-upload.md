@@ -3,7 +3,7 @@ title: 'weaver-uploadify-file-upload: OA E-Office Uploadify - Arbitrary File Upl
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Weaver Uploadify
 published: '2025-08-01'
 poc: Public

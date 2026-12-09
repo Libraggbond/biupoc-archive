@@ -3,7 +3,7 @@ title: 'e-cology-validate-sqli: 泛微OA e-cology validate SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: e-cology
 published: '2025-08-01'
 poc: Public

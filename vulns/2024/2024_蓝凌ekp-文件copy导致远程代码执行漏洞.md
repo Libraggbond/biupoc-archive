@@ -3,7 +3,7 @@ title: 蓝凌EKP 文件copy导致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2024-07-18'
 poc: Not yet public

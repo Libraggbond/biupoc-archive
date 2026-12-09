@@ -3,7 +3,7 @@ title: 'ueditor-arbitrary-file-upload: UEditor - PHP Arbitrary File Upload'
 cve: ''
 severity: 中危
 type: ''
-vendor: baidu
+vendor: 百度
 product: UEditor
 published: '2025-08-01'
 poc: Public

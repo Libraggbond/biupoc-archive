@@ -3,7 +3,7 @@ title: Alibaba Nacos 登录口存在弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
-vendor: alibaba
+vendor: 阿里云
 product: Nacos
 published: '2023-04-28'
 poc: Not yet public

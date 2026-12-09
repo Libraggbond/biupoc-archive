@@ -3,7 +3,7 @@ title: 'dahua-icc-default-login: Dahua ICC Default Login'
 cve: ''
 severity: 高危
 type: ''
-vendor: dahua
+vendor: 大华
 product: Dahua ICC
 published: '2026-07-09'
 poc: Public

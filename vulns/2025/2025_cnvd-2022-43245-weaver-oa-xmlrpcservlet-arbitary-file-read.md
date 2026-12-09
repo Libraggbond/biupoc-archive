@@ -3,7 +3,7 @@ title: 'CNVD-2022-43245: Weaver OA XmlRpcServlet - Arbitary File Read'
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Weaver OA XmlRpcServlet
 published: '2025-08-01'
 poc: Public

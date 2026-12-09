@@ -3,7 +3,7 @@ title: 蓝凌EIS frm_button_func.aspx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2024-07-18'
 poc: Not yet public

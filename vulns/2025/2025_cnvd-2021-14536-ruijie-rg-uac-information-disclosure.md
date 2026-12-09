@@ -3,7 +3,7 @@ title: 'CNVD-2021-14536: Ruijie RG-UAC Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
-vendor: ruijie
+vendor: 锐捷
 product: Ruijie RG-UAC
 published: '2025-08-01'
 poc: Public

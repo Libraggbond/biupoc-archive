@@ -3,7 +3,7 @@ title: 蓝凌EIS ShowUserInfo.aspx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2024-07-18'
 poc: Not yet public

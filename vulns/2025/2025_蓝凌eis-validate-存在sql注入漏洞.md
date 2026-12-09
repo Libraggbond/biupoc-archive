@@ -3,7 +3,7 @@ title: 蓝凌EIS validate 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2025-08-22'
 poc: Not yet public

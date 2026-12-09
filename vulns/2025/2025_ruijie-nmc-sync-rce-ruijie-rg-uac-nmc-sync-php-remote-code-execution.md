@@ -3,7 +3,7 @@ title: 'ruijie-nmc-sync-rce: Ruijie RG-UAC nmc_sync.php - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
-vendor: ruijie
+vendor: 锐捷
 product: Ruijie RG-UAC
 published: '2025-08-01'
 poc: Public

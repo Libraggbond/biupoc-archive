@@ -3,7 +3,7 @@ title: 蓝凌EIS智慧协同平台 /MobileApp/login.aspx 路径存在SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2023-03-14'
 poc: Not yet public

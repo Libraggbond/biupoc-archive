@@ -3,7 +3,7 @@ title: 蓝凌OA sysUiComponent 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2023-11-17'
 poc: Not yet public

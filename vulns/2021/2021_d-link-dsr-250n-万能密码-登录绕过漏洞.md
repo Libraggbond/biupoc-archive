@@ -3,7 +3,7 @@ title: D-Link DSR-250N 万能密码/登录绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2021-12-09'
 poc: Not yet public

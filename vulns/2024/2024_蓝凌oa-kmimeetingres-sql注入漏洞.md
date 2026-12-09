@@ -3,7 +3,7 @@ title: 蓝凌OA kmImeetingRes sql注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2024-02-27'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: D-link路由器show_info.php-任意文件包含
 cve: ''
 severity: 高危
 type: 本地文件包含
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2021-01-19'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: 蓝凌OA /treexml.tmpl 路径 ruleFormulaValidate 存在远程代码执�
 cve: ''
 severity: 严重
 type: 远程代码执行
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2022-08-01'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: 'weaver-group-xml-sqli: OA E-Office group_xml.php - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: OA E-Office
 published: '2025-08-01'
 poc: Public

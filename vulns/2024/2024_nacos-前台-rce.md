@@ -3,7 +3,7 @@ title: Nacos 前台 RCE
 cve: ''
 severity: 高危
 type: 远程命令执行
-vendor: alibaba
+vendor: 阿里云
 product: Nacos
 published: '2024-04-09'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: 'nsicg-default-login: Netentsec NS-ICG - Default Login'
 cve: ''
 severity: 高危
 type: ''
-vendor: netentsec
+vendor: 网康
 product: Netentsec NS-ICG
 published: '2025-08-01'
 poc: Public

@@ -3,7 +3,7 @@ title: 'landray-wechat-loginhelper-sqli: 蓝凌OA wechatLoginHelper存在SQL注�
 cve: ''
 severity: 高危
 type: ''
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2025-08-01'
 poc: Public

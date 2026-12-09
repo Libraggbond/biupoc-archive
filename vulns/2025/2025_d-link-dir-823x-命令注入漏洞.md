@@ -3,7 +3,7 @@ title: D-Link DIR-823X 命令注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
-vendor: dlink
+vendor: d-link
 product: D-Link DIR-823X
 published: '2025-10-01 00:05:07'
 poc: Not yet public

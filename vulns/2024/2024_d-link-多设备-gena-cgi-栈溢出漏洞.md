@@ -3,7 +3,7 @@ title: D-Link 多设备 gena.cgi 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2024-05-09'
 poc: Not yet public

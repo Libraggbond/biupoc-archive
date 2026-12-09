@@ -3,7 +3,7 @@ title: 蓝凌 EIS 智慧协同平台 /third/WeChart/Pages/UniformEntry.aspx SQL 
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2025-07-17'
 poc: Public

@@ -3,7 +3,7 @@ title: 蓝凌EIS智慧协同平台 /Mobile/mobile_define.aspx/Getmobiles SQL 注
 cve: ''
 severity: 高危
 type: SQL注入
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2026-07-03'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: 'weaver-checkserver-sqli: Ecology OA CheckServer - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Weaver CheckServer
 published: '2025-08-01'
 poc: Public

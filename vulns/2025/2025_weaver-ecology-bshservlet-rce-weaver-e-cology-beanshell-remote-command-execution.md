@@ -3,7 +3,7 @@ title: 'weaver-ecology-bshservlet-rce: Weaver E-Cology BeanShell - Remote Comman
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: weaver E-Cology
 published: '2025-08-01'
 poc: Public

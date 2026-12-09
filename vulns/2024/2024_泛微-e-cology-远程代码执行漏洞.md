@@ -3,7 +3,7 @@ title: 泛微 e-cology 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
-vendor: weaver
+vendor: 泛微
 product: e-cology
 published: '2024-08-19'
 poc: Not yet public

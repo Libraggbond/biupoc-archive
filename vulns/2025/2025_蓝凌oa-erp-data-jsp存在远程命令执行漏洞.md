@@ -3,7 +3,7 @@ title: 蓝凌OA erp_data.jsp存在远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2025-09-11'
 poc: Not yet public

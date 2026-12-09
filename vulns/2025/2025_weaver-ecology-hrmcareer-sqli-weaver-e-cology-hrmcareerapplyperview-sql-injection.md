@@ -3,7 +3,7 @@ title: 'weaver-ecology-hrmcareer-sqli: Weaver E-Cology HrmCareerApplyPerView - S
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Weaver E-Cology HrmCareer
 published: '2025-08-01'
 poc: Public

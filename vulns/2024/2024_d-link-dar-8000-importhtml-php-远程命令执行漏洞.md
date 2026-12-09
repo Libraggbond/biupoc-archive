@@ -3,7 +3,7 @@ title: D-Link DAR-8000 /importhtml.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2024-04-11 18:19:42'
 poc: Not yet public

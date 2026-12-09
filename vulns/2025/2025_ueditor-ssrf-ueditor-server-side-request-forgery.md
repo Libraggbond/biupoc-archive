@@ -3,7 +3,7 @@ title: 'ueditor-ssrf: UEditor - Server Side Request Forgery'
 cve: ''
 severity: 中危
 type: ''
-vendor: baidu
+vendor: 百度
 product: ueditor
 published: '2025-08-01'
 poc: Public

@@ -3,7 +3,7 @@ title: Alibaba Nacos Jraft 未授权 任意文件写入漏洞
 cve: ''
 severity: 严重
 type: ''
-vendor: alibaba
+vendor: 阿里云
 product: Alibaba Nacos
 published: '2024-08-21'
 poc: Not yet public

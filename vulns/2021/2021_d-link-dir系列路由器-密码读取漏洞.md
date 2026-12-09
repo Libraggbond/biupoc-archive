@@ -3,7 +3,7 @@ title: D-Link dir系列路由器-密码读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2021-01-19'
 poc: Not yet public

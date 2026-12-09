@@ -3,7 +3,7 @@ title: D-Link D-View uploadMib 任意文件创建和删除漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2024-05-17'
 poc: Not yet public

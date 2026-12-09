@@ -3,7 +3,7 @@ title: HIKVISION 综合安防管理平台 /artemis-portal/artemis/env 信息泄�
 cve: ''
 severity: 中危
 type: 信息泄露
-vendor: hikvision
+vendor: 海康威视
 product: HIKVISION
 published: '2026-05-22'
 poc: Not yet public

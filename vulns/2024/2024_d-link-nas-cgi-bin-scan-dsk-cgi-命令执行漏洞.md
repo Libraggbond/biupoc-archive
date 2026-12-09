@@ -3,7 +3,7 @@ title: D-Link NAS /cgi-bin/scan_dsk.cgi 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
-vendor: dlink
+vendor: d-link
 product: D-Link NAS
 published: '2024-11-21'
 poc: Not yet public

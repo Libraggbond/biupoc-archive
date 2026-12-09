@@ -3,7 +3,7 @@ title: D-LINK 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2024-02-22'
 poc: Not yet public

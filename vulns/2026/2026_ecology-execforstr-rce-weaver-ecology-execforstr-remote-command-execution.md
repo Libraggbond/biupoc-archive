@@ -3,7 +3,7 @@ title: 'ecology-execforstr-rce: Weaver Ecology ExecForStr Remote Command Executi
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Ecology ExecForStr
 published: '2026-07-09'
 poc: Public

@@ -3,7 +3,7 @@ title: Nacos Jraft 任意文件读写漏洞
 cve: ''
 severity: 高危
 type: 文件读取
-vendor: alibaba
+vendor: 阿里云
 product: Nacos
 published: '2024-08-26'
 poc: Not yet public

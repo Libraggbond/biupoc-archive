@@ -3,7 +3,7 @@ title: 蓝凌OA sysUiExtend.do 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2025-09-11'
 poc: Not yet public

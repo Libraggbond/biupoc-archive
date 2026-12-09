@@ -3,7 +3,7 @@ title: D-Link路由器-后门文件/远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2021-01-19'
 poc: Not yet public

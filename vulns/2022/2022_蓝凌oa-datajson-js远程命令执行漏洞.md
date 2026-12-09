@@ -3,7 +3,7 @@ title: 蓝凌OA datajson.js远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2022-08-06'
 poc: Not yet public

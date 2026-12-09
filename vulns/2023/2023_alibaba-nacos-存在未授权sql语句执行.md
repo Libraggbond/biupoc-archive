@@ -3,7 +3,7 @@ title: Alibaba Nacos 存在未授权SQL语句执行
 cve: ''
 severity: 高危
 type: 未授权访问
-vendor: alibaba
+vendor: 阿里云
 product: Alibaba Nacos
 published: '2023-09-06'
 poc: Not yet public

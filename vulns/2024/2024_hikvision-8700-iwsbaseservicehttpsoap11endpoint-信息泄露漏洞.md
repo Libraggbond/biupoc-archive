@@ -3,7 +3,7 @@ title: Hikvision 8700 IWsBaseServiceHttpSoap11Endpoint 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
-vendor: hikvision
+vendor: 海康威视
 product: Hikvision
 published: '2024-02-29'
 poc: Not yet public

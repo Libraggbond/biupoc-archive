@@ -3,7 +3,7 @@ title: 蓝凌OA WechatLoginHelper 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2023-09-01'
 poc: Not yet public

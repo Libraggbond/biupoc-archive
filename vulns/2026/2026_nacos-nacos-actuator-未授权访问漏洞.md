@@ -3,7 +3,7 @@ title: Nacos /nacos/actuator 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
-vendor: alibaba
+vendor: 阿里云
 product: Nacos
 published: '2026-07-24'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: 蓝凌EIS智慧协同平台 WS_getAllInfos 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2024-04-11'
 poc: Not yet public

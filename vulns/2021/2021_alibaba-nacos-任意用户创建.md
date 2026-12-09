@@ -3,7 +3,7 @@ title: Alibaba Nacos 任意用户创建
 cve: ''
 severity: 高危
 type: 任意用户注册
-vendor: alibaba
+vendor: 阿里云
 product: Alibaba Nacos
 published: '2021-12-29'
 poc: Not yet public

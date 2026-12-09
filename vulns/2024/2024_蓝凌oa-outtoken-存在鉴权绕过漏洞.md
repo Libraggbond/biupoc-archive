@@ -3,7 +3,7 @@ title: 蓝凌OA outToken 存在鉴权绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2024-04-23'
 poc: Not yet public

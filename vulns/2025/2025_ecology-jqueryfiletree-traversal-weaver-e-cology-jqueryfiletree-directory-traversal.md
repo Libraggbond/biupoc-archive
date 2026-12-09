@@ -3,7 +3,7 @@ title: 'ecology-jqueryfiletree-traversal: Weaver E-Cology JqueryFileTree - Direc
 cve: ''
 severity: 中危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: E-Cology
 published: '2025-08-01'
 poc: Public

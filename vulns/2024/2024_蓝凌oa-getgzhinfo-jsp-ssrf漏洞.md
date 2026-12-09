@@ -3,7 +3,7 @@ title: 蓝凌OA getGzhInfo.jsp SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2024-10-08'
 poc: Not yet public

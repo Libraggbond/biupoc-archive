@@ -3,7 +3,7 @@ title: Weaver OA v9.5 未授权访问任意文件漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
-vendor: weaver
+vendor: 泛微
 product: Weaver OA
 published: '2024-07-18'
 poc: Not yet public

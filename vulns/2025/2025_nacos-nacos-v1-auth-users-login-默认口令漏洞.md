@@ -3,7 +3,7 @@ title: Nacos /nacos/v1/auth/users/login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
-vendor: alibaba
+vendor: 阿里云
 product: Nacos
 published: '2025-09-05'
 poc: Not yet public

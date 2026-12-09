@@ -3,7 +3,7 @@ title: 'yonyou-nc-grouptemplet-fileupload: UFIDA NC Grouptemplet Interface - Una
 cve: ''
 severity: 高危
 type: ''
-vendor: yonyou
+vendor: 用友
 product: yonyou-nc-grouptemplet-fileupload
 published: '2025-08-01'
 poc: Public

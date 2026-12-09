@@ -3,7 +3,7 @@ title: 'fastjson-rce-all: Fastjson Deserialization RCE'
 cve: ''
 severity: 高危
 type: ''
-vendor: alibaba
+vendor: 阿里云
 product: Fastjson
 published: '2025-09-01'
 poc: Not yet public

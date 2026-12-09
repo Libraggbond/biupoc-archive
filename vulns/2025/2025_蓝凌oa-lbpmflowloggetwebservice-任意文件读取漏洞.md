@@ -3,7 +3,7 @@ title: 蓝凌OA lbpmFlowLogGetWebService 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EKP
 published: '2025-01-02'
 poc: Not yet public

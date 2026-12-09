@@ -3,7 +3,7 @@ title: 'yonyou-nc-savexmltofileservlet-fileupload: YONYOU NC saveXmlToFIleServle
 cve: ''
 severity: 高危
 type: ''
-vendor: yonyou
+vendor: 用友
 product: Yonyou NC
 published: '2025-08-01'
 poc: Public

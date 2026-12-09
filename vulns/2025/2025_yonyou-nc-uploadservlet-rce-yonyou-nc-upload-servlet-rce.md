@@ -3,7 +3,7 @@ title: 'yonyou-nc-uploadservlet-rce: Yonyou NC upload servlet rce'
 cve: ''
 severity: 高危
 type: ''
-vendor: yonyou
+vendor: 用友
 product: Yonyou NC
 published: '2025-09-01'
 poc: Not yet public

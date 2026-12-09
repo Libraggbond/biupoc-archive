@@ -3,7 +3,7 @@ title: 'weaver-ecology9-doc-list-sqli: Weaver E-cology9 api/doc/out/more/list SQ
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: Weaver E-cology
 published: '2026-07-09'
 poc: Public

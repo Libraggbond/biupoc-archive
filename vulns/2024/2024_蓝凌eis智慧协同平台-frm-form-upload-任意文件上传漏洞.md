@@ -3,7 +3,7 @@ title: 蓝凌EIS智慧协同平台 frm-form-upload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2024-02-20'
 poc: Not yet public

@@ -3,7 +3,7 @@ title: 泛微OA E-Cology WorkflowRequestServlet 存在XXE漏洞
 cve: ''
 severity: 高危
 type: XML注入
-vendor: weaver
+vendor: 泛微
 product: E-Cology
 published: '2025-04-23'
 poc: Not yet public

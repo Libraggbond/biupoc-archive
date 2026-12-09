@@ -3,7 +3,7 @@ title: 'yonyou-nc-accept-fileupload: YonYou NC Accept Upload - Arbitray File Upl
 cve: ''
 severity: 高危
 type: ''
-vendor: yonyou
+vendor: 用友
 product: YonYou NC
 published: '2025-08-01'
 poc: Public

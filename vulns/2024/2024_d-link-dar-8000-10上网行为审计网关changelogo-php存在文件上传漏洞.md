@@ -3,7 +3,7 @@ title: D-LINK -DAR-8000-10上网行为审计网关changelogo.php存在文件上�
 cve: ''
 severity: 高危
 type: 任意文件上传
-vendor: dlink
+vendor: d-link
 product: D-Link
 published: '2024-03-14'
 poc: Not yet public

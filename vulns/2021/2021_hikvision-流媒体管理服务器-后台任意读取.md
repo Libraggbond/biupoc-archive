@@ -3,7 +3,7 @@ title: HIKVISION 流媒体管理服务器 后台任意读取
 cve: ''
 severity: 高危
 type: 任意文件下载
-vendor: hikvision
+vendor: 海康威视
 product: HIKVISION
 published: '2021-04-20'
 poc: Not yet public

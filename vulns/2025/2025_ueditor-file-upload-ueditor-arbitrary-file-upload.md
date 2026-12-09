@@ -3,7 +3,7 @@ title: 'ueditor-file-upload: UEditor - Arbitrary File Upload'
 cve: ''
 severity: 高危
 type: ''
-vendor: baidu
+vendor: 百度
 product: UEDitor
 published: '2025-08-01'
 poc: Public

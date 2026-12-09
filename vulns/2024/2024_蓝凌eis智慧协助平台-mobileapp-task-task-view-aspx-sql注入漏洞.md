@@ -3,7 +3,7 @@ title: 蓝凌EIS智慧协助平台 /mobileapp/Task/task_view.aspx SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
-vendor: landray
+vendor: 蓝凌
 product: 蓝凌EIS智慧协同平台
 published: '2024-04-29'
 poc: Public

@@ -3,7 +3,7 @@ title: 'yonyou-nc-dispatcher-fileupload: Yonyou NC ServiceDispatcher Servlet - A
 cve: ''
 severity: 高危
 type: ''
-vendor: yonyou
+vendor: 用友
 product: Yonyou NC ServiceDispatcher Servlet
 published: '2025-08-01'
 poc: Public

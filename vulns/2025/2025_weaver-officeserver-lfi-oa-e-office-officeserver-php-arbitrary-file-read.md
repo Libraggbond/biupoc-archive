@@ -3,7 +3,7 @@ title: 'weaver-officeserver-lfi: OA E-Office officeserver.php Arbitrary File Rea
 cve: ''
 severity: 高危
 type: ''
-vendor: weaver
+vendor: 泛微
 product: weaver-officeserver
 published: '2025-08-01'
 poc: Public
