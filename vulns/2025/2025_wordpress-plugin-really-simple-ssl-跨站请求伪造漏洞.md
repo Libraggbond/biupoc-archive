@@ -1,0 +1,48 @@
+---
+title: WordPress plugin Really Simple SSL 跨站请求伪造漏洞
+cve: ''
+severity: 中危
+type: CSRF
+product: ssl
+published: '2025-01-27'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/g8fyem1YzDYGnkE474dw1b7SgYyNZ4pL4OYqUlhWR4Rv082NDtCEdvVlCJqGLxc1N2BWPJHQuzRk1rxEVsPwBtv_rKdgDJ_m6URiywAJ0ECPeHuwzAY
+references:
+- https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/really-simple-ssl/really-simple-ssl-914-cross-site-request-forgery
+- https://patchstack.com/database/wordpress/plugin/really-simple-ssl/vulnerability/wordpress-really-simple-security-plugin-9-1-4-cross-site-request-forgery-csrf-vulnerability
+- https://nvd.nist.gov/vuln/detail/CVE-2025-24623
+- https://wpscan.com/plugin/really-simple-ssl/
+- https://cve.imfht.com/detail/CVE-2025-24623?lang=en
+---
+
+# WordPress plugin Really Simple SSL 跨站请求伪造漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/g8fyem1YzDYGnkE474dw1b7SgYyNZ4pL4OYqUlhWR4Rv082NDtCEdvVlCJqGLxc1N2BWPJHQuzRk1rxEVsPwBtv_rKdgDJ_m6URiywAJ0ECPeHuwzAY) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：中危
+- **漏洞类型**：CSRF
+- **影响产品**：ssl
+- **收录日期**：2025-01-27
+- **PoC 状态**：Not yet public
+
+## 描述
+
+WordPress和WordPress plugin都是WordPress基金会的产品。WordPress是一套使用PHP语言开发的博客平台。该平台支持在PHP和MySQL的服务器上架设个人博客网站。WordPress plugin是一个应用插件。 WordPress plugin Really Simple SSL 9.1.4版本及之前版本存在跨站请求伪造漏洞，该漏洞源于包含一个跨站请求伪造 (CSRF) 漏洞。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/really-simple-ssl/really-simple-ssl-914-cross-site-request-forgery
+- https://patchstack.com/database/wordpress/plugin/really-simple-ssl/vulnerability/wordpress-really-simple-security-plugin-9-1-4-cross-site-request-forgery-csrf-vulnerability
+- https://nvd.nist.gov/vuln/detail/CVE-2025-24623
+- https://wpscan.com/plugin/really-simple-ssl/
+- https://cve.imfht.com/detail/CVE-2025-24623?lang=en

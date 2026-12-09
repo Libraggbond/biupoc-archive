@@ -1,0 +1,5 @@
+POST /trwfe/user/logon.do HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+j_language=zh-CN&lastName=admin&password=Admin@2006&randomCode=

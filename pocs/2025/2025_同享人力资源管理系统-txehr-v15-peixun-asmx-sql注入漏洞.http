@@ -1,0 +1,21 @@
+POST /MobileService/PeiXun.asmx HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.7103.48 Safari/537.36
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
+Content-Type: text/xml; charset=utf-8
+SOAPAction: "http://tempuri.org/GetPeiXunRecord"
+Content-Length: 409
+
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+ <soap:Body>
+ <GetPeiXunRecord xmlns="http://tempuri.org/">
+ <company></company>
+ <empId>@@VERSION</empId>
+ <pageIndex>1</pageIndex>
+ <size>10</size>
+ </GetPeiXunRecord>
+ </soap:Body>
+</soap:Envelope>

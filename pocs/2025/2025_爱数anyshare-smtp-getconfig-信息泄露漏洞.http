@@ -1,0 +1,8 @@
+POST /api/ShareMgnt/SMTP_GetConfig HTTP/1.1
+Host: 
+Accept-Encoding: gzip
+Connection: keep-alive
+Content-Length: 2
+Content-Type: application/json
+
+{}

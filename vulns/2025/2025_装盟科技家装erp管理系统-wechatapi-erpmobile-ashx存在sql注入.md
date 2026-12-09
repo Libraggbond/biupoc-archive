@@ -1,0 +1,56 @@
+---
+title: 装盟科技家装ERP管理系统 WeChatAPI_ERPMobile.ashx存在SQL注入
+cve: ''
+severity: 高危
+type: SQL注入
+product: 装盟科技ERP管理系统
+published: '2025-07-01'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/Z521zwTocHELiFDrt--9dDElnjCZtrYwzdFjfmXc3sL1ESmq_FRkMvI7zDX5EuTSutWMQECrQ9Yh9bMtdhggqr91iVwYYzL4eTjc3QA6Qp2NB-pWy82jkfvHGh3xlgwu-RnQew
+references:
+- https://ddpoc.com/DVB-2025-9499.html
+- https://cn-sec.com/archives/4704685.html
+- https://www.gm7.org/archives/152
+- https://nosec.org/m/share/5899.html
+- https://cn-sec.com/archives/tag/%E8%A3%85%E7%9B%9F%E7%A7%91%E6%8A%80
+- https://www.cnvd.org.cn/flaw/show/CNVD-2020-57615
+- https://avd.aliyun.com/detail?id=AVD-2021-896512
+- https://zhuanlan.zhihu.com/p/1932214870562047555
+- https://avd.aliyun.com/detail?id=AVD-2021-896436
+---
+
+# 装盟科技家装ERP管理系统 WeChatAPI_ERPMobile.ashx存在SQL注入
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/Z521zwTocHELiFDrt--9dDElnjCZtrYwzdFjfmXc3sL1ESmq_FRkMvI7zDX5EuTSutWMQECrQ9Yh9bMtdhggqr91iVwYYzL4eTjc3QA6Qp2NB-pWy82jkfvHGh3xlgwu-RnQew) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **漏洞类型**：SQL注入
+- **影响产品**：装盟科技ERP管理系统
+- **收录日期**：2025-07-01
+- **PoC 状态**：Not yet public
+
+## 描述
+
+装盟科技家装ERP管理系统 WeChatAPI_ERPMobile.ashx存在SQL注入，攻击者可以通过该漏洞获取数据库敏感信息。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://ddpoc.com/DVB-2025-9499.html
+- https://cn-sec.com/archives/4704685.html
+- https://www.gm7.org/archives/152
+- https://nosec.org/m/share/5899.html
+- https://cn-sec.com/archives/tag/%E8%A3%85%E7%9B%9F%E7%A7%91%E6%8A%80
+- https://www.cnvd.org.cn/flaw/show/CNVD-2020-57615
+- https://avd.aliyun.com/detail?id=AVD-2021-896512
+- https://zhuanlan.zhihu.com/p/1932214870562047555
+- https://avd.aliyun.com/detail?id=AVD-2021-896436

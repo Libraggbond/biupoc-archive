@@ -1,0 +1,2 @@
+GET /FrmOtherJoinExam.aspx?UserCode=123456&PaperID=12'&PaperName=2&Flag=1 HTTP/1.1
+Host:

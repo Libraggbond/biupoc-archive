@@ -1,0 +1,1 @@
+GET /bi/api/Portal/LoginWithV8/?ticket=admin HTTP/1.1

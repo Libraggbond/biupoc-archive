@@ -1,0 +1,119 @@
+---
+title: 'azure-vm-performance-diagnostics-unenabled: Azure VM Performance Diagnostics Feature Not Enabled'
+cve: ''
+severity: 中危
+type: ''
+product: Azure VM Performance Diagnostics
+published: '2025-08-01'
+poc: Public
+language: yaml
+source: https://github.com/projectdiscovery/nuclei-templates/blob/main/cloud/azure/virtualmachines/azure-vm-performance-diagnostics-unenabled.yaml
+biupoc_url: https://poc.biu.life/ti/5F0ftsrmwZKkoIkaOUt1PUktXt0thhFwvYCXLSLrSPrl2aGnebM_4XmvKRBNlocRopHPZ6ED2kJpkEQbbFl_VUhAEjX2-tzxkexJzytjUzYMSWfgBii5AvOM-uaw-acn
+references:
+- https://github.com/projectdiscovery/nuclei-templates/blob/main/cloud/azure/virtualmachines/azure-vm-performance-diagnostics-unenabled.yaml
+- https://newreleases.io/project/github/projectdiscovery/nuclei-templates/release/v10.0.0
+- https://learn.microsoft.com/en-us/azure/azure-monitor/vm/performance-diagnostics-run
+- https://learn.microsoft.com/en-us/azure/azure-monitor/vm/performance-diagnostics
+- https://trendmicro.com/trendaivisiononecloudriskmanagement/knowledge-base/azure/VirtualMachines/enable-performance-diagnostics.html
+- https://learn.microsoft.com/en-us/answers/questions/2237019/failed-to-install-performance-diagnostics
+- https://github.com/MicrosoftDocs/azure-monitor-docs/blob/main/articles/azure-monitor/vm/performance-diagnostics-extension.md
+- https://concurrency.com/blog/azure-vm-performance-diagnostics/
+---
+
+# azure-vm-performance-diagnostics-unenabled: Azure VM Performance Diagnostics Feature Not Enabled
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/5F0ftsrmwZKkoIkaOUt1PUktXt0thhFwvYCXLSLrSPrl2aGnebM_4XmvKRBNlocRopHPZ6ED2kJpkEQbbFl_VUhAEjX2-tzxkexJzytjUzYMSWfgBii5AvOM-uaw-acn) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：中危
+- **影响产品**：Azure VM Performance Diagnostics
+- **收录日期**：2025-08-01
+- **PoC 状态**：Public
+
+## 描述
+
+Ensure that Performance Diagnostics feature is enabled for your Microsoft Azure virtual machine instances to help mitigate VM performance issues. Performance Diagnostics installs a VM extension that runs PerfInsights, available for both Windows and Linux operating systems. PerfInsights collects and analyzes diagnostic information to provide findings and recommendations for performance issues.
+
+## PoC
+
+```yaml
+id: azure-vm-performance-diagnostics-unenabled
+info:
+  name: Azure VM Performance Diagnostics Feature Not Enabled
+  author: princechaddha
+  severity: medium
+  description: |
+    Ensure that Performance Diagnostics feature is enabled for your Microsoft Azure virtual machine instances to help mitigate VM performance issues. Performance Diagnostics installs a VM extension that runs PerfInsights, available for both Windows and Linux operating systems. PerfInsights collects and analyzes diagnostic information to provide findings and recommendations for performance issues.
+  impact: |
+    Not enabling Performance Diagnostics may lead to unresolved VM performance issues due to lack of insights into VM's operational state.
+  remediation: |
+    Enable the Performance Diagnostics feature by installing the AzurePerformanceDiagnostics extension through Azure Portal or Azure CLI commands to mitigate performance issues and ensure optimal VM operation.
+  reference:
+    - https://docs.microsoft.com/en-us/azure/virtual-machines/performance-diagnostics
+  tags: cloud,devops,azure,microsoft,virtual-machine,azure-cloud-config
+
+flow: |
+  code(1);
+  for (let vmData of iterate(template.vmList)) {
+    vmData = JSON.parse(vmData);
+    set("name", vmData.Name);
+    set("resourceGroup", vmData.ResourceGroup);
+    code(2);
+  }
+
+self-contained: true
+code:
+  - engine:
+      - sh
+      - bash
+    source: |
+      az vm list --output json --query '[*].{"Name":name,"ResourceGroup":resourceGroup}'
+
+    extractors:
+      - type: json
+        name: vmList
+        internal: true
+        json:
+          - '.[]'
+
+  - engine:
+      - sh
+      - bash
+    source: |
+      az vm extension list --vm-name "$name" --resource-group "$resourceGroup" --output json --query '[*].{"ExtensionName": name, "ProvisioningState": provisioningState}'
+
+    matchers-condition: and
+    matchers:
+      - type: word
+        part: body
+        words:
+          - 'AzurePerformanceDiagnosticsLinux'
+
+      - type: word
+        part: body
+        words:
+          - 'Succeeded'
+        negative: true
+
+    extractors:
+      - type: dsl
+        dsl:
+          - '"Performance Diagnostics is not enabled for " + name + " in " + resourceGroup'
+# digest: 490a00463044022068ed209265a61be97f31a902fcaf6553624744fe3c1a07521ec05b17bd44101c02205166473072045aa0f5212e5351da074f931517153c7e32df38a4f0d4210b0138:922c64590222798bb761d5b6d8e72950
+```
+
+独立文件：[`pocs/2025/2025_azure-vm-performance-diagnostics-unenabled-azure-vm-performance-diagnostics-feature-not-en.yaml`](../../pocs/2025/2025_azure-vm-performance-diagnostics-unenabled-azure-vm-performance-diagnostics-feature-not-en.yaml)
+
+
+## 参考链接
+
+- https://github.com/projectdiscovery/nuclei-templates/blob/main/cloud/azure/virtualmachines/azure-vm-performance-diagnostics-unenabled.yaml
+- https://newreleases.io/project/github/projectdiscovery/nuclei-templates/release/v10.0.0
+- https://learn.microsoft.com/en-us/azure/azure-monitor/vm/performance-diagnostics-run
+- https://learn.microsoft.com/en-us/azure/azure-monitor/vm/performance-diagnostics
+- https://trendmicro.com/trendaivisiononecloudriskmanagement/knowledge-base/azure/VirtualMachines/enable-performance-diagnostics.html
+- https://learn.microsoft.com/en-us/answers/questions/2237019/failed-to-install-performance-diagnostics
+- https://github.com/MicrosoftDocs/azure-monitor-docs/blob/main/articles/azure-monitor/vm/performance-diagnostics-extension.md
+- https://concurrency.com/blog/azure-vm-performance-diagnostics/

@@ -1,0 +1,2 @@
+GET /HandlerNoPri/ScanLogin.ashx?Action=GetCodeStatus&loginId= HTTP/1.1
+Host:

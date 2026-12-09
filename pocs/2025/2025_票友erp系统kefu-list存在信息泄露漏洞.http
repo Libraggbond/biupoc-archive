@@ -1,0 +1,4 @@
+GET /json_db/kefu_list.aspx?
+stype=0&_search=false&nd=1751246532981&rows=25&page=1&sidx=id&sord=asc HTTP/1.1
+Host: 
+Cookie: pyerpcookie=loginname=admin

