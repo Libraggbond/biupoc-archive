@@ -1,0 +1,205 @@
+# BiuPoC 漏洞情报与 PoC 全量归档
+
+对 [BiuPoC](https://poc.biu.life) 漏洞情报平台的全站镜像归档，抓取时间 **2026-12-09**。
+每条记录都保存了漏洞元数据（CVE / 危害等级 / 漏洞类型 / 影响产品 / 收录日期 / 描述 / 参考链接）以及站点公开的原始 PoC 载荷。
+
+> 全部内容版权归 [BiuPoC](https://poc.biu.life) 及原始来源（Nuclei Templates、ddpoc、Chaitin VulDB 等）所有。
+> 本项目仅做可检索的离线备份与研究用途整理，**仅供安全研究、漏洞验证与授权测试使用**。
+
+## 数据概览
+
+| 指标 | 数量 |
+| --- | --- |
+| 漏洞条目 | **31928** |
+| 含公开 PoC | **10951** |
+| 覆盖 CVE 编号 | **7247** |
+| 时间跨度 | 1900 – unknown |
+
+### 按年份
+
+| 年份 | 条目数 | 含 PoC |
+| --- | --- | --- |
+| [unknown](vulns/unknown/INDEX.md) | 477 | 0 |
+| [2026](vulns/2026/INDEX.md) | 2856 | 1462 |
+| [2025](vulns/2025/INDEX.md) | 8615 | 5103 |
+| [2024](vulns/2024/INDEX.md) | 7485 | 956 |
+| [2023](vulns/2023/INDEX.md) | 3616 | 701 |
+| [2022](vulns/2022/INDEX.md) | 2060 | 635 |
+| [2021](vulns/2021/INDEX.md) | 3691 | 624 |
+| [2020](vulns/2020/INDEX.md) | 652 | 373 |
+| [2019](vulns/2019/INDEX.md) | 436 | 244 |
+| [2018](vulns/2018/INDEX.md) | 455 | 234 |
+| [2017](vulns/2017/INDEX.md) | 322 | 162 |
+| [2016](vulns/2016/INDEX.md) | 196 | 73 |
+| [2015](vulns/2015/INDEX.md) | 180 | 74 |
+| [2014](vulns/2014/INDEX.md) | 136 | 56 |
+| [2013](vulns/2013/INDEX.md) | 125 | 17 |
+| [2012](vulns/2012/INDEX.md) | 109 | 29 |
+| [2011](vulns/2011/INDEX.md) | 115 | 22 |
+| [2010](vulns/2010/INDEX.md) | 181 | 119 |
+| [2009](vulns/2009/INDEX.md) | 81 | 17 |
+| [2008](vulns/2008/INDEX.md) | 43 | 18 |
+| [2007](vulns/2007/INDEX.md) | 36 | 7 |
+| [2006](vulns/2006/INDEX.md) | 13 | 5 |
+| [2005](vulns/2005/INDEX.md) | 18 | 8 |
+| [2004](vulns/2004/INDEX.md) | 9 | 7 |
+| [2003](vulns/2003/INDEX.md) | 1 | 0 |
+| [2002](vulns/2002/INDEX.md) | 8 | 1 |
+| [2001](vulns/2001/INDEX.md) | 5 | 2 |
+| [2000](vulns/2000/INDEX.md) | 4 | 2 |
+| [1999](vulns/1999/INDEX.md) | 2 | 0 |
+| [1900](vulns/1900/INDEX.md) | 1 | 0 |
+
+### 按危害等级
+
+| 等级 | 数量 |
+| --- | --- |
+| 严重 | 4410 |
+| 高危 | 19072 |
+| 中危 | 7237 |
+| 低危 | 1102 |
+
+### PoC 载荷格式
+
+| 语言/格式 | 数量 |
+| --- | --- |
+| `yaml` | 10126 |
+| `http` | 825 |
+
+### 高频漏洞类型 Top 15
+
+| 类型 | 数量 |
+| --- | --- |
+| SQL注入 | 3865 |
+| 远程命令执行 | 1229 |
+| 文件上传 | 790 |
+| 信息泄漏 | 765 |
+| 弱口令 | 741 |
+| 远程代码执行 | 736 |
+| 文件读取 | 730 |
+| 未授权访问 | 670 |
+| 任意文件读取 | 629 |
+| XSS | 590 |
+| Injection | 558 |
+| 认证绕过/未认证 | 547 |
+| 任意文件上传 | 525 |
+| Code-execution | 472 |
+| 其他 | 381 |
+
+### 高频影响产品 Top 15
+
+| 产品 | 数量 |
+| --- | --- |
+| WordPress | 568 |
+| 用友NC | 385 |
+| 金和OA | 246 |
+| PHP | 229 |
+| Windows | 162 |
+| 亿赛通电子文档安全管理系统 | 141 |
+| 用友U8 Cloud | 141 |
+| 通达OA | 140 |
+| D-Link | 138 |
+| Gin | 120 |
+| 万户OA | 100 |
+| SHOP++ | 98 |
+| 用友U8+ | 96 |
+| 泛微OA | 86 |
+| Joomla | 85 |
+
+## 目录结构
+
+```
+.
+├── data/
+│   ├── index.csv        # 全量扁平索引（可用 Excel / pandas 直接打开）
+│   ├── records.jsonl    # 全量结构化记录（一行一个 JSON）
+│   ├── missing.txt      # 源站返回 404 的失效链接（未入库）
+│   └── stats.json       # 统计信息
+├── vulns/
+│   ├── <年份>/
+│   │   ├── INDEX.md     # 该年份索引表
+│   │   └── <漏洞>.md    # 单条漏洞详情（含内嵌 PoC）
+├── pocs/
+│   └── <年份>/
+│       └── <漏洞>.yaml|.http|...   # 可直接使用的独立 PoC 载荷
+└── scripts/
+    ├── crawl.py         # 站点抓取（可断点续爬）
+    └── parse.py         # HTML → Markdown / YAML / JSONL
+```
+
+同一条漏洞在 `vulns/` 与 `pocs/` 下使用同名文件，两者一一对应。
+
+## 快速使用
+
+按 CVE 查找：
+
+```bash
+grep -ri "CVE-2024-3400" data/index.csv
+ls vulns/2024/ | grep CVE-2024-3400
+```
+
+按产品 / 关键词检索：
+
+```bash
+rg -i "weblogic" data/index.csv
+rg -l "未授权访问" vulns/
+```
+
+只取带 PoC 的条目：
+
+```bash
+awk -F',' 'NR>1 && $8=="Public"' data/index.csv | head
+```
+
+Nuclei 模板直接跑（模板中的 `{Hostname}` 为 nuclei 变量）：
+
+```bash
+nuclei -t pocs/2024/ -u https://target.example.com -stats
+```
+
+Python 载入全量结构化数据：
+
+```python
+import json
+recs = [json.loads(l) for l in open("data/records.jsonl", encoding="utf-8")]
+high = [r for r in recs if r["severity"] in ("高危", "严重") and r["poc_code"]]
+```
+
+## 单条记录格式
+
+`vulns/<年份>/<文件名>.md` 的 front matter 字段：
+
+| 字段 | 说明 |
+| --- | --- |
+| `title` | 漏洞标题 |
+| `cve` | CVE 编号（无则为空） |
+| `severity` | 危害等级：严重 / 高危 / 中危 / 低危 |
+| `type` | 漏洞类型，如 任意文件上传、SQL 注入、未授权访问 |
+| `product` | 影响产品 |
+| `published` | 站点收录日期 |
+| `poc` | PoC 状态：`Public` / `Not yet public` |
+| `language` | PoC 载荷语言：`yaml`(nuclei) / `http` 等 |
+| `source` | PoC 原始出处 URL |
+| `biupoc_url` | BiuPoC 原始页面 |
+| `references` | 参考链接列表 |
+
+## 数据完整性说明
+
+- 抓取范围：站点 `sitemap-vulns.xml` 全部分页 + 各年度 RSS，合计 31928 条唯一记录。
+- 原始页面已缓存为 HTML 后离线解析，解析器对 `PoC` 占位页（`None yet. Search at …`）做了剔除，`poc` 状态与是否存在载荷文件严格一致。
+- 标记为 `Not yet public` 的条目在源站同样没有公开载荷，本项目不补写、不臆造 PoC。
+- 少数条目在源站没有发布日期，归档到 `vulns/unknown/`。
+- 源站 sitemap 中已失效（HTTP 404）的页面记录在 `data/missing.txt`，本归档不含这些条目。
+
+## 更新
+
+```bash
+python3 scripts/crawl.py   # 断点续爬，已缓存的页面自动跳过
+python3 scripts/parse.py   # 重新生成 vulns/、pocs/、data/
+```
+
+## 免责声明
+
+本项目内容均来自公开互联网，仅用于**安全研究、漏洞报告核验与已授权的渗透测试**。
+禁止将其中任何技术用于未授权访问、破坏计算机信息系统或任何违法用途。
+使用者应自行遵守当地法律法规及目标系统授权范围，因使用本项目内容产生的一切后果由使用者自行承担。
