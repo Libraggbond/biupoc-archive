@@ -1,0 +1,233 @@
+#!/usr/bin/env python3
+"""Generate README.md, per-year indexes and stats from data/records.jsonl."""
+import collections
+import json
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ARCHIVE_DATE = os.environ.get("ARCHIVE_DATE", "2026-12-09")
+
+SEV_ORDER = ["严重", "高危", "中危", "低危", "信息"]
+
+
+def load():
+    path = os.path.join(ROOT, "data", "records.jsonl")
+    with open(path, encoding="utf-8") as fh:
+        return [json.loads(l) for l in fh if l.strip()]
+
+
+def md_escape(s: str) -> str:
+    return (s or "").replace("|", "\\|").replace("\n", " ").strip()
+
+
+def main():
+    recs = load()
+    years = collections.Counter(r["year"] for r in recs)
+    with_poc = [r for r in recs if r["poc_code"]]
+    cves = {r["cve"] for r in recs if r["cve"]}
+    sev = collections.Counter(r["severity"] for r in recs if r["severity"])
+    types = collections.Counter(r["type"] for r in recs if r["type"])
+    prods = collections.Counter(r["product"] for r in recs if r["product"])
+    langs = collections.Counter(r["poc_language"] for r in recs if r["poc_code"])
+
+    stats = {
+        "archive_date": ARCHIVE_DATE,
+        "source": "https://poc.biu.life",
+        "total": len(recs),
+        "with_poc": len(with_poc),
+        "unique_cve": len(cves),
+        "by_year": dict(sorted(years.items())),
+        "by_severity": dict(sev.most_common()),
+        "by_type_top": dict(types.most_common(20)),
+        "by_product_top": dict(prods.most_common(20)),
+        "poc_languages": dict(langs.most_common()),
+    }
+    with open(os.path.join(ROOT, "data", "stats.json"), "w", encoding="utf-8") as fh:
+        json.dump(stats, fh, ensure_ascii=False, indent=2)
+
+    # per-year indexes
+    for y in sorted(years, reverse=True):
+        rows = [r for r in recs if r["year"] == y]
+        rows.sort(key=lambda r: (r["published"] or "0000", r["title"]))
+        lines = [
+            f"# {y} 年漏洞归档",
+            "",
+            f"共 **{len(rows)}** 条，其中 **{sum(1 for r in rows if r['poc_code'])}** 条含公开 PoC。",
+            "",
+            "| 收录日期 | CVE | 标题 | 等级 | 类型 | 产品 | PoC |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+        ]
+        for r in rows:
+            link = f"[{md_escape(r['title'])}]({os.path.basename(r['file'])})"
+            cve = r["cve"] or "-"
+            poc = "✅" if r["poc_code"] else "—"
+            lines.append(
+                f"| {r['published'] or '-'} | {cve} | {link} | {r['severity'] or '-'} | "
+                f"{md_escape(r['type']) or '-'} | {md_escape(r['product']) or '-'} | {poc} |"
+            )
+        lines.append("")
+        with open(os.path.join(ROOT, "vulns", y, "INDEX.md"), "w", encoding="utf-8") as fh:
+            fh.write("\n".join(lines))
+
+    sev_rows = "\n".join(
+        f"| {k} | {v} |" for k, v in sorted(sev.items(), key=lambda kv: SEV_ORDER.index(kv[0]) if kv[0] in SEV_ORDER else 99)
+    )
+    year_rows = "\n".join(
+        f"| [{y}](vulns/{y}/INDEX.md) | {years[y]} | {sum(1 for r in recs if r['year'] == y and r['poc_code'])} |"
+        for y in sorted(years, reverse=True)
+    )
+    type_rows = "\n".join(f"| {md_escape(k)} | {v} |" for k, v in types.most_common(15) if k)
+    prod_rows = "\n".join(f"| {md_escape(k)} | {v} |" for k, v in prods.most_common(15) if k)
+    lang_rows = "\n".join(f"| `{k}` | {v} |" for k, v in langs.most_common())
+
+    readme = f"""# BiuPoC 漏洞情报与 PoC 全量归档
+
+对 [BiuPoC](https://poc.biu.life) 漏洞情报平台的全站镜像归档，抓取时间 **{ARCHIVE_DATE}**。
+每条记录都保存了漏洞元数据（CVE / 危害等级 / 漏洞类型 / 影响产品 / 收录日期 / 描述 / 参考链接）以及站点公开的原始 PoC 载荷。
+
+> 全部内容版权归 [BiuPoC](https://poc.biu.life) 及原始来源（Nuclei Templates、ddpoc、Chaitin VulDB 等）所有。
+> 本项目仅做可检索的离线备份与研究用途整理，**仅供安全研究、漏洞验证与授权测试使用**。
+
+## 数据概览
+
+| 指标 | 数量 |
+| --- | --- |
+| 漏洞条目 | **{len(recs)}** |
+| 含公开 PoC | **{len(with_poc)}** |
+| 覆盖 CVE 编号 | **{len(cves)}** |
+| 时间跨度 | {min(years)} – {max(years)} |
+
+### 按年份
+
+| 年份 | 条目数 | 含 PoC |
+| --- | --- | --- |
+{year_rows}
+
+### 按危害等级
+
+| 等级 | 数量 |
+| --- | --- |
+{sev_rows}
+
+### PoC 载荷格式
+
+| 语言/格式 | 数量 |
+| --- | --- |
+{lang_rows}
+
+### 高频漏洞类型 Top 15
+
+| 类型 | 数量 |
+| --- | --- |
+{type_rows}
+
+### 高频影响产品 Top 15
+
+| 产品 | 数量 |
+| --- | --- |
+{prod_rows}
+
+## 目录结构
+
+```
+.
+├── data/
+│   ├── index.csv        # 全量扁平索引（可用 Excel / pandas 直接打开）
+│   ├── records.jsonl    # 全量结构化记录（一行一个 JSON）
+│   └── stats.json       # 统计信息
+├── vulns/
+│   ├── <年份>/
+│   │   ├── INDEX.md     # 该年份索引表
+│   │   └── <漏洞>.md    # 单条漏洞详情（含内嵌 PoC）
+├── pocs/
+│   └── <年份>/
+│       └── <漏洞>.yaml|.http|...   # 可直接使用的独立 PoC 载荷
+└── scripts/
+    ├── crawl.py         # 站点抓取（可断点续爬）
+    └── parse.py         # HTML → Markdown / YAML / JSONL
+```
+
+同一条漏洞在 `vulns/` 与 `pocs/` 下使用同名文件，两者一一对应。
+
+## 快速使用
+
+按 CVE 查找：
+
+```bash
+grep -ri "CVE-2024-3400" data/index.csv
+ls vulns/2024/ | grep CVE-2024-3400
+```
+
+按产品 / 关键词检索：
+
+```bash
+rg -i "weblogic" data/index.csv
+rg -l "未授权访问" vulns/
+```
+
+只取带 PoC 的条目：
+
+```bash
+awk -F',' 'NR>1 && $8=="Public"' data/index.csv | head
+```
+
+Nuclei 模板直接跑（模板中的 `{{Hostname}}` 为 nuclei 变量）：
+
+```bash
+nuclei -t pocs/2024/ -u https://target.example.com -stats
+```
+
+Python 载入全量结构化数据：
+
+```python
+import json
+recs = [json.loads(l) for l in open("data/records.jsonl", encoding="utf-8")]
+high = [r for r in recs if r["severity"] in ("高危", "严重") and r["poc_code"]]
+```
+
+## 单条记录格式
+
+`vulns/<年份>/<文件名>.md` 的 front matter 字段：
+
+| 字段 | 说明 |
+| --- | --- |
+| `title` | 漏洞标题 |
+| `cve` | CVE 编号（无则为空） |
+| `severity` | 危害等级：严重 / 高危 / 中危 / 低危 |
+| `type` | 漏洞类型，如 任意文件上传、SQL 注入、未授权访问 |
+| `product` | 影响产品 |
+| `published` | 站点收录日期 |
+| `poc` | PoC 状态：`Public` / `Not yet public` |
+| `language` | PoC 载荷语言：`yaml`(nuclei) / `http` 等 |
+| `source` | PoC 原始出处 URL |
+| `biupoc_url` | BiuPoC 原始页面 |
+| `references` | 参考链接列表 |
+
+## 数据完整性说明
+
+- 抓取范围：站点 `sitemap-vulns.xml` 全部分页 + 各年度 RSS，合计 {len(recs)} 条唯一记录。
+- 原始页面已缓存为 HTML 后离线解析，解析器对 `PoC` 占位页（`None yet. Search at …`）做了剔除，`poc` 状态与是否存在载荷文件严格一致。
+- 标记为 `Not yet public` 的条目在源站同样没有公开载荷，本项目不补写、不臆造 PoC。
+- 少数条目在源站没有发布日期，归档到 `vulns/unknown/`。
+
+## 更新
+
+```bash
+python3 scripts/crawl.py   # 断点续爬，已缓存的页面自动跳过
+python3 scripts/parse.py   # 重新生成 vulns/、pocs/、data/
+```
+
+## 免责声明
+
+本项目内容均来自公开互联网，仅用于**安全研究、漏洞报告核验与已授权的渗透测试**。
+禁止将其中任何技术用于未授权访问、破坏计算机信息系统或任何违法用途。
+使用者应自行遵守当地法律法规及目标系统授权范围，因使用本项目内容产生的一切后果由使用者自行承担。
+"""
+
+    with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as fh:
+        fh.write(readme)
+    print(f"README + {len(years)} year indexes written; total={len(recs)} with_poc={len(with_poc)}")
+
+
+if __name__ == "__main__":
+    main()

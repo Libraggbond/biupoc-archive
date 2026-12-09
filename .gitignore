@@ -1,0 +1,6 @@
+.DS_Store
+cache/
+crawl.log
+bad_urls.log
+__pycache__/
+*.pyc

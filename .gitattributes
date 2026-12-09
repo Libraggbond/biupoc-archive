@@ -1,0 +1,6 @@
+* -text
+*.yaml text eol=lf
+*.http text eol=lf
+*.md text eol=lf
+*.jsonl text eol=lf
+*.csv text eol=lf

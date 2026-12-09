@@ -1,0 +1,337 @@
+#!/usr/bin/env python3
+"""Parse the raw BiuPoC HTML cache into structured records + repo files.
+
+Produces:
+  data/records.jsonl   one JSON object per vulnerability
+  data/index.csv       flat index for quick filtering
+  vulns/<year>/*.md    human-readable record with embedded PoC
+  pocs/<year>/*.<ext>  runnable PoC payload when the site published one
+"""
+import csv
+import glob
+import html
+import json
+import os
+import re
+import sys
+import unicodedata
+import urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE = os.path.join(ROOT, "cache")
+TAG_RE = re.compile(r"(?s)<[^>]+>")
+WS_RE = re.compile(r"[ \t]+")
+TITLE_PREFIX_RE = re.compile(r"^CVE-\d{4}-\d{4,7}\s*[:：-]\s*", re.I)
+CVE_RE = re.compile(r"CVE-\d{4}-\d{4,7}", re.I)
+TRAP_FOOTER_RE = re.compile(r"(?m)^\s*#\s*Visit https://trap\.biu\.life/.*$")
+PLACEHOLDER_RE = re.compile(r"^None yet\. Search at", re.I)
+LANG_EXT = {
+    "yaml": "yaml",
+    "yml": "yaml",
+    "http": "http",
+    "python": "py",
+    "py": "py",
+    "bash": "sh",
+    "sh": "sh",
+    "shell": "sh",
+    "sql": "sql",
+    "php": "php",
+    "java": "java",
+    "javascript": "js",
+    "js": "js",
+    "go": "go",
+    "ruby": "rb",
+    "c": "c",
+    "xml": "xml",
+    "json": "json",
+    "text": "txt",
+    "txt": "txt",
+}
+SEVERITY_ORDER = ["严重", "高危", "中危", "低危", "信息", "critical", "high", "medium", "low", "info"]
+
+
+def text_of(fragment: str) -> str:
+    fragment = re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", "", fragment)
+    fragment = re.sub(r"(?i)<br\s*/?>", "\n", fragment)
+    fragment = TAG_RE.sub("", fragment)
+    fragment = html.unescape(fragment)
+    lines = [WS_RE.sub(" ", ln).strip() for ln in fragment.split("\n")]
+    out, blank = [], False
+    for ln in lines:
+        if ln:
+            out.append(ln)
+            blank = False
+        elif not blank:
+            out.append("")
+            blank = True
+    return "\n".join(out).strip()
+
+
+def slugify(s: str) -> str:
+    s = unicodedata.normalize("NFC", s or "")
+    s = s.lower()
+    s = re.sub(r"[^0-9a-z\u4e00-\u9fff]+", "-", s)
+    s = re.sub(r"-{2,}", "-", s).strip("-")
+    return s[:90].strip("-")
+
+
+def parse_page(path: str) -> dict | None:
+    raw = open(path, encoding="utf-8", errors="replace").read()
+    body = re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", "", raw)
+    token = os.path.basename(path)[:-5]
+
+    m = re.search(r"(?s)<h1>(.*?)</h1>", body)
+    if not m:
+        return None
+    title = text_of(m.group(1))
+
+    rec = {
+        "token": token,
+        "url": f"https://poc.biu.life/ti/{token}",
+        "title": title,
+        "cve": "",
+        "severity": "",
+        "type": "",
+        "product": "",
+        "product_url": "",
+        "published": "",
+        "poc_state": "",
+        "description": "",
+        "poc_language": "",
+        "poc_code": "",
+        "source": "",
+        "references": [],
+    }
+
+    # header meta: product link + date
+    for a in re.finditer(r'<a href="(/ti/product/[^"]+)"[^>]*>(.*?)</a>', body, re.S):
+        if not rec["product"]:
+            rec["product"] = text_of(a.group(2))
+            rec["product_url"] = "https://poc.biu.life" + a.group(1)
+
+    # Details table
+    dl = re.search(r'(?s)<dl class="vuln-facts">(.*?)</dl>', body)
+    if dl:
+        for div in re.finditer(r"(?s)<div>(.*?)</div>", dl.group(1)):
+            dt = re.search(r"(?s)<dt>(.*?)</dt>", div.group(1))
+            dd = re.search(r"(?s)<dd>(.*?)</dd>", div.group(1))
+            if not (dt and dd):
+                continue
+            key = text_of(dt.group(1)).lower()
+            val = text_of(dd.group(1))
+            if key == "cve":
+                rec["cve"] = CVE_RE.search(val).group(0).upper() if CVE_RE.search(val) else val
+            elif key == "severity":
+                rec["severity"] = val
+            elif key in ("type", "类型"):
+                rec["type"] = val
+            elif key in ("affected", "影响"):
+                if not rec["product"]:
+                    rec["product"] = val
+            elif key == "published":
+                rec["published"] = val
+            elif key == "poc":
+                rec["poc_state"] = val
+            elif key:  # keep unknown facts visible
+                rec.setdefault("extra_facts", {})[text_of(dt.group(1))] = val
+
+    if not rec["cve"]:
+        m = CVE_RE.search(title)
+        if m:
+            rec["cve"] = m.group(0).upper()
+
+    m = re.search(r'(?s)<div class="summary">(.*?)</div>\s*</article>', body)
+    if m:
+        rec["description"] = text_of(m.group(1))
+
+    m = re.search(r'(?s)<code class="poc-code language-([a-z0-9]+)">(.*?)</code>', body)
+    if m:
+        lang = m.group(1)
+        code = html.unescape(TAG_RE.sub("", m.group(2))).strip("\n")
+        if PLACEHOLDER_RE.match(code.strip()):
+            rec["poc_code"] = ""
+        else:
+            rec["poc_language"] = lang
+            # The site appends a marketing footer comment to every payload.
+            rec["poc_code"] = TRAP_FOOTER_RE.sub("", code).strip("\n").rstrip()
+
+    m = re.search(r'(?s)<div class="tip">\s*Source:\s*<a href="([^"]+)"', body)
+    if m:
+        rec["source"] = html.unescape(m.group(1))
+
+    refs = []
+    ul = re.search(r'(?s)<ul class="vuln-refs">(.*?)</ul>', body)
+    if ul:
+        for a in re.finditer(r'<a href="([^"]+)"', ul.group(1)):
+            u = html.unescape(a.group(1))
+            if u not in refs:
+                refs.append(u)
+    rec["references"] = refs
+
+    return rec
+
+
+def year_of(rec: dict) -> str:
+    if rec["cve"]:
+        return rec["cve"].split("-")[1]
+    if re.match(r"^\d{4}", rec["published"]):
+        return rec["published"][:4]
+    return "unknown"
+
+
+def base_name(rec: dict) -> str:
+    t = TITLE_PREFIX_RE.sub("", rec["title"])
+    slug = slugify(t)
+    if rec["cve"]:
+        return f"{rec['cve']}_{slug}" if slug else rec["cve"]
+    if len(slug) < 4:
+        slug = f"poc-{rec['token'][:10].lower()}"
+    return f"{year_of(rec)}_{slug}" if not slug.startswith(year_of(rec)) else slug
+
+
+MD_TMPL = """---
+title: {title}
+cve: {cve}
+severity: {severity}
+type: {type}
+product: {product}
+published: {published}
+poc: {poc_state}
+language: {language}
+source: {source}
+biupoc_url: {url}
+references: {references}
+---
+
+# {title}
+
+> 数据来源：[BiuPoC]({url}) ｜ 归档时间：{archived}
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+{facts}
+
+## 描述
+
+{description}
+
+{poc_section}
+## 参考链接
+
+{ref_links}
+"""
+
+
+def build_md(rec: dict, archived: str) -> str:
+    facts = []
+    if rec["cve"]:
+        facts.append(f"- **CVE**：[{rec['cve']}](https://nvd.nist.gov/vuln/detail/{rec['cve']})")
+    if rec["severity"]:
+        facts.append(f"- **危害等级**：{rec['severity']}")
+    if rec["type"]:
+        facts.append(f"- **漏洞类型**：{rec['type']}")
+    if rec["product"]:
+        facts.append(f"- **影响产品**：{rec['product']}")
+    if rec["published"]:
+        facts.append(f"- **收录日期**：{rec['published']}")
+    facts.append(f"- **PoC 状态**：{rec['poc_state'] or '未知'}")
+    if rec.get("extra_facts"):
+        for k, v in rec["extra_facts"].items():
+            facts.append(f"- **{k}**：{v}")
+
+    if rec["poc_code"]:
+        lang = rec["poc_language"] or ""
+        poc_section = (
+            f"## PoC\n\n```{lang}\n{rec['poc_code']}\n```\n\n"
+            f"独立文件：[`pocs/{year_of(rec)}/{base_name(rec)}.{LANG_EXT.get(rec['poc_language'], 'txt')}`]"
+            f"(../../pocs/{year_of(rec)}/{base_name(rec)}.{LANG_EXT.get(rec['poc_language'], 'txt')})\n\n"
+        )
+    else:
+        poc_section = "## PoC\n\n> 该条目在 BiuPoC 上暂无公开 PoC。\n\n"
+
+    refs = rec["references"]
+    ref_links = "\n".join(f"- {u}" for u in refs) if refs else "- 无"
+    if rec["source"] and rec["source"] not in refs:
+        ref_links = f"- 来源：{rec['source']}\n" + ref_links
+
+    def esc(v):
+        return (v or "").replace('"', '\\"')
+
+    return MD_TMPL.format(
+        title=rec["title"],
+        cve=rec["cve"],
+        severity=rec["severity"],
+        type=rec["type"],
+        product=esc(rec["product"]),
+        published=rec["published"],
+        poc_state=rec["poc_state"],
+        language=rec["poc_language"],
+        source=rec["source"],
+        url=rec["url"],
+        references=json.dumps(refs, ensure_ascii=False),
+        archived=archived,
+        facts="\n".join(facts),
+        description=rec["description"] or "（无描述）",
+        poc_section=poc_section,
+        ref_links=ref_links,
+    )
+
+
+def main():
+    archived = os.environ.get("ARCHIVE_DATE", "2026-12-09")
+    files = sorted(glob.glob(os.path.join(CACHE, "*.html")))
+    print(f"parsing {len(files)} cached pages")
+    records, seen, dup = [], {}, 0
+    for path in files:
+        try:
+            rec = parse_page(path)
+        except Exception as exc:  # noqa: BLE001
+            print("PARSE-FAIL", path, exc, file=sys.stderr)
+            continue
+        if not rec or not rec["title"]:
+            continue
+        name = base_name(rec)
+        if name in seen:
+            dup += 1
+            name = f"{name}-{rec['token'][:6].lower()}"
+        seen[name] = True
+        rec["id"] = name
+        rec["year"] = year_of(rec)
+        rec["file"] = f"vulns/{rec['year']}/{name}.md"
+        records.append(rec)
+
+    records.sort(key=lambda r: (r["year"], r["id"]))
+    print(f"parsed {len(records)} records ({dup} name collisions)")
+
+    os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
+    with open(os.path.join(ROOT, "data", "records.jsonl"), "w", encoding="utf-8") as fh:
+        for r in records:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+    cols = ["id", "year", "cve", "severity", "type", "product", "published", "poc_state",
+            "poc_language", "title", "source", "url", "file"]
+    with open(os.path.join(ROOT, "data", "index.csv"), "w", encoding="utf-8", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(cols)
+        for r in records:
+            w.writerow([r.get(c, "") for c in cols])
+
+    made_poc = 0
+    for r in records:
+        d = os.path.join(ROOT, "vulns", r["year"])
+        os.makedirs(d, exist_ok=True)
+        with open(os.path.join(ROOT, r["file"]), "w", encoding="utf-8") as fh:
+            fh.write(build_md(r, archived))
+        if r["poc_code"]:
+            ext = LANG_EXT.get(r["poc_language"], "txt")
+            pd = os.path.join(ROOT, "pocs", r["year"])
+            os.makedirs(pd, exist_ok=True)
+            with open(os.path.join(pd, f"{r['id']}.{ext}"), "w", encoding="utf-8") as fh:
+                fh.write(r["poc_code"] + "\n")
+            made_poc += 1
+    print(f"wrote {len(records)} markdown records and {made_poc} standalone PoC files")
+
+
+if __name__ == "__main__":
+    main()
