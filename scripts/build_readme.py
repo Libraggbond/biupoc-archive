@@ -145,6 +145,7 @@ def main():
 ├── pocs/
 │   └── <年份>/
 │       └── <漏洞>.yaml|.http|...   # 可直接使用的独立 PoC 载荷
+├── urls.txt             # 抓取清单（源站 sitemap 全量 URL）
 └── scripts/
     ├── crawl.py         # 站点抓取（可断点续爬）
     └── parse.py         # HTML → Markdown / YAML / JSONL
