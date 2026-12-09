@@ -74,6 +74,24 @@ def text_of(fragment: str) -> str:
     return "\n".join(out).strip()
 
 
+def cpe_vendor(classification) -> str:
+    """Vendor component of a CPE 2.3 string, e.g. cpe:2.3:a:f5:nginx:* -> f5."""
+    if not isinstance(classification, dict):
+        return ""
+    cpes = classification.get("cpe")
+    if isinstance(cpes, str):
+        cpes = [cpes]
+    if not isinstance(cpes, list):
+        return ""
+    for cpe in cpes:
+        if not isinstance(cpe, str):
+            continue
+        parts = cpe.split(":")
+        if len(parts) > 3 and parts[3] and parts[3] not in ("*", "-"):
+            return parts[3].replace("\\", "")
+    return ""
+
+
 def clean_url(u: str) -> str:
     u = (u or "").strip()
     if " " in u:
@@ -106,6 +124,8 @@ def parse_page(path: str) -> dict | None:
         "cve": "",
         "severity": "",
         "type": "",
+        "vendor": "",
+        "vendor_source": "",
         "product": "",
         "product_url": "",
         "published": "",
@@ -198,7 +218,73 @@ def parse_page(path: str) -> dict | None:
         if not rec["severity"]:
             rec["severity"] = SEVERITY_MAP.get(str(info.get("severity", "")).lower(), "")
 
+        meta = info.get("metadata") if isinstance(info.get("metadata"), dict) else {}
+        vendor = str(meta.get("vendor") or "").strip()
+        source = "poc.metadata.vendor" if vendor else ""
+        if not vendor:
+            vendor = cpe_vendor(info.get("classification"))
+            source = "poc.cpe" if vendor else ""
+        if vendor:
+            rec["vendor"] = vendor.lower()
+            rec["vendor_source"] = source
+        if not rec["product"]:
+            product = str(meta.get("product") or "").strip()
+            if product:
+                rec["product"] = product
+
     return rec
+
+
+def infer_vendors(records: list) -> None:
+    """Fill missing vendors from an unambiguous product->vendor map.
+
+    The map is derived only from records whose PoC metadata states both fields,
+    and only products that map to exactly one vendor are used.
+    """
+    pairs = {}
+    for r in records:
+        if r["vendor"] and r["product"]:
+            pairs.setdefault(r["product"].lower(), set()).add(r["vendor"])
+    uniq = {p: next(iter(v)) for p, v in pairs.items() if len(v) == 1}
+    filled = 0
+    for r in records:
+        if not r["vendor"] and r["product"]:
+            v = uniq.get(r["product"].lower())
+            if v:
+                r["vendor"] = v
+                r["vendor_source"] = "inferred.product-map"
+                filled += 1
+    print(f"vendor inferred from product map: {filled}")
+
+    # 2) curated alias table for vendors whose PoCs carry no metadata at all
+    alias_path = os.path.join(ROOT, "scripts", "vendor_aliases.json")
+    alias_filled = 0
+    if os.path.exists(alias_path):
+        with open(alias_path, encoding="utf-8") as fh:
+            table = json.load(fh)
+        rules = []
+        for vendor, aliases in table.items():
+            if vendor.startswith("_"):
+                continue
+            for alias in aliases:
+                alias = alias.lower()
+                if re.fullmatch(r"[\x20-\x7e]+", alias):
+                    pat = re.compile(r"(?<![a-z0-9])" + re.escape(alias) + r"(?![a-z0-9])")
+                    rules.append((len(alias), lambda hay, p=pat: p.search(hay) is not None, vendor))
+                else:
+                    rules.append((len(alias), lambda hay, a=alias: a in hay, vendor))
+        rules.sort(key=lambda r: -r[0])
+        for r in records:
+            if r["vendor"]:
+                continue
+            hay = f"{r['title']} {r['product']}".lower()
+            for _, match, vendor in rules:
+                if match(hay):
+                    r["vendor"] = vendor.lower()
+                    r["vendor_source"] = "inferred.alias"
+                    alias_filled += 1
+                    break
+        print(f"vendor inferred from alias table: {alias_filled}")
 
 
 def year_of(rec: dict) -> str:
@@ -276,6 +362,7 @@ def build_md(rec: dict, archived: str) -> str:
         "cve": rec["cve"],
         "severity": rec["severity"],
         "type": rec["type"],
+        "vendor": rec["vendor"],
         "product": rec["product"],
         "published": rec["published"],
         "poc": rec["poc_state"],
@@ -326,6 +413,7 @@ def main():
         rec["file"] = f"vulns/{rec['year']}/{name}.md"
         records.append(rec)
 
+    infer_vendors(records)
     records.sort(key=lambda r: (r["year"], r["id"]))
     print(f"parsed {len(records)} records ({dup} name collisions)")
 
@@ -341,7 +429,7 @@ def main():
             )
             fh.write(json.dumps(lean, ensure_ascii=False) + "\n")
 
-    cols = ["id", "year", "cve", "severity", "type", "product", "published", "poc_state",
+    cols = ["id", "year", "cve", "severity", "type", "vendor", "product", "published", "poc_state",
             "poc_language", "title", "source", "url", "file"]
     with open(os.path.join(ROOT, "data", "index.csv"), "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)

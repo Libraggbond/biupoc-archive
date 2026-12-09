@@ -1,0 +1,491 @@
+{
+  "_comment": "厂商别名表：key 为归一化后的厂商名，value 为在标题/产品名中匹配的别名（小写子串）。仅用于 vendor 字段为空时推断，vendor_source 会标记为 inferred.alias。",
+  "用友": [
+    "用友",
+    "yonyou",
+    "u8cloud",
+    "u8 cloud",
+    "grp-u8",
+    "u8+",
+    "u9",
+    "ksoa",
+    "畅捷通",
+    "chanjet",
+    "nc系统",
+    "用友nc",
+    "nc cloud",
+    "用友fe",
+    "用友a++",
+    "u8c"
+  ],
+  "泛微": [
+    "泛微",
+    "weaver",
+    "e-cology",
+    "e-office",
+    "eoffice",
+    "e-weaver",
+    "e-mobile",
+    "ebridge",
+    "e-bridge"
+  ],
+  "致远": [
+    "致远oa",
+    "致远互联",
+    "seeyon",
+    "致远协同",
+    "致远a8",
+    "致远a6"
+  ],
+  "通达": [
+    "通达",
+    "tongda"
+  ],
+  "万户": [
+    "万户",
+    "wanhu",
+    "ezoffice"
+  ],
+  "蓝凌": [
+    "蓝凌",
+    "landray",
+    "ekp"
+  ],
+  "金蝶": [
+    "金蝶",
+    "kingdee",
+    "apusic",
+    "金蝶eas",
+    "云星空",
+    "金蝶天燕"
+  ],
+  "金和": [
+    "金和",
+    "jinhe"
+  ],
+  "帆软": [
+    "帆软",
+    "fanruan",
+    "finereport",
+    "finebi",
+    "finereport报表"
+  ],
+  "大华": [
+    "大华",
+    "dahua"
+  ],
+  "海康威视": [
+    "海康",
+    "hikvision"
+  ],
+  "深信服": [
+    "深信服",
+    "sangfor"
+  ],
+  "网康": [
+    "网康",
+    "netentsec"
+  ],
+  "天融信": [
+    "天融信",
+    "topsec"
+  ],
+  "绿盟": [
+    "绿盟",
+    "nsfocus"
+  ],
+  "东胜": [
+    "东胜物流",
+    "东胜"
+  ],
+  "天锐绿盾": [
+    "天锐",
+    "绿盾"
+  ],
+  "孚盟云": [
+    "孚盟"
+  ],
+  "汉王": [
+    "汉王"
+  ],
+  "宏景": [
+    "宏景"
+  ],
+  "广联达": [
+    "广联达"
+  ],
+  "易宝": [
+    "易宝oa",
+    "易宝"
+  ],
+  "红海云": [
+    "红海云",
+    "红海ehr"
+  ],
+  "天问": [
+    "天问"
+  ],
+  "赛蓝": [
+    "赛蓝"
+  ],
+  "明源云": [
+    "明源"
+  ],
+  "瑞友天翼": [
+    "瑞友"
+  ],
+  "紫光": [
+    "紫光"
+  ],
+  "华天动力": [
+    "华天动力"
+  ],
+  "禅道": [
+    "禅道",
+    "zentao"
+  ],
+  "锐捷": [
+    "锐捷",
+    "ruijie"
+  ],
+  "浪潮": [
+    "浪潮",
+    "inspur"
+  ],
+  "东方通": [
+    "东方通",
+    "tongweb"
+  ],
+  "九思": [
+    "九思oa",
+    "九思"
+  ],
+  "红帆": [
+    "红帆"
+  ],
+  "山大鲁能": [
+    "山大鲁能"
+  ],
+  "索贝": [
+    "索贝"
+  ],
+  "时空智友": [
+    "时空智友"
+  ],
+  "浙大恩特": [
+    "浙大恩特",
+    "恩特客户"
+  ],
+  "飞企互联": [
+    "飞企"
+  ],
+  "友加畅捷": [
+    "友加"
+  ],
+  "灵当": [
+    "灵当"
+  ],
+  "天地伟业": [
+    "天地伟业"
+  ],
+  "美特": [
+    "美特crm",
+    "美特"
+  ],
+  "百易": [
+    "百易"
+  ],
+  "深科特": [
+    "深科特"
+  ],
+  "方正": [
+    "方正"
+  ],
+  "阿里云": [
+    "阿里云",
+    "aliyun",
+    "alibaba nacos",
+    "alibaba"
+  ],
+  "腾讯": [
+    "腾讯",
+    "tencent",
+    "微信管理平台"
+  ],
+  "百度": [
+    "百度",
+    "baidu"
+  ],
+  "奇安信": [
+    "奇安信",
+    "qianxin"
+  ],
+  "启明星辰": [
+    "启明星辰",
+    "venustech"
+  ],
+  "安恒": [
+    "安恒",
+    "dbappsecurity"
+  ],
+  "华为": [
+    "华为",
+    "huawei"
+  ],
+  "中兴": [
+    "中兴",
+    "zte"
+  ],
+  "小米": [
+    "小米",
+    "xiaomi"
+  ],
+  "神州数码": [
+    "神州数码",
+    "digital china"
+  ],
+  "microsoft": [
+    "microsoft",
+    "windows",
+    "sharepoint",
+    "exchange server",
+    "internet explorer",
+    "iis",
+    "azure",
+    "office",
+    "mssql",
+    "sql server"
+  ],
+  "apple": [
+    "apple",
+    "macos",
+    "mac os",
+    "ipados",
+    "safari",
+    "ios"
+  ],
+  "oracle": [
+    "oracle",
+    "weblogic",
+    "e-business",
+    "peoplesoft",
+    "solaris",
+    "mysql",
+    "java se"
+  ],
+  "apache": [
+    "apache",
+    "tomcat",
+    "struts",
+    "ofbiz",
+    "solr",
+    "activemq",
+    "airflow",
+    "druid",
+    "superset",
+    "cloudstack",
+    "apisix",
+    "httpd",
+    "shiro",
+    "log4j",
+    "couchdb",
+    "zookeeper"
+  ],
+  "adobe": [
+    "adobe",
+    "coldfusion",
+    "acrobat",
+    "experience manager"
+  ],
+  "vmware": [
+    "vmware",
+    "vcenter",
+    "esxi",
+    "workspace one",
+    "vrealize"
+  ],
+  "citrix": [
+    "citrix",
+    "netscaler"
+  ],
+  "fortinet": [
+    "fortinet",
+    "fortios",
+    "fortigate",
+    "fortiweb"
+  ],
+  "cisco": [
+    "cisco",
+    "ciscosmb",
+    "cisco ios"
+  ],
+  "atlassian": [
+    "atlassian",
+    "jira",
+    "confluence",
+    "bitbucket"
+  ],
+  "sonicwall": [
+    "sonicwall",
+    "sonicos"
+  ],
+  "palo alto": [
+    "palo alto",
+    "panos",
+    "globalprotect"
+  ],
+  "f5": [
+    "f5",
+    "big-ip",
+    "bigip"
+  ],
+  "zyxel": [
+    "zyxel"
+  ],
+  "d-link": [
+    "d-link",
+    "dlink"
+  ],
+  "totolink": [
+    "totolink"
+  ],
+  "tp-link": [
+    "tp-link",
+    "tplink"
+  ],
+  "netgear": [
+    "netgear"
+  ],
+  "wordpress": [
+    "wordpress"
+  ],
+  "joomla": [
+    "joomla"
+  ],
+  "drupal": [
+    "drupal"
+  ],
+  "dedecms": [
+    "dedecms"
+  ],
+  "pbootcms": [
+    "pbootcms"
+  ],
+  "metinfo": [
+    "metinfo"
+  ],
+  "laravel": [
+    "laravel"
+  ],
+  "django": [
+    "django"
+  ],
+  "spring": [
+    "spring",
+    "springblade",
+    "spring boot",
+    "spring framework"
+  ],
+  "jenkins": [
+    "jenkins"
+  ],
+  "gitlab": [
+    "gitlab"
+  ],
+  "gitea": [
+    "gitea"
+  ],
+  "gogs": [
+    "gogs"
+  ],
+  "zabbix": [
+    "zabbix"
+  ],
+  "grafana": [
+    "grafana"
+  ],
+  "elasticsearch": [
+    "elasticsearch"
+  ],
+  "redis": [
+    "redis"
+  ],
+  "postgresql": [
+    "postgresql"
+  ],
+  "nginx": [
+    "nginx"
+  ],
+  "nacos": [
+    "nacos"
+  ],
+  "xxl-job": [
+    "xxl-job"
+  ],
+  "jumpserver": [
+    "jumpserver"
+  ],
+  "geoserver": [
+    "geoserver"
+  ],
+  "vbulletin": [
+    "vbulletin"
+  ],
+  "splunk": [
+    "splunk"
+  ],
+  "jetbrains": [
+    "jetbrains",
+    "teamcity",
+    "youtrack"
+  ],
+  "zimbra": [
+    "zimbra"
+  ],
+  "gradio": [
+    "gradio"
+  ],
+  "langflow": [
+    "langflow"
+  ],
+  "flowise": [
+    "flowise"
+  ],
+  "mlflow": [
+    "mlflow"
+  ],
+  "openfire": [
+    "openfire"
+  ],
+  "kkfileview": [
+    "kkfileview"
+  ],
+  "smartbi": [
+    "smartbi"
+  ],
+  "dataease": [
+    "dataease"
+  ],
+  "jeecg": [
+    "jeecg",
+    "jeecgboot"
+  ],
+  "jeewms": [
+    "jeewms"
+  ],
+  "jeeplus": [
+    "jeeplus"
+  ],
+  "crmeb": [
+    "crmeb"
+  ],
+  "ruoyi": [
+    "ruoyi"
+  ],
+  "harbor": [
+    "harbor"
+  ],
+  "minio": [
+    "minio"
+  ]
+}

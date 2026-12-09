@@ -41,6 +41,9 @@ def main():
         "by_type_top": dict(types.most_common(20)),
         "by_product_top": dict(prods.most_common(20)),
         "poc_languages": dict(langs.most_common()),
+        "vendor_records": sum(1 for r in recs if r["vendor"]),
+        "vendor_count": len({r["vendor"] for r in recs if r["vendor"]}),
+        "vendor_sources": dict(collections.Counter(r["vendor_source"] for r in recs if r["vendor"]).most_common()),
     }
     with open(os.path.join(ROOT, "data", "stats.json"), "w", encoding="utf-8") as fh:
         json.dump(stats, fh, ensure_ascii=False, indent=2)
@@ -86,6 +89,23 @@ def main():
     type_rows = "\n".join(f"| {md_escape(k)} | {v} |" for k, v in types.most_common(15) if k)
     prod_rows = "\n".join(f"| {md_escape(k)} | {v} |" for k, v in prods.most_common(15) if k)
     lang_rows = "\n".join(f"| `{k}` | {v} |" for k, v in langs.most_common())
+
+    vendor_counter = collections.Counter(r["vendor"] for r in recs if r["vendor"])
+    v_src = collections.Counter(r["vendor_source"] for r in recs if r["vendor"])
+    vendor_records = sum(vendor_counter.values())
+    vendor_total = len(vendor_counter)
+    vendor_multi = sum(1 for c in vendor_counter.values() if c >= 3)
+    vendor_missing = len(recs) - vendor_records
+    src_label = {
+        "poc.metadata.vendor": "PoC metadata.vendor（直接读取）",
+        "poc.cpe": "PoC CPE（直接读取）",
+        "inferred.product-map": "产品 → 厂商映射推断",
+        "inferred.alias": "别名表推断",
+    }
+    vendor_source_rows = "\n".join(
+        f"| `{k}` | {src_label.get(k, k)} | {v} |"
+        for k, v in sorted(v_src.items(), key=lambda kv: -kv[1])
+    )
 
     readme = f"""# BiuPoC 漏洞情报与 PoC 全量归档
 
@@ -140,6 +160,8 @@ def main():
 .
 ├── data/
 │   ├── index.csv        # 全量扁平索引（可用 Excel / pandas 直接打开）
+│   ├── vendors.csv      # 厂商维度统计
+│   ├── products.csv     # 产品维度统计
 │   ├── records.jsonl    # 全量结构化记录（一行一个 JSON）
 │   ├── missing.txt      # 源站返回 404 的失效链接（未入库）
 │   └── stats.json       # 统计信息
@@ -147,6 +169,9 @@ def main():
 │   ├── <年份>/
 │   │   ├── INDEX.md     # 该年份索引表
 │   │   └── <漏洞>.md    # 单条漏洞详情（含内嵌 PoC）
+├── vendors/
+│   ├── README.md        # 厂商总览（条目数 ≥ 3 的厂商）
+│   └── <厂商>.md         # 该厂商全部漏洞
 ├── pocs/
 │   └── <年份>/
 │       └── <漏洞>.yaml|.http|...   # 可直接使用的独立 PoC 载荷
@@ -194,6 +219,48 @@ recs = [json.loads(l) for l in open("data/records.jsonl", encoding="utf-8")]
 high = [r for r in recs if r["severity"] in ("高危", "严重") and r["poc_code"]]
 ```
 
+## 按厂商检索
+
+同一厂商的记录可能分散在 `用友NC`、`用友U8 Cloud`、`用友GRP-U8` 等不同产品名下，归档时统一归一化到 `vendor` 字段（当前 **{vendor_records}** 条记录可归到 **{vendor_total}** 个厂商）。
+
+**方式一：命令行（推荐）**
+
+```bash
+python3 scripts/search.py --vendor 用友                    # 厂商子串匹配
+python3 scripts/search.py --vendor apache --poc-only       # 只看带 PoC 的
+python3 scripts/search.py --vendor microsoft --year 2025 --severity 高危
+python3 scripts/search.py --product weblogic               # 按产品
+python3 scripts/search.py --list-vendors --limit 30        # 厂商排行
+python3 scripts/search.py --cve CVE-2021-44228 --json      # 机器可读
+```
+
+**方式二：直接浏览**
+
+- [`vendors/README.md`](vendors/README.md)：厂商总览表（条目数 ≥ 3 的 {vendor_multi} 个厂商，按数量排序）
+- `vendors/<厂商>.md`：该厂商全部漏洞的表格，直接链到详情与 PoC
+
+**方式三：表格过滤**
+
+`data/vendors.csv`（厂商 → 条目数 / PoC 数 / CVE 数）与 `data/index.csv` 的 `vendor` 列，可用 Excel 透视表或 pandas 过滤。
+
+```python
+import pandas as pd
+df = pd.read_csv("data/index.csv")
+df[df.vendor == "用友"].sort_values("published", ascending=False).head()
+```
+
+### vendor 字段的来源
+
+| `vendor_source` | 含义 | 数量 |
+| --- | --- | --- |
+{vendor_source_rows}
+
+- `poc.metadata.vendor` / `poc.cpe`：PoC 载荷自带，最可信。
+- `inferred.product-map`：由「产品 → 厂商」一对一映射推断，映射表仅由前两类记录构成。
+- `inferred.alias`：来自可编辑的别名表 [`scripts/vendor_aliases.json`](scripts/vendor_aliases.json)，覆盖常见厂商（用友/泛微/致远/金和/蓝凌/海康/大华…）。
+- 源站对大多数中文产品不提供厂商字段，别名表是主要来源；别名表可自行扩充后重跑 `parse.py`。
+- 仍识别不到的记录（约 {vendor_missing} 条）请用 `--product` 或 `--keyword` 检索。
+
 ## 单条记录格式
 
 `vulns/<年份>/<文件名>.md` 的 front matter 字段：
@@ -204,6 +271,7 @@ high = [r for r in recs if r["severity"] in ("高危", "严重") and r["poc_code
 | `cve` | CVE 编号（无则为空） |
 | `severity` | 危害等级：严重 / 高危 / 中危 / 低危 |
 | `type` | 漏洞类型，如 任意文件上传、SQL 注入、未授权访问 |
+| `vendor` | 归一化厂商名（见「按厂商检索」） |
 | `product` | 影响产品 |
 | `published` | 站点收录日期 |
 | `poc` | PoC 状态：`Public` / `Not yet public` |

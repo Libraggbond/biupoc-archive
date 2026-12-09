@@ -67,6 +67,16 @@ def main():
                 if not body.strip():
                     problems["poc-empty"] += 1
 
+    vcsv = os.path.join(ROOT, "data", "vendors.csv")
+    if os.path.exists(vcsv):
+        import csv as _csv
+        with open(vcsv, encoding="utf-8") as fh:
+            for row in _csv.DictReader(fh):
+                if not os.path.exists(os.path.join(ROOT, row["index"])):
+                    problems["missing-vendor-page"] += 1
+        if not os.path.exists(os.path.join(ROOT, "vendors", "README.md")):
+            problems["missing-vendor-overview"] += 1
+
     md_files = glob.glob(os.path.join(ROOT, "vulns", "*", "*.md"))
     md_files = [f for f in md_files if not f.endswith("INDEX.md")]
     if len(md_files) != len(recs):

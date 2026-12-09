@@ -89,5 +89,13 @@
   "poc_languages": {
     "yaml": 10126,
     "http": 825
+  },
+  "vendor_records": 18458,
+  "vendor_count": 2480,
+  "vendor_sources": {
+    "inferred.alias": 9191,
+    "poc.metadata.vendor": 5178,
+    "inferred.product-map": 4022,
+    "poc.cpe": 67
   }
 }
