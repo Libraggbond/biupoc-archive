@@ -23,12 +23,12 @@ def md_escape(s: str) -> str:
 def main():
     recs = load()
     years = collections.Counter(r["year"] for r in recs)
-    with_poc = [r for r in recs if r["poc_code"]]
+    with_poc = [r for r in recs if r.get("has_poc")]
     cves = {r["cve"] for r in recs if r["cve"]}
     sev = collections.Counter(r["severity"] for r in recs if r["severity"])
     types = collections.Counter(r["type"] for r in recs if r["type"])
     prods = collections.Counter(r["product"] for r in recs if r["product"])
-    langs = collections.Counter(r["poc_language"] for r in recs if r["poc_code"])
+    langs = collections.Counter(r["poc_language"] for r in recs if r.get("has_poc"))
 
     stats = {
         "archive_date": ARCHIVE_DATE,
@@ -49,10 +49,11 @@ def main():
     for y in sorted(years, reverse=True):
         rows = [r for r in recs if r["year"] == y]
         rows.sort(key=lambda r: (r["published"] or "0000", r["title"]))
+        poc_count = sum(1 for r in rows if r.get("has_poc"))
         lines = [
             f"# {y} 年漏洞归档",
             "",
-            f"共 **{len(rows)}** 条，其中 **{sum(1 for r in rows if r['poc_code'])}** 条含公开 PoC。",
+            f"共 **{len(rows)}** 条，其中 **{poc_count}** 条含公开 PoC。",
             "",
             "| 收录日期 | CVE | 标题 | 等级 | 类型 | 产品 | PoC |",
             "| --- | --- | --- | --- | --- | --- | --- |",
@@ -60,7 +61,7 @@ def main():
         for r in rows:
             link = f"[{md_escape(r['title'])}]({os.path.basename(r['file'])})"
             cve = r["cve"] or "-"
-            poc = "✅" if r["poc_code"] else "—"
+            poc = "✅" if r.get("has_poc") else "—"
             lines.append(
                 f"| {r['published'] or '-'} | {cve} | {link} | {r['severity'] or '-'} | "
                 f"{md_escape(r['type']) or '-'} | {md_escape(r['product']) or '-'} | {poc} |"
@@ -72,8 +73,9 @@ def main():
     sev_rows = "\n".join(
         f"| {k} | {v} |" for k, v in sorted(sev.items(), key=lambda kv: SEV_ORDER.index(kv[0]) if kv[0] in SEV_ORDER else 99)
     )
+    poc_by_year = {y: sum(1 for r in recs if r["year"] == y and r.get("has_poc")) for y in years}
     year_rows = "\n".join(
-        f"| [{y}](vulns/{y}/INDEX.md) | {years[y]} | {sum(1 for r in recs if r['year'] == y and r['poc_code'])} |"
+        f"| [{y}](vulns/{y}/INDEX.md) | {years[y]} | {poc_by_year[y]} |"
         for y in sorted(years, reverse=True)
     )
     type_rows = "\n".join(f"| {md_escape(k)} | {v} |" for k, v in types.most_common(15) if k)
@@ -134,6 +136,7 @@ def main():
 ├── data/
 │   ├── index.csv        # 全量扁平索引（可用 Excel / pandas 直接打开）
 │   ├── records.jsonl    # 全量结构化记录（一行一个 JSON）
+│   ├── missing.txt      # 源站返回 404 的失效链接（未入库）
 │   └── stats.json       # 统计信息
 ├── vulns/
 │   ├── <年份>/
@@ -209,6 +212,7 @@ high = [r for r in recs if r["severity"] in ("高危", "严重") and r["poc_code
 - 原始页面已缓存为 HTML 后离线解析，解析器对 `PoC` 占位页（`None yet. Search at …`）做了剔除，`poc` 状态与是否存在载荷文件严格一致。
 - 标记为 `Not yet public` 的条目在源站同样没有公开载荷，本项目不补写、不臆造 PoC。
 - 少数条目在源站没有发布日期，归档到 `vulns/unknown/`。
+- 源站 sitemap 中已失效（HTTP 404）的页面记录在 `data/missing.txt`，本归档不含这些条目。
 
 ## 更新
 

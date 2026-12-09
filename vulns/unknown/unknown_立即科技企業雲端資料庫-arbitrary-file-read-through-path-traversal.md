@@ -1,0 +1,44 @@
+---
+title: 立即科技企業雲端資料庫 - Arbitrary File Read through Path Traversal
+cve: ''
+severity: 高危
+type: ''
+product: 立即科技企業雲端資料庫
+published: ''
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/hJ5nUml04PTjicFZdsHO4G-H3PVLDkH-o55w1rjPCTzfPFHm_HkWq-j5QOeGpJ3_22c3-xU0n23n_r7IE5T-XOtKeGd4FEIK6NDa3Xfi8N-6kH2x33AQlUPmRXQnPPnUXaJdP1MAtrmI
+references:
+- https://www.twcert.org.tw/tw/cp-132-8148-ed790-1.html
+- https://www.twcert.org.tw/newepaper/cp-151-8148-ed790-3.html
+- https://www.twcert.org.tw/tw/lp-132-1-4-60.html
+- https://www.openinfosec.com/zh/shareArticle/content/274
+---
+
+# 立即科技企業雲端資料庫 - Arbitrary File Read through Path Traversal
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/hJ5nUml04PTjicFZdsHO4G-H3PVLDkH-o55w1rjPCTzfPFHm_HkWq-j5QOeGpJ3_22c3-xU0n23n_r7IE5T-XOtKeGd4FEIK6NDa3Xfi8N-6kH2x33AQlUPmRXQnPPnUXaJdP1MAtrmI) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **影响产品**：立即科技企業雲端資料庫
+- **PoC 状态**：Not yet public
+
+## 描述
+
+No description available.
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://www.twcert.org.tw/tw/cp-132-8148-ed790-1.html
+- https://www.twcert.org.tw/newepaper/cp-151-8148-ed790-3.html
+- https://www.twcert.org.tw/tw/lp-132-1-4-60.html
+- https://www.openinfosec.com/zh/shareArticle/content/274

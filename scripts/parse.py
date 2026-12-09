@@ -15,7 +15,7 @@ import os
 import re
 import sys
 import unicodedata
-import urllib.parse
+import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "cache")
@@ -25,6 +25,13 @@ TITLE_PREFIX_RE = re.compile(r"^CVE-\d{4}-\d{4,7}\s*[:：-]\s*", re.I)
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,7}", re.I)
 TRAP_FOOTER_RE = re.compile(r"(?m)^\s*#\s*Visit https://trap\.biu\.life/.*$")
 PLACEHOLDER_RE = re.compile(r"^None yet\. Search at", re.I)
+SEVERITY_MAP = {
+    "critical": "严重",
+    "high": "高危",
+    "medium": "中危",
+    "low": "低危",
+    "info": "信息",
+}
 LANG_EXT = {
     "yaml": "yaml",
     "yml": "yaml",
@@ -65,6 +72,13 @@ def text_of(fragment: str) -> str:
             out.append("")
             blank = True
     return "\n".join(out).strip()
+
+
+def clean_url(u: str) -> str:
+    u = (u or "").strip()
+    if " " in u:
+        u = u.split(" ", 1)[0]
+    return u
 
 
 def slugify(s: str) -> str:
@@ -157,16 +171,32 @@ def parse_page(path: str) -> dict | None:
 
     m = re.search(r'(?s)<div class="tip">\s*Source:\s*<a href="([^"]+)"', body)
     if m:
-        rec["source"] = html.unescape(m.group(1))
+        rec["source"] = clean_url(html.unescape(m.group(1)))
 
     refs = []
     ul = re.search(r'(?s)<ul class="vuln-refs">(.*?)</ul>', body)
     if ul:
         for a in re.finditer(r'<a href="([^"]+)"', ul.group(1)):
-            u = html.unescape(a.group(1))
+            u = clean_url(html.unescape(a.group(1)))
             if u not in refs:
                 refs.append(u)
     rec["references"] = refs
+
+    # The site occasionally leaks anchor text into href, e.g.
+    # "https://gobysec.net/updates# Some Title (CVE-...)".
+    if rec["poc_code"] and rec["poc_language"] == "yaml":
+        try:
+            data = yaml.safe_load(rec["poc_code"]) or {}
+        except Exception:  # noqa: BLE001
+            data = {}
+        info = data.get("info") or {}
+        desc = info.get("description")
+        if isinstance(desc, str) and desc.strip() and (
+            not rec["description"] or rec["description"].lower() in ("no description available.", "无描述")
+        ):
+            rec["description"] = desc.strip()
+        if not rec["severity"]:
+            rec["severity"] = SEVERITY_MAP.get(str(info.get("severity", "")).lower(), "")
 
     return rec
 
@@ -189,21 +219,7 @@ def base_name(rec: dict) -> str:
     return f"{year_of(rec)}_{slug}" if not slug.startswith(year_of(rec)) else slug
 
 
-MD_TMPL = """---
-title: {title}
-cve: {cve}
-severity: {severity}
-type: {type}
-product: {product}
-published: {published}
-poc: {poc_state}
-language: {language}
-source: {source}
-biupoc_url: {url}
-references: {references}
----
-
-# {title}
+MD_TMPL = """{frontmatter}# {title}
 
 > 数据来源：[BiuPoC]({url}) ｜ 归档时间：{archived}
 > 仅用于安全研究与授权测试，请勿用于未授权访问。
@@ -255,21 +271,30 @@ def build_md(rec: dict, archived: str) -> str:
     if rec["source"] and rec["source"] not in refs:
         ref_links = f"- 来源：{rec['source']}\n" + ref_links
 
-    def esc(v):
-        return (v or "").replace('"', '\\"')
+    front = {
+        "title": rec["title"],
+        "cve": rec["cve"],
+        "severity": rec["severity"],
+        "type": rec["type"],
+        "product": rec["product"],
+        "published": rec["published"],
+        "poc": rec["poc_state"],
+        "language": rec["poc_language"],
+        "source": rec["source"],
+        "biupoc_url": rec["url"],
+        "references": refs,
+    }
+    for k, v in list(front.items()):
+        if v in ("", [], None):
+            front[k] = "" if k != "references" else []
+    frontmatter = "---\n" + yaml.safe_dump(
+        front, allow_unicode=True, sort_keys=False, default_flow_style=False, width=1000
+    ) + "---\n\n"
 
     return MD_TMPL.format(
+        frontmatter=frontmatter,
         title=rec["title"],
-        cve=rec["cve"],
-        severity=rec["severity"],
-        type=rec["type"],
-        product=esc(rec["product"]),
-        published=rec["published"],
-        poc_state=rec["poc_state"],
-        language=rec["poc_language"],
-        source=rec["source"],
         url=rec["url"],
-        references=json.dumps(refs, ensure_ascii=False),
         archived=archived,
         facts="\n".join(facts),
         description=rec["description"] or "（无描述）",
@@ -307,7 +332,14 @@ def main():
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     with open(os.path.join(ROOT, "data", "records.jsonl"), "w", encoding="utf-8") as fh:
         for r in records:
-            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+            # Payload bytes live in pocs/; the index keeps a path instead of a copy.
+            lean = {k: v for k, v in r.items() if k != "poc_code"}
+            lean["has_poc"] = bool(r["poc_code"])
+            lean["poc_file"] = (
+                f"pocs/{r['year']}/{r['id']}.{LANG_EXT.get(r['poc_language'], 'txt')}"
+                if r["poc_code"] else ""
+            )
+            fh.write(json.dumps(lean, ensure_ascii=False) + "\n")
 
     cols = ["id", "year", "cve", "severity", "type", "product", "published", "poc_state",
             "poc_language", "title", "source", "url", "file"]
