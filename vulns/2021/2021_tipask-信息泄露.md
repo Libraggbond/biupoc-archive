@@ -1,0 +1,40 @@
+---
+title: Tipask-信息泄露
+cve: ''
+severity: 低危
+type: 信息泄漏
+product: Tipask
+published: '2021-01-19'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/B0eF6OhS5UQTNGCwsYp4KutG7HOjPyTzn5lQoinUKbRMEVSprY875UltFMI
+references:
+- https://www.ddpoc.com/DVB-2021-666.html
+---
+
+# Tipask-信息泄露
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/B0eF6OhS5UQTNGCwsYp4KutG7HOjPyTzn5lQoinUKbRMEVSprY875UltFMI) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：低危
+- **漏洞类型**：信息泄漏
+- **影响产品**：Tipask
+- **收录日期**：2021-01-19
+- **PoC 状态**：Not yet public
+
+## 描述
+
+【漏洞对象】Tipask 【漏洞描述】Tipask是一款开放源码的PHP问答系统，基于Laravel框架开发，容易扩展，具有强大的负载能力和稳定性。在一些老版本中存在信息泄露漏洞，泄露了网站的绝对路径，为攻击者进一步攻击提供帮助。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://www.ddpoc.com/DVB-2021-666.html

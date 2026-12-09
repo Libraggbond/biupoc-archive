@@ -1,0 +1,4 @@
+POST /MDMServer/mdmServerRemote/SCEPConfigRemoteService HTTP/1.1
+Host: 
+Authorization: Basic VFNNOk95emhyS085NWoyTzlNUDhaTjJPS0E9PQ==
+Content-Type: application/x-www-form-urlencoded
