@@ -1,0 +1,8 @@
+POST /ma/api/selectMaEmpByPage HTTP/1.1
+Accept-Encoding: gzip
+Connection: close
+Content-Length: 70
+Content-Type: application/json
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[REDACTED] Safari/537.36
+
+{"rgCode":"","setYear":"2024","agencyCode":"","orgCode":"","query":""}

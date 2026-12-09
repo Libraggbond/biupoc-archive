@@ -1,0 +1,5 @@
+POST /WeiXin/ProductInfoJF HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+pdid=-1/user--

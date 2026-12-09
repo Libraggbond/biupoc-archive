@@ -1,0 +1,40 @@
+---
+title: X2Modbus任意用户添加
+cve: ''
+severity: 高危
+type: 认证绕过/未认证
+product: X2Modbus
+published: '2024-04-09'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/OXSWiTfRMT2lZXqxSMB8zU39VlziYxeA0dqVkbnUlpJYevIkZli7nbyyulPoTlCQEjGw
+references:
+- https://www.ddpoc.com/DVB-2024-6667.html
+---
+
+# X2Modbus任意用户添加
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/OXSWiTfRMT2lZXqxSMB8zU39VlziYxeA0dqVkbnUlpJYevIkZli7nbyyulPoTlCQEjGw) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **漏洞类型**：认证绕过/未认证
+- **影响产品**：X2Modbus
+- **收录日期**：2024-04-09
+- **PoC 状态**：Not yet public
+
+## 描述
+
+X2Modbus是一款功能很强大的协议转换网关,X2Modbus网关AddUser接口存在一个未授权添加用户漏洞，使得未经授权添加用户
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://www.ddpoc.com/DVB-2024-6667.html

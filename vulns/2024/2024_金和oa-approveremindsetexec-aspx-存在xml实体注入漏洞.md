@@ -1,0 +1,39 @@
+---
+title: 金和OA ApproveRemindSetExec.aspx 存在XML实体注入漏洞
+cve: ''
+severity: 高危
+type: XML注入
+product: 金和OA
+published: '2024-10-24'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/O3ZOPX71hdQlYICxiJruj0FVGBVfFUqKrGlGw-wNRH-QXtm45TfCkXaICBNVQX1nzgPqCo0HUxK5AgAjO6GWI_ILuaTYCJTAti8js_iWMH3sAmHpYKcvAso
+references: []
+---
+
+# 金和OA ApproveRemindSetExec.aspx 存在XML实体注入漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/O3ZOPX71hdQlYICxiJruj0FVGBVfFUqKrGlGw-wNRH-QXtm45TfCkXaICBNVQX1nzgPqCo0HUxK5AgAjO6GWI_ILuaTYCJTAti8js_iWMH3sAmHpYKcvAso) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **漏洞类型**：XML注入
+- **影响产品**：金和OA
+- **收录日期**：2024-10-24
+- **PoC 状态**：Not yet public
+
+## 描述
+
+金和OA ApproveRemindSetExec.aspx 存在XML实体注入漏洞,攻击者可获取服务器内部敏感信息，读取任意配置文件
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- 无

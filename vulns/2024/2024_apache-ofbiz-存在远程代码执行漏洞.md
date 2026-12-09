@@ -1,0 +1,40 @@
+---
+title: Apache OFBiz 存在远程代码执行漏洞
+cve: ''
+severity: 严重
+type: 目录穿越
+product: Apache OFBiz
+published: '2024-06-05'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/KLo_Xqt-hDIqYT74m_euWtK60ItGz3DdWcoqviMz9CsTvF_qyxadknSNC4Udz3CWL12Js89ThU-LARDMY275RyqCxHts0Q
+references:
+- https://poc.shuziguanxing.com/#/publicIssueInfo#issueId=11375
+---
+
+# Apache OFBiz 存在远程代码执行漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/KLo_Xqt-hDIqYT74m_euWtK60ItGz3DdWcoqviMz9CsTvF_qyxadknSNC4Udz3CWL12Js89ThU-LARDMY275RyqCxHts0Q) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：严重
+- **漏洞类型**：目录穿越
+- **影响产品**：Apache OFBiz
+- **收录日期**：2024-06-05
+- **PoC 状态**：Not yet public
+
+## 描述
+
+Apache OFBiz是美国阿帕奇（Apache）基金会的一套企业资源计划（ERP）系统。该系统提供了一整套基于Java的Web应用程序组件和工具。Apache OFBiz 18.12.13之前版本存在路径遍历漏洞，该漏洞源于受限目录路径名不正确限制。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://poc.shuziguanxing.com/#/publicIssueInfo#issueId=11375

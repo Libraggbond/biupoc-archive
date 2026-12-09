@@ -1,0 +1,38 @@
+---
+title: Embedded JavaScript模板命令注入漏洞
+cve: ''
+severity: 高危
+type: ''
+product: Java
+published: '2024-02-22'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/JrRq7xf-FjWKEIuFyhdKJkiW2AqOtGhgif2EjTET-nws2r1PK-be0HEeW-M-RHUVJ6RasnlUAWsp34HMPYQ8BdV4GxvZsg
+references: []
+---
+
+# Embedded JavaScript模板命令注入漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/JrRq7xf-FjWKEIuFyhdKJkiW2AqOtGhgif2EjTET-nws2r1PK-be0HEeW-M-RHUVJ6RasnlUAWsp34HMPYQ8BdV4GxvZsg) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **影响产品**：Java
+- **收录日期**：2024-02-22
+- **PoC 状态**：Not yet public
+
+## 描述
+
+No description available.
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- 无

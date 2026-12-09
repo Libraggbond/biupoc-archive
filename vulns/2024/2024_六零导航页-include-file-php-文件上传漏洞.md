@@ -1,0 +1,40 @@
+---
+title: 六零导航页 /include/file.php 文件上传漏洞
+cve: ''
+severity: 严重
+type: 文件上传
+product: 六零导航页
+published: '2024-05-31'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/6GLEO4bvULJx5CmNR7i8VSwbRGgbaNcDTTh1NjKy0Iz8lhg7nz-8gqrclOgsPzR32FvW4PGqHtY0PWjMq-02uftOP27807NTvWe7eDubkQ
+references:
+- https://gobysec.net/updates#The
+---
+
+# 六零导航页 /include/file.php 文件上传漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/6GLEO4bvULJx5CmNR7i8VSwbRGgbaNcDTTh1NjKy0Iz8lhg7nz-8gqrclOgsPzR32FvW4PGqHtY0PWjMq-02uftOP27807NTvWe7eDubkQ) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：严重
+- **漏洞类型**：文件上传
+- **影响产品**：六零导航页
+- **收录日期**：2024-05-31
+- **PoC 状态**：Not yet public
+
+## 描述
+
+六零导航页是一个开源的导航页面。致力于简洁高效无广告的上网导航和搜索入口，其带了后台管理,可以进行自定义的搜索引擎以及隐私链接等设置。在功能性上更为实用。界面偏向大众化。其/include/file.php文件上传漏洞攻击者可通过该漏洞获取系统权限。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://gobysec.net/updates#The

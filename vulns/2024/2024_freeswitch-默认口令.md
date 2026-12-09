@@ -1,0 +1,39 @@
+---
+title: FreeSWITCH 默认口令
+cve: ''
+severity: 高危
+type: 两高一弱,默认口令
+product: FreeSWITCH
+published: '2024-09-30'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/C52dQGNENDbeGhPADWUDiczK7HMMMR4zQ-Dyt81mNj_Mk4QfJNcf_r66ELeYa7OD
+references: []
+---
+
+# FreeSWITCH 默认口令
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/C52dQGNENDbeGhPADWUDiczK7HMMMR4zQ-Dyt81mNj_Mk4QfJNcf_r66ELeYa7OD) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **漏洞类型**：两高一弱,默认口令
+- **影响产品**：FreeSWITCH
+- **收录日期**：2024-09-30
+- **PoC 状态**：Not yet public
+
+## 描述
+
+FreeSWITCH的是一个跨平台的开源电话交换平台，具有很强的伸缩性。旨在为音频、视频、文字或任何其他形式的媒体，提供路由和互连通信协议。该应用存在默认口令，攻击者可以登录该系统获取敏感信息。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- 无

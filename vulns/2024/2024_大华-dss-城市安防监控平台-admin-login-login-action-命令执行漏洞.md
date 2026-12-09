@@ -1,0 +1,39 @@
+---
+title: 大华 DSS 城市安防监控平台 /admin/login_login.action 命令执行漏洞
+cve: ''
+severity: 严重
+type: 命令执行
+product: 大华DSS城市安防监控平台
+published: '2024-10-25'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/HqyC7iXO1h531Ljlrf9oS4VPXY78PH6PC1YlfzVrid_Bhw7Lr_GSqZ1GFZhsCgUQ1by_8hal2ya-QnDMWVzNDMVlSmKQCbXbIj2GJG96w0EGlbkup995x9Ic0-iC_GKPMtweqJIB16Yp
+references: []
+---
+
+# 大华 DSS 城市安防监控平台 /admin/login_login.action 命令执行漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/HqyC7iXO1h531Ljlrf9oS4VPXY78PH6PC1YlfzVrid_Bhw7Lr_GSqZ1GFZhsCgUQ1by_8hal2ya-QnDMWVzNDMVlSmKQCbXbIj2GJG96w0EGlbkup995x9Ic0-iC_GKPMtweqJIB16Yp) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：严重
+- **漏洞类型**：命令执行
+- **影响产品**：大华DSS城市安防监控平台
+- **收录日期**：2024-10-25
+- **PoC 状态**：Not yet public
+
+## 描述
+
+大华DSS城市安防监控平台存在Struct2-045命令执行漏洞，攻击者可以利用此漏洞获取服务器权限。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- 无

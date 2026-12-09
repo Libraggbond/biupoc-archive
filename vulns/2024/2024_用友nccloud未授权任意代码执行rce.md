@@ -1,0 +1,40 @@
+---
+title: 用友NCCloud未授权任意代码执行RCE
+cve: ''
+severity: 高危
+type: 其他
+product: 用友NC
+published: '2024-07-17'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/EWEnQkTP5ZcfmNYiwRoD3uJB1DsUBXG0YahDFnGaeD6E1wOKOpSnI3xLME9nlIaiF1xI4y4ebettApf1hDMem9elH3SskQ
+references:
+- https://www.ddpoc.com/DVB-2024-7555.html
+---
+
+# 用友NCCloud未授权任意代码执行RCE
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/EWEnQkTP5ZcfmNYiwRoD3uJB1DsUBXG0YahDFnGaeD6E1wOKOpSnI3xLME9nlIaiF1xI4y4ebettApf1hDMem9elH3SskQ) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **漏洞类型**：其他
+- **影响产品**：用友NC
+- **收录日期**：2024-07-17
+- **PoC 状态**：Not yet public
+
+## 描述
+
+用友NC-Cloud，大型企业数字化平台， 聚焦数字化管理、数字化经营、数字化商业，帮助大型企业实现人、财、物、客的全面数字化，从而驱动业务创新与管理变革，与企业管理者一起重新定义未来的高度。该系统存在JND注入
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://www.ddpoc.com/DVB-2024-7555.html

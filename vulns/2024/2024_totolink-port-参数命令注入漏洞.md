@@ -1,0 +1,39 @@
+---
+title: TOTOLINK Port 参数命令注入漏洞
+cve: ''
+severity: 高危
+type: Injection
+product: TOTOLINK
+published: '2024-04-11'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/PT59Q3qaqlu17ydNz0Kfvz-DuwUX3pVZEnUK7sj1w8K6iHSSC533a2Y-sKMEGZ5Jkua4ZaRyWJ5bIzEWAn3xRiw
+references: []
+---
+
+# TOTOLINK Port 参数命令注入漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/PT59Q3qaqlu17ydNz0Kfvz-DuwUX3pVZEnUK7sj1w8K6iHSSC533a2Y-sKMEGZ5Jkua4ZaRyWJ5bIzEWAn3xRiw) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **漏洞类型**：Injection
+- **影响产品**：TOTOLINK
+- **收录日期**：2024-04-11
+- **PoC 状态**：Not yet public
+
+## 描述
+
+TOTOLINK中存在命令注入漏洞，该漏洞是由于程序对传入的port参数的值缺乏验证造成的。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- 无

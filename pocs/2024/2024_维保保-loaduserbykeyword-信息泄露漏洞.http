@@ -1,0 +1,5 @@
+POST /weixin/resource/loadUserByKeyword HTTP/1.1
+Host: xxxxxx
+Content-Type: application/x-www-form-urlencoded
+
+keyword=12

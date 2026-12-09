@@ -1,0 +1,39 @@
+---
+title: F5 BIG-IP 权限管理不当漏洞 可致权限提升
+cve: ''
+severity: 高危
+type: 越权访问
+product: F5 BIG-IP
+published: '2024-10-21'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/B9TgIs9aXAbuZWBCOxG0tQDJbWBD5Ab3IakTJ0DINFyXdGAHA7GMJfSKJq6U7uquFSO6QneO2SUy5Ce5AIZF9tPVEmwgUw9USMr-OA
+references: []
+---
+
+# F5 BIG-IP 权限管理不当漏洞 可致权限提升
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/B9TgIs9aXAbuZWBCOxG0tQDJbWBD5Ab3IakTJ0DINFyXdGAHA7GMJfSKJq6U7uquFSO6QneO2SUy5Ce5AIZF9tPVEmwgUw9USMr-OA) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **漏洞类型**：越权访问
+- **影响产品**：F5 BIG-IP
+- **收录日期**：2024-10-21
+- **PoC 状态**：Not yet public
+
+## 描述
+
+F5 BIG-IP 权限管理不当漏洞 可致权限提升
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- 无

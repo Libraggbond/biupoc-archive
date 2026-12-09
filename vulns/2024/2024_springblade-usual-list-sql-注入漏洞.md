@@ -1,0 +1,39 @@
+---
+title: SpringBlade usual/list SQL 注入漏洞
+cve: ''
+severity: 高危
+type: HW-2024,SQL注入
+product: SpringBlade
+published: '2024-08-07'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/RwPgI3YShhtPmr0yk8R_QBzPCefYUgU-oMWbOc-wEHGZKRcIGR0TO94ASY1Rb2OxfhnyeWygW9BrAlPI8HlxkA
+references: []
+---
+
+# SpringBlade usual/list SQL 注入漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/RwPgI3YShhtPmr0yk8R_QBzPCefYUgU-oMWbOc-wEHGZKRcIGR0TO94ASY1Rb2OxfhnyeWygW9BrAlPI8HlxkA) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：高危
+- **漏洞类型**：HW-2024,SQL注入
+- **影响产品**：SpringBlade
+- **收录日期**：2024-08-07
+- **PoC 状态**：Not yet public
+
+## 描述
+
+SpringBlade 是一个由商业级项目升级优化而来的 SpringCloud 分布式微服务架构、SpringBoot 单体式微服务架构并存的综合型项目。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- 无

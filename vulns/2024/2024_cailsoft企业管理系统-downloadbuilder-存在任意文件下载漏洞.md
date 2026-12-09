@@ -1,0 +1,40 @@
+---
+title: cailsoft企业管理系统 DownloadBuilder 存在任意文件下载漏洞
+cve: ''
+severity: 中危
+type: 任意文件下载
+product: cailsoft企业管理系统
+published: '2024-06-06'
+poc: Not yet public
+language: ''
+source: ''
+biupoc_url: https://poc.biu.life/ti/aL5tQSXm9_lMAPKIkjOzHJCVqnvgoMFtMwdWg2WgzpMyzJvVayprn2L_C2dNW47VSeCkc_5cunRJDnBwqoKoK45eVwWvgzDXDm1SAjJu4ijHFy_7suC11hWiIjzHQ7SZ7e8QBg
+references:
+- https://www.ddpoc.com/DVB-2024-7236.html
+---
+
+# cailsoft企业管理系统 DownloadBuilder 存在任意文件下载漏洞
+
+> 数据来源：[BiuPoC](https://poc.biu.life/ti/aL5tQSXm9_lMAPKIkjOzHJCVqnvgoMFtMwdWg2WgzpMyzJvVayprn2L_C2dNW47VSeCkc_5cunRJDnBwqoKoK45eVwWvgzDXDm1SAjJu4ijHFy_7suC11hWiIjzHQ7SZ7e8QBg) ｜ 归档时间：2026-12-09
+> 仅用于安全研究与授权测试，请勿用于未授权访问。
+
+## 概要
+
+- **危害等级**：中危
+- **漏洞类型**：任意文件下载
+- **影响产品**：cailsoft企业管理系统
+- **收录日期**：2024-06-06
+- **PoC 状态**：Not yet public
+
+## 描述
+
+Cailsoft企业管理系统是一套集成了多种功能的软件系统，旨在帮助企业提高管理效率和运营效益。cailsoft企业管理系统 DownloadBuilder存在任意文件下载漏洞，攻击者可以通过该漏洞获取大量敏感信息。
+
+## PoC
+
+> 该条目在 BiuPoC 上暂无公开 PoC。
+
+
+## 参考链接
+
+- https://www.ddpoc.com/DVB-2024-7236.html
