@@ -1,8 +1,8 @@
 {
   "archive_date": "2026-12-09",
   "source": "https://poc.biu.life",
-  "total": 31932,
-  "with_poc": 10952,
+  "total": 31933,
+  "with_poc": 10953,
   "unique_cve": 7248,
   "by_year": {
     "1900": 1,
@@ -33,13 +33,13 @@
     "2023": 3616,
     "2024": 7486,
     "2025": 8615,
-    "2026": 2859,
+    "2026": 2860,
     "unknown": 477
   },
   "by_severity": {
     "高危": 19073,
     "中危": 7238,
-    "严重": 4412,
+    "严重": 4413,
     "低危": 1102
   },
   "by_type_top": {
@@ -60,7 +60,7 @@
     "其他": 381,
     "敏感信息泄露": 326,
     "代码执行": 263,
-    "反序列化漏洞": 250,
+    "反序列化漏洞": 251,
     "命令执行": 244,
     "Info-Disclosure": 243
   },
@@ -88,15 +88,15 @@
   },
   "poc_languages": {
     "yaml": 10126,
-    "http": 826
+    "http": 827
   },
-  "vendor_records": 18461,
+  "vendor_records": 18462,
   "vendor_count": 2466,
   "vendor_sources": {
     "inferred.alias": 9183,
     "poc.metadata.vendor": 5178,
     "inferred.product-map": 4032,
     "poc.cpe": 67,
-    "local": 1
+    "local": 2
   }
 }

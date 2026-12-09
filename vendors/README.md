@@ -1,6 +1,6 @@
 # 厂商索引
 
-按 PoC 元数据（`metadata.vendor` / CVE CPE）标准化后的厂商维度检索，共 **2466** 个厂商、**18461** 条漏洞。
+按 PoC 元数据（`metadata.vendor` / CVE CPE）标准化后的厂商维度检索，共 **2466** 个厂商、**18462** 条漏洞。
 
 厂商信息来自两条渠道：一是 PoC 载荷自带的 `metadata.vendor` 或 CPE，二是由「产品 → 厂商」无歧义映射推断（记录里的 `vendor_source` 字段标明来源）。没有厂商信息的条目仍可按 `product` 字段检索。
 
@@ -44,7 +44,7 @@
 | [fortinet](fortinet.md) | 83 | 31 | 36 |
 | [ivanti](ivanti.md) | 82 | 29 | 35 |
 | [spring](spring.md) | 82 | 14 | 14 |
-| [浪潮](浪潮.md) | 79 | 14 | 1 |
+| [浪潮](浪潮.md) | 80 | 15 | 1 |
 | [汉王](汉王.md) | 78 | 6 | 0 |
 | [jenkins](jenkins.md) | 73 | 27 | 22 |
 | [netgear](netgear.md) | 73 | 22 | 25 |

@@ -1,6 +1,6 @@
 # 2026 年漏洞归档
 
-共 **2859** 条，其中 **1463** 条含公开 PoC。
+共 **2860** 条，其中 **1464** 条含公开 PoC。
 
 | 收录日期 | CVE | 标题 | 等级 | 类型 | 产品 | PoC |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2862,4 +2862,5 @@
 | 2026-12-09 | CVE-2026-142748 | [Microsoft .NET Framework 代码执行漏洞（CVE-2026-142748）](CVE-2026-142748_microsoft-net-framework-代码执行漏洞-cve-2026-142748.md) | 严重 | 代码执行,热点 | - | — |
 | 2026-12-09 | - | [中華電信｜HiCOS PKI Smart Card - OS Command Injection](2026_中華電信-hicos-pki-smart-card-os-command-injection.md) | 高危 | - | - | — |
 | 2026-12-09 | - | [奇勤科技｜CI-T10自動追蹤PTZ會議攝影機 - Initialization of a Resource with an Insecure Default](2026_奇勤科技-ci-t10自動追蹤ptz會議攝影機-initialization-of-a-resource-with-an-insecure-default.md) | 高危 | - | - | — |
+| 2026-12-09 | - | [浪潮GSP企业管理软件 AppFrameworkWebService.SaveUserConfigSafely 未认证反序列化漏洞](2026_浪潮gsp企业管理软件-appframeworkwebservice-saveuserconfigsafely-反序列化漏洞.md) | 严重 | 反序列化漏洞 | 浪潮GSP企业管理软件 | ✅ |
 | 2026-12-09 | - | [浪潮GSP企业管理软件 GSPUpdaterWebService.asmx 反序列化漏洞（GetDownloadItemsByUnitIDs）](2026_浪潮gsp企业管理软件-gspupdaterwebservice-反序列化漏洞.md) | 严重 | 反序列化漏洞 | 浪潮GSP企业管理软件 | ✅ |
