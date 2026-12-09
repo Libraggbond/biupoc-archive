@@ -3,6 +3,7 @@ title: Zoho ManageEngine ADSelfService Plus Mobile App Authentication API Dos漏
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Gin
 published: '2024-02-07'
 poc: Not yet public

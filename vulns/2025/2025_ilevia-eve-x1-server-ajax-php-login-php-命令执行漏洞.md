@@ -3,6 +3,7 @@ title: Ilevia EVE X1 Server /ajax/php/login.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Ilevia EVE X1 Server
 published: '2025-08-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PHPOA V4.0 upload/index.php-任意文件上传
 cve: ''
 severity: 中危
 type: 任意文件上传
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

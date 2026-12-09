@@ -3,6 +3,7 @@ title: VMware Aria Operations for Networks exportPDF 代码注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: vmware
 product: VMware Aria Operations for Networks
 published: '2024-03-21'
 poc: Not yet public

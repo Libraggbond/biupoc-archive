@@ -3,6 +3,7 @@ title: TAC Xenta控制器public-目录遍历
 cve: ''
 severity: 低危
 type: 目录遍历
+vendor: ''
 product: TAC Xenta
 published: '2021-01-19'
 poc: Not yet public

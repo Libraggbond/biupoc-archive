@@ -3,6 +3,7 @@ title: Microsoft Internet Explorer CAttrArray 释放后重用漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: microsoft
 product: Microsoft Internet Explorer
 published: '2015-07-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 天地伟业Easy7 Easy7/rest/gis/exportGisObj 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2025-12-12'
 poc: Not yet public

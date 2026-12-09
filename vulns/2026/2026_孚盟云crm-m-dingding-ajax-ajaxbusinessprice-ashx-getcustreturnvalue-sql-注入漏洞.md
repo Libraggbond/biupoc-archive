@@ -3,6 +3,7 @@ title: 孚盟云CRM /m/Dingding/Ajax/AjaxBusinessPrice.ashx getCustReturnValue S
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-01-23'
 poc: Not yet public

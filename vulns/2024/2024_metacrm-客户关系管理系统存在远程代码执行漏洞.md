@@ -3,6 +3,7 @@ title: MetaCRM 客户关系管理系统存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: MetaCRM
 published: '2024-06-27'
 poc: Not yet public

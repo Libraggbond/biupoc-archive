@@ -3,6 +3,7 @@ title: 'weaver-eoffice-file-upload: Weaver E-Office v9.5 - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: Weaver E-Office
 published: '2025-08-01'
 poc: Public

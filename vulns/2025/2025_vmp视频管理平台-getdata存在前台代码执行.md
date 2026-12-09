@@ -3,6 +3,7 @@ title: VMP视频管理平台 getdata存在前台代码执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: VMP视频管理平台
 published: '2025-06-03'
 poc: Not yet public

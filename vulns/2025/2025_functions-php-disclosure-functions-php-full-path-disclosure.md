@@ -3,6 +3,7 @@ title: 'functions-php-disclosure: functions.php Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: functions.php
 published: '2025-12-02'
 poc: Public

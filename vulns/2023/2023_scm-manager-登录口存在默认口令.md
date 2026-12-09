@@ -3,6 +3,7 @@ title: SCM Manager 登录口存在默认口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: SCM Manager
 published: '2023-05-29'
 poc: Not yet public

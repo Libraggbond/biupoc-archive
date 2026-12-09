@@ -3,6 +3,7 @@ title: 'production-log: Production Log File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: production-log
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友FE协同办公平台 /security/addUser.jsp 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 用友
 product: 用友FE
 published: '2023-08-20'
 poc: Not yet public

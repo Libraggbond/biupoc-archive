@@ -3,6 +3,7 @@ title: RMI-JMX 存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: RMI-JMX
 published: '2026-02-09'
 poc: Not yet public

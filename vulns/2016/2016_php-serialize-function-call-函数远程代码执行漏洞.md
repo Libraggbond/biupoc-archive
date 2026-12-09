@@ -3,6 +3,7 @@ title: PHP‘serialize_function_call()’函数远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2016-01-19'
 poc: Not yet public

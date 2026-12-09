@@ -3,6 +3,7 @@ title: 'tongda-report-func-sqli: Tongda OA v11.6 report_bi.func.php - SQL inject
 cve: ''
 severity: 高危
 type: ''
+vendor: tongda2000
 product: Tongda OA
 published: '2025-08-01'
 poc: Public

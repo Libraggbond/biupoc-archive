@@ -3,6 +3,7 @@ title: DbShop商城任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: SHOP++
 published: '2024-12-06'
 poc: Not yet public

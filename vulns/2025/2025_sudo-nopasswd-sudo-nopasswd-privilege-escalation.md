@@ -3,6 +3,7 @@ title: 'sudo-nopasswd: Sudo NOPASSWD - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: sudo_project
 product: sudo
 published: '2025-08-01'
 poc: Public

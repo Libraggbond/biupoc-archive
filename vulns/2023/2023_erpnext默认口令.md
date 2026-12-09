@@ -3,6 +3,7 @@ title: ERPNext默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: frappe
 product: ERPNext
 published: '2023-12-05'
 poc: Not yet public

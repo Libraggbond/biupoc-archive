@@ -3,6 +3,7 @@ title: 世邦通信SPON-IP网络对讲广播系统 /php/exportrecord.php 文件�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: SPON-IP网络对讲广播系统
 published: '2024-11-15'
 poc: Not yet public

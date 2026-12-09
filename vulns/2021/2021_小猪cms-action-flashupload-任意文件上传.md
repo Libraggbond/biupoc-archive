@@ -3,6 +3,7 @@ title: 小猪cms action_flashUpload 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 小猪CMS
 published: '2021-11-23'
 poc: Not yet public

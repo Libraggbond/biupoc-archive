@@ -3,6 +3,7 @@ title: Palo Alto Networks PAN-OS 身份认证绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: paloaltonetworks
 product: Palo Alto Networks PAN-OS
 published: '2024-11-20'
 poc: Public

@@ -3,6 +3,7 @@ title: 'remote-spark-gateway-config: Remote Spark Gateway Configuration/Credenti
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: remote-spark-gateway-config
 published: '2026-03-25'
 poc: Public

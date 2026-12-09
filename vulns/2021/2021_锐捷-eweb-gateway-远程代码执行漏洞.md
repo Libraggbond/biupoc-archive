@@ -3,6 +3,7 @@ title: 锐捷 EWEB Gateway 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 锐捷
 product: 锐捷EWB gateway
 published: '2021-03-11'
 poc: Not yet public

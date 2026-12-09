@@ -3,6 +3,7 @@ title: 'exposed-sqlite-manager: SQLiteManager - Text Display'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SQLiteManager
 published: '2025-08-01'
 poc: Public

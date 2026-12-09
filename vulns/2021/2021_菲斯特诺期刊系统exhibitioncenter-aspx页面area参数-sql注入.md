@@ -3,6 +3,7 @@ title: 菲斯特诺期刊系统ExhibitionCenter.aspx页面area参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 菲斯特诺期刊系统ExhibitionCenter
 published: '2021-01-19'
 poc: Not yet public

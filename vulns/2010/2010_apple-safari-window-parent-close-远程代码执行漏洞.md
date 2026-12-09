@@ -3,6 +3,7 @@ title: Apple Safari window.parent.close()远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: apple
 product: Apple Safari
 published: '2010-05-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Openfire 未明远程拒绝服务漏洞
 cve: ''
 severity: 中危
 type: 拒绝服务
+vendor: igniterealtime
 product: Openfire
 published: '2008-04-12'
 poc: Not yet public

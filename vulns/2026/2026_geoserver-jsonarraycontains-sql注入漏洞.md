@@ -3,6 +3,7 @@ title: GeoServer jsonArrayContains SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: geoserver
 product: GeoServer
 published: '2026-08-13 14:33:46'
 poc: Not yet public

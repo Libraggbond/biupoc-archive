@@ -3,6 +3,7 @@ title: 福建科立迅通信指挥调度平台down_file.php sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 福建科立迅通信指挥调度平台
 published: '2024-03-20'
 poc: Not yet public

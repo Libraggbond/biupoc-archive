@@ -3,6 +3,7 @@ title: 瑞斯康达多业务智能网关 list_service_manage.php 存在远程命
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 瑞斯康达多业务智能网关
 published: '2024-08-22'
 poc: Not yet public

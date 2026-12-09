@@ -3,6 +3,7 @@ title: 'bems-api-lfi: Longjing Technology BEMS API 1.21 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Longjing Technology BEMS API 1.21
 published: '2025-08-01'
 poc: Public

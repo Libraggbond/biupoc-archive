@@ -3,6 +3,7 @@ title: 'rds-ri-payment-fail: RDS RI Payment Failure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RDS
 published: '2025-08-01'
 poc: Public

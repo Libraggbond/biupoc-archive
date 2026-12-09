@@ -3,6 +3,7 @@ title: H3C CAS fd接口平台任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: H3C CAS
 published: '2024-08-10'
 poc: Not yet public

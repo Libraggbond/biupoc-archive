@@ -3,6 +3,7 @@ title: 厦门四信RMP路由器管理平台userInfo接口存在sql注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 四信RMP路由器管理平台
 published: '2024-05-06'
 poc: Not yet public

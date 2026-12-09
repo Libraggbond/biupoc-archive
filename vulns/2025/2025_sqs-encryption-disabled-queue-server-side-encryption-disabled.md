@@ -3,6 +3,7 @@ title: 'sqs-encryption-disabled: Queue Server Side Encryption - Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sqs
 published: '2025-08-01'
 poc: Public

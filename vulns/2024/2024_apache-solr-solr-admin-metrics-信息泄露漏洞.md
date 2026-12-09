@@ -3,6 +3,7 @@ title: APACHE-Solr /solr/admin/metrics 信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄露
+vendor: apache
 product: APACHE Solr
 published: '2024-06-07'
 poc: Not yet public

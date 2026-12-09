@@ -3,6 +3,7 @@ title: 泛微 e-cology 运维管理平台存在任意用户注册漏洞
 cve: ''
 severity: 高危
 type: 任意用户注册
+vendor: 泛微
 product: 泛微e-cology
 published: '2024-08-07'
 poc: Not yet public

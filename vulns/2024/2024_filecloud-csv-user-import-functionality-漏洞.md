@@ -3,6 +3,7 @@ title: FileCloud CSV User Import Functionality 漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: ''
 product: FileCloud
 published: '2024-02-22'
 poc: Not yet public

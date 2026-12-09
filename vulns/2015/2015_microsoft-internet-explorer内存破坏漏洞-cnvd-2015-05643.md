@@ -3,6 +3,7 @@ title: Microsoft Internet Explorer内存破坏漏洞（CNVD-2015-05643）
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: microsoft
 product: internet_explorer
 published: '2015-08-19'
 poc: Not yet public

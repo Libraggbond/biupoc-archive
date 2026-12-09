@@ -3,6 +3,7 @@ title: 'ip-guard-webserver-rce: IP-guard WebServer 远程命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ip-guard-webserver
 published: '2025-09-01'
 poc: Not yet public

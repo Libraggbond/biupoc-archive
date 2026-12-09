@@ -3,6 +3,7 @@ title: 月子会所ERP管理云平台ReturnDate.ashx c_name参数存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 月子会所ERP管理云平台
 published: '2026-02-09'
 poc: Not yet public

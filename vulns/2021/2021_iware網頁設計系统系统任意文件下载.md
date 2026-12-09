@@ -3,6 +3,7 @@ title: iware網頁設計系统系统任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: iware
 published: '2021-12-27'
 poc: Not yet public

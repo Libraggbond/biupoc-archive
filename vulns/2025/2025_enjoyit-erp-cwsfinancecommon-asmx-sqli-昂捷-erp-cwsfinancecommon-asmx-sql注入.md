@@ -3,6 +3,7 @@ title: 'enjoyit-erp-cwsfinancecommon-asmx-sqli: 昂捷 ERP CWSFinanceCommon.asmx
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: enjoyit-erp
 published: '2025-08-01'
 poc: Public

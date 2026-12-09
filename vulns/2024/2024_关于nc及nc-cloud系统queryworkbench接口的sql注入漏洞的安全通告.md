@@ -3,6 +3,7 @@ title: 关于NC及NC Cloud系统queryworkbench接口的SQL注入漏洞的安全�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC NC Cloud
 published: '2024-12-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 基點資訊｜CelloOS - Improper Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CelloOS
 published: '2026-06-12'
 poc: Not yet public

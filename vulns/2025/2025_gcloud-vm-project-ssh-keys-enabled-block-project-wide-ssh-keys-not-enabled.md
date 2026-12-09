@@ -3,6 +3,7 @@ title: 'gcloud-vm-project-ssh-keys-enabled: Block Project-Wide SSH Keys Not Enab
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-vm-project-ssh-keys-enabled
 published: '2025-08-01'
 poc: Public

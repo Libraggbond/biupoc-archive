@@ -3,6 +3,7 @@ title: Docassemble interview 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: Docassemble
 published: '2024-07-26'
 poc: Not yet public

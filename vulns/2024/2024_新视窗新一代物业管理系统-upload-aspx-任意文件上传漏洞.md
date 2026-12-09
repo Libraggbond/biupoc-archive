@@ -3,6 +3,7 @@ title: 新视窗新一代物业管理系统 Upload.aspx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 新视窗新一代物业管理系统
 published: '2024-06-05'
 poc: Not yet public

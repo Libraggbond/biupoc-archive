@@ -3,6 +3,7 @@ title: Grafana Dashboard 权限管理不当漏洞
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: grafana
 product: Grafana
 published: '2026-02-09'
 poc: Not yet public

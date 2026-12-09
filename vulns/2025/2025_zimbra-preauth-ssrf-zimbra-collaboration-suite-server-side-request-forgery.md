@@ -3,6 +3,7 @@ title: 'zimbra-preauth-ssrf: Zimbra Collaboration Suite - Server-Side Request Fo
 cve: ''
 severity: 高危
 type: ''
+vendor: zimbra
 product: Zimbra Collaboration Suite
 published: '2025-08-01'
 poc: Public

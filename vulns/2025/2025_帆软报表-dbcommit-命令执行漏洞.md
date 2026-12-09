@@ -3,6 +3,7 @@ title: 帆软报表 dbcommit 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2025-07-25 14:10:55'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 王道4S管理系统PeiJianFuncWebService存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 王道4S管理系统PeiJianFuncWebService
 published: '2024-07-17'
 poc: Not yet public

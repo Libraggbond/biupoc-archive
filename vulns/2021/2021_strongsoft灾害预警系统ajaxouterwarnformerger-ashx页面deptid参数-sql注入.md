@@ -3,6 +3,7 @@ title: strongsoft灾害预警系统AjaxOuterWarnForMerger.ashx页面DeptID参数
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: strongsoft灾害预警系统AjaxOuterWarnForMerger
 published: '2021-01-19'
 poc: Not yet public

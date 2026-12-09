@@ -3,6 +3,7 @@ title: HOME SPOT CUBE路由器默认口令
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: HOME SPOT CUBERouter
 published: '2024-07-26'
 poc: Not yet public

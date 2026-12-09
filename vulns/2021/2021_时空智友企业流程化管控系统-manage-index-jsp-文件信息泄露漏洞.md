@@ -3,6 +3,7 @@ title: 时空智友企业流程化管控系统 /manage/index.jsp 文件信息泄
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 时空智友
 product: 时空智友企业流程化管控系统
 published: '2021-06-07'
 poc: Not yet public

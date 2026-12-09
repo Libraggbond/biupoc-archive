@@ -3,6 +3,7 @@ title: 'unauth-jupyter-lab: Jupyter Lab - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Jupyter Lab
 published: '2025-08-01'
 poc: Public

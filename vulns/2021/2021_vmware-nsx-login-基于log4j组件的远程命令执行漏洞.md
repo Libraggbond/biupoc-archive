@@ -3,6 +3,7 @@ title: vmware NSX /login 基于Log4j组件的远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: vmware
 product: vmware NSX
 published: '2021-12-13'
 poc: Not yet public

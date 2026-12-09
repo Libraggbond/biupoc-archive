@@ -3,6 +3,7 @@ title: 金蝶Apusic应用服务器 /folders 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: 金蝶
 product: 金蝶Apusic
 published: '2024-11-15'
 poc: Not yet public

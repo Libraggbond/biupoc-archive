@@ -3,6 +3,7 @@ title: Alibaba anyproxy 目录穿越导致任意文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 阿里云
 product: AnyProxy
 published: '2018-06-05'
 poc: Not yet public

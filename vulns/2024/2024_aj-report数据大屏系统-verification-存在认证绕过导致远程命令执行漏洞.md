@@ -3,6 +3,7 @@ title: AJ-Report数据大屏系统 verification 存在认证绕过导致远程�
 cve: ''
 severity: 高危
 type: 远程命令执行,认证绕过/未认证
+vendor: anji-plus
 product: AJ-Report
 published: '2024-05-01'
 poc: Not yet public

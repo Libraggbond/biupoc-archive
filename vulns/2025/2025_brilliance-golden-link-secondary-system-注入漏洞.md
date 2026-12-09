@@ -3,6 +3,7 @@ title: Brilliance Golden Link Secondary System 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Brilliance Golden Link Secondary
 published: '2025-06-10'
 poc: Not yet public

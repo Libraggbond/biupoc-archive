@@ -3,6 +3,7 @@ title: PagerMaid-Pyro /pagermaid/api/run_sh 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: PagerMaid
 published: '2025-04-30'
 poc: Not yet public

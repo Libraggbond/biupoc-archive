@@ -3,6 +3,7 @@ title: 'custom-xoops-installer: XOOPS Custom - Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: xoops
 product: XOOPS Custom
 published: '2025-08-01'
 poc: Public

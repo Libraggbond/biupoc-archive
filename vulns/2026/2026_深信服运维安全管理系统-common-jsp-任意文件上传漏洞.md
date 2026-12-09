@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 common.jsp 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2026-01-13'
 poc: Public

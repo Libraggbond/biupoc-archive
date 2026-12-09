@@ -3,6 +3,7 @@ title: 孚盟云 CRM /PageStructure/Normal/TfrmProject.aspx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-05-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 捷诚管理信息系统 /EnjoyRMIS_WS/WS/POS/cwsoa.asmx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 捷诚管理信息系统
 published: '2024-11-15'
 poc: Not yet public

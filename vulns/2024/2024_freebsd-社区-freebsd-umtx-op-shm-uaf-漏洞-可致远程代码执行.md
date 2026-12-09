@@ -3,6 +3,7 @@ title: FreeBSD 社区 FreeBSD UMTX_OP_SHM UAF 漏洞 可致远程代码执行
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: FreeBSD
 published: '2024-09-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-vm-endpoint-protection-missing: Azure VM Endpoint Protection Not I
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure VM
 published: '2025-08-01'
 poc: Public

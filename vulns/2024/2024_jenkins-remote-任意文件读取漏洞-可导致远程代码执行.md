@@ -3,6 +3,7 @@ title: Jenkins Remote 任意文件读取漏洞 可导致远程代码执行
 cve: ''
 severity: 严重
 type: 其它
+vendor: jenkins
 product: Jenkins
 published: '2024-08-08'
 poc: Not yet public

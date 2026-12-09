@@ -3,6 +3,7 @@ title: 商混erp存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 商混erp
 published: '2024-09-16'
 poc: Not yet public

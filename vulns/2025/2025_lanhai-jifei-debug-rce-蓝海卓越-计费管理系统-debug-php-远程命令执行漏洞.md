@@ -3,6 +3,7 @@ title: 'lanhai-jifei-debug-rce: 蓝海卓越 计费管理系统 debug.php 远程
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 蓝海卓越 计费管理系统
 published: '2025-08-01'
 poc: Public

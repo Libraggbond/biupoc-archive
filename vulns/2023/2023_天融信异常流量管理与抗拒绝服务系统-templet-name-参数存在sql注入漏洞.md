@@ -3,6 +3,7 @@ title: 天融信异常流量管理与抗拒绝服务系统 templet_name 参数�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天融信
 product: 天融信异常流量管理与抗拒绝服务系统
 published: '2023-03-22'
 poc: Not yet public

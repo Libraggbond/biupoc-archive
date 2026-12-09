@@ -3,6 +3,7 @@ title: 'kingsoft-v8-file-read: Kingsoft 8 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: kingsoft
 published: '2025-08-01'
 poc: Public

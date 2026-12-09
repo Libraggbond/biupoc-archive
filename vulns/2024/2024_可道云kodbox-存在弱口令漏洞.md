@@ -3,6 +3,7 @@ title: 可道云KodBox 存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 可道云KodBox
 published: '2024-04-23'
 poc: Not yet public

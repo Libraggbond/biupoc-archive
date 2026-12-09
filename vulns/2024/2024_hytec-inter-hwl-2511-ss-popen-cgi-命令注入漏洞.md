@@ -3,6 +3,7 @@ title: Hytec Inter HWL-2511-SS popen.cgi 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Hytec Inter
 published: '2024-02-29'
 poc: Not yet public

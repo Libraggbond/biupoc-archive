@@ -3,6 +3,7 @@ title: VMware ESXi/Workstation/Fusion HGFS组件越界读取漏洞
 cve: ''
 severity: 高危
 type: 越界访问
+vendor: vmware
 product: VMware ESXi Workstation Fusion
 published: '2025-03-04'
 poc: Not yet public

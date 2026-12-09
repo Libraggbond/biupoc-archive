@@ -3,6 +3,7 @@ title: WAVLINK WL-WNJ575A3 /adm.cgi 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱
+vendor: ''
 product: WAVLINK WL WJ 575 A3
 published: '2024-09-20'
 poc: Not yet public

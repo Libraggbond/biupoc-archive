@@ -3,6 +3,7 @@ title: 致远A6-V5企业版致远OA前台getshell
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 致远
 product: 致远OA
 published: '2021-01-19'
 poc: Not yet public

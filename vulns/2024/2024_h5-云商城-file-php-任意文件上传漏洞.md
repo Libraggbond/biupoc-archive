@@ -3,6 +3,7 @@ title: H5 云商城 file.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: H5 云商城
 published: '2024-05-10'
 poc: Not yet public

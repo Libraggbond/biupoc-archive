@@ -3,6 +3,7 @@ title: QEMU‘hw/scsi/esp.c’远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: QEMU
 published: '2016-09-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'softether-vpn-default-login: SoftEther VPN Admin Console - Default Login
 cve: ''
 severity: 高危
 type: ''
+vendor: softether
 product: SoftEther VPN
 published: '2025-08-01'
 poc: Public

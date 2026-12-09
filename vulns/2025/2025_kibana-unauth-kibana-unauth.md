@@ -3,6 +3,7 @@ title: 'kibana-unauth: Kibana Unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: elastic
 product: kibana
 published: '2025-08-01'
 poc: Public

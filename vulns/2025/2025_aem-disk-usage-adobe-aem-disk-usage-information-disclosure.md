@@ -3,6 +3,7 @@ title: 'aem-disk-usage: Adobe AEM Disk Usage Information Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: adobe
 product: Adobe AEM
 published: '2025-08-01'
 poc: Public

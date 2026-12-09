@@ -3,6 +3,7 @@ title: 用友政务A++ V820V830系列 ckeditorUpload 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 文件上传
+vendor: 用友
 product: 用友政务A++
 published: '2024-08-02'
 poc: Not yet public

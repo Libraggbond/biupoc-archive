@@ -3,6 +3,7 @@ title: 普元EOS /default/default.download 路径存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 普元EOS
 published: '2024-04-29'
 poc: Not yet public

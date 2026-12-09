@@ -3,6 +3,7 @@ title: 'springboot-mappings: Detect Springboot Mappings Actuator'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot
 published: '2025-08-01'
 poc: Public

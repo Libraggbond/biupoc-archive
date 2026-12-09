@@ -3,6 +3,7 @@ title: 'flix-ax8-download-read-file: FLIR-AX8 download.php 任意文件下载'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: FLIR AX8
 published: '2025-08-01'
 poc: Public

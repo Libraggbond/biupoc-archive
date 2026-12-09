@@ -3,6 +3,7 @@ title: 指挥调度管理平台 /api/client/get_gis_fence_warning.php SQL 注入
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 指挥调度管理平台
 published: '2025-09-26'
 poc: Not yet public

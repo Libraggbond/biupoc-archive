@@ -3,6 +3,7 @@ title: 'qiyuesuo-template-html-add-rce: 契约锁电子签章平台add远程代�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 契约锁电子签章平台
 published: '2025-08-01'
 poc: Public

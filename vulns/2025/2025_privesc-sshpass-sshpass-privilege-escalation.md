@@ -3,6 +3,7 @@ title: 'privesc-sshpass: sshpass - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sshpass
 published: '2025-08-01'
 poc: Public

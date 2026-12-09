@@ -3,6 +3,7 @@ title: 红帆-ioffice ioAssistance2.asmx 文件 SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 红帆
 product: 红帆ioffice
 published: '2023-06-30'
 poc: Not yet public

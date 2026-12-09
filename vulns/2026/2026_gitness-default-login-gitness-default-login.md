@@ -3,6 +3,7 @@ title: 'gitness-default-login: Gitness - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Gitness Default Login
 published: '2026-02-27'
 poc: Public

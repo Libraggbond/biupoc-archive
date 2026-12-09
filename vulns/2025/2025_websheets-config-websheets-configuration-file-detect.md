@@ -3,6 +3,7 @@ title: 'websheets-config: Websheets Configuration File - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: websheets
 published: '2025-08-01'
 poc: Public

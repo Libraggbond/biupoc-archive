@@ -3,6 +3,7 @@ title: Jenkins Sidebar Link Plugin 目录遍历漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: jenkins
 product: Jenkins
 published: '2024-02-07'
 poc: Not yet public

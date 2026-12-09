@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全系统 /CDGServer3/sync/user 反序列化漏�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 亿赛通电子文档安全系统
 published: '2024-02-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 唯徳知识产权管理系统 UploadFileWordTemplate 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 唯徳知识产权管理系统
 published: '2024-09-14'
 poc: Public

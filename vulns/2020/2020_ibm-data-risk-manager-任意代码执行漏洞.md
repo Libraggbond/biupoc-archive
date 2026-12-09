@@ -3,6 +3,7 @@ title: IBM Data Risk Manager 任意代码执行漏洞
 cve: ''
 severity: 高危
 type: 使用硬编码凭据
+vendor: ''
 product: data_risk_manager
 published: '2020-05-08'
 poc: Not yet public

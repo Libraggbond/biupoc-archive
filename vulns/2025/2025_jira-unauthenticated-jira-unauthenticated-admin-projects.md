@@ -3,6 +3,7 @@ title: 'jira-unauthenticated: Jira Unauthenticated Admin Projects'
 cve: ''
 severity: 低危
 type: ''
+vendor: atlassian
 product: jira
 published: '2025-08-01'
 poc: Public

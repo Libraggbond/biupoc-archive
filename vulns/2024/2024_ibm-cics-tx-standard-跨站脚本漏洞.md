@@ -3,6 +3,7 @@ title: IBM CICS TX Standard 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM CICS TX Standard
 published: '2024-11-03'
 poc: Not yet public

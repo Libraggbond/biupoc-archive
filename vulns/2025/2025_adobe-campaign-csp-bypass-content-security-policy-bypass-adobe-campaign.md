@@ -3,6 +3,7 @@ title: 'adobe-campaign-csp-bypass: Content-Security-Policy Bypass - Adobe Campai
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: Adobe Campaign
 published: '2025-08-01'
 poc: Public

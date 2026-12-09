@@ -3,6 +3,7 @@ title: 'erb-erubi-erubis-oob: Erb OR Erubi OR Erubis - Out of Band Template Inje
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Erb Erubi Erubis Oob
 published: '2025-08-01'
 poc: Public

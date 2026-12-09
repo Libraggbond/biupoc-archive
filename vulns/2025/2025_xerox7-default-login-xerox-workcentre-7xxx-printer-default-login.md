@@ -3,6 +3,7 @@ title: 'xerox7-default-login: Xerox WorkCentre 7xxx Printer Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Xerox WorkCentre 7xxx Printer
 published: '2025-08-01'
 poc: Public

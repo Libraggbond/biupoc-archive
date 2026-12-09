@@ -3,6 +3,7 @@ title: AirCam IP 150CAM 摄像头默认口令漏洞
 cve: ''
 severity: 中危
 type: 两高一弱2025,默认口令
+vendor: ''
 product: AirCam IP 150CAM
 published: '2026-01-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 蓝凌OA UploadPic.aspx 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: landray
 product: 蓝凌EKP
 published: '2024-02-07'
 poc: Not yet public

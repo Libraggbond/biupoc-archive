@@ -3,6 +3,7 @@ title: Unibox路由器 /billing/logout.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: ''
 product: Unibox路由器
 published: '2025-04-29'
 poc: Not yet public

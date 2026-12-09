@@ -3,6 +3,7 @@ title: 'jupyter-notebook-unauthorized-access: Jupyter Notebook Unauthorized Acce
 cve: ''
 severity: 高危
 type: ''
+vendor: jupyter
 product: Jupyter Notebook
 published: '2025-08-01'
 poc: Public

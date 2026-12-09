@@ -3,6 +3,7 @@ title: 'vscode-mcp-json: Visual Studio Code MCP Configuration ("mcp.json") Expos
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Visual Studio Code
 published: '2026-01-16'
 poc: Public

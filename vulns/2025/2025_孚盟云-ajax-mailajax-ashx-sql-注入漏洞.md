@@ -3,6 +3,7 @@ title: 孚盟云 /Ajax/MailAjax.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱
+vendor: 孚盟云
 product: 孚盟云
 published: '2025-02-24'
 poc: Not yet public

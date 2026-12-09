@@ -3,6 +3,7 @@ title: 用友NC系统接口 link SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 用友
 product: 用友NC
 published: '2024-08-10'
 poc: Not yet public

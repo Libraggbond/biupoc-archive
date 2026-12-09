@@ -3,6 +3,7 @@ title: mmonit日志监控系统存在默认密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: mmonit
 published: '2022-01-10'
 poc: Not yet public

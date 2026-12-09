@@ -3,6 +3,7 @@ title: WMP1000视讯管理平台 /ajax/download.aspx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: WMP1000
 published: '2025-03-13'
 poc: Not yet public

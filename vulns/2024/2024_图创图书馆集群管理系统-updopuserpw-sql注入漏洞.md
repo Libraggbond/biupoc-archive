@@ -3,6 +3,7 @@ title: 图创图书馆集群管理系统 updOpuserPw SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 图创图书馆集群管理系统
 published: '2024-07-29'
 poc: Not yet public

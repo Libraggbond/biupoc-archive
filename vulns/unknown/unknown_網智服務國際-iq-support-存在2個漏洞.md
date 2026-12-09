@@ -3,6 +3,7 @@ title: 網智服務國際｜IQ-Support - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 網智服務國際IQ-Support
 published: ''
 poc: Not yet public

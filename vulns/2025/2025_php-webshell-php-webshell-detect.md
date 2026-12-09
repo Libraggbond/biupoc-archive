@@ -3,6 +3,7 @@ title: 'php-webshell: PHP Webshell - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: php-webshell
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Olaf Noehring的Search Engine Project 'pagenavigation.php' PHP远程文�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Gin
 published: '2006-08-11'
 poc: Not yet public

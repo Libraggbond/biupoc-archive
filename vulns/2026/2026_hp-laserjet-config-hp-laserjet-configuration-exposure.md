@@ -3,6 +3,7 @@ title: 'hp-laserjet-config: HP LaserJet Configuration Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: hp
 product: hp laserjet config
 published: '2026-01-27'
 poc: Public

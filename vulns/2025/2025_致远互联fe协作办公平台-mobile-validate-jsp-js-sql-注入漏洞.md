@@ -3,6 +3,7 @@ title: 致远互联FE协作办公平台 /mobile/validate.jsp;.js SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 致远
 product: 致远互联FE
 published: '2025-02-28'
 poc: Not yet public

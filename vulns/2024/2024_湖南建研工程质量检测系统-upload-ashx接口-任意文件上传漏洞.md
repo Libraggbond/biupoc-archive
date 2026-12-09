@@ -3,6 +3,7 @@ title: 湖南建研工程质量检测系统 upload.ashx接口 任意文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 湖南建研工程质量检测系统
 published: '2024-05-20'
 poc: Not yet public

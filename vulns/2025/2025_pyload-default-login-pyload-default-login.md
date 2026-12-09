@@ -3,6 +3,7 @@ title: 'pyload-default-login: PyLoad Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: pyload
 product: PyLoad
 published: '2025-08-01'
 poc: Public

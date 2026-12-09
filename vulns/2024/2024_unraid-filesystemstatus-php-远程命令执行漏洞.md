@@ -3,6 +3,7 @@ title: Unraid FileSystemStatus.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: unraid
 product: Unraid
 published: '2024-04-12 15:06:27'
 poc: Not yet public

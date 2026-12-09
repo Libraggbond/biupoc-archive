@@ -3,6 +3,7 @@ title: 金蝶云星空CommonFileServer任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 金蝶
 product: 金蝶云星空
 published: '2023-08-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'testrail-install: TestRail Installation Wizard'
 cve: ''
 severity: 高危
 type: ''
+vendor: gurock
 product: testrail-install
 published: '2025-08-01'
 poc: Public

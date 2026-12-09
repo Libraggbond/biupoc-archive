@@ -3,6 +3,7 @@ title: 百易云资产管理运营系统 /mobilefront/c/2.php 任意文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 百易
 product: 百易云资产管理运营系统
 published: '2024-11-21'
 poc: Not yet public

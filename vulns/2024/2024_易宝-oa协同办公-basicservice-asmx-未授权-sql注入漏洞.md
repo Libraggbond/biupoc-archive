@@ -3,6 +3,7 @@ title: 易宝 OA协同办公 BasicService.asmx 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 易宝
 product: 易宝OA
 published: '2024-08-21'
 poc: Not yet public

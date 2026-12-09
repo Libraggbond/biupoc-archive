@@ -3,6 +3,7 @@ title: Google Chrome PDFiumEngine RequestThumbnail 堆缓冲区溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: Google Chrome
 published: '2024-03-07'
 poc: Not yet public

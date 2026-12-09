@@ -3,6 +3,7 @@ title: 'gcloud-persistent-disks-suspended-vms: Persistent Disks Attached to Susp
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud persistent disks suspended vms
 published: '2025-08-01'
 poc: Public

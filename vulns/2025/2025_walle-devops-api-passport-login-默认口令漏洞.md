@@ -3,6 +3,7 @@ title: Walle Devops /api/passport/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令,两高一弱2025
+vendor: ''
 product: WalleDevops
 published: '2025-11-14'
 poc: Not yet public

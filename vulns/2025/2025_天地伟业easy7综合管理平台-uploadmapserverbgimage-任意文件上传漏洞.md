@@ -3,6 +3,7 @@ title: 天地伟业Easy7综合管理平台 uploadMapServerBgImage 任意文件�
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: 天地伟业
 product: Easy7综合管理平台
 published: '2025-11-04'
 poc: Not yet public

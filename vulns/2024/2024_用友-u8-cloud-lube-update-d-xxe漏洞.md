@@ -3,6 +3,7 @@ title: 用友 U8 Cloud lube.update.d XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-03-21 20:02:04'
 poc: Not yet public

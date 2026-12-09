@@ -3,6 +3,7 @@ title: 'node-ecstatic-listing: Node ecstatic Directory Listing'
 cve: ''
 severity: 低危
 type: ''
+vendor: ecstatic_project
 product: node-ecstatic-listing
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 停简单后台管理系统存在接口 GetList 未授权信息泄露
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: 停简单
 published: '2022-08-18'
 poc: Not yet public

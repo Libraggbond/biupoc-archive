@@ -3,6 +3,7 @@ title: VX Talent人事管理云存在前台任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: ''
 published: '2026-09-18'
 poc: Not yet public

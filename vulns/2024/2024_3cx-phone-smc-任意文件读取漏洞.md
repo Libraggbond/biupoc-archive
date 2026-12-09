@@ -3,6 +3,7 @@ title: 3CX Phone SMC 任意文件读取漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: 3CX Phone
 published: '2024-07-24'
 poc: Not yet public

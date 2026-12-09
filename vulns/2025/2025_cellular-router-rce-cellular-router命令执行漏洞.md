@@ -3,6 +3,7 @@ title: 'cellular-router-rce: Cellular Router命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cellular-router
 published: '2025-08-01'
 poc: Public

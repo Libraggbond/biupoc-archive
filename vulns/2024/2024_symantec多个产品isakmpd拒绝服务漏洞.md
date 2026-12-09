@@ -3,6 +3,7 @@ title: Symantec多个产品ISAKMPd拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: Symantec
 published: '2024-07-25'
 poc: Not yet public

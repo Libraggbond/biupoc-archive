@@ -3,6 +3,7 @@ title: Tomcat默认页面未删除
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: apache
 product: Tomcat
 published: '2021-01-19'
 poc: Not yet public

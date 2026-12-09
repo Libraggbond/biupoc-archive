@@ -3,6 +3,7 @@ title: 'pigcms-file-upload: PigCMS File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PigCMS File Upload
 published: '2025-08-01'
 poc: Public

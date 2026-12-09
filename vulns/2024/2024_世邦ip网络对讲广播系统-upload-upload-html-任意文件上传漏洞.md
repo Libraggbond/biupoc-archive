@@ -3,6 +3,7 @@ title: 世邦IP网络对讲广播系统 /upload/upload.html 任意文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 世邦IP网络对讲广播系统
 published: '2024-01-18'
 poc: Not yet public

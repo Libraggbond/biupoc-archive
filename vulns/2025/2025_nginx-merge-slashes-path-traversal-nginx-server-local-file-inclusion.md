@@ -3,6 +3,7 @@ title: 'nginx-merge-slashes-path-traversal: Nginx Server - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: f5
 product: nginx
 published: '2025-08-01'
 poc: Public

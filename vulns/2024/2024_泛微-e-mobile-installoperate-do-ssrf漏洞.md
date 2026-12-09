@@ -3,6 +3,7 @@ title: 泛微 E-Mobile installOperate.do SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2024-07-24'
 poc: Not yet public

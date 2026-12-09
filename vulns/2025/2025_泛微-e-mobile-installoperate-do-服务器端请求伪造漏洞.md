@@ -3,6 +3,7 @@ title: 泛微 E-Mobile /installOperate.do 服务器端请求伪造漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2025-08-22'
 poc: Not yet public

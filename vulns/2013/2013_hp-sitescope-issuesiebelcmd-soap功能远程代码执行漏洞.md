@@ -3,6 +3,7 @@ title: HP SiteScope issueSiebelCmd SOAP功能远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: HP SiteScope
 published: '2013-11-05'
 poc: Not yet public

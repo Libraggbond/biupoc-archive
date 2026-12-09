@@ -3,6 +3,7 @@ title: 'e-cology-e-office-officeserver-file-read: 泛微OA E-Office officeserver
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA E Office
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Openfire /setup/setup-/ 存在目录遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: igniterealtime
 product: Openfire
 published: '2009-03-24'
 poc: Not yet public

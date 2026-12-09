@@ -3,6 +3,7 @@ title: 'kubernetes-etcd-keys: Kubernetes etcd Keys - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Kubernetes etcd
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 誉龙数字执法记录仪管理平台 index.php 远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 譽龍數字执法記錄儀管理平臺
 published: '2024-09-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 企业微信 /cgi-bin/gateway/agentinfo 接口存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 企业微信
 published: '2023-08-12'
 poc: Not yet public

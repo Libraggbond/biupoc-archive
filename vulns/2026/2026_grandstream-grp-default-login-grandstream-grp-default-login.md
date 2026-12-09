@@ -3,6 +3,7 @@ title: 'grandstream-grp-default-login: Grandstream GRP - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: grandstream
 product: Grandstream GRP
 published: '2026-06-17'
 poc: Public

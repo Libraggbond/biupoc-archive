@@ -3,6 +3,7 @@ title: Linux kernel 安全漏洞
 cve: ''
 severity: 高危
 type: 漏洞导致的权限绕过
+vendor: ''
 product: linux_kernel
 published: '2023-09-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'google-api-private-key: Google Api Private Key'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: google-api-private-key
 published: '2025-08-01'
 poc: Public

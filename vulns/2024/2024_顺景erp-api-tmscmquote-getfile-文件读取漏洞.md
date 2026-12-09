@@ -3,6 +3,7 @@ title: 顺景ERP /api/TMScmQuote/GetFile 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 顺景ERP
 published: '2024-12-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: ASUS Control Center - Broken Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS Control Center
 published: ''
 poc: Not yet public

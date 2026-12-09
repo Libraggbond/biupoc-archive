@@ -3,6 +3,7 @@ title: Hundredrabbits Left 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Hundredrabbits Left
 published: '2023-01-21'
 poc: Not yet public

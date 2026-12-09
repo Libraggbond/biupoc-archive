@@ -3,6 +3,7 @@ title: 多款Adobe产品远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: adobe
 product: Adobe
 published: '2015-12-10'
 poc: Not yet public

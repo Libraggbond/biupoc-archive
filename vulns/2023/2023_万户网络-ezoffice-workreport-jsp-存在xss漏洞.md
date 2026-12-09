@@ -3,6 +3,7 @@ title: 万户网络-ezOFFICE workreport.jsp 存在XSS漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: 万户
 product: 万户网络ezOFFICE
 published: '2023-12-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jenkins-api-panel: Jenkins API Instance Detection Template'
 cve: ''
 severity: 低危
 type: ''
+vendor: jenkins
 product: jenkins-api-panel
 published: '2025-08-01'
 poc: Public

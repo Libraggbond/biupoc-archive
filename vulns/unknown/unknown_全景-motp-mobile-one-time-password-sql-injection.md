@@ -3,6 +3,7 @@ title: 全景 MOTP(Mobile One Time Password) - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全景MOTP
 published: ''
 poc: Not yet public

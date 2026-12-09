@@ -3,6 +3,7 @@ title: Apache JSPWiki WeblogPlugin 存储型XSS漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Gin
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 成都索贝数码科技股份有限公司融合媒体生产业务系统q
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 索贝
 product: 融合媒体生产业务系统
 published: '2026-03-11'
 poc: Not yet public

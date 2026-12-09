@@ -3,6 +3,7 @@ title: 泛微E-Cology ReceiveCCRequestByXml 存在XXE漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 泛微
 product: 泛微ECology
 published: '2025-02-19'
 poc: Not yet public

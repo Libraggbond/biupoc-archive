@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 /CDGServer3/dwr/call/plaincall/JL
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2025-11-14'
 poc: Not yet public

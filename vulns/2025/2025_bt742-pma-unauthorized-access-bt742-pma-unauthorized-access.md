@@ -3,6 +3,7 @@ title: 'bt742-pma-unauthorized-access: BT742 PMA Unauthorized Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: BT742 PMA
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 广联达LinkWorks GetDeptByDeptCode SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱
+vendor: 广联达
 product: 广联达LinkWorks
 published: '2024-09-14'
 poc: Not yet public

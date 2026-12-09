@@ -3,6 +3,7 @@ title: 'wp-googlemp3-lfi: WordPress Plugin CodeArt Google MP3 Player - File Disc
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Plugin CodeArt Google MP3 Player
 published: '2025-08-01'
 poc: Public

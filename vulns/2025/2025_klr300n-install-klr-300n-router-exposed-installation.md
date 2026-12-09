@@ -3,6 +3,7 @@ title: 'klr300n-install: KLR 300N Router - Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: klr300n-install
 published: '2025-08-01'
 poc: Public

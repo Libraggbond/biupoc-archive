@@ -3,6 +3,7 @@ title: 'ventrilo-config: Ventrilo Configuration File - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ventrilo-config
 published: '2025-08-01'
 poc: Public

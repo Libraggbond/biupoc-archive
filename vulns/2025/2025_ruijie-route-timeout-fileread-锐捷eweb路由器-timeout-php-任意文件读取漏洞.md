@@ -3,6 +3,7 @@ title: 'ruijie-route-timeout-fileread: 锐捷EWEB路由器 timeout.php 任意文
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: 锐捷EWEB路由器
 published: '2025-08-01'
 poc: Public

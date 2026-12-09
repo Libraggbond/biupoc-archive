@@ -3,6 +3,7 @@ title: Zyxel NAS fileuploadcgi 未授权 文件上传限制不当 可致远程�
 cve: ''
 severity: 严重
 type: 其它
+vendor: zyxel
 product: Zyxel
 published: '2024-06-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Deep Sea Electronics DSE855 存在弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: deep sea electronics
 product: Deep Sea Electronics DSE855
 published: '2025-03-25'
 poc: Not yet public

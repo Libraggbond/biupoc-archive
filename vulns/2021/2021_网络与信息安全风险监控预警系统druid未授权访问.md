@@ -3,6 +3,7 @@ title: 网络与信息安全风险监控预警系统druid未授权访问
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: apache
 product: 网络与信息安全风险监控预警系统druid
 published: '2021-02-02'
 poc: Not yet public

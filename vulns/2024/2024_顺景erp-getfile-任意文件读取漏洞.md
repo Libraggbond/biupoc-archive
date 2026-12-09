@@ -3,6 +3,7 @@ title: 顺景ERP GetFile 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 顺景ERP
 published: '2024-11-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Monitorr 1.7.6m - 任意用户注册
 cve: ''
 severity: 中危
 type: 任意用户注册
+vendor: monitorr
 product: Monitorr
 published: '2021-10-11'
 poc: Not yet public

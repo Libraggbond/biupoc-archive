@@ -3,6 +3,7 @@ title: 联奕统一身份认证平台getDataSource存在信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 联奕统一身份认证平台
 published: '2024-03-16'
 poc: Public

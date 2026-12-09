@@ -3,6 +3,7 @@ title: 速达软件 V+.net doSavePrintTpl SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 速达软件V+
 published: '2024-03-20'
 poc: Not yet public

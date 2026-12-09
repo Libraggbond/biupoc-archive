@@ -3,6 +3,7 @@ title: 'aic-intelligent-password-exposure: AIC Intelligent Campus System - Passw
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: AIC Intelligent Campus System
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'snyk-go-csp-bypass: Content-Security-Policy Bypass - Snyk Go'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Snyk Go
 published: '2025-08-01'
 poc: Public

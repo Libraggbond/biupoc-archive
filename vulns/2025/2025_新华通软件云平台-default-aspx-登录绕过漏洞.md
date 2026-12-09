@@ -3,6 +3,7 @@ title: 新华通软件云平台 Default.aspx 登录绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 新华通软件云平台
 published: '2025-07-14 16:29:53'
 poc: Not yet public

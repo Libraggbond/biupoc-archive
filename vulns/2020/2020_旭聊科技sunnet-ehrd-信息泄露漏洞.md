@@ -3,6 +3,7 @@ title: 旭聊科技Sunnet eHRD 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: Sunnet eHRD
 published: '2020-03-27'
 poc: Not yet public

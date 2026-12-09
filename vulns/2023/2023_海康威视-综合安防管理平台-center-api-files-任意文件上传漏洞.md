@@ -3,6 +3,7 @@ title: 海康威视-综合安防管理平台 /center/api/files 任意文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2023-07-26'
 poc: Not yet public

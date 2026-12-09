@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 wxLogin.do 敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 汉王
 product: 汉王e脸通 综合管理平台
 published: '2025-07-10 16:55:58'
 poc: Not yet public

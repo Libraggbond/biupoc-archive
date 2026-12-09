@@ -3,6 +3,7 @@ title: 用友 BIP ServiceDispatcher 接口远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 文件上传,代码执行
+vendor: 用友
 product: 用友BIP ServiceDispatcher
 published: '2024-01-30'
 poc: Not yet public

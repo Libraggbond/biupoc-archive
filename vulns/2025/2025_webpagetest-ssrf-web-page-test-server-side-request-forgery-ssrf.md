@@ -3,6 +3,7 @@ title: 'webpagetest-ssrf: Web Page Test - Server Side Request Forgery (SSRF)'
 cve: ''
 severity: 高危
 type: ''
+vendor: webpagetest
 product: Web Page Test
 published: '2025-08-01'
 poc: Public

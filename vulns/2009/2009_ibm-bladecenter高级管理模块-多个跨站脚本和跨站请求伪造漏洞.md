@@ -3,6 +3,7 @@ title: IBM BladeCenter高级管理模块 多个跨站脚本和跨站请求伪造
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM BladeCenter高级管理模块
 published: '2009-04-14'
 poc: Not yet public

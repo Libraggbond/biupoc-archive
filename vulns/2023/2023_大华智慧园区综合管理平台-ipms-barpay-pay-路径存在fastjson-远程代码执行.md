@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 /ipms/barpay/pay 路径存在FastJso
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2023-10-05'
 poc: Not yet public

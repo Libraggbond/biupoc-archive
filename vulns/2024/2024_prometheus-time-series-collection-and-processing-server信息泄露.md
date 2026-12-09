@@ -3,6 +3,7 @@ title: Prometheus Time Series Collection and Processing Server信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏,认证绕过/未认证
+vendor: ''
 product: Prometheus Time Series Collection and Processing Server
 published: '2024-02-29'
 poc: Not yet public

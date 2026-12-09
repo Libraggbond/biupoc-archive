@@ -3,6 +3,7 @@ title: Transmission Web Control未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Transmission Web Control
 published: '2021-03-24'
 poc: Not yet public

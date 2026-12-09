@@ -3,6 +3,7 @@ title: 梵志酒店人力资本ES管理平台ESDown.aspx 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 梵志酒店人力资本ES管理平台
 published: '2026-02-16'
 poc: Not yet public

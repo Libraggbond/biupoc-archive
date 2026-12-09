@@ -3,6 +3,7 @@ title: 蓝凌EIS智慧协同平台 /common/FI_SelEmp.aspx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2026-07-20'
 poc: Public

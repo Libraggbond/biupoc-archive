@@ -3,6 +3,7 @@ title: 'solarview-compact-xss: SolarView Compact 6.00 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: contec
 product: SolarView Compact
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Oracle Business Intelligence 不安全反序列化漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: oracle
 product: Oracle
 published: '2024-03-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和 OA协同办公 editeprint.aspx 未授权 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2024-09-06'
 poc: Not yet public

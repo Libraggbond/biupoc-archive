@@ -3,6 +3,7 @@ title: eYou邮件系统domain_logo.php命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: eYou
 published: '2024-04-03'
 poc: Not yet public

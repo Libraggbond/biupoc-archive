@@ -3,6 +3,7 @@ title: 'vmware-hcx-log4j-rce: VMware HCX - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: VMware HCX
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: VMware vCenter (7.0.2.00100) provider-logo SSRF
 cve: ''
 severity: 中危
 type: SSRF
+vendor: vmware
 product: VMware vCenter
 published: '2021-12-07'
 poc: Not yet public

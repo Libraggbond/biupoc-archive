@@ -3,6 +3,7 @@ title: 企业标准化管理系统OrderHandler接口存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-10-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: smanga漫画阅读系统任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: lkw199711
 product: Smanga
 published: '2023-09-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Jeecg commonController 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: jeecg
 product: Jeecg
 published: '2024-04-05'
 poc: Not yet public

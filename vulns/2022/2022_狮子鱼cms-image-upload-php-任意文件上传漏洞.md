@@ -3,6 +3,7 @@ title: 狮子鱼CMS image_upload.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 狮子鱼CMS
 published: '2022-04-26'
 poc: Not yet public

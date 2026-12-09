@@ -3,6 +3,7 @@ title: Dimix ERP办公系统 fileDownLoad 存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Dimix ERP
 published: '2024-06-21'
 poc: Not yet public

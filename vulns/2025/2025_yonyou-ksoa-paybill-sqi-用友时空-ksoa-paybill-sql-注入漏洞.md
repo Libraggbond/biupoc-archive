@@ -3,6 +3,7 @@ title: 'yonyou-ksoa-paybill-sqi: 用友时空 KSOA PayBill SQL 注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友时空KSOA PayBill
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 英飞达影像存档与通讯PACS系统INFINITT_PACS_WebJobUpload存在�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: INFINITT_PACS
 published: '2024-05-17'
 poc: Not yet public

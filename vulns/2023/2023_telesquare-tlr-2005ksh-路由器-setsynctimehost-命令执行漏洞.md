@@ -3,6 +3,7 @@ title: Telesquare TLR-2005Ksh 路由器 setSyncTimeHost 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: TelesquareTLR-2005Ksh路由器
 published: '2023-05-11'
 poc: Not yet public

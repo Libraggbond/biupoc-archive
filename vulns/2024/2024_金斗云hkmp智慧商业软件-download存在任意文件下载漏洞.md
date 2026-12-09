@@ -3,6 +3,7 @@ title: 金斗云HKMP智慧商业软件 download存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: 金斗云HKMP智慧商业软件
 published: '2024-07-11'
 poc: Not yet public

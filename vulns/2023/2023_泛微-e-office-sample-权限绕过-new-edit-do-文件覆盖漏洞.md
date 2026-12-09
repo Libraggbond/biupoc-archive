@@ -3,6 +3,7 @@ title: 泛微 E-Office sample 权限绕过 new_edit_do 文件覆盖漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 泛微
 product: 泛微E-Office
 published: '2023-10-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SailPoint IdentityIQ 访问控制不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: SailPoint IdentityIQ
 published: '2024-12-05'
 poc: Not yet public

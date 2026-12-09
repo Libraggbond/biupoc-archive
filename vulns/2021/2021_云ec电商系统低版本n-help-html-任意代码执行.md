@@ -3,6 +3,7 @@ title: 云ec电商系统低版本n-help.html-任意代码执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 云ec电商系统help.html
 published: '2021-01-19'
 poc: Not yet public

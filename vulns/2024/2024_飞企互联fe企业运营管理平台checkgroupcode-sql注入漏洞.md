@@ -3,6 +3,7 @@ title: 飞企互联FE企业运营管理平台checkGroupCode SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 飞企互联
 product: 飞企互联企业运营管理平台
 published: '2024-07-27'
 poc: Not yet public

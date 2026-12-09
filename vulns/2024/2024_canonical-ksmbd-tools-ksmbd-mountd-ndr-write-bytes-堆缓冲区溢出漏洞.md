@@ -3,6 +3,7 @@ title: Canonical ksmbd-tools ksmbd.mountd ndr_write_bytes 堆缓冲区溢出漏�
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Canonical ksmbd-tools
 published: '2024-03-21'
 poc: Not yet public

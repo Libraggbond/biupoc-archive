@@ -3,6 +3,7 @@ title: 上海迅饶自动化科技有限公司moudbus网关存在敏感信息泄
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: moudbus
 published: '2024-03-05'
 poc: Not yet public

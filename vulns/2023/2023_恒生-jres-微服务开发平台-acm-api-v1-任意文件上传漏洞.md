@@ -3,6 +3,7 @@ title: 恒生 JRES-微服务开发平台 /acm/api/v1/ 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 恒生JRES
 published: '2023-08-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'netsweeper-rxss: Netsweeper 4.0.9 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: netsweeper
 product: Netsweeper
 published: '2025-08-01'
 poc: Public

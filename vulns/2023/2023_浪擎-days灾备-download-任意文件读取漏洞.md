@@ -3,6 +3,7 @@ title: 浪擎 DAYS灾备 download 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 浪擎DAYS灾备
 published: '2023-07-05'
 poc: Not yet public

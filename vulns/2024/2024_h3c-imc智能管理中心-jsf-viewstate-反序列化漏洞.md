@@ -3,6 +3,7 @@ title: H3C iMC智能管理中心 JSF ViewState 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: H3C iMC
 published: '2024-08-07'
 poc: Not yet public

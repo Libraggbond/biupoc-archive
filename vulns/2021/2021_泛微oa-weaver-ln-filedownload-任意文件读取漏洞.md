@@ -3,6 +3,7 @@ title: 泛微OA /weaver/ln.FileDownload 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 泛微
 product: 泛微OA
 published: '2021-01-19'
 poc: Not yet public

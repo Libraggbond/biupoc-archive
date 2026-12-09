@@ -3,6 +3,7 @@ title: 'gcloud-gke-binary-authorization-disabled: GKE Clusters Without Binary Au
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke
 published: '2025-08-01'
 poc: Public

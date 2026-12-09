@@ -3,6 +3,7 @@ title: 'nodered-default-login: Node-Red - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: nodered
 product: Node Red
 published: '2025-08-01'
 poc: Public

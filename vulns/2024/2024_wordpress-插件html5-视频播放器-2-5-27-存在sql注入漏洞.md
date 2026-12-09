@@ -3,6 +3,7 @@ title: WordPress 插件HTML5 视频播放器 < 2.5.27 存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2024-07-08'
 poc: Not yet public

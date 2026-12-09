@@ -3,6 +3,7 @@ title: 万户OA officeserverservlet 接口存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 万户
 product: 万户OA
 published: '2022-07-28'
 poc: Not yet public

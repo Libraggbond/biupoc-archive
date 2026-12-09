@@ -3,6 +3,7 @@ title: 'ezservermonitor-exposure: eZ Server Monitor - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: eZ Server Monitor
 published: '2026-01-24'
 poc: Public

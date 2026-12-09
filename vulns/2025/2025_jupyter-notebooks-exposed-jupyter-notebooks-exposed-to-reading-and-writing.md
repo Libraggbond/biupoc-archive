@@ -3,6 +3,7 @@ title: 'jupyter-notebooks-exposed: Jupyter notebooks exposed to reading and writ
 cve: ''
 severity: 高危
 type: ''
+vendor: jupyter
 product: jupyter notebooks
 published: '2025-08-01'
 poc: Public

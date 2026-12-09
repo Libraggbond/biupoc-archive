@@ -3,6 +3,7 @@ title: 'gcloud-gke-release-channel-disabled: GKE Clusters Without Release Channe
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke
 published: '2025-08-01'
 poc: Public

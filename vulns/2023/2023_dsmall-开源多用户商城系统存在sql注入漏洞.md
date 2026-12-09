@@ -3,6 +3,7 @@ title: DSMall 开源多用户商城系统存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: DSMall
 published: '2023-09-27'
 poc: Not yet public

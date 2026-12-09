@@ -3,6 +3,7 @@ title: fastjson v1.2.47 反序列化漏洞
 cve: ''
 severity: 低危
 type: 远程命令执行
+vendor: ''
 product: JSON
 published: '2021-11-09'
 poc: Not yet public

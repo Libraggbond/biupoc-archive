@@ -3,6 +3,7 @@ title: 'jinpan-weichatcfg-disclosure: 金盘微信管理平台 getsysteminfo信�
 cve: ''
 severity: 高危
 type: ''
+vendor: 腾讯
 product: jinpanweichatcfg
 published: '2025-08-01'
 poc: Public

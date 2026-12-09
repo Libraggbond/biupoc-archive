@@ -3,6 +3,7 @@ title: Sapido 路由器  存在后门
 cve: ''
 severity: 严重
 type: 后门
+vendor: ''
 product: Sapido
 published: '2023-03-13'
 poc: Not yet public

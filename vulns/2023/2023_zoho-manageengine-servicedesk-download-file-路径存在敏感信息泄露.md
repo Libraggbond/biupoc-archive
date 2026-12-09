@@ -3,6 +3,7 @@ title: ZOHO ManageEngine ServiceDesk /download-file 路径存在敏感信息泄�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Gin
 published: '2023-03-27'
 poc: Not yet public

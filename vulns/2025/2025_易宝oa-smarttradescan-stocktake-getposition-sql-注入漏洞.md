@@ -3,6 +3,7 @@ title: 易宝OA /SmartTradeScan/StockTake/getPosition SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,AI,HW-2025
+vendor: 易宝
 product: 易宝OA
 published: '2025-07-03'
 poc: Not yet public

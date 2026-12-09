@@ -3,6 +3,7 @@ title: 上讯运维堡垒机 login 接口任意用户登录
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 上讯运维堡垒机
 published: '2024-08-09'
 poc: Public

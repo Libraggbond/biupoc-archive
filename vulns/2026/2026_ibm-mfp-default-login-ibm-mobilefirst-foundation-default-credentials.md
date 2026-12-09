@@ -3,6 +3,7 @@ title: 'ibm-mfp-default-login: IBM MobileFirst Foundation - Default Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: ibm
 product: IBM MobileFirst Foundation
 published: '2026-05-09'
 poc: Public

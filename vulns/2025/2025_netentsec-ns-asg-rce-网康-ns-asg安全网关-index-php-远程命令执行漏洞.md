@@ -3,6 +3,7 @@ title: 'netentsec-ns-asg-rce: 网康 NS-ASG安全网关 index.php 远程命令�
 cve: ''
 severity: 高危
 type: ''
+vendor: 网康
 product: 网康NS ASG安全网关
 published: '2025-08-01'
 poc: Public

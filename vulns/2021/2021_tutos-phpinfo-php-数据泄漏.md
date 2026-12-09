@@ -3,6 +3,7 @@ title: TUTOS phpinfo.php-数据泄漏
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: TUTOS
 published: '2021-01-19'
 poc: Not yet public

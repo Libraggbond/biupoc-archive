@@ -3,6 +3,7 @@ title: Gogs Gogs 未授权 命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: gogs
 product: Gogs
 published: '2025-12-11'
 poc: Not yet public

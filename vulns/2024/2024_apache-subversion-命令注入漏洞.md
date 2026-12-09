@@ -3,6 +3,7 @@ title: Apache Subversion 命令注入漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: apache
 product: Apache Subversion
 published: '2024-10-10'
 poc: Not yet public

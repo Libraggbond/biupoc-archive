@@ -3,6 +3,7 @@ title: Emerson XWEB 300D EVO upload.cgi 文件写入
 cve: ''
 severity: 严重
 type: 文件写入
+vendor: ''
 product: Emerson XWEB 300D
 published: '2023-09-11'
 poc: Not yet public

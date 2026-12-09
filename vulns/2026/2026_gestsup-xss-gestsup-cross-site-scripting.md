@@ -3,6 +3,7 @@ title: 'gestsup-xss: GestSup - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: gestsup
 product: GestSup
 published: '2026-08-18'
 poc: Public

@@ -3,6 +3,7 @@ title: php web stat v4.x.x -源码泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

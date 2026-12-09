@@ -3,6 +3,7 @@ title: ASIS login 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: asis
 product: ASIS
 published: '2025-04-15'
 poc: Not yet public

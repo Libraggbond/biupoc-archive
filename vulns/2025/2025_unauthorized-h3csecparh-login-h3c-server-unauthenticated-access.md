@@ -3,6 +3,7 @@ title: 'unauthorized-h3csecparh-login: H3C Server - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: h3c
 product: H3C Server
 published: '2025-08-01'
 poc: Public

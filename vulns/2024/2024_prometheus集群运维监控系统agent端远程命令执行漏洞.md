@@ -3,6 +3,7 @@ title: Prometheus集群运维监控系统Agent端远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: prometheus
 product: Prometheus
 published: '2024-08-06'
 poc: Not yet public

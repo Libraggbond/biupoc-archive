@@ -3,6 +3,7 @@ title: Jalios JPlatform SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Jalios JPlatform
 published: '2025-04-11'
 poc: Not yet public

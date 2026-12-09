@@ -3,6 +3,7 @@ title: 天问物业系统 /HM/M_Main/WorkGeneral/docfileDownLoad.aspx 任意文�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 天问
 product: 天问物业系统
 published: '2024-03-28'
 poc: Not yet public

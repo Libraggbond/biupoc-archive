@@ -3,6 +3,7 @@ title: 'namedprocess-exporter-metrics: Named Process Exporter'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Named Process Exporter
 published: '2025-08-01'
 poc: Public

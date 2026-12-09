@@ -3,6 +3,7 @@ title: 泛微OA Bsh 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 泛微
 product: 泛微OA
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 思迅商旗商业管理系统10 SetAiPosItemImage存在任意文件上�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 思迅商旗商业管理系统
 published: '2025-02-18'
 poc: Not yet public

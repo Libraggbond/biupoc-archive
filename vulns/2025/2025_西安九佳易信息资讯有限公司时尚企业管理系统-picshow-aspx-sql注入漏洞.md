@@ -3,6 +3,7 @@ title: 西安九佳易信息资讯有限公司时尚企业管理系统 PicShow.a
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 西安九佳易信息资讯有限公司时尚企业管理系统PicShow.aspx
 published: '2025-12-03'
 poc: Not yet public

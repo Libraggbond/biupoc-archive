@@ -3,6 +3,7 @@ title: WordPress plugin Poll Maker SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2024-10-28'
 poc: Not yet public

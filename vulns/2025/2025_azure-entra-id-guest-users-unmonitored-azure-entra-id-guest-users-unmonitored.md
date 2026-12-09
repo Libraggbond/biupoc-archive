@@ -3,6 +3,7 @@ title: 'azure-entra-id-guest-users-unmonitored: Azure Entra ID Guest Users Unmon
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Entra ID
 published: '2025-08-01'
 poc: Public

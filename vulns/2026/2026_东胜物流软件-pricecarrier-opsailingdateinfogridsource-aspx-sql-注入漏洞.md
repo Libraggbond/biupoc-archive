@@ -3,6 +3,7 @@ title: 东胜物流软件 /PriceCarrier/OpSailingDateInfoGridSource.aspx SQL 注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2026-07-20'
 poc: Not yet public

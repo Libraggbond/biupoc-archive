@@ -3,6 +3,7 @@ title: 金和OA sap-b1config-aspx 存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: 金和
 product: 金和OA
 published: '2023-12-15'
 poc: Not yet public

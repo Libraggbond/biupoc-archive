@@ -3,6 +3,7 @@ title: 用友FE协作办公平台treeXml-SQL注入A
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友FE协作办公平台
 published: '2021-01-19'
 poc: Not yet public

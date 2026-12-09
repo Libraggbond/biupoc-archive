@@ -3,6 +3,7 @@ title: 'nextjs-rsc-cache: Next.js - Cache Poisoning'
 cve: ''
 severity: 高危
 type: ''
+vendor: vercel
 product: Next.js
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 红帆OA /ioffice/prg/Mobile/Base/MobileBind.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 红帆
 product: 红帆OA
 published: '2025-11-07'
 poc: Not yet public

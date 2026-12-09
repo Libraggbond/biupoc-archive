@@ -3,6 +3,7 @@ title: Fckeditor 2.4.3 PHP环境下任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Fckeditor
 published: '2022-02-08'
 poc: Not yet public

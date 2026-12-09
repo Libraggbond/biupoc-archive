@@ -3,6 +3,7 @@ title: 海典供应商查询系统Controller.aspx处Sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 海典供应商查询系统
 published: '2021-08-31'
 poc: Not yet public

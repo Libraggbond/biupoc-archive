@@ -3,6 +3,7 @@ title: 华测监测预警系统 sysGroupEdit.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 华测监测预警系统
 published: '2025-05-13'
 poc: Public

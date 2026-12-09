@@ -3,6 +3,7 @@ title: 'cw-alarm-action-set: CloudWatch Alarm Action Not Set'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CloudWatch
 published: '2025-08-01'
 poc: Public

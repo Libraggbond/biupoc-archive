@@ -3,6 +3,7 @@ title: 金华迪加 现场大屏互动系统/mobile/qiandao.php存在未授权SQ
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 迪加现场大屏互动系统
 published: '2025-05-16'
 poc: Not yet public

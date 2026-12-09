@@ -3,6 +3,7 @@ title: 'aolynk-br304-default-password: 华为Aolynk BR304+ 智能安全路由器
 cve: ''
 severity: 高危
 type: ''
+vendor: 华为
 product: 华为Aolynk BR304+ 智能安全路由器
 published: '2025-08-01'
 poc: Public

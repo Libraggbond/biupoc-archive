@@ -3,6 +3,7 @@ title: 东胜物流软件 GetData 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件GetData
 published: '2026-03-21'
 poc: Not yet public

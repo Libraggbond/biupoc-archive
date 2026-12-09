@@ -3,6 +3,7 @@ title: 多款Takumi Yamada产品远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Takumi Yamada
 published: '2016-06-19'
 poc: Not yet public

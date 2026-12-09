@@ -3,6 +3,7 @@ title: Centreon Web Poller Resource SQl注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Centreon
 published: '2024-02-07'
 poc: Not yet public

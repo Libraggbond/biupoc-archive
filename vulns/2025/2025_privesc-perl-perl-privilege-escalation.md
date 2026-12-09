@@ -3,6 +3,7 @@ title: 'privesc-perl: Perl - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: perl
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 統睿科技 DVC 文件保險系統 - Use of Hard-coded Cryptographic Key
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 統睿科技DVC文件保險系統
 published: ''
 poc: Not yet public

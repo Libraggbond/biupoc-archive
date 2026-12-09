@@ -3,6 +3,7 @@ title: Hadoop YARN REST API 未授权访问导致远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Hadoop YARN
 published: '2022-06-15'
 poc: Not yet public

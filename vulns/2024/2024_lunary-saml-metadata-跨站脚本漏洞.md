@@ -3,6 +3,7 @@ title: Lunary SAML Metadata 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Lunary
 published: '2024-07-30'
 poc: Not yet public

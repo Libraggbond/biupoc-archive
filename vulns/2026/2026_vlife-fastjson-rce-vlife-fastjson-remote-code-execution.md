@@ -3,6 +3,7 @@ title: 'vlife-fastjson-rce: Vlife FastJSON - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: vlife
 product: Vlife FastJSON
 published: '2026-04-09'
 poc: Public

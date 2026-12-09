@@ -3,6 +3,7 @@ title: 'sam-file-access-control: SAM File Access Control Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: sam file access control
 published: '2025-08-01'
 poc: Public

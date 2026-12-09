@@ -3,6 +3,7 @@ title: VMware vCenter Server /provider-logo 路径存在SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: vmware
 product: VMware vCenter Server
 published: '2021-05-26'
 poc: Not yet public

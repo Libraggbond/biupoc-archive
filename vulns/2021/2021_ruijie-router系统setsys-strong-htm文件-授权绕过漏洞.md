@@ -3,6 +3,7 @@ title: ruijie router系统setsys_strong.htm文件-授权绕过漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: 锐捷
 product: ruijie router
 published: '2021-01-19'
 poc: Not yet public

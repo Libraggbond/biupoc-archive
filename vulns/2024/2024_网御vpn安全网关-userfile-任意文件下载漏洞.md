@@ -3,6 +3,7 @@ title: 网御VPN安全网关 UserFile 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 网御VPN安全网关
 published: '2024-09-20'
 poc: Not yet public

@@ -3,7 +3,8 @@ title: 'johnson-controls-default-login: Johnson Controls Frick Quantum HD Compre
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: johnson-controls
+product: frick-quantum-hd
 published: '2026-09-01'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：frick-quantum-hd
 - **收录日期**：2026-09-01
 - **PoC 状态**：Public
 

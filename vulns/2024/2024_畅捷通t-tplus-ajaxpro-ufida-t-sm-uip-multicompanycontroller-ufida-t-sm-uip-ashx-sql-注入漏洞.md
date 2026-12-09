@@ -3,6 +3,7 @@ title: 畅捷通T+ /tplus/ajaxpro/Ufida.T.SM.UIP.MultiCompanyController.Ufida.T.
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 用友
 product: 畅捷通
 published: '2024-08-16'
 poc: Not yet public

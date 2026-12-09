@@ -3,6 +3,7 @@ title: ClusterControl 文件读取漏洞
 cve: ''
 severity: 中危
 type: HW-2024,文件读取
+vendor: ''
 product: ClusterControl
 published: '2024-08-01'
 poc: Not yet public

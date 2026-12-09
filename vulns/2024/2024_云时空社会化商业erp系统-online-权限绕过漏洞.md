@@ -3,6 +3,7 @@ title: 云时空社会化商业ERP系统 online 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过,HW-2024
+vendor: ''
 product: 云时空社会化商业ERP系统online
 published: '2024-08-07'
 poc: Not yet public

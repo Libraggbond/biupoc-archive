@@ -3,6 +3,7 @@ title: iDocview upload 文件上传漏洞
 cve: ''
 severity: 中危
 type: 文件上传
+vendor: ''
 product: iDocview
 published: '2024-09-24'
 poc: Not yet public

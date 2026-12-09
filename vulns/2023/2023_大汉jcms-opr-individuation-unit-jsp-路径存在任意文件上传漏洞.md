@@ -3,6 +3,7 @@ title: 大汉JCMS /opr_individuation_unit.jsp 路径存在任意文件上传漏�
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 大汉JCMS
 published: '2023-03-23'
 poc: Not yet public

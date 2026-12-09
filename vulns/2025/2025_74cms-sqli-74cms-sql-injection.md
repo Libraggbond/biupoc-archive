@@ -3,6 +3,7 @@ title: '74cms-sqli: 74cms Sql Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 74 cms
 published: '2025-08-01'
 poc: Public

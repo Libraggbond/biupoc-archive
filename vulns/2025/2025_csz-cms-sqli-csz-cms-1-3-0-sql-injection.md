@@ -3,6 +3,7 @@ title: 'csz-cms-sqli: CSZ CMS 1.3.0 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CSZ CMS
 published: '2025-08-01'
 poc: Public

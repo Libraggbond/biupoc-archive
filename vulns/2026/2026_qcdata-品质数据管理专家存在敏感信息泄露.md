@@ -3,6 +3,7 @@ title: QCData 品质数据管理专家存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏,认证绕过/未认证
+vendor: ''
 product: QCData
 published: '2026-02-27'
 poc: Not yet public

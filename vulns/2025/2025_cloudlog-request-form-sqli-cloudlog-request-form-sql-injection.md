@@ -3,6 +3,7 @@ title: 'cloudlog-request-form-sqli: Cloudlog Request_form SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: magicbug
 product: Cloudlog
 published: '2025-08-01'
 poc: Public

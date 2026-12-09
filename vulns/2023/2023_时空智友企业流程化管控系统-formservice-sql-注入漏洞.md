@@ -3,6 +3,7 @@ title: 时空智友企业流程化管控系统 formservice SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 时空智友
 product: 时空智友企业流程化管控系统
 published: '2023-06-30'
 poc: Not yet public

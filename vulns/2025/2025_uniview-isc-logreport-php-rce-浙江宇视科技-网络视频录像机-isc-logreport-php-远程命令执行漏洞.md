@@ -3,6 +3,7 @@ title: 'uniview-isc-logreport-php-rce: 浙江宇视科技 网络视频录像机 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 浙江宇视科技 网络视频录像机
 published: '2025-08-01'
 poc: Public

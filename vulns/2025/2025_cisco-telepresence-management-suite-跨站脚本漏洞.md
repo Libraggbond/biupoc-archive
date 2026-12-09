@@ -3,6 +3,7 @@ title: Cisco TelePresence Management Suite 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: cisco
 product: Cisco TelePresence Management Suite
 published: '2025-03-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: DoceboLMS任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: DoceboLMS
 published: '2005-12-08'
 poc: Not yet public

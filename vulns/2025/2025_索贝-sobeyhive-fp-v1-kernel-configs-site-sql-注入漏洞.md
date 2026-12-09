@@ -3,6 +3,7 @@ title: 索贝 /sobeyhive-fp/v1/kernel/configs/site SQL 注入漏洞
 cve: ''
 severity: 严重
 type: AI,HW-2025,SQL注入
+vendor: 索贝
 product: 索贝
 published: '2025-07-14'
 poc: Not yet public

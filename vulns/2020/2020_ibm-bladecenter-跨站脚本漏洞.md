@@ -3,6 +3,7 @@ title: IBM BladeCenter 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM BladeCenter
 published: '2020-09-15'
 poc: Not yet public

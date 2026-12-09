@@ -3,6 +3,7 @@ title: 网康NS-ASG安全网关 /configsave/manufacture-default.tar.gz 信息泄
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 网康
 product: 网康NS-ASG
 published: '2023-10-23'
 poc: Not yet public

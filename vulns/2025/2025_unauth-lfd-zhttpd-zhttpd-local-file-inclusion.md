@@ -3,6 +3,7 @@ title: 'unauth-lfd-zhttpd: zhttpd - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: zhttpd
 published: '2025-08-01'
 poc: Public

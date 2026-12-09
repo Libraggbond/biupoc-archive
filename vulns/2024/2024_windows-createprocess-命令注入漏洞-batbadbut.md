@@ -3,6 +3,7 @@ title: Windows CreateProcess 命令注入漏洞 (BatBadBut)
 cve: ''
 severity: 高危
 type: Injection
+vendor: microsoft
 product: Windows
 published: '2024-05-31'
 poc: Not yet public

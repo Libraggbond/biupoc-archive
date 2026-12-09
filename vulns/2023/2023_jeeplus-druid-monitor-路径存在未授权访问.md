@@ -3,6 +3,7 @@ title: JeePlus Druid Monitor 路径存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: jeeplus
 product: JeePlus
 published: '2023-03-13'
 poc: Not yet public

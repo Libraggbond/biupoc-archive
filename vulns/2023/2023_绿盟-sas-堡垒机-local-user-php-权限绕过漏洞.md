@@ -3,6 +3,7 @@ title: 绿盟 SAS 堡垒机 local_user.php 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: 绿盟
 product: 绿盟SAS堡垒机
 published: '2023-08-12'
 poc: Not yet public

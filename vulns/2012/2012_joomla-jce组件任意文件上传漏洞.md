@@ -3,6 +3,7 @@ title: Joomla! JCE组件任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: joomla
 product: Joomla
 published: '2012-08-31'
 poc: Not yet public

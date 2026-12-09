@@ -3,6 +3,7 @@ title: Microsoft Outlook 安全漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: outlook
 published: '2023-06-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hsforms-csp-bypass: Content-Security-Policy Bypass - HSForms'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: hsforms
 published: '2025-08-01'
 poc: Public

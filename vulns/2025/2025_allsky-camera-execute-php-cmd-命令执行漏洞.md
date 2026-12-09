@@ -3,6 +3,7 @@ title: Allsky Camera /execute.php cmd 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Allsky Camera
 published: '2025-12-19'
 poc: Not yet public

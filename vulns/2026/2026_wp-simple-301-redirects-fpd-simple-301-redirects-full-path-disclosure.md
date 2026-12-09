@@ -3,6 +3,7 @@ title: 'wp-simple-301-redirects-fpd: Simple 301 Redirects - Full Path Disclosure
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: wp simple redirects
 published: '2026-01-08'
 poc: Public

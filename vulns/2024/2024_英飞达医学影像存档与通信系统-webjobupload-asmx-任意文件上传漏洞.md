@@ -3,6 +3,7 @@ title: 英飞达医学影像存档与通信系统 WebJobUpload.asmx 任意文件
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 英飞达医学影像存档与通信系统
 published: '2024-07-24'
 poc: Not yet public

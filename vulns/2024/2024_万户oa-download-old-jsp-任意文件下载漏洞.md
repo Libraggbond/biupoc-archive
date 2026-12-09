@@ -3,6 +3,7 @@ title: 万户OA download_old.jsp 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: 万户
 product: 万户OA
 published: '2024-08-19'
 poc: Not yet public

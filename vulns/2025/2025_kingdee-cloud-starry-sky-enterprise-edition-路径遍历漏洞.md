@@ -3,6 +3,7 @@ title: Kingdee Cloud-Starry-Sky Enterprise Edition 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: 金蝶
 product: Kingdee Cloud Starry Sky Enterprise Edition
 published: '2025-08-07 15:34:29'
 poc: Not yet public

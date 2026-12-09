@@ -3,6 +3,7 @@ title: Optilink 管理系统 /cgi/fsystem/upgrade.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: Optilink
 published: '2025-04-30'
 poc: Not yet public

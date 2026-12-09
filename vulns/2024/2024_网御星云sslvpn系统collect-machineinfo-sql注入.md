@@ -3,6 +3,7 @@ title: 网御星云SSLVPN系统collect_machineinfo SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 网御星云
 published: '2024-07-17'
 poc: Not yet public

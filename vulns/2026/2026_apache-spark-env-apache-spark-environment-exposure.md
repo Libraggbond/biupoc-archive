@@ -3,6 +3,7 @@ title: 'apache-spark-env: Apache Spark Environment - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Spark Environment
 published: '2026-01-16'
 poc: Public

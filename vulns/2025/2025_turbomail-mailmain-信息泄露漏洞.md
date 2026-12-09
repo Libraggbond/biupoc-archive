@@ -3,6 +3,7 @@ title: TurboMail mailmain 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: turbomail
 published: '2025-09-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友nc IPsndocExportToCrmService 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 用友
 product: 用友NC
 published: '2024-05-31'
 poc: Not yet public

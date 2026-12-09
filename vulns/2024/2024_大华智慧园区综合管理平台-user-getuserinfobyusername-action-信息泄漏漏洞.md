@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 user_getUserInfoByUserName.action �
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2024-08-02'
 poc: Not yet public

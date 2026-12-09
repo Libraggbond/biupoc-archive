@@ -3,6 +3,7 @@ title: 通达OA /export/doimport 接口存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 通达
 product: 通达OA
 published: '2023-06-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'privesc-lua: lua - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: lua
 published: '2025-08-01'
 poc: Public

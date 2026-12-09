@@ -3,6 +3,7 @@ title: 'chroma-api-exposure: ChromaDB - Unauthenticated API Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: chroma-core
 product: ChromaDB
 published: '2026-05-09'
 poc: Public

@@ -3,6 +3,7 @@ title: 'leadsec-acm-bottomframe-cgi-sqli: 网御 ACM 上网行为管理系统bot
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 网御ACM上网行为管理系统
 published: '2025-08-01'
 poc: Public

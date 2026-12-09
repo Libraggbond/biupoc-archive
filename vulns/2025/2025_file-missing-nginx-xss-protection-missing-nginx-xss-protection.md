@@ -3,6 +3,7 @@ title: 'file-missing-nginx-xss-protection: Missing Nginx XSS Protection'
 cve: ''
 severity: 高危
 type: ''
+vendor: f5
 product: Nginx
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Cisco Application Policy Infrastructure Controller Enterprise Module 远�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: cisco
 product: Cisco Application Policy Infrastructure Controller Enterprise Module
 published: '2016-08-19'
 poc: Not yet public

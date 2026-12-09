@@ -3,6 +3,7 @@ title: 'seaweedfs-unauth: SeaweedFS Filer - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SeaweedFS Filer
 published: '2026-07-31'
 poc: Public

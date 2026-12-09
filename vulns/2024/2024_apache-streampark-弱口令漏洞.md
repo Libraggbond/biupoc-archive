@@ -3,6 +3,7 @@ title: Apache StreamPark 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Apache StreamPark
 published: '2024-12-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ssh-default-logins: SSH - Default Logins'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ssh-default-logins
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Furbo狗狗攝影機 - Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Furbo狗狗攝影機
 published: ''
 poc: Not yet public

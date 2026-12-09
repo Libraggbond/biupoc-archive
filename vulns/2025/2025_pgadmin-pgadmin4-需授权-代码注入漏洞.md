@@ -3,6 +3,7 @@ title: PgAdmin PgAdmin4 需授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: PgAdmin PgAdmin4
 published: '2025-12-12'
 poc: Not yet public

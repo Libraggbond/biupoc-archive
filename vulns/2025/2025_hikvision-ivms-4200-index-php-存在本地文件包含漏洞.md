@@ -3,6 +3,7 @@ title: Hikvision iVMS 4200 index.php 存在本地文件包含漏洞
 cve: ''
 severity: 高危
 type: 本地文件包含
+vendor: 海康威视
 product: Hikvision iVMS 4200
 published: '2025-06-04'
 poc: Not yet public

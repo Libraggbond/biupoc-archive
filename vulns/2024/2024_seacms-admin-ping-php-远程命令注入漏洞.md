@@ -3,6 +3,7 @@ title: SeaCMS admin_ping.php 远程命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: SEACMS
 published: '2024-08-02'
 poc: Not yet public

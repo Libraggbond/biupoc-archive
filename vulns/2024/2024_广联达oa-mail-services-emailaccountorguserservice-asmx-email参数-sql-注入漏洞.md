@@ -3,6 +3,7 @@ title: 广联达OA /Mail/Services/EmailAccountOrgUserService.asmx email参数 SQ
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 广联达
 product: 广联达OA
 published: '2024-08-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'mcloud-installer: mCloud Panel - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: mcloud installer
 published: '2025-08-01'
 poc: Public

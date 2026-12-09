@@ -3,6 +3,7 @@ title: 'mailgun-api-key: Mailgun API Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Mailgun API Key
 published: '2025-08-01'
 poc: Public

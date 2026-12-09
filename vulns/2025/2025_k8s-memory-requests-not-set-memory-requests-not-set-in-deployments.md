@@ -3,6 +3,7 @@ title: 'k8s-memory-requests-not-set: Memory requests not set in Deployments'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s
 published: '2025-08-01'
 poc: Public

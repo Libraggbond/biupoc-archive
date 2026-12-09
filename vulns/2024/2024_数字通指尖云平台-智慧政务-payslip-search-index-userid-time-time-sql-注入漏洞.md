@@ -3,6 +3,7 @@ title: 数字通指尖云平台-智慧政务 /payslip/search/index/userid/time/t
 cve: ''
 severity: 高危
 type: SQL注入,HW-2024
+vendor: ''
 product: 数字通指尖云平台
 published: '2024-11-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: ikuai路由器2.x默认密码
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: ikuai路由器
 published: '2022-09-14'
 poc: Not yet public

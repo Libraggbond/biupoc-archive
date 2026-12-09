@@ -3,6 +3,7 @@ title: 网康 NS-ASG-SQL注入E
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 网康
 product: NS-ASG
 published: '2021-01-19'
 poc: Not yet public

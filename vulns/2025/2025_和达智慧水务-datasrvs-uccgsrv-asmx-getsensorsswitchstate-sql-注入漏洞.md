@@ -3,6 +3,7 @@ title: 和达智慧水务 /DataSrvs/UCCGSrv.asmx/GetSensorsSwitchState SQL 注�
 cve: ''
 severity: 严重
 type: AI,HW-2025,SQL注入
+vendor: ''
 product: 和达智慧水务
 published: '2025-07-07'
 poc: Not yet public

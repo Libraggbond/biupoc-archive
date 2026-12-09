@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统 /interlib/downLoad 任意文件下载
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Interlib
 published: '2025-03-13'
 poc: Not yet public

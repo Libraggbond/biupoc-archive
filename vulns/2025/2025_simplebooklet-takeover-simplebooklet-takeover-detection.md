@@ -3,6 +3,7 @@ title: 'simplebooklet-takeover: simplebooklet takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: simplebooklet
 published: '2025-08-01'
 poc: Public

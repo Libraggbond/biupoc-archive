@@ -3,6 +3,7 @@ title: Apache CloudStack 未授权 命令注入漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: apache
 product: Apache CloudStack
 published: '2024-07-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: VMware ESXi/Workstation VMCI堆溢出漏洞
 cve: ''
 severity: 严重
 type: 堆溢出
+vendor: vmware
 product: VMware ESXi Workstation
 published: '2025-03-04'
 poc: Not yet public

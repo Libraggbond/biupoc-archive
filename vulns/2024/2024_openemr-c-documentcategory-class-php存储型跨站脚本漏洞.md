@@ -3,6 +3,7 @@ title: OpenEMR C_DocumentCategory.class.php存储型跨站脚本漏洞
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: OpenEMR
 published: '2024-02-22'
 poc: Not yet public

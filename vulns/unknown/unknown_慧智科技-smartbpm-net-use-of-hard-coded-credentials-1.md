@@ -3,6 +3,7 @@ title: 慧智科技 SmartBPM.NET - Use of Hard-Coded Credentials - 1
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 慧智科技SmartBPM.NET
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Camunda BPM /camunda/api/admin/auth/user/default/login/welcome 默认口�
 cve: ''
 severity: 高危
 type: HW-2025,默认口令
+vendor: ''
 product: Camunda BPM
 published: '2025-07-03'
 poc: Not yet public

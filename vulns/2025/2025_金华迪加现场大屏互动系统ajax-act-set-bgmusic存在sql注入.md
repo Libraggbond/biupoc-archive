@@ -3,6 +3,7 @@ title: 金华迪加现场大屏互动系统ajax_act_set_bgmusic存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 迪加现场大屏互动系统
 published: '2025-03-28'
 poc: Not yet public

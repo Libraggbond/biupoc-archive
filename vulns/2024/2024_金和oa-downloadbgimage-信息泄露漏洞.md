@@ -3,6 +3,7 @@ title: 金和OA DownLoadBgImage 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 金和
 product: 金和OA
 published: '2024-07-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'weaviate-exposure: Weaviate - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: weaviate exposure
 published: '2025-08-01'
 poc: Public

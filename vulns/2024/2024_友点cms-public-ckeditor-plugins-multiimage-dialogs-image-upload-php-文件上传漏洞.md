@@ -3,6 +3,7 @@ title: 友点CMS /Public/ckeditor/plugins/multiimage/dialogs/image_upload.php �
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 友点CMS
 published: '2024-11-15'
 poc: Not yet public

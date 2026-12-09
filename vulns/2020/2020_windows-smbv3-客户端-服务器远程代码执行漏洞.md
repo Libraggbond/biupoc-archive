@@ -3,6 +3,7 @@ title: Windows SMBv3 客户端/服务器远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: microsoft
 product: Windows
 published: '2020-03-13'
 poc: Not yet public

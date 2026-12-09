@@ -3,6 +3,7 @@ title: 'laravel-pulse-unauth: Laravel Pulse - Unauthenticated Dashboard Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: laravel
 product: Laravel Pulse
 published: '2026-06-17'
 poc: Public

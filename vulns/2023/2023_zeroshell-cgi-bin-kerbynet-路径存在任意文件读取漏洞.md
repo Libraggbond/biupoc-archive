@@ -3,6 +3,7 @@ title: Zeroshell /cgi-bin/kerbynet 路径存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: zeroshell
 product: Zeroshell
 published: '2023-03-24'
 poc: Not yet public

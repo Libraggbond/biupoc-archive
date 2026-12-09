@@ -3,6 +3,7 @@ title: ChatNio /api/login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 两高一弱,默认口令
+vendor: ''
 product: ChatNio
 published: '2026-04-30'
 poc: Not yet public

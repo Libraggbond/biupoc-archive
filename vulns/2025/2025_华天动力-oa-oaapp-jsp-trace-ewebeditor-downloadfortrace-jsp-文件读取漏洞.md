@@ -3,6 +3,7 @@ title: 华天动力 OA /OAapp/jsp/trace_eWebEditor/downloadfortrace.jsp 文件�
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 华天动力
 product: 华天动力OA
 published: '2025-07-10'
 poc: Public

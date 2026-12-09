@@ -3,6 +3,7 @@ title: 'discourse-installer: Discourse Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: discourse
 product: discourse installer
 published: '2025-08-01'
 poc: Public

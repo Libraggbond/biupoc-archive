@@ -3,6 +3,7 @@ title: 明源云ERP GetMyKeywordListForDesign SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 明源云
 product: 明源云ERP
 published: '2024-12-16'
 poc: Not yet public

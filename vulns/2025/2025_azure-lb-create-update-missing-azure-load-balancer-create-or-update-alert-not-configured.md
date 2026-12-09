@@ -3,6 +3,7 @@ title: 'azure-lb-create-update-missing: Azure Load Balancer Create or Update Ale
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Load Balancer
 published: '2025-08-01'
 poc: Public

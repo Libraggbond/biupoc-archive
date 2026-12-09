@@ -3,6 +3,7 @@ title: 'ftp-service-running: FTP Service Running'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ftp service running
 published: '2025-08-01'
 poc: Public

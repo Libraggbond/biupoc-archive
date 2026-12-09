@@ -3,6 +3,7 @@ title: 网神SecGate 3600 / net_pro_keyword_import_save 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 网神SecGate
 published: '2025-04-01'
 poc: Not yet public

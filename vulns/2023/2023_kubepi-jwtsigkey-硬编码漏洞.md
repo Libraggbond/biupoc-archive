@@ -3,6 +3,7 @@ title: KubePi jwtsigkey 硬编码漏洞
 cve: ''
 severity: 严重
 type: 不安全的配置
+vendor: fit2cloud
 product: KubePi
 published: '2023-02-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 易宝OA-StockTake/IsPartNumber-存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 易宝
 product: 易宝OA-StockTake
 published: '2026-01-06'
 poc: Not yet public

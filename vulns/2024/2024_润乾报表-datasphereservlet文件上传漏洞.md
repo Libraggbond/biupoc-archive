@@ -3,6 +3,7 @@ title: 润乾报表 dataSphereServlet文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 润乾报表
 published: '2024-04-23'
 poc: Not yet public

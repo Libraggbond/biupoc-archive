@@ -3,6 +3,7 @@ title: Netgear ProSAFE Network Management System 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: netgear
 product: Netgear ProSAFE Network Management System
 published: '2024-05-17'
 poc: Not yet public

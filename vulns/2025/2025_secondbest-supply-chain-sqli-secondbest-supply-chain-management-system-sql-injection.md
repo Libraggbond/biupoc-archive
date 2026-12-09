@@ -3,6 +3,7 @@ title: 'secondbest-supply-chain-sqli: SecondBest Supply Chain Management System 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SecondBest Supply Chain Management System
 published: '2025-08-01'
 poc: Public

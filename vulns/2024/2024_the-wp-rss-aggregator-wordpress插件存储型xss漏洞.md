@@ -3,6 +3,7 @@ title: The WP RSS Aggregator WordPress插件存储型XSS漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WP RSS Aggregator
 published: '2024-02-22'
 poc: Not yet public

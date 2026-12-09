@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统 interlib3/service/sysop/updOpuserPw S
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Interlib
 published: '2024-04-29'
 poc: Not yet public

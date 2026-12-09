@@ -3,6 +3,7 @@ title: 'oauth-credentials-json: Oauth Credentials Json'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Oauth
 published: '2025-08-01'
 poc: Public

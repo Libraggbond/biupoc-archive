@@ -3,6 +3,7 @@ title: pkpmbs 建设工程质量监督系统 FileUpload.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: sigb
 product: PMB
 published: '2023-11-28'
 poc: Not yet public

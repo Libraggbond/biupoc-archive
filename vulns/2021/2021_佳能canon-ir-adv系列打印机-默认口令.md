@@ -3,6 +3,7 @@ title: 佳能Canon-iR-ADV系列打印机-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 佳能Canon-iR-ADV系列打印机
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'unauthenticated-alert-manager: Alert Manager - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: prometheus
 product: Alert Manager
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 友数聚科技-CPAS审计管理系统V4 /cpasm4/cpasList/findArchiveAppl
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: 友数聚科技CPAS审计管理系统V4
 published: '2026-07-24'
 poc: Not yet public

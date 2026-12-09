@@ -3,6 +3,7 @@ title: HCL AppScan Traffic Recorder 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: HCL AppScan Traffic Recorder
 published: '2025-03-20'
 poc: Not yet public

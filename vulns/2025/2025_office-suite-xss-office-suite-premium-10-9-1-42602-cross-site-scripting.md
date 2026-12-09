@@ -3,6 +3,7 @@ title: 'office-suite-xss: Office Suite Premium < 10.9.1.42602 - Cross-Site Scrip
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Office Suite Premium
 published: '2025-08-01'
 poc: Public

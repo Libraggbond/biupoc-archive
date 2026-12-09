@@ -3,6 +3,7 @@ title: 'kevinlab-hems-backdoor: KevinLAB HEMS - Backdoor Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: KevinLAB HEMS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Apache InLong 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载/读取
+vendor: apache
 product: Apache InLong
 published: '2024-01-10'
 poc: Not yet public

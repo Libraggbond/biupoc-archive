@@ -3,6 +3,7 @@ title: 'dahua-icc-backdoor-user: Dahua Intelligent IoT - Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: Dahua Intelligent IoT
 published: '2025-08-01'
 poc: Public

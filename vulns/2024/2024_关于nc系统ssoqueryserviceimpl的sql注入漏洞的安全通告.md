@@ -3,6 +3,7 @@ title: 关于NC系统SSOQueryServiceImpl的sql注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2024-12-16'
 poc: Not yet public

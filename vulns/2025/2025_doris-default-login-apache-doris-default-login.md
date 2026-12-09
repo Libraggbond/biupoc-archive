@@ -3,6 +3,7 @@ title: 'doris-default-login: Apache Doris - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Doris
 published: '2025-08-01'
 poc: Public

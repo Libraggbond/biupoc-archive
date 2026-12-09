@@ -3,6 +3,7 @@ title: 深科特LEAN /Handler/FileSync.ashx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 深科特
 product: 深科特LEAN
 published: '2026-01-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 大华DSS /portal/services/carQuery/getFaceRecognition/searchJson/{}/page
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 大华
 product: 大华DSS
 published: '2024-05-24'
 poc: Not yet public

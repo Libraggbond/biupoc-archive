@@ -3,6 +3,7 @@ title: SpringBlade 框架后台 export-user 路径 SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: spring
 product: SpringBlade
 published: '2023-06-12'
 poc: Not yet public

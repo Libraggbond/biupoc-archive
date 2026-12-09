@@ -3,6 +3,7 @@ title: Rockwell自动化互联组件工作台 XXE注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Rockwell自动化互联组件工作台
 published: '2024-04-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'nexus-repository-anonymous-access: Nexus Repository Manager - Anonymous 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Nexus Repository Manager
 published: '2025-12-12'
 poc: Public

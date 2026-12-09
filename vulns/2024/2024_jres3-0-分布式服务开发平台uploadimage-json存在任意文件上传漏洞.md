@@ -3,6 +3,7 @@ title: JRES3.0 分布式服务开发平台uploadImage.json存在任意文件上�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: JRES3.0分布式服务开发平台
 published: '2024-07-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FortiGateOS(飞塔系统)SSH后门
 cve: ''
 severity: 中危
 type: 后门
+vendor: ''
 product: FortiGateOS
 published: '2021-01-19'
 poc: Not yet public

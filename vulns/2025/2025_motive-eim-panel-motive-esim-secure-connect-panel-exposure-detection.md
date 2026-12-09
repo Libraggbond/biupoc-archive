@@ -3,6 +3,7 @@ title: 'motive-eim-panel: Motive eSIM Secure Connect Panel - Exposure Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: motive_software_solutions
 product: Motive eSIM Secure Connect Panel
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 天闻数媒名师工作室系统 fileTempDownload 存在文件读取漏�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 天闻数媒名师工作室系统
 published: '2025-03-21'
 poc: Not yet public

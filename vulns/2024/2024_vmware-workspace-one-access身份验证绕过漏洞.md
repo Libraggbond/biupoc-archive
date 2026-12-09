@@ -3,6 +3,7 @@ title: VMware Workspace ONE Access身份验证绕过漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: VMware Workspace ONE
 published: '2024-02-22'
 poc: Not yet public

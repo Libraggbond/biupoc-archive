@@ -3,6 +3,7 @@ title: 'eyelock-nano-lfd: EyeLock nano NXT 3.5 - Arbitrary File Retrieval'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EyeLock nano NXT
 published: '2025-08-01'
 poc: Public

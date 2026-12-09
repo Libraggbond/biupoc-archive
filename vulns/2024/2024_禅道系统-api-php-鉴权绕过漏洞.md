@@ -3,6 +3,7 @@ title: 禅道系统 api.php 鉴权绕过漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: 禅道
 product: 禅道系统
 published: '2024-05-09'
 poc: Not yet public

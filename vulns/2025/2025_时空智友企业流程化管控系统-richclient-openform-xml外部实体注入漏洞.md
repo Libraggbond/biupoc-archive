@@ -3,6 +3,7 @@ title: 时空智友企业流程化管控系统 richclient.openForm XML外部实�
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 时空智友
 product: 时空智友企业流程化管控系统
 published: '2025-07-25'
 poc: Not yet public

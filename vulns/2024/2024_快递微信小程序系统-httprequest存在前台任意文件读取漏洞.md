@@ -3,6 +3,7 @@ title: 快递微信小程序系统 httpRequest存在前台任意文件读取漏�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 快递微信小程序系统
 published: '2024-10-31'
 poc: Not yet public

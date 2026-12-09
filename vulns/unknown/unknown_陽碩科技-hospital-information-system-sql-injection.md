@@ -3,6 +3,7 @@ title: 陽碩科技｜Hospital Information System - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 陽碩科技Hospital Information System
 published: ''
 poc: Not yet public

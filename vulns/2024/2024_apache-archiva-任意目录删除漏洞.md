@@ -3,6 +3,7 @@ title: Apache Archiva 任意目录删除漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: apache
 product: Apache Archiva
 published: '2024-02-22'
 poc: Not yet public

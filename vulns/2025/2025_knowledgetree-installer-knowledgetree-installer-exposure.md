@@ -3,6 +3,7 @@ title: 'knowledgetree-installer: KnowledgeTree Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: knowledgetree
 product: KnowledgeTree Installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'umbraco-base-ssrf: Umbraco 8.14.1 - baseUrl Server-Side Request Forgery 
 cve: ''
 severity: 中危
 type: ''
+vendor: umbraco
 product: Umbraco
 published: '2025-08-01'
 poc: Public

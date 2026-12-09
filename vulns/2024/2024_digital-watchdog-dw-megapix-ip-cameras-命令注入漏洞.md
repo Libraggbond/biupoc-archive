@@ -3,6 +3,7 @@ title: Digital Watchdog DW MEGApix IP cameras 命令注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Digital Watchdog DW MEGApix
 published: '2024-02-22'
 poc: Not yet public

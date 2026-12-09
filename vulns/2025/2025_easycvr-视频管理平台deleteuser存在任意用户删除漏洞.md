@@ -3,6 +3,7 @@ title: EasyCVR 视频管理平台deleteuser存在任意用户删除漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: EasyCVR
 published: '2025-02-24'
 poc: Not yet public

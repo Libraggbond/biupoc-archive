@@ -3,6 +3,7 @@ title: 致远OA-帆软报表组件 dbcommit 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2025-07-25 14:11:12'
 poc: Not yet public

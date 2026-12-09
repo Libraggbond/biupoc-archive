@@ -3,6 +3,7 @@ title: 'springboot-heapdump: Spring Boot Actuator - Heap Dump Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: spring-boot-actuator-logview_project
 product: Spring Boot Actuator
 published: '2025-08-01'
 poc: Public

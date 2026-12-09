@@ -3,6 +3,7 @@ title: 上海汉傲电信科技有限公司 SmartDesk 存在文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: SmartDesk
 published: '2025-11-26'
 poc: Not yet public

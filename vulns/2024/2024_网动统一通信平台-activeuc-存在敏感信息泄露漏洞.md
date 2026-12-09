@@ -3,6 +3,7 @@ title: 网动统一通信平台（ActiveUC）存在敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: ActiveUC
 published: '2024-10-16'
 poc: Not yet public

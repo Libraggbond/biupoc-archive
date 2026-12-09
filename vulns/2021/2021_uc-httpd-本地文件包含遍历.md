@@ -3,6 +3,7 @@ title: uc_httpd-本地文件包含遍历
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: apache
 product: HTTP
 published: '2021-01-19'
 poc: Not yet public

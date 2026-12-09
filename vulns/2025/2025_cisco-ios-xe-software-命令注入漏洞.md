@@ -3,6 +3,7 @@ title: Cisco IOS XE Software 命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: cisco
 product: Cisco IOS XE Software
 published: '2025-10-22'
 poc: Not yet public

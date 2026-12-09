@@ -3,6 +3,7 @@ title: 'arcade-php-sqli: Arcade.php - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: arcade
 published: '2025-08-01'
 poc: Public

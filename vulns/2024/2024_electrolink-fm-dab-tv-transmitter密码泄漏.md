@@ -3,6 +3,7 @@ title: Electrolink FM/DAB/TV Transmitter密码泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Electrolink
 published: '2024-02-29'
 poc: Not yet public

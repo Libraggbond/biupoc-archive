@@ -3,6 +3,7 @@ title: ThinkPHP5拼团拼购系统avatar任意文件写入漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: php
 product: PHP
 published: '2024-07-26'
 poc: Not yet public

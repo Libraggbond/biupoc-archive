@@ -3,6 +3,7 @@ title: 仓储系统和物流管理系统Business_Upload.ashx存在任意文件�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 仓储系统和物流管理系统
 published: '2026-01-11'
 poc: Not yet public

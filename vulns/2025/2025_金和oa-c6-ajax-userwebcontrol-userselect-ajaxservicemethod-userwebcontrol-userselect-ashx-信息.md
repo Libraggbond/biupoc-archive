@@ -3,6 +3,7 @@ title: 金和OA /C6/ajax/UserWebControl.UserSelect.AjaxServiceMethod,UserWebCont
 cve: ''
 severity: 中危
 type: 信息泄露,两高一弱2025
+vendor: 金和
 product: 金和OA
 published: '2025-07-10'
 poc: Not yet public

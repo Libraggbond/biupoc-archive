@@ -3,6 +3,7 @@ title: 建文工程项目管理软件 /UserControl/FileUpload/FileUploadNew.ashx
 cve: ''
 severity: 严重
 type: 文件上传,两高一弱2025
+vendor: ''
 product: 建文工程项目管理软件
 published: '2025-08-29'
 poc: Not yet public

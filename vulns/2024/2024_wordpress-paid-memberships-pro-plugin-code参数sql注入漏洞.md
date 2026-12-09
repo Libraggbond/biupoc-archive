@@ -3,6 +3,7 @@ title: WordPress Paid Memberships Pro Plugin code参数SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-07'
 poc: Not yet public

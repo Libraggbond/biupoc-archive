@@ -3,6 +3,7 @@ title: 'wanhu-oa-downloadservlet-file-read: 万户OA DownloadServlet 任意文�
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: 万户OA DownloadServlet
 published: '2025-08-01'
 poc: Public

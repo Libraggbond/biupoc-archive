@@ -3,6 +3,7 @@ title: 湖南建研信息检测系统 FileUpload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 湖南建研信息检测系统
 published: '2023-12-28'
 poc: Not yet public

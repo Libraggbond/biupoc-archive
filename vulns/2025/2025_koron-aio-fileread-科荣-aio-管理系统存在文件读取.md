@@ -3,6 +3,7 @@ title: 'koron-aio-fileread: 科荣 AIO 管理系统存在文件读取'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 科荣AIO管理系统
 published: '2025-08-01'
 poc: Public

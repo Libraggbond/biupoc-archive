@@ -3,6 +3,7 @@ title: 红海云 /RedseaPlatform/submitStWasAssessDept/StWasAssessDept.mob SQL �
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 红海云
 product: 红海云
 published: '2026-02-06'
 poc: Not yet public

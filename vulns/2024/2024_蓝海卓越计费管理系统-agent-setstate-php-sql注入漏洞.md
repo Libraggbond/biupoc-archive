@@ -3,6 +3,7 @@ title: 蓝海卓越计费管理系统 agent_setstate.php SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 蓝海卓越计费管理系统
 published: '2024-05-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 电子证据管理系统-index.php存在SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-09-18'
 poc: Not yet public

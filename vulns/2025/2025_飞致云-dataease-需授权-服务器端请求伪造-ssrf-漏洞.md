@@ -3,6 +3,7 @@ title: 飞致云 Dataease 需授权 服务器端请求伪造(SSRF)漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: dataease
 product: 飞致云Dataease
 published: '2025-11-04'
 poc: Not yet public

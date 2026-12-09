@@ -3,6 +3,7 @@ title: 'esafenet-netsecconfigajax-sqli: Esafenet CDG NetSecConfigAjax - Sql Inje
 cve: ''
 severity: 高危
 type: ''
+vendor: esafenet
 product: esafenetnetsecconfigajax
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'emerson-intellislot-webcard: Emerson Network Power IntelliSlot Web Card 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Emerson Intellislot Webcard
 published: '2025-08-01'
 poc: Public

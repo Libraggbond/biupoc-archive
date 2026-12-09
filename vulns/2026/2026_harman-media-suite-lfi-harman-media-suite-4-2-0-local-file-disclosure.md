@@ -3,6 +3,7 @@ title: 'harman-media-suite-lfi: Harman Media Suite <= 4.2.0 - Local File Disclos
 cve: ''
 severity: 高危
 type: ''
+vendor: harman
 product: Harman Media Suite
 published: '2026-08-18'
 poc: Public

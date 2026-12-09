@@ -3,6 +3,7 @@ title: 'generic-xxe: Generic XML External Entity - (XXE)'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Generic
 published: '2025-08-01'
 poc: Public

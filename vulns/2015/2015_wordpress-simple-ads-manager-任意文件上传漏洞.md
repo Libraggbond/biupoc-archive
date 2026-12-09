@@ -3,6 +3,7 @@ title: WordPress Simple Ads Manager 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: wordpress
 product: WordPress
 published: '2015-04-21'
 poc: Not yet public

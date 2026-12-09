@@ -3,6 +3,7 @@ title: E-Weaver泛微协同办公系统calendar_page.php-数SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 泛微
 product: E Weavers
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-add-search-to-menu-fpd: WordPress Ivory Search - Full Path Disclosure
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Ivory Search
 published: '2026-01-16'
 poc: Public

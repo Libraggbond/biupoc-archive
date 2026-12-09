@@ -3,6 +3,7 @@ title: Cisco Catalyst SD-WAN身份验证绕过漏洞
 cve: ''
 severity: 严重
 type: 认证绕过/未认证
+vendor: cisco
 product: Cisco Catalyst SD-WAN
 published: '2026-04-07'
 poc: Not yet public

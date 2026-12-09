@@ -3,6 +3,7 @@ title: WordPress plugin WP All Import Pro 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: WP All Import Pro
 published: '2025-02-09'
 poc: Not yet public

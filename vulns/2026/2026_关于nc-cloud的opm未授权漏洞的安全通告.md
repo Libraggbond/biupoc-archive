@@ -3,6 +3,7 @@ title: 关于NC Cloud的opm未授权漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-11-17'
 poc: Not yet public

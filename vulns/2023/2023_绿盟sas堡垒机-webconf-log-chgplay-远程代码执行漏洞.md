@@ -3,6 +3,7 @@ title: 绿盟SAS堡垒机 /webconf/log/chgplay 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 绿盟
 product: 绿盟SAS堡垒机
 published: '2023-11-03'
 poc: Public

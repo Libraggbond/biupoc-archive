@@ -3,6 +3,7 @@ title: Oracle MySQL 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 条件竞争
+vendor: oracle
 product: Oracle
 published: '2016-12-14'
 poc: Not yet public

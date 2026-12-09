@@ -3,6 +3,7 @@ title: 金和OA-C6 /c6/Jhsoft.Web.dailytaskmanage/AddTask.aspx XML 外部实体�
 cve: ''
 severity: 高危
 type: HW-2025,XML外部实体注入
+vendor: 金和
 product: 金和OA
 published: '2025-07-28'
 poc: Public

@@ -3,6 +3,7 @@ title: Apache CloudStack 本地信息泄露漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: apache
 product: Apache CloudStack
 published: '2013-01-23'
 poc: Not yet public

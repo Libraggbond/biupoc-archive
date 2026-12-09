@@ -3,6 +3,7 @@ title: 英華達｜全家寶 Cloud - Insecure Direct Object Reference
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 英華達全家寶Cloud
 published: '2026-08-10'
 poc: Not yet public

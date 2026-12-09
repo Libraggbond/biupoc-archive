@@ -3,6 +3,7 @@ title: 'anonymous-sid-enumeration-enabled: Anonymous SID Enumeration Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: anonymous-sid-enumeration-enabled
 published: '2025-08-01'
 poc: Public

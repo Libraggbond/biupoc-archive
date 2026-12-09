@@ -3,6 +3,7 @@ title: OAuth2-Proxy 需授权 中和不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OAuth2-Proxy
 published: '2025-11-19'
 poc: Not yet public

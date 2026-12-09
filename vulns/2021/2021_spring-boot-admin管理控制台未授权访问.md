@@ -3,6 +3,7 @@ title: Spring Boot Admin管理控制台未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: spring
 product: Spring Boot Admin
 published: '2021-08-03'
 poc: Not yet public

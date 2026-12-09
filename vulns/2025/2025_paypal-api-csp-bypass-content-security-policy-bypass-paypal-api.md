@@ -3,6 +3,7 @@ title: 'paypal-api-csp-bypass: Content-Security-Policy Bypass - PayPal API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: PayPal API
 published: '2025-08-01'
 poc: Public

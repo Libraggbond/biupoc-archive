@@ -3,6 +3,7 @@ title: Windows GDI 信息泄漏漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: microsoft
 product: windows_rt_8.1
 published: '2019-07-09'
 poc: Not yet public

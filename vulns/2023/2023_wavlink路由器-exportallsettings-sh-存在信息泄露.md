@@ -3,6 +3,7 @@ title: wavlink路由器 ExportAllSettings.sh 存在信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: wavlink路由器
 published: '2023-04-21'
 poc: Not yet public

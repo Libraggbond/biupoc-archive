@@ -3,6 +3,7 @@ title: Crawlab /users 任意管理用户创建漏洞
 cve: ''
 severity: 高危
 type: 任意用户注册
+vendor: ''
 product: Crawlab
 published: '2022-03-09'
 poc: Not yet public

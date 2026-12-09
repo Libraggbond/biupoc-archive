@@ -3,6 +3,7 @@ title: WebKit 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: WebKit
 published: '2012-11-04'
 poc: Not yet public

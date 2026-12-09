@@ -3,6 +3,7 @@ title: ITGuard-Manager管理软件drknow.cgi-命令注入
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: ''
 product: ITGuardManager
 published: '2021-01-19'
 poc: Not yet public

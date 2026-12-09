@@ -3,6 +3,7 @@ title: Envoy Passport信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息明文存储
+vendor: ''
 product: Envoy Passport
 published: '2019-03-21'
 poc: Not yet public

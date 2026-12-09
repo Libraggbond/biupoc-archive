@@ -3,6 +3,7 @@ title: 多款路由器交换机设备 syscmd 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: syscmd
 published: '2024-02-07'
 poc: Not yet public

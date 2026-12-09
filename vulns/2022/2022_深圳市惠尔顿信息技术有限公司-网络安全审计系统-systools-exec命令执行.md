@@ -3,6 +3,7 @@ title: 深圳市惠尔顿信息技术有限公司-网络安全审计系统 systo
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 深圳市惠尔顿信息技术有限公司网络安全审计系统
 published: '2022-10-14'
 poc: Not yet public

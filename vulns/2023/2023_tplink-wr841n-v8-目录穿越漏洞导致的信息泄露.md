@@ -3,6 +3,7 @@ title: TPLINK WR841n v8 目录穿越漏洞导致的信息泄露
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: tp-link
 product: TPLINK WR841n v8
 published: '2023-11-28'
 poc: Not yet public

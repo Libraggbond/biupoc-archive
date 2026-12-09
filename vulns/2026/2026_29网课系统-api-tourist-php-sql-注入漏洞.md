@@ -3,6 +3,7 @@ title: 29网课系统 /api/tourist.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: 29网课系统
 published: '2026-05-15'
 poc: Not yet public

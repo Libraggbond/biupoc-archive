@@ -3,6 +3,7 @@ title: 'getsimple-installation: GetSimple CMS - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: get-simple.
 product: GetSimple CMS
 published: '2025-08-01'
 poc: Public

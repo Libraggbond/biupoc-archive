@@ -3,6 +3,7 @@ title: 浪擎 DAYS灾备 execp2vbackup 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: execp2vbackup
 published: '2024-04-07'
 poc: Not yet public

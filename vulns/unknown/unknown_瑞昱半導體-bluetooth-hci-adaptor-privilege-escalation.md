@@ -3,6 +3,7 @@ title: 瑞昱半導體 Bluetooth HCI Adaptor - Privilege Escalation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 瑞昱半導體Bluetooth HCI Adaptor
 published: ''
 poc: Not yet public

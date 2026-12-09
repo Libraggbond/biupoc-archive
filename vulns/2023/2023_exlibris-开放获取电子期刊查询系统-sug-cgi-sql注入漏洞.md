@@ -3,6 +3,7 @@ title: Exlibris 开放获取电子期刊查询系统 sug.cgi SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Exlibris
 published: '2023-10-10'
 poc: Not yet public

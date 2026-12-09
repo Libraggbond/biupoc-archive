@@ -3,6 +3,7 @@ title: YonBIP旗舰版用户认证逻辑绕过问题的风险通告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: YonBIP旗舰版
 published: '2025-07-10'
 poc: Not yet public

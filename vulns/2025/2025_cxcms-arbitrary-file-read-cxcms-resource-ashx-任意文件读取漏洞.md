@@ -3,6 +3,7 @@ title: 'cxcms-arbitrary-file-read: CxCMS Resource.ashx 任意文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CxCMS
 published: '2025-08-01'
 poc: Public

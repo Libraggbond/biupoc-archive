@@ -3,6 +3,7 @@ title: 'esafenet-cdg-default-login: Esafenet CDG - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: esafenet
 product: Esafenet CDG
 published: '2025-08-01'
 poc: Public

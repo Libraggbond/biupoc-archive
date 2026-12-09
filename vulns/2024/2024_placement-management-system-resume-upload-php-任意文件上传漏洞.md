@@ -3,6 +3,7 @@ title: Placement Management System /resume_upload.php 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: Placement Management System
 published: '2024-08-06'
 poc: Not yet public

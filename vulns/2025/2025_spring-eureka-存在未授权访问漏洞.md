@@ -3,6 +3,7 @@ title: spring eureka 存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: spring
 product: spring eureka
 published: '2025-05-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 智邦国际ERP GetPersonalSealData.ashx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 智邦国际ERP
 published: '2024-07-27'
 poc: Not yet public

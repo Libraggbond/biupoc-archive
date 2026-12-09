@@ -3,6 +3,7 @@ title: 'gcloud-vm-disk-autodelete-enabled: Auto-Delete Not Disabled for VM Insta
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

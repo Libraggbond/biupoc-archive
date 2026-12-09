@@ -3,6 +3,7 @@ title: 'jupyter-notebook-rce: Jupyter Notebook RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: jupyter
 product: jupyter notebook
 published: '2025-08-01'
 poc: Public

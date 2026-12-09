@@ -3,6 +3,7 @@ title: 铭万B2B门户 SupplyList.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 铭万B2B门户
 published: '2021-01-19'
 poc: Not yet public

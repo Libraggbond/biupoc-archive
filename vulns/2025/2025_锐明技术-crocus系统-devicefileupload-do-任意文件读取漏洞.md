@@ -3,6 +3,7 @@ title: 锐明技术 Crocus系统 DeviceFileUpload.do 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: ''
 product: crocus
 published: '2025-11-26'
 poc: Not yet public

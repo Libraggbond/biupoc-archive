@@ -3,6 +3,7 @@ title: Linksys路由器多个命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Linksys
 published: '2024-02-07'
 poc: Not yet public

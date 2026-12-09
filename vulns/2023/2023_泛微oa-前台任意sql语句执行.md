@@ -3,6 +3,7 @@ title: 泛微OA 前台任意SQL语句执行
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微OA
 published: '2023-07-06'
 poc: Not yet public

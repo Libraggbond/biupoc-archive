@@ -3,6 +3,7 @@ title: 'blockchain-rpc-txpool-exposed: Blockchain RPC - txpool_content Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Blockchain RPC
 published: '2026-04-09'
 poc: Public

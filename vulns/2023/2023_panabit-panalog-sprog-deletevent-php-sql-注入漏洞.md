@@ -3,6 +3,7 @@ title: Panabit Panalog sprog_deletevent.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Panabit Panalog
 published: '2023-11-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: EasyCVR存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: EasyCVR
 published: '2023-07-03'
 poc: Not yet public

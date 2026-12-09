@@ -3,6 +3,7 @@ title: 建文工程管理系统 ProjectMap SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 建文工程管理系统
 published: '2025-12-15'
 poc: Not yet public

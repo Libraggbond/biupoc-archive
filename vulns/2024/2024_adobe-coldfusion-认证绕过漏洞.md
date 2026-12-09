@@ -3,6 +3,7 @@ title: Adobe ColdFusion 认证绕过漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: adobe
 product: Adobe ColdFusion
 published: '2024-02-22'
 poc: Not yet public

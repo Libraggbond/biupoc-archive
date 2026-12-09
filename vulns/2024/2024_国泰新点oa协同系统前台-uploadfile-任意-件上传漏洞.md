@@ -3,6 +3,7 @@ title: 国泰新点oa协同系统前台 uploadFile 任意⽂件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 国泰新点oa协同系统
 published: '2024-07-17'
 poc: Not yet public

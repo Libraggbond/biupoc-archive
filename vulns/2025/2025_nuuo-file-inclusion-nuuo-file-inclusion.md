@@ -3,6 +3,7 @@ title: 'nuuo-file-inclusion: Nuuo file inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: nuuo-file-inclusion
 published: '2025-08-01'
 poc: Public

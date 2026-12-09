@@ -3,6 +3,7 @@ title: I Doc View在线文档预览系统远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Doc View
 published: '2024-04-03'
 poc: Not yet public

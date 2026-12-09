@@ -3,6 +3,7 @@ title: Ghost CMS static-theme.js 目录遍历漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Ghost
 published: '2024-02-07'
 poc: Not yet public

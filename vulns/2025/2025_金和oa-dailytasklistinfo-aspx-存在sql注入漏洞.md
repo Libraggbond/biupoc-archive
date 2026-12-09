@@ -3,6 +3,7 @@ title: 金和OA DailyTaskListInfo.aspx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2025-07-24'
 poc: Not yet public

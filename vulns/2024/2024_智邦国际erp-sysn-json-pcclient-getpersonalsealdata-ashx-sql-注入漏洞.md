@@ -3,6 +3,7 @@ title: 智邦国际ERP /SYSN/json/pcclient/GetPersonalSealData.ashx SQL 注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智邦国际ERP
 published: '2024-06-21'
 poc: Not yet public

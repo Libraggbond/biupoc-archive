@@ -3,6 +3,7 @@ title: 'wordpress-imsanity-fpd: WordPress Plugin Imsanity - Full Path Disclosure
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WordPress Plugin Imsanity
 published: '2026-01-08'
 poc: Public

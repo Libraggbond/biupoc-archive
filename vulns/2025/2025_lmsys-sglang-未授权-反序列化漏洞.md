@@ -3,6 +3,7 @@ title: Lmsys Sglang 未授权 反序列化漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Lmsys Sglang
 published: '2025-10-29'
 poc: Not yet public

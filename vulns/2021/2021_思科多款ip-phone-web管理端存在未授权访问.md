@@ -3,6 +3,7 @@ title: 思科多款IP PHONE web管理端存在未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: IP PHONE
 published: '2021-08-04'
 poc: Not yet public

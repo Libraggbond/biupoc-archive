@@ -3,6 +3,7 @@ title: e-cology OA 数据库配置信息泄露漏
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: 泛微
 product: e-cology OA
 published: '2021-01-19'
 poc: Not yet public

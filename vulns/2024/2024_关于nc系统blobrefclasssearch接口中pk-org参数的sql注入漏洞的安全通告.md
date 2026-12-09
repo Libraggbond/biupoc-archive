@@ -3,6 +3,7 @@ title: 关于NC系统blobRefClassSearch接口中pk_org参数的sql注入漏洞�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2024-07-18'
 poc: Not yet public

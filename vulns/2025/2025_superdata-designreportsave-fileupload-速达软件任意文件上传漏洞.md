@@ -3,6 +3,7 @@ title: 'superdata-designreportsave-fileupload: 速达软件任意文件上传漏
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 速达软件
 published: '2025-08-01'
 poc: Public

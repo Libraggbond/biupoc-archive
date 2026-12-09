@@ -3,6 +3,7 @@ title: 'adminset-panel: Adminset Login Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: adminset
 published: '2025-08-01'
 poc: Public

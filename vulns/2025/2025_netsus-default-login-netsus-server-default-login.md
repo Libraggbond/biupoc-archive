@@ -3,6 +3,7 @@ title: 'netsus-default-login: NetSUS Server Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NetSUS
 published: '2025-08-01'
 poc: Public

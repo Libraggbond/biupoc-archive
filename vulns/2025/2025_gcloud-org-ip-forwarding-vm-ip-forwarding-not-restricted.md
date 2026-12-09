@@ -3,6 +3,7 @@ title: 'gcloud-org-ip-forwarding: VM IP Forwarding Not Restricted'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud org ip forwarding
 published: '2025-08-01'
 poc: Public

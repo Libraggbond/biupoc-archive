@@ -3,6 +3,7 @@ title: Ryan Dahl Deno 命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ryan Dahl Deno
 published: '2025-10-10'
 poc: Not yet public

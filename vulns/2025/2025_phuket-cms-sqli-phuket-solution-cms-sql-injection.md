@@ -3,6 +3,7 @@ title: 'phuket-cms-sqli: Phuket Solution CMS - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Phuket Solution CMS
 published: '2025-08-01'
 poc: Public

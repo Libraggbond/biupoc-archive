@@ -3,6 +3,7 @@ title: 易宝OA StockIn/GetData存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 易宝
 product: 易宝OA
 published: '2023-11-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WVP-GB28181摄像头管理平台 /doc.html 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问,信息泄露
+vendor: ''
 product: 摄像头管理平台
 published: '2025-04-30'
 poc: Not yet public

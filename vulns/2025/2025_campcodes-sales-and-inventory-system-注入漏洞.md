@@ -3,6 +3,7 @@ title: CampCodes Sales and Inventory System 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: CampCodes Sales and Inventory System
 published: '2025-07-16 00:07:14'
 poc: Not yet public

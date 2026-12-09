@@ -3,6 +3,7 @@ title: Google Chrome Visual 释放后利用漏洞
 cve: ''
 severity: 严重
 type: 其它
+vendor: ''
 product: Google Chrome
 published: '2024-05-11'
 poc: Not yet public

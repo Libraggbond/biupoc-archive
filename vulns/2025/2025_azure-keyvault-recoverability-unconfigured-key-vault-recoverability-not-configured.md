@@ -3,6 +3,7 @@ title: 'azure-keyvault-recoverability-unconfigured: Key Vault Recoverability Not
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Key Vault
 published: '2025-08-01'
 poc: Public

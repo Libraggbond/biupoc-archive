@@ -3,6 +3,7 @@ title: 'ntopng-auth-bypass: Ntopng Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: ntop
 product: ntopng
 published: '2026-08-18'
 poc: Public

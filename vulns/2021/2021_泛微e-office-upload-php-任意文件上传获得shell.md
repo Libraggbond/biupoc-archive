@@ -3,6 +3,7 @@ title: 泛微E-office upload.php-任意文件上传获得Shell
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 泛微
 product: 泛微EOffice
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友 NC OAUserQryServlet 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 用友NC
 published: '2024-04-28'
 poc: Not yet public

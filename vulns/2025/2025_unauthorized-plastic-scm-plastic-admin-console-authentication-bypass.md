@@ -3,6 +3,7 @@ title: 'unauthorized-plastic-scm: Plastic Admin Console - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Plastic SCM
 published: '2025-08-01'
 poc: Public

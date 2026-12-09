@@ -3,6 +3,7 @@ title: SCADA-PLC-未鉴权访问
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: SCADA PLC
 published: '2021-01-19'
 poc: Not yet public

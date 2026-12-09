@@ -3,6 +3,7 @@ title: 'yonyou-u9-patchfile-fileupload: 用友U9 PatchFile.asmx接口任意文�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2025-08-01'
 poc: Public

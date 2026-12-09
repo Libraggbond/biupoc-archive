@@ -3,6 +3,7 @@ title: 用友NC及NC Cloud系统 Login 任意文件上传与读取漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友NC
 published: '2025-07-14 17:19:57'
 poc: Not yet public

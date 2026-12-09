@@ -3,6 +3,7 @@ title: 锐捷login.php cycleLogin Cli命令注入
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: 锐捷
 product: 锐捷
 published: '2021-09-24'
 poc: Not yet public

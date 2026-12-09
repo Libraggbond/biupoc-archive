@@ -3,6 +3,7 @@ title: AgentSyste 代理商管理系统 /login.action 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,HW-2025
+vendor: ''
 product: AgentSyste
 published: '2025-07-02'
 poc: Not yet public

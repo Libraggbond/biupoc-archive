@@ -3,6 +3,7 @@ title: 華苓科技 Agentflow - Account Lockout Bypass
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 華苓科技Agentflow
 published: ''
 poc: Not yet public

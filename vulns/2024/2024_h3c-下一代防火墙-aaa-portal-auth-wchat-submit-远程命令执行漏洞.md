@@ -3,6 +3,7 @@ title: H3C 下一代防火墙 aaa_portal_auth_wchat_submit 远程命令执行漏
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 下一代防火墙
 published: '2024-04-23 17:53:41'
 poc: Not yet public

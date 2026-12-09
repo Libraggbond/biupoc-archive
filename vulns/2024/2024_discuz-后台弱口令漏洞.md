@@ -3,6 +3,7 @@ title: Discuz 后台弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Discuz
 published: '2024-06-14'
 poc: Not yet public

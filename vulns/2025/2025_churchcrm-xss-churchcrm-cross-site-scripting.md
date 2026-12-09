@@ -3,6 +3,7 @@ title: 'churchcrm-xss: ChurchCRM - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: churchcrm
 product: ChurchCRM
 published: '2025-08-01'
 poc: Public

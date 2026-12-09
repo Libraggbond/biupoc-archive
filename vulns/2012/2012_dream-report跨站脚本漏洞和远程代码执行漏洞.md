@@ -3,6 +3,7 @@ title: Dream Report跨站脚本漏洞和远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Dream Report
 published: '2012-02-11'
 poc: Not yet public

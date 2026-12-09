@@ -3,6 +3,7 @@ title: 用友 U8Cloud /u8cloud/api/hrta/returnaway/submit SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友U8Cloud
 published: '2025-12-12'
 poc: Not yet public

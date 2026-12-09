@@ -3,6 +3,7 @@ title: 用友A++ selectdatasourceinfo 敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: 用友
 product: 用友A++
 published: '2024-03-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 's3-public-read: S3 Bucket with Public READ Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: s3
 published: '2025-08-01'
 poc: Public

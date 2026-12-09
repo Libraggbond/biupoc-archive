@@ -3,6 +3,7 @@ title: FytSoaCms 存在权限绕过漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: FytSoaCms
 published: '2024-08-27'
 poc: Not yet public

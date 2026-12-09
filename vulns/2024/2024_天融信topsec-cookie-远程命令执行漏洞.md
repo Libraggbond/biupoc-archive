@@ -3,6 +3,7 @@ title: 天融信TOPSEC Cookie 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 天融信
 product: 天融信TOPSEC
 published: '2024-01-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 北京润尼尔科技股份有限公司虚拟仿真实验室系统FileUpl
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 虚拟仿真实验室系统
 published: '2024-04-11'
 poc: Not yet public

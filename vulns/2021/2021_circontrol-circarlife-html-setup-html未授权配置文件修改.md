@@ -3,6 +3,7 @@ title: CIRCONTROL CirCarLife /html/setup.html未授权配置文件修改
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: CIRCONTROL CirCarLife
 published: '2021-11-15'
 poc: Not yet public

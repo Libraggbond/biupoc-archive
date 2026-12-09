@@ -3,6 +3,7 @@ title: 用友 NC /portal/pt/oacoSchedulerEvents/deleteEvent SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 用友
 product: 用友NC
 published: '2026-02-25'
 poc: Public

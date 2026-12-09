@@ -3,6 +3,7 @@ title: 'concrete-xss: Concrete CMS <8.5.2 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: concretecms
 product: Concrete CMS
 published: '2025-08-01'
 poc: Public

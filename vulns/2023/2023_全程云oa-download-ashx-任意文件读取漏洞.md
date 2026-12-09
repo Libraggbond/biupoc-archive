@@ -3,6 +3,7 @@ title: 全程云OA download.ashx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 全程云OA
 published: '2023-02-01'
 poc: Not yet public

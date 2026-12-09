@@ -3,6 +3,7 @@ title: 金山V8+终端安全系统get_file_content.php前台任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 金山V8终端安全系统
 published: '2021-07-20'
 poc: Not yet public

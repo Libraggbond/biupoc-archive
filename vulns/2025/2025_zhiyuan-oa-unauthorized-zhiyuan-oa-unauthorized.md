@@ -3,6 +3,7 @@ title: 'zhiyuan-oa-unauthorized: Zhiyuan Oa Unauthorized'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Zhiyuan Oa
 published: '2025-08-01'
 poc: Public

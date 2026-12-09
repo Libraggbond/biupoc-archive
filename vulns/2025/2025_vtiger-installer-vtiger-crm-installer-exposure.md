@@ -3,6 +3,7 @@ title: 'vtiger-installer: Vtiger CRM Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: vtiger
 product: vtiginstaller
 published: '2025-08-01'
 poc: Public

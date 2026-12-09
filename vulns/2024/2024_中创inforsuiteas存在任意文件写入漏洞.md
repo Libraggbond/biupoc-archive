@@ -3,6 +3,7 @@ title: 中创InforSuiteAS存在任意文件写入漏洞
 cve: ''
 severity: 严重
 type: 文件写入
+vendor: ''
 product: 中创InforSuiteAS
 published: '2024-10-18'
 poc: Not yet public

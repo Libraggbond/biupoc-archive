@@ -3,6 +3,7 @@ title: 狮子鱼CMS /Utility/file SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 狮子鱼CMS
 published: '2025-03-19'
 poc: Not yet public

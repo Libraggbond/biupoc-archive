@@ -3,6 +3,7 @@ title: 万户OA /downloadhttp.jsp 路径存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 万户
 product: 万户OA
 published: '2023-03-21'
 poc: Not yet public

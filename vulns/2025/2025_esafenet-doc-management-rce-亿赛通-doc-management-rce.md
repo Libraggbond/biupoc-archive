@@ -3,6 +3,7 @@ title: 'esafenet-doc-management-rce: 亿赛通 Doc Management RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亿赛通Doc Management
 published: '2025-08-01'
 poc: Public

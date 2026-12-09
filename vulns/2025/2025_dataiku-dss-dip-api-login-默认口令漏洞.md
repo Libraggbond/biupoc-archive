@@ -3,6 +3,7 @@ title: Dataiku DSS /dip/api/login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: Dataiku DSS
 published: '2025-11-28'
 poc: Not yet public

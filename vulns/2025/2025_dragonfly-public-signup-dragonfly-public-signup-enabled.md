@@ -3,6 +3,7 @@ title: 'dragonfly-public-signup: DragonFly Public - Signup Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: dragonfly-public-signup
 published: '2025-08-01'
 poc: Public

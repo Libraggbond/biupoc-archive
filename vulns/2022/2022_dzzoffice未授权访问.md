@@ -3,6 +3,7 @@ title: DzzOffice未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: dzzoffice
 product: DzzOffice
 published: '2022-02-10'
 poc: Not yet public

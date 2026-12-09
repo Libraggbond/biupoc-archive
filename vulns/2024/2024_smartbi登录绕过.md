@@ -3,6 +3,7 @@ title: Smartbi登录绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: smartbi
 product: Smartbi
 published: '2024-04-10'
 poc: Not yet public

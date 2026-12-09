@@ -3,6 +3,7 @@ title: 'dahua-zhyq-password-disclosure: 大华智慧园区任意密码读取攻�
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2025-08-01'
 poc: Public

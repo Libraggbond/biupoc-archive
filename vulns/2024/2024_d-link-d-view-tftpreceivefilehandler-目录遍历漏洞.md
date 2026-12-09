@@ -3,6 +3,7 @@ title: D-Link D-View TftpReceiveFileHandler 目录遍历漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: dlink
 product: D-Link
 published: '2024-05-23'
 poc: Not yet public

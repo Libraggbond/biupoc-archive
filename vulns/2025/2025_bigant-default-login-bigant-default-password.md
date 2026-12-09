@@ -3,6 +3,7 @@ title: 'bigant-default-login: BigAnt - Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: BigAnt
 published: '2025-08-01'
 poc: Public

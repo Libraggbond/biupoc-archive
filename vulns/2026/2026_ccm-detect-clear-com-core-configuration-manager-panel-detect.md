@@ -3,6 +3,7 @@ title: 'ccm-detect: Clear-Com Core Configuration Manager Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Clear-Com Core Configuration Manager Panel
 published: '2026-08-18'
 poc: Public

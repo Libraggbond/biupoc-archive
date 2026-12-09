@@ -3,6 +3,7 @@ title: Network Technologies Inc ENVIROMUX存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Network Technologies Inc ENVIROMUX
 published: '2025-08-28'
 poc: Not yet public

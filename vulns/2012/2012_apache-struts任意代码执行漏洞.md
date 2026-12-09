@@ -3,6 +3,7 @@ title: Apache Struts任意代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apache
 product: Apache Struts
 published: '2012-03-03'
 poc: Not yet public

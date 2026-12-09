@@ -3,6 +3,7 @@ title: VMware ESXi、Workstation、Fusion PVSCSI 堆溢出漏洞
 cve: ''
 severity: 严重
 type: 堆溢出
+vendor: vmware
 product: VMware ESXi Workstation Fusion
 published: '2025-07-17 11:38:15'
 poc: Not yet public

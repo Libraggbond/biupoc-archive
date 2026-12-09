@@ -3,6 +3,7 @@ title: 网神 SecGate 3600 防火墙 sys_export_conf_local_save 任意文件读�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 网神SecGate3600防火墙
 published: '2023-07-05'
 poc: Not yet public

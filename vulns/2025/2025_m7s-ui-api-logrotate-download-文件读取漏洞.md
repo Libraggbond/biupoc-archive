@@ -3,6 +3,7 @@ title: M7s UI /api/logrotate/download 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: M7s UI
 published: '2025-04-30'
 poc: Not yet public

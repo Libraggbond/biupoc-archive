@@ -3,6 +3,7 @@ title: 'beszel-unfinished-installation: Beszel Unfinished Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Beszel Unfinished Installation
 published: '2026-01-24'
 poc: Public

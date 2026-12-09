@@ -3,6 +3,7 @@ title: WiseGiga NAS down_data.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: WiseGiga NAS
 published: '2022-07-08'
 poc: Not yet public

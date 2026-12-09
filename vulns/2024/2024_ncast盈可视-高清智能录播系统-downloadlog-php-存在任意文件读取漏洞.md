@@ -3,6 +3,7 @@ title: Ncast盈可视 高清智能录播系统 downloadLog.php 存在任意文�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Ncast盈可视 高清智能录播系统
 published: '2024-05-03'
 poc: Not yet public

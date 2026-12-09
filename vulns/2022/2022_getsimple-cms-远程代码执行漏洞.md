@@ -3,6 +3,7 @@ title: GetSimple CMS 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: get-simple.
 product: GetSimple CMS
 published: '2022-10-19'
 poc: Not yet public

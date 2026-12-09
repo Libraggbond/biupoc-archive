@@ -3,6 +3,7 @@ title: 致远OA autoinstall.do 认证绕过漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: 致远
 product: 致远OA
 published: '2024-08-06'
 poc: Not yet public

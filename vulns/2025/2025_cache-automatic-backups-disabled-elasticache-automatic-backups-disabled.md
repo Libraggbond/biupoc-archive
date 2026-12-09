@@ -3,6 +3,7 @@ title: 'cache-automatic-backups-disabled: ElastiCache Automatic Backups - Disabl
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ElastiCache Automatic Backups
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 东胜物流软件 /Import/ImportTrade/DeleteWMS SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2026-06-12'
 poc: Not yet public

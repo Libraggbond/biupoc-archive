@@ -3,6 +3,7 @@ title: 'processmaker-lfi: ProcessMaker <=3.5.4 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ProcessMaker
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 铭飞-MCMS /file/upload.do zipslip 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: mingsoft
 product: MCMS
 published: '2025-02-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Squid Proxy HTTP Chunked 解码拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: Squid
 published: '2024-08-14'
 poc: Not yet public

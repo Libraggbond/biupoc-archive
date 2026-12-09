@@ -3,6 +3,7 @@ title: 'aws-s3-explorer: Amazon Web Services S3 Explorer - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: amazon
 product: aws s3 explorer
 published: '2025-08-01'
 poc: Public

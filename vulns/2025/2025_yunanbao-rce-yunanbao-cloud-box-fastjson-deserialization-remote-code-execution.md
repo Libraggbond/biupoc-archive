@@ -3,6 +3,7 @@ title: 'yunanbao-rce: Yunanbao Cloud Box FastJson - Deserialization Remote Code 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Yunanbao Cloud Box FastJson
 published: '2025-08-01'
 poc: Public

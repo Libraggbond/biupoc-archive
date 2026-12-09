@@ -3,6 +3,7 @@ title: LotWan广域网优化系统LotApp_redial_pppoe-代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: LotWan LotApp
 published: '2022-01-18'
 poc: Not yet public

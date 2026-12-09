@@ -3,6 +3,7 @@ title: 'helm-dashboard-exposure: Helm Dashboard - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: helm
 product: Helm Dashboard
 published: '2025-08-01'
 poc: Public

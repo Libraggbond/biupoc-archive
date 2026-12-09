@@ -3,6 +3,7 @@ title: 深澜计费管理系统 image-save 文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 深澜计费管理系统
 published: '2024-07-29'
 poc: Not yet public

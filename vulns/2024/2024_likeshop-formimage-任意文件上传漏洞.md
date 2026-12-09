@@ -3,6 +3,7 @@ title: Likeshop FormImage 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: SHOP++
 published: '2024-01-11'
 poc: Not yet public

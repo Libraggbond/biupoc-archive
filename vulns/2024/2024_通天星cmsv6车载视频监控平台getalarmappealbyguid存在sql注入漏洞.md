@@ -3,6 +3,7 @@ title: 通天星CMSV6车载视频监控平台getAlarmAppealByGuid存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 通天星CMSV6车载视频监控平台
 published: '2024-07-17'
 poc: Not yet public

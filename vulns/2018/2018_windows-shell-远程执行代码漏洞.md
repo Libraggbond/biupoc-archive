@@ -3,6 +3,7 @@ title: Windows Shell 远程执行代码漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: microsoft
 product: windows_server_2016
 published: '2018-10-09'
 poc: Not yet public

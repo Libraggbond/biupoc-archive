@@ -3,6 +3,7 @@ title: 用友GRP-U8 /ufgovbank XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 用友
 product: 用友GRP
 published: '2025-12-12'
 poc: Not yet public

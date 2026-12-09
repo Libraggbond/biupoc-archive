@@ -3,6 +3,7 @@ title: 瑞友天翼应用虚拟化系统 /hmrao.php getCurlHttpGet 服务器端�
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: 瑞友天翼
 product: 瑞友天翼应用虚拟化系统
 published: '2026-05-22'
 poc: Not yet public

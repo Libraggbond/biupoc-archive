@@ -3,6 +3,7 @@ title: 天地伟业Easy7 queryUserbyDesc 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2025-12-03'
 poc: Public

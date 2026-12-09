@@ -3,6 +3,7 @@ title: Rebuild企业管理系统服务端请求伪造漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ruifang-tech
 product: Rebuild
 published: '2024-08-15'
 poc: Not yet public

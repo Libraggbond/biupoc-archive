@@ -3,6 +3,7 @@ title: ShowDoc api_page_sort SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: star7th
 product: ShowDoc
 published: '2024-02-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Netgear ProSAFE NMS300 getNodesByTopologyMapSearch SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: netgear
 product: Netgear ProSAFE NMS300
 published: '2024-05-17'
 poc: Not yet public

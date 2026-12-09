@@ -3,6 +3,7 @@ title: 朵米客服平台 /service/certification/upload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: duomi customer platform
 published: '2024-04-01'
 poc: Not yet public

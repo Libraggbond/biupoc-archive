@@ -3,6 +3,7 @@ title: Foxit Reader和PhantomPDF远程代码执行漏洞（CNVD-2016-06997）
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Reader
 published: '2022-02-08'
 poc: Not yet public

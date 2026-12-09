@@ -3,6 +3,7 @@ title: 'panos-default-login: Palo Alto Networks PAN-OS Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: paloaltonetworks
 product: Palo Alto Networks PAN-OS
 published: '2025-08-01'
 poc: Public

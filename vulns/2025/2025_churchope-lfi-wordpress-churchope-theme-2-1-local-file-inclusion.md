@@ -3,6 +3,7 @@ title: 'churchope-lfi: WordPress ChurcHope Theme <= 2.1 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress ChurcHope Theme
 published: '2025-08-01'
 poc: Public

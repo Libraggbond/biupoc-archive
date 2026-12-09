@@ -3,6 +3,7 @@ title: Cisco Nexus Dashboard Fabric Controller SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: cisco
 product: Cisco Nexus Dashboard Fabric Controller
 published: '2024-11-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 中成科信综合管理平台 OrderManager.ashx 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 中成科信综合管理平台
 published: '2026-05-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 发卡宝卡密寄售系统 alipay_notify.php 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 发卡宝卡密寄售系统
 published: '2024-07-16'
 poc: Not yet public

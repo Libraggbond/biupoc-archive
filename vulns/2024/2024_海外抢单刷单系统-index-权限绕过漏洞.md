@@ -3,6 +3,7 @@ title: 海外抢单刷单系统 /index 权限绕过漏洞
 cve: ''
 severity: 中危
 type: 权限绕过
+vendor: ''
 product: 海外抢单刷单系统
 published: '2024-10-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'typecho-rce: Typecho rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: typecho
 product: Typecho
 published: '2025-09-01'
 poc: Not yet public

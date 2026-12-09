@@ -3,6 +3,7 @@ title: LiveBos ShowImage.do 文件 imgName 参数读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: LiveBos
 published: '2023-08-15'
 poc: Not yet public

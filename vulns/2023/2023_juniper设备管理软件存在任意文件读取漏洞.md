@@ -3,6 +3,7 @@ title: Juniper设备管理软件存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Juniper设备管理软件
 published: '2023-12-19'
 poc: Not yet public

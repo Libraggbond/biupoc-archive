@@ -3,6 +3,7 @@ title: 圣乔科技 ERP系统 /erp/dwr/call/plaincall/DwrUtil.getSupplyQueryKeyw
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ERP
 published: '2024-12-09'
 poc: Not yet public

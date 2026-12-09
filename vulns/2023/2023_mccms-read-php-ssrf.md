@@ -3,6 +3,7 @@ title: mccms /read.php SSRF
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: ''
 product: mccms
 published: '2023-06-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SolarWinds网络性能监视器SqlFileScript不安全的反序列化漏�
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SolarWinds网络性能监视器
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: itsourcecode Hostel Management System 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: itsourcecode Hostel Management System
 published: '2025-10-02 00:25:57'
 poc: Not yet public

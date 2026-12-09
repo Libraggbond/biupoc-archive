@@ -3,6 +3,7 @@ title: 关于NC系统LfwFileQryServiceImpl的sql注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2024-11-01'
 poc: Not yet public

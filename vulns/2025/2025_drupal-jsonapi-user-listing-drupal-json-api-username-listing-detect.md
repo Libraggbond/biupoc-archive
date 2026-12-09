@@ -3,6 +3,7 @@ title: 'drupal-jsonapi-user-listing: Drupal JSON:API Username Listing - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: drupal
 product: Drupal
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 泛微云桥 e-Bridge resume 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 泛微
 product: 泛微云桥
 published: '2024-08-05'
 poc: Not yet public

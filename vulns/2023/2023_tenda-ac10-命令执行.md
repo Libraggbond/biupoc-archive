@@ -3,6 +3,7 @@ title: tenda AC10-命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: tenda AC10
 published: '2023-09-11 14:37:56'
 poc: Not yet public

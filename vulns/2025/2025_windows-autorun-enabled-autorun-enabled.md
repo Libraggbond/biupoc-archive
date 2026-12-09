@@ -3,6 +3,7 @@ title: 'windows-autorun-enabled: AutoRun Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: windows autorun enabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'kcfinder-exposure: KCFinder - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: KCFinder
 published: '2026-01-08'
 poc: Public

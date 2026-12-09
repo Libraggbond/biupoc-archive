@@ -3,6 +3,7 @@ title: 'manageengine-analytics: ZOHO ManageEngine Analytics Plus Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ZOHO ManageEngine Analytics Plus Panel
 published: '2025-08-01'
 poc: Public

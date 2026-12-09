@@ -3,6 +3,7 @@ title: Zen card /extras/curltest.php-远程包含文件
 cve: ''
 severity: 低危
 type: 远程文件包含
+vendor: ''
 product: Zen card
 published: '2021-01-19'
 poc: Not yet public

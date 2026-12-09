@@ -3,6 +3,7 @@ title: 'joomla-joombri-careers-xss: Joomla JoomBri Careers 3.3.0 - Cross-Site Sc
 cve: ''
 severity: 中危
 type: ''
+vendor: joomla
 product: Joomla JoomBri Careers
 published: '2025-08-01'
 poc: Public

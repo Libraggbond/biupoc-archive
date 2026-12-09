@@ -3,6 +3,7 @@ title: WordPress plugin Course Booking System SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: wordpress
 product: Course Booking System
 published: '2025-01-17'
 poc: Not yet public

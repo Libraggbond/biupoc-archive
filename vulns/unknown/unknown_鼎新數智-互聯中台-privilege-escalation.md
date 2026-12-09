@@ -3,6 +3,7 @@ title: 鼎新數智｜互聯中台 - Privilege Escalation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鼎新數智互聯中台
 published: ''
 poc: Not yet public

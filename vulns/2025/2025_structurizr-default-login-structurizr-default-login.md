@@ -3,6 +3,7 @@ title: 'structurizr-default-login: Structurizr - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: structurizr
 product: structurizr
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: NUUO NVR 摄像机 /handle_config.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: NUUO NVR
 published: '2026-02-25'
 poc: Public

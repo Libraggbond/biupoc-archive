@@ -3,6 +3,7 @@ title: 'caseaware-xss: CaseAware a360inc - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: a360inc
 product: XSS
 published: '2026-08-18'
 poc: Public

@@ -3,6 +3,7 @@ title: 方正全媒体采编系统 binary_large SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 方正
 product: 方正全媒体采编系统
 published: '2024-08-28'
 poc: Not yet public

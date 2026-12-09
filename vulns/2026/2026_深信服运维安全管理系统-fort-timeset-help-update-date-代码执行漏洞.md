@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 /fort/timeSet;help/update_date 代码�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2026-03-27'
 poc: Public

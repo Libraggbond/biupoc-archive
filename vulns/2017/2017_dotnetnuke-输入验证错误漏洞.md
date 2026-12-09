@@ -3,6 +3,7 @@ title: DotNetNuke 输入验证错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: dnnsoftware
 product: DotNetNuke
 published: '2017-07-20'
 poc: Not yet public

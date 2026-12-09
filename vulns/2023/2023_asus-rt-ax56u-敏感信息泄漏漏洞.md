@@ -3,6 +3,7 @@ title: ASUS RT-AX56U 敏感信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: ASUS RT-AX56U
 published: '2023-06-01'
 poc: Not yet public

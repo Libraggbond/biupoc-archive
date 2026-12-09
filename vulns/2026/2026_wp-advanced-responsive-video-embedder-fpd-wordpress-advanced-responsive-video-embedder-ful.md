@@ -3,6 +3,7 @@ title: 'wp-advanced-responsive-video-embedder-fpd: WordPress Advanced Responsive
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Advanced Responsive Video Embedder
 published: '2026-01-16'
 poc: Public

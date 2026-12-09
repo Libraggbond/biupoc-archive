@@ -3,6 +3,7 @@ title: 浪潮GSP企业管理软件 xtdysrv.asmx 存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 浪潮
 product: 浪潮GSP企业管理软件
 published: '2024-07-29 16:46:53'
 poc: Not yet public

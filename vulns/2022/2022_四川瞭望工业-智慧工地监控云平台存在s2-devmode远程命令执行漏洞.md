@@ -3,6 +3,7 @@ title: 四川瞭望工业-智慧工地监控云平台存在S2-Devmode远程命�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 四川瞭望工业 智慧工地监控云平台
 published: '2022-03-21'
 poc: Not yet public

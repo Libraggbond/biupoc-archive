@@ -3,6 +3,7 @@ title: strongsoft灾害预警系统RushTeamCollect.aspx页面key参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: strongsoft
 published: '2021-01-19'
 poc: Not yet public

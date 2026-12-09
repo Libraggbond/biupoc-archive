@@ -3,6 +3,7 @@ title: 'azure-vm-unmanaged-disk-volumes: Azure VM Unmanaged Disk Volumes Detecte
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure VM Unmanaged Disk Volumes
 published: '2025-08-01'
 poc: Public

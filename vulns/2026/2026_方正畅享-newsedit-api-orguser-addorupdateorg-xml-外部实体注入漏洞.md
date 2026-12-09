@@ -3,6 +3,7 @@ title: 方正畅享 /newsedit/api/orgUser/addOrUpdateOrg XML 外部实体注入�
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 方正
 product: 方正畅享
 published: '2026-02-25'
 poc: Public

@@ -3,6 +3,7 @@ title: Dotclear 'ecrire/images.php' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Dotclear
 published: '2008-07-19'
 poc: Not yet public

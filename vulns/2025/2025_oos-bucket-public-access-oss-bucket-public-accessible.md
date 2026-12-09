@@ -3,6 +3,7 @@ title: 'oos-bucket-public-access: OSS Bucket Public Accessible'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OSS
 published: '2025-08-01'
 poc: Public

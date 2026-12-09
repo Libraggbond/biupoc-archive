@@ -3,6 +3,7 @@ title: 致远互联FE协作办公平台存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 致远
 product: 致远互联FE协作办公平台
 published: '2023-12-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 沛盛資訊 OMICARD EDM行銷發送系統 - Path Traversal-2
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 沛盛資訊OMICARD EDM行銷發送系統
 published: ''
 poc: Not yet public

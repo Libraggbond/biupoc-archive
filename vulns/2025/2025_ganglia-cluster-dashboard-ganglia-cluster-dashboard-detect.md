@@ -3,6 +3,7 @@ title: 'ganglia-cluster-dashboard: Ganglia Cluster Dashboard - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ganglia
 product: Ganglia Cluster Dashboard
 published: '2025-08-01'
 poc: Public

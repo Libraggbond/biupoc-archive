@@ -3,6 +3,7 @@ title: Dst-admin sendBroadcast 远程命令执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: dst-admin
 published: '2024-03-14'
 poc: Not yet public

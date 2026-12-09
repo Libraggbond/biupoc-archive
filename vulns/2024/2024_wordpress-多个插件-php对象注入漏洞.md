@@ -3,6 +3,7 @@ title: WordPress 多个插件 PHP对象注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: wordpress
 product: WordPress
 published: '2024-07-18'
 poc: Not yet public

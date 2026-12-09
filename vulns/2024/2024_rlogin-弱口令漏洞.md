@@ -3,6 +3,7 @@ title: rlogin 弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: ''
 product: Gin
 published: '2024-04-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Cable/DSL-Router-默认口令登录
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Router
 published: '2021-01-19'
 poc: Not yet public

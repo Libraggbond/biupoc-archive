@@ -3,6 +3,7 @@ title: 'redmine-issues-exposure: Redmine Issues - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: redmine
 product: Redmine
 published: '2026-01-24'
 poc: Public

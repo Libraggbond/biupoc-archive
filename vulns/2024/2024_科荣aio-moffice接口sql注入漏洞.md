@@ -3,6 +3,7 @@ title: 科荣AIO moffice接口SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: moffice
 published: '2024-07-26'
 poc: Not yet public

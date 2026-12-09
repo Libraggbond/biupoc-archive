@@ -3,6 +3,7 @@ title: 'seq-dashboard-unauth: Seq Dashboard - Unauthenticated'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Seq Dashboard
 published: '2025-08-01'
 poc: Public

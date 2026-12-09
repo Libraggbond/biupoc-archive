@@ -3,6 +3,7 @@ title: 'gitea-userenum: Gitea - User Enumeration'
 cve: ''
 severity: 低危
 type: ''
+vendor: gitea
 product: Gitea
 published: '2026-05-19'
 poc: Public

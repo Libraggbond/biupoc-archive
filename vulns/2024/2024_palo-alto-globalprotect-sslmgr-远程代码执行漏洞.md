@@ -3,6 +3,7 @@ title: Palo Alto GlobalProtect sslmgr 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: palo alto
 product: Palo Alto GlobalProtect
 published: '2024-06-21'
 poc: Not yet public

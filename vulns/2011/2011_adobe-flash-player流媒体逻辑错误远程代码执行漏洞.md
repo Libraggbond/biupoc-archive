@@ -3,6 +3,7 @@ title: Adobe Flash Player流媒体逻辑错误远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: adobe
 product: Adobe Flash Player
 published: '2011-09-22'
 poc: Not yet public

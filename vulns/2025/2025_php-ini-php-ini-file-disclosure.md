@@ -3,6 +3,7 @@ title: 'php-ini: Php.ini File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: php
 product: php ini
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: zeroshell /cgi-bin/kerbynet 命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: zeroshell
 product: Zeroshell
 published: '2023-10-17 11:47:33'
 poc: Not yet public

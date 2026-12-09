@@ -3,6 +3,7 @@ title: Windows SmartScreen 安全功能绕过漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: microsoft
 product: Windows
 published: '2024-04-12'
 poc: Not yet public

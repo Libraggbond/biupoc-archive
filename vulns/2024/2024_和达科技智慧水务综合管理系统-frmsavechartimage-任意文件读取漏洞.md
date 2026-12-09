@@ -3,6 +3,7 @@ title: 和达科技智慧水务综合管理系统 frmSaveChartImage 任意文件
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 和达科技智慧水务综合管理系统
 published: '2024-07-05'
 poc: Not yet public

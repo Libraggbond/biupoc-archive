@@ -3,6 +3,7 @@ title: 華擎科技、永擎科技、東擎科技｜主機板 - Protection Mecha
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 華擎科技、永擎科技、東擎科技主機板
 published: ''
 poc: Not yet public

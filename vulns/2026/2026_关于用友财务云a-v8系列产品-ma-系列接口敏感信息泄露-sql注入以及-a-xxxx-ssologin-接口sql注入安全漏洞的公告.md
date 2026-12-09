@@ -3,6 +3,7 @@ title: 关于用友财务云A++V8系列产品(ma)系列接口敏感信息泄露�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友财务云A++V8系列产品
 published: '2026-04-24'
 poc: Not yet public

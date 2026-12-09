@@ -3,6 +3,7 @@ title: 'kyan-credential-exposure: Kyan Credential - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: kyan
 published: '2025-08-01'
 poc: Public

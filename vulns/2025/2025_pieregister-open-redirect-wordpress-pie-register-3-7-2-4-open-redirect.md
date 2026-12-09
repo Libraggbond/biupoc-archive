@@ -3,6 +3,7 @@ title: 'pieregister-open-redirect: WordPress Pie Register < 3.7.2.4 - Open Redir
 cve: ''
 severity: 低危
 type: ''
+vendor: genetechsolutions
 product: WordPress Pie Register
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'wordpress-weak-credentials: WordPress - Weak Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: wordpress
 published: '2025-08-01'
 poc: Public

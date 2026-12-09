@@ -3,6 +3,7 @@ title: ChanCMS系统/api/sysUser/login存在默认弱口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: ChanCMS系统
 published: '2025-09-05'
 poc: Not yet public

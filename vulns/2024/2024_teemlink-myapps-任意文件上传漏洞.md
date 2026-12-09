@@ -3,6 +3,7 @@ title: Teemlink MyApps 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: Teemlink MyApps
 published: '2024-08-01'
 poc: Not yet public

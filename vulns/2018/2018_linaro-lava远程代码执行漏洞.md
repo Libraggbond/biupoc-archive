@@ -3,6 +3,7 @@ title: Linaro LAVA远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Linaro LAVA
 published: '2018-06-19'
 poc: Not yet public

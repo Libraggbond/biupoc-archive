@@ -3,6 +3,7 @@ title: 联软UniEMM企业移动安全管理平台 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 联软UniEMM
 published: '2023-09-07'
 poc: Not yet public

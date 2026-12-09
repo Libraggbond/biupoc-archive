@@ -3,6 +3,7 @@ title: 金华迪加现场大屏互动系统 /Modules/module.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: HW-2025,SQL注入
+vendor: ''
 product: 金华迪加
 published: '2025-08-21'
 poc: Not yet public

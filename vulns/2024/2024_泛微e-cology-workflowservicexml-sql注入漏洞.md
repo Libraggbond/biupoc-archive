@@ -3,6 +3,7 @@ title: 泛微e-cology WorkflowServiceXml SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 泛微
 product: 泛微e-cology
 published: '2024-07-18'
 poc: Not yet public

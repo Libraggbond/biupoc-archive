@@ -3,6 +3,7 @@ title: GIMP PSD文件解析堆缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: GIMP
 published: '2024-08-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 锁群管理系统 /inc/CheckLogin.aspx 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令,两高一弱2025
+vendor: ''
 product: 锁群管理系统
 published: '2025-12-05'
 poc: Not yet public

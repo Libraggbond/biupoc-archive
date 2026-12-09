@@ -3,6 +3,7 @@ title: Microsoft Office SharePoint 服务器 help.aspx 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: microsoft
 product: Microsoft Office SharePoint
 published: '2024-06-28'
 poc: Not yet public

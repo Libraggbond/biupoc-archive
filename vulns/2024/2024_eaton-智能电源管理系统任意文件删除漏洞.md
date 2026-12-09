@@ -3,6 +3,7 @@ title: Eaton 智能电源管理系统任意文件删除漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: Eaton智能电源管理系统
 published: '2024-04-03'
 poc: Not yet public

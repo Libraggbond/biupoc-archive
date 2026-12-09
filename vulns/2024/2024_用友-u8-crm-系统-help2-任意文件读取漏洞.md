@@ -3,6 +3,7 @@ title: 用友 U8-CRM 系统 help2 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: 用友
 product: 用友U8+
 published: '2024-06-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Grafana Image Renderer 插件 需授权 文件上传限制不当漏洞 �
 cve: ''
 severity: 严重
 type: ''
+vendor: grafana
 product: Grafana Image Renderer
 published: '2025-10-11'
 poc: Not yet public

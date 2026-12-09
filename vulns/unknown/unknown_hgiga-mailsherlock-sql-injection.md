@@ -3,6 +3,7 @@ title: HGiga MailSherlock - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HGiga MailSherlock
 published: ''
 poc: Not yet public

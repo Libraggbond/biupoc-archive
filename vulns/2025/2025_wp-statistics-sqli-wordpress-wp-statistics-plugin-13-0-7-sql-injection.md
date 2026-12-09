@@ -3,6 +3,7 @@ title: 'wp-statistics-sqli: WordPress WP Statistics Plugin 13.0.7 - SQL Injectio
 cve: ''
 severity: 高危
 type: ''
+vendor: veronalabs
 product: WordPress WP Statistics Plugin
 published: '2025-08-01'
 poc: Public

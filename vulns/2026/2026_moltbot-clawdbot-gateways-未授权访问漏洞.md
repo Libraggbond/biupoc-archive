@@ -3,6 +3,7 @@ title: Moltbot（Clawdbot）Gateways 未授权访问漏洞
 cve: ''
 severity: 严重
 type: 未授权访问,热点
+vendor: ''
 product: Moltbot Clawdbot
 published: '2026-01-29'
 poc: Not yet public

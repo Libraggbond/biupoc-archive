@@ -3,6 +3,7 @@ title: EMC Documentum eRoom 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: EMC Documentum eRoom
 published: '2011-11-10'
 poc: Not yet public

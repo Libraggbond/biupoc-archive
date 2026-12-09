@@ -3,6 +3,7 @@ title: WordPress plugin Contest Gallery SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2024-11-07'
 poc: Not yet public

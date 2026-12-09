@@ -3,6 +3,7 @@ title: Microsoft Lightweight Directory Access Protocol（LDAP） 资源管理错
 cve: ''
 severity: 高危
 type: 其他
+vendor: microsoft
 product: Microsoft Lightweight Directory Access Protocol
 published: '2025-04-11'
 poc: Not yet public

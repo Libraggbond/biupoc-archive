@@ -3,6 +3,7 @@ title: 帆软报表 /report/v9/print/ie/pdf SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2025-07-01 19:29:15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Tenda A18 SysToolRestoreSet 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: Tenda A18
 published: '2024-05-31'
 poc: Not yet public

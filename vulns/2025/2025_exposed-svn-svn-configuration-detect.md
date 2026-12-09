@@ -3,6 +3,7 @@ title: 'exposed-svn: SVN Configuration - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: SVN
 published: '2025-08-01'
 poc: Public

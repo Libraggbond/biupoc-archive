@@ -3,6 +3,7 @@ title: CEDET远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: CEDET
 published: '2012-01-19'
 poc: Not yet public

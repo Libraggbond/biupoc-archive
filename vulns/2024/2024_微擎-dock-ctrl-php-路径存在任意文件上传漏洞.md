@@ -3,6 +3,7 @@ title: 微擎 /dock.ctrl.php 路径存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 微擎
 published: '2024-04-12'
 poc: Not yet public

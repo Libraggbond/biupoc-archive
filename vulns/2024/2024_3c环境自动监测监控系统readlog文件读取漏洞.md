@@ -3,6 +3,7 @@ title: 3C环境自动监测监控系统ReadLog文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 3C环境自动监测监控系统
 published: '2024-08-07'
 poc: Public

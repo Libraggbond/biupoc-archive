@@ -3,6 +3,7 @@ title: 'oracle-ebs-xss: Oracle E-Business Suite - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: Oracle E-Business Suite
 published: '2025-08-01'
 poc: Public

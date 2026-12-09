@@ -3,6 +3,7 @@ title: 'tutorsoft-erp-getUserImage-sqli: TUTORSOFT ERP getUserImage.ashx SQL Inj
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: TUTORSOFT ERP
 published: '2025-08-01'
 poc: Public

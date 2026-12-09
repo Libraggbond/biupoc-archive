@@ -3,6 +3,7 @@ title: 'amtt-eflow-hsia-server-ping-rce: Amtt eflow Hsia Server Ping RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: amtt eflow hsia server
 published: '2025-08-01'
 poc: Public

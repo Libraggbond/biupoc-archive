@@ -3,6 +3,7 @@ title: 'minio-default-password: Minio Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: minio
 product: Minio
 published: '2025-08-01'
 poc: Public

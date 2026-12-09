@@ -3,6 +3,7 @@ title: 契约锁电子签章平台 upload 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 契约锁电子签章平台
 published: '2024-04-29'
 poc: Not yet public

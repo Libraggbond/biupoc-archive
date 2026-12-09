@@ -3,6 +3,7 @@ title: 五车图书管系统kindaction.action-任意文件遍历
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 五车图书管系统
 published: '2021-01-19'
 poc: Not yet public

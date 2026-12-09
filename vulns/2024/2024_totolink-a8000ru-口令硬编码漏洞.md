@@ -3,6 +3,7 @@ title: TOTOLINK A8000RU 口令硬编码漏洞
 cve: ''
 severity: 高危
 type: 密码学问题
+vendor: totolink
 product: TOTOLINK A8000RU
 published: '2024-01-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-w3-total-cache-fpd: WordPress W3 Total Cache - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: boldgrid
 product: WordPress W3 Total Cache
 published: '2026-01-16'
 poc: Public

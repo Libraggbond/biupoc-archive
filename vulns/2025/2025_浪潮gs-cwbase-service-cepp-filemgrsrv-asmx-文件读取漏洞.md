@@ -3,6 +3,7 @@ title: 浪潮GS /cwbase/service/cepp/FileMgrSrv.asmx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 浪潮
 product: 浪潮GS
 published: '2025-07-11'
 poc: Not yet public

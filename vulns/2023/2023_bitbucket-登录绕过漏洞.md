@@ -3,6 +3,7 @@ title: Bitbucket 登录绕过漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: atlassian
 product: Bitbucket
 published: '2023-05-30'
 poc: Not yet public

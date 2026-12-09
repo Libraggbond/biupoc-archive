@@ -3,6 +3,7 @@ title: eyoucms v1.0 Uploadify.php-任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: eyoucms
 product: eyoucms
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 凱發科技 WebITR 差勤系統 - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 凱發科技WebITR差勤系統
 published: ''
 poc: Not yet public

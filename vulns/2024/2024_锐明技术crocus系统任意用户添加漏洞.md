@@ -3,6 +3,7 @@ title: 锐明技术Crocus系统任意用户添加漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: ''
 product: 锐明技术Crocus系统
 published: '2024-08-20'
 poc: Not yet public

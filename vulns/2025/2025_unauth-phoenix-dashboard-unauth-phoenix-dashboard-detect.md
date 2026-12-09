@@ -3,6 +3,7 @@ title: 'unauth-phoenix-dashboard: Unauth Phoenix Dashboard - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: phoenix-dashboard
 published: '2025-12-02'
 poc: Public

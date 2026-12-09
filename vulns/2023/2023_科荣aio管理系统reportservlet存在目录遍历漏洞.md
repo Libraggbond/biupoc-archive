@@ -3,6 +3,7 @@ title: 科荣AIO管理系统ReportServlet存在目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: 科荣AIO
 published: '2023-12-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 成都朗速ERP系统 /WebDwgDefault.aspx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,AI
+vendor: ''
 product: 成都朗速ERP系统
 published: '2025-06-06'
 poc: Not yet public

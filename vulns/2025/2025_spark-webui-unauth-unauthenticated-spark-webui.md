@@ -3,6 +3,7 @@ title: 'spark-webui-unauth: Unauthenticated Spark WebUI'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Spark WebUI
 published: '2025-08-01'
 poc: Public

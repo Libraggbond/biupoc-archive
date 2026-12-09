@@ -3,6 +3,7 @@ title: 普萊德科技交換器設備 - Weak hash for users' passwords
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 普萊德科技交換器設備
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 广联达OA /Mail/Services/EmailAccountOrgUserService.asmx/GetUserEmailBy
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 广联达
 product: 广联达OA
 published: '2026-06-25'
 poc: Not yet public

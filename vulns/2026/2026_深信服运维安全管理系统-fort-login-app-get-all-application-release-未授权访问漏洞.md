@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 /fort;login/app/get_all_application_rel
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2026-02-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PostgreSQL intarray数组模块gettoken()函数缓冲区溢出漏洞
 cve: ''
 severity: 中危
 type: 整数溢出
+vendor: postgresql
 product: PostgreSQL
 published: '2011-02-02'
 poc: Not yet public

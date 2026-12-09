@@ -3,6 +3,7 @@ title: 锐捷EWEB路由器 ipam.php 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 锐捷
 product: 锐捷EWEB路由器
 published: '2025-10-16'
 poc: Not yet public

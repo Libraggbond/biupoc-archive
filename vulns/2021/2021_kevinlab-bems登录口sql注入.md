@@ -3,6 +3,7 @@ title: KevinLAB BEMS登录口sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: kevinlab
 product: KevinLAB BEMS
 published: '2021-09-17'
 poc: Not yet public

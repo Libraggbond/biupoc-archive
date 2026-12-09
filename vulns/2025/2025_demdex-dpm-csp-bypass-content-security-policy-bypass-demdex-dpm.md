@@ -3,6 +3,7 @@ title: 'demdex-dpm-csp-bypass: Content-Security-Policy Bypass - Demdex DPM'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Demdex DPM
 published: '2025-08-01'
 poc: Public

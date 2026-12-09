@@ -3,6 +3,7 @@ title: 红海eHR ZZHrInfo.mob 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 红海云
 product: 红海云eHR
 published: '2024-05-16'
 poc: Not yet public

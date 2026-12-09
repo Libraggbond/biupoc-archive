@@ -3,6 +3,7 @@ title: 月子会所ERP /Page/SalerManager/ashx/BindRoomListData.ashx RoomType SQ
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 月子会所ERP
 published: '2025-11-14'
 poc: Not yet public

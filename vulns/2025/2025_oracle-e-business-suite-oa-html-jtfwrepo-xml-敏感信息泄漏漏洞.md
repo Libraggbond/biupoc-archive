@@ -3,6 +3,7 @@ title: Oracle E-Business Suite /OA_HTML/jtfwrepo.xml 敏感信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: oracle
 product: Oracle E-Business Suite
 published: '2025-09-01'
 poc: Not yet public

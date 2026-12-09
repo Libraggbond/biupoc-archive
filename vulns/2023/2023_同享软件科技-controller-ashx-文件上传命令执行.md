@@ -3,6 +3,7 @@ title: 同享软件科技 controller.ashx 文件上传命令执行
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 同享软件科技
 published: '2023-04-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'git-web-interface: Git web interface'
 cve: ''
 severity: 低危
 type: ''
+vendor: git-scm
 product: git-web-interface
 published: '2025-08-01'
 poc: Public

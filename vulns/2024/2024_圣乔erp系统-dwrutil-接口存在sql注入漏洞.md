@@ -3,6 +3,7 @@ title: 圣乔ERP系统 DwrUtil 接口存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: DwrUtil
 published: '2024-12-07'
 poc: Not yet public

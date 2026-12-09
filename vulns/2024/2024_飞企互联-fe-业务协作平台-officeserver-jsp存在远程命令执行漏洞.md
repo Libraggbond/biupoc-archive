@@ -3,6 +3,7 @@ title: 飞企互联 FE 业务协作平台 OfficeServer.jsp存在远程命令执�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 飞企互联
 product: feiqi_lian
 published: '2024-08-01'
 poc: Not yet public

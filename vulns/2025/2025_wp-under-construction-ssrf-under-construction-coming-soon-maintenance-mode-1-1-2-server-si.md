@@ -3,6 +3,7 @@ title: 'wp-under-construction-ssrf: Under Construction, Coming Soon & Maintenanc
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wp-under-construction-ssrf
 published: '2025-08-01'
 poc: Public

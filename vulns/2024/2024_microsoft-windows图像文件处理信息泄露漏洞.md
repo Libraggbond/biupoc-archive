@@ -3,6 +3,7 @@ title: Microsoft Windows图像文件处理信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: microsoft
 product: Windows
 published: '2024-06-13'
 poc: Not yet public

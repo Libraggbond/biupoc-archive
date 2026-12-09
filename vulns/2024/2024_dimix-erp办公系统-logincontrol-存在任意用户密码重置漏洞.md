@@ -3,6 +3,7 @@ title: Dimix ERP办公系统 LoginControl 存在任意用户密码重置漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Dimix ERP
 published: '2024-06-21'
 poc: Not yet public

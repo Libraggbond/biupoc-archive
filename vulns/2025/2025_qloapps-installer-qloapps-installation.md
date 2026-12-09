@@ -3,6 +3,7 @@ title: 'qloapps-installer: QloApps - Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: webkul
 product: qloapps installer
 published: '2025-08-01'
 poc: Public

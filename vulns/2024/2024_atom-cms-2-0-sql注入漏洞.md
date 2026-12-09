@@ -3,6 +3,7 @@ title: Atom CMS 2.0 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Atom CMS 2.0
 published: '2024-02-22'
 poc: Not yet public

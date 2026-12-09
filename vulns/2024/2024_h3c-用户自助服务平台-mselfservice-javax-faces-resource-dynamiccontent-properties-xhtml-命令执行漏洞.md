@@ -3,6 +3,7 @@ title: H3C 用户自助服务平台 /mselfservice/javax.faces.resource/dynamicco
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: H3C用户自助服务平台
 published: '2024-07-19'
 poc: Not yet public

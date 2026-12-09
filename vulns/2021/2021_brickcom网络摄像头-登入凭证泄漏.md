@@ -3,6 +3,7 @@ title: Brickcom网络摄像头-登入凭证泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Brickcom
 published: '2021-01-19'
 poc: Not yet public

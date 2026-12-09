@@ -3,6 +3,7 @@ title: 'w3c-total-cache-ssrf: Wordpress W3C Total Cache <= 0.9.4 - Server Side R
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: Wordpress W3C Total Cache
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: GlobalProtect 安全漏洞
 cve: ''
 severity: 高危
 type: 越界写入
+vendor: paloaltonetworks
 product: pan-os
 published: '2021-11-11'
 poc: Not yet public

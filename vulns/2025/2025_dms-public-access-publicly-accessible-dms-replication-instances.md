@@ -3,6 +3,7 @@ title: 'dms-public-access: Publicly Accessible DMS Replication Instances'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: dms public access
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: F-logic DataCube3 getting_index_data.php SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: F-logic DataCube3
 published: '2024-07-30'
 poc: Not yet public

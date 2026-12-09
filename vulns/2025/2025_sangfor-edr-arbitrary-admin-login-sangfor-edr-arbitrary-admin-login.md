@@ -3,6 +3,7 @@ title: 'sangfor-edr-arbitrary-admin-login: sangfor-edr-arbitrary-admin-login'
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: sangfor-edr
 published: '2025-08-01'
 poc: Public

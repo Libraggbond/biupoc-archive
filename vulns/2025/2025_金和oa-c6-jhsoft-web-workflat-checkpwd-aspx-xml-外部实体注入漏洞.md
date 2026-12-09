@@ -3,6 +3,7 @@ title: 金和OA /C6/JHSoft.Web.WorkFlat/CheckPwd.aspx/ XML 外部实体注入漏
 cve: ''
 severity: 高危
 type: XML外部实体注入,HW-2025
+vendor: 金和
 product: 金和OA
 published: '2025-07-24'
 poc: Not yet public

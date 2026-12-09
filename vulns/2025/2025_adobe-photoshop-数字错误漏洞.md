@@ -3,6 +3,7 @@ title: Adobe Photoshop 数字错误漏洞
 cve: ''
 severity: 高危
 type: 整数溢出
+vendor: adobe
 product: SHOP++
 published: '2025-01-16'
 poc: Not yet public

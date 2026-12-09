@@ -3,6 +3,7 @@ title: 关于U9智能工厂api/base/getFileStream接口存在任意文件读取�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2025-07-25'
 poc: Not yet public

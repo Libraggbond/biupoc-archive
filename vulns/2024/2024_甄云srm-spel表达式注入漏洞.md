@@ -3,6 +3,7 @@ title: 甄云SRM SpEL表达式注入漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 甄云SRM
 published: '2024-08-13'
 poc: Not yet public

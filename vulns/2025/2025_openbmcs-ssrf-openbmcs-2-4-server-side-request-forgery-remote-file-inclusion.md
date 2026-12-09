@@ -3,6 +3,7 @@ title: 'openbmcs-ssrf: OpenBMCS 2.4 - Server-Side Request Forgery / Remote File 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: OpenBMCS
 published: '2025-08-01'
 poc: Public

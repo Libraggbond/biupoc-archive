@@ -3,6 +3,7 @@ title: 杭州吉拉科技精益价值流管理系统 AjaxHandler.ashx 任意文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 杭州吉拉科技精益价值流管理系统
 published: '2025-02-28'
 poc: Not yet public

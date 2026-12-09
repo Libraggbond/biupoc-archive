@@ -3,6 +3,7 @@ title: Adobe ColdFusion 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: adobe
 product: Adobe ColdFusion
 published: '2023-11-05'
 poc: Not yet public

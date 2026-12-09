@@ -3,6 +3,7 @@ title: Fortinet FortiOS 缓冲区错误漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: fortinet
 product: fortios
 published: '2024-03-12'
 poc: Not yet public

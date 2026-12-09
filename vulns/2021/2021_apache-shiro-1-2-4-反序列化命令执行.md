@@ -3,6 +3,7 @@ title: Apache Shiro 1.2.4-反序列化命令执行
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: apache
 product: Apache Shiro
 published: '2021-01-19'
 poc: Not yet public

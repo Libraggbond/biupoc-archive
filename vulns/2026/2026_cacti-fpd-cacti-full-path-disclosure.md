@@ -3,6 +3,7 @@ title: 'cacti-fpd: Cacti - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: cacti
 product: Cacti
 published: '2026-01-16'
 poc: Public

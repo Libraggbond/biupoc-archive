@@ -3,6 +3,7 @@ title: QNAP QTS 未授权 命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: qnap
 product: QNAP QTS
 published: '2024-12-09'
 poc: Not yet public

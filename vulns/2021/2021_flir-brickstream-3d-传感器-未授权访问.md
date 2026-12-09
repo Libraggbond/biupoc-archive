@@ -3,6 +3,7 @@ title: FLIR Brickstream 3D+传感器-未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: FLIR Brickstream 3D
 published: '2021-01-19'
 poc: Not yet public

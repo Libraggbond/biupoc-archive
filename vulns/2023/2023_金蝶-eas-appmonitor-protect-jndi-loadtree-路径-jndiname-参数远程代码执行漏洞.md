@@ -3,6 +3,7 @@ title: 金蝶 EAS appmonitor/protect/jndi/loadTree 路径 jndiName 参数远程�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 金蝶
 product: 金蝶EAS
 published: '2023-12-22'
 poc: Not yet public

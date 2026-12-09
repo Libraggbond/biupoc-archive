@@ -3,6 +3,7 @@ title: Wordpress site-editor插件ajax_shortcode_pattern.php文件ajax_path参�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

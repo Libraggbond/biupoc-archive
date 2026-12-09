@@ -3,6 +3,7 @@ title: Wordpress Google Tag 管理器反射型XSS 漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sonarqube-cloud-token: SonarQube Cloud Token Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: sonarsource
 product: SonarQube
 published: '2025-08-01'
 poc: Public

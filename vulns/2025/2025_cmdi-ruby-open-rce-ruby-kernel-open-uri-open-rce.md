@@ -3,6 +3,7 @@ title: 'cmdi-ruby-open-rce: Ruby Kernel#open/URI.open RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ruby Kernel
 published: '2025-08-01'
 poc: Public

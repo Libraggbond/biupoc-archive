@@ -3,6 +3,7 @@ title: SuperShell存在JWT硬编码凭证漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Supershell
 published: '2023-08-10'
 poc: Not yet public

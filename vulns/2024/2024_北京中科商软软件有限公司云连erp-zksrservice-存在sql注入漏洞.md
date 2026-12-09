@@ -3,6 +3,7 @@ title: 北京中科商软软件有限公司云连ERP ZksrService 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 云连ERP
 published: '2024-12-17'
 poc: Public

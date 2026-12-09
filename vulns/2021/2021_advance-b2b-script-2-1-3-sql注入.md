@@ -3,6 +3,7 @@ title: Advance B2B_Script 2.1.3-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Advance B2B Script
 published: '2021-01-19'
 poc: Not yet public

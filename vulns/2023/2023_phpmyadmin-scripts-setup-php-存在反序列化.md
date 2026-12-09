@@ -3,6 +3,7 @@ title: phpMyAdmin /scripts/setup.php 存在反序列化
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: php
 product: PHP
 published: '2023-03-14'
 poc: Not yet public

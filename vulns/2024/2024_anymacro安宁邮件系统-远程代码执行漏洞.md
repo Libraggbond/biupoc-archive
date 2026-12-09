@@ -3,6 +3,7 @@ title: AnyMacro安宁邮件系统 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: AnyMacro安宁邮件系统
 published: '2024-04-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SolarView Compact 6.0 network_test.php命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: contec
 product: SolarView Compact
 published: '2022-05-30'
 poc: Not yet public

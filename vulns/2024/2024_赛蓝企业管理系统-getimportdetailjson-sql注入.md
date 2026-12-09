@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统 GetImportDetailJson SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-08-11'
 poc: Not yet public

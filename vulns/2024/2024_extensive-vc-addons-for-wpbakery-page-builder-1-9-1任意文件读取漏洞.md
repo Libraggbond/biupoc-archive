@@ -3,6 +3,7 @@ title: Extensive VC Addons for WPBakery page builder < 1.9.1任意文件读取�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: wprealize
 product: Extensive VC Addons for WPBakery page builder
 published: '2024-04-01'
 poc: Not yet public

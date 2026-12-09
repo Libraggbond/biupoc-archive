@@ -3,6 +3,7 @@ title: 关于用友A++V8系列产品aebf模块逻辑缺陷及未授权访问漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友A++
 published: '2025-06-12'
 poc: Not yet public

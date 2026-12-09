@@ -3,6 +3,7 @@ title: 智能表综合管理系统GetReportData Sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智能表综合管理系统
 published: '2022-01-07'
 poc: Not yet public

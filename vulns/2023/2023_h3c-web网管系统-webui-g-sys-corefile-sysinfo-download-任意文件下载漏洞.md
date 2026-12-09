@@ -3,6 +3,7 @@ title: H3C Web网管系统 /webui/?g=sys_corefile_sysinfo_download 任意文件�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: H3C Web
 published: '2023-08-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微E-cology9 /api/doc/out/more/list SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: 泛微
 product: ''
 published: '2026-10-26'
 poc: Not yet public

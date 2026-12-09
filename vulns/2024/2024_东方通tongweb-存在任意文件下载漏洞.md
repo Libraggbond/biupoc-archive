@@ -3,6 +3,7 @@ title: 东方通TongWeb 存在任意文件下载漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 东方通
 product: 东方通TongWeb
 published: '2024-04-23'
 poc: Not yet public

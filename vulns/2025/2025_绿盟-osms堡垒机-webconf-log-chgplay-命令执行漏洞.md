@@ -3,6 +3,7 @@ title: 绿盟 OSMS堡垒机 /webconf/log/chgplay 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,AI
+vendor: 绿盟
 product: 绿盟OSMS堡垒机
 published: '2025-03-21'
 poc: Public

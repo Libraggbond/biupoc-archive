@@ -3,6 +3,7 @@ title: Microsoft Office Excel WebCharts 越界写漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: microsoft
 product: Microsoft Office Excel WebCharts
 published: '2024-03-21'
 poc: Not yet public

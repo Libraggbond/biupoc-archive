@@ -3,6 +3,7 @@ title: 用友NC nc.bs.pub.im.ContactsQueryServiceServlet 反序列化
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 用友NC
 published: '2024-04-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: LibTMCG Missing Range Check 不安全群生成漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: ''
 product: LibTMCG
 published: '2007-05-14'
 poc: Not yet public

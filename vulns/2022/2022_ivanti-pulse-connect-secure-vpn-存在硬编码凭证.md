@@ -3,6 +3,7 @@ title: Ivanti Pulse Connect Secure VPN 存在硬编码凭证
 cve: ''
 severity: 中危
 type: 不安全的配置
+vendor: ''
 product: Ivanti Pulse Connect Secure VPN
 published: '2022-08-19'
 poc: Not yet public

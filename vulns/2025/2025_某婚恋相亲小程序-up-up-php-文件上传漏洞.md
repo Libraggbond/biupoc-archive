@@ -3,6 +3,7 @@ title: 某婚恋相亲小程序 /up/up.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 某婚恋相亲小程序
 published: '2025-02-08'
 poc: Not yet public

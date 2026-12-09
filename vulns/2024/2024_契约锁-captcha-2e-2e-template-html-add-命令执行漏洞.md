@@ -3,6 +3,7 @@ title: 契约锁 /captcha/%2e%2e/template/html/add 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 契约锁
 published: '2024-06-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 新中大科技netcall server管理控制台 默认密码漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 新中大科技netcall server
 published: '2021-03-25'
 poc: Not yet public

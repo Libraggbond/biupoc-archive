@@ -3,6 +3,7 @@ title: 昂捷ERP /EnjoyRMIS_WS/WS/Approve/cwsapprove.asmx GetApproveDataXML SQL 
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: ''
 product: 昂捷ERP
 published: '2025-04-01'
 poc: Not yet public

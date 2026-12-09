@@ -3,6 +3,7 @@ title: 'adnxs-ib-csp-bypass: Content-Security-Policy Bypass - Adnxs IB'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Adnxs IB
 published: '2025-08-01'
 poc: Public

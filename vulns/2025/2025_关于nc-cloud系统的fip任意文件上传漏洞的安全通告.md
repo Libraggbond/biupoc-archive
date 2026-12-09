@@ -3,6 +3,7 @@ title: 关于NC Cloud系统的fip任意文件上传漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2025-08-14'
 poc: Not yet public

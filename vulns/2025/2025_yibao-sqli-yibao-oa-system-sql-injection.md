@@ -3,6 +3,7 @@ title: 'yibao-sqli: Yibao OA System - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Yibao OA System
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 万户OA /defaultroot/evo/weixin/WeiXin!callback.action XML 外部实体�
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 万户
 product: 万户OA
 published: '2026-01-16'
 poc: Public

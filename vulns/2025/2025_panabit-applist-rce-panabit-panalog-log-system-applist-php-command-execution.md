@@ -3,6 +3,7 @@ title: 'panabit-applist-rce: Panabit-Panalog log system applist.php command exec
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Panabit
 published: '2025-08-01'
 poc: Public

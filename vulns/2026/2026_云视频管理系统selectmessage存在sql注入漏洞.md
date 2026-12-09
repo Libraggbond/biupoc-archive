@@ -3,6 +3,7 @@ title: 云视频管理系统selectMessage存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 云视频管理系统
 published: '2026-01-24'
 poc: Not yet public

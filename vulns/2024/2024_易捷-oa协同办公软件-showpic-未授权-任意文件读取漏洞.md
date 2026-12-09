@@ -3,6 +3,7 @@ title: 易捷 OA协同办公软件 ShowPic 未授权 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: 易捷OA协同办公软件
 published: '2024-08-07'
 poc: Not yet public

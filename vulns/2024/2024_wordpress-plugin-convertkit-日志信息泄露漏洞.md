@@ -3,6 +3,7 @@ title: WordPress Plugin ConvertKit 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: wordpress
 product: WordPress
 published: '2024-04-12'
 poc: Not yet public

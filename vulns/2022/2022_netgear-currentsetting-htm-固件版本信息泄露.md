@@ -3,6 +3,7 @@ title: NETGEAR /currentsetting.htm 固件版本信息泄露
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: netgear
 product: NETGEAR
 published: '2022-07-21'
 poc: Not yet public

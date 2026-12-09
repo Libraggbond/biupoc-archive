@@ -3,6 +3,7 @@ title: 'yonyou-nc-cloud-getStaffInfo-sqli: Yonyou NC-Cloud getStaffInfo SQL Inje
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: Yonyou NC-Cloud
 published: '2025-08-01'
 poc: Public

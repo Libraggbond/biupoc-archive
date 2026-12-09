@@ -3,6 +3,7 @@ title: 电信网关配置管理系统 del_file.php 命令执行
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: 电信网关配置管理系统
 published: '2023-10-23 16:25:19'
 poc: Not yet public

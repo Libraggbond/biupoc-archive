@@ -3,6 +3,7 @@ title: CBC AMERICA 多款产品安全漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: nr-16f85-8pra
 published: '2023-08-23'
 poc: Not yet public

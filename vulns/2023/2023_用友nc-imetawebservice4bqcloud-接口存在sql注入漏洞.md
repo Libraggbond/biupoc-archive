@@ -3,6 +3,7 @@ title: 用友NC IMetaWebService4BqCloud 接口存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2023-08-21'
 poc: Public

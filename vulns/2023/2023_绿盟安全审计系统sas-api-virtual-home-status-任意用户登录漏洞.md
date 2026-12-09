@@ -3,6 +3,7 @@ title: 绿盟安全审计系统SAS /api/virtual/home/status 任意用户登录�
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: 绿盟
 product: 绿盟 安全 审计 系统SAS
 published: '2023-02-02'
 poc: Public

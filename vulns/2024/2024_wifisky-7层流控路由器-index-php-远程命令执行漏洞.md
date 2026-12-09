@@ -3,6 +3,7 @@ title: WIFISKY-7层流控路由器 index.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: WIFISKY
 published: '2024-06-13 19:26:20'
 poc: Not yet public

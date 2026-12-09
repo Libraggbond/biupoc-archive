@@ -3,6 +3,7 @@ title: Microsoft Exchange PowerShell Remoting Command 不安全反序列化漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Microsoft Exchange
 published: '2024-02-07'
 poc: Not yet public

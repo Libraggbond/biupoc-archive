@@ -3,6 +3,7 @@ title: Acquia Mautic Tracking Pixel 存储型 XSS 漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: acquia
 product: Mautic
 published: '2024-02-22'
 poc: Not yet public

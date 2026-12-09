@@ -3,6 +3,7 @@ title: 'dlink-file-read: D-Link - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: dlink
 product: D-Link
 published: '2025-08-01'
 poc: Public

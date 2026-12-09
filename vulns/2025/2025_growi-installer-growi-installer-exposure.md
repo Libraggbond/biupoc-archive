@@ -3,6 +3,7 @@ title: 'growi-installer: GROWI Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: weseek
 product: GROWIInstaller
 published: '2025-08-01'
 poc: Public

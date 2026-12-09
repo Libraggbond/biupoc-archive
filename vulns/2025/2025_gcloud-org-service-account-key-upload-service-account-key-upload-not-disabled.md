@@ -3,6 +3,7 @@ title: 'gcloud-org-service-account-key-upload: Service Account Key Upload Not Di
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-org-service-account-key-upload
 published: '2025-08-01'
 poc: Public

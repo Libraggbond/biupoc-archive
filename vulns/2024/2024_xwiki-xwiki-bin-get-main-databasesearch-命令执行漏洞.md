@@ -3,6 +3,7 @@ title: XWiki /xwiki/bin/get/Main/DatabaseSearch 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: xwiki
 product: XWiki
 published: '2024-06-28'
 poc: Not yet public

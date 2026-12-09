@@ -3,6 +3,7 @@ title: eMerge E3 execute.php 存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: nortekcontrol
 product: eMerge E3
 published: '2025-04-27 18:08:19'
 poc: Not yet public

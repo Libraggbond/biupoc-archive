@@ -3,6 +3,7 @@ title: Dockerfile 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: docker
 published: '2024-12-19'
 poc: Not yet public

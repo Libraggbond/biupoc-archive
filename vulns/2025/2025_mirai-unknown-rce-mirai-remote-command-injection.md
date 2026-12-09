@@ -3,6 +3,7 @@ title: 'mirai-unknown-rce: Mirai - Remote Command Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Mirai
 published: '2025-08-01'
 poc: Public

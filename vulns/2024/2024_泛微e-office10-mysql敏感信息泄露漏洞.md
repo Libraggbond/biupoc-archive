@@ -3,6 +3,7 @@ title: 泛微e-office10-mysql敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: oracle
 product: 泛微e office10
 published: '2024-08-08'
 poc: Not yet public

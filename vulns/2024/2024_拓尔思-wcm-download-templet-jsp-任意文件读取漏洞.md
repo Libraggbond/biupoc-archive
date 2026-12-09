@@ -3,6 +3,7 @@ title: 拓尔思-WCM /download_templet.jsp 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 拓尔思
 published: '2024-04-12'
 poc: Not yet public

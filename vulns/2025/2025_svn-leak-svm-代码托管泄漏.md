@@ -3,6 +3,7 @@ title: 'svn-leak: SVM 代码托管泄漏'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: svn-leak SVM
 published: '2025-09-01'
 poc: Not yet public

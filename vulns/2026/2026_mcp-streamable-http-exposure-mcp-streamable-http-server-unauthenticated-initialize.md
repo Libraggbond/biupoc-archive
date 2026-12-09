@@ -3,6 +3,7 @@ title: 'mcp-streamable-http-exposure: MCP Streamable HTTP Server - Unauthenticat
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-28'
 poc: Public

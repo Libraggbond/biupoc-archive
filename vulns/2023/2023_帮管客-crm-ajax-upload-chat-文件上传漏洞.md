@@ -3,6 +3,7 @@ title: 帮管客 CRM ajax_upload_chat 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 帮管客CRM
 published: '2023-08-04'
 poc: Not yet public

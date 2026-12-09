@@ -3,6 +3,7 @@ title: 'dcn-online-list-fileread: DCN System Online_list.php Arbitrary File Read
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: DCN System
 published: '2025-08-01'
 poc: Public

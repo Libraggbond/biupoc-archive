@@ -3,6 +3,7 @@ title: 厦门四信监控管理主机 backup.zip 敏感信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 厦门四信监控管理主机
 published: '2021-12-01'
 poc: Not yet public

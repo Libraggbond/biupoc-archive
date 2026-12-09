@@ -3,6 +3,7 @@ title: Array VPN 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Array VPN
 published: '2023-08-08'
 poc: Not yet public

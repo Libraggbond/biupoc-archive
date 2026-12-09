@@ -3,6 +3,7 @@ title: 中華電信 NOKIA G-040W-Q Excessive Authentication Attempts
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中華電信NOKIA G-040W-Q
 published: ''
 poc: Not yet public

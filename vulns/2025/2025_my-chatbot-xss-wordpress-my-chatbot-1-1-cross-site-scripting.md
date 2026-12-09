@@ -3,6 +3,7 @@ title: 'my-chatbot-xss: WordPress My Chatbot <= 1.1 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress My Chatbot
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 数字通云平台智慧政务 PayslipUser sql注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 数字通云平台智慧政务
 published: '2024-07-25'
 poc: Not yet public

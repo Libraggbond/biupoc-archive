@@ -3,6 +3,7 @@ title: 同享eHR人力管理管理平台 DownloadFile 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 同享eHR
 published: '2024-07-10'
 poc: Not yet public

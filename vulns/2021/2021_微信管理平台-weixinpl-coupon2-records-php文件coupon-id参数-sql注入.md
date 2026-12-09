@@ -3,6 +3,7 @@ title: 微信管理平台/weixinpl/coupon2/records.php文件coupon_id参数-SQL�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 腾讯
 product: 微信管理平台
 published: '2021-01-19'
 poc: Not yet public

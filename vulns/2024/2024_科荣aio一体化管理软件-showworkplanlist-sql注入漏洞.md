@@ -3,6 +3,7 @@ title: 科荣AIO一体化管理软件 showWorkPlanList SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: AIO一体化管理软件
 published: '2024-08-19'
 poc: Not yet public

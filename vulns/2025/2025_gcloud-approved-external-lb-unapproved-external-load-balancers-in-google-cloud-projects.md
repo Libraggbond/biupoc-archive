@@ -3,6 +3,7 @@ title: 'gcloud-approved-external-lb: Unapproved External Load Balancers in Googl
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

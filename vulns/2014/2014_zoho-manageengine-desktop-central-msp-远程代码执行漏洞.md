@@ -3,6 +3,7 @@ title: ZOHO ManageEngine Desktop Central MSP 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Gin
 published: '2014-12-17'
 poc: Not yet public

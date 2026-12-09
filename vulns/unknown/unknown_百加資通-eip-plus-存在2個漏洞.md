@@ -3,6 +3,7 @@ title: 百加資通｜EIP Plus - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 百加資通EIP Plus
 published: ''
 poc: Not yet public

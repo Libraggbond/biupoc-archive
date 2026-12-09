@@ -3,6 +3,7 @@ title: 联软安全摆渡系统 /UniExServices/poserver.zz 路径存在任意文
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 联软安全摆渡系统
 published: '2023-12-21'
 poc: Public

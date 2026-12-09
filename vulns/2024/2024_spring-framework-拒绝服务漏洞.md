@@ -3,6 +3,7 @@ title: Spring Framework 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: vmware
 product: Spring Framework
 published: '2024-02-22'
 poc: Not yet public

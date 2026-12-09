@@ -3,6 +3,7 @@ title: 'odoo-database-manager: Odoo - Database Manager Discovery'
 cve: ''
 severity: 低危
 type: ''
+vendor: odoo
 product: odoo-database-manager
 published: '2025-08-01'
 poc: Public

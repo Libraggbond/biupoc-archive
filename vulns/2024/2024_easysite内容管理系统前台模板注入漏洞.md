@@ -3,6 +3,7 @@ title: easySite内容管理系统前台模板注入漏洞
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: ''
 product: easySite
 published: '2024-08-30'
 poc: Public

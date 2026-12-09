@@ -3,6 +3,7 @@ title: 'sanhuismg-radius-rce: Synway SMG Gateway 9-2radius.php - Remote Command 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Synway SMG Gateway
 published: '2026-04-09'
 poc: Public

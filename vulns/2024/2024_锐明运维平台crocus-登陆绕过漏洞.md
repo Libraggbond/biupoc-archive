@@ -3,6 +3,7 @@ title: 锐明运维平台Crocus 登陆绕过漏洞
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: ''
 product: 锐明运维平台Crocus
 published: '2024-07-09'
 poc: Not yet public

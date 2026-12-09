@@ -3,6 +3,7 @@ title: 'salesforce-community-misconfig: Salesforce Community Misconfiguration'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Salesforce Community Misconfiguration
 published: '2025-08-01'
 poc: Public

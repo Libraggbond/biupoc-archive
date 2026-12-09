@@ -3,6 +3,7 @@ title: teleport堡垒机前台日志文件下载
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Teleport
 published: '2023-04-21'
 poc: Not yet public

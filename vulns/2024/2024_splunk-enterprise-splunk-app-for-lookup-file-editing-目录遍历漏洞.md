@@ -3,6 +3,7 @@ title: Splunk Enterprise Splunk App for Lookup File Editing 目录遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: splunk
 product: Splunk
 published: '2024-02-07'
 poc: Not yet public

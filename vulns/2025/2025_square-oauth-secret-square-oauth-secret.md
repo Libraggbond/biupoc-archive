@@ -3,6 +3,7 @@ title: 'square-oauth-secret: Square OAuth Secret'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Square OAuth Secret
 published: '2025-08-01'
 poc: Public

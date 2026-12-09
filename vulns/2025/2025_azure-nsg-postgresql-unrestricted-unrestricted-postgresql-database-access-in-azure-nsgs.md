@@ -3,6 +3,7 @@ title: 'azure-nsg-postgresql-unrestricted: Unrestricted PostgreSQL Database Acce
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: Azure NSG PostgreSQL
 published: '2025-08-01'
 poc: Public

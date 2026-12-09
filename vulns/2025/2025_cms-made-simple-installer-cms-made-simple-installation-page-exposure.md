@@ -3,6 +3,7 @@ title: 'cms-made-simple-installer: CMS Made Simple Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CMS Made Simple
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: openBI /index/icon/uploadIcon 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传,两高一弱
+vendor: ''
 product: openBI
 published: '2024-12-27'
 poc: Not yet public

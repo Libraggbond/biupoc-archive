@@ -3,6 +3,7 @@ title: 'bitrix24-installer: Bitrix24 Installation Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: bitrix24
 product: bitrix24
 published: '2025-08-01'
 poc: Public

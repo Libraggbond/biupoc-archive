@@ -3,6 +3,7 @@ title: 'syncfusion-cdn-csp-bypass: Content-Security-Policy Bypass - Syncfusion C
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: syncfusion cdn
 published: '2025-08-01'
 poc: Public

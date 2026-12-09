@@ -3,6 +3,7 @@ title: 点威科技智慧校园 searchLoginUserInfo 信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 点威科技智慧校园
 published: '2022-09-29'
 poc: Not yet public

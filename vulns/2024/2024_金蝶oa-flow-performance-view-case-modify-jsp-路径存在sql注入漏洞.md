@@ -3,6 +3,7 @@ title: 金蝶OA /flow_performance_view_case_modify.jsp 路径存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金蝶
 product: 金蝶OA
 published: '2024-04-23'
 poc: Not yet public

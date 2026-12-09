@@ -3,6 +3,7 @@ title: ecshop3.x 代码执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: SHOP++
 published: '2022-06-20'
 poc: Not yet public

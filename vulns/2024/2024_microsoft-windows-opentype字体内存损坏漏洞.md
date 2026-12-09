@@ -3,6 +3,7 @@ title: Microsoft Windows OpenType字体内存损坏漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: microsoft
 product: Windows
 published: '2024-06-13'
 poc: Not yet public

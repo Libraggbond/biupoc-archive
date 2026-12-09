@@ -3,6 +3,7 @@ title: Cisco Unified Contact Center Express 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: cisco
 product: Express
 published: '2014-04-29'
 poc: Not yet public

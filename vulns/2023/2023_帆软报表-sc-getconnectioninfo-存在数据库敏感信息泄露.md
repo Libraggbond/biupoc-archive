@@ -3,6 +3,7 @@ title: 帆软报表 sc_getconnectioninfo 存在数据库敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2023-08-19'
 poc: Not yet public

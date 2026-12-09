@@ -3,6 +3,7 @@ title: hp storage_essentials_srm_standard 多个未明漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: hp storage essentials srm standard
 published: '2008-02-12'
 poc: Not yet public

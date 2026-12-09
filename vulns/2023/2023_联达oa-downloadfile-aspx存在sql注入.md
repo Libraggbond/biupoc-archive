@@ -3,6 +3,7 @@ title: 联达OA DownLoadFile.aspx存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 联达OA
 published: '2023-11-06'
 poc: Not yet public

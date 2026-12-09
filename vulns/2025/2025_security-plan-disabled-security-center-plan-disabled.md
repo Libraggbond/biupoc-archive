@@ -3,6 +3,7 @@ title: 'security-plan-disabled: Security Center Plan - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: security plan disabled
 published: '2025-08-01'
 poc: Public

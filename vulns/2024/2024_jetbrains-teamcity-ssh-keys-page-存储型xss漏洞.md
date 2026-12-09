@@ -3,6 +3,7 @@ title: JetBrains TeamCity SSH keys page 存储型XSS漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: jetbrains
 product: JetBrains TeamCity
 published: '2024-02-07'
 poc: Not yet public

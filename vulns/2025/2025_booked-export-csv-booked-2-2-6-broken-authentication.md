@@ -3,6 +3,7 @@ title: 'booked-export-csv: Booked < 2.2.6 - Broken Authentication'
 cve: ''
 severity: 高危
 type: ''
+vendor: twinkletoessoftware
 product: Booked
 published: '2025-08-01'
 poc: Public

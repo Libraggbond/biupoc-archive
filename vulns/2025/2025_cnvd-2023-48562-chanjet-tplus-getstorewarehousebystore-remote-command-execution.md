@@ -3,6 +3,7 @@ title: 'CNVD-2023-48562: Chanjet TPlus GetStoreWarehouseByStore - Remote Command
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: Chanjet TPlus
 published: '2025-08-01'
 poc: Public

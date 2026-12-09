@@ -3,6 +3,7 @@ title: 'byzoro-smart-importhtml-rce: 百卓 Smart importhtml.php 远程命令执
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Byzoro Smart
 published: '2025-08-01'
 poc: Public

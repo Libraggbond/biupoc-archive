@@ -3,6 +3,7 @@ title: 关于NC系统content的pk_funnode参数存在SQL注入漏洞的安全通
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2024-07-30'
 poc: Not yet public

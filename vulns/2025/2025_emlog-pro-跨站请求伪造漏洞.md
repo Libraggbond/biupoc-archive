@@ -3,6 +3,7 @@ title: Emlog Pro 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: emlog
 product: Emlog Pro
 published: '2025-10-14 01:03:23'
 poc: Not yet public

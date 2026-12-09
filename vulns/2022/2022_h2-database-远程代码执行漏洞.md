@@ -3,6 +3,7 @@ title: H2 Database 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: H2 Database
 published: '2022-02-08'
 poc: Not yet public

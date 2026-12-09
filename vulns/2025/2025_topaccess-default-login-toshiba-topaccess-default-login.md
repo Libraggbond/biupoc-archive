@@ -3,6 +3,7 @@ title: 'topaccess-default-login: Toshiba TopAccess - Default-Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Toshiba TopAccess
 published: '2025-08-01'
 poc: Public

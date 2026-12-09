@@ -3,6 +3,7 @@ title: 智互联(深圳)科技有限公司SRM智联云采系统inquiry存在SQL�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SRM智联云采系统
 published: '2024-11-19'
 poc: Not yet public

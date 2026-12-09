@@ -3,6 +3,7 @@ title: 金和C6协同管理平台 DBModules.aspx存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和C6协同管理平台
 published: '2024-08-22'
 poc: Not yet public

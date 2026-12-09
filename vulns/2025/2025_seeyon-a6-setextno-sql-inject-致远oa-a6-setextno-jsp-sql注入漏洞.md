@@ -3,6 +3,7 @@ title: 'seeyon-a6-setextno-sql-inject: 致远OA A6 setextno.jsp SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: 致远OA
 published: '2025-08-01'
 poc: Public

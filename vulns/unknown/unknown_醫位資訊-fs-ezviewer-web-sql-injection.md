@@ -3,6 +3,7 @@ title: 醫位資訊 FS-EZViewer(Web) - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 醫位資訊FS-EZViewer
 published: ''
 poc: Not yet public

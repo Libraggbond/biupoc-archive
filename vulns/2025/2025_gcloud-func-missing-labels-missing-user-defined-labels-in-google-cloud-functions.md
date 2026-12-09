@@ -3,6 +3,7 @@ title: 'gcloud-func-missing-labels: Missing User-Defined Labels in Google Cloud 
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud func
 published: '2025-08-01'
 poc: Public

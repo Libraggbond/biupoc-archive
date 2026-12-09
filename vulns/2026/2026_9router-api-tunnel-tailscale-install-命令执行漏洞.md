@@ -3,6 +3,7 @@ title: 9router /api/tunnel/tailscale-install 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: decolua
 product: 9router
 published: '2026-07-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'docker-registry-api-unauth: docker registry api 未经批准'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: docker-registry-api
 published: '2025-09-01'
 poc: Not yet public

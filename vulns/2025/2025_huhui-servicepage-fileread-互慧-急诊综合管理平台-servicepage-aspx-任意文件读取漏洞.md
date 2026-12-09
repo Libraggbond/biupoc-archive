@@ -3,6 +3,7 @@ title: 'huhui-servicepage-fileread: 互慧-急诊综合管理平台-ServicePage.
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 互慧急诊综合管理平台
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Microsoft Windows OpenType Font (OTF)驱动程序无效数组远程代码
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Windows
 published: '2010-12-17'
 poc: Not yet public

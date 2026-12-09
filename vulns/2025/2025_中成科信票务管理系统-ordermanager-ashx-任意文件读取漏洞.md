@@ -3,6 +3,7 @@ title: 中成科信票务管理系统 OrderManager.ashx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: ''
 product: 中城科信票务管理平台
 published: '2025-10-23'
 poc: Public

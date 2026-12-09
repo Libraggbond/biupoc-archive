@@ -3,6 +3,7 @@ title: 畅捷通T+ /tplus/UFAQD/KeyRegister.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 畅捷通
 published: '2026-02-25'
 poc: Not yet public

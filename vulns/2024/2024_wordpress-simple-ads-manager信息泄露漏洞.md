@@ -3,6 +3,7 @@ title: WordPress Simple Ads Manager信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: wordpress
 product: WordPress
 published: '2024-07-18'
 poc: Not yet public

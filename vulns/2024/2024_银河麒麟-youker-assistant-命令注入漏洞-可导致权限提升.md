@@ -3,6 +3,7 @@ title: 银河麒麟 youker-assistant 命令注入漏洞 可导致权限提升
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 银河麒麟youker-assistant
 published: '2024-08-26'
 poc: Not yet public

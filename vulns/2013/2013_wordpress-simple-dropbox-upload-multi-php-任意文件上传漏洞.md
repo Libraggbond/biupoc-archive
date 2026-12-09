@@ -3,6 +3,7 @@ title: WordPress Simple Dropbox Upload ‘multi.php’任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: wordpress
 product: WordPress
 published: '2013-10-01'
 poc: Not yet public

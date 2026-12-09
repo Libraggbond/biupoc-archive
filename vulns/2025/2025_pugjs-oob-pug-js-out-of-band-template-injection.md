@@ -3,6 +3,7 @@ title: 'pugjs-oob: Pug.js - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Pug.js
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: IDEMIA BIOMetrics /cgi-bin/login.cgi 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: ''
 product: IDEMIA BIOMetrics
 published: '2026-03-09'
 poc: Not yet public

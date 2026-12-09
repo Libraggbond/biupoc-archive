@@ -3,6 +3,7 @@ title: WordPress plugin Stop Registration Spam 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: wordpress
 product: Stop Registration Spam
 published: '2024-12-19'
 poc: Not yet public

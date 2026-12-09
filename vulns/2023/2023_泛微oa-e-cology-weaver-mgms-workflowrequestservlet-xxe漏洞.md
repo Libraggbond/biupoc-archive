@@ -3,6 +3,7 @@ title: 泛微OA E-Cology weaver.mgms.WorkflowRequestServlet XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 泛微
 product: 泛微OA
 published: '2023-09-11 14:39:47'
 poc: Not yet public

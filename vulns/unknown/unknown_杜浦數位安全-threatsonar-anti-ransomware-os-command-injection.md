@@ -3,6 +3,7 @@ title: 杜浦數位安全｜ThreatSonar Anti-Ransomware - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ThreatSonar Anti-Ransomware
 published: ''
 poc: Not yet public

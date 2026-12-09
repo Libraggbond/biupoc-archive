@@ -3,6 +3,7 @@ title: 'ancestrycdn-angular-csp-bypass: Content-Security-Policy Bypass - Ancestr
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: AncestryCDN Angular
 published: '2025-08-01'
 poc: Public

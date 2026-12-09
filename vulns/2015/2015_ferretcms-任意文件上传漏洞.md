@@ -3,6 +3,7 @@ title: FerretCMS 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: FerretCMS
 published: '2015-01-28'
 poc: Not yet public

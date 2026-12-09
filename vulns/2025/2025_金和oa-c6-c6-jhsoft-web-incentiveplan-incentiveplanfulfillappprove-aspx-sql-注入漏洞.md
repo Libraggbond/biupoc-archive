@@ -3,6 +3,7 @@ title: 金和OA C6 /C6/JHSoft.Web.IncentivePlan/IncentivePlanFulfillAppprove.asp
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025,盲注
+vendor: 金和
 product: 金和OA C6
 published: '2025-08-08'
 poc: Not yet public

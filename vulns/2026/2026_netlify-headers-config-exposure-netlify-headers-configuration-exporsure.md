@@ -3,6 +3,7 @@ title: 'netlify-headers-config-exposure: Netlify Headers Configuration - Exporsu
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Netlify
 published: '2026-01-16'
 poc: Public

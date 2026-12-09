@@ -3,6 +3,7 @@ title: JEEWMS graphReportController.do 存在SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: jeewms
 product: JeeWMS
 published: '2025-02-19'
 poc: Not yet public

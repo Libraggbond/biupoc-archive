@@ -3,6 +3,7 @@ title: 'privesc-slsh: slsh - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: slsh
 published: '2025-08-01'
 poc: Public

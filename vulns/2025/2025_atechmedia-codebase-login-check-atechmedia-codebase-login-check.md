@@ -3,6 +3,7 @@ title: 'atechmedia-codebase-login-check: Atechmedia/Codebase Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Atechmedia Codebase
 published: '2025-08-01'
 poc: Public

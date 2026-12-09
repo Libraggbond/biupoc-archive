@@ -3,6 +3,7 @@ title: Western Digital MyCloud /cgi-bin/login_mgr.cgi 路径存在远程命令�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Western Digital MyCloud
 published: '2023-03-27 17:40:45'
 poc: Not yet public

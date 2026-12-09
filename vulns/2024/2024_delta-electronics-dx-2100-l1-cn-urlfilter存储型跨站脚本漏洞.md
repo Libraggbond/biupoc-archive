@@ -3,6 +3,7 @@ title: Delta Electronics DX-2100-L1-CN urlfilter存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Delta Electronics DX-2100-L1-CN urlfilter
 published: '2024-02-07'
 poc: Not yet public

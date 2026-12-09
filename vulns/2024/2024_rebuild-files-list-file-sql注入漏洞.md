@@ -3,6 +3,7 @@ title: REBUILD /files/list-file SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ruifang-tech
 product: Rebuild
 published: '2024-11-19'
 poc: Not yet public

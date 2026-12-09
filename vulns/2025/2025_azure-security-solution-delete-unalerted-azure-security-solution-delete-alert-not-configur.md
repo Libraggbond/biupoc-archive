@@ -3,6 +3,7 @@ title: 'azure-security-solution-delete-unalerted: Azure Security Solution Delete
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Security Solution Delete Unalerted
 published: '2025-08-01'
 poc: Public

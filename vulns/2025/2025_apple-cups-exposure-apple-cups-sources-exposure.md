@@ -3,6 +3,7 @@ title: 'apple-cups-exposure: Apple CUPS Sources - Exposure'
 cve: ''
 severity: ''
 type: ''
+vendor: apple
 product: Apple CUPS
 published: '2025-08-01'
 poc: Public

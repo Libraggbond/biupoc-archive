@@ -3,6 +3,7 @@ title: 'easyimage-download-upload: EasyImage manager.php 后台任意文件上�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EasyImage
 published: '2025-09-01'
 poc: Not yet public

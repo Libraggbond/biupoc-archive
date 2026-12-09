@@ -3,6 +3,7 @@ title: 海康威视iVMS 4200 index.php文件 f参数 存在任意文件读取漏
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 海康威视
 product: 海康威视iVMS 4200
 published: '2023-03-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 朗新sTalent api/Report/SaveNewReport 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 朗新sTalent
 published: '2025-12-05'
 poc: Public

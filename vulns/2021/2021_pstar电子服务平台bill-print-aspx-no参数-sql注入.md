@@ -3,6 +3,7 @@ title: PSTAR电子服务平台bill_print.aspx-no参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: PSTAR电子服务平台
 published: '2021-01-19'
 poc: Not yet public

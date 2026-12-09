@@ -3,6 +3,7 @@ title: 'pagewiz-takeover: Pagewiz subdomain takeover'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Pagewiz
 published: '2025-08-01'
 poc: Public

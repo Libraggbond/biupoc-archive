@@ -3,6 +3,7 @@ title: 'backup-files: Compressed Backup File - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: backup-files
 published: '2025-09-01'
 poc: Not yet public

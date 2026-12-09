@@ -3,6 +3,7 @@ title: 'nuget-config-exposure: NuGet.config Package Source Credentials - Exposur
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-01'
 poc: Public

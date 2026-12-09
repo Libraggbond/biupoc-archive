@@ -3,6 +3,7 @@ title: 'github-app-token: Github App Token'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: github app token
 published: '2025-08-01'
 poc: Public

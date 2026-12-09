@@ -3,6 +3,7 @@ title: cxcms 存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: cxcms
 published: '2023-07-06'
 poc: Not yet public

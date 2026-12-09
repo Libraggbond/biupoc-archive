@@ -3,6 +3,7 @@ title: Microsoft Exchange Server 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: microsoft
 product: Microsoft Exchange Server
 published: '2023-12-20'
 poc: Not yet public

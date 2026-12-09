@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台 applyAutoLoginTicket 远程代码执
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2024-06-28'
 poc: Not yet public

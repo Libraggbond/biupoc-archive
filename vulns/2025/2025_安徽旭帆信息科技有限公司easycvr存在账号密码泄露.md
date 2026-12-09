@@ -3,6 +3,7 @@ title: 安徽旭帆信息科技有限公司EasyCVR存在账号密码泄露
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: EasyCVR
 published: '2025-08-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ruijie-eg-password-leak: Ruijie EG Information Disaclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: ruijie eg
 published: '2025-08-01'
 poc: Public

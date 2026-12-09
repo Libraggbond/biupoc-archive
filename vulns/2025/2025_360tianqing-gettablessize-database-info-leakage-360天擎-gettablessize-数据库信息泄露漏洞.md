@@ -3,6 +3,7 @@ title: '360tianqing-gettablessize-database-info-leakage: 360天擎 gettablessize
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: 360天擎
 published: '2025-08-01'
 poc: Public

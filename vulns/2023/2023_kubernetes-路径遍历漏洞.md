@@ -3,6 +3,7 @@ title: Kubernetes 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: Kubernetes
 published: '2023-03-02'
 poc: Not yet public

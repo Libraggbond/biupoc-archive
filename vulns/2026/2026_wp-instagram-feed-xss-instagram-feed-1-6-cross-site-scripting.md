@@ -3,6 +3,7 @@ title: 'wp-instagram-feed-xss: Instagram Feed < 1.6 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: wpinstagramfeedxss
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 灵当CRM客户管理系统 index.php 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 灵当
 product: 灵当CRM
 published: '2024-09-10'
 poc: Not yet public

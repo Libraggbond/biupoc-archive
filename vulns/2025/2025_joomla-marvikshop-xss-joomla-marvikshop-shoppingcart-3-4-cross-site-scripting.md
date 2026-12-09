@@ -3,6 +3,7 @@ title: 'joomla-marvikshop-xss: Joomla MarvikShop ShoppingCart 3.4 - Cross-Site S
 cve: ''
 severity: 中危
 type: ''
+vendor: joomla
 product: Joomla MarvikShop ShoppingCart 3.4
 published: '2025-08-01'
 poc: Public

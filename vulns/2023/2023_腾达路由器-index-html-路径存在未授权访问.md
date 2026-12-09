@@ -3,6 +3,7 @@ title: 腾达路由器 /index.html 路径存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 腾达路由器
 published: '2023-03-22'
 poc: Not yet public

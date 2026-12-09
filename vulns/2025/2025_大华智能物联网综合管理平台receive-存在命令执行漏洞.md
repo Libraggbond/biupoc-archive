@@ -3,6 +3,7 @@ title: 大华智能物联网综合管理平台receive 存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: 大华
 product: 大华智能物联网综合管理平台
 published: '2025-07-11'
 poc: Not yet public

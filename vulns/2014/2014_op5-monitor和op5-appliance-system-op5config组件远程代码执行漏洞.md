@@ -3,6 +3,7 @@ title: OP5 Monitor和OP5 Appliance system-op5config组件远程代码执行漏�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: OP5 Monitor
 published: '2014-01-01'
 poc: Not yet public

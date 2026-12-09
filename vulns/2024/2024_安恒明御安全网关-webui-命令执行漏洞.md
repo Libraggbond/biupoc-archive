@@ -3,6 +3,7 @@ title: 安恒明御安全网关 webui 命令执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 安恒
 product: 安恒明御安全网关
 published: '2024-07-18'
 poc: Not yet public

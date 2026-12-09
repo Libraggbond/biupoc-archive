@@ -3,6 +3,7 @@ title: 'unauth-temporal-web-ui: Temporal Web UI - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: temporal
 product: temporal web ui
 published: '2025-08-01'
 poc: Public

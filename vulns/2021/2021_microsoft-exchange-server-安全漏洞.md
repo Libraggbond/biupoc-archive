@@ -3,6 +3,7 @@ title: Microsoft Exchange Server 安全漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: microsoft
 product: Microsoft Exchange Server
 published: '2021-11-10'
 poc: Not yet public

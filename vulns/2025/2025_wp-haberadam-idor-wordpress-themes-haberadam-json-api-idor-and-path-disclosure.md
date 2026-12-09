@@ -3,6 +3,7 @@ title: 'wp-haberadam-idor: WordPress Themes Haberadam JSON API - IDOR and Path D
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Themes Haberadam
 published: '2025-08-01'
 poc: Public

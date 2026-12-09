@@ -3,6 +3,7 @@ title: Node.js N8n Package rest 目录遍历漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: nodejs
 product: Node.js
 published: '2024-05-17'
 poc: Not yet public

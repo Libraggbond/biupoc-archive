@@ -3,6 +3,7 @@ title: 'amministrazione-aperta-lfi: WordPress Amministrazione Aperta 3.7.3 - Loc
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Amministrazione Aporda
 published: '2025-08-01'
 poc: Public

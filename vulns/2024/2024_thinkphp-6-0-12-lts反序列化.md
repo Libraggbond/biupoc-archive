@@ -3,6 +3,7 @@ title: ThinkPHP 6.0.12 LTS反序列化
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: php
 product: PHP
 published: '2024-03-26'
 poc: Not yet public

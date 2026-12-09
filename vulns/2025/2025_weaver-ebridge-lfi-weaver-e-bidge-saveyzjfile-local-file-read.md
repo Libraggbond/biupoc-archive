@@ -3,6 +3,7 @@ title: 'weaver-ebridge-lfi: Weaver E-Bidge saveYZJFile - Local File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: Weaver E Bridge
 published: '2025-08-01'
 poc: Public

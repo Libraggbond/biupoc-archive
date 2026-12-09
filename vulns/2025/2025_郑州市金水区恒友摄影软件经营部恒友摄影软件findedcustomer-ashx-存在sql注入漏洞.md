@@ -3,6 +3,7 @@ title: 郑州市金水区恒友摄影软件经营部恒友摄影软件findedCust
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 恒友摄影软件
 published: '2025-12-15'
 poc: Not yet public

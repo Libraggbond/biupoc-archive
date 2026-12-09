@@ -3,6 +3,7 @@ title: 'jenkins-default-pwd: Jenkins Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: jenkins
 product: Jenkins
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 卡车卫星定位系统 user/create 接口存在未授权密码重置漏
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: 卡车卫星定位系统
 published: '2024-04-23'
 poc: Not yet public

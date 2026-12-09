@@ -3,6 +3,7 @@ title: 'CNVD-2021-26422: eYouMail - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: eYouMail
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'hanta-rce: Hanta Internet Behavior Management System - Remote Code Execu
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hanta Internet Behavior Management System
 published: '2025-08-01'
 poc: Public

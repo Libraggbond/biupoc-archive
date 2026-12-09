@@ -3,6 +3,7 @@ title: metaCRM commonCheckServ XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: ''
 product: metaCRM commonCheckServ
 published: '2025-03-07 15:27:44'
 poc: Not yet public

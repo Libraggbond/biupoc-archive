@@ -3,6 +3,7 @@ title: enjoyscm 供应链管理系统 UploadFile 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: enjoyscm供应链管理系统
 published: '2023-08-04'
 poc: Not yet public

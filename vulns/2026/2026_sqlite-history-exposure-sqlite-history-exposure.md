@@ -3,6 +3,7 @@ title: 'sqlite-history-exposure: SQLite History - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SQLite History
 published: '2026-01-24'
 poc: Public

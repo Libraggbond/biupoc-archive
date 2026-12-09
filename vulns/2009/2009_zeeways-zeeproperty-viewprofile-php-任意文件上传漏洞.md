@@ -3,6 +3,7 @@ title: Zeeways ZEEPROPERTY 'viewprofile.php'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Zeeways ZEEPROPERTY
 published: '2009-08-08'
 poc: Not yet public

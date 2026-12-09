@@ -3,6 +3,7 @@ title: Cisco SSLVPN translation-table 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: cisco
 product: ssl
 published: '2024-10-22'
 poc: Not yet public

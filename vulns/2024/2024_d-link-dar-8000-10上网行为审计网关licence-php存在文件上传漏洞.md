@@ -3,6 +3,7 @@ title: D-LINK -DAR-8000-10上网行为审计网关licence.php存在文件上传�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: dlink
 product: D-Link
 published: '2024-03-14'
 poc: Not yet public

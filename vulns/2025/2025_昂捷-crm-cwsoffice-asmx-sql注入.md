@@ -3,6 +3,7 @@ title: 昂捷-CRM-CWSOffice.asmx SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 昂捷CRM
 published: '2025-08-26'
 poc: Not yet public

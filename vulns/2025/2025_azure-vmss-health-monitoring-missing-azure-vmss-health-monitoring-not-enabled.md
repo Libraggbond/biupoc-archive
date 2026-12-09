@@ -3,6 +3,7 @@ title: 'azure-vmss-health-monitoring-missing: Azure VMSS Health Monitoring Not E
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure-vmss-health-monitoring-missing
 published: '2025-08-01'
 poc: Public

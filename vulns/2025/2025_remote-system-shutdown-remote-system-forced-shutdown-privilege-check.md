@@ -3,6 +3,7 @@ title: 'remote-system-shutdown: Remote System Forced Shutdown Privilege Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: remote system shutdown
 published: '2025-08-01'
 poc: Public

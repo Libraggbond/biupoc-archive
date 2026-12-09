@@ -3,6 +3,7 @@ title: 'yealink-default-login: Yealink CTP18 - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Yealink CTP18
 published: '2025-08-01'
 poc: Public

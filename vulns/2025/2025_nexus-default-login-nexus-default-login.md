@@ -3,6 +3,7 @@ title: 'nexus-default-login: Nexus Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Nexus
 published: '2025-08-01'
 poc: Public

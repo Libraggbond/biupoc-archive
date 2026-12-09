@@ -3,6 +3,7 @@ title: 用友-u8-crm-crmdebug-信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 用友
 product: 用友U8+
 published: '2024-01-31'
 poc: Not yet public

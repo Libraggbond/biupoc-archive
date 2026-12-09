@@ -3,6 +3,7 @@ title: 'jinher-oa-default-login: Jinher-OA C6 - Default Admin Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: jinher-oa
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'service-pwd: service.pwd - Sensitive Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: service pwd
 published: '2025-08-01'
 poc: Public

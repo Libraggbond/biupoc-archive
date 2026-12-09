@@ -3,6 +3,7 @@ title: Symantec Endpoint Protection Manager 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Symantec Endpoint Protection Manager
 published: '2012-12-19'
 poc: Not yet public

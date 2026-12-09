@@ -3,6 +3,7 @@ title: 'tautulli-unauth: Tautulli Panel - Unauthenticated Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: tautulli
 product: tautulli
 published: '2025-08-01'
 poc: Public

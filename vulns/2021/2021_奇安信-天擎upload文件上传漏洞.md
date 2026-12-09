@@ -3,6 +3,7 @@ title: 奇安信-天擎upload文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 奇安信
 product: 奇安信天擎upload
 published: '2021-04-27'
 poc: Not yet public

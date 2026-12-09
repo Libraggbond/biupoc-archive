@@ -3,6 +3,7 @@ title: 'salesforce-credentials: Salesforce Credentials - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: salesforce credentials
 published: '2025-08-01'
 poc: Public

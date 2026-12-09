@@ -3,6 +3,7 @@ title: EasyGBS存在信息泄漏漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: EasyGBS
 published: '2023-12-03'
 poc: Not yet public

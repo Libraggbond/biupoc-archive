@@ -3,6 +3,7 @@ title: 'tasmota-install: Tasmota Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: tasmota_project
 product: Tasmota Installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'gcloud-storage-logs-not-enabled: Enable Usage and Storage Logs for Cloud
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-storage
 published: '2025-08-01'
 poc: Public

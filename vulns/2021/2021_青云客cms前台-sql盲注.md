@@ -3,6 +3,7 @@ title: 青云客cms前台-SQL盲注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 青云
 published: '2021-01-19'
 poc: Not yet public

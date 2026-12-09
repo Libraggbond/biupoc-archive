@@ -3,6 +3,7 @@ title: kerberos 弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: ''
 product: kerberos
 published: '2024-02-22'
 poc: Not yet public

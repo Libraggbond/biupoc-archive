@@ -3,6 +3,7 @@ title: 'opengear-panel: Opengear Management Console Login Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Opengear Panel
 published: '2025-08-01'
 poc: Public

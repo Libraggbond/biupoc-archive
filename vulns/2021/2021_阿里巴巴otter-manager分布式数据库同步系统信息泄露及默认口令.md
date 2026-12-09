@@ -3,6 +3,7 @@ title: 阿里巴巴otter manager分布式数据库同步系统信息泄露及默
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: otter manager
 published: '2021-03-24'
 poc: Not yet public

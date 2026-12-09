@@ -3,6 +3,7 @@ title: 'wordpress-twentynineteen-fpd: WordPress Twenty Nineteen - Full Path Disc
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Twenty Nineteen
 published: '2026-01-08'
 poc: Public

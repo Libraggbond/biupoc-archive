@@ -3,6 +3,7 @@ title: 'joomla-jvtwitter-xss: Joomla JVTwitter - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: joomla
 product: Joomla JVTwitter
 published: '2025-08-01'
 poc: Public

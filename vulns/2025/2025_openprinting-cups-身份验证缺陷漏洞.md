@@ -3,6 +3,7 @@ title: OpenPrinting CUPS 身份验证缺陷漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OpenPrinting CUPS
 published: '2025-09-16'
 poc: Not yet public

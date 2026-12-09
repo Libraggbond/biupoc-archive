@@ -3,6 +3,7 @@ title: 用友NC IMsgCenterWebService命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 用友
 product: 用友NC
 published: '2024-07-18'
 poc: Public

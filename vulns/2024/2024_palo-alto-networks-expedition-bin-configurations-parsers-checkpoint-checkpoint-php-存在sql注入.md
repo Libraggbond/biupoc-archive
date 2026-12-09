@@ -3,6 +3,7 @@ title: Palo Alto Networks Expedition /bin/configurations/parsers/Checkpoint/CHEC
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: palo alto
 product: Palo Alto Networks Expedition
 published: '2024-10-11'
 poc: Not yet public

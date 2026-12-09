@@ -3,6 +3,7 @@ title: Grafana 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: grafana
 product: Grafana
 published: '2023-01-05'
 poc: Not yet public

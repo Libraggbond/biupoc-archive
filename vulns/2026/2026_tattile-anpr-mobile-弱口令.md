@@ -3,6 +3,7 @@ title: Tattile ANPR Mobile 弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Tattile ANPR Mobile
 published: '2026-02-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: GitLab社区与企业版Label Color存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: gitlab
 product: GitLab
 published: '2024-08-14'
 poc: Not yet public

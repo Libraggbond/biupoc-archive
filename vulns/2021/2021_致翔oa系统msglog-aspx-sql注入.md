@@ -3,6 +3,7 @@ title: 致翔OA系统msglog.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 致翔OA
 published: '2021-01-19'
 poc: Not yet public

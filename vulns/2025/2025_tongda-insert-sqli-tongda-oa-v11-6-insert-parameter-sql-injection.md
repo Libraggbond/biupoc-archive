@@ -3,6 +3,7 @@ title: 'tongda-insert-sqli: Tongda OA v11.6 Insert Parameter - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: tongda2000
 product: Tongda OA
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'access-logoss-disabled: Access Logging for OSS Buckets - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: access-logoss-disabled
 published: '2025-08-01'
 poc: Public

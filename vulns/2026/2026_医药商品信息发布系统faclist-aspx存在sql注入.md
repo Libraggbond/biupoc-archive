@@ -3,6 +3,7 @@ title: 医药商品信息发布系统Faclist.aspx存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 医药商品信息发布系统
 published: '2026-04-05'
 poc: Not yet public

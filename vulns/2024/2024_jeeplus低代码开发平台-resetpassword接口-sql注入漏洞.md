@@ -3,6 +3,7 @@ title: JeePlus低代码开发平台 resetpassword接口 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeeplus
 product: JeePlus
 published: '2024-04-02'
 poc: Not yet public

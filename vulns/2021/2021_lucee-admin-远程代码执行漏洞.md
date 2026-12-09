@@ -3,6 +3,7 @@ title: Lucee Admin 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Lucee
 published: '2021-02-12'
 poc: Not yet public

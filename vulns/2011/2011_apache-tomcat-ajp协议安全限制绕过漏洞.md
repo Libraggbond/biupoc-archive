@@ -3,6 +3,7 @@ title: Apache Tomcat AJP协议安全限制绕过漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apache
 product: Apache Tomcat
 published: '2011-09-01'
 poc: Not yet public

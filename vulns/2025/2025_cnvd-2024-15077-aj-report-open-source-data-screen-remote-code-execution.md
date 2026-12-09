@@ -3,6 +3,7 @@ title: 'CNVD-2024-15077: AJ-Report Open Source Data Screen - Remote Code Executi
 cve: ''
 severity: 高危
 type: ''
+vendor: anji-plus
 product: AJ-Report Open Source Data Screen
 published: '2025-08-01'
 poc: Public

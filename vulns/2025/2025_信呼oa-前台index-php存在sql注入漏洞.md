@@ -3,6 +3,7 @@ title: 信呼OA 前台index.php存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 信呼OA
 published: '2025-04-07'
 poc: Not yet public

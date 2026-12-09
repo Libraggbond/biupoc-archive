@@ -3,6 +3,7 @@ title: Apache Ofbiz /webtools/control/ProgramExport 存在远程代码执行漏�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: apache
 product: Apache OFBiz
 published: '2023-12-28'
 poc: Not yet public

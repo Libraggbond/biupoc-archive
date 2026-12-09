@@ -3,6 +3,7 @@ title: WordPress plugin Quiz Maker Business, Developer, and Agency SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: wordpress
 product: Quiz Maker Business
 published: '2025-01-28'
 poc: Not yet public

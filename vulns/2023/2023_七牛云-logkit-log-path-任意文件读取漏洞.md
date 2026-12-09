@@ -3,6 +3,7 @@ title: 七牛云 logkit log_path 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 七牛云logkit
 published: '2023-07-06'
 poc: Not yet public

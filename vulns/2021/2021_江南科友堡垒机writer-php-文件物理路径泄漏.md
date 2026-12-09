@@ -3,6 +3,7 @@ title: 江南科友堡垒机Writer.php-文件物理路径泄漏
 cve: ''
 severity: 低危
 type: 路径泄露
+vendor: ''
 product: 江南科友堡垒机
 published: '2021-01-19'
 poc: Not yet public

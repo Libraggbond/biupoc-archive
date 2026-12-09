@@ -3,6 +3,7 @@ title: 'springboot-gateway: Detect Spring Gateway Actuator'
 cve: ''
 severity: 中危
 type: ''
+vendor: spring
 product: springboot-gateway
 published: '2025-08-01'
 poc: Public

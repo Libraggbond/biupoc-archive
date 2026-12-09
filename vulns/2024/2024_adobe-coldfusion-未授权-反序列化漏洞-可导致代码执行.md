@@ -3,6 +3,7 @@ title: Adobe ColdFusion 未授权 反序列化漏洞 可导致代码执行
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: adobe
 product: Adobe ColdFusion
 published: '2024-09-12'
 poc: Not yet public

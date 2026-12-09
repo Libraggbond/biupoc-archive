@@ -3,6 +3,7 @@ title: 'wp-woocommerce-email-verification: Email Verification for WooCommerce < 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wp-woocommerce-email-verification
 published: '2025-08-01'
 poc: Public

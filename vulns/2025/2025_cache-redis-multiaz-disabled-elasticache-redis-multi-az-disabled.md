@@ -3,6 +3,7 @@ title: 'cache-redis-multiaz-disabled: ElastiCache Redis Multi-AZ - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: redis
 product: cache-redis-multiaz-disabled
 published: '2025-08-01'
 poc: Public

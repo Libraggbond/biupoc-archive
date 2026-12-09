@@ -3,6 +3,7 @@ title: WordPress plugin Elementor Header & Footer Builder 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: wordpress
 product: Elementor Header Footer Builder
 published: '2024-10-28'
 poc: Not yet public

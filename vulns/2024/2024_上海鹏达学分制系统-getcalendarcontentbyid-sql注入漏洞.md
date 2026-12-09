@@ -3,6 +3,7 @@ title: 上海鹏达学分制系统 GetCalendarContentById SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 鹏达学分制系统
 published: '2024-06-28'
 poc: Not yet public

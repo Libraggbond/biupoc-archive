@@ -3,6 +3,7 @@ title: 华天软件 Inforcenter 存在 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 华天Inforcenter
 published: '2024-10-23'
 poc: Not yet public

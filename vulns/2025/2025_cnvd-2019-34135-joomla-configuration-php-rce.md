@@ -3,6 +3,7 @@ title: 'CNVD-2019-34135: Joomla configuration.php RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: joomla
 product: Joomla
 published: '2025-09-01'
 poc: Not yet public

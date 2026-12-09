@@ -3,6 +3,7 @@ title: 'ibm-cloud-bucket-exposure: IBM Cloud Object Storage - Bucket Exposure'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: IBM Cloud Object Storage
 published: '2026-01-24'
 poc: Public

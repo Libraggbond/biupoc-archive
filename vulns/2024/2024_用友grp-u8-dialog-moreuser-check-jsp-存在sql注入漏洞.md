@@ -3,6 +3,7 @@ title: 用友GRP-U8 dialog_moreUser_check.jsp 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友GRP-U8
 published: '2024-05-14'
 poc: Not yet public

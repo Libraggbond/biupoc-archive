@@ -3,6 +3,7 @@ title: 可道云KodBox 存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: 可道云KodBox
 published: '2023-12-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 博华网龙防火墙一体机systemtools/cmd.php页面SRC参数-远程�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 博华网龙防火墙
 published: '2022-02-10'
 poc: Not yet public

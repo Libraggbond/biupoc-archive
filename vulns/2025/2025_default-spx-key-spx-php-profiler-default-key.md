@@ -3,6 +3,7 @@ title: 'default-spx-key: SPX PHP Profiler - Default Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SPX PHP Profiler
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Xerox Fuji/VersaLink /LOGIN.cmd 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: Xerox Fuji VersaLink
 published: '2026-03-27'
 poc: Not yet public

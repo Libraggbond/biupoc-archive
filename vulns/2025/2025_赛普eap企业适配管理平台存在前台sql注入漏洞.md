@@ -3,6 +3,7 @@ title: 赛普EAP企业适配管理平台存在前台sql注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 赛普EAP企业适配管理平台
 published: '2025-12-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 天地伟业Easy7 uploadLedImage 文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2026-04-28'
 poc: Not yet public

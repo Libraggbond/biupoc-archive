@@ -3,6 +3,7 @@ title: Microsoft Windows HTTP.sys 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: Dos
+vendor: microsoft
 product: Windows
 published: '2024-02-22'
 poc: Not yet public

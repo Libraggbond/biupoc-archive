@@ -3,6 +3,7 @@ title: 金山KingGate 防火墙 /system/default.php 路径存在敏感信息泄�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 金山KingGate
 published: '2023-03-14'
 poc: Not yet public

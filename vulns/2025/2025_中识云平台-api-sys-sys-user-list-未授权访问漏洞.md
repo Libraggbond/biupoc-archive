@@ -3,6 +3,7 @@ title: 中识云平台 /api/sys/sys_user_list 未授权访问漏洞
 cve: ''
 severity: 严重
 type: 未授权访问,信息泄露,HW-2023,HW-2025
+vendor: ''
 product: 中识云平台
 published: '2025-07-15'
 poc: Not yet public

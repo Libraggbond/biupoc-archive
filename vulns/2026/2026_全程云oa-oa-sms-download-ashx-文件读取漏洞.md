@@ -3,6 +3,7 @@ title: 全程云OA /OA/SMS/download.ashx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 全程云OA
 published: '2026-05-29'
 poc: Not yet public

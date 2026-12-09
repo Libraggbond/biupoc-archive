@@ -3,6 +3,7 @@ title: 'ecology-ifnewscheckoutbycurrentuser-dwr-sqli: 泛微 E-Cology ifnewschec
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微E-Cology
 published: '2025-09-01'
 poc: Not yet public

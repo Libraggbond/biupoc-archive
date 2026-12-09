@@ -3,6 +3,7 @@ title: 'nagios-xi-xss: Nagios XI 5.7.1 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: nagios
 product: Nagios XI
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 蓝凌OA /sysZonePersonInfo.do 路径存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: landray
 product: 蓝凌EKP
 published: '2023-12-22'
 poc: Not yet public

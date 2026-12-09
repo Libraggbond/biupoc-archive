@@ -3,6 +3,7 @@ title: Smanga get-file-flow.php 目录遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: lkw199711
 product: Smanga
 published: '2024-01-26'
 poc: Not yet public

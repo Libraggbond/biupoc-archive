@@ -3,6 +3,7 @@ title: 'wpml-multilingual-cms-xss: WordPress WPML Multilingual CMS < 4.6.1 - Cro
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress WPML Multilingual CMS
 published: '2026-02-24'
 poc: Public

@@ -3,6 +3,7 @@ title: PbootCms-3.04前台RCE
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: pbootcms
 product: PbootCMS
 published: '2021-06-29'
 poc: Not yet public

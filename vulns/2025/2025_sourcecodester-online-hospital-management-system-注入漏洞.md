@@ -3,6 +3,7 @@ title: SourceCodester Online Hospital Management System 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: SourceCodester Online Hospital Management System
 published: '2025-05-30'
 poc: Not yet public

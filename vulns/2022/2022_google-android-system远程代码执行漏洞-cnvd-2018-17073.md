@@ -3,6 +3,7 @@ title: Google Android System远程代码执行漏洞（CNVD-2018-17073）
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Google Android System
 published: '2022-02-08'
 poc: Not yet public

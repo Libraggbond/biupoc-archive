@@ -3,6 +3,7 @@ title: ITC IP网络广播服务平台 upload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: ITC IP网络广播服务平台
 published: '2024-08-06'
 poc: Not yet public

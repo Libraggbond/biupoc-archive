@@ -3,6 +3,7 @@ title: JBOSS EAP/AS Remoting Unified Invoker 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: JBOSS EAP AS Remoting Unified Invoker
 published: '2023-07-13'
 poc: Not yet public

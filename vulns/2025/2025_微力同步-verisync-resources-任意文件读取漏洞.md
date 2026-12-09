@@ -3,6 +3,7 @@ title: 微力同步-VeriSync resources 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 微力同步VeriSync resources
 published: '2025-12-30'
 poc: Not yet public

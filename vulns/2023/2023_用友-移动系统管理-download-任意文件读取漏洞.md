@@ -3,6 +3,7 @@ title: 用友-移动系统管理 download 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 用友
 product: 用友移动系统管理
 published: '2023-10-02'
 poc: Not yet public

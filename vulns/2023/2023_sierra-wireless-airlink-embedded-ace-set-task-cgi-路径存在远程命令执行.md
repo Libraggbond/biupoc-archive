@@ -3,6 +3,7 @@ title: Sierra Wireless AirLink /Embedded_Ace_Set_Task.cgi 路径存在远程命�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Sierra Wireless AirLink
 published: '2023-03-22'
 poc: Not yet public

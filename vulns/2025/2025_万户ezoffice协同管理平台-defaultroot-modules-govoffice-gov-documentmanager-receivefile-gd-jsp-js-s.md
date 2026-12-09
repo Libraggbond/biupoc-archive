@@ -3,6 +3,7 @@ title: 万户ezOFFICE协同管理平台 /defaultroot/modules/govoffice/gov_docum
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: 万户
 product: 万户ezOFFICE
 published: '2025-11-21'
 poc: Public

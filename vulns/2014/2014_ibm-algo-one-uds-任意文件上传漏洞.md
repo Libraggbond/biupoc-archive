@@ -3,6 +3,7 @@ title: IBM Algo One UDS 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: IBM Algo One UDS
 published: '2014-02-07'
 poc: Not yet public

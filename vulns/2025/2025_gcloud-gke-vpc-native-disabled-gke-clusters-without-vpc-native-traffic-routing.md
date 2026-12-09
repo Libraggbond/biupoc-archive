@@ -3,6 +3,7 @@ title: 'gcloud-gke-vpc-native-disabled: GKE Clusters Without VPC-Native Traffic 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke
 published: '2025-08-01'
 poc: Public

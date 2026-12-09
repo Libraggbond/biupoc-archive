@@ -3,6 +3,7 @@ title: Realtek Linux/Android Bluetooth Mesh SDK - Buffer Overflow
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Realtek Linux Android Bluetooth Mesh SDK
 published: ''
 poc: Not yet public

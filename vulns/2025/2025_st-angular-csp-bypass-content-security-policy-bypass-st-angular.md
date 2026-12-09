@@ -3,6 +3,7 @@ title: 'st-angular-csp-bypass: Content-Security-Policy Bypass - ST Angular'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: st-angular
 published: '2025-08-01'
 poc: Public

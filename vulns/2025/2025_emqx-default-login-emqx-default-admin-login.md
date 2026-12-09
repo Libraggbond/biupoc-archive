@@ -3,6 +3,7 @@ title: 'emqx-default-login: Emqx Default Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Emqx
 published: '2025-08-01'
 poc: Public

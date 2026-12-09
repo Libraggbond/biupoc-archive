@@ -3,6 +3,7 @@ title: 金慧综合管理信息系统 LoginBegin SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 金慧综合管理信息系统
 published: '2024-07-27'
 poc: Not yet public

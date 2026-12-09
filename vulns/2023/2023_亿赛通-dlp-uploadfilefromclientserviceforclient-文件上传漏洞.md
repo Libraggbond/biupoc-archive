@@ -3,6 +3,7 @@ title: 亿赛通 DLP UploadFileFromClientServiceForClient 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 亿赛通DLP
 published: '2023-08-13'
 poc: Not yet public

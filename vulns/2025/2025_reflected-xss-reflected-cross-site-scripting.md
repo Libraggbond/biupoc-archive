@@ -3,6 +3,7 @@ title: 'reflected-xss: Reflected Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Reflected XSS
 published: '2025-08-01'
 poc: Public

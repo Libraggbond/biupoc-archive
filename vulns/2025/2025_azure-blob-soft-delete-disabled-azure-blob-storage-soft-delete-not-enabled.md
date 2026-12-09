@@ -3,6 +3,7 @@ title: 'azure-blob-soft-delete-disabled: Azure Blob Storage Soft Delete Not Enab
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Blob
 published: '2025-08-01'
 poc: Public

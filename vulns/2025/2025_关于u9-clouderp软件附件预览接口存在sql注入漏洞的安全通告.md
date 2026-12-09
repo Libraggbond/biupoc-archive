@@ -3,6 +3,7 @@ title: 关于U9 cloudERP软件附件预览接口存在SQL注入漏洞的安全�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2025-07-11'
 poc: Not yet public

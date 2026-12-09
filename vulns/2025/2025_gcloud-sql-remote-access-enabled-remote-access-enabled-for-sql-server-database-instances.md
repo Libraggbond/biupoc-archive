@@ -3,6 +3,7 @@ title: 'gcloud-sql-remote-access-enabled: Remote Access Enabled for SQL Server D
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: gcloud sql
 published: '2025-08-01'
 poc: Public

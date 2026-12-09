@@ -3,6 +3,7 @@ title: 索贝 /sobey-mchEditor/mch/statistics/countWxarticleByChannel SQL 注入
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 索贝
 product: 索贝
 published: '2025-08-22'
 poc: Not yet public

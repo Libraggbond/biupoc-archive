@@ -3,6 +3,7 @@ title: F22服装管理软件系统 /CuteSoft_Client/CuteEditor/Load.ashx 文件�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: F22服装管理软件系统
 published: '2024-11-01'
 poc: Public

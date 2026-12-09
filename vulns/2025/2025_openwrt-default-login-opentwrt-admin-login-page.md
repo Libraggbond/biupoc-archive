@@ -3,6 +3,7 @@ title: 'openwrt-default-login: Opentwrt - Admin Login Page'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Openwrt
 published: '2025-08-01'
 poc: Public

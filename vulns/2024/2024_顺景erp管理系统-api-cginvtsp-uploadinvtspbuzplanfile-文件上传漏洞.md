@@ -3,6 +3,7 @@ title: 顺景ERP管理系统 /api/cgInvtSp/UploadInvtSpBuzPlanFile 文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 顺景ERP管理系统
 published: '2024-11-15'
 poc: Not yet public

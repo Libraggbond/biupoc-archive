@@ -3,6 +3,7 @@ title: 用友 GRP-U8 /Proxy XML 外部实体注入漏洞（CNNVD-201610-923）
 cve: ''
 severity: 严重
 type: SQL注入,命令执行,XML外部实体注入
+vendor: 用友
 product: 用友GRP-U8
 published: '2024-07-19'
 poc: Not yet public

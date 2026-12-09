@@ -3,6 +3,7 @@ title: 明源地产ERP系统 /XmjdUI/Handle/GetErpDept.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025
+vendor: 明源云
 product: 明源地产ERP系统
 published: '2025-08-22'
 poc: Public

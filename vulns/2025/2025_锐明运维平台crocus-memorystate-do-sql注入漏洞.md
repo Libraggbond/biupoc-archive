@@ -3,6 +3,7 @@ title: 锐明运维平台Crocus MemoryState.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 锐明运维平台
 published: '2025-08-06 11:24:28'
 poc: Not yet public

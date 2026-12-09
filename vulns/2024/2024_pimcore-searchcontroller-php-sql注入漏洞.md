@@ -3,6 +3,7 @@ title: Pimcore SearchController.php SQL注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Pimcore
 published: '2024-02-07'
 poc: Not yet public

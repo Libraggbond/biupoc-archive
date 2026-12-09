@@ -3,6 +3,7 @@ title: 致远SSOLogin RCE
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Gin
 published: '2024-07-16'
 poc: Not yet public

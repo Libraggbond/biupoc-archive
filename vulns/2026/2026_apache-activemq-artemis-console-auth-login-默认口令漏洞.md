@@ -3,6 +3,7 @@ title: Apache ActiveMQ Artemis /console/auth/login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: apache
 product: Apache ActiveMQ Artemis
 published: '2026-05-29'
 poc: Not yet public

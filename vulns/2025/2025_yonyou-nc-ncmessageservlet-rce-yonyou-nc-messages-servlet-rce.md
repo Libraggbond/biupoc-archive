@@ -3,6 +3,7 @@ title: 'yonyou-nc-ncmessageservlet-rce: Yonyou NC messages servlet RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: yonyou
 product: Yonyou NC
 published: '2025-09-01'
 poc: Not yet public

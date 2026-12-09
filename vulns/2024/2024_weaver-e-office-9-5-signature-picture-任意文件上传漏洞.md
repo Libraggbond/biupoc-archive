@@ -3,6 +3,7 @@ title: Weaver E-Office 9.5 signature_picture 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: E-Office
 published: '2024-02-07'
 poc: Not yet public

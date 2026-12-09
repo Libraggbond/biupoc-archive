@@ -3,6 +3,7 @@ title: Telos Alliance Omnia MPX Node 目录遍历漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Telos Alliance Omnia MPX Node
 published: '2024-02-22'
 poc: Not yet public

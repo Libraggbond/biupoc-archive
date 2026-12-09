@@ -3,6 +3,7 @@ title: ISPconfig虚拟主机管理程序-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: ISPConfig
 published: '2021-01-19'
 poc: Not yet public

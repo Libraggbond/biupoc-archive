@@ -3,6 +3,7 @@ title: 'infinitt-getuserinfobyuserid-information-discosure: 英飞达医学影�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: infinitt
 published: '2025-08-01'
 poc: Public

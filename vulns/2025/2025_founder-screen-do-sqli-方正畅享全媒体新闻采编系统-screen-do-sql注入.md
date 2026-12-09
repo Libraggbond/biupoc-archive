@@ -3,6 +3,7 @@ title: 'founder-screen-do-sqli: 方正畅享全媒体新闻采编系统 screen.d
 cve: ''
 severity: 高危
 type: ''
+vendor: 方正
 product: Founder Screen Do
 published: '2025-08-01'
 poc: Public

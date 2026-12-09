@@ -3,6 +3,7 @@ title: 圣乔ERP系统 NamedParameterSingleRowQueryConvertor 接口存在SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 圣乔ERP系统
 published: '2024-11-29'
 poc: Public

@@ -3,6 +3,7 @@ title: 'tongda-api-file-upload: Tongda OA v11.8 api.ali.php - Arbitrary File Upl
 cve: ''
 severity: 高危
 type: ''
+vendor: tongda2000
 product: Tongda OA
 published: '2025-08-01'
 poc: Public

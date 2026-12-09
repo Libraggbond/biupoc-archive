@@ -3,6 +3,7 @@ title: Linux ABRT 需授权 命令注入漏洞 可导致权限提升
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Linux ABRT
 published: '2025-12-08'
 poc: Not yet public

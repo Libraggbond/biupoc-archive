@@ -3,6 +3,7 @@ title: JimuReport /jeecg-boot/jmreport/dict/list 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: jeecg
 product: JimuReport
 published: '2024-09-12'
 poc: Not yet public

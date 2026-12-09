@@ -3,6 +3,7 @@ title: 'jinher-oa-sap-b1config-disclosure: 金和OA SAP_B1Config.aspx未授权�
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: jinher-oa-sap
 published: '2025-08-01'
 poc: Public

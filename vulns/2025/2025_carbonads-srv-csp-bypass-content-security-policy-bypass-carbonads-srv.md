@@ -3,6 +3,7 @@ title: 'carbonads-srv-csp-bypass: Content-Security-Policy Bypass - CarbonAds SRV
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: carbonads-srv-csp-bypass
 published: '2025-08-01'
 poc: Public

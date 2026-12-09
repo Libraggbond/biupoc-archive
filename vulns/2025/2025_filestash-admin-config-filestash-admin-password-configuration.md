@@ -3,6 +3,7 @@ title: 'filestash-admin-config: Filestash Admin Password Configuration'
 cve: ''
 severity: 高危
 type: ''
+vendor: filestash
 product: Filestash Admin
 published: '2025-08-01'
 poc: Public

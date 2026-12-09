@@ -3,7 +3,8 @@ title: 'audiobookshelf-installer: Audiobookshelf - Installer'
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: audiobookshelf
+product: audiobookshelf
 published: '2026-11-29'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：audiobookshelf
 - **收录日期**：2026-11-29
 - **PoC 状态**：Public
 

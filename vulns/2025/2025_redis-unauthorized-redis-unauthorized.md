@@ -3,6 +3,7 @@ title: 'redis-unauthorized: Redis Unauthorized'
 cve: ''
 severity: 高危
 type: ''
+vendor: redis
 product: Redis
 published: '2025-08-01'
 poc: Public

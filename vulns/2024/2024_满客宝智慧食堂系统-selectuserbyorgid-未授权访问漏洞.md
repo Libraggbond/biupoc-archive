@@ -3,6 +3,7 @@ title: 满客宝智慧食堂系统 selectUserByOrgId 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 满客宝智慧食堂系统
 published: '2024-08-01'
 poc: Not yet public

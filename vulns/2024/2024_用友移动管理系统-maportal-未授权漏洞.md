@@ -3,6 +3,7 @@ title: 用友移动管理系统 /maportal 未授权漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: 用友
 product: 用友移动管理系统
 published: '2024-03-29'
 poc: Not yet public

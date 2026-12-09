@@ -3,6 +3,7 @@ title: 'wp-code-snippets-xss: WordPress Code Snippets - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Code Snippets
 published: '2025-08-01'
 poc: Public

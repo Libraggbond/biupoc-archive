@@ -3,6 +3,7 @@ title: Tenda 路由器 exeCommand 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Tendarouter
 published: '2024-08-06'
 poc: Not yet public

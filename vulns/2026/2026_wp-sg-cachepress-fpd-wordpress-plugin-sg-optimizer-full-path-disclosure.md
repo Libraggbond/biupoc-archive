@@ -3,6 +3,7 @@ title: 'wp-sg-cachepress-fpd: WordPress Plugin SG Optimizer - Full Path Disclosu
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: wp-sg-cachepress-fpd
 published: '2026-01-08'
 poc: Public

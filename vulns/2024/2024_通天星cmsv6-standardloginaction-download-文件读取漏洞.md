@@ -3,6 +3,7 @@ title: 通天星CMSV6 StandardLoginAction_downLoad 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 通天星CMS V6
 published: '2024-08-06'
 poc: Not yet public

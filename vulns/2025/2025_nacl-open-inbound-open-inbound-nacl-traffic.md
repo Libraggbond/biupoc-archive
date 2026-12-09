@@ -3,6 +3,7 @@ title: 'nacl-open-inbound: Open Inbound NACL Traffic'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: nacl-open-inbound
 published: '2025-08-01'
 poc: Public

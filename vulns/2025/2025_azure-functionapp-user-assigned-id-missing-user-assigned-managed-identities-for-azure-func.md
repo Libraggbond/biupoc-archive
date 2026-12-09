@@ -3,6 +3,7 @@ title: 'azure-functionapp-user-assigned-id-missing: User-Assigned Managed Identi
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Function App
 published: '2025-08-01'
 poc: Public

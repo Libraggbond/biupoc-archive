@@ -3,6 +3,7 @@ title: 金智洋科技 無線分享器 - Exposure of Sensitive Information
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 金智洋科技 無線分享器
 published: ''
 poc: Not yet public

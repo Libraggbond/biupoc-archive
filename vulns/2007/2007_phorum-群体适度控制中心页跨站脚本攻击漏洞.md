@@ -3,6 +3,7 @@ title: Phorum 群体适度控制中心页跨站脚本攻击漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: Phorum
 published: '2007-02-06'
 poc: Not yet public

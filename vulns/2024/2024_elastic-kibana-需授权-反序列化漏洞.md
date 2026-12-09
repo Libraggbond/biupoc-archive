@@ -3,6 +3,7 @@ title: Elastic Kibana 需授权 反序列化漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: elastic
 product: Kibana
 published: '2024-09-10'
 poc: Not yet public

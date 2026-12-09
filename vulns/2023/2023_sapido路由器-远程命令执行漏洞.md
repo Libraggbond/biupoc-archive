@@ -3,6 +3,7 @@ title: Sapido路由器 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Sapidorouter
 published: '2023-08-19 23:11:19'
 poc: Not yet public

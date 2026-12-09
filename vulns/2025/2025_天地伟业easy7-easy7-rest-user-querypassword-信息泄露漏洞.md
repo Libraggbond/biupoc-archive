@@ -3,6 +3,7 @@ title: 天地伟业Easy7 /Easy7/rest/user/queryPassword 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2025-11-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友ERP-NC目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: 用友
 product: 用友ERP-NC
 published: '2021-06-28'
 poc: Not yet public

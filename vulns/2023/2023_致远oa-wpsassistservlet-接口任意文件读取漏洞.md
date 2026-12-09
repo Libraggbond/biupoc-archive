@@ -3,6 +3,7 @@ title: 致远OA /wpsAssistServlet 接口任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 致远
 product: 致远OA
 published: '2023-10-30'
 poc: Not yet public

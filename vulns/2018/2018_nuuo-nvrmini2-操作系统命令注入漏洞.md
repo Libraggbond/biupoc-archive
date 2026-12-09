@@ -3,6 +3,7 @@ title: NUUO NVRMini2 操作系统命令注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: NUUO NVRMini2
 published: '2018-12-01'
 poc: Not yet public

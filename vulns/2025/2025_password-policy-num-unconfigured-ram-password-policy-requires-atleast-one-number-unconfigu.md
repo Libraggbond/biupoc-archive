@@ -3,6 +3,7 @@ title: 'password-policy-num-unconfigured: RAM Password Policy requires atleast O
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RAM Password Policy
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Jeeplus快速开发平台 validateMobileExist SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeeplus
 product: JeePlus
 published: '2024-02-19'
 poc: Not yet public

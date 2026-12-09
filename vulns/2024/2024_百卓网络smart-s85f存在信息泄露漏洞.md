@@ -3,6 +3,7 @@ title: 百卓网络Smart S85F存在信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: 百卓网络SmartS85F
 published: '2024-02-21'
 poc: Not yet public

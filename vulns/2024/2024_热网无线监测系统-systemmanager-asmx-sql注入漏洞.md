@@ -3,6 +3,7 @@ title: 热网无线监测系统 systemManager.asmx sql注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 热网无线监测系统
 published: '2024-07-26'
 poc: Not yet public

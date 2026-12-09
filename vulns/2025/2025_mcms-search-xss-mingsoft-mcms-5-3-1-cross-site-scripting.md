@@ -3,6 +3,7 @@ title: 'mcms-search-xss: Mingsoft MCMS < 5.3.1 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: mingsoft
 product: Mingsoft MCMS
 published: '2025-08-01'
 poc: Public

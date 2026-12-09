@@ -3,6 +3,7 @@ title: Mitsubishi Electric Automation MC-WorX Suite ‘IcoLaunch.dll’ ActiveX�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Mitsubishi Electric Automation MC-WorX Suite
 published: '2014-02-24'
 poc: Not yet public

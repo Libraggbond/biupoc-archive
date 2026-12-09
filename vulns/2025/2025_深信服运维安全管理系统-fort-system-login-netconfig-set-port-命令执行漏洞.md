@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 /fort/system;login/netConfig/set_port �
 cve: ''
 severity: 严重
 type: 命令执行,HW-2025
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2025-07-03'
 poc: Public

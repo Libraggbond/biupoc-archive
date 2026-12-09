@@ -3,6 +3,7 @@ title: 装盟科技家装ERP管理系统 /WEB_SERVICE/WeChatAPI_ERPMobile.ashx S
 cve: ''
 severity: 高危
 type: SQL注入,HW-2025
+vendor: ''
 product: 装盟科技家装ERP管理系统
 published: '2025-07-18'
 poc: Not yet public

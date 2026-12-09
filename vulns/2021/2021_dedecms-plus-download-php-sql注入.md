@@ -3,6 +3,7 @@ title: dedecms plus/download.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: dedecms
 product: DedeCMS
 published: '2021-01-19'
 poc: Not yet public

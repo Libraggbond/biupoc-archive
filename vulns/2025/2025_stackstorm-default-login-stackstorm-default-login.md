@@ -3,6 +3,7 @@ title: 'stackstorm-default-login: StackStorm Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: stackstorm
 product: StackStorm Default Login
 published: '2025-08-01'
 poc: Public

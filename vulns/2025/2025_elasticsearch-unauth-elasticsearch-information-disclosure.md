@@ -3,6 +3,7 @@ title: 'elasticsearch-unauth: ElasticSearch Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: elasticsearch
 product: Elasticsearch
 published: '2025-08-01'
 poc: Public

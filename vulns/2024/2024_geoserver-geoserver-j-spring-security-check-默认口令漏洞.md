@@ -3,6 +3,7 @@ title: GeoServer /geoserver/j_spring_security_check 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令,两高一弱
+vendor: geoserver
 product: GeoServer
 published: '2024-09-30'
 poc: Not yet public

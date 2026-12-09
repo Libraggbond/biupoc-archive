@@ -3,6 +3,7 @@ title: 碩網資訊 智能客服SmartRobot - Remote Code Execution
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 碩網資訊智能客服SmartRobot
 published: ''
 poc: Not yet public

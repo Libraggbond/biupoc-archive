@@ -3,6 +3,7 @@ title: Netgear Management System NMS300 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: netgear
 product: Netgear Management System
 published: '2016-02-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友CRM-SQL注入E
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友CRM
 published: '2021-01-19'
 poc: Not yet public

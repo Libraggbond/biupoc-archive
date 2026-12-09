@@ -3,6 +3,7 @@ title: 'account-lockout-threshold: Account Lockout Threshold Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: account lockout threshold
 published: '2025-08-01'
 poc: Public

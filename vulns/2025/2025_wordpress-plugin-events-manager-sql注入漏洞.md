@@ -3,6 +3,7 @@ title: WordPress plugin Events Manager SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2025-07-13 00:27:12'
 poc: Not yet public

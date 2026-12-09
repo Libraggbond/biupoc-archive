@@ -3,6 +3,7 @@ title: 'ecology-filedownloadforoutdoc-sqli: 泛微 OA filedownloadforoutdoc - SQ
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA
 published: '2025-08-01'
 poc: Public

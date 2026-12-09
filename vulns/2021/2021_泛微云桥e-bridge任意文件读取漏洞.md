@@ -3,6 +3,7 @@ title: 泛微云桥e-Bridge任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 泛微
 product: 泛微云桥
 published: '2021-01-19'
 poc: Not yet public

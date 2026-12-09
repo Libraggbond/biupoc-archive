@@ -3,6 +3,7 @@ title: 'ziguanyun-comfileup-fileupload: 资管云comfileup.php前台文件上传
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 资管云comfileup
 published: '2025-08-01'
 poc: Public

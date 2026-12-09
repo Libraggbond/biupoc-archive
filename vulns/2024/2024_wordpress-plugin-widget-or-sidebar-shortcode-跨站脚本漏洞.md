@@ -3,6 +3,7 @@ title: WordPress plugin Widget or Sidebar Shortcode 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Widget or Sidebar Shortcode
 published: '2024-11-01'
 poc: Not yet public

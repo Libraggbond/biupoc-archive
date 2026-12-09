@@ -3,6 +3,7 @@ title: YonBIP旗舰版用户认证逻辑绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: YonBIP旗舰版
 published: '2025-07-10 16:18:16'
 poc: Not yet public

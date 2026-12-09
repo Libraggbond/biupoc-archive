@@ -3,6 +3,7 @@ title: 用友NC-IUFO系统infodetail-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2021-01-19'
 poc: Not yet public

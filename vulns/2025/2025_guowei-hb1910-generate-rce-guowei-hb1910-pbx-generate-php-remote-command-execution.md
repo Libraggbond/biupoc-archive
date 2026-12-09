@@ -3,6 +3,7 @@ title: 'guowei-hb1910-generate-rce: GuoWei HB1910 PBX generate.php Remote Comman
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: GuoWei HB1910 PBX
 published: '2025-08-01'
 poc: Public

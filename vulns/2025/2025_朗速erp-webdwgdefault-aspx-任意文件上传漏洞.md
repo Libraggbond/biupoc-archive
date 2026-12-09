@@ -3,6 +3,7 @@ title: 朗速ERP WebDwgDefault.aspx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 朗速ERP
 published: '2025-06-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'yonyou-u8-sqli: Yonyou U8 bx_historyDataCheck - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou u8
 published: '2025-08-01'
 poc: Public

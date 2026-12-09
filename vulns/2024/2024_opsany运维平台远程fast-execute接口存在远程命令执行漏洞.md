@@ -3,6 +3,7 @@ title: OpsAny运维平台远程fast-execute接口存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: OpsAny
 published: '2024-07-26'
 poc: Not yet public

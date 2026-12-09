@@ -3,6 +3,7 @@ title: 飞企互联 FE 业务协作平台 ShowImageServlet 文件 magePath 参�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 飞企互联
 product: 飞企互联FE业务协作平台
 published: '2023-08-10'
 poc: Not yet public

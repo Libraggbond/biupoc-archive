@@ -3,6 +3,7 @@ title: mongodb execute js
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: mongodb
 product: mongod
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'finecms-sqli: FineCMS sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Fine CMS
 published: '2025-09-01'
 poc: Not yet public

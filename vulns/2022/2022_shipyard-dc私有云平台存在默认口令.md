@@ -3,6 +3,7 @@ title: Shipyard Dc私有云平台存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Shipyard Dc
 published: '2022-09-19'
 poc: Not yet public

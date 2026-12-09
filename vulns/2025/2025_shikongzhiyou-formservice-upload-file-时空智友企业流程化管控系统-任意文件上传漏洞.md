@@ -3,6 +3,7 @@ title: 'shikongzhiyou-formservice-upload-file: 时空智友企业流程化管控
 cve: ''
 severity: 高危
 type: ''
+vendor: 时空智友
 product: 时空智友企业流程化管控系统
 published: '2025-08-01'
 poc: Public

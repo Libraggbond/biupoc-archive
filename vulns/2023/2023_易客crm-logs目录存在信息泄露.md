@@ -3,6 +3,7 @@ title: 易客CRM logs目录存在信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 易客CRM
 published: '2023-07-10'
 poc: Not yet public

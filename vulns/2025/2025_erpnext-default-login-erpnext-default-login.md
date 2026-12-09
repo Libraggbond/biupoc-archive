@@ -3,6 +3,7 @@ title: 'erpnext-default-login: ERPNext - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: frappe
 product: ERPNext
 published: '2025-11-14'
 poc: Public

@@ -3,6 +3,7 @@ title: Zabbix 存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: zabbix
 product: Zabbix
 published: '2019-10-09'
 poc: Not yet public

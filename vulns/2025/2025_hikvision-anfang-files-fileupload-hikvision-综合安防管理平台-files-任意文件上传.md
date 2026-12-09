@@ -3,6 +3,7 @@ title: 'hikvision-anfang-files-fileupload: HiKVISION 综合安防管理平台 fi
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: Hikvision Anfang Files Fileupload
 published: '2025-08-01'
 poc: Public

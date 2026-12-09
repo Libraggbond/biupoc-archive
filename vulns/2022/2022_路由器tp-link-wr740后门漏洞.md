@@ -3,6 +3,7 @@ title: 路由器TP-Link WR740后门漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: tp-link
 product: TP-Link WR740
 published: '2022-02-22'
 poc: Not yet public

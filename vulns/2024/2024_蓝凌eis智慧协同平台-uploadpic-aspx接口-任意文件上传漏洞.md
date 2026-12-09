@@ -3,6 +3,7 @@ title: 蓝凌EIS智慧协同平台 UploadPic.aspx接口 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2024-06-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Apache ActiveMQ Artemis 需授权 权限管理不当漏洞 可导致远�
 cve: ''
 severity: 严重
 type: 越权访问
+vendor: apache
 product: EMQ
 published: '2024-10-15'
 poc: Not yet public

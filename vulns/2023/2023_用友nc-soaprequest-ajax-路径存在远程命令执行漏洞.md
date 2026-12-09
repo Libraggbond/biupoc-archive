@@ -3,6 +3,7 @@ title: 用友NC /soapRequest.ajax 路径存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 用友
 product: 用友NC
 published: '2023-10-08 14:57:50'
 poc: Public

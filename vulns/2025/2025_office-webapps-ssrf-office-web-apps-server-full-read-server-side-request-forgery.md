@@ -3,6 +3,7 @@ title: 'office-webapps-ssrf: Office Web Apps Server Full Read - Server Side Requ
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Office Web Apps
 published: '2025-08-01'
 poc: Public

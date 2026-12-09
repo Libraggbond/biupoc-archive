@@ -3,6 +3,7 @@ title: 'wanhu-oa-attachmentserver-upload-file: 万户 OA 前台无条件 GETSHEL
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: 万户OA
 published: '2025-08-01'
 poc: Public

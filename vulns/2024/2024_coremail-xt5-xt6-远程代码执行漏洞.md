@@ -3,6 +3,7 @@ title: Coremail XT5/XT6 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Coremail
 published: '2024-04-16'
 poc: Not yet public

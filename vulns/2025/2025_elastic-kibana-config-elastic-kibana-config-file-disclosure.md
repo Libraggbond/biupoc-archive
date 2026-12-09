@@ -3,6 +3,7 @@ title: 'elastic-kibana-config: Elastic Kibana Config - File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Elastic Kibana Config
 published: '2025-08-01'
 poc: Public

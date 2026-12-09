@@ -3,6 +3,7 @@ title: 帆软FineReport /ReportServer 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,SQL注入,HW-2024
+vendor: 帆软
 product: 帆软FineReport
 published: '2024-07-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-api-key-unrestricted: Unrestricted API Key Usage'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

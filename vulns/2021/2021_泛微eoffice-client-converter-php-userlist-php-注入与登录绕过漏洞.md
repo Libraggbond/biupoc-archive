@@ -3,6 +3,7 @@ title: 泛微eoffice client_converter.php&userlist.php 注入与登录绕过漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微eoffice
 published: '2021-01-19'
 poc: Not yet public

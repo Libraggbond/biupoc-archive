@@ -3,6 +3,7 @@ title: Datart JDBC 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: datart
 product: Datart
 published: '2024-12-19'
 poc: Not yet public

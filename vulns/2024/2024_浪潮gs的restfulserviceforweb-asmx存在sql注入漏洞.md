@@ -3,6 +3,7 @@ title: 浪潮GS的restfulserviceforweb.asmx存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 浪潮
 product: 浪潮GS
 published: '2024-08-02'
 poc: Public

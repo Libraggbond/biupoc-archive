@@ -3,6 +3,7 @@ title: 'avtech-dvr-exposure: Avtech AVC798HA DVR Information Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Avtech AVC798HA DVR
 published: '2025-08-01'
 poc: Public

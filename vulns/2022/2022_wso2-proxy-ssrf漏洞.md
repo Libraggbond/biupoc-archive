@@ -3,6 +3,7 @@ title: WSO2 proxy SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: wso2
 product: WSO2
 published: '2022-04-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ivanti Avalanche Remote Control Server RCServlet setProperty 认证绕过
 cve: ''
 severity: 中危
 type: ''
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Viola DVR任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: DVR
 published: '2021-12-27'
 poc: Not yet public

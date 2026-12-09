@@ -3,6 +3,7 @@ title: 宏景 eHR ajaxService SQL注入漏洞 2
 cve: ''
 severity: 中危
 type: Injection
+vendor: 宏景
 product: 宏景eHRajaxService
 published: '2024-08-09'
 poc: Not yet public

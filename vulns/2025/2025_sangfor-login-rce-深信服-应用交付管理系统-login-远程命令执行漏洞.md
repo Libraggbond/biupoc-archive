@@ -3,6 +3,7 @@ title: 'sangfor-login-rce: 深信服 应用交付管理系统 login 远程命令
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: 深信服 应用交付管理系统login
 published: '2025-08-01'
 poc: Public

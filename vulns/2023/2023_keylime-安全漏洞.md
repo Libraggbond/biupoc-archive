@@ -3,6 +3,7 @@ title: Keylime 安全漏洞
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: ''
 product: enterprise_linux
 published: '2023-07-19'
 poc: Not yet public

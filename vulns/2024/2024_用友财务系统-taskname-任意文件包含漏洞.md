@@ -3,6 +3,7 @@ title: 用友财务系统 taskname 任意文件包含漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 用友
 product: 用友财务系统
 published: '2024-05-31'
 poc: Not yet public

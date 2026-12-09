@@ -3,6 +3,7 @@ title: maxView Storage Manager 系统 dynamiccontent.properties.xhtml 远程代�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: maxView Storage Manager系统
 published: '2023-07-03'
 poc: Not yet public

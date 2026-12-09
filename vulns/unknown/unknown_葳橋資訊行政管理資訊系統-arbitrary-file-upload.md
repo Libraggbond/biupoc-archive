@@ -3,6 +3,7 @@ title: 葳橋資訊行政管理資訊系統 - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 葳橋資訊行政管理資訊系統
 published: ''
 poc: Not yet public

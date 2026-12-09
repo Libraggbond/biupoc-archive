@@ -3,6 +3,7 @@ title: 宏脉信息技术股份有限公司 UploadOrthoImages2 任意文件上�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: UploadOrthoImages2
 published: '2024-06-20'
 poc: Not yet public

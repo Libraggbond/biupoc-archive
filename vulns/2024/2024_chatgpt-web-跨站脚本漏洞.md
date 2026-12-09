@@ -3,6 +3,7 @@ title: ChatGPT Web 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: ChatGPT
 published: '2024-01-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 契约锁电子签章平台 /utask/upload 存在任意命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 契约锁电子签章平台
 published: '2025-09-18'
 poc: Not yet public

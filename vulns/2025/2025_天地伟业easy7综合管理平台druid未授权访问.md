@@ -3,6 +3,7 @@ title: 天地伟业Easy7综合管理平台druid未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: apache
 product: 天地伟业Easy7
 published: '2025-09-23'
 poc: Not yet public

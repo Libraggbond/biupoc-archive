@@ -3,6 +3,7 @@ title: 'laravel-telescope: Laravel Telescope Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: laravel
 product: laravel-telescope
 published: '2025-08-01'
 poc: Public

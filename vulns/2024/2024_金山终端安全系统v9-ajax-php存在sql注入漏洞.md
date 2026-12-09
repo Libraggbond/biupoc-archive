@@ -3,6 +3,7 @@ title: 金山终端安全系统V9 ajax.php存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金山终端安全系统
 published: '2024-07-23'
 poc: Not yet public

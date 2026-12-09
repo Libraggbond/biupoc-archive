@@ -3,6 +3,7 @@ title: Juniper Networks Junos 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Juniper Networks Junos
 published: '2024-02-07'
 poc: Not yet public

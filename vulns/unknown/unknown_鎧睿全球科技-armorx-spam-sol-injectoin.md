@@ -3,6 +3,7 @@ title: 鎧睿全球科技 ArmorX Spam - SOL Injectoin
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鎧睿全球科技ArmorX
 published: ''
 poc: Not yet public

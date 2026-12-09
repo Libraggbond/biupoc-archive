@@ -3,6 +3,7 @@ title: Viola DVR登录绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: DVR
 published: '2021-12-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'linktap-gateway-exposure: LinkTap Gateway Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: LinkTap Gateway
 published: '2025-08-01'
 poc: Public

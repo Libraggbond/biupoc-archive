@@ -3,6 +3,7 @@ title: 'k8s-netpol-egress-rules: Network policies define egress rules'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s netpol egress rules
 published: '2025-08-01'
 poc: Public

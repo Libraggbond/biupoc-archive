@@ -3,6 +3,7 @@ title: 'apache-solr-remotestreaming-anyfileread: Apache Solr RemoteStreaming 任
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Solr
 published: '2025-08-01'
 poc: Public

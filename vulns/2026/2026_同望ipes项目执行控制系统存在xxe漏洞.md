@@ -3,6 +3,7 @@ title: 同望iPES项目执行控制系统存在XXE漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: ''
 product: 同望iPES
 published: '2026-05-18'
 poc: Not yet public

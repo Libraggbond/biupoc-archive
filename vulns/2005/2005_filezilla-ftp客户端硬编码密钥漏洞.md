@@ -3,6 +3,7 @@ title: FileZilla FTP客户端硬编码密钥漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: FTP
 published: '2005-09-15'
 poc: Not yet public

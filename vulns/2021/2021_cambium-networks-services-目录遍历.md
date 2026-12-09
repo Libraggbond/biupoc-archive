@@ -3,6 +3,7 @@ title: Cambium Networks Services-目录遍历
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: Cambium Networks Services
 published: '2021-01-19'
 poc: Not yet public

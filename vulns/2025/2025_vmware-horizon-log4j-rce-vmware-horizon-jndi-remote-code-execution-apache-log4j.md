@@ -3,6 +3,7 @@ title: 'vmware-horizon-log4j-rce: VMware Horizon - JNDI Remote Code Execution (A
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: VMware Horizon
 published: '2025-08-01'
 poc: Public

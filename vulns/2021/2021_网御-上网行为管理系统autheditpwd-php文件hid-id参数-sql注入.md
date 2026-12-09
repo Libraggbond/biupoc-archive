@@ -3,6 +3,7 @@ title: 网御-上网行为管理系统autheditpwd.php文件hid_id参数-SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 网御 上网行为管理系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 74CMS weixin.php SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 74cms
 product: 74CMS
 published: '2024-07-18'
 poc: Not yet public

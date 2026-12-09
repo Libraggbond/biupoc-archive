@@ -3,6 +3,7 @@ title: WordPress LearnPress Plugin handle_params_for_query_courses SQL注入漏�
 cve: ''
 severity: 高危
 type: Injection
+vendor: wordpress
 product: WordPress
 published: '2024-03-14'
 poc: Not yet public

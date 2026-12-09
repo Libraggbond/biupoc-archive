@@ -3,6 +3,7 @@ title: 'infinispan-default-login: Infinispan - Default Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: redhat
 product: Infinispan
 published: '2026-05-14'
 poc: Public

@@ -3,6 +3,7 @@ title: 拓尔思-MAS /helpregister_was.jsp 路径存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 拓尔思MAS
 published: '2023-08-15'
 poc: Not yet public

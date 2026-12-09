@@ -3,6 +3,7 @@ title: 'ektron-blog-xmlrpc-xxe: Ektron CMS Blogs xmlrpc.aspx - XML External Enti
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ektron CMS
 published: '2026-01-24'
 poc: Public

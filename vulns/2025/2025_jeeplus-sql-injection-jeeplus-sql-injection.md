@@ -3,6 +3,7 @@ title: 'jeeplus-sql-injection: Jeeplus SQL injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: jeeplus
 product: Jeeplus
 published: '2025-08-01'
 poc: Public

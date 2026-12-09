@@ -3,6 +3,7 @@ title: HPE IMC 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: HPE IMC
 published: '2016-07-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本CodeSyncServlet接口存在任意文件下载漏
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-09-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Progress Software WS_FTP未授权远程命令执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: FTP
 published: '2024-03-21'
 poc: Not yet public

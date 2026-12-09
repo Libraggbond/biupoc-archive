@@ -3,6 +3,7 @@ title: Cobbler 不正确的访问控制漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: Cobbler
 published: '2024-07-12'
 poc: Not yet public

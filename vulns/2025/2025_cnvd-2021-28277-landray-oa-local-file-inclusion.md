@@ -3,6 +3,7 @@ title: 'CNVD-2021-28277: Landray-OA - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: landray
 product: Landray-OA
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 方正畅享全媒体采编系统 getRemotePapers 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: 方正
 product: 方正畅享全媒体采编系统
 published: '2024-11-13'
 poc: Public

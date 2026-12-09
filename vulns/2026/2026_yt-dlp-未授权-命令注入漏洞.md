@@ -3,6 +3,7 @@ title: Yt-dlp 未授权 命令注入漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: Yt-dlp
 published: '2026-02-25'
 poc: Not yet public

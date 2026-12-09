@@ -3,6 +3,7 @@ title: 'swagger-disclosure: Public Swagger API Desclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Swagger
 published: '2025-08-01'
 poc: Public

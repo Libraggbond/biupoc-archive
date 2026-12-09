@@ -3,6 +3,7 @@ title: 'heimdall-dashboard-exposure: Heimdall Application Dashboard - Unauthenti
 cve: ''
 severity: 中危
 type: ''
+vendor: linuxserver
 product: Heimdall Application Dashboard
 published: '2026-04-09'
 poc: Public

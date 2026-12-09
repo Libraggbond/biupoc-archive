@@ -3,6 +3,7 @@ title: 'checkout-fields-manager-xss: WordPress Checkout Fields Manager for WooCo
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Checkout Fields Manager for WooCommerce
 published: '2025-08-01'
 poc: Public

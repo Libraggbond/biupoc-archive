@@ -3,6 +3,7 @@ title: 泛微OA ecology 敏感信息泄露及越权登录漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 泛微
 product: 泛微OA
 published: '2024-08-14'
 poc: Not yet public

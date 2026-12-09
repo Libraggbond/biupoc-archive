@@ -3,6 +3,7 @@ title: 万户网络-ezOFFICE sendfilechecktemplateedit SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 万户
 product: 万户网络ezOFFICE
 published: '2023-10-07'
 poc: Not yet public

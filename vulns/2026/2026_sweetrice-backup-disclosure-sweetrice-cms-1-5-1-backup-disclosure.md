@@ -3,6 +3,7 @@ title: 'sweetrice-backup-disclosure: SweetRice CMS 1.5.1 - Backup Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SweetRice CMS
 published: '2026-02-24'
 poc: Public

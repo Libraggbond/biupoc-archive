@@ -3,6 +3,7 @@ title: 'e-cology-verify-quick-login-user-login: 泛微OA E-Cology VerifyQuickLog
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA ECology
 published: '2025-08-01'
 poc: Public

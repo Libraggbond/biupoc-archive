@@ -3,6 +3,7 @@ title: 金蝶OA /comm_user.jsp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金蝶
 product: 金蝶OA
 published: '2023-08-19'
 poc: Not yet public

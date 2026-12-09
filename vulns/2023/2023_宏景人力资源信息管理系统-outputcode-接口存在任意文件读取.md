@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 OutputCode 接口存在任意文件�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2023-09-13'
 poc: Not yet public

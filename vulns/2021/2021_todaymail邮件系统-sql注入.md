@@ -3,6 +3,7 @@ title: TodayMail邮件系统-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: TodayMail邮件系统
 published: '2021-01-19'
 poc: Not yet public

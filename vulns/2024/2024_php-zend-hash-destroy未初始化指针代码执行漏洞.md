@@ -3,6 +3,7 @@ title: PHP zend_hash_destroy未初始化指针代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: php
 product: PHP
 published: '2024-02-29'
 poc: Not yet public

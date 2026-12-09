@@ -3,6 +3,7 @@ title: 用友 NC nc.file.pub.imple.FileUploadServlet 接口远程代码执行漏
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 用友
 product: 用友NC
 published: '2023-11-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 智联云采 SRM2.0 /adpweb/api/srm/delivery/quickReceiptDetail SQL 注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智联云采SRM2.0
 published: '2024-11-29'
 poc: Public

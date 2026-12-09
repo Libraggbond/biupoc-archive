@@ -3,6 +3,7 @@ title: Zed-3(捷思锐科技)多媒体调度系统mon-tools.php命令执行漏�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Zed-3
 published: '2022-03-21'
 poc: Not yet public

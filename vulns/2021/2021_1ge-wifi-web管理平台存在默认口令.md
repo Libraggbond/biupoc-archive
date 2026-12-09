@@ -3,6 +3,7 @@ title: 1GE Wifi web管理平台存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 1GE Wifi web
 published: '2021-11-16'
 poc: Not yet public

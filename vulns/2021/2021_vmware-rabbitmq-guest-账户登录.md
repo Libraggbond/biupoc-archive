@@ -3,6 +3,7 @@ title: VMware RabbitMQ Guest 账户登录
 cve: ''
 severity: 高危
 type: 不安全的配置
+vendor: vmware
 product: RabbitMQ
 published: '2021-07-07'
 poc: Not yet public

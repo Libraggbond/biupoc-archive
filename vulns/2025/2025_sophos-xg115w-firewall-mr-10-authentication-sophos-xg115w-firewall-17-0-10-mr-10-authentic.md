@@ -3,6 +3,7 @@ title: 'sophos-xg115w-firewall-mr-10-authentication: Sophos XG115w Firewall 17.0
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Sophos XG115w Firewall
 published: '2025-08-01'
 poc: Public

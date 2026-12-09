@@ -3,6 +3,7 @@ title: 锐捷网络 NBR路由器 webgl.data 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 锐捷
 product: 锐捷网络NBR路由器
 published: '2023-05-25'
 poc: Not yet public

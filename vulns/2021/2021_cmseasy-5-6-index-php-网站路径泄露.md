@@ -3,6 +3,7 @@ title: CmsEasy 5.6 index.php-网站路径泄露
 cve: ''
 severity: 中危
 type: 路径泄露
+vendor: ''
 product: CmsEasy
 published: '2021-01-19'
 poc: Not yet public

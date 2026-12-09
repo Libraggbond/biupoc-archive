@@ -3,6 +3,7 @@ title: 'joomla-department-sqli: Joomla `departments` - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: joomla
 product: Joomla
 published: '2025-08-01'
 poc: Public

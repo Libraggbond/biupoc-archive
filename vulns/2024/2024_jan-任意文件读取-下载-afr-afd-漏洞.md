@@ -3,6 +3,7 @@ title: Jan 任意文件读取/下载(AFR/AFD) 漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: homebrew
 product: Jan
 published: '2024-05-07'
 poc: Not yet public

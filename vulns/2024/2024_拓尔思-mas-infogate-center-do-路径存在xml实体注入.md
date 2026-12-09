@@ -3,6 +3,7 @@ title: 拓尔思-MAS /infogate/center.do 路径存在XML实体注入
 cve: ''
 severity: 高危
 type: XXE
+vendor: ''
 product: 拓尔思MAS
 published: '2024-04-12'
 poc: Not yet public

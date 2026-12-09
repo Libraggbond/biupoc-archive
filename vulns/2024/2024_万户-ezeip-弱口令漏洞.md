@@ -3,6 +3,7 @@ title: 万户-ezEIP 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 万户
 product: 万户ezEIP
 published: '2024-05-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 图创图书馆集群管理系统 BrowseLogInterface 权限绕过漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 图创图书馆集群管理系统
 published: '2024-08-05'
 poc: Not yet public

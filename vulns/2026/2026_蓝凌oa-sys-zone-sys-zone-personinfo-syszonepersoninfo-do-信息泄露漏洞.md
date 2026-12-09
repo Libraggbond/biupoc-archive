@@ -3,6 +3,7 @@ title: 蓝凌OA /sys/zone/sys_zone_personInfo/sysZonePersonInfo.do 信息泄露�
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2026-04-30'
 poc: Public

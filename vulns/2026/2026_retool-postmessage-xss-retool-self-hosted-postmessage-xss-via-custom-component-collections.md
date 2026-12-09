@@ -3,6 +3,7 @@ title: 'retool-postmessage-xss: Retool Self-Hosted - postMessage XSS via Custom 
 cve: ''
 severity: 高危
 type: ''
+vendor: retool
 product: Retool Self-Hosted
 published: '2026-05-09'
 poc: Public

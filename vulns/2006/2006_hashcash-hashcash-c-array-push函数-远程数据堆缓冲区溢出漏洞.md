@@ -3,6 +3,7 @@ title: Hashcash hashcash.c array_push函数 远程数据堆缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Hashcash
 published: '2006-06-28'
 poc: Not yet public

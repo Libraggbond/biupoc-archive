@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 importFileType.do 任意文件上
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2023-08-21'
 poc: Not yet public

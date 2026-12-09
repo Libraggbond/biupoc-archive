@@ -3,6 +3,7 @@ title: 'feifeicms-lfr: FeiFeiCMS lfr'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: FeiFeiCMS lfr
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Oracle WebLogic Server 未授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: oracle
 product: Oracle
 published: '2024-10-16'
 poc: Not yet public

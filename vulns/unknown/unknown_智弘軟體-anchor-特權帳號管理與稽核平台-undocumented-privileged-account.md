@@ -3,6 +3,7 @@ title: 智弘軟體 ANCHOR 特權帳號管理與稽核平台 -Undocumented Privi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 智弘軟體ANCHOR特權帳號管理與稽核平台
 published: ''
 poc: Not yet public

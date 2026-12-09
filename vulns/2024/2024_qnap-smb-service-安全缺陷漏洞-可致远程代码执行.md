@@ -3,6 +3,7 @@ title: QNAP SMB Service 安全缺陷漏洞 可致远程代码执行
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: QNAP SMB Service
 published: '2024-10-31'
 poc: Not yet public

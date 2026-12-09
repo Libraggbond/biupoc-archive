@@ -3,6 +3,7 @@ title: 重庆猫扑网络科技有限公司 OperaFiles.ashx 任意文件读取�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: OperaFiles.ashx
 published: '2022-09-16'
 poc: Not yet public

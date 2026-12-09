@@ -3,6 +3,7 @@ title: 'seeyon-a8-default-login: Seeyon OA A8 - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: Seeyon OA A8
 published: '2025-08-01'
 poc: Public

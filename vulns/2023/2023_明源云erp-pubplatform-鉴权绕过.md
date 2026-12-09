@@ -3,6 +3,7 @@ title: 明源云ERP PubPlatform 鉴权绕过
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 明源云
 product: 明源云ERP
 published: '2023-10-12'
 poc: Not yet public

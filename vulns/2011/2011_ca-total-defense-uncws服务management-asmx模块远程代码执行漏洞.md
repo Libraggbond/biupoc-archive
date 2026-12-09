@@ -3,6 +3,7 @@ title: CA Total Defense UNCWS服务management.asmx模块远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 密码学问题
+vendor: ''
 product: CA Total Defense
 published: '2011-04-18'
 poc: Not yet public

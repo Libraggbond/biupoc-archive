@@ -3,6 +3,7 @@ title: 杭州益仕行信息技术有限公司梵志酒店人力资本ES管理�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 梵志酒店人力资本ES管理平台
 published: '2026-02-01'
 poc: Not yet public

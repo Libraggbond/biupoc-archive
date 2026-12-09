@@ -3,6 +3,7 @@ title: 誉龙视音频综合管理平台 /index.php SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 誉龙视音频综合管理平台
 published: '2024-10-18'
 poc: Not yet public

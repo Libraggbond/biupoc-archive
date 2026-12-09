@@ -3,6 +3,7 @@ title: JieLink+智能终端操作平台 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: JieLink+智能终端操作平台
 published: '2024-03-07'
 poc: Not yet public

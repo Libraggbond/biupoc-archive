@@ -3,6 +3,7 @@ title: Oracle MySQL Cluster Data Node GSN_PROCESSINFO_REP 远程代码执行漏�
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: oracle
 product: Oracle
 published: '2024-03-07'
 poc: Not yet public

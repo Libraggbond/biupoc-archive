@@ -3,6 +3,7 @@ title: WordPress Complete Gallery Manager插件‘upload-images.php’任意文�
 cve: ''
 severity: 中危
 type: 其他
+vendor: wordpress
 product: WordPress
 published: '2013-10-01'
 poc: Not yet public

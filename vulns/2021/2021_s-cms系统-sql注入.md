@@ -3,6 +3,7 @@ title: S-CMS系统-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: S CMS
 published: '2021-01-19'
 poc: Not yet public

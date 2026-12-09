@@ -3,6 +3,7 @@ title: 致远OA ReportServer任意文件写入
 cve: ''
 severity: 高危
 type: 任意文件写入
+vendor: 致远
 product: 致远OA
 published: '2021-09-26'
 poc: Not yet public

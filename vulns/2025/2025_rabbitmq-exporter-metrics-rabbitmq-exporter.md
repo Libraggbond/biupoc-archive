@@ -3,6 +3,7 @@ title: 'rabbitmq-exporter-metrics: RabbitMQ Exporter'
 cve: ''
 severity: 低危
 type: ''
+vendor: vmware
 product: RabbitMQ Exporter
 published: '2025-08-01'
 poc: Public

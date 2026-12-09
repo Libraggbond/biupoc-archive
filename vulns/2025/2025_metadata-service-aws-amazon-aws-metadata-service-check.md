@@ -3,6 +3,7 @@ title: 'metadata-service-aws: Amazon AWS Metadata Service Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: metadata service aws
 published: '2025-08-01'
 poc: Public

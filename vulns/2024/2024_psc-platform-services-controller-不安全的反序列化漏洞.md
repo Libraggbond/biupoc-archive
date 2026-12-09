@@ -3,6 +3,7 @@ title: PSC(Platform services controller)不安全的反序列化漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Platform Services Controller
 published: '2024-02-22'
 poc: Not yet public

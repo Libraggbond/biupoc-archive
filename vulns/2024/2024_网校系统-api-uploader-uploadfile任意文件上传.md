@@ -3,6 +3,7 @@ title: 网校系统/api/uploader/uploadFile任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 网校系统
 published: '2024-07-17'
 poc: Not yet public

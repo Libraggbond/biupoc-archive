@@ -3,6 +3,7 @@ title: TOTOLINK A3300R 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: totolink
 product: TOTOLINK A3
 published: '2024-01-31 23:14:54'
 poc: Not yet public

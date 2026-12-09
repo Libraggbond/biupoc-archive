@@ -3,6 +3,7 @@ title: 'thinkphp-lang-rce: thinkphpRce'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: thinkphp
 published: '2025-08-01'
 poc: Public

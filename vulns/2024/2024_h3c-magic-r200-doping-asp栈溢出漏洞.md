@@ -3,6 +3,7 @@ title: H3C Magic R200 doping.asp栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: H3C Magic R200
 published: '2024-07-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'tpshop-sqli: Tpshop sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: tpshop
 published: '2025-09-01'
 poc: Not yet public

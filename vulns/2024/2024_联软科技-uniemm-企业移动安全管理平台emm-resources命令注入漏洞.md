@@ -3,6 +3,7 @@ title: 联软科技 UniEMM 企业移动安全管理平台emm-resources命令注�
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 联软科技UniEMM企业移动安全管理平台
 published: '2024-04-07'
 poc: Not yet public

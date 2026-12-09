@@ -3,6 +3,7 @@ title: 'connectwise-setup: ConnectWise Setup Wizard - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: connectwise
 product: ConnectWise Setup Wizard
 published: '2025-08-01'
 poc: Public

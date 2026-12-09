@@ -3,6 +3,7 @@ title: CirroData数据库弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: CirroData
 published: '2024-07-09'
 poc: Not yet public

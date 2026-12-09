@@ -3,6 +3,7 @@ title: Milesight VPN SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: Milesight VPN
 published: '2023-07-06'
 poc: Not yet public

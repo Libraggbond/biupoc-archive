@@ -3,6 +3,7 @@ title: 惠尔顿上网行为管理系统download_nodes.php-命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 惠尔顿
 published: '2021-01-19'
 poc: Not yet public

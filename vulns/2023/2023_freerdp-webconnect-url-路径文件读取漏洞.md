@@ -3,6 +3,7 @@ title: FreeRDP WebConnect Url 路径文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: FreeRDP WebConnect
 published: '2023-10-20'
 poc: Not yet public

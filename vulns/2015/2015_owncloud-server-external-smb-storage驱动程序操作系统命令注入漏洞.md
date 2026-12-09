@@ -3,6 +3,7 @@ title: OwnCloud Server external SMB storage驱动程序操作系统命令注入�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: ownCloud Server
 published: '2015-10-22'
 poc: Not yet public

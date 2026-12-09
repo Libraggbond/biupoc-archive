@@ -3,6 +3,7 @@ title: 'finger-service-enabled: Linux Finger Should Be Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: finger service enabled
 published: '2025-08-01'
 poc: Public

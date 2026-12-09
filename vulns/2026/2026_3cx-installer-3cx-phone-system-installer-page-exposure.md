@@ -3,6 +3,7 @@ title: '3cx-installer: 3CX Phone System - Installer Page Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: 3cx
 product: 3CX Phone System
 published: '2026-04-09'
 poc: Public

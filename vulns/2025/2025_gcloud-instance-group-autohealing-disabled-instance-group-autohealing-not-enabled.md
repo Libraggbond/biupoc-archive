@@ -3,6 +3,7 @@ title: 'gcloud-instance-group-autohealing-disabled: Instance Group Autohealing N
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

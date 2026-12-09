@@ -3,6 +3,7 @@ title: 'gcloud-cdn-backend-bucket: Check Cloud CDN Backend Bucket Configuration'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-cdn-backend-bucket
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 华夏 ERP /jshERP-boot/platformConfig/getPlatform/..;/..;/..;/jshERP-boo
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 华夏ERP
 published: '2026-04-03'
 poc: Not yet public

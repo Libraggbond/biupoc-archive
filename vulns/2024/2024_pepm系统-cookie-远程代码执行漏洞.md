@@ -3,6 +3,7 @@ title: PEPM系统 Cookie 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: PEPMSYSTEM
 published: '2024-08-05'
 poc: Not yet public

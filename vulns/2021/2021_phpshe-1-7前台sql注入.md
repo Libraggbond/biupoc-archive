@@ -3,6 +3,7 @@ title: PHPSHE 1.7前台SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2021-12-29'
 poc: Not yet public

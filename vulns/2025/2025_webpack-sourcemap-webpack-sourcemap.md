@@ -3,6 +3,7 @@ title: 'webpack-sourcemap: Webpack Sourcemap'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: webpack-sourcemap
 published: '2025-08-01'
 poc: Public

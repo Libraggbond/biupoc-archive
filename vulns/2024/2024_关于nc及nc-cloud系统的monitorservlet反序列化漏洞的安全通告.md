@@ -3,6 +3,7 @@ title: 关于NC及NC Cloud系统的MonitorServlet反序列化漏洞的安全通�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC
 published: '2024-11-15'
 poc: Not yet public

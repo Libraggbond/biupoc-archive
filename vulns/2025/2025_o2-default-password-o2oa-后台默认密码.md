@@ -3,6 +3,7 @@ title: 'o2-default-password: O2OA 后台默认密码'
 cve: ''
 severity: 高危
 type: ''
+vendor: zoneland
 product: O2OA
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'yonyou-nc-download-fileread: 用友NC download文件存在任意文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友NC
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 天擎终端安全管理系统 /client_upload_file.json 路径存在任�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 天擎终端安全管理系统
 published: '2022-12-09'
 poc: Not yet public

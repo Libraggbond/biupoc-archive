@@ -3,6 +3,7 @@ title: 'coldfusion-debug-xss: Adobe ColdFusion - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: adobe
 product: Adobe ColdFusion
 published: '2025-08-01'
 poc: Public

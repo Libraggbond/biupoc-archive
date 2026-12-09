@@ -3,6 +3,7 @@ title: 红帆 IOffice MobileBind.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 红帆
 product: 红帆IOffice
 published: '2025-10-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 华为SSLVPN umweb 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 华为
 product: ssl
 published: '2024-04-23'
 poc: Not yet public

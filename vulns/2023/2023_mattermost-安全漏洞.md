@@ -3,6 +3,7 @@ title: Mattermost 安全漏洞
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: mattermost
 product: mattermost_server
 published: '2023-07-17'
 poc: Not yet public

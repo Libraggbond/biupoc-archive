@@ -3,6 +3,7 @@ title: 華鼎電通 EasyLog Web+ 數位電話錄音系統 - Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 華鼎電通EasyLog Web數位電話錄音系統
 published: ''
 poc: Not yet public

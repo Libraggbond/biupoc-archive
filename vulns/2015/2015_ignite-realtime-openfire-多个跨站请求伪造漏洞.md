@@ -3,6 +3,7 @@ title: Ignite Realtime Openfire 多个跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: igniterealtime
 product: Ignite Realtime Openfire
 published: '2015-09-17'
 poc: Not yet public

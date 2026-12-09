@@ -3,6 +3,7 @@ title: 启明星辰-4A 统一安全管控平台 getMater 信息泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 启明星辰
 product: 启明星辰统一安全管控平台
 published: '2023-08-11'
 poc: Not yet public

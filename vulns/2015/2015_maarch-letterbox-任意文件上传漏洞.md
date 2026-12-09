@@ -3,6 +3,7 @@ title: Maarch Letterbox 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Maarch Letterbox
 published: '2015-02-19'
 poc: Not yet public

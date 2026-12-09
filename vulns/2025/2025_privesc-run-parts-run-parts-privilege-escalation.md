@@ -3,6 +3,7 @@ title: 'privesc-run-parts: run-parts - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: run parts
 published: '2025-08-01'
 poc: Public

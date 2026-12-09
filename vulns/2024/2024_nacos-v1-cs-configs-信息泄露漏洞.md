@@ -3,6 +3,7 @@ title: Nacos /v1/cs/configs 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: alibaba
 product: Nacos
 published: '2024-10-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'rusty-joomla: Joomla! CMS <=3.4.6 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: joomla
 product: Joomla! CMS
 published: '2025-08-01'
 poc: Public

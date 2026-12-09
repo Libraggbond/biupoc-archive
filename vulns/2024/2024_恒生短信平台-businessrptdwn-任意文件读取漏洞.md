@@ -3,6 +3,7 @@ title: 恒生短信平台 businessRptDwn 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 恒生短信平台
 published: '2024-12-02'
 poc: Not yet public

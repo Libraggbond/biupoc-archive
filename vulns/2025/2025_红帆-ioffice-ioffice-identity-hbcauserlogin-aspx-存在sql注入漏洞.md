@@ -3,6 +3,7 @@ title: 红帆 iOffice /ioffice/Identity/HbcaUserLogin.aspx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 红帆
 product: 红帆iOffice
 published: '2025-09-03'
 poc: Not yet public

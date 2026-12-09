@@ -3,6 +3,7 @@ title: 蓝凌EKP系统接口sysNotifyTodoWebService存在任意文件读取漏�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: landray
 product: 蓝凌EKP
 published: '2024-12-22'
 poc: Not yet public

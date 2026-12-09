@@ -3,6 +3,7 @@ title: 'apache-pinot-config: Apache Pinot - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Pinot
 published: '2025-08-01'
 poc: Public

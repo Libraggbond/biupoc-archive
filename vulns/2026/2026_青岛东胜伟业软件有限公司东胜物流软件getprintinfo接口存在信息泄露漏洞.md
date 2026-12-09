@@ -3,6 +3,7 @@ title: 青岛东胜伟业软件有限公司东胜物流软件GetPrintInfo接口�
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 东胜
 product: 青岛东胜伟业软件有限公司东胜物流软件
 published: '2026-01-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: '74cms-sqli-1: 74 CMS SQL 注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 74cms
 product: 74cms
 published: '2025-08-01'
 poc: Public

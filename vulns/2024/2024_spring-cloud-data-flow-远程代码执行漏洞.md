@@ -3,6 +3,7 @@ title: Spring Cloud Data Flow 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: spring
 product: Spring Cloud Data Flow
 published: '2024-07-27'
 poc: Not yet public

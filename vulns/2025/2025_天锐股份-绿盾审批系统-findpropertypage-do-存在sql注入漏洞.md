@@ -3,6 +3,7 @@ title: 天锐股份 绿盾审批系统 findPropertyPage.do 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 天锐绿盾
 product: 绿盾审批系统
 published: '2025-11-27'
 poc: Not yet public

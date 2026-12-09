@@ -3,6 +3,7 @@ title: ownCloud Server 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: ''
 product: ownCloud Server
 published: '2020-01-24'
 poc: Not yet public

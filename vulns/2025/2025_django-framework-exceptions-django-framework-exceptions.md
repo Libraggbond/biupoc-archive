@@ -3,6 +3,7 @@ title: 'django-framework-exceptions: Django Framework Exceptions'
 cve: ''
 severity: 中危
 type: ''
+vendor: django
 product: Django Framework Exceptions
 published: '2025-08-01'
 poc: Public

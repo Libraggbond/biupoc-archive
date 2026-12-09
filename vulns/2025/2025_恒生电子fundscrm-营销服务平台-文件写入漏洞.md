@@ -3,6 +3,7 @@ title: 恒生电子fundscrm（营销服务平台）文件写入漏洞
 cve: ''
 severity: 严重
 type: 文件写入
+vendor: ''
 product: 恒生电子fundscrm
 published: '2025-07-14 16:36:36'
 poc: Not yet public

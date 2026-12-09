@@ -3,6 +3,7 @@ title: 'laravel-passport-keys-exposed: Laravel Passport - OAuth2 Keys Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: Laravel Passport
 published: '2026-06-17'
 poc: Public

@@ -3,6 +3,7 @@ title: CourseSelectionSystem SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: CourseSelectionSystem
 published: '2025-10-01 00:05:07'
 poc: Not yet public

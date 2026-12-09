@@ -3,6 +3,7 @@ title: 'azure-app-tier-cmk-untagged: Customer-Managed Key Not Tagged in Azure Ap
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure App Tier
 published: '2025-08-01'
 poc: Public

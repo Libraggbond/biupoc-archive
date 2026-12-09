@@ -3,6 +3,7 @@ title: 网御VPN安全网关 /SSL/admin/UserFile 文件读取漏洞（CNVD-2024-
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 网御VPN安全网关
 published: '2024-10-12'
 poc: Public

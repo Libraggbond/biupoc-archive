@@ -3,6 +3,7 @@ title: 'transmission-dashboard: Transmission Dashboard - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: transmissionbt
 product: Transmission Dashboard
 published: '2025-08-01'
 poc: Public

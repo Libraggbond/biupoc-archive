@@ -3,6 +3,7 @@ title: Ateme Flamingo XL 安全漏洞
 cve: ''
 severity: 高危
 type: 不正确的权限分配
+vendor: ''
 product: Ateme Flamingo XL
 published: '2025-12-31'
 poc: Not yet public

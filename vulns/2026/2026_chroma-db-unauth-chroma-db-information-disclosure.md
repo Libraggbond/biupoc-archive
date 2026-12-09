@@ -3,6 +3,7 @@ title: 'chroma-db-unauth: Chroma DB - Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Chroma DB
 published: '2026-01-24'
 poc: Public

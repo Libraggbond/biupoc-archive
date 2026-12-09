@@ -3,6 +3,7 @@ title: 'freescout-installer: FreeScout Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: freescout
 product: FreeScout
 published: '2026-04-16'
 poc: Public

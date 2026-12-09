@@ -3,6 +3,7 @@ title: 'h3c-imc-rce: H3C imc RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: h3c imc
 published: '2025-08-01'
 poc: Public

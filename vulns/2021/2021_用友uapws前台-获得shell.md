@@ -3,6 +3,7 @@ title: 用友uapws前台-获得Shell
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 用友
 product: 用友UAP
 published: '2021-01-19'
 poc: Not yet public

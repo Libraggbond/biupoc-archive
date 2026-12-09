@@ -3,6 +3,7 @@ title: 翼企云网盘 open-info存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 翼企云网盘
 published: '2024-08-06'
 poc: Not yet public

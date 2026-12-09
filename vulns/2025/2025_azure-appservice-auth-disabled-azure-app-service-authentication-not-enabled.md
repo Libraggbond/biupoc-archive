@@ -3,6 +3,7 @@ title: 'azure-appservice-auth-disabled: Azure App Service Authentication Not Ena
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure App Service
 published: '2025-08-01'
 poc: Public

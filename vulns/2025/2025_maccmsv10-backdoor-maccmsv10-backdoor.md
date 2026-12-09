@@ -3,6 +3,7 @@ title: 'maccmsv10-backdoor: Maccmsv10 Backdoor'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: maccmsv10
 published: '2025-08-01'
 poc: Public

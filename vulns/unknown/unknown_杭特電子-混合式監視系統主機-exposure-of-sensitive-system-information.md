@@ -3,6 +3,7 @@ title: 杭特電子 混合式監視系統主機 - Exposure of Sensitive System I
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 杭特電子 混合式監視系統主機
 published: ''
 poc: Not yet public

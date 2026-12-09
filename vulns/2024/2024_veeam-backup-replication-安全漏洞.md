@@ -3,6 +3,7 @@ title: Veeam Backup & Replication 安全漏洞
 cve: ''
 severity: 高危
 type: 不安全的反序列化
+vendor: ''
 product: Veeam Backup & Replication
 published: '2024-09-08'
 poc: Not yet public

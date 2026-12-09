@@ -3,6 +3,7 @@ title: PHP F1 Max's File Uploader 'index.php' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2008-01-23'
 poc: Not yet public

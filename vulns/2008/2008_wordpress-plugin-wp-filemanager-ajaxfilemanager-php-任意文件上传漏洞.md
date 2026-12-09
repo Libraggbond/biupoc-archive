@@ -3,6 +3,7 @@ title: WordPress Plugin Wp-FileManager 'ajaxfilemanager.php' 任意文件上传�
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: wordpress
 product: WordPress
 published: '2008-01-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PbootCMS /index.php/keyword 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: pbootcms
 product: Pboot CMS
 published: '2024-06-05 19:24:45'
 poc: Not yet public

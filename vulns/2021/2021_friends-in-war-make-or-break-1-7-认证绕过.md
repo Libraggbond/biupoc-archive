@@ -3,6 +3,7 @@ title: Friends in War Make or Break 1.7-认证绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Friends in War Make or Break
 published: '2021-01-19'
 poc: Not yet public

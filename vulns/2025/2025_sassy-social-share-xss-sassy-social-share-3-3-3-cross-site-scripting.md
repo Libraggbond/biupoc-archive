@@ -3,6 +3,7 @@ title: 'sassy-social-share-xss: Sassy Social Share <=3.3.3 - Cross-Site Scriptin
 cve: ''
 severity: 中危
 type: ''
+vendor: heateor
 product: sassy social share
 published: '2025-08-01'
 poc: Public

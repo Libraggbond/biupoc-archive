@@ -3,6 +3,7 @@ title: 'gitbook-takeover: gitbook takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gitbook
 published: '2025-08-01'
 poc: Public

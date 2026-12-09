@@ -3,6 +3,7 @@ title: OpenSNS 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: OpenSNS
 published: '2021-07-01'
 poc: Not yet public

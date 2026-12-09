@@ -3,6 +3,7 @@ title: 'digitalrebar-traversal: Digital Rebar - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Digital Rebar
 published: '2025-08-01'
 poc: Public

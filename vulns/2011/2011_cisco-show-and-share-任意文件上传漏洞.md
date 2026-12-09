@@ -3,6 +3,7 @@ title: Cisco Show and Share 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: cisco
 product: Cisco Show and Share
 published: '2011-10-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 宏頂科技 智慧停車管理系統 - Missing Authorization
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 宏頂科技 智慧停車管理系統
 published: ''
 poc: Not yet public

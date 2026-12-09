@@ -3,6 +3,7 @@ title: 'default-apache-shiro: Apache Shiro Default Page'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: default-apache-shiro
 published: '2025-08-01'
 poc: Public

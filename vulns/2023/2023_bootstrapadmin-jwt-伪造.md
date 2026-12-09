@@ -3,6 +3,7 @@ title: BootstrapAdmin JWT 伪造
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: BootstrapAdmin
 published: '2023-05-26'
 poc: Not yet public

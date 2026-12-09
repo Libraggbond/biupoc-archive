@@ -3,6 +3,7 @@ title: 狮子鱼系统CMS任意文件上传image_upload.php
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 狮子鱼系统
 published: '2021-08-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微 E-office 10 leave_record.php sql注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 泛微
 product: 泛微E-Office
 published: '2024-07-26'
 poc: Not yet public

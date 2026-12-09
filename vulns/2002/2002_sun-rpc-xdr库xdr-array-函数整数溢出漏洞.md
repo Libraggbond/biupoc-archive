@@ -3,6 +3,7 @@ title: Sun RPC XDR库xdr_array()函数整数溢出漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Sun RPC
 published: '2002-08-12'
 poc: Not yet public

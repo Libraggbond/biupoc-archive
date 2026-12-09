@@ -3,6 +3,7 @@ title: 天融信AD应用交付系统enable_tool_debug.php页面par参数-远程�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 天融信
 product: 天融信AD应用交付系统
 published: '2021-01-19'
 poc: Not yet public

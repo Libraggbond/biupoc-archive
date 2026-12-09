@@ -3,6 +3,7 @@ title: Realtek RTL8111EP-CG/RTL8111FP-CG - Use of Hard-coded Credentials
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Realtek RTL8111EP-CG RTL8111FP-CG
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress plugin Survey Maker 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Survey Maker
 published: '2025-01-28'
 poc: Not yet public

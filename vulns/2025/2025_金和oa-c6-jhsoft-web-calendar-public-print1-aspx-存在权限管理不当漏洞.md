@@ -3,6 +3,7 @@ title: 金和OA /c6/Jhsoft.Web.calendar/public/Print1.aspx 存在权限管理不
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2025-12-10'
 poc: Not yet public

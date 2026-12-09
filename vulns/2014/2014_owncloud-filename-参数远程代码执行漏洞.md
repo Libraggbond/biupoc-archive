@@ -3,6 +3,7 @@ title: OwnCloud ‘filename’参数远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: owncloud
 product: OwnCloud
 published: '2014-10-07'
 poc: Not yet public

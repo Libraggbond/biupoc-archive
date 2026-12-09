@@ -3,6 +3,7 @@ title: 用友U8cloud so.saleorder.takeback 存在 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8cloud
 published: '2026-03-12'
 poc: Not yet public

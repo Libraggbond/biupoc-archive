@@ -3,6 +3,7 @@ title: 'CNVD-2021-32799: 360 Xintianqing - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 360 Xintianqing
 published: '2025-08-01'
 poc: Public

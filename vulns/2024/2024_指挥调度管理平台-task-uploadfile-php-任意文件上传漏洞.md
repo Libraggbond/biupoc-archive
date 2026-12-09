@@ -3,6 +3,7 @@ title: 指挥调度管理平台 /task/uploadfile.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 指挥调度管理平台
 published: '2024-06-03'
 poc: Not yet public

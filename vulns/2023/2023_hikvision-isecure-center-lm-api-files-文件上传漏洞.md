@@ -3,6 +3,7 @@ title: HIKVISION iSecure Center /lm/api/files 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 海康威视
 product: HIKVISION iSecure Center
 published: '2023-11-17'
 poc: Not yet public

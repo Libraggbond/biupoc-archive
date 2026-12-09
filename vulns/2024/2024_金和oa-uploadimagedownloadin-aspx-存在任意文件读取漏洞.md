@@ -3,6 +3,7 @@ title: 金和OA UploadImageDownLoadIn.aspx 存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2024-01-03'
 poc: Not yet public

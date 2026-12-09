@@ -3,6 +3,7 @@ title: 东胜物流软件 /Invoice/InvoiceApplicationGridSource.aspx SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2023-09-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'xinclude-injection: XInclude Injection - Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: XInclude Injection
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'postgresql-audit-disabled: PostgreSQL Database Instances - SQL Auditing 
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: PostgreSQL
 published: '2025-08-01'
 poc: Public

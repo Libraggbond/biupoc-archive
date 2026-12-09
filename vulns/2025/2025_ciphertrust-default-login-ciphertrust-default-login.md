@@ -3,6 +3,7 @@ title: 'ciphertrust-default-login: Ciphertrust - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ciphertrust
 published: '2025-08-01'
 poc: Public

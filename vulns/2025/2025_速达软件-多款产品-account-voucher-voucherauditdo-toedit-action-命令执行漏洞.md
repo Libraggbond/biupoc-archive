@@ -3,6 +3,7 @@ title: 速达软件 多款产品 /account/voucher/voucherauditdo!toEdit.action �
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 速达软件
 published: '2025-02-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Cisco IOS Smart Install远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: cisco
 product: Cisco IOS
 published: '2011-10-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微E-message任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 泛微
 product: 泛微E-message
 published: '2023-09-06'
 poc: Not yet public

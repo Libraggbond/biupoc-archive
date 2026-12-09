@@ -3,6 +3,7 @@ title: 'ec2-unrestricted-mysql: Unrestricted MySQL Access on EC2'
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: ec2-unrestricted-mysql
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'go-pprof-debug: Go pprof Debug Page'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: go-pprof-debug
 published: '2025-08-01'
 poc: Public

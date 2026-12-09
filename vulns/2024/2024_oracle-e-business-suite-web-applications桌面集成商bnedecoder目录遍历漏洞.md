@@ -3,6 +3,7 @@ title: Oracle E-Business Suite Web Applications桌面集成商BneDecoder目录�
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: Oracle
 published: '2024-02-22'
 poc: Not yet public

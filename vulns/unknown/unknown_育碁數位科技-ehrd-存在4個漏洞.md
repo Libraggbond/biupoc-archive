@@ -3,6 +3,7 @@ title: 育碁數位科技｜eHRD - 存在4個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 育碁數位科技eHRD
 published: ''
 poc: Not yet public

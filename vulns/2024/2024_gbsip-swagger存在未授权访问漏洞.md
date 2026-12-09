@@ -3,6 +3,7 @@ title: GBSIP swagger存在未授权访问漏洞
 cve: ''
 severity: 低危
 type: 其他
+vendor: ''
 product: GBSIP
 published: '2024-08-02'
 poc: Not yet public

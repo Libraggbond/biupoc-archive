@@ -3,6 +3,7 @@ title: '3xui-default-login: 3X-UI - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: mhsanaei
 product: 3X-UI
 published: '2026-08-16'
 poc: Public

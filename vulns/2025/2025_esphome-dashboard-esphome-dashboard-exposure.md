@@ -3,6 +3,7 @@ title: 'esphome-dashboard: ESPHome Dashboard Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: esphome
 product: esphome-dashboard
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: VISAM VBASE Automation Base GestureConfigurations文件外部实体注入
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: VISAM VBASE
 published: '2024-02-07'
 poc: Not yet public

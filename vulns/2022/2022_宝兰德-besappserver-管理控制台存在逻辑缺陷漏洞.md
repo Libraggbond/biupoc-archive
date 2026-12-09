@@ -3,6 +3,7 @@ title: 宝兰德-BESAppServer 管理控制台存在逻辑缺陷漏洞
 cve: ''
 severity: 低危
 type: 逻辑漏洞
+vendor: ''
 product: 宝兰德BESAppServer
 published: '2022-07-17'
 poc: Not yet public

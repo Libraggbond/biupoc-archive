@@ -3,6 +3,7 @@ title: 智互联SRM智联云采系统 autologin 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 智互联SRM智联云采系统
 published: '2024-09-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 网神SecFox运维安全管理与审计系统 /3.0/authService/login 命�
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: 网神SecFox
 published: '2025-12-19'
 poc: Public

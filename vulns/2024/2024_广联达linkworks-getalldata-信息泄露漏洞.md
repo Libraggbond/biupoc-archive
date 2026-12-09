@@ -3,6 +3,7 @@ title: 广联达LinkWorks GetAllData 信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: 广联达
 product: 广联达LinkWorks
 published: '2024-02-29'
 poc: Not yet public

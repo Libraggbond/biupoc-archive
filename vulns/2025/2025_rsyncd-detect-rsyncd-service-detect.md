@@ -3,6 +3,7 @@ title: 'rsyncd-detect: Rsyncd Service - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Rsyncd Service
 published: '2025-08-01'
 poc: Public

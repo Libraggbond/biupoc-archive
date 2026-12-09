@@ -3,6 +3,7 @@ title: DolphinPHP系统默认密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: php
 product: PHP
 published: '2022-04-06'
 poc: Not yet public

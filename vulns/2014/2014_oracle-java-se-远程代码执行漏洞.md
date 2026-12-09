@@ -3,6 +3,7 @@ title: Oracle Java SE 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: oracle
 product: Java
 published: '2014-07-17'
 poc: Not yet public

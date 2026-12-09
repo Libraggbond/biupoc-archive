@@ -3,6 +3,7 @@ title: 'quickcms-installer: QuickCMS Installation Wizard'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: QuickCMS
 published: '2025-08-01'
 poc: Public

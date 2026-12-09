@@ -3,6 +3,7 @@ title: JeecgBoot 积木报表 jmLink 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: jeecg
 product: Jeecg
 published: '2024-08-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: GLPI 未授权SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: glpi-project
 product: GLPI
 published: '2025-04-07'
 poc: Not yet public

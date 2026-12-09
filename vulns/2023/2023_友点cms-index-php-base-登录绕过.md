@@ -3,6 +3,7 @@ title: 友点cms /index.php/base 登录绕过
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: ''
 product: 友点cms
 published: '2023-10-23'
 poc: Not yet public

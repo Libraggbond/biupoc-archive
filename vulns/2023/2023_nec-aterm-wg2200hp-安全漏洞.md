@@ -3,6 +3,7 @@ title: NEC Aterm WG2200HP 安全漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: aterm_wg300hp_firmware
 published: '2023-06-28'
 poc: Not yet public

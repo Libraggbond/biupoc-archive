@@ -3,6 +3,7 @@ title: 云网OA 7.0 fastjson 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 云网OA
 published: '2023-10-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Helper Lite WordPress插件反射型跨站脚本漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-07'
 poc: Not yet public

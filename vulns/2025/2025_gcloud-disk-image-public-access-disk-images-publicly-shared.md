@@ -3,6 +3,7 @@ title: 'gcloud-disk-image-public-access: Disk Images Publicly Shared'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud disk image
 published: '2025-08-01'
 poc: Public

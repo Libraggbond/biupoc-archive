@@ -3,6 +3,7 @@ title: OpenCode网页存在未授权访问
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: opencode
 product: OpenCode
 published: '2026-05-06'
 poc: Not yet public

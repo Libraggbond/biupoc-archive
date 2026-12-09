@@ -3,6 +3,7 @@ title: 'k8s-containers-share-host-ipc: Containers sharing host IPC namespace'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: k8s containers
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 /fort/subforeign;help/audit/remote_get_
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2026-04-03'
 poc: Not yet public

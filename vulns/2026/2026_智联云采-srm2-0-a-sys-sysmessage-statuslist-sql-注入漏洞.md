@@ -3,6 +3,7 @@ title: 智联云采 SRM2.0 /a/sys/sysMessage/statusList SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智联云采
 published: '2026-05-29'
 poc: Not yet public

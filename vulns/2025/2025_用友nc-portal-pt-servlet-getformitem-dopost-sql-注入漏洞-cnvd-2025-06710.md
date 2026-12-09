@@ -3,6 +3,7 @@ title: 用友NC /portal/pt/servlet/getFormItem/doPost SQL 注入漏洞 （CNVD-2
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025,AI
+vendor: 用友
 product: 用友NC
 published: '2025-07-09'
 poc: Not yet public

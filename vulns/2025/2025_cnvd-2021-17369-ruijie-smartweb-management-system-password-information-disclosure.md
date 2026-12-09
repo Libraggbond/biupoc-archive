@@ -3,6 +3,7 @@ title: 'CNVD-2021-17369: Ruijie Smartweb Management System Password Information 
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: Ruijie Smartweb Management System
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 益用TMS v6在线培训系统PersonalInfo.aspx文件userid参数-SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 益用TMS v6
 published: '2021-01-19'
 poc: Not yet public

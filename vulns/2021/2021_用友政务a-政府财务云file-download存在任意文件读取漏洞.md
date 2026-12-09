@@ -3,6 +3,7 @@ title: 用友政务A++政府财务云file/download存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: 用友
 product: 用友政务A++政府财务云
 published: '2021-09-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: MCP Inspector小于版本0.14.1存在未授权访问漏洞
 cve: ''
 severity: 严重
 type: 认证绕过/未认证
+vendor: ''
 product: MCP Inspector
 published: '2025-08-14'
 poc: Not yet public

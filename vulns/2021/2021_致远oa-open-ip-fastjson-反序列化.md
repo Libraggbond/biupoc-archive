@@ -3,6 +3,7 @@ title: 致远OA /open/ip fastjson 反序列化
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 致远
 product: 致远OA
 published: '2021-09-26'
 poc: Not yet public

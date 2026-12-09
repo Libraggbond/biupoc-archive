@@ -3,6 +3,7 @@ title: 智慧协同OA fl_define_flow_chart_show.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智慧协同OA
 published: '2021-01-19'
 poc: Not yet public

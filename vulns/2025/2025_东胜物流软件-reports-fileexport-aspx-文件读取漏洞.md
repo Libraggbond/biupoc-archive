@@ -3,6 +3,7 @@ title: 东胜物流软件 /Reports/FileExport.aspx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 东胜
 product: 东胜物流软件
 published: '2025-07-19'
 poc: Not yet public

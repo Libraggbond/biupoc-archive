@@ -3,6 +3,7 @@ title: Openfire /getFavicon 路径存在SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: igniterealtime
 product: Openfire
 published: '2019-10-24'
 poc: Not yet public

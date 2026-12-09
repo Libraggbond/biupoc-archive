@@ -3,6 +3,7 @@ title: 'CNVD-2021-42372: Finetree 5MP 摄像机 user_pop.php 任意用户添加�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Finetree 5MP摄像机
 published: '2025-08-01'
 poc: Public

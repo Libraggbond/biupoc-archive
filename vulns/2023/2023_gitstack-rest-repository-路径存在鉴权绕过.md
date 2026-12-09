@@ -3,6 +3,7 @@ title: GitStack /rest/repository/ 路径存在鉴权绕过
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: GitStack
 published: '2023-03-23'
 poc: Not yet public

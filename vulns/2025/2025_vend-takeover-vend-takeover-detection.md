@@ -3,6 +3,7 @@ title: 'vend-takeover: vend takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: vend-takeover
 published: '2025-08-01'
 poc: Public

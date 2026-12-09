@@ -3,6 +3,7 @@ title: 'thinkphp-2-rce: ThinkPHP 2/3 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ThinkPHP 2 3
 published: '2025-08-01'
 poc: Public

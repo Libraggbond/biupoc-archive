@@ -3,6 +3,7 @@ title: 科讯一卡通 get_kq_tj_today sql注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 科讯一卡通
 published: '2024-07-25'
 poc: Not yet public

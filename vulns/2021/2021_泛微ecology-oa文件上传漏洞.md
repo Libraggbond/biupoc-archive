@@ -3,6 +3,7 @@ title: 泛微ecology OA文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 泛微
 product: 泛微
 published: '2021-04-28'
 poc: Not yet public

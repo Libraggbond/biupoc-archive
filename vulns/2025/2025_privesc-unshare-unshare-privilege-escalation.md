@@ -3,6 +3,7 @@ title: 'privesc-unshare: Unshare - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Unshare
 published: '2025-08-01'
 poc: Public

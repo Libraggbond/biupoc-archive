@@ -3,6 +3,7 @@ title: 关于用友GRP-U8Cloud产品(yrule/xxx)接口存在命令执行漏洞的
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8Cloud
 published: '2026-06-25'
 poc: Not yet public

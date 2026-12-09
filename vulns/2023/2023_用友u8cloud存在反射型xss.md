@@ -3,6 +3,7 @@ title: 用友U8cloud存在反射型xss
 cve: ''
 severity: 低危
 type: XSS
+vendor: 用友
 product: 用友U8+
 published: '2023-10-12'
 poc: Not yet public

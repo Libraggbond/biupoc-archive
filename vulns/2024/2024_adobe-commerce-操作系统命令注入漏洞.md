@@ -3,6 +3,7 @@ title: Adobe Commerce 操作系统命令注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: adobe
 product: Adobe Commerce
 published: '2024-08-17'
 poc: Not yet public

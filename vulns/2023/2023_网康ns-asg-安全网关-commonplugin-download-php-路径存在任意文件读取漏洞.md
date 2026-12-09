@@ -3,6 +3,7 @@ title: 网康NS-ASG 安全网关 commonplugin/Download.php 路径存在任意文
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 网康
 product: 网康NS-ASG
 published: '2023-03-14'
 poc: Not yet public

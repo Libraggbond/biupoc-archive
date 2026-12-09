@@ -3,6 +3,7 @@ title: 福建科立讯通信指挥调度管理平台 /custom/zx/upload.php 文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 福建科立讯通信指挥调度管理平台
 published: '2025-11-07'
 poc: Not yet public

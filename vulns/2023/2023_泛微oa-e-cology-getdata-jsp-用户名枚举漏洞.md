@@ -3,6 +3,7 @@ title: 泛微OA E-cology getdata.jsp 用户名枚举漏洞
 cve: ''
 severity: 低危
 type: 逻辑漏洞
+vendor: 泛微
 product: 泛微OA
 published: '2023-12-07'
 poc: Not yet public

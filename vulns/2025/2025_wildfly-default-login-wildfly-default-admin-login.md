@@ -3,6 +3,7 @@ title: 'wildfly-default-login: Wildfly - Default Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Wildfly
 published: '2025-08-01'
 poc: Public

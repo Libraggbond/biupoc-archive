@@ -3,6 +3,7 @@ title: 中兴ZXDSL-831CII /connoppp.cgi 路径存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 中兴
 product: ZXDSL-831CII
 published: '2023-03-27'
 poc: Not yet public

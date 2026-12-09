@@ -3,6 +3,7 @@ title: SoftExpert Suite v2.1.3本地文件包含漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SoftExpert Suite
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'apachespark-ui-exposed: Apache Spark Application UI - Exposed'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Spark
 published: '2025-08-01'
 poc: Public

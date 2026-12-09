@@ -3,6 +3,7 @@ title: RICHCOMM机房动力环境监控系统存在账号密码泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: RICHCOMM
 published: '2021-09-13'
 poc: Not yet public

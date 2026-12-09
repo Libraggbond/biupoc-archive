@@ -3,6 +3,7 @@ title: 'openstack-user-secrets: OpenStack User Secrets Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: openstack
 product: OpenStack
 published: '2025-08-01'
 poc: Public

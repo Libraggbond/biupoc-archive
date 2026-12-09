@@ -3,6 +3,7 @@ title: 'wp-security-open-redirect: WordPress All-in-One Security <=4.4.1 - Open 
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress All-in-One Security
 published: '2025-08-01'
 poc: Public

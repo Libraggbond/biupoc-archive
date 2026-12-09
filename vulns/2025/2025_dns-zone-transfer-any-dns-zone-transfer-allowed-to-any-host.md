@@ -3,6 +3,7 @@ title: 'dns-zone-transfer-any: DNS Zone Transfer Allowed to Any Host'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: dns-zone-transfer-any
 published: '2025-08-01'
 poc: Public

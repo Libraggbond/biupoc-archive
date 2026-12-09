@@ -3,6 +3,7 @@ title: 天融信应用交付系统 /enable_tool_debug.php 路径存在远程命�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 天融信
 product: 天融信应用交付系统
 published: '2023-03-22'
 poc: Not yet public

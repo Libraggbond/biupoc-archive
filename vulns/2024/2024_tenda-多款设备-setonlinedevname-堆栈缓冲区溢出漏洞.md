@@ -3,6 +3,7 @@ title: Tenda 多款设备 SetOnlineDevName 堆栈缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda
 published: '2024-08-15'
 poc: Not yet public

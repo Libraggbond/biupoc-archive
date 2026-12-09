@@ -3,6 +3,7 @@ title: 用友 YonBIP ServiceDispatcher 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: YonBIP ServiceDispatcher
 published: '2024-01-25'
 poc: Not yet public

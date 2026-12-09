@@ -3,6 +3,7 @@ title: 孚盟云CRM管理系统 /AjaxWriteMail.ashx 路径存在任意文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 孚盟云
 product: 孚盟云
 published: '2024-04-23'
 poc: Public

@@ -3,6 +3,7 @@ title: 'uservoice-takeover: Uservoice Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Uservoice
 published: '2025-08-01'
 poc: Public

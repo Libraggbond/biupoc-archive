@@ -3,6 +3,7 @@ title: Casdoor get-users 账号密码泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Casdoor
 published: '2023-10-05'
 poc: Not yet public

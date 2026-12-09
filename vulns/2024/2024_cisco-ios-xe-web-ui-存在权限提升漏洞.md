@@ -3,6 +3,7 @@ title: Cisco IOS XE Web UI 存在权限提升漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: cisco
 product: Cisco IOS
 published: '2024-05-01'
 poc: Not yet public

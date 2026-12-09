@@ -3,6 +3,7 @@ title: JeeWMS-智能仓储 functionController.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeewms
 product: JeeWMS
 published: '2025-07-23 10:08:37'
 poc: Not yet public

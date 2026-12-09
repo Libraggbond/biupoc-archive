@@ -3,6 +3,7 @@ title: 金蝶EAS存在JNDI注入
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 金蝶
 product: 金蝶EAS
 published: '2023-12-05'
 poc: Not yet public

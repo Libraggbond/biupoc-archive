@@ -3,6 +3,7 @@ title: NUUO NVRmini视频存储管理设备oemupload.php 未授权远程命令�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: nuuo
 product: NUUO NVRmini
 published: '2021-11-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'password-policy-reuse-enabled: RAM Password Policy Reuse - Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RAM Password Policy Reuse
 published: '2025-08-01'
 poc: Public

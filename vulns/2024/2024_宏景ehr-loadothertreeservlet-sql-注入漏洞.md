@@ -3,6 +3,7 @@ title: 宏景eHR /LoadOtherTreeServlet SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 宏景
 product: 宏景eHR
 published: '2024-11-01'
 poc: Not yet public

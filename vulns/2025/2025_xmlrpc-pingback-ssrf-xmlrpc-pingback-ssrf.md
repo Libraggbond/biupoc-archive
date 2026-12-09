@@ -3,6 +3,7 @@ title: 'xmlrpc-pingback-ssrf: XMLRPC Pingback SSRF'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: xmlrpc pingback ssrf
 published: '2025-08-01'
 poc: Public

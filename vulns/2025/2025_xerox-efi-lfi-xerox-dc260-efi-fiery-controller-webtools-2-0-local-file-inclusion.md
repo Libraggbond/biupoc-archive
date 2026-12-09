@@ -3,6 +3,7 @@ title: 'xerox-efi-lfi: Xerox DC260 EFI Fiery Controller Webtools 2.0 - Local Fil
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Xerox DC260 EFI Fiery Controller Webtools
 published: '2025-08-01'
 poc: Public

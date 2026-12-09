@@ -3,6 +3,7 @@ title: Hikvision 综合安防管理平台 /services/IWsBaseService.IWsBaseServic
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: hikvision
 product: Hikvision
 published: '2024-08-05'
 poc: Not yet public

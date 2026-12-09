@@ -3,6 +3,7 @@ title: 'xerox-workcentre7-default-password: Xerox WorkCentre 7xxx - Default Logi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Xerox WorkCentre 7
 published: '2025-08-01'
 poc: Public

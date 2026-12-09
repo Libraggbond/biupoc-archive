@@ -3,6 +3,7 @@ title: JeeCMS import 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: JEECMS
 published: '2024-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: KeySight N6854A and N6841A RF Sensor UserFirmwareRequestHandler目录遍�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: KeySight N6854A and N6841A RF Sensor UserFirmwareRequestHandler
 published: '2024-02-22'
 poc: Not yet public

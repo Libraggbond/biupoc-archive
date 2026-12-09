@@ -3,6 +3,7 @@ title: XXL-JOB Executor /run 代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码执行,两高一弱2025
+vendor: xuxueli
 product: XXL-JOB
 published: '2025-07-23'
 poc: Not yet public

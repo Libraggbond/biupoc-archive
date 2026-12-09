@@ -3,7 +3,8 @@ title: 'diafan-cms-xss: Diafan CMS 6.0 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: diafan
+product: diafan
 published: '2026-11-09'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：diafan
 - **收录日期**：2026-11-09
 - **PoC 状态**：Public
 

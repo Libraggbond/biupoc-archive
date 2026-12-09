@@ -3,6 +3,7 @@ title: Code-Projects Medical Store Management System 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Code-Projects Medical Store Management System
 published: '2025-08-17 00:10:45'
 poc: Not yet public

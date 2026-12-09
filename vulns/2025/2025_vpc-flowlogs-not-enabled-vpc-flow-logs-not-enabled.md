@@ -3,6 +3,7 @@ title: 'vpc-flowlogs-not-enabled: VPC Flow Logs Not Enabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: vpc-flow-logs
 published: '2025-08-01'
 poc: Public

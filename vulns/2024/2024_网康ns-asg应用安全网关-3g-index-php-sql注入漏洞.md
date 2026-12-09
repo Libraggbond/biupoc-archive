@@ -3,6 +3,7 @@ title: 网康NS-ASG应用安全网关 /3g/index.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 网康
 product: 网康NS-ASG
 published: '2024-11-14'
 poc: Not yet public

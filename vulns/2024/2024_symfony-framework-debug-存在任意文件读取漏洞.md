@@ -3,6 +3,7 @@ title: Symfony framework debug 存在任意文件读取漏洞
 cve: ''
 severity: ''
 type: 文件包含
+vendor: ''
 product: Symfony framework
 published: '2024-08-02'
 poc: Not yet public

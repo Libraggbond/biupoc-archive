@@ -3,6 +3,7 @@ title: Titan FTP Server目录遍历漏洞（CNVD-2014-00804）
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: titan_ftp_server
 published: '2014-04-29'
 poc: Not yet public

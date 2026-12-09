@@ -3,6 +3,7 @@ title: 'php-prober-exposure: PHP Prober - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: PHP Prober
 published: '2026-01-24'
 poc: Public

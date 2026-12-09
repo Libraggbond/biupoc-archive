@@ -3,6 +3,7 @@ title: 智邦国际-企业管理软件 GetPersonalSealData 存在 sql注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智邦国际 企业管理软件
 published: '2024-01-04'
 poc: Not yet public

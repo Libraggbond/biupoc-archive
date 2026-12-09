@@ -3,6 +3,7 @@ title: MineAdmin企业级后台管理系统swagger信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: MineAdmin企业级后台管理系统
 published: '2026-01-21'
 poc: Not yet public

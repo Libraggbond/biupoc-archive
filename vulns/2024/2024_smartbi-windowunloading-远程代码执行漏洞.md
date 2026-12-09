@@ -3,6 +3,7 @@ title: Smartbi Windowunloading 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: smartbi
 product: Smartbi
 published: '2024-08-07'
 poc: Not yet public

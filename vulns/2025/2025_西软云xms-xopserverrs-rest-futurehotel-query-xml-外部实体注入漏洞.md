@@ -3,6 +3,7 @@ title: 西软云XMS /XopServerRS/rest/futurehotel/query XML 外部实体注入�
 cve: ''
 severity: 高危
 type: XML外部实体注入,两高一弱2025
+vendor: ''
 product: 西软云XMS
 published: '2025-07-14'
 poc: Not yet public

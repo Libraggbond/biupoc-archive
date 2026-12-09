@@ -3,6 +3,7 @@ title: hanweb findpsw.jsp-任意文件读取
 cve: ''
 severity: 低危
 type: 任意文件读取
+vendor: ''
 product: hanweb
 published: '2021-01-19'
 poc: Not yet public

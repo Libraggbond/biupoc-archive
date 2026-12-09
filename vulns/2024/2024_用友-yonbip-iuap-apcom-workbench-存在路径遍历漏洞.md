@@ -3,6 +3,7 @@ title: 用友 YonBIP /iuap-apcom-workbench/ 存在路径遍历漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: 用友
 product: YonBIP
 published: '2024-11-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 平升水库安全监管平台 DataBaseService.asmx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 平升水库安全监管平台
 published: '2024-06-06'
 poc: Not yet public

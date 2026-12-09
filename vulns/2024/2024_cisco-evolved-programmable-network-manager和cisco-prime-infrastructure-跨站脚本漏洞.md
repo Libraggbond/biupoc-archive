@@ -3,6 +3,7 @@ title: Cisco Evolved Programmable Network Manager和Cisco Prime Infrastructure �
 cve: ''
 severity: 中危
 type: XSS
+vendor: cisco
 product: Cisco Prime Infrastructure
 published: '2024-11-08'
 poc: Not yet public

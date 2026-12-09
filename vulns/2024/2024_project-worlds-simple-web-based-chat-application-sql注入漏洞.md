@@ -3,6 +3,7 @@ title: Project Worlds Simple Web-Based Chat Application SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Project Worlds
 published: '2024-10-30'
 poc: Not yet public

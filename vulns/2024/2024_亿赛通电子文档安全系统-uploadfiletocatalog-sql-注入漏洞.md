@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全系统 /UploadFileToCatalog SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: ''
 product: 亿赛通电子文档安全系统
 published: '2024-08-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 扁鹊飞救智能急救与质控系统 CreateJKDA XML存在实体注入�
 cve: ''
 severity: 高危
 type: XML注入
+vendor: ''
 product: 扁鹊飞救智能急救与质控系统
 published: '2025-06-10'
 poc: Not yet public

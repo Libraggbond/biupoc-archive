@@ -3,6 +3,7 @@ title: 夏普Sharp 多功能打印机 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Sharp
 published: '2024-07-30'
 poc: Not yet public

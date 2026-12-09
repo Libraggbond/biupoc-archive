@@ -3,6 +3,7 @@ title: 'seeyon-wooyun-2015-0108235-sqli: seeyon wooyun 2015 0108235 sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: seeyon
 published: '2025-09-01'
 poc: Not yet public

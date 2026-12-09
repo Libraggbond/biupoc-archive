@@ -3,6 +3,7 @@ title: PgAdmin pga4_session 目录遍历漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: ''
 product: pgAdmin
 published: '2024-08-14'
 poc: Not yet public

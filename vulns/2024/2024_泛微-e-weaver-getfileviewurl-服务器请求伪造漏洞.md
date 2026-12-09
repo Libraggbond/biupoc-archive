@@ -3,6 +3,7 @@ title: 泛微 e-Weaver getFileViewUrl 服务器请求伪造漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: 泛微
 product: 泛微e-Weaver
 published: '2024-07-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 拓尔思中文检索系统TRSWAS5.0 web/tree接口treefile参数存在�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 拓尔思中文检索系统TRSWAS5.0
 published: '2021-01-19'
 poc: Not yet public

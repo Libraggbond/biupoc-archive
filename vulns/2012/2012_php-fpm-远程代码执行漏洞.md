@@ -3,6 +3,7 @@ title: PHP-FPM 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2012-05-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 力软 learun-ADMS 敏捷开发框架系统平台存在弱口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: learun ADMS
 published: '2024-07-09'
 poc: Not yet public

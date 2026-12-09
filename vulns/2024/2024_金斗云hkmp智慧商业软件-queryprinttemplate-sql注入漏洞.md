@@ -3,6 +3,7 @@ title: 金斗云HKMP智慧商业软件 queryPrintTemplate SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 金斗云HKMP智慧商业软件
 published: '2024-08-12'
 poc: Not yet public

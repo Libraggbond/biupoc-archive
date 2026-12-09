@@ -3,6 +3,7 @@ title: 喰星云·数字化餐饮服务系统 goodcost/getlistdata 存在sql注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 嚕星云·数字化餐饮服务系统
 published: '2024-08-07'
 poc: Not yet public

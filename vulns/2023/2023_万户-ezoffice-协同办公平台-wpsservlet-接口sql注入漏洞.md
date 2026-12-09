@@ -3,6 +3,7 @@ title: 万户 ezOFFICE 协同办公平台 wpsservlet 接口sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: ezOFFICE协同办公平台
 published: '2023-11-15'
 poc: Not yet public

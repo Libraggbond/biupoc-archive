@@ -3,6 +3,7 @@ title: 冠航科技应用网关 action 任意用户添加漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: ''
 product: 冠航科技应用网关
 published: '2023-10-11'
 poc: Not yet public

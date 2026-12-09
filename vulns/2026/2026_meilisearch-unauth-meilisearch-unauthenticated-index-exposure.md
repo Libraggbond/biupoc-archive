@@ -3,7 +3,8 @@ title: 'meilisearch-unauth: Meilisearch - Unauthenticated Index Exposure'
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: meilisearch
+product: meilisearch
 published: '2026-11-11'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：meilisearch
 - **收录日期**：2026-11-11
 - **PoC 状态**：Public
 

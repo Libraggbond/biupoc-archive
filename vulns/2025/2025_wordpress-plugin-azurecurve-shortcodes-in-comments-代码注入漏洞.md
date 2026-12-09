@@ -3,6 +3,7 @@ title: WordPress plugin azurecurve Shortcodes in Comments 代码注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: wordpress
 product: WordPress
 published: '2025-04-13'
 poc: Not yet public

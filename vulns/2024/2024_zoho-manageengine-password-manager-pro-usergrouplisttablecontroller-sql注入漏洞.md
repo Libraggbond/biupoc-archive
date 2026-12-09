@@ -3,6 +3,7 @@ title: Zoho ManageEngine Password Manager Pro UserGroupListTableController SQL�
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Password Manager Pro
 published: '2024-02-22'
 poc: Not yet public

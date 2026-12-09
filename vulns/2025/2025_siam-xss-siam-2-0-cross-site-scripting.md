@@ -3,6 +3,7 @@ title: 'siam-xss: SIAM 2.0 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SIAM
 published: '2025-08-01'
 poc: Public

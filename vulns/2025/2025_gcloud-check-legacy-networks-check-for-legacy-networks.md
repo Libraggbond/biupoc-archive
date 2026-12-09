@@ -3,6 +3,7 @@ title: 'gcloud-check-legacy-networks: Check for Legacy Networks'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-check-legacy-networks
 published: '2025-08-01'
 poc: Public

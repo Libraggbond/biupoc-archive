@@ -3,6 +3,7 @@ title: 世邦IP网络对讲广播系统 /php/busyscreenshotpush.php 任意文件
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 世邦
 published: '2024-04-02'
 poc: Not yet public

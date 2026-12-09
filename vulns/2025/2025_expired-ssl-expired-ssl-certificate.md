@@ -3,6 +3,7 @@ title: 'expired-ssl: Expired SSL Certificate'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: expired-ssl
 published: '2025-08-01'
 poc: Public

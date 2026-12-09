@@ -3,6 +3,7 @@ title: 圣乔ERP系统 /erp/dwr/call/plaincall/NamedParameterSingleRowQueryConve
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 圣乔ERP系统
 published: '2024-12-06'
 poc: Public

@@ -3,6 +3,7 @@ title: Unibox路由器 checkstatus_ping.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: ''
 product: Unibox
 published: '2025-05-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sitemap-sql-injection: Sitemap - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Sitemap
 published: '2025-08-01'
 poc: Public

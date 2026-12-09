@@ -3,6 +3,7 @@ title: 大华DSS 视频管理系统group_saveGroup存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华DSS视频管理系统
 published: '2024-08-15'
 poc: Not yet public

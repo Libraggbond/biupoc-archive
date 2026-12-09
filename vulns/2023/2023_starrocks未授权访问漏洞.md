@@ -3,6 +3,7 @@ title: StarRocks未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: StarRocks
 published: '2023-10-07'
 poc: Not yet public

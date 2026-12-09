@@ -3,6 +3,7 @@ title: H3C CAS flexFileUpload 文件上传漏洞
 cve: ''
 severity: 严重
 type: HW-2024,文件上传
+vendor: ''
 product: H3C CAS
 published: '2024-08-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和OA C6 OuterAppTIDSave.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA C6
 published: '2025-10-20'
 poc: Public

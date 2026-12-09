@@ -3,6 +3,7 @@ title: 用友GRP ReturnForWcp 远程命令执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 用友
 product: 用友GRP ReturnForWcp
 published: '2024-05-23'
 poc: Not yet public

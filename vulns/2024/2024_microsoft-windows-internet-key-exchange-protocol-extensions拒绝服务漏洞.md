@@ -3,6 +3,7 @@ title: Microsoft Windows Internet Key Exchange Protocol Extensions拒绝服务�
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-02-22'
 poc: Not yet public

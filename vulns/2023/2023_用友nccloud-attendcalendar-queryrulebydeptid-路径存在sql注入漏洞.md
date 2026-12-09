@@ -3,6 +3,7 @@ title: 用友NCCloud /attendcalendar/queryRuleByDeptId 路径存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2023-12-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sentinel-license-monitor: Sentinel License Monitor - Detect'
 cve: ''
 severity: ''
 type: ''
+vendor: trioniclabs
 product: Sentinel License Monitor
 published: '2025-08-01'
 poc: Public

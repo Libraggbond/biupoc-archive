@@ -3,6 +3,7 @@ title: 帮管客CRM message接口存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 帮管客CRM
 published: '2023-09-08'
 poc: Not yet public

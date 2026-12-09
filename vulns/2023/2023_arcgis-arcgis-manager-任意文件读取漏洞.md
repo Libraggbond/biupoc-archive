@@ -3,6 +3,7 @@ title: ArcGIS /arcgis/manager 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: ArcGIS
 published: '2023-08-29'
 poc: Not yet public

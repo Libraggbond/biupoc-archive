@@ -3,6 +3,7 @@ title: IP-guard WebServer 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: IP-guard WebServer
 published: '2023-11-09 11:03:41'
 poc: Public

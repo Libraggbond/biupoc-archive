@@ -3,6 +3,7 @@ title: 'digitalocean-anchor-csp-bypass: Content-Security-Policy Bypass - Digital
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: DigitalOcean Anchor
 published: '2025-08-01'
 poc: Public

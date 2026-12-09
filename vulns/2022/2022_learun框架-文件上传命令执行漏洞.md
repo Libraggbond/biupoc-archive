@@ -3,6 +3,7 @@ title: Learun框架 文件上传命令执行漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: Learun框架
 published: '2022-05-10'
 poc: Not yet public

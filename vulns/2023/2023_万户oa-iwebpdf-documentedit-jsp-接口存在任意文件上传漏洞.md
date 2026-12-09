@@ -3,6 +3,7 @@ title: 万户OA /iWebPDF/DocumentEdit.jsp 接口存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2023-10-25'
 poc: Not yet public

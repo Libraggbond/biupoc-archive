@@ -3,6 +3,7 @@ title: 'gcloud-unrestricted-sqlserver-access: Check for Unrestricted SQL Server 
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: gcloud-unrestricted-sqlserver-access
 published: '2025-08-01'
 poc: Public

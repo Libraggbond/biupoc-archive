@@ -3,6 +3,7 @@ title: 金蝶Apusic应用服务器 createDataSource JNDI注入漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 金蝶
 product: 金蝶天燕Apusic应用服务器
 published: '2024-04-04'
 poc: Not yet public

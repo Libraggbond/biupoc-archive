@@ -3,6 +3,7 @@ title: 英特內｜DreamMaker - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-04'
 poc: Not yet public

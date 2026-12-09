@@ -3,6 +3,7 @@ title: Petrol Pump Mangement Software profile.php 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: Petrol Pump Mangement Software
 published: '2024-04-11'
 poc: Not yet public

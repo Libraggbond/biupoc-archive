@@ -3,6 +3,7 @@ title: 红帆OA FaxService.asmx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 红帆
 product: 红帆OA
 published: '2023-09-11'
 poc: Not yet public

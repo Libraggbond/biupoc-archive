@@ -3,6 +3,7 @@ title: 源天OA GetDataAction SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 源天OA
 published: '2022-10-26'
 poc: Not yet public

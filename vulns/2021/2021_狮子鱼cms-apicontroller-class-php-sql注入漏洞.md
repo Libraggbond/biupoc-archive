@@ -3,6 +3,7 @@ title: 狮子鱼CMS ApiController.class.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 狮子鱼CMS
 published: '2021-06-28'
 poc: Not yet public

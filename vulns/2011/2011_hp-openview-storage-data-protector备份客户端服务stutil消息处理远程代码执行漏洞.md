@@ -3,6 +3,7 @@ title: HP OpenView Storage Data Protector备份客户端服务stutil消息处理
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: HP OpenView Storage Data Protector
 published: '2011-05-08'
 poc: Not yet public

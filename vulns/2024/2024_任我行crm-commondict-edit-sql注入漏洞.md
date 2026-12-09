@@ -3,6 +3,7 @@ title: 任我行CRM /CommonDict/Edit SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 任我行CRM
 published: '2024-11-14'
 poc: Public

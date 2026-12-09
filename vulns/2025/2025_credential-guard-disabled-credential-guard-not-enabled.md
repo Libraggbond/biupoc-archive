@@ -3,6 +3,7 @@ title: 'credential-guard-disabled: Credential Guard Not Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Credential Guard
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: JeecgBoot 积木报表 /jmreport/upload 路径存在任意文件上传
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: jeecg
 product: Jeecg
 published: '2023-09-11'
 poc: Not yet public

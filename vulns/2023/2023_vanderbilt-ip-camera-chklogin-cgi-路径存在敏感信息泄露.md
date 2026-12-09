@@ -3,6 +3,7 @@ title: Vanderbilt IP-Camera /chklogin.cgi 路径存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Vanderbilt IP Camera
 published: '2023-03-27'
 poc: Not yet public

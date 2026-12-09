@@ -3,6 +3,7 @@ title: NACOS /nacos/v1/cs/ops/data/removal 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: alibaba
 product: NACOS
 published: '2024-07-16'
 poc: Not yet public

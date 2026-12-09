@@ -3,6 +3,7 @@ title: 'publicly-shared-ami: Publicly Shared AMI'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Publicly Shared AMI
 published: '2025-08-01'
 poc: Public

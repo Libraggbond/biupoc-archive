@@ -3,6 +3,7 @@ title: 申瓯通信设备有限公司在线录音管理系统 index存在文件�
 cve: ''
 severity: 中危
 type: 本地文件包含
+vendor: ''
 product: 申瓯通信设备有限公司在线录音管理系统
 published: '2025-03-25'
 poc: Not yet public

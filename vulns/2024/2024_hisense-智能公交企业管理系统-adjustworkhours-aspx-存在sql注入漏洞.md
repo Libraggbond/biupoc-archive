@@ -3,6 +3,7 @@ title: Hisense-智能公交企业管理系统 AdjustWorkHours.aspx 存在SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Hisense智能公交企业管理系统
 published: '2024-11-22'
 poc: Not yet public

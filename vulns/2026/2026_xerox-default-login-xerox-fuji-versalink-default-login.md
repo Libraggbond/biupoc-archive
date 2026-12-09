@@ -3,6 +3,7 @@ title: 'xerox-default-login: Xerox Fuji/VersaLink - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Xerox Fuji/VersaLink
 published: '2026-03-25'
 poc: Public

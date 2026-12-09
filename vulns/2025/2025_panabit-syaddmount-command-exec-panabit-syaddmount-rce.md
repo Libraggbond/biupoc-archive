@@ -3,6 +3,7 @@ title: 'panabit-syaddmount-command-exec: Panabit Syaddmount RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Panabit Syaddmount
 published: '2025-08-01'
 poc: Public

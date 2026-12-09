@@ -3,6 +3,7 @@ title: 禅道项目管理系统 18.5 ajaxSaveCustomFields 后台命令执行漏�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 禅道
 product: 禅道项目管理系统
 published: '2025-07-21 15:20:27'
 poc: Not yet public

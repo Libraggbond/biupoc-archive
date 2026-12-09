@@ -3,6 +3,7 @@ title: 'churchcrm-installer: ChurchCRM - Setup Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: churchcrm
 product: ChurchCRM
 published: '2025-11-07'
 poc: Public

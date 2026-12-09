@@ -3,6 +3,7 @@ title: 海信网络科技 智能公交企业管理系统 OrgInfoMng.aspx 存在S
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 智能公交企业管理系统
 published: '2024-11-13'
 poc: Not yet public

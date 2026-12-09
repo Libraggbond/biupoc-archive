@@ -3,6 +3,7 @@ title: U-Mail phpinfo.php-文件信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: U-Mail
 published: '2021-01-19'
 poc: Not yet public

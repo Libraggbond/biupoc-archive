@@ -3,6 +3,7 @@ title: Contensis Content Management System文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Contensis Content Management System
 published: '2024-02-22'
 poc: Not yet public

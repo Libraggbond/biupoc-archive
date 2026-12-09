@@ -3,6 +3,7 @@ title: 多款Dedicated Micros DVR产品未授权访问漏洞
 cve: ''
 severity: 高危
 type: 权限管理不当
+vendor: ''
 product: Dedicated Micros DVR产品
 published: '2020-02-06'
 poc: Not yet public

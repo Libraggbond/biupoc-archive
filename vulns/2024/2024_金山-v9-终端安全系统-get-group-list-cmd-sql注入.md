@@ -3,6 +3,7 @@ title: 金山 V9 终端安全系统 get_group_list_cmd sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金山V9终端安全系统
 published: '2024-07-23'
 poc: Not yet public

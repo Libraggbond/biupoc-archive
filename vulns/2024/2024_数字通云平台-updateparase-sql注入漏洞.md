@@ -3,6 +3,7 @@ title: 数字通云平台 updateparase SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 数字通云平台
 published: '2024-04-19'
 poc: Not yet public

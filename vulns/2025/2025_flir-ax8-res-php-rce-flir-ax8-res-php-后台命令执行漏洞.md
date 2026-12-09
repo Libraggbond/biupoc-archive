@@ -3,6 +3,7 @@ title: 'flir-ax8-res-php-rce: FLIR-AX8 res.php 后台命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: FLIR AX8
 published: '2025-08-01'
 poc: Public

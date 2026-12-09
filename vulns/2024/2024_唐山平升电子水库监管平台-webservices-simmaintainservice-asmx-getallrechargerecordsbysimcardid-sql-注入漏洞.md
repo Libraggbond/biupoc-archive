@@ -3,6 +3,7 @@ title: 唐山平升电子水库监管平台 /WebServices/SIMMaintainService.asmx
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 唐山平升电子水库监管平台
 published: '2024-11-21'
 poc: Not yet public

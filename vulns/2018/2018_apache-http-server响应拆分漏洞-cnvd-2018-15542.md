@@ -3,6 +3,7 @@ title: Apache HTTP Server响应拆分漏洞（CNVD-2018-15542）
 cve: ''
 severity: 高危
 type: CRLF注入
+vendor: apache
 product: http_server
 published: '2018-08-15'
 poc: Not yet public

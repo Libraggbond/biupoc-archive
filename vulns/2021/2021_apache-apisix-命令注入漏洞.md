@@ -3,6 +3,7 @@ title: Apache Apisix 命令注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: apache
 product: Apache APISIX
 published: '2021-11-22'
 poc: Not yet public

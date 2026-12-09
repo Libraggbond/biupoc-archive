@@ -3,6 +3,7 @@ title: HUAWEI 防火墙 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: 华为
 product: HUAWEI
 published: '2023-08-19'
 poc: Not yet public

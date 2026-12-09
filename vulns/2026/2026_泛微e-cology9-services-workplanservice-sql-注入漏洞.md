@@ -3,6 +3,7 @@ title: 泛微E-Cology9 /services/WorkPlanService SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 泛微
 product: 泛微E-Cology
 published: '2026-04-10'
 poc: Not yet public

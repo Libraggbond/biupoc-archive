@@ -3,6 +3,7 @@ title: 大汉统一内容管理系统 commonlist.jsp queid-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 大汉统一内容管理系统
 published: '2021-01-19'
 poc: Not yet public

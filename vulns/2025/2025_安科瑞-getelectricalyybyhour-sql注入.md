@@ -3,6 +3,7 @@ title: 安科瑞-GetElectricalYYByHour-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 安科瑞
 published: '2025-08-24'
 poc: Not yet public

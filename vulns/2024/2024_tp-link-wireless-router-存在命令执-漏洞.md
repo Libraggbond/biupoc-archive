@@ -3,6 +3,7 @@ title: TP-Link Wireless Router 存在命令执⾏漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: tp-link
 product: TP-Link Wireless Router
 published: '2024-09-12'
 poc: Not yet public

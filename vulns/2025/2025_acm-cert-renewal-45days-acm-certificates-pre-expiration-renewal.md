@@ -3,6 +3,7 @@ title: 'acm-cert-renewal-45days: ACM Certificates Pre-expiration Renewal'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: acm-cert-renewal-45days
 published: '2025-08-01'
 poc: Public

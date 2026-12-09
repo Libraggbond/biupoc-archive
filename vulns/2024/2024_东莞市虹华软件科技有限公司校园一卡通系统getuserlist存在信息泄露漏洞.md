@@ -3,6 +3,7 @@ title: 东莞市虹华软件科技有限公司校园一卡通系统GetUserList�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 东莞市虹华软件科技有限公司校园一卡通系统
 published: '2024-08-02'
 poc: Not yet public

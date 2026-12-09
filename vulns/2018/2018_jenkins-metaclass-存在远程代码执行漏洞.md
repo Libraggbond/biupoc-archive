@@ -3,6 +3,7 @@ title: Jenkins MetaClass 存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: jenkins
 product: Jenkins
 published: '2018-12-10'
 poc: Not yet public

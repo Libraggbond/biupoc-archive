@@ -3,6 +3,7 @@ title: 用友NC registerServlet JNDI 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 用友
 product: 用友NC
 published: '2024-05-11'
 poc: Not yet public

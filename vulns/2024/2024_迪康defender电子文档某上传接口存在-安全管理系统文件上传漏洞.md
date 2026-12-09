@@ -3,6 +3,7 @@ title: 迪康Defender电子文档某上传接口存在 安全管理系统文件�
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 迪康Defender
 published: '2024-08-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 帮管客crm jiliyu sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 帮管客CRM
 published: '2024-03-08'
 poc: Not yet public

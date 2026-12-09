@@ -3,6 +3,7 @@ title: 启明星辰天清汉马VPN /vpn/user/download/client 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历,文件读取
+vendor: 启明星辰
 product: 启明星辰天清汉马VPN
 published: '2024-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: JeeWMS /rest/../cgReportController.do SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: jeewms
 product: JeeWMS
 published: '2025-01-17'
 poc: Not yet public

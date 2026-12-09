@@ -3,6 +3,7 @@ title: QNAP admin shell via Bash环境变量-代码执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: QNAP admin shell
 published: '2021-01-19'
 poc: Not yet public

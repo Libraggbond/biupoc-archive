@@ -3,6 +3,7 @@ title: 理正企业综合管理系统 /ajax/LeadingMIS.CommonModel.CommonExpand.
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 理正企业综合管理系统
 published: '2025-08-29'
 poc: Not yet public

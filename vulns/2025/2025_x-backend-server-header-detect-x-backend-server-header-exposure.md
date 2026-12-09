@@ -3,6 +3,7 @@ title: 'x-backend-server-header-detect: X-Backend-Server Header - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: x-backend-server-header-detect
 published: '2025-12-12'
 poc: Public

@@ -3,6 +3,7 @@ title: 'ecology-oa-database-info-leak: 泛微ecology OA 数据库配置信息泄
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: ecology-oa
 published: '2025-08-01'
 poc: Public

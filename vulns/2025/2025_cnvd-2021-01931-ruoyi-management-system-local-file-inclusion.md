@@ -3,6 +3,7 @@ title: 'CNVD-2021-01931: Ruoyi Management System - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ruoyi
 product: Ruoyi Management System
 published: '2025-08-01'
 poc: Public

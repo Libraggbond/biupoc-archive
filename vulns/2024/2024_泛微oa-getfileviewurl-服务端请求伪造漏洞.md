@@ -3,6 +3,7 @@ title: 泛微OA getFileViewUrl 服务端请求伪造漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 泛微
 product: 泛微OA
 published: '2024-07-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微OA e-cology Action.jsp MobileAppUploadAction 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 泛微
 product: 泛微OA
 published: '2023-06-12'
 poc: Not yet public

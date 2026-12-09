@@ -3,6 +3,7 @@ title: WordPress plugin FG Joomla 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: wordpress
 product: Joomla
 published: '2024-04-26'
 poc: Not yet public

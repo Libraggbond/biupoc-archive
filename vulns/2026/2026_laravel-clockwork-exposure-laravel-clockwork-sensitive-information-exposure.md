@@ -3,6 +3,7 @@ title: 'laravel-clockwork-exposure: Laravel Clockwork - Sensitive Information Ex
 cve: ''
 severity: 中危
 type: ''
+vendor: laravel
 product: laravel
 published: '2026-06-17'
 poc: Public

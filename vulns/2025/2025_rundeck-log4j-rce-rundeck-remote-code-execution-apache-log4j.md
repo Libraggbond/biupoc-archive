@@ -3,6 +3,7 @@ title: 'rundeck-log4j-rce: Rundeck - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: pagerduty
 product: rundeck-log4j-rce
 published: '2025-08-01'
 poc: Public

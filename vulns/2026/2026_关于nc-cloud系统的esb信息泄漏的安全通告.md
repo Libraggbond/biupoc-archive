@@ -3,6 +3,7 @@ title: 关于NC Cloud系统的ESB信息泄漏的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC Cloud
 published: '2026-04-01'
 poc: Not yet public

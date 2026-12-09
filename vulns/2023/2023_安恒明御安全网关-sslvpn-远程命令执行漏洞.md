@@ -3,6 +3,7 @@ title: 安恒明御安全网关 sslvpn 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 安恒
 product: 安恒明御
 published: '2023-08-21 11:26:34'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'firebase-debug-log: Firebase Debug Log File Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Firebase Debug Log
 published: '2025-08-01'
 poc: Public

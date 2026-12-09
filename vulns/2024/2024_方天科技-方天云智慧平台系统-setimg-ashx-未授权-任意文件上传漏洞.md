@@ -3,6 +3,7 @@ title: 方天科技 方天云智慧平台系统 setImg.ashx 未授权 任意文�
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: 方天云智慧平台系统
 published: '2024-08-20'
 poc: Not yet public

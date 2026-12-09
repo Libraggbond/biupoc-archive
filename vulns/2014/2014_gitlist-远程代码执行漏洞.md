@@ -3,6 +3,7 @@ title: GitList 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: gitlist
 product: GitList
 published: '2014-07-22'
 poc: Not yet public

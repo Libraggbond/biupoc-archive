@@ -3,6 +3,7 @@ title: F-logic config_time_sync 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: F-logic
 published: '2024-08-09'
 poc: Not yet public

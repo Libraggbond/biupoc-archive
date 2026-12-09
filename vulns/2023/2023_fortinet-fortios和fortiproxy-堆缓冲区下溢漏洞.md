@@ -3,6 +3,7 @@ title: Fortinet FortiOS和FortiProxy 堆缓冲区下溢漏洞
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: fortinet
 product: Fortinet FortiOS
 published: '2023-03-09'
 poc: Not yet public

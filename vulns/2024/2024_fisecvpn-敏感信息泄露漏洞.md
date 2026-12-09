@@ -3,6 +3,7 @@ title: FisecVPN 敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: FisecVPN
 published: '2024-12-23'
 poc: Not yet public

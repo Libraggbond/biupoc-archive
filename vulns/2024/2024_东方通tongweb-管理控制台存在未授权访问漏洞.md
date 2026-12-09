@@ -3,6 +3,7 @@ title: 东方通TongWeb 管理控制台存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: 东方通
 product: 东方通TongWeb
 published: '2024-04-23'
 poc: Not yet public

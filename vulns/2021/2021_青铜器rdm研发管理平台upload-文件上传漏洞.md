@@ -3,6 +3,7 @@ title: 青铜器RDM研发管理平台upload-文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 青铜器RDM研发管理平台
 published: '2021-01-19'
 poc: Not yet public

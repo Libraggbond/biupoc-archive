@@ -3,6 +3,7 @@ title: 通达OA系统submenu.php存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2021-04-28'
 poc: Public

@@ -3,6 +3,7 @@ title: 孚盟云 CRM /Ajax/upload.ashx DownLoadFieldAttch SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-05-22'
 poc: Not yet public

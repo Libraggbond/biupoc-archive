@@ -3,6 +3,7 @@ title: 'aem-jcr-exposure: Adobe AEM JCR Compare Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: Adobe AEM JCR
 published: '2026-01-08'
 poc: Public

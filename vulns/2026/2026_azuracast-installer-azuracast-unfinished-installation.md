@@ -3,6 +3,7 @@ title: 'azuracast-installer: AzuraCast - Unfinished Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AzuraCast
 published: '2026-04-09'
 poc: Public

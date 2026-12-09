@@ -3,6 +3,7 @@ title: 'CNVD-2021-41972: AceNet AceReporter Report - Arbitrary File Download'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AceNet AceReporter
 published: '2025-08-01'
 poc: Public

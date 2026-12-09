@@ -3,6 +3,7 @@ title: 北京蓝卡科技股份有限公司 getPageDataBySql 存在SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 北京蓝卡科技股份有限公司
 published: '2025-11-26'
 poc: Not yet public

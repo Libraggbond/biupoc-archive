@@ -3,6 +3,7 @@ title: Mozilla Firefox WebExtensions SettingContent-ms策略绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: Mozilla Firefox
 published: '2024-06-21'
 poc: Not yet public

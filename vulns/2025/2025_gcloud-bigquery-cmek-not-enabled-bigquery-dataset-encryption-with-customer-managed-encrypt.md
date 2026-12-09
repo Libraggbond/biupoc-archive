@@ -3,6 +3,7 @@ title: 'gcloud-bigquery-cmek-not-enabled: BigQuery Dataset Encryption with Custo
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud bigquery
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'joomla-installer: Joomla! Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: joomla
 product: Joomla Installer
 published: '2025-08-01'
 poc: Public

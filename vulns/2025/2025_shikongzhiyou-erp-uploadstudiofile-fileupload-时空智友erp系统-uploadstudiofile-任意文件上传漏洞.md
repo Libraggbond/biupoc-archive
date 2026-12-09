@@ -3,6 +3,7 @@ title: 'shikongzhiyou-erp-uploadstudiofile-fileupload: 时空智友ERP系统 upl
 cve: ''
 severity: 高危
 type: ''
+vendor: 时空智友
 product: 时空智友ERP系统
 published: '2025-08-01'
 poc: Public

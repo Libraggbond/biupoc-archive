@@ -3,6 +3,7 @@ title: Chrome 远程调试 /json/version 未授权访问漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Chrome
 published: '2025-09-12'
 poc: Not yet public

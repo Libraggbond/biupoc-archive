@@ -3,6 +3,7 @@ title: 爱数AnyShare智能内容管理平台存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: ''
 product: 爱数AnyShare
 published: '2025-07-01'
 poc: Not yet public

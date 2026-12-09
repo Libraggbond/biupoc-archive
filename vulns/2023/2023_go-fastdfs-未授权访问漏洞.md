@@ -3,6 +3,7 @@ title: Go-fastdfs 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: Go fastdfs
 published: '2023-04-26'
 poc: Not yet public

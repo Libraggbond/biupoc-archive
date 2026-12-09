@@ -3,6 +3,7 @@ title: 'ssrf-via-oauth-misconfig: SSRF due to misconfiguration in OAuth'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: OAuth
 published: '2025-08-01'
 poc: Public

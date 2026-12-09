@@ -3,6 +3,7 @@ title: 'cloudtrail-mgmt-events: CloudTrail Management Events Logging Not Enabled
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CloudTrail
 published: '2025-08-01'
 poc: Public

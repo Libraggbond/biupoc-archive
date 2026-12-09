@@ -3,6 +3,7 @@ title: Google Picasa JPEG图像处理远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Google Picasa
 published: '2011-07-29'
 poc: Not yet public

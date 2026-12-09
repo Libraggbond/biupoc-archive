@@ -3,6 +3,7 @@ title: 四信视频监控管理系统 /mgrcter/usermgr/user/Login.action 权限�
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 四信视频监控管理系统
 published: '2024-11-22'
 poc: Not yet public

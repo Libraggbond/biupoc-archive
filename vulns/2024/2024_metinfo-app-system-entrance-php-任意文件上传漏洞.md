@@ -3,6 +3,7 @@ title: MetInfo /app/system/entrance.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: metinfo
 product: MetInfo
 published: '2024-12-10'
 poc: Not yet public

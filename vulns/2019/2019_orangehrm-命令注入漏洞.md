@@ -3,6 +3,7 @@ title: OrangeHRM 命令注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: OrangeHRM
 published: '2019-06-16'
 poc: Not yet public

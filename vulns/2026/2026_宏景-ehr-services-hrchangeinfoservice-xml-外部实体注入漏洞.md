@@ -3,6 +3,7 @@ title: 宏景 eHR /services/HrChangeInfoService XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 宏景
 product: 宏景eHR
 published: '2026-05-29'
 poc: Not yet public

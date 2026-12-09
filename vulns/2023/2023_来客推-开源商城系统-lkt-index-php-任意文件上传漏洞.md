@@ -3,6 +3,7 @@ title: 来客推-开源商城系统 /LKT/index.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 来客推
 published: '2023-08-22'
 poc: Not yet public

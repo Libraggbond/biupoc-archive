@@ -3,6 +3,7 @@ title: 星网锐捷乐享智能运维管理平台getToken存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 锐捷
 product: 锐捷乐享智能运维管理平台
 published: '2024-08-13'
 poc: Not yet public

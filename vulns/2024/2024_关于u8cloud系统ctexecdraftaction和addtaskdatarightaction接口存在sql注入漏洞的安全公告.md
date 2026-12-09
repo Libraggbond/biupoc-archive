@@ -3,6 +3,7 @@ title: 关于U8cloud系统CTExecDraftAction和AddTaskDataRightAction接口存在
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2024-09-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 通天星CMSV6车载视频监控平台 /808gps/StandardLoginAction_downLo
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 通天星CMSV6车载视频监控平台
 published: '2026-06-25'
 poc: Not yet public

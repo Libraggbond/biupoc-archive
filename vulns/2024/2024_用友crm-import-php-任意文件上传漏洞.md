@@ -3,6 +3,7 @@ title: 用友CRM import.php 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 用友
 product: 用友CRM
 published: '2024-07-25'
 poc: Not yet public

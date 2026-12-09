@@ -3,6 +3,7 @@ title: 'glodon-linkworks-gwgdwebservice-sqli: 广联达 Linkworks GWGdWebService
 cve: ''
 severity: 高危
 type: ''
+vendor: 广联达
 product: glodon-linkworks-gwgdwebservice
 published: '2025-08-01'
 poc: Public

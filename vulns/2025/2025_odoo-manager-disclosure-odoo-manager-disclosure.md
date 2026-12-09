@@ -3,6 +3,7 @@ title: 'odoo-manager-disclosure: odoo manager disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: odoo manager disclosure
 published: '2025-08-01'
 poc: Public

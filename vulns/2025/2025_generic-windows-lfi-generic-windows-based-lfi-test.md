@@ -3,6 +3,7 @@ title: 'generic-windows-lfi: Generic Windows based LFI Test'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Generic Windows
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: GateOne虚拟终端软件未授权远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: liftoffsoftware
 product: GateOne
 published: '2021-01-19'
 poc: Not yet public

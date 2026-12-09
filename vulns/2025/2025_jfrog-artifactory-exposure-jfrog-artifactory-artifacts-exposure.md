@@ -3,6 +3,7 @@ title: 'jfrog-artifactory-exposure: JFrog Artifactory Artifacts Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: jfrog
 product: JFrog Artifactory
 published: '2025-12-12'
 poc: Public

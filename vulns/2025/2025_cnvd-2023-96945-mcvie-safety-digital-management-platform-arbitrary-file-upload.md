@@ -3,6 +3,7 @@ title: 'CNVD-2023-96945: McVie Safety Digital Management Platform - Arbitrary Fi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: McVie Safety Digital Management Platform
 published: '2025-08-01'
 poc: Public

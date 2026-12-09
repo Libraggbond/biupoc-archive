@@ -3,6 +3,7 @@ title: ThinkPHP 安全漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: php
 product: PHP
 published: '2022-02-21'
 poc: Not yet public

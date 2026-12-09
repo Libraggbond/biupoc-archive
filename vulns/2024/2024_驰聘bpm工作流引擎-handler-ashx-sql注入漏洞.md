@@ -3,6 +3,7 @@ title: 驰聘BPM工作流引擎 Handler.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 驰骋BPM
 published: '2024-08-09'
 poc: Not yet public

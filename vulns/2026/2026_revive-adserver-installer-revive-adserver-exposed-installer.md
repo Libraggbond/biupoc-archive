@@ -3,6 +3,7 @@ title: 'revive-adserver-installer: Revive Adserver - Exposed Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Revive Adserver
 published: '2026-04-09'
 poc: Public

@@ -3,6 +3,7 @@ title: 'loqate-api-key: Loqate API Key'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: loqate-api-key
 published: '2025-08-01'
 poc: Public

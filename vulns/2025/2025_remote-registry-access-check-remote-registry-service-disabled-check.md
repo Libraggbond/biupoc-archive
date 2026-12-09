@@ -3,6 +3,7 @@ title: 'remote-registry-access-check: Remote Registry Service Disabled Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: remote registry access check
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 全景軟體 MegaServiSignAdapter - Improper Input Validation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全景軟體MegaServiSignAdapter
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'baidu-map-api-csp-bypass: Content-Security-Policy Bypass - Baidu Map API
 cve: ''
 severity: 中危
 type: ''
+vendor: 百度
 product: baidu-map-api
 published: '2025-08-01'
 poc: Public

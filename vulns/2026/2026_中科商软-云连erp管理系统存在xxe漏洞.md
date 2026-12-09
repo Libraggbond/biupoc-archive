@@ -3,6 +3,7 @@ title: 中科商软-云连ERP管理系统存在XXE漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: ''
 product: ''
 published: '2026-11-12'
 poc: Not yet public

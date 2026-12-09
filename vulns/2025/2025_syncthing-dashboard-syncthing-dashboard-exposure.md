@@ -3,6 +3,7 @@ title: 'syncthing-dashboard: Syncthing Dashboard Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: syncthing
 product: syncthingdashboard
 published: '2025-08-01'
 poc: Public

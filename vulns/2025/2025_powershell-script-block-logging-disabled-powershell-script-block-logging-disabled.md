@@ -3,6 +3,7 @@ title: 'powershell-script-block-logging-disabled: PowerShell Script Block Loggin
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: PowerShell
 published: '2025-08-01'
 poc: Public

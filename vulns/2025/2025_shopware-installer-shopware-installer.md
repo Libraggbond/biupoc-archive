@@ -3,6 +3,7 @@ title: 'shopware-installer: Shopware Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: shopware
 product: shopware installer
 published: '2025-08-01'
 poc: Public

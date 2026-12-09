@@ -3,6 +3,7 @@ title: 'hrsale-unauthenticated-lfi: Hrsale 2.0.0 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hrsale
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 杭州吉拉科技精益价值流管理系统 DownLoad.aspx 任意文件�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 杭州吉拉科技精益价值流管理系统
 published: '2024-05-22'
 poc: Not yet public

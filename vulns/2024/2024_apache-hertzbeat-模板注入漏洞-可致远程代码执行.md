@@ -3,6 +3,7 @@ title: Apache HertzBeat 模板注入漏洞 可致远程代码执行
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache HertzBeat
 published: '2024-11-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'graphql-playground: GraphQL Playground'
 cve: ''
 severity: ''
 type: ''
+vendor: graphql
 product: GraphQL Playground
 published: '2025-08-01'
 poc: Public

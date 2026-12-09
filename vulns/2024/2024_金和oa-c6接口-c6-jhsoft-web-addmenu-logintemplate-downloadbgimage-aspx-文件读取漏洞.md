@@ -3,6 +3,7 @@ title: 金和OA-C6接口 /C6/JHSoft.Web.AddMenu/LoginTemplate/DownLoadBgImage.as
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 金和
 product: 金和OA
 published: '2024-09-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'clients6-csp-bypass: Content-Security-Policy Bypass - clients6'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: clients6
 published: '2025-08-01'
 poc: Public

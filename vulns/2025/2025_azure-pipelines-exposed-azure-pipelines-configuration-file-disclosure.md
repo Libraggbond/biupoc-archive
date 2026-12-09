@@ -3,6 +3,7 @@ title: 'azure-pipelines-exposed: Azure Pipelines Configuration File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure-pipelines
 published: '2025-08-01'
 poc: Public

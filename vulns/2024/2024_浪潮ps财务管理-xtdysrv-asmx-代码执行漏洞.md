@@ -3,6 +3,7 @@ title: 浪潮PS财务管理 /xtdysrv.asmx 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,HW-2024
+vendor: 浪潮
 product: 浪潮PS财务管理
 published: '2024-07-29'
 poc: Not yet public

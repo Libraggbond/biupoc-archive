@@ -3,6 +3,7 @@ title: 'ieee-oamssoqae-csp-bypass: Content-Security-Policy Bypass - IEEE OAMSsoQ
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ieee oams so qae
 published: '2025-08-01'
 poc: Public

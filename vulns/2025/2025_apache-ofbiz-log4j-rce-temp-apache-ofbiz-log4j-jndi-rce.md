@@ -3,6 +3,7 @@ title: 'apache-ofbiz-log4j-rce-temp: Apache OFBiz Log4j JNDI RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache OFBiz
 published: '2025-08-01'
 poc: Public

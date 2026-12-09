@@ -3,6 +3,7 @@ title: aaPanel目录遍历漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: Panel
 published: '2024-02-22'
 poc: Not yet public

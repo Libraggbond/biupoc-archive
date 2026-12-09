@@ -3,6 +3,7 @@ title: iBall ADSL2 + Home 路由器 CGI 版本存在鉴权绕过
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: ''
 product: iBall ADSL2+Home路由器
 published: '2023-03-13'
 poc: Not yet public

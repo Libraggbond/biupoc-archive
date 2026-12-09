@@ -8579,43 +8579,43 @@
 | 2026-08-26 | CVE-2025-53887 | [CVE-2025-53887: Directus < 11.9.0 - Version Disclosure](CVE-2025-53887_directus-11-9-0-version-disclosure.md) | 中危 | - | Directus | ✅ |
 | 2026-08-27 | CVE-2025-13920 | [WordPress Directory Kit 插件敏感信息泄露漏洞(CVE-2025-13920)](CVE-2025-13920_wordpress-directory-kit-插件敏感信息泄露漏洞-cve-2025-13920.md) | 中危 | 信息泄漏 | - | — |
 | 2026-08-27 | CVE-2025-9808 | [Wordpress Events Calendar插件敏感信息泄露漏洞（CVE-2025-9808）](CVE-2025-9808_wordpress-events-calendar插件敏感信息泄露漏洞-cve-2025-9808.md) | 中危 | 信息泄漏 | - | — |
-| 2026-09-16 | CVE-2025-51683 | [CVE-2025-51683: mJobTime <= 15.7.2 - Unauthenticated Blind SQL Injection to RCE](CVE-2025-51683_mjobtime-15-7-2-unauthenticated-blind-sql-injection-to-rce.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2025-57231 | [CVE-2025-57231: Docmost 0.2.1-0.21.0 - Arbitrary File Read](CVE-2025-57231_docmost-0-2-1-0-21-0-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-09-28 | CVE-2025-11452 | [CVE-2025-11452: Asgaros Forum < 3.2.0 - SQL Injection](CVE-2025-11452_asgaros-forum-3-2-0-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-09-28 | CVE-2025-34033 | [CVE-2025-34033: Blue Angel Software Suite (5V Technologies) - OS Command Injection](CVE-2025-34033_blue-angel-software-suite-5v-technologies-os-command-injection.md) | 高危 | - | - | ✅ |
-| 2026-09-28 | CVE-2025-62593 | [CVE-2025-62593: Ray < 2.52.0 - Remote Code Execution](CVE-2025-62593_ray-2-52-0-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-09-28 | CVE-2025-68273 | [CVE-2025-68273: Signal K Server <= 2.18.0 - Information Disclosure](CVE-2025-68273_signal-k-server-2-18-0-information-disclosure.md) | 中危 | - | - | ✅ |
+| 2026-09-16 | CVE-2025-51683 | [CVE-2025-51683: mJobTime <= 15.7.2 - Unauthenticated Blind SQL Injection to RCE](CVE-2025-51683_mjobtime-15-7-2-unauthenticated-blind-sql-injection-to-rce.md) | 高危 | - | mjobtime | ✅ |
+| 2026-09-16 | CVE-2025-57231 | [CVE-2025-57231: Docmost 0.2.1-0.21.0 - Arbitrary File Read](CVE-2025-57231_docmost-0-2-1-0-21-0-arbitrary-file-read.md) | 高危 | - | docmost | ✅ |
+| 2026-09-28 | CVE-2025-11452 | [CVE-2025-11452: Asgaros Forum < 3.2.0 - SQL Injection](CVE-2025-11452_asgaros-forum-3-2-0-sql-injection.md) | 高危 | - | asgaros-forum | ✅ |
+| 2026-09-28 | CVE-2025-34033 | [CVE-2025-34033: Blue Angel Software Suite (5V Technologies) - OS Command Injection](CVE-2025-34033_blue-angel-software-suite-5v-technologies-os-command-injection.md) | 高危 | - | blue_angel_software_suite | ✅ |
+| 2026-09-28 | CVE-2025-62593 | [CVE-2025-62593: Ray < 2.52.0 - Remote Code Execution](CVE-2025-62593_ray-2-52-0-remote-code-execution.md) | 高危 | - | ray | ✅ |
+| 2026-09-28 | CVE-2025-68273 | [CVE-2025-68273: Signal K Server <= 2.18.0 - Information Disclosure](CVE-2025-68273_signal-k-server-2-18-0-information-disclosure.md) | 中危 | - | signalk-server | ✅ |
 | 2026-10-16 | CVE-2025-2709 | [Yonyou UFIDA ERP-NC login.jsp接口存在反射型XSS漏洞(CVE-2025-2709)](CVE-2025-2709_yonyou-ufida-erp-nc-login-jsp接口存在反射型xss漏洞-cve-2025-2709.md) | 低危 | XSS | - | — |
 | 2026-10-26 | CVE-2025-57231 | [Docmost /api/attachments/img/avatar 文件读取漏洞（CVE-2025-57231）](CVE-2025-57231_docmost-api-attachments-img-avatar-文件读取漏洞-cve-2025-57231.md) | 高危 | 文件读取 | - | — |
 | 2026-10-26 | CVE-2025-11452 | [WordPress Asgaros Forum /forum/ SQL 注入漏洞（CVE-2025-11452）](CVE-2025-11452_wordpress-asgaros-forum-forum-sql-注入漏洞-cve-2025-11452.md) | 高危 | SQL注入,盲注 | - | — |
 | 2026-10-30 | CVE-2025-9501 | [WordPress W3 Total Cache /wp-comments-post.php 代码执行漏洞（CVE-2025-9501）](CVE-2025-9501_wordpress-w3-total-cache-wp-comments-post-php-代码执行漏洞-cve-2025-9501.md) | 高危 | 代码执行 | - | — |
 | 2026-10-30 | CVE-2025-13138 | [WordPress WP Directory Kit插件 /wp-admin/admin-ajax.php SQL 注入漏洞（CVE-2025-13138）](CVE-2025-13138_wordpress-wp-directory-kit插件-wp-admin-admin-ajax-php-sql-注入漏洞-cve-2025-13138.md) | 高危 | SQL注入,盲注 | - | — |
-| 2026-11-09 | CVE-2025-49387 | [CVE-2025-49387: WordPress Drag and Drop File Upload for Elementor Forms <=1.5.3 - Unauthenticated Arbitrary File Upload](CVE-2025-49387_wordpress-drag-and-drop-file-upload-for-elementor-forms-1-5-3-unauthenticated-arbitrary-fi.md) | 高危 | - | - | ✅ |
-| 2026-11-12 | CVE-2025-11201 | [CVE-2025-11201: MLflow Tracking Server - Unauthenticated Model Source Path Traversal RCE](CVE-2025-11201_mlflow-tracking-server-unauthenticated-model-source-path-traversal-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-12 | CVE-2025-7340 | [CVE-2025-7340: HT Contact Form Widget for Elementor <= 2.2.1 - Unauthenticated Arbitrary File Upload](CVE-2025-7340_ht-contact-form-widget-for-elementor-2-2-1-unauthenticated-arbitrary-file-upload.md) | 高危 | - | - | ✅ |
+| 2026-11-09 | CVE-2025-49387 | [CVE-2025-49387: WordPress Drag and Drop File Upload for Elementor Forms <=1.5.3 - Unauthenticated Arbitrary File Upload](CVE-2025-49387_wordpress-drag-and-drop-file-upload-for-elementor-forms-1-5-3-unauthenticated-arbitrary-fi.md) | 高危 | - | drag-and-drop-file-upload-for-elementor-forms | ✅ |
+| 2026-11-12 | CVE-2025-11201 | [CVE-2025-11201: MLflow Tracking Server - Unauthenticated Model Source Path Traversal RCE](CVE-2025-11201_mlflow-tracking-server-unauthenticated-model-source-path-traversal-rce.md) | 高危 | - | mlflow | ✅ |
+| 2026-11-12 | CVE-2025-7340 | [CVE-2025-7340: HT Contact Form Widget for Elementor <= 2.2.1 - Unauthenticated Arbitrary File Upload](CVE-2025-7340_ht-contact-form-widget-for-elementor-2-2-1-unauthenticated-arbitrary-file-upload.md) | 高危 | - | ht-contactform | ✅ |
 | 2026-11-12 | CVE-2025-71336 | [Flowise /api/v1/node-load-method/customMCP 命令执行漏洞（CVE-2025-71336）](CVE-2025-71336_flowise-api-v1-node-load-method-custommcp-命令执行漏洞-cve-2025-71336.md) | 严重 | 命令执行 | - | — |
-| 2026-11-13 | CVE-2025-4283 | [CVE-2025-4283: SourceCodester Stock Management System 1.0 - SQL Injection Authentication Bypass](CVE-2025-4283_sourcecodester-stock-management-system-1-0-sql-injection-authentication-bypass.md) | 高危 | - | - | ✅ |
+| 2026-11-13 | CVE-2025-4283 | [CVE-2025-4283: SourceCodester Stock Management System 1.0 - SQL Injection Authentication Bypass](CVE-2025-4283_sourcecodester-stock-management-system-1-0-sql-injection-authentication-bypass.md) | 高危 | - | stock_management_system | ✅ |
 | 2026-11-13 | CVE-2025-60021 | [CVE-2025-60021: Apache bRPC Heap Profiler - Remote Command Injection](CVE-2025-60021_apache-brpc-heap-profiler-remote-command-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-13 | CVE-2025-69985 | [CVE-2025-69985: FUXA <= 1.2.8 - Authentication Bypass to Remote Code Execution](CVE-2025-69985_fuxa-1-2-8-authentication-bypass-to-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | CVE-2025-22777 | [CVE-2025-22777: GiveWP <= 3.19.3 - Unauthenticated PHP Object Injection via company Parameter](CVE-2025-22777_givewp-3-19-3-unauthenticated-php-object-injection-via-company-parameter.md) | 高危 | - | - | ✅ |
+| 2026-11-13 | CVE-2025-69985 | [CVE-2025-69985: FUXA <= 1.2.8 - Authentication Bypass to Remote Code Execution](CVE-2025-69985_fuxa-1-2-8-authentication-bypass-to-remote-code-execution.md) | 高危 | - | fuxa | ✅ |
+| 2026-11-16 | CVE-2025-22777 | [CVE-2025-22777: GiveWP <= 3.19.3 - Unauthenticated PHP Object Injection via company Parameter](CVE-2025-22777_givewp-3-19-3-unauthenticated-php-object-injection-via-company-parameter.md) | 高危 | - | givewp | ✅ |
 | 2026-11-20 | CVE-2025-49387 | [WordPress Drag and Drop File Upload for Elementor Forms 插件 /wp-admin/admin-ajax.php 文件上传漏洞（CVE-2025-49387）](CVE-2025-49387_wordpress-drag-and-drop-file-upload-for-elementor-forms-插件-wp-admin-admin-ajax-php-文件上传漏洞.md) | 高危 | 文件上传 | - | — |
 | 2026-11-20 | CVE-2025-3472 | [WordPress Ocean Extra 插件 /wp-admin/admin-ajax.php 代码执行漏洞（CVE-2025-3472）](CVE-2025-3472_wordpress-ocean-extra-插件-wp-admin-admin-ajax-php-代码执行漏洞-cve-2025-3472.md) | 高危 | 代码执行 | - | — |
-| 2026-11-29 | CVE-2025-13877 | [CVE-2025-13877: NocoBase - Default JWT Secret Authentication Bypass](CVE-2025-13877_nocobase-default-jwt-secret-authentication-bypass.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2025-22457 | [CVE-2025-22457: Ivanti Connect Secure < 22.7R2.6 - Stack-based Buffer Overflow](CVE-2025-22457_ivanti-connect-secure-22-7r2-6-stack-based-buffer-overflow.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2025-40553 | [CVE-2025-40553: SolarWinds Web Help Desk - Deserialization Remote Code Execution](CVE-2025-40553_solarwinds-web-help-desk-deserialization-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2025-64179 | [CVE-2025-64179: lakeFS < 1.71.0 - Unauthenticated Usage Report Disclosure](CVE-2025-64179_lakefs-1-71-0-unauthenticated-usage-report-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2025-68461 | [CVE-2025-68461: Roundcube Webmail < 1.5.12 / 1.6.x < 1.6.12 - Cross-Site Scripting](CVE-2025-68461_roundcube-webmail-1-5-12-1-6-x-1-6-12-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2025-11924 | [CVE-2025-11924: Ninja Forms <= 3.13.2 - Unauthenticated Form Submissions Disclosure](CVE-2025-11924_ninja-forms-3-13-2-unauthenticated-form-submissions-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2025-13206 | [CVE-2025-13206: GiveWP <= 4.13.0 - Donor Name Stored Cross-Site Scripting](CVE-2025-13206_givewp-4-13-0-donor-name-stored-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2025-21621 | [CVE-2025-21621: GeoServer WMS GetFeatureInfo - Cross-Site Scripting](CVE-2025-21621_geoserver-wms-getfeatureinfo-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2025-25181 | [CVE-2025-25181: Advantive VeraCore - SQL Injection](CVE-2025-25181_advantive-veracore-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2025-48927 | [CVE-2025-48927: TeleMessage - Spring Boot Actuator Heap Dump Exposure](CVE-2025-48927_telemessage-spring-boot-actuator-heap-dump-exposure.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2025-50201 | [CVE-2025-50201: WeGIA < 3.4.2 - Unauthenticated OS Command Injection](CVE-2025-50201_wegia-3-4-2-unauthenticated-os-command-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2025-57618 | [CVE-2025-57618: StarNet FastX 3 - Arbitrary File Read](CVE-2025-57618_starnet-fastx-3-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2025-71284 | [CVE-2025-71284: Synway SMG Gateway Management Software - Command Injection](CVE-2025-71284_synway-smg-gateway-management-software-command-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-06 | CVE-2025-57773 | [CVE-2025-57773: DataEase - JNDI Injection](CVE-2025-57773_dataease-jndi-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-06 | CVE-2025-58045 | [CVE-2025-58045: Dataease - Server Side Request Forgery](CVE-2025-58045_dataease-server-side-request-forgery.md) | 高危 | - | - | ✅ |
-| 2026-12-06 | CVE-2025-58748 | [CVE-2025-58748: Dataease - Remote Code Execution](CVE-2025-58748_dataease-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-12-06 | CVE-2025-68155 | [CVE-2025-68155: Vite RSC Plugin <= 0.5.7 - Arbitrary File Read](CVE-2025-68155_vite-rsc-plugin-0-5-7-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2025-15521 | [CVE-2025-15521: The Academy LMS WordPress Plugin - Privilege Escalation](CVE-2025-15521_the-academy-lms-wordpress-plugin-privilege-escalation.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2025-48957 | [CVE-2025-48957: AstrBot - Path Traversal](CVE-2025-48957_astrbot-path-traversal.md) | 高危 | - | - | ✅ |
+| 2026-11-29 | CVE-2025-13877 | [CVE-2025-13877: NocoBase - Default JWT Secret Authentication Bypass](CVE-2025-13877_nocobase-default-jwt-secret-authentication-bypass.md) | 中危 | - | nocobase | ✅ |
+| 2026-11-29 | CVE-2025-22457 | [CVE-2025-22457: Ivanti Connect Secure < 22.7R2.6 - Stack-based Buffer Overflow](CVE-2025-22457_ivanti-connect-secure-22-7r2-6-stack-based-buffer-overflow.md) | 高危 | - | connect_secure | ✅ |
+| 2026-11-29 | CVE-2025-40553 | [CVE-2025-40553: SolarWinds Web Help Desk - Deserialization Remote Code Execution](CVE-2025-40553_solarwinds-web-help-desk-deserialization-remote-code-execution.md) | 高危 | - | web_help_desk | ✅ |
+| 2026-11-29 | CVE-2025-64179 | [CVE-2025-64179: lakeFS < 1.71.0 - Unauthenticated Usage Report Disclosure](CVE-2025-64179_lakefs-1-71-0-unauthenticated-usage-report-disclosure.md) | 中危 | - | lakefs | ✅ |
+| 2026-11-29 | CVE-2025-68461 | [CVE-2025-68461: Roundcube Webmail < 1.5.12 / 1.6.x < 1.6.12 - Cross-Site Scripting](CVE-2025-68461_roundcube-webmail-1-5-12-1-6-x-1-6-12-cross-site-scripting.md) | 中危 | - | webmail | ✅ |
+| 2026-12-04 | CVE-2025-11924 | [CVE-2025-11924: Ninja Forms <= 3.13.2 - Unauthenticated Form Submissions Disclosure](CVE-2025-11924_ninja-forms-3-13-2-unauthenticated-form-submissions-disclosure.md) | 高危 | - | ninja_forms | ✅ |
+| 2026-12-04 | CVE-2025-13206 | [CVE-2025-13206: GiveWP <= 4.13.0 - Donor Name Stored Cross-Site Scripting](CVE-2025-13206_givewp-4-13-0-donor-name-stored-cross-site-scripting.md) | 高危 | - | givewp | ✅ |
+| 2026-12-04 | CVE-2025-21621 | [CVE-2025-21621: GeoServer WMS GetFeatureInfo - Cross-Site Scripting](CVE-2025-21621_geoserver-wms-getfeatureinfo-cross-site-scripting.md) | 中危 | - | geoserver | ✅ |
+| 2026-12-04 | CVE-2025-25181 | [CVE-2025-25181: Advantive VeraCore - SQL Injection](CVE-2025-25181_advantive-veracore-sql-injection.md) | 高危 | - | veracore | ✅ |
+| 2026-12-04 | CVE-2025-48927 | [CVE-2025-48927: TeleMessage - Spring Boot Actuator Heap Dump Exposure](CVE-2025-48927_telemessage-spring-boot-actuator-heap-dump-exposure.md) | 中危 | - | telemessage | ✅ |
+| 2026-12-04 | CVE-2025-50201 | [CVE-2025-50201: WeGIA < 3.4.2 - Unauthenticated OS Command Injection](CVE-2025-50201_wegia-3-4-2-unauthenticated-os-command-injection.md) | 高危 | - | wegia | ✅ |
+| 2026-12-04 | CVE-2025-57618 | [CVE-2025-57618: StarNet FastX 3 - Arbitrary File Read](CVE-2025-57618_starnet-fastx-3-arbitrary-file-read.md) | 高危 | - | fastx | ✅ |
+| 2026-12-04 | CVE-2025-71284 | [CVE-2025-71284: Synway SMG Gateway Management Software - Command Injection](CVE-2025-71284_synway-smg-gateway-management-software-command-injection.md) | 高危 | - | smg_gateway_management_software | ✅ |
+| 2026-12-06 | CVE-2025-57773 | [CVE-2025-57773: DataEase - JNDI Injection](CVE-2025-57773_dataease-jndi-injection.md) | 高危 | - | dataease | ✅ |
+| 2026-12-06 | CVE-2025-58045 | [CVE-2025-58045: Dataease - Server Side Request Forgery](CVE-2025-58045_dataease-server-side-request-forgery.md) | 高危 | - | dataease | ✅ |
+| 2026-12-06 | CVE-2025-58748 | [CVE-2025-58748: Dataease - Remote Code Execution](CVE-2025-58748_dataease-remote-code-execution.md) | 高危 | - | dataease | ✅ |
+| 2026-12-06 | CVE-2025-68155 | [CVE-2025-68155: Vite RSC Plugin <= 0.5.7 - Arbitrary File Read](CVE-2025-68155_vite-rsc-plugin-0-5-7-arbitrary-file-read.md) | 高危 | - | plugin-rsc | ✅ |
+| 2026-12-08 | CVE-2025-15521 | [CVE-2025-15521: The Academy LMS WordPress Plugin - Privilege Escalation](CVE-2025-15521_the-academy-lms-wordpress-plugin-privilege-escalation.md) | 高危 | - | academy | ✅ |
+| 2026-12-08 | CVE-2025-48957 | [CVE-2025-48957: AstrBot - Path Traversal](CVE-2025-48957_astrbot-path-traversal.md) | 高危 | - | astrbot | ✅ |

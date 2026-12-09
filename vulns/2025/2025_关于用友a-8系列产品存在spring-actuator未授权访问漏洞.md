@@ -3,6 +3,7 @@ title: 关于用友A++8系列产品存在Spring actuator未授权访问漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: spring
 product: 用友A++
 published: '2025-07-04'
 poc: Not yet public

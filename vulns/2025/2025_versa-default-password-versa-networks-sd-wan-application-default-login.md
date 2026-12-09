@@ -3,6 +3,7 @@ title: 'versa-default-password: Versa Networks SD-WAN Application Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Versa Networks SD-WAN Application
 published: '2025-08-01'
 poc: Public

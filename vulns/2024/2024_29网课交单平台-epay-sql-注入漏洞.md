@@ -3,6 +3,7 @@ title: 29网课交单平台 epay SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,HW-2024
+vendor: ''
 product: epay
 published: '2024-08-01'
 poc: Not yet public

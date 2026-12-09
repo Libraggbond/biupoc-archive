@@ -3,6 +3,7 @@ title: 锐捷校园网自助服务系统 /operatorReportorRoamService SQL 注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 锐捷
 product: 锐捷校园网自助服务系统
 published: '2024-11-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: cPanel ErrorPage Webcall ID 反射型XSS漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Panel
 published: '2024-02-07'
 poc: Not yet public

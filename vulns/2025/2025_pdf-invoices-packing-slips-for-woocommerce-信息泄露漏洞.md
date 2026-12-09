@@ -3,6 +3,7 @@ title: PDF Invoices & Packing Slips for WooCommerce 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: WooCommerce
 published: '2025-02-06'
 poc: Not yet public

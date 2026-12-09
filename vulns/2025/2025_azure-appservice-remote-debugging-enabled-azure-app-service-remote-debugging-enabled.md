@@ -3,6 +3,7 @@ title: 'azure-appservice-remote-debugging-enabled: Azure App Service Remote Debu
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure App Service
 published: '2025-08-01'
 poc: Public

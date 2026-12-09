@@ -3,6 +3,7 @@ title: 'cross-site-tracing-xss: Cross Site Tracing - Cross-Site Scripting'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: cross sitetracing xss
 published: '2026-01-08'
 poc: Public

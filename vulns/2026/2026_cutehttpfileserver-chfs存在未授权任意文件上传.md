@@ -3,6 +3,7 @@ title: CuteHttpFileServer/chfs存在未授权任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: ''
 published: '2026-09-18'
 poc: Not yet public

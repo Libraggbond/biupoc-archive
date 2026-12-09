@@ -3,6 +3,7 @@ title: Apache Struts HTTP 请求参数 OGNL 代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: apache
 product: Apache Struts
 published: '2024-06-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'p7-office-xss: Р7-Office 12.5 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Р7-Office
 published: '2025-08-01'
 poc: Public

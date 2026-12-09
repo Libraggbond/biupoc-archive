@@ -3,6 +3,7 @@ title: Wamp phpinfo-信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: wamp
 published: '2021-01-19'
 poc: Not yet public

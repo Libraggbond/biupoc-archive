@@ -3,6 +3,7 @@ title: vBulletin SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: vbulletin
 product: vBulletin
 published: '2019-10-08'
 poc: Not yet public

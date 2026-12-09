@@ -3,6 +3,7 @@ title: 东北师大理想软件智慧教育平台 userId 任意用户登录漏�
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 东北师大理想软件智慧教育平台
 published: '2024-08-20'
 poc: Not yet public

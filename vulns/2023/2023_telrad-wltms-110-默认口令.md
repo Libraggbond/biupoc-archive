@@ -3,6 +3,7 @@ title: Telrad-WLTMS-110 默认口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: Telrad-WLTMS-110
 published: '2023-06-09'
 poc: Not yet public

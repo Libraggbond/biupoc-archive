@@ -3,6 +3,7 @@ title: Qualitor 未授权命令注入漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: qualitor
 product: Qualitor
 published: '2024-09-25'
 poc: Not yet public

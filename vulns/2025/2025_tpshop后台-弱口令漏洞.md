@@ -3,6 +3,7 @@ title: TPshop后台 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令爆破
+vendor: ''
 product: tpshop
 published: '2025-11-19'
 poc: Not yet public

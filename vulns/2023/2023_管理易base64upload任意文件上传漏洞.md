@@ -3,6 +3,7 @@ title: 管理易Base64Upload任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 管理易
 published: '2023-09-26'
 poc: Not yet public

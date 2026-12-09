@@ -3,6 +3,7 @@ title: 'bitrix-log-file-disclosure: Bitrix Site Manager - Log File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: bitrix-log-file-disclosure
 published: '2025-12-12'
 poc: Public

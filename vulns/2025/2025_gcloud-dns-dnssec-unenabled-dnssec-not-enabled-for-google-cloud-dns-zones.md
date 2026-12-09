@@ -3,6 +3,7 @@ title: 'gcloud-dns-dnssec-unenabled: DNSSEC Not Enabled for Google Cloud DNS Zon
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google Cloud DNS
 published: '2025-08-01'
 poc: Public

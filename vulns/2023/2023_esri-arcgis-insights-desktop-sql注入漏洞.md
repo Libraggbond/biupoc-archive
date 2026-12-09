@@ -3,6 +3,7 @@ title: Esri ArcGIS Insights Desktop SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Esri ArcGIS
 published: '2023-07-21'
 poc: Not yet public

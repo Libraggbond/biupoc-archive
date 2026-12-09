@@ -3,6 +3,7 @@ title: 通达OA down.php 未授权访问漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: 通达
 product: 通达OA
 published: '2024-05-31'
 poc: Not yet public

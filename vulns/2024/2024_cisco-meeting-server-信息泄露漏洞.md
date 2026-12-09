@@ -3,6 +3,7 @@ title: Cisco Meeting Server 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: cisco
 product: Cisco Meeting Server
 published: '2024-11-08'
 poc: Not yet public

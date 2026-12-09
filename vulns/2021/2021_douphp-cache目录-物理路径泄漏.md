@@ -3,6 +3,7 @@ title: douphp /cache目录-物理路径泄漏
 cve: ''
 severity: 低危
 type: 路径泄露
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'joomla-component-vreview-sql: Joomla Component Vreview sql'
 cve: ''
 severity: 高危
 type: ''
+vendor: joomla
 product: Joomla Component Vreview
 published: '2025-08-01'
 poc: Public

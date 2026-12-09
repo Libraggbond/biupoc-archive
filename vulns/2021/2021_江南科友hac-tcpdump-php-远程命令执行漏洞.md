@@ -3,6 +3,7 @@ title: 江南科友HAC tcpdump.php-远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 江南科友HAC
 published: '2021-01-19'
 poc: Not yet public

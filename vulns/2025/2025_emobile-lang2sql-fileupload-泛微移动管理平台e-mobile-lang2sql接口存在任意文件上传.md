@@ -3,6 +3,7 @@ title: 'emobile-lang2sql-fileupload: 泛微移动管理平台E-mobile lang2sql�
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微移动管理平台E-mobile
 published: '2025-08-01'
 poc: Public

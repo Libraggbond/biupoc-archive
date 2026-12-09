@@ -3,6 +3,7 @@ title: 'k8s-image-pull-policy-always: Image Pull Policy set to Always'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: k8s-image-pull-policy-always
 published: '2025-08-01'
 poc: Public

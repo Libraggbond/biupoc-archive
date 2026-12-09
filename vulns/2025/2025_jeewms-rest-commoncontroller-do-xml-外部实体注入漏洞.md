@@ -3,6 +3,7 @@ title: JeeWMS /rest/commonController.do XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入,HW-2025
+vendor: jeewms
 product: JeeWMS
 published: '2025-07-28'
 poc: Not yet public

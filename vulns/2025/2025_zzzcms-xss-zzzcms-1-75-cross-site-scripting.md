@@ -3,6 +3,7 @@ title: 'zzzcms-xss: Zzzcms 1.75 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: zzzcms
 product: Zzzcms
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 亿赛通电子文档管理系统 MultiServerAjax SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 亿赛通电子文档管理系统
 published: '2024-04-26'
 poc: Not yet public

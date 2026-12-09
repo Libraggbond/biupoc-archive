@@ -3,6 +3,7 @@ title: 维达外贸客户关系管理系统FileDowload存在任意文件读取�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 维达外贸客户关系管理系统
 published: '2025-11-04'
 poc: Public

@@ -3,6 +3,7 @@ title: 'ebs-encryption-disabled: EBS Encryption - Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EBS
 published: '2025-08-01'
 poc: Public

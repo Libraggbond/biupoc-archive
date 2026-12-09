@@ -3,6 +3,7 @@ title: 'indegy-sensor-installer: Indegy Sensor Setup - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Indegy Sensor Installer
 published: '2025-08-01'
 poc: Public

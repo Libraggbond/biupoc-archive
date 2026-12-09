@@ -3,6 +3,7 @@ title: WordPress plugin Broken Link Checker by AIOSEO SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: wordpress
 product: Broken Link Checker by AIOSEO
 published: '2025-04-09'
 poc: Not yet public

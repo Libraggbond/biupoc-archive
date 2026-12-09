@@ -3,6 +3,7 @@ title: EnableQ DistributionUpload.php-任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: EnableQ
 published: '2021-07-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Roxy-Wi options.py 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: roxy-wi
 product: Roxy Wi
 published: '2024-02-27'
 poc: Not yet public

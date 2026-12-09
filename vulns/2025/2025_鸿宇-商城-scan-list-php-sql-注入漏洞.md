@@ -3,6 +3,7 @@ title: 鸿宇-商城 /scan_list.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: 鸿宇-商城
 published: '2025-11-21'
 poc: Public

@@ -3,6 +3,7 @@ title: 'tongda-handle-sqli: 通达OA handle SQL注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA tongdahandlesqli
 published: '2025-09-01'
 poc: Not yet public

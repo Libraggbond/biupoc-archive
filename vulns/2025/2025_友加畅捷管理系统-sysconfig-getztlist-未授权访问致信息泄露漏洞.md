@@ -3,6 +3,7 @@ title: 友加畅捷管理系统 Sysconfig/GetZTList 未授权访问致信息泄�
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: 友加畅捷
 product: 友加畅捷管理系统
 published: '2025-12-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'metersphere-plugin-rce: MeterSphere - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: metersphere
 product: MeterSphere
 published: '2025-08-01'
 poc: Public

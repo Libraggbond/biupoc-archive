@@ -3,6 +3,7 @@ title: VMware vRealize Operations Manager服务器端请求伪造漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: vmware
 product: VMware vRealize Operations
 published: '2024-04-11'
 poc: Not yet public

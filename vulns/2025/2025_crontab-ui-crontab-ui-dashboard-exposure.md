@@ -3,6 +3,7 @@ title: 'crontab-ui: Crontab UI - Dashboard Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: crontab ui
 published: '2025-08-01'
 poc: Public

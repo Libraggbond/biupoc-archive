@@ -3,6 +3,7 @@ title: 'craftcms-install-exposure: Craft CMS Installation Wizard Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: craftcms
 product: Craft CMS
 published: '2026-02-03'
 poc: Public

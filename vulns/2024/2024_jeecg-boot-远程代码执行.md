@@ -3,6 +3,7 @@ title: Jeecg-Boot 远程代码执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: jeecg
 product: Jeecg
 published: '2024-04-11'
 poc: Not yet public

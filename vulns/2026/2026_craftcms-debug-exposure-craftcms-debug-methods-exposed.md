@@ -3,6 +3,7 @@ title: 'craftcms-debug-exposure: CraftCMS Debug Methods Exposed'
 cve: ''
 severity: 中危
 type: ''
+vendor: craftcms
 product: CraftCMS
 published: '2026-02-03'
 poc: Public

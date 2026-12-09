@@ -3,6 +3,7 @@ title: Weaver E-Office 9.5 upload_OC 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: Weaver E-Office
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WAVLINK live_mfg.shtml 敏感数据泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: wavlink
 product: WAVLINK
 published: '2024-02-22'
 poc: Not yet public

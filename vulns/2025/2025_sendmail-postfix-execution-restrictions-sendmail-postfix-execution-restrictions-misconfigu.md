@@ -3,6 +3,7 @@ title: 'sendmail-postfix-execution-restrictions: Sendmail/Postfix Execution Rest
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Sendmail Postfix
 published: '2025-08-01'
 poc: Public

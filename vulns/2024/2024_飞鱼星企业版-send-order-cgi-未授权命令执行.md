@@ -3,6 +3,7 @@ title: 飞鱼星企业版 send_order.cgi 未授权命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 飞鱼星企业版
 published: '2024-04-26'
 poc: Not yet public

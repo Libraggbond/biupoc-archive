@@ -3,6 +3,7 @@ title: 深信服数据中心管理系统DC存在XML外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 深信服
 product: 深信服数据中心管理系统
 published: '2023-04-27 11:43:09'
 poc: Not yet public

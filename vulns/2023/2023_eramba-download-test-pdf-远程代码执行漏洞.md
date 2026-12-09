@@ -3,6 +3,7 @@ title: Eramba download-test-pdf 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Eramba
 published: '2023-08-03'
 poc: Not yet public

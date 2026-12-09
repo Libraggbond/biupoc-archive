@@ -3,6 +3,7 @@ title: Microsoft Defender 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft Defender
 published: '2021-01-13'
 poc: Not yet public

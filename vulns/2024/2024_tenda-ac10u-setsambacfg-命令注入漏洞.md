@@ -3,6 +3,7 @@ title: Tenda AC10U setsambacfg 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Tenda AC10U
 published: '2024-06-21'
 poc: Not yet public

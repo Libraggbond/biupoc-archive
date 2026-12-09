@@ -3,6 +3,7 @@ title: 'zheda-ente-customer-resource-management-system-fileupload: 浙大恩特�
 cve: ''
 severity: 高危
 type: ''
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2025-08-01'
 poc: Public

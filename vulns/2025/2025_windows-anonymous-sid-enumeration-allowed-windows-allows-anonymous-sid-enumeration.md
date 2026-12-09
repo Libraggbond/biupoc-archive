@@ -3,6 +3,7 @@ title: 'windows-anonymous-sid-enumeration-allowed: Windows Allows Anonymous SID 
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: windows
 published: '2025-08-01'
 poc: Public

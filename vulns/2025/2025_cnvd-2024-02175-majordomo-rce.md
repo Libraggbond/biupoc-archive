@@ -3,6 +3,7 @@ title: 'CNVD-2024-02175: MajorDoMo rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MajorDoMo
 published: '2025-08-01'
 poc: Public

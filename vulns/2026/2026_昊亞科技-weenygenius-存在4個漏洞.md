@@ -3,6 +3,7 @@ title: 昊亞科技｜WeenyGenius - 存在4個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-11'
 poc: Not yet public

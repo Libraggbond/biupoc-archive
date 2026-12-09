@@ -3,6 +3,7 @@ title: 'wp-sym404: Wordpress sym404 directory'
 cve: ''
 severity: 高危
 type: ''
+vendor: wpvnteam
 product: Wordpress
 published: '2025-08-01'
 poc: Public

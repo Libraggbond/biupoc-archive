@@ -3,6 +3,7 @@ title: 杜浦數位安全｜ThreatSonar Anti-Ransomware - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 杜浦數位安全ThreatSonar Anti-Ransomware
 published: '2026-04-20'
 poc: Not yet public

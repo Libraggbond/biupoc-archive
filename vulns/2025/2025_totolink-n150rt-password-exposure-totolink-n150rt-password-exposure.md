@@ -3,6 +3,7 @@ title: 'totolink-n150rt-password-exposure: TOTOLINK N150RT - Password Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: totolink
 product: TOTOLINK N150RT
 published: '2025-08-01'
 poc: Public

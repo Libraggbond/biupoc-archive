@@ -3,6 +3,7 @@ title: 'mysql-config-exposure: MySQL Conifg - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: MySQL Conifg
 published: '2026-01-08'
 poc: Public

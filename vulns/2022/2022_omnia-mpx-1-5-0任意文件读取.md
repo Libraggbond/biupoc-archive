@@ -3,6 +3,7 @@ title: Omnia MPX 1.5.0任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Omnia MPX 1.5.0
 published: '2022-08-02'
 poc: Not yet public

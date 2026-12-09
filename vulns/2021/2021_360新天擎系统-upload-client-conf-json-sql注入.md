@@ -3,6 +3,7 @@ title: 360新天擎系统 upload_client_conf.json sql注入
 cve: ''
 severity: 高危
 type: sql注入
+vendor: ''
 product: 360新天擎系统
 published: '2021-09-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 云网oa env 存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: yunwang oa
 published: '2025-02-18'
 poc: Not yet public

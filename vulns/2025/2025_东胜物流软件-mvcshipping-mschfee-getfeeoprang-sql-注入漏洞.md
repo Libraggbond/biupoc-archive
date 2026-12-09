@@ -3,6 +3,7 @@ title: 东胜物流软件 /MvcShipping/MsChFee/GetFeeOpRang SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2025-11-07'
 poc: Public

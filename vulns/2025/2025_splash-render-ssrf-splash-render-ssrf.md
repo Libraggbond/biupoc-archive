@@ -3,6 +3,7 @@ title: 'splash-render-ssrf: Splash Render - SSRF'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Splash Render
 published: '2025-08-01'
 poc: Public

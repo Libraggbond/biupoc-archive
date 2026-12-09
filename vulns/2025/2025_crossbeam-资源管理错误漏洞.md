@@ -3,6 +3,7 @@ title: Crossbeam 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Crossbeam
 published: '2025-05-17'
 poc: Not yet public

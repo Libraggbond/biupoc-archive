@@ -3,6 +3,7 @@ title: Avfirewalls FortiWAN 操作系统命令注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Avfirewalls FortiWAN
 published: '2022-02-08'
 poc: Not yet public

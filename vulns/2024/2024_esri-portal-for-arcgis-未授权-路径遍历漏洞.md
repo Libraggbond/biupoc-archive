@@ -3,6 +3,7 @@ title: Esri Portal For ArcGIS 未授权 路径遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Esri Portal For ArcGIS
 published: '2024-11-07'
 poc: Not yet public

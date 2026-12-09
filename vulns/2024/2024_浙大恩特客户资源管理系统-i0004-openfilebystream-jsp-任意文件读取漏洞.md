@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 i0004_openFileByStream.jsp 任意文
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2024-04-29'
 poc: Not yet public

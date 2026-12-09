@@ -3,6 +3,7 @@ title: 金山终端安全系统 /inter/ajax.php 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 金山终端安全系统
 published: '2023-08-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 东胜物流软件 /WorkFlow/WorkFlowGridSource.aspx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,HW-2025
+vendor: 东胜
 product: 东胜物流软件
 published: '2025-07-16'
 poc: Not yet public

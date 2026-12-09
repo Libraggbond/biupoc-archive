@@ -3,6 +3,7 @@ title: 'azure-security-policy-update-unalerted: Azure Update Security Policy Ale
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'nacos-severidentity-bypass: Alibaba Nacos ServerIdentity 权限绕过'
 cve: ''
 severity: 高危
 type: ''
+vendor: 阿里云
 product: Alibaba Nacos ServerIdentity
 published: '2025-08-01'
 poc: Public

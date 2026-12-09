@@ -3,6 +3,7 @@ title: 汉得-HZERO snakeyaml 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: snakeyaml
 published: '2025-01-20'
 poc: Not yet public

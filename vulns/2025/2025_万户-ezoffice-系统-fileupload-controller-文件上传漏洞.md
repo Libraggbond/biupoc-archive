@@ -3,6 +3,7 @@ title: 万户 ezOFFICE 系统 fileUpload.controller 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,两高一弱
+vendor: 万户
 product: 万户ezOFFICE系统
 published: '2025-07-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 锐明技术Crocus系统存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 锐明技术Crocus系统
 published: '2025-07-31'
 poc: Not yet public

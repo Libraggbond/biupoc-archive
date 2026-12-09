@@ -3,6 +3,7 @@ title: 'hand-china-srm-tomcat-jsp-login-bypass: 汉得 SRM tomcat.jsp 登录绕�
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: 汉得SRM Tomcat JSP
 published: '2025-08-01'
 poc: Public

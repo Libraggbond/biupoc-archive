@@ -3,6 +3,7 @@ title: 'seeyon-fanruan-report-server-directory-travesal: 致远OA 帆软组件 R
 cve: ''
 severity: 高危
 type: ''
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2025-08-01'
 poc: Public

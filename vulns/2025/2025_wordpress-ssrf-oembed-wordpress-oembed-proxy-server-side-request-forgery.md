@@ -3,6 +3,7 @@ title: 'wordpress-ssrf-oembed: Wordpress Oembed Proxy - Server-side request forg
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: wordpress
 published: '2025-08-01'
 poc: Public

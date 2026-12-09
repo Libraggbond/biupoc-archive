@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全系统 /CDGServer3/sync/user 命令执行漏�
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱
+vendor: ''
 product: 亿赛通电子文档安全系统
 published: '2025-01-10'
 poc: Not yet public

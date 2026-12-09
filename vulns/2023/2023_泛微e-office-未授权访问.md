@@ -3,6 +3,7 @@ title: 泛微e-office 未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: 泛微
 product: 泛微eoffice
 published: '2023-10-18'
 poc: Public

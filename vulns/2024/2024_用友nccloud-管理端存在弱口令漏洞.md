@@ -3,6 +3,7 @@ title: 用友NCCloud 管理端存在弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: 用友
 product: 用友NC
 published: '2024-04-08'
 poc: Not yet public

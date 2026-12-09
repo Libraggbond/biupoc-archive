@@ -3,6 +3,7 @@ title: Tenda 路由器 DownloadCfg 信息泄露漏洞
 cve: ''
 severity: 严重
 type: 信息泄露
+vendor: ''
 product: Tenda路由器
 published: '2023-08-10'
 poc: Not yet public

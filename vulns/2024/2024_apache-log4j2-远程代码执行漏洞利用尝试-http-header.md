@@ -3,6 +3,7 @@ title: Apache Log4j2 远程代码执行漏洞利用尝试 - HTTP Header
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: apache
 product: Apache Log4j2
 published: '2024-03-14'
 poc: Not yet public

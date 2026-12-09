@@ -3,6 +3,7 @@ title: 迈普无线管理系统 exportConfigByHttp 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 迈普无线管理系统
 published: '2024-07-26'
 poc: Not yet public

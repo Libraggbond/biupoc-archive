@@ -3,6 +3,7 @@ title: NetMizer 日志管理系统 position.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: NetMizer
 published: '2024-06-03 17:31:30'
 poc: Not yet public

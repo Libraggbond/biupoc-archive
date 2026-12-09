@@ -3,6 +3,7 @@ title: 雅虎通CYFT ft60.dll ActiveX控件GetFile方式任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 路径遍历
+vendor: ''
 product: 雅虎通CYFT
 published: '2007-09-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 要塞T3 Ajax_EMP_ArchivesEntry_List.ashx 存在任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 要塞T3Ajax
 published: '2025-02-18'
 poc: Not yet public

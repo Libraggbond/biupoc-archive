@@ -3,6 +3,7 @@ title: 'wp-responsive-fpd: WordPress Coming Soon Page - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Coming Soon Page
 published: '2026-01-08'
 poc: Public

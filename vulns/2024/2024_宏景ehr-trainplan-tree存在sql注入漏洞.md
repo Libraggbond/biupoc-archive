@@ -3,6 +3,7 @@ title: 宏景eHR trainplan_tree存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景eHR
 published: '2024-01-11'
 poc: Not yet public

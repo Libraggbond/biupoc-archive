@@ -3,6 +3,7 @@ title: OpenDreamBox 2.0.0 - Plugin WebAdmin 远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: OpenDreamBox
 published: '2022-01-17'
 poc: Not yet public

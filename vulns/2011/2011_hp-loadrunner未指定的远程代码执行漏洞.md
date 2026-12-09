@@ -3,6 +3,7 @@ title: HP LoadRunner未指定的远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: HP LoadRunner
 published: '2011-01-19'
 poc: Not yet public

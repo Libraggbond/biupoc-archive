@@ -3,6 +3,7 @@ title: 福建科立讯通信有限公司指挥调度管理平台vmonitor.php存�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 指挥调度管理平台
 published: '2025-09-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PHPYun-招聘系统 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: php
 product: PHP
 published: '2024-11-01 16:01:33'
 poc: Not yet public

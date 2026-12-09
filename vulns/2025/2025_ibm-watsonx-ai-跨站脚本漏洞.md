@@ -3,6 +3,7 @@ title: IBM watsonx.ai 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM watsonx.ai
 published: '2025-01-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jinhe-oa-tasktreejson-sqli: 金和OA TaskTreeJSON.aspx SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2025-08-01'
 poc: Public

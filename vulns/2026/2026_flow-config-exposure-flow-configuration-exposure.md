@@ -3,6 +3,7 @@ title: 'flow-config-exposure: Flow Configuration - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: flow config exposure
 published: '2026-01-08'
 poc: Public

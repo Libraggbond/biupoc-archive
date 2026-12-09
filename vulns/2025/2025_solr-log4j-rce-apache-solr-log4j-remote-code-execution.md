@@ -3,6 +3,7 @@ title: 'solr-log4j-rce: Apache Solr Log4j Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Solr
 published: '2025-08-01'
 poc: Public

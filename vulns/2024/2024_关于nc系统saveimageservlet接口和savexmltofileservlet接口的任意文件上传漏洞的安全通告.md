@@ -3,6 +3,7 @@ title: 关于NC系统saveImageServlet接口和saveXmlToFIleServlet接口的任�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2024-11-05'
 poc: Not yet public

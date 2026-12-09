@@ -3,6 +3,7 @@ title: 'wp-ambience-xss: WordPress Ambience Theme <=1.0 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Ambience Theme
 published: '2025-08-01'
 poc: Public

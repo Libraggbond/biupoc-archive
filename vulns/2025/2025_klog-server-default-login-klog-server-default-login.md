@@ -3,6 +3,7 @@ title: 'klog-server-default-login: KLog Server - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: klogserver
 product: KLog Server
 published: '2025-08-01'
 poc: Public

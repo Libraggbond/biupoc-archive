@@ -3,6 +3,7 @@ title: SmartLIMS系统存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SmartLIMS
 published: '2024-10-12'
 poc: Not yet public

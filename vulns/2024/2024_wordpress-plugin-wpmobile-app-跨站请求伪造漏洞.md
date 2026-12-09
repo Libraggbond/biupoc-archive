@@ -3,6 +3,7 @@ title: WordPress plugin WPMobile.App 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: WordPress
 published: '2024-11-02'
 poc: Not yet public

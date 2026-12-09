@@ -3,6 +3,7 @@ title: Wavlink nightled.cgi 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Wavlink nightled.cgi
 published: '2022-07-04'
 poc: Not yet public

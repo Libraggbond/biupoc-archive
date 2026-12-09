@@ -3,6 +3,7 @@ title: Apache CloudStack 信任管理漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: apache
 product: Apache CloudStack
 published: '2016-02-09'
 poc: Not yet public

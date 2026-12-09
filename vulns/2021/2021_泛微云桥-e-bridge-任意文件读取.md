@@ -3,6 +3,7 @@ title: 泛微云桥 e-Bridge 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 泛微
 product: e-Bridge
 published: '2021-07-26'
 poc: Not yet public

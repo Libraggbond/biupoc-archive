@@ -3,6 +3,7 @@ title: 'gcloud-org-allowed-external-ips: Organization Policy for Allowed Externa
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud org allowed external ips
 published: '2025-08-01'
 poc: Public

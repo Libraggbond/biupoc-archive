@@ -3,6 +3,7 @@ title: 小鱼易连 /package 路径存在远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 小鱼易连
 published: '2024-04-12'
 poc: Not yet public

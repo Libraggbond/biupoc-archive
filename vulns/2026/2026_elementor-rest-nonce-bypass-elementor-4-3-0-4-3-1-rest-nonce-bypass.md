@@ -3,7 +3,8 @@ title: 'elementor-rest-nonce-bypass: Elementor 4.3.0 - 4.3.1 - REST Nonce Bypass
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: elementor
+product: elementor
 published: '2026-11-09'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：elementor
 - **收录日期**：2026-11-09
 - **PoC 状态**：Public
 

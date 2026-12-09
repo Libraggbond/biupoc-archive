@@ -3,6 +3,7 @@ title: Microsoft AllJoyn API 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: microsoft
 product: windows_server_2008
 published: '2024-03-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和OA系统接口SignUpload.ashx存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2024-09-26'
 poc: Public

@@ -3,6 +3,7 @@ title: 太友 QSmart Audit 管理系统存在弱口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: 太友QSmart Audit管理系统
 published: '2026-02-05'
 poc: Not yet public

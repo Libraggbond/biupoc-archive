@@ -3,6 +3,7 @@ title: 'azure-postgres-log-checkpoints-disabled: Azure PostgreSQL Flexible Serve
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: Azure PostgreSQL Flexible Server
 published: '2025-08-01'
 poc: Public

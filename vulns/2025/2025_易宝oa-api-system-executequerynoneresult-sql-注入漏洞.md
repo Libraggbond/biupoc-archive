@@ -3,6 +3,7 @@ title: 易宝OA api/system/ExecuteQueryNoneResult SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 易宝
 product: 易宝OA
 published: '2025-12-05'
 poc: Public

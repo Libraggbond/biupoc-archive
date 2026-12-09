@@ -3,6 +3,7 @@ title: 'pictatic-api-key: Pictatic API Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Pictatic
 published: '2025-08-01'
 poc: Public

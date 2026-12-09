@@ -3,6 +3,7 @@ title: Mozilla Firefox/Thunderbird/SeaMonkey \'Array.reduceRight()\'远程代码
 cve: ''
 severity: 低危
 type: 远程代码执行
+vendor: ''
 product: Mozilla Firefox Thunderbird SeaMonkey
 published: '1900-01-01'
 poc: Not yet public

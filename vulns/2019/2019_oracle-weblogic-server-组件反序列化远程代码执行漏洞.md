@@ -3,6 +3,7 @@ title: Oracle WebLogic Server 组件反序列化远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: oracle
 product: Oracle
 published: '2019-10-17'
 poc: Not yet public

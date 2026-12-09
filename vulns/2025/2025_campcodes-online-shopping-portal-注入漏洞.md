@@ -3,6 +3,7 @@ title: Campcodes Online Shopping Portal 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: SHOP++
 published: '2025-05-24'
 poc: Not yet public

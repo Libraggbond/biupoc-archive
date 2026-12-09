@@ -3,6 +3,7 @@ title: 脸爱云一脸通智慧管理平台 monadFileUpload.do 任意文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 脸爱云一脸通智慧管理平台
 published: '2024-12-05'
 poc: Not yet public

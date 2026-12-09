@@ -3,6 +3,7 @@ title: WebOne 劳动力与考勤管理套件 /webForms/Download/DownloadFile.asp
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: ''
 product: WebOne
 published: '2025-07-03'
 poc: Public

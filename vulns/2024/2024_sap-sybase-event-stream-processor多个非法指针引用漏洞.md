@@ -3,6 +3,7 @@ title: SAP Sybase Event Stream Processor多个非法指针引用漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: SAP Sybase Event Stream Processor
 published: '2024-06-21'
 poc: Not yet public

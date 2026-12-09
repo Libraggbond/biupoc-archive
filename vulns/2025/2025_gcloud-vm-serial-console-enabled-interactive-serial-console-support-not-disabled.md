@@ -3,6 +3,7 @@ title: 'gcloud-vm-serial-console-enabled: Interactive Serial Console Support Not
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

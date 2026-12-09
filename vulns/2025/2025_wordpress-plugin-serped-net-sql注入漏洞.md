@@ -3,6 +3,7 @@ title: WordPress plugin SERPed.net SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2025-01-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jdbc-connection-string: JDBC Connection String Disclosure'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: jdbc-connection-string
 published: '2025-08-01'
 poc: Public

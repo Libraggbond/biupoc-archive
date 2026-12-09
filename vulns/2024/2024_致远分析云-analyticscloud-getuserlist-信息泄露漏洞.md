@@ -3,6 +3,7 @@ title: 致远分析云 AnalyticsCloud getuserlist 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 致远
 product: 致远互联分析云
 published: '2024-10-12'
 poc: Not yet public

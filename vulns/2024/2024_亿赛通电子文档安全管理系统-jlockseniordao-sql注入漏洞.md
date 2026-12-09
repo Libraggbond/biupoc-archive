@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 JLockSeniorDao SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-05-09'
 poc: Not yet public

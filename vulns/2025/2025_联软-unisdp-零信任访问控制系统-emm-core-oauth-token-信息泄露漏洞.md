@@ -3,6 +3,7 @@ title: 联软 UniSDP 零信任访问控制系统 /emm-core/oauth/token 信息泄
 cve: ''
 severity: 高危
 type: AI,HW-2025,信息泄露
+vendor: ''
 product: 联软UniSDP
 published: '2025-07-22'
 poc: Public

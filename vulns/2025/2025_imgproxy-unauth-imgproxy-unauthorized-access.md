@@ -3,6 +3,7 @@ title: 'imgproxy-unauth: Imgproxy Unauthorized Access'
 cve: ''
 severity: 低危
 type: ''
+vendor: evilmartians
 product: imgproxy
 published: '2025-08-01'
 poc: Public

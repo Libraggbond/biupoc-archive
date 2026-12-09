@@ -3,6 +3,7 @@ title: 'ecology-v8-sqli: Ecology 8 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ecology 8
 published: '2025-08-01'
 poc: Not yet public

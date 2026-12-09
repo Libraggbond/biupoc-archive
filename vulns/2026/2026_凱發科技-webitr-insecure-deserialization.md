@@ -3,6 +3,7 @@ title: 凱發科技｜WebITR - Insecure Deserialization
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-20'
 poc: Not yet public

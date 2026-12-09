@@ -3,6 +3,7 @@ title: PHP imap 远程命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: php
 product: PHP
 published: '2024-06-21'
 poc: Not yet public

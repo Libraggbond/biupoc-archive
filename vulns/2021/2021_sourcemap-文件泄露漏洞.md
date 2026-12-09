@@ -3,6 +3,7 @@ title: SourceMap 文件泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: SourceMap
 published: '2021-03-11'
 poc: Not yet public

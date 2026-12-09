@@ -3,6 +3,7 @@ title: Atom CMS avatar.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: thedigitalcraft
 product: Atom CMS
 published: '2024-05-31'
 poc: Not yet public

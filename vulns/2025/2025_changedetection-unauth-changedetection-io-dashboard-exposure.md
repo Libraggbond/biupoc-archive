@@ -3,6 +3,7 @@ title: 'changedetection-unauth: Changedetection.io Dashboard - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: webtechnologies
 product: changedetection
 published: '2025-08-01'
 poc: Public

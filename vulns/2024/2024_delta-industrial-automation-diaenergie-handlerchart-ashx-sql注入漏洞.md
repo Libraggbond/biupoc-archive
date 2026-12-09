@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAEnergie HandlerChart.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Delta Industrial Automation DIAEnergie
 published: '2024-02-22'
 poc: Not yet public

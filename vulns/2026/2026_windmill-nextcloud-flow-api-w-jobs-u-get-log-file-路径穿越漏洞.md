@@ -3,6 +3,7 @@ title: Windmill/Nextcloud Flow /api/w/_/jobs_u/get_log_file/ 路径穿越漏洞
 cve: ''
 severity: 高危
 type: 路径穿越
+vendor: ''
 product: Windmill
 published: '2026-06-10'
 poc: Not yet public

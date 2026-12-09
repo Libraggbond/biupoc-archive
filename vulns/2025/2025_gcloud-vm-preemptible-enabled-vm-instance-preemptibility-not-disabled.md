@@ -3,6 +3,7 @@ title: 'gcloud-vm-preemptible-enabled: VM Instance Preemptibility Not Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-vm-preemptible-enabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'honeypot-detection: Honeypot Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: honeypot-detection
 published: '2025-09-01'
 poc: Not yet public

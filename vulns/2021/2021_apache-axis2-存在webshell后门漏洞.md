@@ -3,6 +3,7 @@ title: Apache Axis2 存在Webshell后门漏洞
 cve: ''
 severity: 高危
 type: 后门
+vendor: apache
 product: Axis2
 published: '2021-01-19'
 poc: Not yet public

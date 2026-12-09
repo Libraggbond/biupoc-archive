@@ -3,6 +3,7 @@ title: Openfire Console 存在弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: openfire
 product: Openfire Console
 published: '2023-12-20'
 poc: Not yet public

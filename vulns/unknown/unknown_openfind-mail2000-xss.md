@@ -3,6 +3,7 @@ title: Openfind Mail2000 - XSS
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Openfind Mail2000
 published: ''
 poc: Not yet public

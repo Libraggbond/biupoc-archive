@@ -3,6 +3,7 @@ title: 旭辰資訊｜SmartIT Desktop Manager - 存在4個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-04'
 poc: Not yet public

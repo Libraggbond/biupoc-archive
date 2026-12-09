@@ -3,6 +3,7 @@ title: 'weaver-jquery-file-upload: OA E-Office jQuery - Arbitrary File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: OA E-Office jQuery
 published: '2025-08-01'
 poc: Public

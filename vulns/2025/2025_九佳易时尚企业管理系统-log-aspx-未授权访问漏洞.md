@@ -3,6 +3,7 @@ title: 九佳易时尚企业管理系统 /log.aspx 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: 九佳易时尚企业管理系统
 published: '2025-12-05'
 poc: Not yet public

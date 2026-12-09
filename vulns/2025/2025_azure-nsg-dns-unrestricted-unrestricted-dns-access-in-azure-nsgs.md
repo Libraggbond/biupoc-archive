@@ -3,6 +3,7 @@ title: 'azure-nsg-dns-unrestricted: Unrestricted DNS Access in Azure NSGs'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: azure-nsg-dns-unrestricted
 published: '2025-08-01'
 poc: Public

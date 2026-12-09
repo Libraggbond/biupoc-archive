@@ -3,6 +3,7 @@ title: 'administrate-dashboard: Administrate Dashboard Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: administatedashboard
 published: '2026-01-24'
 poc: Public

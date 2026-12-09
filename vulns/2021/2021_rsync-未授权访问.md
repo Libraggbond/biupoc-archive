@@ -3,6 +3,7 @@ title: rsync-未授权访问
 cve: ''
 severity: 低危
 type: 远程命令执行
+vendor: ''
 product: Rsync
 published: '2021-01-19'
 poc: Not yet public

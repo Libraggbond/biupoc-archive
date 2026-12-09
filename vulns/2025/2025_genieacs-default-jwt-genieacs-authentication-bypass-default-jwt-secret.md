@@ -3,6 +3,7 @@ title: 'genieacs-default-jwt: GenieACS - Authentication Bypass (Default JWT Secr
 cve: ''
 severity: 高危
 type: ''
+vendor: genieacs
 product: GenieACS
 published: '2025-08-01'
 poc: Public

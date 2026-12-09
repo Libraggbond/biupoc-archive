@@ -3,6 +3,7 @@ title: Apache Tomcat AJP 文件读取与包含漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: apache
 product: Apache Tomcat
 published: '2020-02-25'
 poc: Not yet public

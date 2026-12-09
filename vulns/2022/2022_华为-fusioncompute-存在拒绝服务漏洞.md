@@ -3,6 +3,7 @@ title: 华为 FusionCompute 存在拒绝服务漏洞
 cve: ''
 severity: 中危
 type: 拒绝服务
+vendor: 华为
 product: FusionCompute
 published: '2022-02-08'
 poc: Not yet public

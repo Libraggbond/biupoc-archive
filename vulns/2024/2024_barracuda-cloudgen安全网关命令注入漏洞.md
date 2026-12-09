@@ -3,6 +3,7 @@ title: Barracuda CloudGen安全网关命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Barracuda CloudGen
 published: '2024-05-31'
 poc: Not yet public

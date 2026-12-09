@@ -3,6 +3,7 @@ title: 海信智能公交企业管理系统 /YZSoft/Forms/XForm/BM/MaintainComMa
 cve: ''
 severity: 高危
 type: SQL注入,HW-2025
+vendor: ''
 product: 海信智能公交企业管理系统
 published: '2025-07-22'
 poc: Not yet public

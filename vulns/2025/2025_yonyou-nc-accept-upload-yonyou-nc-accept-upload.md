@@ -3,6 +3,7 @@ title: 'yonyou-nc-accept-upload: YonYou NC Accept Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: yonyou
 product: yonyou nc
 published: '2025-08-01'
 poc: Public

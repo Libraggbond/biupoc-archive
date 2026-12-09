@@ -3,6 +3,7 @@ title: 'gcloud-nat-private-subnet-disabled: Cloud NAT Not Enabled for Private Su
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud nat private subnet disabled
 published: '2025-08-01'
 poc: Public

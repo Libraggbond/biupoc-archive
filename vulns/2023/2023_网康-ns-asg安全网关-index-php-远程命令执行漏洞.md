@@ -3,6 +3,7 @@ title: 网康 NS-ASG安全网关 index.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 网康
 product: 网康NS-ASG安全网关
 published: '2023-03-16'
 poc: Not yet public

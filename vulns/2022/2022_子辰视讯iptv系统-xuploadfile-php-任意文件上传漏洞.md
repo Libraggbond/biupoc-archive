@@ -3,6 +3,7 @@ title: 子辰视讯IPTV系统 xuploadfile.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 子辰视讯IPTV系统
 published: '2022-07-11'
 poc: Not yet public

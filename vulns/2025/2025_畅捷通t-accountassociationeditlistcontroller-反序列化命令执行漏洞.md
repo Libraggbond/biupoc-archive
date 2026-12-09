@@ -3,6 +3,7 @@ title: 畅捷通T+ AccountAssociationEditListController 反序列化命令执行
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 畅捷通T+
 published: '2025-07-31 15:38:37'
 poc: Not yet public

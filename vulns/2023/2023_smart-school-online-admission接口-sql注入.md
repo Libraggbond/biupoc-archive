@@ -3,6 +3,7 @@ title: Smart School /online_admission接口 SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Smart School
 published: '2023-11-11'
 poc: Not yet public

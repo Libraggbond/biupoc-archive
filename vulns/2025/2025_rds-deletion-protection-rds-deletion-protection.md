@@ -3,6 +3,7 @@ title: 'rds-deletion-protection: RDS Deletion Protection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rds
 published: '2025-08-01'
 poc: Public

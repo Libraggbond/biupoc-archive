@@ -3,6 +3,7 @@ title: 'openfire-default-password: OpenFire 默认账号密码'
 cve: ''
 severity: 高危
 type: ''
+vendor: igniterealtime
 product: OpenFire
 published: '2025-08-01'
 poc: Public

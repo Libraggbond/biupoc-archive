@@ -3,6 +3,7 @@ title: OpenBMCS 2.4远程文件包含
 cve: ''
 severity: 严重
 type: 远程文件包含
+vendor: ''
 product: OpenBMCS
 published: '2022-02-21'
 poc: Not yet public

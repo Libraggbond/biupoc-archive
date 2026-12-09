@@ -3,6 +3,7 @@ title: 多客圈子论坛系统 getManageinfo SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 多客圈子论坛系统
 published: '2025-09-11'
 poc: Not yet public

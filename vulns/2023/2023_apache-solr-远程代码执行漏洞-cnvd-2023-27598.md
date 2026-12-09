@@ -3,6 +3,7 @@ title: Apache Solr 远程代码执行漏洞(CNVD-2023-27598)
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: apache
 product: Apache Solr
 published: '2023-04-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'nginx-webui-rce: nginxWebUI ≤ 3.5.0 - Remote Command Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: nginx
 product: nginxWebUI
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 通达OA delete_webmail.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA
 published: '2024-02-07'
 poc: Not yet public

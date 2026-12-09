@@ -3,6 +3,7 @@ title: Supabase /api/pg-meta/default/query SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: ''
 product: Supabase
 published: '2024-11-21'
 poc: Not yet public

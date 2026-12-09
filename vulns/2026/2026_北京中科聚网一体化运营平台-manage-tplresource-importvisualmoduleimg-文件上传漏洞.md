@@ -3,6 +3,7 @@ title: 北京中科聚网一体化运营平台 /manage/tplresource/importVisualM
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 北京中科聚网一体化运营平台
 published: '2026-07-20'
 poc: Not yet public

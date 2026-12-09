@@ -3,6 +3,7 @@ title: 'sql-server-reportviewer: SQL Server ReportViewer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: SQL Server ReportViewer
 published: '2025-08-01'
 poc: Public

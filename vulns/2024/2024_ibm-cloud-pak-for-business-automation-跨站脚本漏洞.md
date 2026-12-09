@@ -3,6 +3,7 @@ title: IBM Cloud Pak for Business Automation 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM Cloud Pak for Business Automation
 published: '2024-07-11'
 poc: Not yet public

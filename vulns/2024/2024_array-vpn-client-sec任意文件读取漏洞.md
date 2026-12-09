@@ -3,6 +3,7 @@ title: Array VPN client_sec任意文件读取漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Array VPN
 published: '2024-01-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: EMC ViPR SRM 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: ''
 product: EMC ViPR SRM
 published: '2016-09-18'
 poc: Not yet public

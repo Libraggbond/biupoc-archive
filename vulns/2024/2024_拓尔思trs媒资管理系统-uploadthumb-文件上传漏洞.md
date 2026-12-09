@@ -3,6 +3,7 @@ title: 拓尔思TRS媒资管理系统 uploadThumb 文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 拓尔思TRS媒资管理系统
 published: '2024-07-27'
 poc: Not yet public

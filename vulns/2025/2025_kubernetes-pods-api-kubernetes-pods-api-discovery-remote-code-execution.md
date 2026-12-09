@@ -3,6 +3,7 @@ title: 'kubernetes-pods-api: Kubernetes Pods - API Discovery & Remote Code Execu
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Kubernetes Pods
 published: '2025-08-01'
 poc: Public

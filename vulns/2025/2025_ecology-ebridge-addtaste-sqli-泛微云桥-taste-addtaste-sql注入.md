@@ -3,6 +3,7 @@ title: 'ecology-ebridge-addtaste-sqli: 泛微云桥 taste/addTaste SQL注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微云桥
 published: '2025-09-01'
 poc: Not yet public

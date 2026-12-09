@@ -3,6 +3,7 @@ title: 齐治堡垒机 /gui_detail_view.php 路径存在任意用户登陆
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: ''
 product: bastion host
 published: '2023-01-05'
 poc: Not yet public

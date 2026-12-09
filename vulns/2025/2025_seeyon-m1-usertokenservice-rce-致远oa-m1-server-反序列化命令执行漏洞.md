@@ -3,6 +3,7 @@ title: 'seeyon-m1-usertokenservice-rce: 致远OA M1 server 反序列化命令执
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: 致远OA M1
 published: '2025-08-01'
 poc: Public

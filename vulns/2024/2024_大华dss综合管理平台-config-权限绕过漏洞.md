@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 config 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 大华
 product: 大华DSS综合管理平台
 published: '2024-07-24'
 poc: Not yet public

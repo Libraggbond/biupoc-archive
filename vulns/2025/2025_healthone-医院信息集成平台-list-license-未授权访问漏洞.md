@@ -3,6 +3,7 @@ title: HealthOne-医院信息集成平台 /List.License 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: HealthOne
 published: '2025-01-08'
 poc: Not yet public

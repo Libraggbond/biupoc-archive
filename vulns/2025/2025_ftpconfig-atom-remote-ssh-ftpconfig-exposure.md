@@ -3,6 +3,7 @@ title: 'ftpconfig: Atom remote-ssh ftpconfig Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Atom remote-ssh
 published: '2025-08-01'
 poc: Public

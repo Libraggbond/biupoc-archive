@@ -3,6 +3,7 @@ title: Atlassian Confluence Server PackageResourceManager信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: atlassian
 product: Atlassian Confluence
 published: '2024-06-21'
 poc: Not yet public

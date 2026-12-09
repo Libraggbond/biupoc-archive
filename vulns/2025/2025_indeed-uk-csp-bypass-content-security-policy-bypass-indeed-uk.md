@@ -3,6 +3,7 @@ title: 'indeed-uk-csp-bypass: Content-Security-Policy Bypass - Indeed UK'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: indeed-uk-csp-bypass
 published: '2025-08-01'
 poc: Public

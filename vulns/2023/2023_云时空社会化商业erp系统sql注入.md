@@ -3,6 +3,7 @@ title: 云时空社会化商业ERP系统sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 云时空社会化商业ERP系统
 published: '2023-10-26'
 poc: Not yet public

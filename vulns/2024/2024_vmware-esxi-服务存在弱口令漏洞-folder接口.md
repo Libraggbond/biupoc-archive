@@ -3,6 +3,7 @@ title: VMware ESXi 服务存在弱口令漏洞(/folder接口)
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: vmware
 product: VMware ESXi
 published: '2024-06-04'
 poc: Not yet public

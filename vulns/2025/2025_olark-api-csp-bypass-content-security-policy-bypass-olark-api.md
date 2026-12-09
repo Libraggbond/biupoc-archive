@@ -3,6 +3,7 @@ title: 'olark-api-csp-bypass: Content-Security-Policy Bypass - Olark API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Olark API
 published: '2025-08-01'
 poc: Public

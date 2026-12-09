@@ -3,6 +3,7 @@ title: Apache OfBiz 默认密码登录
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: apache
 product: Apache OFBiz
 published: '2022-01-06'
 poc: Not yet public

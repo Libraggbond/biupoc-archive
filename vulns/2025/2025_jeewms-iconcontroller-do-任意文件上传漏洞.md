@@ -3,6 +3,7 @@ title: JeeWMS iconController.do 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: jeewms
 product: JeeWMS
 published: '2025-04-02'
 poc: Not yet public

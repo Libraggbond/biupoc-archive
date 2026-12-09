@@ -3,6 +3,7 @@ title: 'winrm-allows-unencrypted-traffic: WinRM Allows Unencrypted Traffic'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WinRM
 published: '2025-08-01'
 poc: Public

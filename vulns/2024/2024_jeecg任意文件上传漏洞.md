@@ -3,6 +3,7 @@ title: Jeecg任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: jeecg
 product: Jeecg
 published: '2024-07-25'
 poc: Public

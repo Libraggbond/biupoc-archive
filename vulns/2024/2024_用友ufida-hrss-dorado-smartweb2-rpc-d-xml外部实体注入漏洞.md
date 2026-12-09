@@ -3,6 +3,7 @@ title: 用友Ufida /hrss/dorado/smartweb2.RPC.d XML外部实体注入漏洞
 cve: ''
 severity: 严重
 type: XML外部实体注入
+vendor: 用友
 product: 用友Ufida
 published: '2024-06-21'
 poc: Not yet public

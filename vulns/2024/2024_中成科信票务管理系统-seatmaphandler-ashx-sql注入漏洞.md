@@ -3,6 +3,7 @@ title: 中成科信票务管理系统 SeatMapHandler.ashx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 中成科信票务管理系统
 published: '2024-08-14'
 poc: Not yet public

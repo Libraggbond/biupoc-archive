@@ -3,6 +3,7 @@ title: 瑞格智慧心理服务平台NPreenSMSList.asmx存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 瑞格智慧心理服务平台
 published: '2024-10-26'
 poc: Public

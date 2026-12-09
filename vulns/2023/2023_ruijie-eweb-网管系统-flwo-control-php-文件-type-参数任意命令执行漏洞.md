@@ -3,6 +3,7 @@ title: Ruijie-EWEB 网管系统 flwo.control.php 文件 type 参数任意命令�
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 锐捷
 product: Ruijie-EWEB网管系统
 published: '2023-09-01'
 poc: Not yet public

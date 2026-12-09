@@ -3,6 +3,7 @@ title: 科立讯通信指挥调度管理平台 /app/ext/ajax_users.php 文件 SQ
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 科立讯通信指挥调度管理平台
 published: '2024-05-24'
 poc: Not yet public

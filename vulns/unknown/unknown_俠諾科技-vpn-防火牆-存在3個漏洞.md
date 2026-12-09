@@ -3,6 +3,7 @@ title: 俠諾科技｜VPN 防火牆 - 存在3個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 俠諾科技VPN防火牆
 published: ''
 poc: Not yet public

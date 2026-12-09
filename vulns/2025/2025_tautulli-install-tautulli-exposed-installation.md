@@ -3,6 +3,7 @@ title: 'tautulli-install: Tautulli - Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: tautulli
 product: Tautulli
 published: '2025-08-01'
 poc: Public

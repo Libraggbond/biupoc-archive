@@ -3,6 +3,7 @@ title: 宏景 e-HR loadhistroyorgtree SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 宏景
 product: 宏景e-HR
 published: '2024-02-07'
 poc: Not yet public

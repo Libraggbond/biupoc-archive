@@ -3,6 +3,7 @@ title: Casbin casdoor static 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Casdoor
 published: '2024-03-27'
 poc: Not yet public

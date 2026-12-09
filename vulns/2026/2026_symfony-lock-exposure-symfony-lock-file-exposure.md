@@ -3,6 +3,7 @@ title: 'symfony-lock-exposure: Symfony Lock File - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: symfony
 product: Symfony Lock Exposure
 published: '2026-01-24'
 poc: Public

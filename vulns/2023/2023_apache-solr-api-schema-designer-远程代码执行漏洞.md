@@ -3,6 +3,7 @@ title: Apache Solr /api/schema-designer 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: apache
 product: Apache Solr
 published: '2023-08-29'
 poc: Not yet public

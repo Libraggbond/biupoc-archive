@@ -3,6 +3,7 @@ title: 全新优客API接口管理系统 index/doc 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 全新优客API接口管理系统
 published: '2024-11-12'
 poc: Not yet public

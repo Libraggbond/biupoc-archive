@@ -3,6 +3,7 @@ title: 世邦通信SPON-IP网络对讲广播系统videobacktrackpush.php函数�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 世邦通信SPON-IP网络对讲广播系统
 published: '2025-03-29'
 poc: Public

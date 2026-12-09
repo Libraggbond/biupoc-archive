@@ -3,6 +3,7 @@ title: 'claude-settings-exposure: Claude Code Project Settings Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Claude Code
 published: '2026-08-03'
 poc: Public

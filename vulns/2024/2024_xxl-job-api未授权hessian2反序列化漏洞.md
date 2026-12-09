@@ -3,6 +3,7 @@ title: xxl-job api未授权Hessian2反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: xuxueli
 product: xxl-job
 published: '2024-06-14'
 poc: Not yet public

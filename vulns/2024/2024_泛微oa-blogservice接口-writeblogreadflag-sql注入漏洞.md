@@ -3,6 +3,7 @@ title: 泛微OA BlogService接口 writeBlogReadFlag SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微OA
 published: '2024-07-02'
 poc: Not yet public

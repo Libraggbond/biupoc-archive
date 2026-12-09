@@ -3,6 +3,7 @@ title: 中煤科工-煤矿安全生产风险监测预警系统 upload 接口文�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 中煤科工煤矿安全生产风险监测预警系统
 published: '2022-04-15'
 poc: Not yet public

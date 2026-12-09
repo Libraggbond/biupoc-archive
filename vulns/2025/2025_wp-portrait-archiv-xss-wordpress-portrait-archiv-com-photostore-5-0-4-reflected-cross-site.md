@@ -3,6 +3,7 @@ title: 'wp-portrait-archiv-xss: WordPress Portrait-Archiv.com Photostore 5.0.4 -
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Portrait-Archiv.com Photostore
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: VMWare Workspace One UEM BlobHandler.ashx Url SSRF漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: vmware
 product: VMware Workspace ONE
 published: '2021-12-18'
 poc: Not yet public

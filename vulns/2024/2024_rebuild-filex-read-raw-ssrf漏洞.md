@@ -3,6 +3,7 @@ title: Rebuild /filex/read-raw SSRF漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: apache
 product: Apache Struts
 published: '2024-01-30'
 poc: Not yet public

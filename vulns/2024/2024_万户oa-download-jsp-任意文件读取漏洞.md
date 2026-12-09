@@ -3,6 +3,7 @@ title: 万户OA download.jsp 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 万户
 product: 万户OA
 published: '2024-11-26'
 poc: Not yet public

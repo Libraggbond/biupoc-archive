@@ -3,6 +3,7 @@ title: 'karma-config-js: Karma Configuration File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: karma_project
 product: karma-config-js
 published: '2025-08-01'
 poc: Public

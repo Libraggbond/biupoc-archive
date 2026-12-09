@@ -3,6 +3,7 @@ title: 浙大恩特fileupload.jsp 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 浙大恩特
 product: 浙大恩特fileupload.jsp
 published: '2023-11-08'
 poc: Not yet public

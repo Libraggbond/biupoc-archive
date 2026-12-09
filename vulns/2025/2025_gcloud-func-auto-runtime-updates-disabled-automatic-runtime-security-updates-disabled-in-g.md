@@ -3,6 +3,7 @@ title: 'gcloud-func-auto-runtime-updates-disabled: Automatic Runtime Security Up
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google Cloud Functions
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 金航网上阅卷系统 fileUpload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 金航网上阅卷系统
 published: '2021-08-06'
 poc: Not yet public

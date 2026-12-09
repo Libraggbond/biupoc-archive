@@ -3,6 +3,7 @@ title: XWiki.org XWiki导入栏反射型跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: xwiki
 product: XWiki
 published: '2024-05-31'
 poc: Not yet public

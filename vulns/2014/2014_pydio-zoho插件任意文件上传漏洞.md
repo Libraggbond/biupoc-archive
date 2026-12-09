@@ -3,6 +3,7 @@ title: Pydio Zoho插件任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Pydio
 published: '2014-12-28'
 poc: Not yet public

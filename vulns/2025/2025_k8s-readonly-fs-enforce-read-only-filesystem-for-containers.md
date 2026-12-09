@@ -3,6 +3,7 @@ title: 'k8s-readonly-fs: Enforce Read-Only Filesystem for Containers'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: k8s readonly fs
 published: '2025-08-01'
 poc: Public

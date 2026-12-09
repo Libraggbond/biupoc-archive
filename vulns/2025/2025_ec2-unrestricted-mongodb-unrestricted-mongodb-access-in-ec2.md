@@ -3,6 +3,7 @@ title: 'ec2-unrestricted-mongodb: Unrestricted MongoDB Access in EC2'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ec2 unrestricted mongodb
 published: '2025-08-01'
 poc: Public

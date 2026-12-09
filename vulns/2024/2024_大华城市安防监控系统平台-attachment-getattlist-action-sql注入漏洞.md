@@ -3,6 +3,7 @@ title: 大华城市安防监控系统平台 attachment_getAttList.action SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华城市安防监控系统平台
 published: '2024-06-14'
 poc: Not yet public

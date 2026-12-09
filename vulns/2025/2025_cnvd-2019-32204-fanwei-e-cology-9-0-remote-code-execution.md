@@ -3,6 +3,7 @@ title: 'CNVD-2019-32204: Fanwei e-cology <=9.0 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: Fanwei e-cology
 published: '2025-08-01'
 poc: Public

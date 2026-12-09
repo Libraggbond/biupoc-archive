@@ -3,6 +3,7 @@ title: 用友 NC accept.jsp 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友NC
 published: '2024-01-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'cargocollective-takeover: CargoCollective Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cargocollective takeover
 published: '2025-08-01'
 poc: Public

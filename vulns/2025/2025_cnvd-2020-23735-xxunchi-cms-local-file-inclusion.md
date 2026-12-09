@@ -3,6 +3,7 @@ title: 'CNVD-2020-23735: Xxunchi CMS - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Xxunchi CMS
 published: '2025-08-01'
 poc: Public

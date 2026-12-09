@@ -3,6 +3,7 @@ title: 红帆OA MobileOAEmailAddress SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 红帆
 product: 红帆OA
 published: '2025-07-03'
 poc: Public

@@ -3,6 +3,7 @@ title: Java Debug 远程调试接口远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Java
 published: '2021-03-11'
 poc: Not yet public

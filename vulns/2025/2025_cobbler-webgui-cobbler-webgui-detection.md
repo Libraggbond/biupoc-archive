@@ -3,6 +3,7 @@ title: 'cobbler-webgui: Cobbler WebGUI Detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Cobbler WebGUI
 published: '2025-08-01'
 poc: Public

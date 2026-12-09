@@ -3,6 +3,7 @@ title: 奇安信SSLVPN 任意用户登陆漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: 奇安信
 product: ssl
 published: '2023-06-06'
 poc: Not yet public

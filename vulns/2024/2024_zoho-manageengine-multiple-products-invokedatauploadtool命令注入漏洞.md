@@ -3,6 +3,7 @@ title: Zoho ManageEngine Multiple Products invokeDataUploadTool命令注入漏�
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Gin
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 联软安渡UniNXG安全数据交换系统 /UniExServices/poserver.zz 文
 cve: ''
 severity: 高危
 type: 文件读取,两高一弱2025
+vendor: ''
 product: 联软安渡UniNXG
 published: '2025-07-10'
 poc: Public

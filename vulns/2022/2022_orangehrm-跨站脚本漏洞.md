@@ -3,6 +3,7 @@ title: OrangeHRM 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: OrangeHRM
 published: '2022-05-25'
 poc: Not yet public

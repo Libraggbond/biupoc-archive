@@ -3,6 +3,7 @@ title: 灵当CRM /crm/WeiXinApp/marketing/index.php getMyInfo SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: 灵当
 product: 灵当CRM
 published: '2025-03-14'
 poc: Not yet public

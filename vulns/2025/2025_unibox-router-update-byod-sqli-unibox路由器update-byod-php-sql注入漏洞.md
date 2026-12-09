@@ -3,6 +3,7 @@ title: 'unibox-router-update-byod-sqli: Unibox路由器update_byod.php-SQL注入
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Unibox路由器
 published: '2025-08-01'
 poc: Public

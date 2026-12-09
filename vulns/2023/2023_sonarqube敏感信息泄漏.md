@@ -3,6 +3,7 @@ title: SonarQube敏感信息泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: sonarsource
 product: SonarQube
 published: '2023-07-06'
 poc: Not yet public

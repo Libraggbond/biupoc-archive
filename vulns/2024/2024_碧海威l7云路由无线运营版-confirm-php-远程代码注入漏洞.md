@@ -3,6 +3,7 @@ title: 碧海威L7云路由无线运营版 confirm.php 远程代码注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 碧海威L7云路由无线运营版
 published: '2024-07-04'
 poc: Not yet public

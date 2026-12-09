@@ -3,6 +3,7 @@ title: 'collibra-properties: Collibra Properties Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Collibra Properties
 published: '2025-08-01'
 poc: Public

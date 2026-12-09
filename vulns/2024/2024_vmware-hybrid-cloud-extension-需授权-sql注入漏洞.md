@@ -3,6 +3,7 @@ title: VMware Hybrid Cloud Extension 需授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: vmware
 product: VMware Hybrid Cloud Extension
 published: '2024-10-17'
 poc: Not yet public

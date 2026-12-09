@@ -3,6 +3,7 @@ title: 'thinkphp-50x-arbitrary-file-read: Thinkphp 5.x Arbitrary file read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Thinkphp 5.x
 published: '2025-08-01'
 poc: Public

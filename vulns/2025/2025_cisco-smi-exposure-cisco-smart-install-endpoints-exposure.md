@@ -3,6 +3,7 @@ title: 'cisco-smi-exposure: Cisco Smart Install Endpoints Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: cisco
 product: Cisco Smart Install
 published: '2025-08-01'
 poc: Public

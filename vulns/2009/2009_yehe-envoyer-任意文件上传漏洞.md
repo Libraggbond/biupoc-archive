@@ -3,6 +3,7 @@ title: Yehe 'envoyer' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Yehe
 published: '2009-04-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'stripe-secret-key: Stripe Secret Key Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ithemes
 product: Stripe
 published: '2025-08-01'
 poc: Public

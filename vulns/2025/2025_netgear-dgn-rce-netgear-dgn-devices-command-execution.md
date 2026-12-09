@@ -3,6 +3,7 @@ title: 'netgear-dgn-rce: Netgear DGN Devices - Command Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: netgear
 product: Netgear DGN
 published: '2025-08-01'
 poc: Public

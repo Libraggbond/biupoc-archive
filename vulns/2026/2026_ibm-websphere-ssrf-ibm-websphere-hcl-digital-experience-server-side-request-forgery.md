@@ -3,6 +3,7 @@ title: 'ibm-websphere-ssrf: IBM WebSphere HCL Digital Experience - Server-Side R
 cve: ''
 severity: 高危
 type: ''
+vendor: ibm
 product: IBM WebSphere HCL Digital Experience
 published: '2026-08-18'
 poc: Public

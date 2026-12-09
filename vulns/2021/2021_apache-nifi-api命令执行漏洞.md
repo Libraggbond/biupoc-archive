@@ -3,6 +3,7 @@ title: Apache NiFi Api命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: apache
 product: Apache NiFi
 published: '2021-01-19'
 poc: Not yet public

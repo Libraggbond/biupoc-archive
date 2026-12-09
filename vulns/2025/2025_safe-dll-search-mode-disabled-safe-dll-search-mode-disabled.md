@@ -3,6 +3,7 @@ title: 'safe-dll-search-mode-disabled: Safe DLL Search Mode Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Safe DLL Search Mode Disabled
 published: '2025-08-01'
 poc: Public

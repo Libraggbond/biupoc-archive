@@ -3,6 +3,7 @@ title: FH-Admin 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: FH-Admin
 published: '2024-12-13'
 poc: Not yet public

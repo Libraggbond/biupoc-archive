@@ -3,6 +3,7 @@ title: 'eks-cluster-logging: Kubernetes Cluster Logging'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: eks-cluster-logging
 published: '2025-08-01'
 poc: Public

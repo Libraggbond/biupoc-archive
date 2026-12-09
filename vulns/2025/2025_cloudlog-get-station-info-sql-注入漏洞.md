@@ -3,6 +3,7 @@ title: Cloudlog get_station_info SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: magicbug
 product: Cloudlog
 published: '2025-03-12'
 poc: Not yet public

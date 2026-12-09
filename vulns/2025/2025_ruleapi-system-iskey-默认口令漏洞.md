@@ -3,6 +3,7 @@ title: RuleApi /system/isKey 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: RuleApi
 published: '2025-01-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-config-setup: WordPress Setup Configuration'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2025-08-01'
 poc: Public

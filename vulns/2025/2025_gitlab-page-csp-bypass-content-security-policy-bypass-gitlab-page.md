@@ -3,6 +3,7 @@ title: 'gitlab-page-csp-bypass: Content-Security-Policy Bypass - GitLab Page'
 cve: ''
 severity: 中危
 type: ''
+vendor: gitlab
 product: gitlab page csp bypass
 published: '2025-08-01'
 poc: Public

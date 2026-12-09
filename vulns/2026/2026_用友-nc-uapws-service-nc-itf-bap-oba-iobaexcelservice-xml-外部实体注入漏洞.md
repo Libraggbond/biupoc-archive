@@ -3,6 +3,7 @@ title: 用友 NC /uapws/service/nc.itf.bap.oba.IObaExcelService XML 外部实体
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 用友
 product: 用友NC
 published: '2026-04-30'
 poc: Not yet public

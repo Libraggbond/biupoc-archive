@@ -3,6 +3,7 @@ title: 西软云XMS /FoxhisFileServer/action 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 西软云XMS
 published: '2025-11-21'
 poc: Public

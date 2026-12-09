@@ -3,6 +3,7 @@ title: pkpm管理系统 FileUploadHandler.ashx 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: pkpm管理系统
 published: '2023-11-29'
 poc: Not yet public

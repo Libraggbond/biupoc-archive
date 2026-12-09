@@ -3,6 +3,7 @@ title: 'azure-storage-public-access: Azure Storage Publicly Accessible Web Conta
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: azure-storage-public-access
 published: '2025-08-01'
 poc: Public

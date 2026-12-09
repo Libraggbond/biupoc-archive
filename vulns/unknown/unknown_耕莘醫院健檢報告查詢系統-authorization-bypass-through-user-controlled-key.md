@@ -3,6 +3,7 @@ title: 耕莘醫院健檢報告查詢系統 - Authorization Bypass Through User-
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 耕莘醫院健檢報告查詢系統
 published: ''
 poc: Not yet public

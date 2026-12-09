@@ -3,6 +3,7 @@ title: 'kesion-edu-check-order-sqli: 科汛新职教网校系统KesionEDU CheckO
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: KesionEDU
 published: '2025-08-01'
 poc: Public

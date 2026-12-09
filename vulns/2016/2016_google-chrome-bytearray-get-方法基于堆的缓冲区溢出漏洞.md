@@ -3,6 +3,7 @@ title: Google Chrome ‘ByteArray::Get’方法基于堆的缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Google Chrome
 published: '2016-07-24'
 poc: Not yet public

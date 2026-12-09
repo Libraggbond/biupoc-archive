@@ -3,6 +3,7 @@ title: IBM Cloud Pak for Security 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: IBM Cloud Pak for Security
 published: '2024-02-18'
 poc: Not yet public

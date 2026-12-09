@@ -3,6 +3,7 @@ title: 致远A8 component.do 存在认证绕过导致远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证,远程命令执行
+vendor: 致远
 product: 致远A8
 published: '2024-06-28'
 poc: Not yet public

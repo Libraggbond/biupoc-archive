@@ -3,6 +3,7 @@ title: 九思 OA wap.do 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 九思
 product: 九思OA
 published: '2023-10-23'
 poc: Public

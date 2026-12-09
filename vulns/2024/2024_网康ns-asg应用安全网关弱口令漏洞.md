@@ -3,6 +3,7 @@ title: 网康NS-ASG应用安全网关弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 网康
 product: 网康NS-ASG应用安全网关
 published: '2024-11-12'
 poc: Not yet public

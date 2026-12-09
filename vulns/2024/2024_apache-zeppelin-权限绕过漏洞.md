@@ -3,6 +3,7 @@ title: Apache Zeppelin 权限绕过漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: apache
 product: Apache Zeppelin
 published: '2024-04-10'
 poc: Not yet public

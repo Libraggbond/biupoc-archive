@@ -3,6 +3,7 @@ title: 黄药师药业管理软件 /XSDService.asmx GetPdaTable SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: ''
 product: 黄药师药业管理软件
 published: '2025-03-14'
 poc: Not yet public

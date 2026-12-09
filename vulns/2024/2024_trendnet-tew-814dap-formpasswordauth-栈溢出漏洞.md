@@ -3,6 +3,7 @@ title: TRENDnet TEW-814DAP formPasswordAuth 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: TRENDnet TEW-814DAP
 published: '2024-07-04'
 poc: Not yet public

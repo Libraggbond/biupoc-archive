@@ -3,6 +3,7 @@ title: 'rdp-drive-redirection-allowed: Remote Desktop Users Can Redirect Drives'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Remote Desktop
 published: '2025-08-01'
 poc: Public

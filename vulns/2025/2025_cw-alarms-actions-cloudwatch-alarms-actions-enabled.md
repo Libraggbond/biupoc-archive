@@ -3,6 +3,7 @@ title: 'cw-alarms-actions: CloudWatch Alarms Actions Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CloudWatch Alarms Actions
 published: '2025-08-01'
 poc: Public

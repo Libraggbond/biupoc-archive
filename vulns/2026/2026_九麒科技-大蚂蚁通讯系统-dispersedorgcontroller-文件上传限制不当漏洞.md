@@ -3,6 +3,7 @@ title: 九麒科技 大蚂蚁通讯系统 DispersedOrgController 文件上传限
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 九麒科技大蚂蚁通讯系统
 published: '2026-02-26'
 poc: Not yet public

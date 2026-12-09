@@ -3,6 +3,7 @@ title: EVOLUCARE ECSimage命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: ECSimage
 published: '2022-02-23'
 poc: Not yet public

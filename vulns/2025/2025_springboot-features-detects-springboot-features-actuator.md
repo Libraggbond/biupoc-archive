@@ -3,6 +3,7 @@ title: 'springboot-features: Detects Springboot Features Actuator'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot-features
 published: '2025-08-01'
 poc: Public

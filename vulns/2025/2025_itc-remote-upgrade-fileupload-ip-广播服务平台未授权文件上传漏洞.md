@@ -3,6 +3,7 @@ title: 'itc-remote-upgrade-fileupload: IP 广播服务平台未授权文件上�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: itc-remote-upgrade-fileupload
 published: '2025-08-01'
 poc: Public

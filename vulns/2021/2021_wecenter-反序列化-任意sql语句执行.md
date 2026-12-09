@@ -3,6 +3,7 @@ title: wecenter-反序列化/任意SQL语句执行
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: ''
 product: wecenter
 published: '2021-01-19'
 poc: Not yet public

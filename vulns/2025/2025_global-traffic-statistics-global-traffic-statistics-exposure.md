@@ -3,6 +3,7 @@ title: 'global-traffic-statistics: Global Traffic Statistics Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: f5
 product: global traffic statistics
 published: '2025-08-01'
 poc: Public

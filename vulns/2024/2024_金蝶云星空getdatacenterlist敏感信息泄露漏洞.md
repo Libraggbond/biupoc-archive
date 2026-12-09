@@ -3,6 +3,7 @@ title: 金蝶云星空GetDataCenterList敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 金蝶
 product: 金蝶云星空
 published: '2024-07-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'cpas-managment-sqli: CPAS Management System - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CPAS Management System
 published: '2025-08-01'
 poc: Public

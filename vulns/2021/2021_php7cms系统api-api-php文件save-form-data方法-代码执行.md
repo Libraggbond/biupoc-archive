@@ -3,6 +3,7 @@ title: php7cms系统Api/Api.php文件save_form_data方法-代码执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

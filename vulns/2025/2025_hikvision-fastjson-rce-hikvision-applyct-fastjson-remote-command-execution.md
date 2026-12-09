@@ -3,6 +3,7 @@ title: 'hikvision-fastjson-rce: HIKVISION applyCT Fastjson - Remote Command Exec
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: hikvision fastjson
 published: '2025-08-01'
 poc: Public

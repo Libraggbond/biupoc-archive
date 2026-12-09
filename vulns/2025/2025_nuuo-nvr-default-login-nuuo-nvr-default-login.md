@@ -3,6 +3,7 @@ title: 'nuuo-nvr-default-login: NUUO NVR - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NUUO NVR
 published: '2025-08-01'
 poc: Public

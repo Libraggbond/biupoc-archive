@@ -3,6 +3,7 @@ title: 同享TXEHR V15人力管理管理平台GetActivexConnector存在信息泄
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: TXEHR
 published: '2024-10-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: H3C Magic R200 HOST 栈缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H3C Magic R200
 published: '2024-02-22'
 poc: Not yet public

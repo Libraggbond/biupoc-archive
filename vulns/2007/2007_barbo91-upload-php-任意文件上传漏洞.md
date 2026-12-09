@@ -3,6 +3,7 @@ title: Barbo91 upload.php 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Barbo91
 published: '2007-09-08'
 poc: Not yet public

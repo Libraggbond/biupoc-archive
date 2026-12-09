@@ -3,6 +3,7 @@ title: 'youshuju-cpas-downplus-fileread: 优数据CPAS DownPlus文件读取漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 优数据CPAS DownPlus
 published: '2025-08-01'
 poc: Public

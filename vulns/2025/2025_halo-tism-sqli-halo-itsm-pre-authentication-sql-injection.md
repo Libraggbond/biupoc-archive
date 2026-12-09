@@ -3,6 +3,7 @@ title: 'halo-tism-sqli: Halo ITSM - Pre-Authentication SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Halo ITSM
 published: '2025-08-01'
 poc: Public

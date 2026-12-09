@@ -3,6 +3,7 @@ title: 'unauth-munin: Munin Monitoring Dashboard - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Munin Monitoring Dashboard
 published: '2025-12-12'
 poc: Public

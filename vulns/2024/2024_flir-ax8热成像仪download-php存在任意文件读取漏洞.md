@@ -3,6 +3,7 @@ title: FLIR-AX8热成像仪download.php存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: FLIR AX8
 published: '2024-10-08'
 poc: Public

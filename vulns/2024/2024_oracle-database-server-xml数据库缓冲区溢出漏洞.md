@@ -3,6 +3,7 @@ title: Oracle Database Server XML数据库缓冲区溢出漏洞
 cve: ''
 severity: ''
 type: ''
+vendor: oracle
 product: Oracle
 published: '2024-01-18'
 poc: Not yet public

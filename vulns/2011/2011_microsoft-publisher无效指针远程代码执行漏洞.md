@@ -3,6 +3,7 @@ title: Microsoft Publisher无效指针远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft Publisher
 published: '2011-12-14'
 poc: Not yet public

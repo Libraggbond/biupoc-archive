@@ -3,6 +3,7 @@ title: 海康威视教育综合安防管理系统 /portal/conf/config.properties
 cve: ''
 severity: 中危
 type: 信息泄露,HW-2024
+vendor: 海康威视
 product: 海康威视
 published: '2024-08-15'
 poc: Not yet public

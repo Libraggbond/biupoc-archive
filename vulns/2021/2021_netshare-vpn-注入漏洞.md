@@ -3,6 +3,7 @@ title: Netshare VPN-注入漏洞
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: ''
 product: Netshare VPN
 published: '2021-01-19'
 poc: Not yet public

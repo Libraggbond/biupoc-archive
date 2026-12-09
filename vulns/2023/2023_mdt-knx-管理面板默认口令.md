@@ -3,6 +3,7 @@ title: MDT KNX 管理面板默认口令
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: MDT KNX
 published: '2023-06-08'
 poc: Not yet public

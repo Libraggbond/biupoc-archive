@@ -3,6 +3,7 @@ title: Microsoft SharePoint 安全漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: sharepoint_server
 published: '2023-07-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和OA ModifyPwd.ashx XML实体注入漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 金和
 product: 金和OA
 published: '2025-02-12'
 poc: Not yet public

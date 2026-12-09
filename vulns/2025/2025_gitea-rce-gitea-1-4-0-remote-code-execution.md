@@ -3,6 +3,7 @@ title: 'gitea-rce: Gitea 1.4.0 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: gitea
 product: Gitea
 published: '2025-08-01'
 poc: Public

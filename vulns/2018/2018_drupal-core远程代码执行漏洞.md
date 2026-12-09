@@ -3,6 +3,7 @@ title: Drupal Core远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: drupal
 product: Drupal
 published: '2018-08-06'
 poc: Not yet public

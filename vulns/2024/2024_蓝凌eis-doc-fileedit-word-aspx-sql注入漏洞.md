@@ -3,6 +3,7 @@ title: 蓝凌EIS doc_fileedit_word.aspx sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2024-07-31'
 poc: Not yet public

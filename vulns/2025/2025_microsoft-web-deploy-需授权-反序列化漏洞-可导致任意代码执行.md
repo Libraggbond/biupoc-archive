@@ -3,6 +3,7 @@ title: Microsoft Web Deploy 需授权 反序列化漏洞 可导致任意代码�
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Microsoft Web Deploy
 published: '2025-09-09'
 poc: Not yet public

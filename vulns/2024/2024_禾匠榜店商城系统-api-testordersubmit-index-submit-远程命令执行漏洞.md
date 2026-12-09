@@ -3,6 +3,7 @@ title: 禾匠榜店商城系统 api/testOrderSubmit/index/submit 远程命令执
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 禾匠榜店商城系统
 published: '2024-04-19 18:09:37'
 poc: Not yet public

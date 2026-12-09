@@ -3,6 +3,7 @@ title: 世纪信通管理系统 DownLoadFiles.ashx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 世纪信通管理系统
 published: '2024-05-17'
 poc: Not yet public

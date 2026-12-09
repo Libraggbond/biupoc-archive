@@ -3,6 +3,7 @@ title: 关于NC系统upload接口filename和billitem参数的任意文件上传�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2026-06-08'
 poc: Not yet public

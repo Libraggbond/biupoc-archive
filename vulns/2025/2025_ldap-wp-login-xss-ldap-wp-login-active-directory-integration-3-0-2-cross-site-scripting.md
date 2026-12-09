@@ -3,6 +3,7 @@ title: 'ldap-wp-login-xss: Ldap WP Login / Active Directory Integration < 3.0.2 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Ldap WP Login
 published: '2025-08-01'
 poc: Public

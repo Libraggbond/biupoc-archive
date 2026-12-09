@@ -3,6 +3,7 @@ title: 'gradio-file-redirect: Gradio - Open Redirect'
 cve: ''
 severity: 低危
 type: ''
+vendor: gradio
 product: Gradio
 published: '2026-02-27'
 poc: Public

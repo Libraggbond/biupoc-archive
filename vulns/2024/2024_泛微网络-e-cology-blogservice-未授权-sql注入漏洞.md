@@ -3,6 +3,7 @@ title: 泛微网络 E-cology BlogService 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: E-cology
 published: '2024-08-22'
 poc: Not yet public

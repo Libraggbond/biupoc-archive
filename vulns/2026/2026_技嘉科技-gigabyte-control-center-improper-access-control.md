@@ -3,6 +3,7 @@ title: 技嘉科技｜Gigabyte Control Center - Improper Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Gigabyte Control Center
 published: '2026-07-13'
 poc: Not yet public

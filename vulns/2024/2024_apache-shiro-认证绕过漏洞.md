@@ -3,6 +3,7 @@ title: Apache Shiro 认证绕过漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Shiro
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'pbootcms-database-file-download: Pbootcms Database File Download'
 cve: ''
 severity: 高危
 type: ''
+vendor: pbootcms
 product: pbootcms
 published: '2025-09-01'
 poc: Not yet public

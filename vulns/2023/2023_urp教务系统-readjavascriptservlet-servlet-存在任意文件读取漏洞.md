@@ -3,6 +3,7 @@ title: URP教务系统 ReadJavaScriptServlet Servlet 存在任意文件读取漏
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: URP教务系统
 published: '2023-03-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 云匣子系统 /ssoToolReport 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 云匣子系统
 published: '2024-09-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Open Automation Software REST API 认证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: Open Automation Software
 published: '2024-02-22'
 poc: Not yet public

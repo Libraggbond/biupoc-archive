@@ -3,6 +3,7 @@ title: 创捷驾校系统admin_addFlashType.aspx页面pid参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 创捷驾校系统
 published: '2021-01-19'
 poc: Not yet public

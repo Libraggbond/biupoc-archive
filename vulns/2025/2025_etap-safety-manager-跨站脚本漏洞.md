@@ -3,6 +3,7 @@ title: ETAP Safety Manager 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: ETAP Safety Manager
 published: '2025-12-31'
 poc: Not yet public

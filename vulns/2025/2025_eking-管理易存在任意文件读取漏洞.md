@@ -3,6 +3,7 @@ title: EKing-管理易存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: EKing管理易
 published: '2025-03-18'
 poc: Not yet public

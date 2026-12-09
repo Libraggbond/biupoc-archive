@@ -3,6 +3,7 @@ title: H3C-iMC智能管理中心 /imc/dc3dtopo/dc2dtopo/autoDeploy.xhtml 代码�
 cve: ''
 severity: 严重
 type: 命令执行,HW-2024
+vendor: ''
 product: H3C iMC
 published: '2024-08-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Tp-link Tapo C200 命令注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: tp-link
 product: tapo_c200
 published: '2022-03-10'
 poc: Not yet public

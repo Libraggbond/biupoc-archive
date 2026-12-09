@@ -3,6 +3,7 @@ title: 'gcloud-vertexai-idle-shutdown: Idle Shutdown Not Enabled for Vertex AI N
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud vertex ai idle shutdown
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'nsfocus-sas-getfile-readfile: 绿盟 SAS堡垒机 GetFile 任意文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: 绿盟
 product: 绿盟SAS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 睿贝外贸ERP /appPatchDownLoad 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 睿贝外贸ERP
 published: '2024-11-15'
 poc: Not yet public

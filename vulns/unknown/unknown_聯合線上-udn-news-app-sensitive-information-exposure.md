@@ -3,6 +3,7 @@ title: 聯合線上 udn News App - Sensitive Information Exposure
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 聯合線上udn News App
 published: ''
 poc: Not yet public

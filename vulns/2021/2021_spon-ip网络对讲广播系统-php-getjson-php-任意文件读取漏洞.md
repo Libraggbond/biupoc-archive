@@ -3,6 +3,7 @@ title: SPON IP网络对讲广播系统 /php/getjson.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: SPON IP
 published: '2021-08-26'
 poc: Not yet public

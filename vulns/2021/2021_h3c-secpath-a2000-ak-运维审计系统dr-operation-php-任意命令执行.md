@@ -3,6 +3,7 @@ title: H3C SecPath A2000-AK 运维审计系统dr_operation.php 任意命令执�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: H3C SecPath A2000-AK
 published: '2021-10-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-access-approval-not-enabled: Access Approval Not Enabled in GCP P
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

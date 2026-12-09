@@ -3,6 +3,7 @@ title: 关于YonBIP的MA2.7移动管理系统漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: YonBIP
 published: '2025-03-10'
 poc: Not yet public

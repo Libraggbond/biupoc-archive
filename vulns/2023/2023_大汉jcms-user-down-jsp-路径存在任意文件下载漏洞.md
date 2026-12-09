@@ -3,6 +3,7 @@ title: 大汉JCMS /user/down.jsp 路径存在任意文件下载漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: Dahan JCMS
 published: '2023-03-23'
 poc: Not yet public

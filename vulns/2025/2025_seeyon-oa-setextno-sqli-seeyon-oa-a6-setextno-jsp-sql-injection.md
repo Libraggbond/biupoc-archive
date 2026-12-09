@@ -3,6 +3,7 @@ title: 'seeyon-oa-setextno-sqli: Seeyon OA A6 setextno.jsp - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Seeyon OA
 published: '2025-08-01'
 poc: Public

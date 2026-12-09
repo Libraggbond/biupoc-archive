@@ -3,6 +3,7 @@ title: 指挥调度平台/custom/zx/upload.php任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 指挥调度平台
 published: '2022-03-08'
 poc: Not yet public

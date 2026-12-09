@@ -3,6 +3,7 @@ title: 任我行协同CRM普及版 /crm/api/OpenApi/CommonDict/Edit SQL 注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 任我行协同CRM普及版
 published: '2024-11-21'
 poc: Not yet public

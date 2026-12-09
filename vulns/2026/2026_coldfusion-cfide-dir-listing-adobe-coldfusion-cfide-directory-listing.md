@@ -3,6 +3,7 @@ title: 'coldfusion-cfide-dir-listing: Adobe ColdFusion CFIDE - Directory Listing
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: coldfusion
 published: '2026-01-24'
 poc: Public

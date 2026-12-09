@@ -3,6 +3,7 @@ title: 'gcloud-postgresql-log-disconnections-unenabled: Log Disconnections Flag 
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: PostgreSQL
 published: '2025-08-01'
 poc: Public

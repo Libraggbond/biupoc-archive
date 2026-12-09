@@ -3,6 +3,7 @@ title: 桓基科技 C&Cm@il - Stored Cross-Site Scripting
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 桓基科技C&Cm@il
 published: ''
 poc: Not yet public

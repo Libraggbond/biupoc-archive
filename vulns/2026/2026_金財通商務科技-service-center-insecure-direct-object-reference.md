@@ -3,6 +3,7 @@ title: 金財通商務科技｜Service Center - Insecure Direct Object Reference
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 金財通商務科技Service Center
 published: '2026-05-29'
 poc: Not yet public

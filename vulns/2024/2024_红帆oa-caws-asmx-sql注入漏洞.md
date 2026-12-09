@@ -3,6 +3,7 @@ title: 红帆OA CAWS.asmx SQL注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: 红帆
 product: 红帆OA
 published: '2024-01-25'
 poc: Not yet public

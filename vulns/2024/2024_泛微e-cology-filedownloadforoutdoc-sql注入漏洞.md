@@ -3,6 +3,7 @@ title: 泛微e-cology FileDownloadForOutDoc SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微ecology
 published: '2024-02-07'
 poc: Not yet public

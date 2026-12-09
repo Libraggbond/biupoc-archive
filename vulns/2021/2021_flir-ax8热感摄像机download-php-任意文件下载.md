@@ -3,6 +3,7 @@ title: FLIR-AX8热感摄像机download.php-任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: FLIR AX8
 published: '2021-01-19'
 poc: Not yet public

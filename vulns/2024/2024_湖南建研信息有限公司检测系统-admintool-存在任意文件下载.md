@@ -3,6 +3,7 @@ title: 湖南建研信息有限公司检测系统 admintool 存在任意文件�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 湖南建研信息有限公司检测系统admintool
 published: '2024-08-09'
 poc: Not yet public

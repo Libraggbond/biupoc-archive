@@ -3,6 +3,7 @@ title: 红帆OA jssrmyy.asmx SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 红帆
 product: 红帆OA
 published: '2023-10-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友畅捷通-TPlus系统 /tplus/ajaxpro/Ufida.T.SM.UIP.UA.AddressSetti
 cve: ''
 severity: 高危
 type: 服务器端请求伪造,HW-2025
+vendor: 用友
 product: 用友畅捷通TPlus系统
 published: '2025-07-03'
 poc: Not yet public

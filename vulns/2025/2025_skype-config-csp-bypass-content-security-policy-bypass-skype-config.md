@@ -3,6 +3,7 @@ title: 'skype-config-csp-bypass: Content-Security-Policy Bypass - Skype Config'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: skype-config-csp-bypass
 published: '2025-08-01'
 poc: Public

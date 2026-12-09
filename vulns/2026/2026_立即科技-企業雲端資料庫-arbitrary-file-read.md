@@ -3,6 +3,7 @@ title: 立即科技｜企業雲端資料庫 - Arbitrary File Read
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-09'
 poc: Not yet public

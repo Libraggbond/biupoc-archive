@@ -3,6 +3,7 @@ title: JumpServer未授权访问命令执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: fit2cloud
 product: JumpServer
 published: '2021-03-11'
 poc: Not yet public

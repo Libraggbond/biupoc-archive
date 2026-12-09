@@ -3,6 +3,7 @@ title: 'php-fpm-status: PHP-FPM Status'
 cve: ''
 severity: ''
 type: ''
+vendor: php
 product: php-fpm
 published: '2025-08-01'
 poc: Public

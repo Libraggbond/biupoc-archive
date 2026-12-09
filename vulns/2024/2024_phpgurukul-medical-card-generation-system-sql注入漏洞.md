@@ -3,6 +3,7 @@ title: PHPGurukul Medical Card Generation System SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2024-10-28'
 poc: Not yet public

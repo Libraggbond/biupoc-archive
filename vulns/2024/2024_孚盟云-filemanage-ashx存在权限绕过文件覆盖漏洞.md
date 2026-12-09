@@ -3,6 +3,7 @@ title: 孚盟云 FileManage.ashx存在权限绕过文件覆盖漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: 孚盟云
 product: 孚盟云
 published: '2024-04-16'
 poc: Not yet public

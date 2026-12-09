@@ -3,6 +3,7 @@ title: 孚盟云TfrmUserCustomStruct.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云
 published: '2024-04-11'
 poc: Not yet public

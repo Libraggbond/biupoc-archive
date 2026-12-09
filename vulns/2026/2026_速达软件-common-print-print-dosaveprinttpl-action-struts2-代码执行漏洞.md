@@ -3,6 +3,7 @@ title: 速达软件 /common/print/print!doSavePrintTpl.action Struts2 代码执�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 速达软件
 published: '2026-06-25'
 poc: Not yet public

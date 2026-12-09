@@ -3,6 +3,7 @@ title: 'livebos-file-read: LiveBOS ShowImage.do - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: LiveBOS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'json-server: Json Server'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Json Server
 published: '2025-08-01'
 poc: Public

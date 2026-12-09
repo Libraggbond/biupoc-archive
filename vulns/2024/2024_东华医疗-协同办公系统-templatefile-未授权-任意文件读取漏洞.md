@@ -3,6 +3,7 @@ title: 东华医疗 协同办公系统 templateFile 未授权 任意文件读取
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 东华医疗 协同办公系统
 published: '2024-08-20'
 poc: Not yet public

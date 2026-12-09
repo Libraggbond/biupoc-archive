@@ -3,6 +3,7 @@ title: 思科路由器Cisco Router URI 路径存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: cisco
 product: Cisco Router
 published: '2023-03-21'
 poc: Not yet public

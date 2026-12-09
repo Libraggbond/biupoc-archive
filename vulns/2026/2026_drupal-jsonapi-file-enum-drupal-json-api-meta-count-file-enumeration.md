@@ -3,6 +3,7 @@ title: 'drupal-jsonapi-file-enum: Drupal JSON:API meta.count - File Enumeration'
 cve: ''
 severity: 中危
 type: ''
+vendor: drupal
 product: ''
 published: '2026-12-04'
 poc: Public

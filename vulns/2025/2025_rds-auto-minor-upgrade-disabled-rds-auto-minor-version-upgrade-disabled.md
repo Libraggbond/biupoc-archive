@@ -3,6 +3,7 @@ title: 'rds-auto-minor-upgrade-disabled: RDS Auto Minor Version Upgrade - Disabl
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RDS Auto Minor Version Upgrade
 published: '2025-08-01'
 poc: Public

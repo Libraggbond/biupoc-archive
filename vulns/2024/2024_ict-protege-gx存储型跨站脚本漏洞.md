@@ -3,6 +3,7 @@ title: ICT Protege GX存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ICT Protege GX
 published: '2024-02-22'
 poc: Not yet public

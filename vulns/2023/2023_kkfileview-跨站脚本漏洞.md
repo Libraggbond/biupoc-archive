@@ -3,6 +3,7 @@ title: kkFileView 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: keking
 product: kkFileView
 published: '2023-02-02'
 poc: Not yet public

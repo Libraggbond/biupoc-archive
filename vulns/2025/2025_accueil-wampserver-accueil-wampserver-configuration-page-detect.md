@@ -3,6 +3,7 @@ title: 'accueil-wampserver: Accueil WAMPSERVER Configuration Page - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: wampserver
 product: WampServer
 published: '2025-08-01'
 poc: Public

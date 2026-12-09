@@ -3,6 +3,7 @@ title: IBOS企业协同管理软件 uploadimage 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: IBOS企业协同管理软件
 published: '2025-02-28'
 poc: Not yet public

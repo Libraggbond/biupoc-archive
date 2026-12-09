@@ -3,6 +3,7 @@ title: 宝兰德 BES AppServer Spark服务 存在未授权反序列化漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: BESAAppServerSpark
 published: '2024-11-18'
 poc: Not yet public

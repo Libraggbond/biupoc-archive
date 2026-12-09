@@ -3,6 +3,7 @@ title: Huawei VPN umweb 接口任意文件读取漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: 华为
 product: Huawei VPN
 published: '2025-05-30'
 poc: Not yet public

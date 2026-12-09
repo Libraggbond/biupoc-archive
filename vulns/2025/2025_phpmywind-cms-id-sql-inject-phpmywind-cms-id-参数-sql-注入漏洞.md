@@ -3,6 +3,7 @@ title: 'phpmywind-cms-id-sql-inject: PHPMyWind CMS id 参数 SQL 注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: phpmywind cms
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 企望制造ERP系统 comboxstore 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 企望制造ERP系统
 published: '2024-06-21 17:37:44'
 poc: Not yet public

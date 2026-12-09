@@ -3,6 +3,7 @@ title: 'k8s-missing-network-policies: Check for Missing Network Policies in Kube
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: ASUS RT-AX55 - command injection - 2
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS RT-AX55
 published: ''
 poc: Not yet public

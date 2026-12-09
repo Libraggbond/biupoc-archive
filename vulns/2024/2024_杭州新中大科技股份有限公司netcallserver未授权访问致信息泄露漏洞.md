@@ -3,6 +3,7 @@ title: 杭州新中大科技股份有限公司netcallServer未授权访问致信
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: netcallServer
 published: '2024-10-11'
 poc: Not yet public

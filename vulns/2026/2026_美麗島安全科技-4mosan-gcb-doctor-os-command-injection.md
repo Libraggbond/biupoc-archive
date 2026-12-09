@@ -3,6 +3,7 @@ title: 美麗島安全科技｜4MOSAn GCB Doctor - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 4MOSAn GCB Doctor
 published: '2026-08-24'
 poc: Not yet public

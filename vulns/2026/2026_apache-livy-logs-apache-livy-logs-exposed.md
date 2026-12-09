@@ -3,7 +3,8 @@ title: 'apache-livy-logs: Apache Livy - Logs Exposed'
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: apache
+product: livy
 published: '2026-09-16'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：livy
 - **收录日期**：2026-09-16
 - **PoC 状态**：Public
 

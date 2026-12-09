@@ -3,6 +3,7 @@ title: 亿赛通 电子文档安全管理系统 SecureUsbConnection 未授权 �
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-08-13'
 poc: Not yet public

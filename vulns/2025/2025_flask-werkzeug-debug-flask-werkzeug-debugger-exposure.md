@@ -3,6 +3,7 @@ title: 'flask-werkzeug-debug: Flask Werkzeug Debugger Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: palletsprojects
 product: Flask Werkzeug Debug
 published: '2025-08-01'
 poc: Public

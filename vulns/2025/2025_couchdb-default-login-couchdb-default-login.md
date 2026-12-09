@@ -3,6 +3,7 @@ title: 'couchdb-default-login: CouchDB - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: CouchDB
 published: '2025-08-01'
 poc: Public

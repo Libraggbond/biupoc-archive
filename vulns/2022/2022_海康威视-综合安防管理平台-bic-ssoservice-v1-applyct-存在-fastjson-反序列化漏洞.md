@@ -3,6 +3,7 @@ title: 海康威视-综合安防管理平台 /bic/ssoService/v1/applyCT 存在 F
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 海康威视
 product: 海康威视
 published: '2022-11-17'
 poc: Not yet public

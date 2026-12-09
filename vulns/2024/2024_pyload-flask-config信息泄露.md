@@ -3,6 +3,7 @@ title: pyLoad Flask Config信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: pyload
 product: Pyload
 published: '2024-02-19'
 poc: Not yet public

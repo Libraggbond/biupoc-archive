@@ -3,6 +3,7 @@ title: 'detect-drone-config: Drone - Configuration Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Drone
 published: '2025-08-01'
 poc: Public

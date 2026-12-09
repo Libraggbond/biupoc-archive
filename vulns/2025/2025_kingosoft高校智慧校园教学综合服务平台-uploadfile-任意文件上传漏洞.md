@@ -3,6 +3,7 @@ title: KINGOSOFT高校智慧校园教学综合服务平台 uploadfile 任意文�
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: ''
 product: 高校智慧校园教学综合服务平台
 published: '2025-10-17'
 poc: Public

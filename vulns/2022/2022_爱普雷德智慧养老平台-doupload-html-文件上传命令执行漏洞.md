@@ -3,6 +3,7 @@ title: 爱普雷德智慧养老平台 doupload.html 文件上传命令执行漏�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 爱普雷德智慧养老平台
 published: '2022-05-05'
 poc: Not yet public

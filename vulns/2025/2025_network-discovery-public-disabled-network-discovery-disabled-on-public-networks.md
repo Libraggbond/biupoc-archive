@@ -3,6 +3,7 @@ title: 'network-discovery-public-disabled: Network Discovery Disabled on Public 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: network-discovery-public-disabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'dns-rebinding: DNS Rebinding Attack'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: DNS Rebinding
 published: '2025-08-01'
 poc: Public

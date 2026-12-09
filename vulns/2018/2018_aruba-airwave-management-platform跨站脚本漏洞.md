@@ -3,6 +3,7 @@ title: Aruba AirWave Management Platform跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: airwave
 published: '2018-08-06'
 poc: Not yet public

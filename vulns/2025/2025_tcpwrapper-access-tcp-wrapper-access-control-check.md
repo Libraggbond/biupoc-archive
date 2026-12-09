@@ -3,6 +3,7 @@ title: 'tcpwrapper-access: TCP Wrapper Access Control Check'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: tcpwrapper
 published: '2025-08-01'
 poc: Public

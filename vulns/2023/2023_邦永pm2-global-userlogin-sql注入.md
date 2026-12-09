@@ -3,6 +3,7 @@ title: 邦永PM2 Global_UserLogin sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 邦永PM2
 published: '2023-11-23'
 poc: Not yet public

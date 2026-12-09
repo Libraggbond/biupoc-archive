@@ -3,6 +3,7 @@ title: Avcon综合管理平台 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Avcon综合管理平台
 published: '2023-11-21'
 poc: Not yet public

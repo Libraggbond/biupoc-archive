@@ -3,6 +3,7 @@ title: 满客宝智慧食堂管理系统 downloadProviderFile 存在任意文件
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 满客宝智慧食堂管理系统
 published: '2024-04-30'
 poc: Not yet public

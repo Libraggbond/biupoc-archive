@@ -3,6 +3,7 @@ title: ASUS RT-AC86U - Improper Input Validation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS RT-AC86U
 published: ''
 poc: Not yet public

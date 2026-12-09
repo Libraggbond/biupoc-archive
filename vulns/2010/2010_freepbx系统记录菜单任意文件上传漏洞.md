@@ -3,6 +3,7 @@ title: FreePBX系统记录菜单任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: sangoma
 product: FreePBX
 published: '2010-09-29'
 poc: Not yet public

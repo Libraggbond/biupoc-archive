@@ -3,6 +3,7 @@ title: 关于用友GRP-U8Cloud产品存在前台无条件远程命令执行漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8Cloud
 published: '2026-07-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: RUNC < 1.0-RC6 /PROC/SELF/EXE 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: RUNC
 published: '2019-02-12'
 poc: Not yet public

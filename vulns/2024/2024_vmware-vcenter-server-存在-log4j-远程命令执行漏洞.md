@@ -3,6 +3,7 @@ title: VMware vCenter Server 存在 Log4j 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: vmware
 product: VMware vCenter Server
 published: '2024-02-18 10:58:16'
 poc: Not yet public

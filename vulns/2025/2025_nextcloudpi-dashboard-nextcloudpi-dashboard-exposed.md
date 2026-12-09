@@ -3,6 +3,7 @@ title: 'nextcloudpi-dashboard: NextcloudPi Dashboard - Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: nextcloud
 product: NextcloudPi Dashboard
 published: '2025-08-01'
 poc: Public

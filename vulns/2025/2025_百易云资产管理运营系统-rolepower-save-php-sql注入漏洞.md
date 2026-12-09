@@ -3,6 +3,7 @@ title: 百易云资产管理运营系统 rolePower.save.php SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 百易
 product: 百易云资产管理运营系统
 published: '2025-07-17'
 poc: Not yet public

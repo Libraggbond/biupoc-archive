@@ -3,6 +3,7 @@ title: 'worksites-takeover: Worksites Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Worksites Takeover
 published: '2025-08-01'
 poc: Public

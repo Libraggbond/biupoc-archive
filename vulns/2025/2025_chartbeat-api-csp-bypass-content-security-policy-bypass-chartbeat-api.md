@@ -3,6 +3,7 @@ title: 'chartbeat-api-csp-bypass: Content-Security-Policy Bypass - Chartbeat API
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: chartbeat-api-csp-bypass
 published: '2025-08-01'
 poc: Public

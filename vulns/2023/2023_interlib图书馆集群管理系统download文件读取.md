@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统download文件读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: Interlib图书馆集群管理系统
 published: '2023-10-22'
 poc: Not yet public

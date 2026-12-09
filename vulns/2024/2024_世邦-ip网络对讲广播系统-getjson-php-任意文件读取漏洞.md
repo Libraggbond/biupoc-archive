@@ -3,6 +3,7 @@ title: 世邦 IP网络对讲广播系统 getjson.php 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 世邦IP网络对讲广播系统
 published: '2024-07-18'
 poc: Not yet public

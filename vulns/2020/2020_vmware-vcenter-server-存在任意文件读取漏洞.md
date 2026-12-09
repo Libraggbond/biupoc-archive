@@ -3,6 +3,7 @@ title: VMware vCenter Server 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: vmware
 product: VMware vCenter Server
 published: '2020-04-10'
 poc: Not yet public

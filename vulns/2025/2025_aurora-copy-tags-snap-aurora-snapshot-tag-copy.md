@@ -3,6 +3,7 @@ title: 'aurora-copy-tags-snap: Aurora Snapshot Tag Copy'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: aurora-copy-tags-snap
 published: '2025-08-01'
 poc: Public

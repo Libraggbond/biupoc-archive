@@ -3,6 +3,7 @@ title: 'permissions-installer: Permissions Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: suse
 product: Permissions Installer
 published: '2025-08-01'
 poc: Public

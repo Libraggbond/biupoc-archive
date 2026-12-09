@@ -3,6 +3,7 @@ title: WordPress plugin Admin Cleanup 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: WordPress
 published: '2025-01-18'
 poc: Not yet public

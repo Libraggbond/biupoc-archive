@@ -3,6 +3,7 @@ title: 'gcloud-gke-transparent-encryption-disabled: GKE Clusters Without Inter-N
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud gke transparent encryption disabled
 published: '2025-08-01'
 poc: Public

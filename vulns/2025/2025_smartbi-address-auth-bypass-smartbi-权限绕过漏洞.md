@@ -3,6 +3,7 @@ title: 'smartbi-address-auth-bypass: Smartbi 权限绕过漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: smartbi
 product: Smartbi
 published: '2025-08-01'
 poc: Public

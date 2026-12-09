@@ -3,6 +3,7 @@ title: Adobe Reader / Acrobat存在未明整数溢出漏洞（CNVD-2013-05478）
 cve: ''
 severity: 高危
 type: 数字错误
+vendor: adobe
 product: acrobat_reader
 published: '2013-05-17'
 poc: Not yet public

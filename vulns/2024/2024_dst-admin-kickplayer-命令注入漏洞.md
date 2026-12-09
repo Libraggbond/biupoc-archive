@@ -3,6 +3,7 @@ title: Dst-admin kickPlayer 命令注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: dst-admin
 published: '2024-02-22'
 poc: Not yet public

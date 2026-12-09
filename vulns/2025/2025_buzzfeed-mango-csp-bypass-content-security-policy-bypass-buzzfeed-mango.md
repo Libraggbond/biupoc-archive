@@ -3,6 +3,7 @@ title: 'buzzfeed-mango-csp-bypass: Content-Security-Policy Bypass - BuzzFeed Man
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: buzzfeed mango
 published: '2025-08-01'
 poc: Public

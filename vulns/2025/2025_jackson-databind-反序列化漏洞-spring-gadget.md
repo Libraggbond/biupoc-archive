@@ -3,6 +3,7 @@ title: jackson-databind 反序列化漏洞（spring gadget）
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: spring
 product: jackson-databind
 published: '2025-01-07'
 poc: Not yet public

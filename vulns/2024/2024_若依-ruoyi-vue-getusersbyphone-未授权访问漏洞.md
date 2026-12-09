@@ -3,6 +3,7 @@ title: 若依-RuoYi-Vue getUsersByPhone 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ruoyi
 product: Vue
 published: '2024-11-19'
 poc: Not yet public

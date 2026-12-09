@@ -3,6 +3,7 @@ title: 'wp-widget-logic-fpd: WordPress Widget Logic - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: wp widget logic fpd
 published: '2026-01-08'
 poc: Public

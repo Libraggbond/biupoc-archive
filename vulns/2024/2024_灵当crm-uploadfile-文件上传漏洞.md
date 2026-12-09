@@ -3,6 +3,7 @@ title: 灵当crm /uploadfile 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2024
+vendor: 灵当
 product: 灵当crm
 published: '2024-10-12'
 poc: Not yet public

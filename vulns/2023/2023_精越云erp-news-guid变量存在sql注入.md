@@ -3,6 +3,7 @@ title: 精越云ERP News_Guid变量存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 精越云ERP
 published: '2023-04-21'
 poc: Not yet public

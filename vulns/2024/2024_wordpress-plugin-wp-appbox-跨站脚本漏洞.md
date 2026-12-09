@@ -3,6 +3,7 @@ title: WordPress plugin WP-Appbox 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WP-Appbox
 published: '2024-12-26'
 poc: Not yet public

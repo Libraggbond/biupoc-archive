@@ -3,6 +3,7 @@ title: 'vpc-flow-disabled: VPC Flow Log - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: VPC Flow Log
 published: '2025-08-01'
 poc: Public

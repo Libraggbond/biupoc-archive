@@ -3,6 +3,7 @@ title: 用友时空KSOA folderid 参数存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友时空KSOA
 published: '2026-02-12'
 poc: Not yet public

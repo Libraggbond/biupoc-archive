@@ -3,6 +3,7 @@ title: 'nodogsplash-lfi: Nodogsplash - Directory Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Nodogsplash
 published: '2026-08-18'
 poc: Public

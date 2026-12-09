@@ -3,6 +3,7 @@ title: ONVIF 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: ONVIF
 published: '2024-03-12'
 poc: Not yet public

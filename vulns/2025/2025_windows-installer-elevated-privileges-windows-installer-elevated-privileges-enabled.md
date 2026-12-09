@@ -3,6 +3,7 @@ title: 'windows-installer-elevated-privileges: Windows Installer Elevated Privil
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Windows Installer
 published: '2025-08-01'
 poc: Public

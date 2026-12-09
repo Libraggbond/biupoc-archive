@@ -3,6 +3,7 @@ title: 'notificationx-sqli: NotificationX < 2.3.12 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: wpdeveloper
 product: NotificationX
 published: '2025-08-01'
 poc: Public

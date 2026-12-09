@@ -3,6 +3,7 @@ title: 二一零零科技｜公文管理系統 - Authentication Bypass
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 二一零零科技公文管理系統
 published: ''
 poc: Not yet public

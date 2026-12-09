@@ -3,6 +3,7 @@ title: B-swiss 3 Digital Signage数据库泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: B-swiss 3 Digital Signage
 published: '2021-09-24'
 poc: Not yet public

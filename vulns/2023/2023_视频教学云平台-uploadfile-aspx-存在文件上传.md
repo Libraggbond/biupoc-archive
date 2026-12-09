@@ -3,6 +3,7 @@ title: 视频教学云平台 UploadFile.aspx 存在文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 视频教学云平台
 published: '2023-04-20'
 poc: Not yet public

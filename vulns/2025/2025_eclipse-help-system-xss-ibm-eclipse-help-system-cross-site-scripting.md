@@ -3,6 +3,7 @@ title: 'eclipse-help-system-xss: IBM Eclipse Help System - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IBM Eclipse Help System
 published: '2025-08-01'
 poc: Public

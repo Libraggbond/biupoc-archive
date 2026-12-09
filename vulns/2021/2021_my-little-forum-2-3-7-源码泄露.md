@@ -3,6 +3,7 @@ title: My Little Forum 2.3.7-源码泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: My Little Forum
 published: '2021-01-19'
 poc: Not yet public

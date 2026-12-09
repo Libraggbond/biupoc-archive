@@ -3,7 +3,8 @@ title: 'gritty-unauth-terminal: gritty Web Terminal - Unauthenticated Remote Cod
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: coderaiser
+product: gritty
 published: '2026-12-04'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：gritty
 - **收录日期**：2026-12-04
 - **PoC 状态**：Public
 

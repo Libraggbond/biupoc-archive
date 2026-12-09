@@ -3,6 +3,7 @@ title: 'virtualearth-dev-csp-bypass: Content-Security-Policy Bypass - Virtual Ea
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Virtual Earth Dev
 published: '2025-08-01'
 poc: Public

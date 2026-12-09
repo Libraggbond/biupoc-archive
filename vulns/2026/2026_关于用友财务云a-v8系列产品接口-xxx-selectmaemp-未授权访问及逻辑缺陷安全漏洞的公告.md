@@ -3,6 +3,7 @@ title: 关于用友财务云A++V8系列产品接口(/XXX/selectMaEmp)未授权�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友财务云A++V8系列产品接口未授权访问及逻辑缺陷安全漏洞的公告
 published: '2026-04-24'
 poc: Not yet public

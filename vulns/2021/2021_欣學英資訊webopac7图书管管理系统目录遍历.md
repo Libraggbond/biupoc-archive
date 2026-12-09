@@ -3,6 +3,7 @@ title: 欣學英資訊webopac7图书管管理系统目录遍历
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: webopac7
 published: '2021-12-02'
 poc: Not yet public

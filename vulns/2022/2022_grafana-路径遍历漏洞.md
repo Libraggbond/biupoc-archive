@@ -3,6 +3,7 @@ title: Grafana 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: grafana
 product: Grafana
 published: '2022-06-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'adminbro-dashboard-exposure: AdminBro Dashboard - Unauthenticated Access
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AdminBro Dashboard
 published: '2026-01-24'
 poc: Public

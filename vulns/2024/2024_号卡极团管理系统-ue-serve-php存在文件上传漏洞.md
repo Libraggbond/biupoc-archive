@@ -3,6 +3,7 @@ title: 号卡极团管理系统 ue_serve.php存在文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 号卡极团管理系统
 published: '2024-04-02'
 poc: Not yet public

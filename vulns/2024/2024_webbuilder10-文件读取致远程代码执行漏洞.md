@@ -3,6 +3,7 @@ title: WebBuilder10 文件读取致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: WebBuilder10
 published: '2024-10-10'
 poc: Not yet public

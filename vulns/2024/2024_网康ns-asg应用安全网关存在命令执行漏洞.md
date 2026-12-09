@@ -3,6 +3,7 @@ title: 网康NS-ASG应用安全网关存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 网康
 product: 网康NS-ASG应用安全网关
 published: '2024-11-12 15:34:15'
 poc: Not yet public

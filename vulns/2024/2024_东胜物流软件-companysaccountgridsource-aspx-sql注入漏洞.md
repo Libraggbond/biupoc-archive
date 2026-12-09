@@ -3,6 +3,7 @@ title: 东胜物流软件 CompanysAccountGridSource.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2024-08-21'
 poc: Not yet public

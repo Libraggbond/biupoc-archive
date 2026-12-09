@@ -3,6 +3,7 @@ title: LibreOffice HSQLDB 任意文件写入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: LibreOffice HSQLDB
 published: '2024-02-07'
 poc: Not yet public

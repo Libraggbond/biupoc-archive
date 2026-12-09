@@ -3,6 +3,7 @@ title: 泛微E-Cology ProcessOverRequestByXml 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 泛微
 product: 泛微E-Cology
 published: '2024-04-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'remote-desktop-enabled-non-server: Remote Desktop Enabled on Non-Server 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Remote Desktop
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: PHP User-Agentt 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,文件上传
+vendor: php
 product: PHP
 published: '2023-09-22'
 poc: Not yet public

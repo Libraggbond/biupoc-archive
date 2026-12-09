@@ -3,6 +3,7 @@ title: 'crushftp-anonymous-login: CrushFTP - Anonymous Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: crushftp
 product: crushftp
 published: '2025-08-01'
 poc: Public

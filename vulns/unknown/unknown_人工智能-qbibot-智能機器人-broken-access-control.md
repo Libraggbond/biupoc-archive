@@ -3,6 +3,7 @@ title: 人工智能 QbiBot 智能機器人 - Broken Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: QbiBot
 published: ''
 poc: Not yet public

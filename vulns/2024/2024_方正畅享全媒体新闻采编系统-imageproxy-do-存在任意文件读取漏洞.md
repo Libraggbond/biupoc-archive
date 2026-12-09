@@ -3,6 +3,7 @@ title: 方正畅享全媒体新闻采编系统 imageProxy.do 存在任意文件�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 方正
 product: 方正畅享全媒体新闻采编系统
 published: '2024-12-31'
 poc: Not yet public

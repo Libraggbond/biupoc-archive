@@ -3,6 +3,7 @@ title: Ivanti Endpoint Manager Mobile 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ivanti
 product: Ivanti Endpoint Manager
 published: '2025-05-16'
 poc: Not yet public

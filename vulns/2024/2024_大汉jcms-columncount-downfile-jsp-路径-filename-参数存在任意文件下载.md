@@ -3,6 +3,7 @@ title: 大汉JCMS /columncount/downfile.jsp 路径 filename 参数存在任意�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 大汉JCMS
 published: '2024-04-23'
 poc: Not yet public

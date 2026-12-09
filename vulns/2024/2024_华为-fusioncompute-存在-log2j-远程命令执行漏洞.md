@@ -3,6 +3,7 @@ title: 华为 FusionCompute 存在 Log2j 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 华为
 product: Huawei FusionCompute
 published: '2024-04-23 16:57:03'
 poc: Not yet public

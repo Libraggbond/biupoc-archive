@@ -3,6 +3,7 @@ title: Apache JSPWiki UserPreferences.jsp 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: apache
 product: Apache JSPWiki
 published: '2024-04-18'
 poc: Not yet public

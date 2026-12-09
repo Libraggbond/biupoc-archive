@@ -3,6 +3,7 @@ title: 'privesc-xdg-user-dir: xdg-user-dir - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: xdg-user-dir
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 华视私云-CDN直播加速服务器 /manager/newtpl/del_file.php 远程
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 华视私云
 published: '2025-01-07 15:32:39'
 poc: Not yet public

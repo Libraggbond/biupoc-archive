@@ -3,6 +3,7 @@ title: 鹏为CRM Common_QuickIcon.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 鹏为CRM
 published: '2024-12-18'
 poc: Not yet public

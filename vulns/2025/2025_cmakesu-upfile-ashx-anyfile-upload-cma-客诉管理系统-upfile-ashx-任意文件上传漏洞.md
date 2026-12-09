@@ -3,6 +3,7 @@ title: 'cmakesu-upfile-ashx-anyfile-upload: CMA 客诉管理系统 upFile.ashx �
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CMA客诉管理系统
 published: '2025-08-01'
 poc: Public

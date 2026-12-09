@@ -3,6 +3,7 @@ title: ZoneMinder index.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: zoneminder
 product: ZoneMinder
 published: '2024-08-17'
 poc: Not yet public

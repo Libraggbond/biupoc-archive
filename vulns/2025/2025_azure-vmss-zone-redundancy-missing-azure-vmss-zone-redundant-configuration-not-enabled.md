@@ -3,6 +3,7 @@ title: 'azure-vmss-zone-redundancy-missing: Azure VMSS Zone-Redundant Configurat
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure VMSS
 published: '2025-08-01'
 poc: Public

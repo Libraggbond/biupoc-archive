@@ -3,6 +3,7 @@ title: 'nsasg-arbitrary-file-read: NS ASG - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: netentsec
 product: NS ASG
 published: '2025-08-01'
 poc: Public

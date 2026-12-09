@@ -3,6 +3,7 @@ title: 爱数 AnyShare智能内容管理平台 stop_service 远程命令执行�
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: ''
 product: 爱数AnyShare智能内容管理平台
 published: '2025-09-04'
 poc: Public

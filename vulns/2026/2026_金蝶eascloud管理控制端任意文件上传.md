@@ -3,6 +3,7 @@ title: 金蝶eascloud管理控制端任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 金蝶
 product: ''
 published: '2026-09-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wordfence-rules-disclosure: WordPress Wordfence - Rules File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: Wordfence
 published: '2026-01-08'
 poc: Public

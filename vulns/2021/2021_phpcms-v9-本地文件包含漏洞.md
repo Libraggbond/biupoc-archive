@@ -3,6 +3,7 @@ title: phpcms_v9-本地文件包含漏洞
 cve: ''
 severity: 高危
 type: 本地文件包含
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

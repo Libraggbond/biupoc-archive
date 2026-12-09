@@ -3,6 +3,7 @@ title: 快普软件 StaffService.asmx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 快普软件
 published: '2025-09-10'
 poc: Not yet public

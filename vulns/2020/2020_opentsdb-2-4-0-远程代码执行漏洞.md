@@ -3,6 +3,7 @@ title: OpenTSDB <= 2.4.0 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: opentsdb
 product: OpenTSDB
 published: '2020-12-16'
 poc: Not yet public

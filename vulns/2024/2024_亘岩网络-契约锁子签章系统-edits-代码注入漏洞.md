@@ -3,6 +3,7 @@ title: 亘岩网络 契约锁子签章系统 edits 代码注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: 契约锁子签章系统
 published: '2024-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微OA HrmService SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微OA
 published: '2024-07-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 广州拓波软件科技有限公司 TurboMail系统任意用户登录
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: TurboMail
 published: '2024-04-09'
 poc: Not yet public

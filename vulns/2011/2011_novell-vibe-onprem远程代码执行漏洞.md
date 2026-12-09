@@ -3,6 +3,7 @@ title: Novell Vibe OnPrem远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Novell Vibe OnPrem
 published: '2011-03-10'
 poc: Not yet public

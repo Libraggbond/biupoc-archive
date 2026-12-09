@@ -3,6 +3,7 @@ title: 用友U8+渠道管理(高级版) download-new 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友U8+渠道管理高级版
 published: '2025-07-28 16:23:29'
 poc: Not yet public

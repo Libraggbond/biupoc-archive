@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAEnergie PostEnergyType存储型跨站脚�
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Delta Industrial Automation
 published: '2024-02-22'
 poc: Not yet public

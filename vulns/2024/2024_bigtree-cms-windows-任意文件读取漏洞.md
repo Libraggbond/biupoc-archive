@@ -3,6 +3,7 @@ title: BigTree-CMS windows 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: microsoft
 product: BigTree-CMS
 published: '2024-12-24'
 poc: Not yet public

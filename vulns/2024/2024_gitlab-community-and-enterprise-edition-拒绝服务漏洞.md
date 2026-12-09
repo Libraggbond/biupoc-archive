@@ -3,6 +3,7 @@ title: GitLab Community and Enterprise Edition 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: gitlab
 product: GitLab
 published: '2024-02-29'
 poc: Not yet public

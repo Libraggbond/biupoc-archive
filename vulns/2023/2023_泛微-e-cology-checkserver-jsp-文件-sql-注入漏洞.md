@@ -3,6 +3,7 @@ title: 泛微 e-cology CheckServer.jsp 文件 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微e-cology
 published: '2023-05-26'
 poc: Not yet public

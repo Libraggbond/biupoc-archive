@@ -3,6 +3,7 @@ title: 金同方月子会所ERP BindRoomListData.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金同方月子会所ERP
 published: '2021-09-22'
 poc: Not yet public

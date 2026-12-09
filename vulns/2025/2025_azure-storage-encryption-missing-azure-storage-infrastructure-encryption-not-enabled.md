@@ -3,6 +3,7 @@ title: 'azure-storage-encryption-missing: Azure Storage Infrastructure Encryptio
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: azure-storage-encryption-missing
 published: '2025-08-01'
 poc: Public

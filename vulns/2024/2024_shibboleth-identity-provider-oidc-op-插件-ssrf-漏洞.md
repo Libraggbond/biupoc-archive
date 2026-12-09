@@ -3,6 +3,7 @@ title: Shibboleth Identity Provider OIDC OP 插件 SSRF 漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: Shibboleth Identity Provider OIDC OP插件
 published: '2024-02-22'
 poc: Not yet public

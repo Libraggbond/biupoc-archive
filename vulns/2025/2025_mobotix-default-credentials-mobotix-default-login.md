@@ -3,6 +3,7 @@ title: 'mobotix-default-credentials: Mobotix - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: mobotix
 product: Mobotix
 published: '2025-08-01'
 poc: Public

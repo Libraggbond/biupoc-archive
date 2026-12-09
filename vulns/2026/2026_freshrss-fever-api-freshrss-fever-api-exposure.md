@@ -3,6 +3,7 @@ title: 'freshrss-fever-api: FreshRSS Fever API - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: fresh rss fever api
 published: '2026-02-03'
 poc: Public

@@ -3,6 +3,7 @@ title: 1000 Projects Portfolio Management System MCA 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: 1000 Projects Portfolio Management System
 published: '2024-12-31'
 poc: Not yet public

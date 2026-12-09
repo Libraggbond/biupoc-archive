@@ -3,6 +3,7 @@ title: 'unauth-supervisor-dashboard: Unauth Supervisor Dashboard - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Unauth Supervisor Dashboard
 published: '2025-12-02'
 poc: Public

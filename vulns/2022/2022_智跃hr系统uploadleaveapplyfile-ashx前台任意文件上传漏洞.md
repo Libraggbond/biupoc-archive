@@ -3,6 +3,7 @@ title: 智跃HR系统UploadLeaveApplyFile.ashx前台任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 智跃HR系统
 published: '2022-04-20'
 poc: Not yet public

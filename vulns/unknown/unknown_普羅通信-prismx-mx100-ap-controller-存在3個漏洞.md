@@ -3,6 +3,7 @@ title: 普羅通信｜PrismX MX100 AP controller - 存在3個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 普羅通信PrismX MX100 AP controller
 published: ''
 poc: Not yet public

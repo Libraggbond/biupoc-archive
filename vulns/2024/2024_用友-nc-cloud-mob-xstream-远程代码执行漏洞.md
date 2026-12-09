@@ -3,6 +3,7 @@ title: 用友 NC Cloud mob xstream 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: 用友
 product: 用友NC
 published: '2024-05-15'
 poc: Not yet public

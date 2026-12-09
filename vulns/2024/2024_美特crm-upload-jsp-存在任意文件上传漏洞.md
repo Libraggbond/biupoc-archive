@@ -3,6 +3,7 @@ title: 美特CRM upload.jsp 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 美特
 product: 美特CRM
 published: '2024-05-06'
 poc: Not yet public

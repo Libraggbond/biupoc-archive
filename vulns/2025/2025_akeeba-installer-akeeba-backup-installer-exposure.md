@@ -3,6 +3,7 @@ title: 'akeeba-installer: Akeeba Backup Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: akeeba
 published: '2025-08-01'
 poc: Public

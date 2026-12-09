@@ -3,6 +3,7 @@ title: Apollo 配置中心未授权获取配置漏洞利用
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Apollo
 published: '2021-01-22'
 poc: Not yet public

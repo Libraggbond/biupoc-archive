@@ -3,6 +3,7 @@ title: 'ack-cluster-health-disable: ACK Clusters Check - Disable'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ACK Clusters
 published: '2025-08-01'
 poc: Public

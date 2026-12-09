@@ -3,6 +3,7 @@ title: 'solr-file-read: Apache Solr <= 8.8.1 Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: solr-file-read Apache Solr
 published: '2025-09-01'
 poc: Not yet public

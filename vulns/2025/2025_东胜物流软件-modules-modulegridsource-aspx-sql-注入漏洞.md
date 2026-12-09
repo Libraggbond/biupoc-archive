@@ -3,6 +3,7 @@ title: 东胜物流软件 /Modules/ModuleGridSource.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: AI,HW-2025,SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2025-07-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 万户OA freemarkeService 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 万户
 product: 万户OA freemarkeService
 published: '2025-09-19'
 poc: Not yet public

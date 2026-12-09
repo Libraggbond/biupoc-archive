@@ -3,6 +3,7 @@ title: 'nginxwebui-rce: Nginx Web UI RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: f5
 product: Nginx
 published: '2025-08-01'
 poc: Public

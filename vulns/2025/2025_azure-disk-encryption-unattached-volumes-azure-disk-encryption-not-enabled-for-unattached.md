@@ -3,6 +3,7 @@ title: 'azure-disk-encryption-unattached-volumes: Azure Disk Encryption Not Enab
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Disk Encryption
 published: '2025-08-01'
 poc: Public

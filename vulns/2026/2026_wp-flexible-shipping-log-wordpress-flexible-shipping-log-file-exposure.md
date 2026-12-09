@@ -3,6 +3,7 @@ title: 'wp-flexible-shipping-log: WordPress Flexible Shipping - Log File Exposur
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Flexible Shipping
 published: '2026-01-08'
 poc: Public

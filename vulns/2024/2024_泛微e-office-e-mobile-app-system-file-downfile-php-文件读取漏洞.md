@@ -3,6 +3,7 @@ title: 泛微E-Office /E-mobile/App/System/File/downfile.php 文件读取漏洞
 cve: ''
 severity: 中危
 type: 两高一弱,文件读取
+vendor: 泛微
 product: 泛微E Office
 published: '2024-09-30'
 poc: Not yet public

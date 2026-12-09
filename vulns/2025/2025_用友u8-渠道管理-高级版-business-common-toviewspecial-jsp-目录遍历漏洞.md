@@ -3,6 +3,7 @@ title: 用友U8 渠道管理(高级版) /business/common/toviewspecial.jsp 目�
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: 用友
 product: 用友U8
 published: '2025-09-26'
 poc: Not yet public

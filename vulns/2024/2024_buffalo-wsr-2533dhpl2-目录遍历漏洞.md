@@ -3,6 +3,7 @@ title: Buffalo WSR-2533DHPL2 目录遍历漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: buffalo
 product: Buffalo WSR-2533DHPL2
 published: '2024-06-21'
 poc: Not yet public

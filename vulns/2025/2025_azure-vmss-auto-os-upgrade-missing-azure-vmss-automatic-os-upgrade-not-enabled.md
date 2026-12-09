@@ -3,6 +3,7 @@ title: 'azure-vmss-auto-os-upgrade-missing: Azure VMSS Automatic OS Upgrade Not 
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure VMSS
 published: '2025-08-01'
 poc: Public

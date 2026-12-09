@@ -3,6 +3,7 @@ title: 'improper-bucket-sse: Improper Bucket Server-Side Encryption'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: improper-bucket-sse
 published: '2025-08-01'
 poc: Public

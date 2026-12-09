@@ -3,6 +3,7 @@ title: 'directory-listing: Directory Listing Enabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: directory-listing
 published: '2025-08-01'
 poc: Public

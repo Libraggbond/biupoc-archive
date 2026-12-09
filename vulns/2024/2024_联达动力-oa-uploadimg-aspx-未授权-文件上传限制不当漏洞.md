@@ -3,6 +3,7 @@ title: 联达动力 OA uploadImg.aspx 未授权 文件上传限制不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: 联达动力OA
 published: '2024-10-30'
 poc: Public

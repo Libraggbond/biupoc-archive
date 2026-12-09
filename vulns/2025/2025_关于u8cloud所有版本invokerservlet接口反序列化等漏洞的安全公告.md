@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本InvokerServlet接口反序列化等漏洞的安�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2025-07-25'
 poc: Not yet public

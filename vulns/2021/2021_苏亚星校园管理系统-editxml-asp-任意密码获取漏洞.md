@@ -3,6 +3,7 @@ title: 苏亚星校园管理系统 editxml.asp-任意密码获取漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 苏亚星校园管理系统
 published: '2021-01-19'
 poc: Not yet public

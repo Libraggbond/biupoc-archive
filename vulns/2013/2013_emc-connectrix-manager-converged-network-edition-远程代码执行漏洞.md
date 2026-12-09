@@ -3,6 +3,7 @@ title: EMC Connectrix Manager Converged Network Edition 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: EMC Connectrix Manager
 published: '2013-12-13'
 poc: Not yet public

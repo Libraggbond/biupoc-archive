@@ -3,6 +3,7 @@ title: 金和OA /c6/Jhsoft.Web.AddMenu/LoginModeAdvanced.aspx 存在SQL注入漏
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2025-10-17'
 poc: Not yet public

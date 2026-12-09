@@ -3,6 +3,7 @@ title: 'hasura-graphql-ssrf: Hasura GraphQL Engine - Server Side Request Forgery
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hasura GraphQL Engine
 published: '2025-08-01'
 poc: Public

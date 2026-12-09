@@ -3,6 +3,7 @@ title: WordPress plugin 140+ Widgets | Xpro Addons For Elementor – FREE 信息
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: wordpress
 product: WordPress
 published: '2024-11-07'
 poc: Not yet public

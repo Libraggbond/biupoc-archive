@@ -3,6 +3,7 @@ title: 'clockwork-php-page: Clockwork PHP page exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: clockwork-php-page
 published: '2025-08-01'
 poc: Public

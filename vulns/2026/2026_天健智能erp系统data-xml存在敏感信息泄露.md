@@ -3,6 +3,7 @@ title: 天健智能ERP系统data.xml存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: ''
 published: '2026-10-08'
 poc: Not yet public

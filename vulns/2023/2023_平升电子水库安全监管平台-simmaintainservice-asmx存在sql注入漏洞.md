@@ -3,6 +3,7 @@ title: 平升电子水库安全监管平台 SIMMaintainService.asmx存在SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 平升电子水库安全监管平台
 published: '2023-11-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: subconverter /getlocal 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: subconverter
 published: '2025-05-30'
 poc: Not yet public

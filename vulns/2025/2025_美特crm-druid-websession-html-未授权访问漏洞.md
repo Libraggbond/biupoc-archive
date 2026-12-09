@@ -3,6 +3,7 @@ title: 美特CRM /druid/websession.html 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问,HW-2025
+vendor: 美特
 product: 美特CRM
 published: '2025-07-07'
 poc: Not yet public

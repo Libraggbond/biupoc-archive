@@ -3,6 +3,7 @@ title: 必智律师事务所综合管理系统UserLoginList.asp 存在SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 必智律师事务所综合管理系统UserLoginList.asp
 published: '2026-02-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 哈瑪星科技 WIMP 網站共構管理平台 - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 哈瑪星科技WIMP網站共構管理平台
 published: ''
 poc: Not yet public

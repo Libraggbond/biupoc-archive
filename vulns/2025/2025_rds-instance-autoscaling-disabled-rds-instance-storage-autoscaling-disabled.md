@@ -3,6 +3,7 @@ title: 'rds-instance-autoscaling-disabled: RDS Instance Storage AutoScaling - Di
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: rds
 published: '2025-08-01'
 poc: Public

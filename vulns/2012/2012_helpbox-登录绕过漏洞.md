@@ -3,6 +3,7 @@ title: HelpBox 登录绕过漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: HelpBox
 published: '2012-12-12'
 poc: Not yet public

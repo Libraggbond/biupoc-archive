@@ -3,6 +3,7 @@ title: 'jinhe-oa-c6-lfi: Jinhe OA C6 download.jsp - Arbitary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: jinhea c6
 published: '2025-08-01'
 poc: Public

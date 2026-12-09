@@ -3,6 +3,7 @@ title: SAP Netweaver metadatauploader 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: SAP Netweaver
 published: '2025-04-27'
 poc: Not yet public

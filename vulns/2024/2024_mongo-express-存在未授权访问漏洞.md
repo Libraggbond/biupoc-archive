@@ -3,6 +3,7 @@ title: Mongo Express 存在未授权访问漏洞
 cve: ''
 severity: 低危
 type: 鉴权绕过
+vendor: ''
 product: Express
 published: '2024-03-07'
 poc: Not yet public

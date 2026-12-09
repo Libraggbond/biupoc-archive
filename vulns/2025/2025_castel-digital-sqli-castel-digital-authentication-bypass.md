@@ -3,6 +3,7 @@ title: 'castel-digital-sqli: Castel Digital - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Castel Digital
 published: '2025-08-01'
 poc: Public

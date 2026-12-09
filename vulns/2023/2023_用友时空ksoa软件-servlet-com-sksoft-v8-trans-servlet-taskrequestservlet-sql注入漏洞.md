@@ -3,6 +3,7 @@ title: 用友时空KSOA软件 /servlet/com.sksoft.v8.trans.servlet.TaskRequestSe
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友时空
 published: '2023-08-13'
 poc: Not yet public

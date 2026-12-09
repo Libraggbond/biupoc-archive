@@ -3,6 +3,7 @@ title: 'matomo-installer: Matomo Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: matomo
 product: Matomo Installer
 published: '2025-08-01'
 poc: Public

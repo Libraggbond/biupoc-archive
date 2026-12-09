@@ -3,6 +3,7 @@ title: 灵当CRMV8.6.3.3.11 uploadify.php文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 灵当
 product: 灵当CRM
 published: '2025-06-11'
 poc: Not yet public

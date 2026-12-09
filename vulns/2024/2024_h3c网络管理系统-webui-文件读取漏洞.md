@@ -3,6 +3,7 @@ title: H3C网络管理系统 /webui 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: H3C网络管理系统
 published: '2024-09-14'
 poc: Not yet public

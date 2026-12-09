@@ -3,6 +3,7 @@ title: 'raisecom-rce: Raisecom Gateway vpn_template_style.php - Remote Command E
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: raisecom-rce
 published: '2025-08-01'
 poc: Public

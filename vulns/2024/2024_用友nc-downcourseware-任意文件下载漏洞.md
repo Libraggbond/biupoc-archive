@@ -3,6 +3,7 @@ title: 用友NC downCourseWare 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友NC
 published: '2024-06-14'
 poc: Not yet public

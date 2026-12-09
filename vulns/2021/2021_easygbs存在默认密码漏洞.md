@@ -3,6 +3,7 @@ title: EasyGBS存在默认密码漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: EasyGBS
 published: '2021-05-27'
 poc: Not yet public

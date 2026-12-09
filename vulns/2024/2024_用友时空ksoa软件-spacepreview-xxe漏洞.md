@@ -3,6 +3,7 @@ title: 用友时空KSOA软件 SpacePreview XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友时空KSOC
 published: '2024-09-04 19:22:05'
 poc: Not yet public

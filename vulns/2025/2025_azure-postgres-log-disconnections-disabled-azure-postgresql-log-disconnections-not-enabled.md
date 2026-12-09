@@ -3,6 +3,7 @@ title: 'azure-postgres-log-disconnections-disabled: Azure PostgreSQL Log Disconn
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: Azure PostgreSQL
 published: '2025-08-01'
 poc: Public

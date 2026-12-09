@@ -3,6 +3,7 @@ title: 时空智友企业流程化管控系统 /formservice updater.uploadStudio
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 时空智友
 product: 时空智友企业流程化管控系统
 published: '2023-12-20'
 poc: Not yet public

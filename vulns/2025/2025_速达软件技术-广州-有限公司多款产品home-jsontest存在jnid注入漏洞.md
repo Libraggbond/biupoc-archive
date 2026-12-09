@@ -3,6 +3,7 @@ title: 速达软件技术（广州）有限公司多款产品home_jsontest存在
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: ''
 product: homets
 published: '2025-02-14'
 poc: Not yet public

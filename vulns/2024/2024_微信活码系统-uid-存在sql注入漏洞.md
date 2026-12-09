@@ -3,6 +3,7 @@ title: 微信活码系统 uid 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 微信活码系统
 published: '2024-11-20'
 poc: Not yet public

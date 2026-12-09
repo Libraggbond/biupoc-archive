@@ -3,6 +3,7 @@ title: Calibre cmd export 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: calibre-ebook
 product: Calibre
 published: '2024-08-20'
 poc: Not yet public

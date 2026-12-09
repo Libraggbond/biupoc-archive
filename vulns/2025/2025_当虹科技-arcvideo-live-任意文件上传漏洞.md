@@ -3,6 +3,7 @@ title: 当虹科技 Arcvideo Live 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Arcvideo Live
 published: '2025-07-10 14:38:08'
 poc: Not yet public

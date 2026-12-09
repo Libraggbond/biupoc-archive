@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 /manage/antisubmarine/queryAntisubmarineL
 cve: ''
 severity: 高危
 type: SQL注入,HW-2025
+vendor: 汉王
 product: ''
 published: '2026-10-26'
 poc: Not yet public

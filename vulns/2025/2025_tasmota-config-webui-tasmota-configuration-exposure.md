@@ -3,6 +3,7 @@ title: 'tasmota-config-webui: Tasmota Configuration Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: tasmota_project
 product: tasmotacfgwebui
 published: '2025-08-01'
 poc: Public

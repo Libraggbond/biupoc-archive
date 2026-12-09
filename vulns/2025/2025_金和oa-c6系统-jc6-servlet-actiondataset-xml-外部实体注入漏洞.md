@@ -3,6 +3,7 @@ title: 金和OA-C6系统 /jc6/servlet/ActionDataSet XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入,HW-2025
+vendor: 金和
 product: 金和OA-C6
 published: '2025-07-04'
 poc: Not yet public

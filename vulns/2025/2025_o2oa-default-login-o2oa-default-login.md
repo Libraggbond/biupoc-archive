@@ -3,6 +3,7 @@ title: 'o2oa-default-login: O2OA - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: zoneland
 product: O2OA
 published: '2025-08-01'
 poc: Public

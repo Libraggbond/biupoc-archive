@@ -3,6 +3,7 @@ title: 金石工程项目管理软件ExecSql.ashxSQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金石工程项目管理软件
 published: '2022-06-09'
 poc: Not yet public

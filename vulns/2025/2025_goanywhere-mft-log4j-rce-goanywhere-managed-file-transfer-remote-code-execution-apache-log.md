@@ -3,6 +3,7 @@ title: 'goanywhere-mft-log4j-rce: GoAnywhere Managed File Transfer - Remote Code
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: GoAnywhere Managed File Transfer
 published: '2025-08-01'
 poc: Public

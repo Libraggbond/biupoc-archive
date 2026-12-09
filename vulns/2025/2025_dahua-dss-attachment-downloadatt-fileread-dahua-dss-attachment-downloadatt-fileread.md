@@ -3,6 +3,7 @@ title: 'dahua-dss-attachment-downloadatt-fileread: Dahua DSS Attachment Download
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: Dahua DSS Attachment
 published: '2025-08-01'
 poc: Public

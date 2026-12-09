@@ -3,6 +3,7 @@ title: 用友U9 PatchFile.asmx接口 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友U9
 published: '2024-06-07'
 poc: Not yet public

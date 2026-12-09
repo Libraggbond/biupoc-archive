@@ -3,6 +3,7 @@ title: 'gcloud-sql-skip-show-database-disabled: Skip Show Database Flag Not Enab
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: gcloud sql
 published: '2025-08-01'
 poc: Public

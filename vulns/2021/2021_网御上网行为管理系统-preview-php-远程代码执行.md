@@ -3,6 +3,7 @@ title: 网御上网行为管理系统 preview.php-远程代码执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 网御上网行为管理系统
 published: '2021-06-10'
 poc: Not yet public

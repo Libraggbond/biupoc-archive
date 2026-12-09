@@ -3,6 +3,7 @@ title: Zabbix profileIdx2 参数存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: zabbix
 product: Zabbix
 published: '2023-03-24'
 poc: Not yet public

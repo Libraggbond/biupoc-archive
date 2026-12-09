@@ -3,6 +3,7 @@ title: 泛微OA E-cology WorkflowServiceXml 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 泛微
 product: 泛微OA
 published: '2021-05-14'
 poc: Not yet public

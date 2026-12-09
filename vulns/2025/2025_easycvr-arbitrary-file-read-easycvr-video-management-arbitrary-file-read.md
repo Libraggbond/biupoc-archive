@@ -3,6 +3,7 @@ title: 'easycvr-arbitrary-file-read: EasyCVR Video Management - Arbitrary File R
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EasyCVR Video Management
 published: '2025-08-01'
 poc: Public

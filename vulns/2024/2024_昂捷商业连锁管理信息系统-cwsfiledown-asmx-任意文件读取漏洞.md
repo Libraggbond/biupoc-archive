@@ -3,6 +3,7 @@ title: 昂捷商业连锁管理信息系统 cwsfiledown.asmx 任意文件读取�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 昂捷商业连锁管理信息系统
 published: '2024-11-26'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress Goto Theme Plugin SQL 注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: wordpress
 product: WordPress
 published: '2024-07-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAEnergie PutLineMessageSetting存储型XSS�
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Delta Industrial Automation DIAEnergie
 published: '2024-02-22'
 poc: Not yet public

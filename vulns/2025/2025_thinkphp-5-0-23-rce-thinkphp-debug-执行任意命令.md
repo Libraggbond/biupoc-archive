@@ -3,6 +3,7 @@ title: 'thinkphp-5.0.23-rce: Thinkphp debug 执行任意命令'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: thinkphp
 published: '2025-09-01'
 poc: Not yet public

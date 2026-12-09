@@ -3,6 +3,7 @@ title: 'stackposts-sqli: Stackposts Social Marketing Tool v1.0 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Stackposts Social Marketing Tool
 published: '2025-08-01'
 poc: Public

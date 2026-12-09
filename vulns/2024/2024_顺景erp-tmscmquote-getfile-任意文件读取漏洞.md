@@ -3,6 +3,7 @@ title: 顺景ERP TMScmQuote/GetFile 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 顺景ERP
 published: '2024-12-02'
 poc: Not yet public

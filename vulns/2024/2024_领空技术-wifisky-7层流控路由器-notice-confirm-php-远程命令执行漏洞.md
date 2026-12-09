@@ -3,6 +3,7 @@ title: 领空技术 WIFISKY 7层流控路由器 /notice/confirm.php 远程命令
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: WIFISKY
 published: '2024-06-03 18:27:26'
 poc: Not yet public

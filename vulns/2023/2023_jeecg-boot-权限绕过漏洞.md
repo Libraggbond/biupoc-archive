@@ -3,6 +3,7 @@ title: Jeecg-Boot 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: jeecg
 product: Jeecg
 published: '2023-02-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 唯徳知识产权管理系统 DownloadFileWordTemplate 文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 唯德知识产权管理系统
 published: '2024-09-14'
 poc: Not yet public

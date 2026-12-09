@@ -3,6 +3,7 @@ title: 关于NC Cloud及YonBIP高级版系统的公共入口接口漏洞安全�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-09-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Jupiter Theme权限提升漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Jupiter Theme
 published: '2024-02-22'
 poc: Not yet public

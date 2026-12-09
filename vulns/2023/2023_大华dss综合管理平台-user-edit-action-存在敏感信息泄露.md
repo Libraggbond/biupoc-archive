@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 /user_edit.action 存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 大华
 product: 大华DSS
 published: '2023-10-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'google-adk-webui-exposed: Google ADK Development UI Exposure'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: Google ADK Development UI
 published: '2025-08-01'
 poc: Public

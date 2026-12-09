@@ -3,6 +3,7 @@ title: 向日葵个人版for Windows命令执行漏洞(CNVD-2022-10270)
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: microsoft
 product: 向日葵个人版
 published: '2022-02-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-network-watcher: Azure Network Watcher Service Not Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Network Watcher
 published: '2025-08-01'
 poc: Public

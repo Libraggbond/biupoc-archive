@@ -3,6 +3,7 @@ title: Apache Ambari Server Agent 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: apache
 product: Apache Ambari
 published: '2023-07-12'
 poc: Not yet public

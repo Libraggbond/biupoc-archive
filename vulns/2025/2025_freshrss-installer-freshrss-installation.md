@@ -3,6 +3,7 @@ title: 'freshrss-installer: FreshRSS - Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: freshrss
 product: FreshRSS
 published: '2025-08-01'
 poc: Public

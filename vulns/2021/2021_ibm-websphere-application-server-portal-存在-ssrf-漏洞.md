@@ -3,6 +3,7 @@ title: IBM WebSphere Application Server Portal 存在 SSRF 漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: ''
 product: IBM WebSphere Application Server
 published: '2021-02-26'
 poc: Not yet public

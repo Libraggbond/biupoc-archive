@@ -3,6 +3,7 @@ title: 灵当CRM multipleUpload.php 存在文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 灵当
 product: 灵当CRM
 published: '2024-09-09'
 poc: Not yet public

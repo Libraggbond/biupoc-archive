@@ -3,6 +3,7 @@ title: Haga Asus WIFI管理器-漏洞
 cve: ''
 severity: 低危
 type: 其他
+vendor: ''
 product: Haga Asus WIFI管理器
 published: '2021-01-19'
 poc: Not yet public

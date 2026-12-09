@@ -3,6 +3,7 @@ title: kkFileView /fileUpload 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: keking
 product: kkFileView
 published: '2024-04-18'
 poc: Not yet public

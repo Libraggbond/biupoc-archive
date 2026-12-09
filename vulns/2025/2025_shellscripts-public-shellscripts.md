@@ -3,6 +3,7 @@ title: 'shellscripts: Public shellscripts'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: shellscripts
 published: '2025-08-01'
 poc: Public

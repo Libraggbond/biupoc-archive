@@ -3,6 +3,7 @@ title: 'gcloud-gke-security-posture-disabled: GKE Security Posture Dashboard Not
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke security posture disabled
 published: '2025-08-01'
 poc: Public

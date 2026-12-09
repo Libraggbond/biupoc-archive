@@ -3,6 +3,7 @@ title: 'shopify-takeover: shopify takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: shopify
 published: '2025-08-01'
 poc: Public

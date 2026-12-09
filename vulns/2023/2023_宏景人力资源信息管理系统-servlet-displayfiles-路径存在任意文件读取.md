@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 /servlet/DisplayFiles 路径存在�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2023-10-30'
 poc: Not yet public

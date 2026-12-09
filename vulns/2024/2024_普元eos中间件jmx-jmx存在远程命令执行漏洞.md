@@ -3,6 +3,7 @@ title: 普元EOS中间件jmx.jmx存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 普元EOS
 published: '2024-04-08'
 poc: Not yet public

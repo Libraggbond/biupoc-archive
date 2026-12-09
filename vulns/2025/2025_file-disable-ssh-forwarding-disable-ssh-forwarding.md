@@ -3,6 +3,7 @@ title: 'file-disable-ssh-forwarding: Disable SSH Forwarding'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: file disable ssh forwarding
 published: '2025-08-01'
 poc: Public

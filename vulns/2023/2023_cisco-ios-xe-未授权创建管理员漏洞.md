@@ -3,6 +3,7 @@ title: Cisco IOS XE 未授权创建管理员漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: cisco
 product: Cisco IOS
 published: '2023-10-17'
 poc: Not yet public

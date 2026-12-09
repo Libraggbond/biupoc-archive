@@ -3,6 +3,7 @@ title: 群杰印章物联网平台 getSealUsingByConditionForXC SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 群杰印章物联网平台
 published: '2024-04-07'
 poc: Not yet public

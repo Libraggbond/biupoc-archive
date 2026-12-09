@@ -3,6 +3,7 @@ title: 红帆OA list接口 SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 红帆
 product: 红帆OA
 published: '2024-07-01'
 poc: Not yet public

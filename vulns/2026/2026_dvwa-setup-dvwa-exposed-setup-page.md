@@ -3,6 +3,7 @@ title: 'dvwa-setup: DVWA Exposed Setup Page'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-11-09'
 poc: Public

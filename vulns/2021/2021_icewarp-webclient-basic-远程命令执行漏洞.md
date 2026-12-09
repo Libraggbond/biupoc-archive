@@ -3,6 +3,7 @@ title: IceWarp WebClient basic 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: IceWarp WebClient basic
 published: '2021-07-06'
 poc: Not yet public

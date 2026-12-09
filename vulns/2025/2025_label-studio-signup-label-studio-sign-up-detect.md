@@ -3,6 +3,7 @@ title: 'label-studio-signup: Label Studio - Sign-up Detect'
 cve: ''
 severity: ''
 type: ''
+vendor: heartex
 product: Label Studio
 published: '2025-08-01'
 poc: Public

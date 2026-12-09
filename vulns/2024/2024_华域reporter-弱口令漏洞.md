@@ -3,6 +3,7 @@ title: 华域Reporter 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 华域Reporter
 published: '2024-11-01'
 poc: Not yet public

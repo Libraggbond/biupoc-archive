@@ -3,6 +3,7 @@ title: 'open-proxy-external: Open Proxy To External Network'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: open-proxy-external
 published: '2025-08-01'
 poc: Public

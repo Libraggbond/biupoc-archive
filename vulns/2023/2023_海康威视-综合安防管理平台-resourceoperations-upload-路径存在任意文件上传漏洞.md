@@ -3,6 +3,7 @@ title: 海康威视-综合安防管理平台 /resourceOperations/upload 路径�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2023-05-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 孚盟云前台/Ajax/AjaxMethod.ashx sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云
 published: '2021-11-16'
 poc: Not yet public

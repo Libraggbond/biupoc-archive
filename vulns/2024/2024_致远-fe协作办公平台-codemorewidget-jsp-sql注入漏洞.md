@@ -3,6 +3,7 @@ title: 致远 FE协作办公平台 codeMoreWidget.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: 致远
 published: '2024-07-29'
 poc: Not yet public

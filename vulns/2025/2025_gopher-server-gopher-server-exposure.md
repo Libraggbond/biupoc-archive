@@ -3,6 +3,7 @@ title: 'gopher-server: Gopher Server - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Gopher Server
 published: '2025-08-01'
 poc: Public

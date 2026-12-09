@@ -3,6 +3,7 @@ title: 商混ERP存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 商混ERP
 published: '2024-02-06'
 poc: Not yet public

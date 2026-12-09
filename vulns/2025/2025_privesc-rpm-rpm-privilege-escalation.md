@@ -3,6 +3,7 @@ title: 'privesc-rpm: rpm - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: privesc
 published: '2025-08-01'
 poc: Public

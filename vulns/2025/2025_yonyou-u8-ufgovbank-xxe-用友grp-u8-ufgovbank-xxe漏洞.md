@@ -3,6 +3,7 @@ title: 'yonyou-u8-ufgovbank-xxe: 用友GRP-U8 ufgovbank XXE漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8
 published: '2025-08-01'
 poc: Public

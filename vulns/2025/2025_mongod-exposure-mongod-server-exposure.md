@@ -3,6 +3,7 @@ title: 'mongod-exposure: MongoD Server - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: mongodb
 product: mongod
 published: '2025-08-01'
 poc: Public

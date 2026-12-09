@@ -3,6 +3,7 @@ title: RPi摄像头控制软件preview.php页面download1参数-任意文件读�
 cve: ''
 severity: 低危
 type: 任意文件读取
+vendor: ''
 product: RPi摄像头控制软件
 published: '2021-01-19'
 poc: Not yet public

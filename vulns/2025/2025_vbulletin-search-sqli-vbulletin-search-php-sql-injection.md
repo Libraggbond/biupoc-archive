@@ -3,6 +3,7 @@ title: 'vbulletin-search-sqli: vBulletin `Search.php` - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: vbulletin
 product: vBulletin
 published: '2025-08-01'
 poc: Public

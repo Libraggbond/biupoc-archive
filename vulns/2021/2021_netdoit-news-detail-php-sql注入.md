@@ -3,6 +3,7 @@ title: NETDOIT news_detail.php-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: NETDOIT
 published: '2021-01-19'
 poc: Not yet public

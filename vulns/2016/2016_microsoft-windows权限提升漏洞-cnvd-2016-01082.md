@@ -3,6 +3,7 @@ title: Microsoft Windows权限提升漏洞（CNVD-2016-01082）
 cve: ''
 severity: 高危
 type: 不正确的访问控制
+vendor: microsoft
 product: windows_vista
 published: '2016-02-11'
 poc: Not yet public

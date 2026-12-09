@@ -3,6 +3,7 @@ title: 'qibocms-file-download: Qibocms - Arbitrary File Download'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Qibocms
 published: '2025-08-01'
 poc: Public

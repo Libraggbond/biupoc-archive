@@ -3,6 +3,7 @@ title: 迈普MSG4000安全网关 /webui/?g=aaa_local_web_custom_auth_submit 远�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 迈普
 published: '2023-08-30 10:15:10'
 poc: Not yet public

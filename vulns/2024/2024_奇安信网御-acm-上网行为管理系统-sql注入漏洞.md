@@ -3,6 +3,7 @@ title: 奇安信网御 ACM 上网行为管理系统 SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 奇安信
 product: 奇安信网御ACM上网行为管理系统
 published: '2024-02-29'
 poc: Not yet public

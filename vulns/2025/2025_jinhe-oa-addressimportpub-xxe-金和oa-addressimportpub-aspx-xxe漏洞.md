@@ -3,6 +3,7 @@ title: 'jinhe-oa-addressimportpub-xxe: 金和OA AddressImportPub.aspx XXE漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: jinheoa
 published: '2025-08-01'
 poc: Public

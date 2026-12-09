@@ -3,6 +3,7 @@ title: 'zcms-v3-sqli: ZCMS - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ZCMS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 北京信安世纪科技有限公司NSAE-NC平台存在未授权访问漏
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: NSAE-NC平台
 published: '2021-02-02'
 poc: Not yet public

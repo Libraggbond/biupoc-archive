@@ -3,6 +3,7 @@ title: Jenkins File Parameter Plugin StashedFileParameterValue 任意文件写�
 cve: ''
 severity: 高危
 type: ''
+vendor: jenkins
 product: Jenkins
 published: '2024-02-07'
 poc: Not yet public

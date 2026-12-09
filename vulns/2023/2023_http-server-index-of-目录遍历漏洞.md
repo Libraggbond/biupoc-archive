@@ -3,6 +3,7 @@ title: Http Server Index of 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: Http Server
 published: '2023-12-22'
 poc: Not yet public

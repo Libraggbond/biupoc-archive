@@ -3,6 +3,7 @@ title: 致远OA designer.do 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 致远
 product: 致远OA
 published: '2024-03-29'
 poc: Not yet public

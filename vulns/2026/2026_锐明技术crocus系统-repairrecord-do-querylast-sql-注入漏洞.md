@@ -3,6 +3,7 @@ title: 锐明技术Crocus系统 /RepairRecord.do QueryLast SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: ''
 product: 锐明技术Crocus
 published: '2026-01-23'
 poc: Public

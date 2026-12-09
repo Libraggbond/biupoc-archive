@@ -3,6 +3,7 @@ title: 'activemq-artemis-default-login: Apache ActiveMQ Artemis Console Default 
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache ActiveMQ Artemis
 published: '2025-08-01'
 poc: Public

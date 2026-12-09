@@ -3,6 +3,7 @@ title: Joomla JoomProject 组件存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: joomla
 product: Joomla
 published: '2023-03-14'
 poc: Not yet public

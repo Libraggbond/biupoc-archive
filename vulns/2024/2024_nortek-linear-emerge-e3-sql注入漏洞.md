@@ -3,6 +3,7 @@ title: Nortek Linear eMerge E3 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Nortek Linear eMerge
 published: '2024-02-07'
 poc: Not yet public

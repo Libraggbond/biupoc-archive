@@ -3,6 +3,7 @@ title: NUUO摄像头 css_parser.php 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: NUUO
 published: '2024-09-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Docker Compose 配置文件 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: Docker Compose
 published: '2025-07-29'
 poc: Not yet public

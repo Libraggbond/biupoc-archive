@@ -3,6 +3,7 @@ title: 齐博CMS V7 job.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 齐博CMS V7
 published: '2023-04-07'
 poc: Not yet public

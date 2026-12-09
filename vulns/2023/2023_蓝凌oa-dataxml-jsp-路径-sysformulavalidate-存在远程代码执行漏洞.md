@@ -3,6 +3,7 @@ title: 蓝凌OA /dataxml.jsp 路径 sysFormulaValidate 存在远程代码执行�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: landray
 product: 蓝凌EKP
 published: '2023-01-06'
 poc: Public

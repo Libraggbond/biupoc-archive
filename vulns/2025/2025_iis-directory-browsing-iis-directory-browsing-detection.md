@@ -3,6 +3,7 @@ title: 'iis-directory-browsing: IIS Directory Browsing Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: IIS Directory Browsing
 published: '2025-08-01'
 poc: Public

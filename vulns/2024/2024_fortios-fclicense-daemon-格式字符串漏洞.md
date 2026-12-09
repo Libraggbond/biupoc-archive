@@ -3,6 +3,7 @@ title: FortiOS Fclicense Daemon 格式字符串漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: fortinet
 product: FortiOS Fclicense Daemon
 published: '2024-02-29'
 poc: Not yet public

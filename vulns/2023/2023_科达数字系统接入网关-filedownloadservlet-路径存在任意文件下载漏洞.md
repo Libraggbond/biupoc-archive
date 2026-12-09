@@ -3,6 +3,7 @@ title: 科达数字系统接入网关 /FileDownloadServlet 路径存在任意文
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 科达
 published: '2023-03-14'
 poc: Not yet public

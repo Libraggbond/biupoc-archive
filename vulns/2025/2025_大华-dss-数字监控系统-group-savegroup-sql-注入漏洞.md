@@ -3,6 +3,7 @@ title: 大华 DSS 数字监控系统 group_saveGroup SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱2025,盲注
+vendor: 大华
 product: 大华DSS数字监控系统
 published: '2025-08-08'
 poc: Not yet public

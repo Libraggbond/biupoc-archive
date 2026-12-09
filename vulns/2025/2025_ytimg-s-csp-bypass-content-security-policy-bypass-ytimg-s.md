@@ -3,6 +3,7 @@ title: 'ytimg-s-csp-bypass: Content-Security-Policy Bypass - YTImg S'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: YTImg S
 published: '2025-08-01'
 poc: Public

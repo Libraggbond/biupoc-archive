@@ -3,6 +3,7 @@ title: 'idemia-biometrics-default-login: IDEMIA BIOMetrics - Default Login'
 cve: ''
 severity: 中危
 type: ''
+vendor: idemia
 product: idemia-biometrics-default-login
 published: '2025-08-01'
 poc: Public

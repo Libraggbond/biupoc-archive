@@ -3,6 +3,7 @@ title: 平升电子水库安全监管平台 GetRecordsByTableNameAndColumns SQL�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 平升电子水库安全监管平台
 published: '2024-01-24'
 poc: Not yet public

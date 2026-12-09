@@ -3,6 +3,7 @@ title: 指挥调度平台 /api/client/fax/send_fax.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 指挥调度平台
 published: '2024-06-06 14:03:56'
 poc: Not yet public

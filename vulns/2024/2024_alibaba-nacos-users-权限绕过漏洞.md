@@ -3,6 +3,7 @@ title: Alibaba Nacos /users 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过,两高一弱
+vendor: alibaba
 product: Alibaba Nacos
 published: '2024-09-27'
 poc: Not yet public

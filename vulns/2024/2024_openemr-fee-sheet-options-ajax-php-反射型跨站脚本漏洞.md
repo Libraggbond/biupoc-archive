@@ -3,6 +3,7 @@ title: OpenEMR fee_sheet_options_ajax.php 反射型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: OpenEMR
 published: '2024-02-22'
 poc: Not yet public

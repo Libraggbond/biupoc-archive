@@ -3,6 +3,7 @@ title: H3C SecCenter CSAP-SA 新华三综合日志审计平台webservice-未授�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 新华三综合日志审计平台
 published: '2024-08-09'
 poc: Not yet public

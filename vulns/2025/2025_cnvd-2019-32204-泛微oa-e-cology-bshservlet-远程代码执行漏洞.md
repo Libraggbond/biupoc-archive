@@ -3,6 +3,7 @@ title: 'CNVD-2019-32204: 泛微OA E-Cology BshServlet 远程代码执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA E-Cology
 published: '2025-08-01'
 poc: Public

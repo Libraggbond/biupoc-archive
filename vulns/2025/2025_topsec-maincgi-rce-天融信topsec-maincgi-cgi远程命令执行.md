@@ -3,6 +3,7 @@ title: 'topsec-maincgi-rce: 天融信TOPSEC_maincgi.cgi远程命令执行'
 cve: ''
 severity: 高危
 type: ''
+vendor: 天融信
 product: topsec maincgi
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友NC IBapIOService 接口存在XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 用友
 product: 用友NC
 published: '2024-03-20 21:10:16'
 poc: Not yet public

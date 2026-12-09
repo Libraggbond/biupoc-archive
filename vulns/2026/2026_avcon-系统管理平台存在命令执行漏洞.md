@@ -3,6 +3,7 @@ title: AVCON-系统管理平台存在命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: ''
 product: AVCON系统管理平台
 published: '2026-05-14'
 poc: Not yet public

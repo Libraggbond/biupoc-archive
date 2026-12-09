@@ -3,6 +3,7 @@ title: 企望制造ERP drawGrid.action存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 企望制造ERP
 published: '2024-11-11'
 poc: Not yet public

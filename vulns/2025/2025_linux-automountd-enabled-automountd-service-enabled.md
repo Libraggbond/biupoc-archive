@@ -3,6 +3,7 @@ title: 'linux-automountd-enabled: Automountd Service Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: linux-automountd-enabled
 published: '2025-08-01'
 poc: Public

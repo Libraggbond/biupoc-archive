@@ -112,4 +112,4 @@
 | 2025-08-29 | CVE-2012-0838 | [Apache Struts2 2.0.0～2.2.3 S2-007 /user.action 命令执行漏洞（CVE-2012-0838）](CVE-2012-0838_apache-struts2-2-0-0-2-2-3-s2-007-user-action-命令执行漏洞-cve-2012-0838.md) | 高危 | 命令执行,两高一弱2025 | Apache Struts2 | — |
 | 2025-10-24 | CVE-2012-10020 | [（CVE-2012-10020）WordPress FoxyPress插件任意文件上传漏洞](CVE-2012-10020_cve-2012-10020-wordpress-foxypress插件任意文件上传漏洞.md) | 高危 | 任意上传 | foxypress | — |
 | 2026-01-09 | CVE-2012-10018 | [CVE-2012-10018: WordPress Mapplic <= 6.1 / Mapplic Lite <= 1.0 - Authenticated Stored XSS via SVG File Upload](CVE-2012-10018_wordpress-mapplic-6-1-mapplic-lite-1-0-authenticated-stored-xss-via-svg-file-upload.md) | 高危 | - | WordPress Mapplic | ✅ |
-| 2026-11-29 | CVE-2012-3152 | [CVE-2012-3152: Oracle Reports rwservlet - Arbitrary File Read](CVE-2012-3152_oracle-reports-rwservlet-arbitrary-file-read.md) | 高危 | - | - | ✅ |
+| 2026-11-29 | CVE-2012-3152 | [CVE-2012-3152: Oracle Reports rwservlet - Arbitrary File Read](CVE-2012-3152_oracle-reports-rwservlet-arbitrary-file-read.md) | 高危 | - | fusion_middleware | ✅ |

@@ -3,6 +3,7 @@ title: 'supabase-studio-exposure: Supabase Studio - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: supabase
 product: Supabase Studio
 published: '2026-05-09'
 poc: Public

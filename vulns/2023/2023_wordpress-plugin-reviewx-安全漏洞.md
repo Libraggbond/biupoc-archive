@@ -3,6 +3,7 @@ title: WordPress plugin ReviewX 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: wordpress
 product: reviewx
 published: '2023-06-06'
 poc: Not yet public

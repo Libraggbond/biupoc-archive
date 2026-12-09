@@ -3,6 +3,7 @@ title: Crocus 存在用户名密码硬编码漏洞
 cve: ''
 severity: 高危
 type: 密码硬编码
+vendor: ''
 product: Crocus
 published: '2024-05-22'
 poc: Not yet public

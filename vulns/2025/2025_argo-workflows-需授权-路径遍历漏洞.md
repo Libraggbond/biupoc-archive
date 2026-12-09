@@ -3,6 +3,7 @@ title: Argo Workflows 需授权 路径遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Argo Workflows
 published: '2025-12-10'
 poc: Not yet public

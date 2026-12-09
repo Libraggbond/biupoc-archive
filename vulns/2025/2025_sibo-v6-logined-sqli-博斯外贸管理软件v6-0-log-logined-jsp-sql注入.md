@@ -3,6 +3,7 @@ title: 'sibo-v6-logined-sqli: 博斯外贸管理软件V6.0 log/logined.jsp SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 博斯外贸管理软件V6.0
 published: '2025-08-01'
 poc: Public

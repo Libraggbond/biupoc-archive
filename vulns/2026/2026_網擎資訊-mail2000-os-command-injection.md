@@ -3,6 +3,7 @@ title: 網擎資訊｜Mail2000 - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-11-26'
 poc: Not yet public

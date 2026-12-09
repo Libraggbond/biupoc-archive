@@ -3,6 +3,7 @@ title: 博文教育eClass系统check.php远程代码执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: eClass
 published: '2025-06-11'
 poc: Not yet public

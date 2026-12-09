@@ -3,6 +3,7 @@ title: Apache Ranger /login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: apache
 product: Apache Ranger
 published: '2026-06-12'
 poc: Not yet public

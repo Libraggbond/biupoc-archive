@@ -3,6 +3,7 @@ title: 'plaintext-passwords-in-memory: Plaintext Passwords Stored in Memory'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: plaintext-passwords-in-memory
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Microsoft Windows \'win32k.sys\'OpenType\'字体解析远程代码执行�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Windows
 published: '2011-06-17'
 poc: Not yet public

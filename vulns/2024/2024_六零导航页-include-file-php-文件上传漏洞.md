@@ -3,6 +3,7 @@ title: 六零导航页 /include/file.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 六零导航页
 published: '2024-05-31'
 poc: Not yet public

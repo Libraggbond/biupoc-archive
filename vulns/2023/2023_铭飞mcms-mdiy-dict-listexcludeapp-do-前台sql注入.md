@@ -3,6 +3,7 @@ title: 铭飞MCMS /mdiy/dict/listExcludeApp.do 前台SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: mingsoft
 product: MCMS
 published: '2023-04-21'
 poc: Not yet public

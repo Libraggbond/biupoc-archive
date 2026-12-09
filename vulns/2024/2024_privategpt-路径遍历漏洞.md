@@ -3,6 +3,7 @@ title: PrivateGPT 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: PrivateGPT
 published: '2024-05-20'
 poc: Not yet public

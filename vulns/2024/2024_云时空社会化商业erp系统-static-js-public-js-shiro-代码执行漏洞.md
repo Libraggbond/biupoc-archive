@@ -3,6 +3,7 @@ title: 云时空社会化商业ERP系统 /static/js/public.js Shiro 代码执行
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: apache
 product: 云时空社会化商业ERP系统
 published: '2024-06-14'
 poc: Not yet public

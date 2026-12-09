@@ -3,6 +3,7 @@ title: Jeect-boot FreeMarker 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: Jeect-boot FreeMarker
 published: '2024-08-01'
 poc: Not yet public

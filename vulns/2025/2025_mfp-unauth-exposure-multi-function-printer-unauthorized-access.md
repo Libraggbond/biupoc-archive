@@ -3,6 +3,7 @@ title: 'mfp-unauth-exposure: Multi-function Printer - Unauthorized Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Multi-function Printer
 published: '2025-08-01'
 poc: Public

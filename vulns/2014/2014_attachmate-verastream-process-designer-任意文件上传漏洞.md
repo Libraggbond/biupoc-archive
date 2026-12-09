@@ -3,6 +3,7 @@ title: Attachmate Verastream Process Designer 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Attachmate Verastream ProcessDesigner
 published: '2014-07-24'
 poc: Not yet public

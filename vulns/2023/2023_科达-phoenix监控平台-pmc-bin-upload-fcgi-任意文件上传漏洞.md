@@ -3,6 +3,7 @@ title: 科达 Phoenix监控平台 /pmc-bin/upload_fcgi 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 科达Phoenix监控平台
 published: '2023-09-05'
 poc: Not yet public

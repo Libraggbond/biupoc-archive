@@ -3,6 +3,7 @@ title: 金和OA AccountSet.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2026-01-04'
 poc: Not yet public

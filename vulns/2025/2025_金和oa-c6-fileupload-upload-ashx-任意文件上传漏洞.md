@@ -3,6 +3,7 @@ title: 金和OA C6 Fileupload/Upload.ashx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 金和
 product: 金和OA
 published: '2025-05-14'
 poc: Not yet public

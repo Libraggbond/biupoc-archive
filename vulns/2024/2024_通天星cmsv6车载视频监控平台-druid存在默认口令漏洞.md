@@ -3,6 +3,7 @@ title: 通天星CMSV6车载视频监控平台 druid存在默认口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: apache
 product: 通天星CMSV6 车载视频监控平台
 published: '2024-03-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ilevia EVE X1 Server存在信息泄露漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Ilevia EVE X1 Server
 published: '2025-12-09'
 poc: Not yet public

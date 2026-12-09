@@ -3,6 +3,7 @@ title: 金和C6 CheckPwd.aspx XML外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 金和
 product: 金C6
 published: '2025-07-24'
 poc: Not yet public

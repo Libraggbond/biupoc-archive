@@ -3,6 +3,7 @@ title: 科迈RAS系统CmxHome.php文件RAS_UserInfo_UserName参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 科迈RAS系统
 published: '2021-01-19'
 poc: Not yet public

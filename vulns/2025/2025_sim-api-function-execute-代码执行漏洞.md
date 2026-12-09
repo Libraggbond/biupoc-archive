@@ -3,6 +3,7 @@ title: SIM /api/function/execute 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,热点
+vendor: ''
 product: SIM
 published: '2025-09-09'
 poc: Not yet public

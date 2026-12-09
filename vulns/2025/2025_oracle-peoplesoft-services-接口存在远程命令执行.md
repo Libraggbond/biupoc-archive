@@ -3,6 +3,7 @@ title: Oracle PeopleSoft services 接口存在远程命令执行
 cve: ''
 severity: 低危
 type: 远程命令执行
+vendor: oracle
 product: Oracle
 published: '2025-02-19'
 poc: Not yet public

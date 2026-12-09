@@ -3,6 +3,7 @@ title: 'jwt-token: JWT Token Disclosure'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: jwt-token
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'octoprint-installer: OctoPrint Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: octoprint
 product: octoprint
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 人工智能 QbiBot 智能機器人 - Unrestricted File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 人工智能QbiBot智能機器人
 published: ''
 poc: Not yet public

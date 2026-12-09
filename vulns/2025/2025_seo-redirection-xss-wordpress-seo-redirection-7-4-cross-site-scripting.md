@@ -3,6 +3,7 @@ title: 'seo-redirection-xss: WordPress SEO Redirection <7.4 - Cross-Site Scripti
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress SEO Redirection
 published: '2025-08-01'
 poc: Public

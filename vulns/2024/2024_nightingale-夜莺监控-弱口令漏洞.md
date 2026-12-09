@@ -3,6 +3,7 @@ title: Nightingale-夜莺监控 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Nightingale夜莺 监控
 published: '2024-06-03'
 poc: Not yet public

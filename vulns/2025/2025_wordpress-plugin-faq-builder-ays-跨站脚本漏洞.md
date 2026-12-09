@@ -3,6 +3,7 @@ title: WordPress plugin FAQ Builder AYS 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: FAQ Builder AYS
 published: '2025-01-27'
 poc: Not yet public

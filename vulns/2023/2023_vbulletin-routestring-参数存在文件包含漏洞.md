@@ -3,6 +3,7 @@ title: vBulletin routestring 参数存在文件包含漏洞
 cve: ''
 severity: 严重
 type: 文件包含
+vendor: vbulletin
 product: vBulletin
 published: '2023-03-27'
 poc: Not yet public

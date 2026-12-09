@@ -3,6 +3,7 @@ title: Tenda AC10U openSchedWifi 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda AC10U
 published: '2024-06-21'
 poc: Not yet public

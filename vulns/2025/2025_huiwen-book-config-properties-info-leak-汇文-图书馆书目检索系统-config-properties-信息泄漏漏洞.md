@@ -3,6 +3,7 @@ title: 'huiwen-book-config-properties-info-leak: 汇文 图书馆书目检索系
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 汇文 图书馆书目检索系统
 published: '2025-08-01'
 poc: Public

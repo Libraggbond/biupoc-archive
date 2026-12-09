@@ -3,6 +3,7 @@ title: 万户网络-ezOFFICE wf_printnum.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: ezOFFICE
 published: '2024-04-03'
 poc: Not yet public

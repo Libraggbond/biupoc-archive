@@ -3,6 +3,7 @@ title: LiveBOS-UploadImage.do-任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: LiveBOS
 published: '2024-07-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Netty Netty CRLF注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Netty Netty
 published: '2025-12-16'
 poc: Not yet public

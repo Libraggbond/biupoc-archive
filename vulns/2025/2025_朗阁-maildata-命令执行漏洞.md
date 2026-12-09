@@ -3,6 +3,7 @@ title: 朗阁 maildata 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: maildata
 published: '2025-07-10 14:40:35'
 poc: Not yet public

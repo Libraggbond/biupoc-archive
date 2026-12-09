@@ -3,6 +3,7 @@ title: DuomiCMS前台-命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: iCMS
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'tiny-rss-installer: Tiny Tiny RSS Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: tt-rss
 product: tiny rss installer
 published: '2025-08-01'
 poc: Public

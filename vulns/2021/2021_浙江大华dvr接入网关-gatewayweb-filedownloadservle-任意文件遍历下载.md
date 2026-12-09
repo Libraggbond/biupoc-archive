@@ -3,6 +3,7 @@ title: 浙江大华DVR接入网关/gatewayweb/FileDownloadServle-任意文件遍
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 大华
 product: DVR
 published: '2021-01-19'
 poc: Not yet public

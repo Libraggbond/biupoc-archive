@@ -3,6 +3,7 @@ title: D-Link下一代防火墙 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: dlink
 product: D-Link
 published: '2023-09-11'
 poc: Not yet public

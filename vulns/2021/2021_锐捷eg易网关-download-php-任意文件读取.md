@@ -3,6 +3,7 @@ title: 锐捷EG易网关 download.php 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 锐捷
 product: 锐捷EG易网关
 published: '2021-09-01'
 poc: Not yet public

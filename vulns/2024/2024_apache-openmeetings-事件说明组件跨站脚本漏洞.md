@@ -3,6 +3,7 @@ title: Apache OpenMeetings 事件说明组件跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: apache
 product: Apache OpenMeetings
 published: '2024-07-04'
 poc: Not yet public

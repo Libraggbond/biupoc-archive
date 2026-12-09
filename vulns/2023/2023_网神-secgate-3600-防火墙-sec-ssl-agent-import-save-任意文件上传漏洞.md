@@ -3,6 +3,7 @@ title: 网神 SecGate 3600 防火墙 sec_ssl_agent_import_save 任意文件上�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 网神SecGate 3600 防火墙
 published: '2023-09-29'
 poc: Not yet public

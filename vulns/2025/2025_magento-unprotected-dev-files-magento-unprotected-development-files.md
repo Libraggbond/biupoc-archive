@@ -3,6 +3,7 @@ title: 'magento-unprotected-dev-files: Magento Unprotected development files'
 cve: ''
 severity: 高危
 type: ''
+vendor: magento
 product: Magento
 published: '2025-08-01'
 poc: Public

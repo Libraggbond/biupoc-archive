@@ -3,6 +3,7 @@ title: 'watu-xss: Watu Quiz < 3.1.2.6 - Cross Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Watu Quiz
 published: '2025-08-01'
 poc: Public

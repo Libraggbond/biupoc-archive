@@ -3,6 +3,7 @@ title: Vacron /board.cgi 路径存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Vacron
 published: '2023-03-27 17:45:51'
 poc: Not yet public

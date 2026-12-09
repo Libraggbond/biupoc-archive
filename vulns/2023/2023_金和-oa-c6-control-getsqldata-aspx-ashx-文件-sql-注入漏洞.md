@@ -3,6 +3,7 @@ title: 金和 OA C6/Control/GetSqlData.aspx/.ashx 文件 SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,命令执行
+vendor: 金和
 product: 金和OA C6
 published: '2023-08-12'
 poc: Not yet public

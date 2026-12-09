@@ -3,6 +3,7 @@ title: 'dlink-n300-backup: DSL-124 Wireless N300 ADSL2+ - Backup File Disclosure
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: dlink n300 backup
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 建设工程电子招投标平台 /ebidfile/uploadfilesAction.xhtml 任�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 建设工程电子招投标平台
 published: '2024-10-11'
 poc: Not yet public

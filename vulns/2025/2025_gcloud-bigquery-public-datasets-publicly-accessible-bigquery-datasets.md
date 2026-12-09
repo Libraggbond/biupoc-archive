@@ -3,6 +3,7 @@ title: 'gcloud-bigquery-public-datasets: Publicly Accessible BigQuery Datasets'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud bigquery public datasets
 published: '2025-08-01'
 poc: Public

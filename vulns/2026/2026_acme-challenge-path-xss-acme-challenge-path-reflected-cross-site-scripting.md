@@ -3,6 +3,7 @@ title: 'acme-challenge-path-xss: ACME Challenge Path - Reflected Cross-Site Scri
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ACME Challenge Path
 published: '2026-01-08'
 poc: Public

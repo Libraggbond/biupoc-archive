@@ -3,6 +3,7 @@ title: 深信服下一代防火墙 /svpn_html/loadfile.php 任意文件读取漏
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 深信服
 product: 下一代防火墙
 published: '2023-10-06'
 poc: Public

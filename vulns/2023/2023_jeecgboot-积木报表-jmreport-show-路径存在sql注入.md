@@ -3,6 +3,7 @@ title: JeecgBoot 积木报表 /jmreport/show 路径存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeecg
 product: Jeecg
 published: '2023-08-03'
 poc: Public

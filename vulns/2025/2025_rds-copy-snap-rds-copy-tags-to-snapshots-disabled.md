@@ -3,6 +3,7 @@ title: 'rds-copy-snap: RDS Copy Tags to Snapshots - Disabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: RDS Copy Tags to Snapshots
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: go-git 参数注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: go-git
 published: '2025-01-09'
 poc: Not yet public

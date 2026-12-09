@@ -3,6 +3,7 @@ title: 'phpmyadmin-server-import: PhpMyAdmin Server Import'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: phpmyadmin-server-import
 published: '2025-08-01'
 poc: Public

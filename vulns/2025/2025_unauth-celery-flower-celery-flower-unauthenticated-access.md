@@ -3,6 +3,7 @@ title: 'unauth-celery-flower: Celery Flower - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: flower_project
 product: Celery Flower
 published: '2025-08-01'
 poc: Public

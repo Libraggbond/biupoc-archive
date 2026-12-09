@@ -3,6 +3,7 @@ title: 迅饶 产品 /soap/AddUser 存在任意用户添加漏洞
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: ''
 product: 迅饶
 published: '2024-07-23'
 poc: Not yet public

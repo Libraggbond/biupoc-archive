@@ -3,6 +3,7 @@ title: 天融信TopApp-LB login_check.php负载均衡命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 天融信
 product: 天融信TopApp-LB
 published: '2021-01-19'
 poc: Not yet public

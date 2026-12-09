@@ -3,6 +3,7 @@ title: Apache Tomcat任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: apache
 product: Apache Tomcat
 published: '2014-09-12'
 poc: Not yet public

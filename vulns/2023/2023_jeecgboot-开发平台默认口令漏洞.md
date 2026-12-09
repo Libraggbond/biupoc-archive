@@ -3,6 +3,7 @@ title: JeecgBoot 开发平台默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: jeecg
 product: JeecgBoot开发平台
 published: '2023-09-28'
 poc: Not yet public

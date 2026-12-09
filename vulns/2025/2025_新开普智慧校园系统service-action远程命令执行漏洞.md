@@ -3,6 +3,7 @@ title: 新开普智慧校园系统service.action远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 新开普智慧校园系统
 published: '2025-02-24'
 poc: Not yet public

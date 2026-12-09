@@ -3,6 +3,7 @@ title: SiteFactory CMS /download.aspx 路径存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: SiteFactory CMS
 published: '2023-03-22'
 poc: Not yet public

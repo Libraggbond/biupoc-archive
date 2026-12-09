@@ -3,6 +3,7 @@ title: Apusic 应用服务器目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: 金蝶
 product: Apusic应用服务器
 published: '2024-07-10'
 poc: Not yet public

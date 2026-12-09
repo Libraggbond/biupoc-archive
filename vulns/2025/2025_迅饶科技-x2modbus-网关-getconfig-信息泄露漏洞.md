@@ -3,6 +3,7 @@ title: 迅饶科技 X2Modbus 网关 GetConfig 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 迅饶科技X2Modbus网关
 published: '2025-09-02'
 poc: Not yet public

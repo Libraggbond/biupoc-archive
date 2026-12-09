@@ -3,6 +3,7 @@ title: 'rds-gp-ssd-usage: RDS General Purpose SSD Usage'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RDS General Purpose SSD Usage
 published: '2025-08-01'
 poc: Public

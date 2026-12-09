@@ -3,6 +3,7 @@ title: Delta Electronics InfraSuite Device Master Opcode 512目录遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Delta Electronics InfraSuite Device Master Opcode 512
 published: '2024-02-22'
 poc: Not yet public

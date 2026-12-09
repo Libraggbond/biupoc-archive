@@ -3,6 +3,7 @@ title: 用友NC6.5 runStateServlet SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-04-11'
 poc: Not yet public

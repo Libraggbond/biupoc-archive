@@ -3,6 +3,7 @@ title: 易捷OA ShowPic存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 易捷OA
 published: '2024-08-04'
 poc: Not yet public

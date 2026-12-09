@@ -3,6 +3,7 @@ title: Parse Server DatabaseController 原型污染漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Parse Server
 published: '2024-02-22'
 poc: Not yet public

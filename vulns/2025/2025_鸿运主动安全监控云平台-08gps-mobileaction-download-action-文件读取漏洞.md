@@ -3,6 +3,7 @@ title: 鸿运主动安全监控云平台 /08gps/MobileAction_downLoad.action 文
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 鸿运主动安全监控云平台
 published: '2025-04-30'
 poc: Not yet public

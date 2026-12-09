@@ -3,6 +3,7 @@ title: 'spa-cart-installer: SPA Cart - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: spa-cart
 product: SPA Cart
 published: '2025-08-01'
 poc: Public

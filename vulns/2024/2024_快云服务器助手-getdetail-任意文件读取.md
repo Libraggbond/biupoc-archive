@@ -3,6 +3,7 @@ title: 快云服务器助手 GetDetail 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 快云服务器助手
 published: '2024-12-30'
 poc: Not yet public

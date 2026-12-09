@@ -3,6 +3,7 @@ title: 'azure-blob-service-logging-disabled: Azure Storage Blob Service Logging 
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Blob Service
 published: '2025-08-01'
 poc: Public

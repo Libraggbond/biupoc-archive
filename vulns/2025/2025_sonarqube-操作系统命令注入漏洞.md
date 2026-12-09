@@ -3,6 +3,7 @@ title: SonarQube 操作系统命令注入漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: sonarsource
 product: SonarQube
 published: '2025-10-02 00:25:56'
 poc: Not yet public

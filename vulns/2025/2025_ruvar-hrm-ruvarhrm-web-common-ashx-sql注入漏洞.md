@@ -3,6 +3,7 @@ title: Ruvar HRM RuvarHRM.Web.Common.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ruvar_hrm
 published: '2025-10-29'
 poc: Public

@@ -3,6 +3,7 @@ title: 智跃人力资源管理系统GenerateEntityFromTable.aspx-SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智跃人力资源管理系统
 published: '2022-03-07'
 poc: Not yet public

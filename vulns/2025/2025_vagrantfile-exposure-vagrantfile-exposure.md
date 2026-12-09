@@ -3,6 +3,7 @@ title: 'vagrantfile-exposure: Vagrantfile Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Vagrantfile
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: ChuanhuChatGPT 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: ChuanhuChatGPT
 published: '2024-06-14'
 poc: Not yet public

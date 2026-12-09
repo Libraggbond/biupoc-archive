@@ -3,6 +3,7 @@ title: 多款上网行为管理设备static_convert.php远程命令执行漏洞(
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: d-link
 product: 上网行为管理设备
 published: '2021-08-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'clickhouse-unauth: ClickHouse - Unauthorized Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ClickHouse
 published: '2025-08-01'
 poc: Public

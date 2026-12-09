@@ -3,6 +3,7 @@ title: 'wordpress-elementor-fpd: WordPress Elementor Page Builder - Full Path Di
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Elementor Page Builder
 published: '2026-01-09'
 poc: Public

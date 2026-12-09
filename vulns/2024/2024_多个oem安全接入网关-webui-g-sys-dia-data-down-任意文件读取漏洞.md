@@ -3,6 +3,7 @@ title: 多个OEM安全接入网关 /webui/?g=sys_dia_data_down 任意文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: OEM安全接入网关
 published: '2024-03-31'
 poc: Not yet public

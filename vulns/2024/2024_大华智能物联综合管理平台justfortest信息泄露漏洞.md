@@ -3,6 +3,7 @@ title: 大华智能物联综合管理平台justForTest信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 大华
 product: 大华智能物联综合管理平台
 published: '2024-02-29'
 poc: Not yet public

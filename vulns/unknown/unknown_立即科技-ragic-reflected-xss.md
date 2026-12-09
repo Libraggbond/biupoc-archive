@@ -3,6 +3,7 @@ title: 立即科技 Ragic - Reflected XSS
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 立即科技Ragic
 published: ''
 poc: Not yet public

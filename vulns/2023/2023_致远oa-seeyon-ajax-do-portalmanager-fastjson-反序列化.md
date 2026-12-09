@@ -3,6 +3,7 @@ title: 致远OA /seeyon/ajax.do portalManager-fastjson 反序列化
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 致远
 product: 致远OA
 published: '2023-07-11'
 poc: Not yet public

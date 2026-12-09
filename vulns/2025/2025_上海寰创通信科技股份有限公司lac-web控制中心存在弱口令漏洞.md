@@ -3,6 +3,7 @@ title: 上海寰创通信科技股份有限公司LAC WEB控制中心存在弱口
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: LAC WEB控制中心
 published: '2025-07-11'
 poc: Not yet public

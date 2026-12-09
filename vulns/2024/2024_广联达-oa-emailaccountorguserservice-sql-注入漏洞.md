@@ -3,6 +3,7 @@ title: 广联达 OA EmailAccountOrgUserService SQL 注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 广联达
 product: 广联达OA
 published: '2024-05-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft Exchange Server 任意文件写入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Microsoft Exchange Server
 published: '2024-02-07'
 poc: Not yet public

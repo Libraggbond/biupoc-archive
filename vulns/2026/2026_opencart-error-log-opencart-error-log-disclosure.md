@@ -3,6 +3,7 @@ title: 'opencart-error-log: OpenCart Error Log Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: OpenCart
 published: '2026-01-16'
 poc: Public

@@ -3,6 +3,7 @@ title: 永恒數位通訊科技｜網路監控伺服器 - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 永恒數位通訊科技網路監控伺服器
 published: ''
 poc: Not yet public

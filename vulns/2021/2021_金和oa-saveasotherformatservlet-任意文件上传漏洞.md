@@ -3,6 +3,7 @@ title: 金和OA saveAsOtherFormatServlet 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 金和
 product: 金和OA
 published: '2021-09-23'
 poc: Not yet public

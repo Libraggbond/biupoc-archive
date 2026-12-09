@@ -3,6 +3,7 @@ title: 网神SecGata 3600防火墙 log_import_show 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 网神SecGata
 published: '2025-02-10'
 poc: Not yet public

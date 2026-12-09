@@ -3,6 +3,7 @@ title: 'china-mobile-export-settings-info-leak: 中移禹路由器 信息泄露�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中移禹路由器
 published: '2025-08-01'
 poc: Public

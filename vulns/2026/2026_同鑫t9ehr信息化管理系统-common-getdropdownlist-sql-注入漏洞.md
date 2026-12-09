@@ -3,6 +3,7 @@ title: 同鑫T9eHR信息化管理系统 /Common/GetDropDownList SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 同鑫T9eHR信息化管理系统
 published: '2026-06-05'
 poc: Not yet public

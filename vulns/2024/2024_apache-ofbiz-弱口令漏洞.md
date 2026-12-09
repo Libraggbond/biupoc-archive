@@ -3,6 +3,7 @@ title: Apache OFBiz 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Apache OFBiz
 published: '2024-05-31'
 poc: Not yet public

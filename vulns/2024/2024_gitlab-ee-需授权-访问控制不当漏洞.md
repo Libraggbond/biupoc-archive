@@ -3,6 +3,7 @@ title: GitLab EE 需授权 访问控制不当漏洞
 cve: ''
 severity: 严重
 type: 越权访问
+vendor: gitlab
 product: GitLab
 published: '2024-10-10'
 poc: Not yet public

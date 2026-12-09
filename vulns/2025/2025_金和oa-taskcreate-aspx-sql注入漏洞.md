@@ -3,6 +3,7 @@ title: 金和OA TaskCreate.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2025-08-11 10:57:09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'yonyou-nc-bsh-servlet-bshservlet-rce: 用友 NC bsh.servlet.BshServlet �
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友NC
 published: '2025-08-01'
 poc: Public

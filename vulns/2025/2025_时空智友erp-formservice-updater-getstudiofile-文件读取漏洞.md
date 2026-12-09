@@ -3,6 +3,7 @@ title: 时空智友ERP /formservice updater.getStudioFile 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,AI
+vendor: 时空智友
 product: 时空智友ERP
 published: '2025-03-14'
 poc: Not yet public

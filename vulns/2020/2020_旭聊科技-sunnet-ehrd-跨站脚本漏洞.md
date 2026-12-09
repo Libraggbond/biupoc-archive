@@ -3,6 +3,7 @@ title: 旭聊科技 Sunnet eHRD 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Sunnet eHRD
 published: '2020-03-27'
 poc: Not yet public

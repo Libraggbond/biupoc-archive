@@ -3,6 +3,7 @@ title: 同鑫T9eHR信息化管理系统 disconnect SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 同鑫T9eHR
 published: '2025-05-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友 U8 Cloud CacheInvokeServlet 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 用友U8 Cloud
 published: '2023-12-05'
 poc: Not yet public

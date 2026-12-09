@@ -3,6 +3,7 @@ title: 'nginx-status-403-bypass: Nginx Status Page - 403 Bypass'
 cve: ''
 severity: 低危
 type: ''
+vendor: f5
 product: nginx
 published: '2025-12-02'
 poc: Public

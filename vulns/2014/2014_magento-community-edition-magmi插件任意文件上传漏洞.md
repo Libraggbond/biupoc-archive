@@ -3,6 +3,7 @@ title: Magento Community Edition MAGMI插件任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Magento
 published: '2014-11-14'
 poc: Not yet public

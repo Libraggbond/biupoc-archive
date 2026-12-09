@@ -3,6 +3,7 @@ title: Array VPN fshare_template 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Array VPN
 published: '2022-11-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'mybb-installer: MyBB Installation Panel - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: mybb
 product: MyBB installer
 published: '2026-07-09'
 poc: Public

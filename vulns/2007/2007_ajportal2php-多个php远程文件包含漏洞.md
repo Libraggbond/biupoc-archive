@@ -3,6 +3,7 @@ title: AJPortal2PHP 多个PHP远程文件包含漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2007-04-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 喰星云-数字化餐饮服务系统 getlistdata SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 喰星云
 published: '2024-08-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'cloud-config: Cloud Config File Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: cloud config
 published: '2025-08-01'
 poc: Public

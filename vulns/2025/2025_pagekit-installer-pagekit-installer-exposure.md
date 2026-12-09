@@ -3,6 +3,7 @@ title: 'pagekit-installer: Pagekit Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: pagekit
 product: Pagekit Installer
 published: '2025-08-01'
 poc: Public

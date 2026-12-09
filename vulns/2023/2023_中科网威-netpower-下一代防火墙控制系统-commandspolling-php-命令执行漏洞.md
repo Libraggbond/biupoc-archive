@@ -3,6 +3,7 @@ title: 中科网威(netpower) 下一代防火墙控制系统 CommandsPolling.php
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 中科网威netpower
 published: '2023-02-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 东胜物流管理软件 FeeModifySource.aspx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2026-01-04'
 poc: Not yet public

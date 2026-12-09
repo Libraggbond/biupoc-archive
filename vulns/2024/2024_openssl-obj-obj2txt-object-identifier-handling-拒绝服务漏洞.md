@@ -3,6 +3,7 @@ title: OpenSSL OBJ_obj2txt OBJECT IDENTIFIER Handling 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ssl
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: IBM BladeCenter SAS Connectivity Module和SAS RAID Module 拒绝服务漏
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: ''
 product: IBM BladeCenter
 published: '2015-01-17'
 poc: Not yet public

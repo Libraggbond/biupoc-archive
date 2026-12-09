@@ -3,6 +3,7 @@ title: Ymnets框架 /Gprocedure/AjaxUpload 文件上传命令执行
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: Ymnets
 published: '2022-07-31'
 poc: Not yet public

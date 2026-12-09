@@ -3,6 +3,7 @@ title: 哈瑪星科技｜MeetingHub 無紙化會議 - 存在3個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 哈瑪星科技MeetingHub無紙化會議
 published: ''
 poc: Not yet public

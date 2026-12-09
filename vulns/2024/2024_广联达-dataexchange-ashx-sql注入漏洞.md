@@ -3,6 +3,7 @@ title: 广联达 DataExchange.ashx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 广联达
 product: Data Exchange
 published: '2024-06-13'
 poc: Not yet public

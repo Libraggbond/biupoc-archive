@@ -3,6 +3,7 @@ title: FortiClient SSLVPN特权提升漏洞
 cve: ''
 severity: 低危
 type: 其他
+vendor: ''
 product: ssl
 published: '2017-05-27'
 poc: Not yet public

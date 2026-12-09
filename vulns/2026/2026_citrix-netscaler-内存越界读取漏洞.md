@@ -3,6 +3,7 @@ title: Citrix NetScaler 内存越界读取漏洞
 cve: ''
 severity: 严重
 type: 信息泄漏
+vendor: citrix
 product: Citrix NetScaler
 published: '2026-04-01'
 poc: Not yet public

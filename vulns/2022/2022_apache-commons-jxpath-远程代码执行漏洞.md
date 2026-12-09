@@ -3,6 +3,7 @@ title: Apache Commons JXPath 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: apache
 product: Apache Commons JXPath
 published: '2022-10-08'
 poc: Not yet public

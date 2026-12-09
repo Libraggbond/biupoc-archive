@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 /upload 路径存在任意文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2023-10-11'
 poc: Not yet public

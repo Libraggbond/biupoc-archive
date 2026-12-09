@@ -3,6 +3,7 @@ title: SourceCodester Online Food Ordering System 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: SourceCodester Online Food Ordering System
 published: '2025-03-20'
 poc: Not yet public

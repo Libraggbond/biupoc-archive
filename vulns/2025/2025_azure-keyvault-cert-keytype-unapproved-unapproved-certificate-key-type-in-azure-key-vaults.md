@@ -3,6 +3,7 @@ title: 'azure-keyvault-cert-keytype-unapproved: Unapproved Certificate Key Type 
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Key Vault
 published: '2025-08-01'
 poc: Public

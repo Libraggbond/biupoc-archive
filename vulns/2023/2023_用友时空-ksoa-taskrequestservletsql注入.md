@@ -3,6 +3,7 @@ title: 用友时空 KSOA TaskRequestServletSQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友时空KSOA
 published: '2023-08-11'
 poc: Not yet public

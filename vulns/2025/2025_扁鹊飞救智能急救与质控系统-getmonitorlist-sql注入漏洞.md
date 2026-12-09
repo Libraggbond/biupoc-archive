@@ -3,6 +3,7 @@ title: 扁鹊飞救智能急救与质控系统 GetMonitorList SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 扁鹊飞救智能急救与质控系统
 published: '2025-09-24'
 poc: Not yet public

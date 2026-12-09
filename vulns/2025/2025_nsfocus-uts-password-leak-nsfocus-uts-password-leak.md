@@ -3,6 +3,7 @@ title: 'nsfocus-uts-password-leak: Nsfocus uts password leak'
 cve: ''
 severity: 高危
 type: ''
+vendor: 绿盟
 product: nsfocus uts
 published: '2025-09-01'
 poc: Not yet public

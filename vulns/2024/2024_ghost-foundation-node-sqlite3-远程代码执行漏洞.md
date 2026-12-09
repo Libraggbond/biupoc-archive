@@ -3,6 +3,7 @@ title: Ghost Foundation node-sqlite3 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: node-sqlite3
 published: '2024-02-29'
 poc: Not yet public

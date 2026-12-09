@@ -3,6 +3,7 @@ title: 新人類資訊 FlowMaster BPM Plus - Privilege Escalation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 新人類資訊FlowMaster BPM Plus
 published: ''
 poc: Not yet public

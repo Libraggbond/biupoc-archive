@@ -3,6 +3,7 @@ title: Google Chrome Blob处理越界远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: ''
 product: Google Chrome
 published: '2011-05-27'
 poc: Not yet public

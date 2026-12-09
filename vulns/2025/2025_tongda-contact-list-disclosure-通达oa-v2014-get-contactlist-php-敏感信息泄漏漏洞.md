@@ -3,6 +3,7 @@ title: 'tongda-contact-list-disclosure: 通达OA v2014 get_contactlist.php 敏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA
 published: '2025-08-01'
 poc: Public

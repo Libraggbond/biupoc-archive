@@ -3,6 +3,7 @@ title: 'dahua-wpms-lfi: Dahua Smart Park Management Platform - Arbitary File Rea
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: Dahua Smart Park Management Platform
 published: '2025-08-01'
 poc: Public

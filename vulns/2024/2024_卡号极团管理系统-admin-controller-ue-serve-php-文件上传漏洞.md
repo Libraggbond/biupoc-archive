@@ -3,6 +3,7 @@ title: 卡号极团管理系统 /admin/controller/ue_serve.php 文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 卡号极团
 published: '2024-11-08'
 poc: Not yet public

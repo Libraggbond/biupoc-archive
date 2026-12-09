@@ -3,6 +3,7 @@ title: 百卓PatrolFlow多业务安全网关 /user/exempttff.php 任意文件上
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 百卓PatrolFlow
 published: '2025-01-22'
 poc: Not yet public

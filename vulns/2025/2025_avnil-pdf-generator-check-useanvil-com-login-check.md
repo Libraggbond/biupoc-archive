@@ -3,6 +3,7 @@ title: 'avnil-pdf-generator-check: useanvil.com Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: avnil-pdf-generator-check
 published: '2025-08-01'
 poc: Public

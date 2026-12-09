@@ -3,6 +3,7 @@ title: Code-Projects College Notes Uploading System SQL注入漏洞
 cve: ''
 severity: 高危
 type: 注入
+vendor: ''
 product: Code-Projects College Notes Uploading System
 published: '2025-12-30'
 poc: Not yet public

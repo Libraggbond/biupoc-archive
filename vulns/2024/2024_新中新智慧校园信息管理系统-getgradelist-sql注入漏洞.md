@@ -3,6 +3,7 @@ title: 新中新智慧校园信息管理系统 GetGradeList SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 新中新智慧校园信息管理系统
 published: '2024-11-13'
 poc: Not yet public

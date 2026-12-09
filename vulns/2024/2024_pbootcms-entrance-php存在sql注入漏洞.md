@@ -3,6 +3,7 @@ title: PbootCMS entrance.php存在sql注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: pbootcms
 product: PbootCMS
 published: '2024-08-19'
 poc: Not yet public

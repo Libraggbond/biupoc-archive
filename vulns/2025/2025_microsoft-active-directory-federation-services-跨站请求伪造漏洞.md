@@ -3,6 +3,7 @@ title: Microsoft Active Directory Federation Services 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: microsoft
 product: Microsoft Active Directory Federation Services
 published: '2025-01-16'
 poc: Not yet public

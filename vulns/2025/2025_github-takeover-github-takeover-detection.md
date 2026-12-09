@@ -3,6 +3,7 @@ title: 'github-takeover: Github Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Github Takeover
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Red Hat Undertow 安全漏洞
 cve: ''
 severity: 高危
 type: 资源管理不当导致资源耗尽
+vendor: ''
 product: jboss_enterprise_application_platform_text-only_advisories
 published: '2023-09-27'
 poc: Not yet public

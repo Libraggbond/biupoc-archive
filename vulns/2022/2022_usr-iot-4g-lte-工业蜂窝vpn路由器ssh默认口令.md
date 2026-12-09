@@ -3,6 +3,7 @@ title: USR IOT 4G LTE 工业蜂窝VPN路由器ssh默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: USR IOT 4G LTE
 published: '2022-05-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 易宝OA DownloadFile 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 易宝
 product: 易宝OA
 published: '2023-11-20'
 poc: Not yet public

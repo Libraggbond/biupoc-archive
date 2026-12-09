@@ -3,6 +3,7 @@ title: TONGDA Office Anywhere 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: 通达
 product: TONGDA Office Anywhere
 published: '2024-11-03'
 poc: Not yet public

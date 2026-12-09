@@ -3,6 +3,7 @@ title: 和信创天云桌面系统 upload_file.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 和信创天云桌面系统
 published: '2022-08-19'
 poc: Not yet public

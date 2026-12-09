@@ -3,6 +3,7 @@ title: 佳能Canon摄像头-弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 佳能Canon
 published: '2021-01-19'
 poc: Not yet public

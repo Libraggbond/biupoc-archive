@@ -3,6 +3,7 @@ title: 'smartbi-default-login: SmartBI - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: smartbi
 product: SmartBI
 published: '2025-08-01'
 poc: Public

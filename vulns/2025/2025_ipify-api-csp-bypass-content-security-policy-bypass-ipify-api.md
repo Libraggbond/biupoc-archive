@@ -3,6 +3,7 @@ title: 'ipify-api-csp-bypass: Content-Security-Policy Bypass - Ipify API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Ipify Api
 published: '2025-08-01'
 poc: Public

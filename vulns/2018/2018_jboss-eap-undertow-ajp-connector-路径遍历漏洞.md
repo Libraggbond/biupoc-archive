@@ -3,6 +3,7 @@ title: Jboss EAP undertow AJP connector 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: Jboss EAP
 published: '2018-01-25'
 poc: Not yet public

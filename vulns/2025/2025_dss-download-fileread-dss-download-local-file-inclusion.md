@@ -3,6 +3,7 @@ title: 'dss-download-fileread: DSS Download - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: DSS Download
 published: '2025-08-01'
 poc: Public

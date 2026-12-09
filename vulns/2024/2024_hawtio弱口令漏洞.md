@@ -3,6 +3,7 @@ title: Hawtio弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Hawtio
 published: '2024-10-24'
 poc: Not yet public

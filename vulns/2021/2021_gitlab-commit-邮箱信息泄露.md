@@ -3,6 +3,7 @@ title: gitlab commit 邮箱信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: gitlab
 product: GitLab
 published: '2021-07-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微云桥e-Bridge /wxthirdapi/sendWxMsg SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 泛微
 product: 泛微云桥e Bridge
 published: '2026-03-13'
 poc: Not yet public

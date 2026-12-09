@@ -3,6 +3,7 @@ title: 蓝凌OA EKP wechatLoginHelper.do SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 蓝凌
 product: 蓝凌OA EKP
 published: '2024-07-10'
 poc: Not yet public

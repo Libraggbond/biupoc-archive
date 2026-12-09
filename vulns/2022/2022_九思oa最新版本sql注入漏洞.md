@@ -3,6 +3,7 @@ title: 九思OA最新版本SQL注入漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: 九思
 product: 九思OA
 published: '2022-02-08'
 poc: Not yet public

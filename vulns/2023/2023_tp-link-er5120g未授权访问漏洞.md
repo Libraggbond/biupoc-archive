@@ -3,6 +3,7 @@ title: TP-LINK ER5120G未授权访问漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: tp-link
 product: TP-LINK ER5120G
 published: '2023-09-08'
 poc: Not yet public

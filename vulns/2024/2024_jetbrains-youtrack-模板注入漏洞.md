@@ -3,6 +3,7 @@ title: JetBrains YouTrack 模板注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: jetbrains
 product: JetBrains YouTrack
 published: '2024-02-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'CNVD-2020-63964: jshERP - Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: jishenghua
 product: jshERP
 published: '2025-08-01'
 poc: Public

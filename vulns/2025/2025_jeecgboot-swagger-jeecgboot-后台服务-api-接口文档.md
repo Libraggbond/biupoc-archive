@@ -3,6 +3,7 @@ title: 'jeecgboot-swagger: JeecgBoot 后台服务 API 接口文档'
 cve: ''
 severity: 高危
 type: ''
+vendor: jeecg
 product: jeecgboot-swagger
 published: '2025-08-01'
 poc: Public

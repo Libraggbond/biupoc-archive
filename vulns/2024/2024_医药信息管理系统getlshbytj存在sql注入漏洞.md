@@ -3,6 +3,7 @@ title: 医药信息管理系统GetLshByTj存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 医药信息管理系统
 published: '2024-06-23'
 poc: Not yet public

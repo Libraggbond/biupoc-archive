@@ -3,6 +3,7 @@ title: Apache struts2 devMode远程代码执行漏洞 CNVD-2016-04656
 cve: ''
 severity: 严重
 type: 不安全的配置
+vendor: apache
 product: Apache
 published: '2023-06-13'
 poc: Not yet public

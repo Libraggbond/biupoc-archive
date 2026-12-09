@@ -3,6 +3,7 @@ title: IBM BladeCenter 固件BPET48L多个跨站脚本攻击漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM BladeCenter
 published: '2010-07-08'
 poc: Not yet public

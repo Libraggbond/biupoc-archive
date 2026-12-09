@@ -3,6 +3,7 @@ title: ZZCMS 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: ZCMS
 published: '2024-08-21'
 poc: Not yet public

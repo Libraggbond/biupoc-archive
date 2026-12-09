@@ -3,6 +3,7 @@ title: 'wanhu-oa-name-judge-sqli: 万户OA name_judge.jsp SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: 万户OA
 published: '2025-08-01'
 poc: Public

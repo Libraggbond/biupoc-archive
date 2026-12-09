@@ -3,6 +3,7 @@ title: 'cubebackup-setup-installer: CubeBackup Setup Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cubebackupsinstaller
 published: '2025-08-01'
 poc: Public

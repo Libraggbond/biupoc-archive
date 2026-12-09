@@ -3,6 +3,7 @@ title: 'topsec-topacm-rce: Topsec Topacm - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 天融信
 product: Topsec Topacm
 published: '2025-08-01'
 poc: Public

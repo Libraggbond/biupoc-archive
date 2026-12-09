@@ -3,6 +3,7 @@ title: 关于U8cloud系统esnserver接口存在远程命令执行漏洞的安全
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2024-09-23'
 poc: Not yet public

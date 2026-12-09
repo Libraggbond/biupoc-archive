@@ -3,6 +3,7 @@ title: SPON IP网络对讲广播系统 /php/rj_get_token.php 任意文件读取�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: SPON
 published: '2022-01-07'
 poc: Public

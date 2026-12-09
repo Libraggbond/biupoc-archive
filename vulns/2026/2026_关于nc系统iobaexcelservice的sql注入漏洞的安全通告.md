@@ -3,6 +3,7 @@ title: 关于NC系统IObaExcelService的sql注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统IObaExcelService
 published: '2026-05-12'
 poc: Not yet public

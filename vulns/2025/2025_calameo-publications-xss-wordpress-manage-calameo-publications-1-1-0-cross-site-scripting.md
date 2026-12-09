@@ -3,6 +3,7 @@ title: 'calameo-publications-xss: WordPress Manage Calameo Publications 1.1.0 - 
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2025-08-01'
 poc: Public

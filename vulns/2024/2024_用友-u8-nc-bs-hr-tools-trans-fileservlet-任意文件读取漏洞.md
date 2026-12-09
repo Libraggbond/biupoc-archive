@@ -3,6 +3,7 @@ title: 用友 U8 nc.bs.hr.tools.trans.FileServlet 任意文件读取漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: 用友
 product: 用友U8+
 published: '2024-04-11'
 poc: Not yet public

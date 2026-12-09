@@ -3,6 +3,7 @@ title: 时空智友attachment.write任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 时空智友
 product: 时空智友
 published: '2022-09-30'
 poc: Not yet public

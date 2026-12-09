@@ -3,6 +3,7 @@ title: 'elastic-hd-dashboard: Elastic HD Dashboard Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Elastic HD Dashboard
 published: '2025-08-01'
 poc: Public

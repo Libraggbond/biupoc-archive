@@ -3,6 +3,7 @@ title: F22服装管理软件系统UploadHandler.ashx任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: F22服装管理软件系统
 published: '2023-11-29'
 poc: Not yet public

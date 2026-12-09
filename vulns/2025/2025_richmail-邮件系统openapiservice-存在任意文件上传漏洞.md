@@ -3,6 +3,7 @@ title: Richmail 邮件系统openapiservice 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Richmail邮件系统openapiservice
 published: '2025-08-04 11:27:23'
 poc: Not yet public

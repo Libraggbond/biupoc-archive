@@ -3,6 +3,7 @@ title: 万网博通全息 AI 网络运维平台 ajax_cloud_router_config.php 文
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 万网博通全息AI网络运维平台
 published: '2024-07-24'
 poc: Not yet public

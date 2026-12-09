@@ -3,6 +3,7 @@ title: 金蝶EAS logoImgServlet 接口存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 金蝶
 product: 金蝶EAS
 published: '2023-03-14'
 poc: Not yet public

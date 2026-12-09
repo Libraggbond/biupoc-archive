@@ -3,6 +3,7 @@ title: 'searchreplacedb2-exposure: Safe Search Replace Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: searchreplacedb2
 published: '2025-08-01'
 poc: Public

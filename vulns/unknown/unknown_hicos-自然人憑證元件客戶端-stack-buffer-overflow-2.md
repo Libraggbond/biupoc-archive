@@ -3,6 +3,7 @@ title: HiCOS 自然人憑證元件客戶端 - Stack Buffer Overflow-2
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HiCOS自然人憑證元件客戶端
 published: ''
 poc: Not yet public

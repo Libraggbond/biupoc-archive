@@ -3,6 +3,7 @@ title: 'gcloud-sql-trace-3625-enabled: Trace Flag 3625 Enabled in SQL Server Dat
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: gcloud sql
 published: '2025-08-01'
 poc: Public

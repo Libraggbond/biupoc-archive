@@ -3,6 +3,7 @@ title: XenMobile Log4j远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: XenMobile
 published: '2021-12-21'
 poc: Not yet public

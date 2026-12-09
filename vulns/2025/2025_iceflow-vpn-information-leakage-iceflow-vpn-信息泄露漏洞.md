@@ -3,6 +3,7 @@ title: 'iceflow-vpn-information-leakage: ICEFlow VPN 信息泄露漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ICEFlow VPN
 published: '2025-08-01'
 poc: Public

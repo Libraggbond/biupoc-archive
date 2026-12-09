@@ -3,6 +3,7 @@ title: 'yeswiki-stored-xss: YesWiki - Stored Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: yeswiki
 product: YesWiki
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 葆光系統｜POS餐飲系統 - Missing Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 葆光系統POS餐飲系統
 published: '2026-08-12'
 poc: Not yet public

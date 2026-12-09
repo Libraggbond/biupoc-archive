@@ -3,6 +3,7 @@ title: TotoLink 路由器 setting/getPasswordCfg 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: totolink
 product: TotoLink
 published: '2023-08-19'
 poc: Not yet public

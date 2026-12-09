@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 /OfficeServer.jsp 路径存在任意
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2023-01-12'
 poc: Not yet public

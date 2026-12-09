@@ -3,6 +3,7 @@ title: 中華電信 NOKIA G-040W-Q-Improper Input Validation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NOKIA G-040W-Q
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'setup-github-enterprise: Setup GitHub Enterprise - Detect'
 cve: ''
 severity: ''
 type: ''
+vendor: github
 product: Setup GitHub Enterprise
 published: '2025-08-01'
 poc: Public

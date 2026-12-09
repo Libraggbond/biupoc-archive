@@ -3,6 +3,7 @@ title: 关于用友财务云A++V8系列产品接口(/XXX/getTableColumn)存在SQ
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友财务云A V8系列
 published: '2026-05-09'
 poc: Not yet public

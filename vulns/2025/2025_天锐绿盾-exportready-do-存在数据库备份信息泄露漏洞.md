@@ -3,6 +3,7 @@ title: 天锐绿盾 exportReady.do 存在数据库备份信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 天锐绿盾
 product: 天锐绿盾
 published: '2025-11-11'
 poc: Not yet public

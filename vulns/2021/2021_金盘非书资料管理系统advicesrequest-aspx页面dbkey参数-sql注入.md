@@ -3,6 +3,7 @@ title: 金盘非书资料管理系统AdvicesRequest.aspx页面DBKey参数-SQL注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金盘非书资料管理系统
 published: '2021-01-19'
 poc: Not yet public

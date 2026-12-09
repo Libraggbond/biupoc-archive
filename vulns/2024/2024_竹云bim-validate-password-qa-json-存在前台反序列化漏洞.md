@@ -3,6 +3,7 @@ title: 竹云BIM validate_password_qa.json 存在前台反序列化漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: ''
 product: 竹云BIM
 published: '2024-04-29'
 poc: Not yet public

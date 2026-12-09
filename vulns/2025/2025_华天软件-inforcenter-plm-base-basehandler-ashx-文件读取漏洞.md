@@ -3,6 +3,7 @@ title: 华天软件 Inforcenter PLM /Base/BaseHandler.ashx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 华天软件Inforcenter PLM
 published: '2025-11-14'
 poc: Not yet public

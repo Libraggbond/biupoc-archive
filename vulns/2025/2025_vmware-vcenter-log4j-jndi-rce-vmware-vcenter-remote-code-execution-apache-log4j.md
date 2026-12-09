@@ -3,6 +3,7 @@ title: 'vmware-vcenter-log4j-jndi-rce: VMware VCenter - Remote Code Execution (A
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: vmware-vcenter
 published: '2025-08-01'
 poc: Public

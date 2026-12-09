@@ -3,6 +3,7 @@ title: Crocus安防系统 /HardwareConfig.do 接口 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: Crocus安防系统
 published: '2026-01-09'
 poc: Not yet public

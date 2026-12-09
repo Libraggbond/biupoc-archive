@@ -3,6 +3,7 @@ title: Ivanti Endpoint Manager Mobile 未授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ivanti
 product: Ivanti Endpoint Manager Mobile
 published: '2026-02-02'
 poc: Not yet public

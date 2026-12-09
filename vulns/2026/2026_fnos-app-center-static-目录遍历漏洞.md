@@ -3,6 +3,7 @@ title: fnOS app-center-static 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: fnos
 published: '2026-02-02'
 poc: Not yet public

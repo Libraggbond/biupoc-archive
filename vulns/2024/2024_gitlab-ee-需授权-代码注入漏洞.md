@@ -3,6 +3,7 @@ title: GitLab EE 需授权 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: gitlab
 product: GitLab
 published: '2024-09-12'
 poc: Not yet public

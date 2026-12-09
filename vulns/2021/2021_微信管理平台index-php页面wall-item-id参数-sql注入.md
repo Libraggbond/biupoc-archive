@@ -3,6 +3,7 @@ title: 微信管理平台index.php页面wall_item_id参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 腾讯
 product: 微信管理平台
 published: '2021-01-19'
 poc: Not yet public

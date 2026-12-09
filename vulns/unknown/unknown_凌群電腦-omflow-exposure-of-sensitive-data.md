@@ -3,6 +3,7 @@ title: 凌群電腦 OMFLOW - Exposure of Sensitive Data
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 凌群電腦OMFLOW
 published: ''
 poc: Not yet public

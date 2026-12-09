@@ -3,7 +3,8 @@ title: 'powerdns-monitor-exposure: PowerDNS Authoritative Server Monitor - Unaut
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: powerdns
+product: authoritative_server
 published: '2026-09-23'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：authoritative_server
 - **收录日期**：2026-09-23
 - **PoC 状态**：Public
 

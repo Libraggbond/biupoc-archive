@@ -3,6 +3,7 @@ title: 深信服-EDR /api/edr/sanforinter/v2/cssp/slog_client 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱
+vendor: 深信服
 product: 深信服EDR
 published: '2025-03-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress csv2wpec-coupon插件任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: wordpress
 product: WordPress
 published: '2016-10-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: HIKVISION 综合安防管理平台 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 海康威视
 product: HIKVISION综合安防管理平台
 published: '2022-08-30'
 poc: Not yet public

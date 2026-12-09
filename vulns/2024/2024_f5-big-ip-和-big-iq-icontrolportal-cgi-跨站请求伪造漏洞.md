@@ -3,6 +3,7 @@ title: F5 BIG-IP 和 BIG-IQ iControlPortal.cgi 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: f5
 product: F5 BIG-IP和BIG-IQ
 published: '2024-03-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Rackspace Openstack Windows Guest Agent and Updater 远程代码执行漏
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Windows
 published: '2013-12-25'
 poc: Not yet public

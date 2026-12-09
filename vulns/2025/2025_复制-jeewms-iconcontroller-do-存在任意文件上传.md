@@ -3,6 +3,7 @@ title: 【复制】JEEWMS iconController.do 存在任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: jeewms
 product: JeeWMS
 published: '2025-03-04'
 poc: Not yet public

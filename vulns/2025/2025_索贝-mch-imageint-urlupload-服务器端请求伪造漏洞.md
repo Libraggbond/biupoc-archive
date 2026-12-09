@@ -3,6 +3,7 @@ title: 索贝 /mch/ImageInt/urlUpload 服务器端请求伪造漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: 索贝
 product: 索贝
 published: '2025-08-29'
 poc: Not yet public

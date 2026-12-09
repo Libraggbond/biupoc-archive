@@ -3,6 +3,7 @@ title: 用友U8 Cloud 存在XML实体注入漏洞
 cve: ''
 severity: 高危
 type: XML注入,任意文件读取
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-06-21'
 poc: Not yet public

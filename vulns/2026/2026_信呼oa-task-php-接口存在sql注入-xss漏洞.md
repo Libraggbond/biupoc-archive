@@ -3,6 +3,7 @@ title: 信呼oa task.php 接口存在sql注入、XSS漏洞
 cve: ''
 severity: 高危
 type: SQL注入,XSS
+vendor: ''
 product: ''
 published: '2026-09-01'
 poc: Not yet public

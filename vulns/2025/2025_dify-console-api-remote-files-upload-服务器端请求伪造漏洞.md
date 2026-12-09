@@ -3,6 +3,7 @@ title: Dify /console/api/remote-files/upload 服务器端请求伪造漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: langgenius
 product: Dify
 published: '2025-09-19'
 poc: Not yet public

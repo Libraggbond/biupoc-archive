@@ -3,6 +3,7 @@ title: PostgreSQL JDBC 驱动远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: postgresql
 product: PostgreSQL
 published: '2022-02-11'
 poc: Not yet public

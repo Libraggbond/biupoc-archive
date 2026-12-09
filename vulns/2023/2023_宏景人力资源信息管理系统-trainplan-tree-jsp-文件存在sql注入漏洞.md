@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 trainplan_tree.jsp 文件存在SQL�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2023-10-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Belkin路由器-信息泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Belkin路由器
 published: '2021-01-19'
 poc: Not yet public

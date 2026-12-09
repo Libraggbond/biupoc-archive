@@ -3,6 +3,7 @@ title: 葳橋資訊｜簽章服務(BatchSignCS) - Arbitrary File Write through P
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 葳橋資訊簽章服務BatchSignCS
 published: ''
 poc: Not yet public

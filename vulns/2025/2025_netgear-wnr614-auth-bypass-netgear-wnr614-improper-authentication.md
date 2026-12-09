@@ -3,6 +3,7 @@ title: 'netgear-wnr614-auth-bypass: Netgear WNR614 - Improper Authentication'
 cve: ''
 severity: 高危
 type: ''
+vendor: netgear
 product: Netgear WNR614
 published: '2025-08-01'
 poc: Public

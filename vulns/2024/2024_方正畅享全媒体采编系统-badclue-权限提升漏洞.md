@@ -3,6 +3,7 @@ title: 方正畅享全媒体采编系统 BadClue 权限提升漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 方正
 product: 方正畅享全媒体采编系统
 published: '2024-11-13'
 poc: Not yet public

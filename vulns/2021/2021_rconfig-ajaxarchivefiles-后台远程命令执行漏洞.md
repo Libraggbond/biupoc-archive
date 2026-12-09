@@ -3,6 +3,7 @@ title: rConfig ajaxArchiveFiles 后台远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: rconfig
 product: rConfig
 published: '2021-12-21'
 poc: Not yet public

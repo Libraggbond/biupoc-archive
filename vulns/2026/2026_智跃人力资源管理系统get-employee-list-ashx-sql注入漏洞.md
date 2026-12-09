@@ -3,6 +3,7 @@ title: 智跃人力资源管理系统get_employee_list.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-11-09'
 poc: Not yet public

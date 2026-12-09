@@ -3,6 +3,7 @@ title: FastGPT存在默认密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: FastGPT
 published: '2024-06-14'
 poc: Not yet public

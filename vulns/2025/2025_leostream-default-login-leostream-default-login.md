@@ -3,6 +3,7 @@ title: 'leostream-default-login: Leostream Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: leostream
 product: Leostream
 published: '2025-08-01'
 poc: Public

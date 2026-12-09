@@ -3,6 +3,7 @@ title: 用友 NC /servlet/~baseapp/ncmsgservlet 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 用友
 product: 用友NC
 published: '2025-04-01'
 poc: Not yet public

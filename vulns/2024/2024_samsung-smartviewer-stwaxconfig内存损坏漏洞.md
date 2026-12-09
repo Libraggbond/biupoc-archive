@@ -3,6 +3,7 @@ title: Samsung SmartViewer STWAxConfig内存损坏漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: Samsung SmartViewer
 published: '2024-06-28'
 poc: Not yet public

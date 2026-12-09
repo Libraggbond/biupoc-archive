@@ -3,6 +3,7 @@ title: 用友 YonBIP getStaffInfo SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 用友
 product: 用友YonBIP
 published: '2024-07-29'
 poc: Not yet public

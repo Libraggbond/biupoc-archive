@@ -3,6 +3,7 @@ title: Tenda AX3 SetNetControlList 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Tenda AX3
 published: '2024-05-31'
 poc: Not yet public

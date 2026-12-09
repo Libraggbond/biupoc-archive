@@ -3,6 +3,7 @@ title: 'bullwark-momentum-lfi: Bullwark Momentum Series JAWS 1.0 - Local File In
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Bullwark Momentum Series JAWS 1.0
 published: '2025-08-01'
 poc: Public

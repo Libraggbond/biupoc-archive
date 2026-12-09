@@ -3,6 +3,7 @@ title: 深信服数据中心管理系统 /src/sangforindex XML实体注入漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 深信服
 product: 深信服
 published: '2023-08-14'
 poc: Not yet public

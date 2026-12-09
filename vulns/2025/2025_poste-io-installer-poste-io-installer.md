@@ -3,6 +3,7 @@ title: 'poste-io-installer: Poste.io - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: analogic
 product: Poste io installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 蓝凌OA /sys/attachment/sys_att_main/jg_service.jsp 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,两高一弱
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2024-11-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 智慧校园(安校易)管理系统 FileUpAd.aspx 文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 智慧校园安校易管理系统
 published: '2024-08-14'
 poc: Public

@@ -3,6 +3,7 @@ title: VMware vCenter Server API 接口存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: vmware
 product: VMware vCenter Server
 published: '2021-09-23'
 poc: Not yet public

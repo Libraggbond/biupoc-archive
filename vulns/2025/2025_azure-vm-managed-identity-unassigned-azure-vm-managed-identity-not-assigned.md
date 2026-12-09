@@ -3,6 +3,7 @@ title: 'azure-vm-managed-identity-unassigned: Azure VM Managed Identity Not Assi
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure VM Managed Identity
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Centreon Web Poller Broker enableCentreonBrokerInDB SQL注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Cent Web Poller Broker
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hashicorp-consul-unauth: Hashicorp Consul API Unauthenticated'
 cve: ''
 severity: 中危
 type: ''
+vendor: hashicorp
 product: Hashicorp Consul
 published: '2025-08-01'
 poc: Public

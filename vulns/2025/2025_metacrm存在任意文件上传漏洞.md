@@ -3,6 +3,7 @@ title: MetaCRM存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: MetaCRM
 published: '2025-07-10'
 poc: Not yet public

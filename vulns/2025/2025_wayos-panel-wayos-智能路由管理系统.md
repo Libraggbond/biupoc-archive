@@ -3,6 +3,7 @@ title: 'wayos-panel: WAYOS-智能路由管理系统'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: wayos panel
 published: '2025-08-01'
 poc: Public

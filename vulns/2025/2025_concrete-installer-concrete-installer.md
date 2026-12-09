@@ -3,6 +3,7 @@ title: 'concrete-installer: Concrete Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: concretecms
 product: Concrete Installer
 published: '2025-08-01'
 poc: Public

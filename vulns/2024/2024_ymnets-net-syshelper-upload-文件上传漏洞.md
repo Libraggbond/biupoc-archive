@@ -3,6 +3,7 @@ title: Ymnets.net /SysHelper/Upload 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: Ymnets.net
 published: '2024-11-08'
 poc: Not yet public

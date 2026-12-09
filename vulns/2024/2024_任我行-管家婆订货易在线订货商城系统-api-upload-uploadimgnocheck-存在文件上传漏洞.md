@@ -3,6 +3,7 @@ title: 任我行 管家婆订货易在线订货商城系统 /api/Upload/UploadIm
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: 任我行 算法软件
 published: '2024-11-29'
 poc: Public

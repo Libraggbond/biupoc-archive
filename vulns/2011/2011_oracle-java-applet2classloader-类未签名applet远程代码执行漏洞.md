@@ -3,6 +3,7 @@ title: Oracle Java 'Applet2ClassLoader'类未签名Applet远程代码执行漏�
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: oracle
 product: Java
 published: '2011-02-18'
 poc: Not yet public

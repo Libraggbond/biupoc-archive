@@ -3,6 +3,7 @@ title: 'cakephp-debugkit-exposure: CakePHP - Debug Kit Toolbar Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CakePHP
 published: '2026-01-24'
 poc: Public

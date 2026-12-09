@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 TollgateService XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 大华
 product: 大华DSS综合管理平台
 published: '2025-01-23 18:27:44'
 poc: Not yet public

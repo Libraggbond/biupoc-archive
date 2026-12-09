@@ -3,6 +3,7 @@ title: 广州图创图书馆集群管理系统 /interlib3/downLoad 文件读取�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 广州图创图书馆集群管理系统
 published: '2024-12-06'
 poc: Not yet public

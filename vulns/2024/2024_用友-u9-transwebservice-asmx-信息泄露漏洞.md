@@ -3,6 +3,7 @@ title: 用友 U9 /TransWebService.asmx 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露,HW-2024
+vendor: 用友
 product: 用友U9
 published: '2024-08-28'
 poc: Not yet public

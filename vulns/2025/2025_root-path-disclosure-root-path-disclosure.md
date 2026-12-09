@@ -3,6 +3,7 @@ title: 'root-path-disclosure: ROOT - Path Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: root
 published: '2025-08-01'
 poc: Public

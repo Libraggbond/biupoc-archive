@@ -3,6 +3,7 @@ title: 'v2x-control: V2X Control - Dashboard Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: v2x-control
 published: '2025-08-01'
 poc: Public

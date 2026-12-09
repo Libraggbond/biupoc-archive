@@ -3,6 +3,7 @@ title: 'call-com-installer: Call.com Setup Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: cal
 product: call com installer
 published: '2025-08-01'
 poc: Public

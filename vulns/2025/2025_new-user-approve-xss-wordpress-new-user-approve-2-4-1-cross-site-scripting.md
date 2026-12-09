@@ -3,6 +3,7 @@ title: 'new-user-approve-xss: WordPress New User Approve <2.4.1 - Cross-Site Scr
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress New User Approve
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'googletagmanager-csp-bypass: Content-Security-Policy Bypass - Google Tag
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google Tag Manager
 published: '2025-08-01'
 poc: Public

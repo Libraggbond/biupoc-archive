@@ -3,6 +3,7 @@ title: Apache Struts 代码注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: apache
 product: Apache Struts
 published: '2020-12-11'
 poc: Not yet public

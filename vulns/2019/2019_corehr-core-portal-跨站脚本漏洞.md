@@ -3,6 +3,7 @@ title: CoreHR Core Portal 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: CoreHR Core Portal
 published: '2019-10-26'
 poc: Not yet public

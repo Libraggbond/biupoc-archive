@@ -3,6 +3,7 @@ title: Microsoft ASP.NET Forms认证重定向漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: microsoft
 product: ASP.NET
 published: '2024-05-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: OpenPrinting CUPS get_addr_and_mask 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: OpenPrinting CUPS
 published: '2025-12-02'
 poc: Not yet public

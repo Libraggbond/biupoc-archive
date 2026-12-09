@@ -3,6 +3,7 @@ title: 'huatian-oa8000-sqli: Huatian Power OA 8000 workFlowService - SQL injecti
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HuatianOA8000
 published: '2025-08-01'
 poc: Public

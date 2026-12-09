@@ -3,6 +3,7 @@ title: 万户 OA OfficeServer.jsp 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 万户
 product: 万户OAOFFICE Server
 published: '2023-04-26'
 poc: Not yet public

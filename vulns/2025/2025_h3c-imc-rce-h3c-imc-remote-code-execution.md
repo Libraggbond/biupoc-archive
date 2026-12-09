@@ -3,6 +3,7 @@ title: 'h3c-imc-rce: H3c IMC - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H3C IMC
 published: '2025-08-01'
 poc: Public

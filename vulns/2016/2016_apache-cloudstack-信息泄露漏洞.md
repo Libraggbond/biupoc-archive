@@ -3,6 +3,7 @@ title: Apache CloudStack 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: apache
 product: Apache CloudStack
 published: '2016-02-09'
 poc: Not yet public

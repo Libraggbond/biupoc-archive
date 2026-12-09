@@ -3,6 +3,7 @@ title: 科讯一卡通 domitoryHealthRanking sql注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: 科讯一卡通
 published: '2024-07-25'
 poc: Not yet public

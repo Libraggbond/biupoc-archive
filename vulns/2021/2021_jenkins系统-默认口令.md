@@ -3,6 +3,7 @@ title: Jenkins系统-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: jenkins
 product: Jenkins
 published: '2021-01-19'
 poc: Not yet public

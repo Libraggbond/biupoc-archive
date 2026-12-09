@@ -3,6 +3,7 @@ title: 'gcloud-gke-notifications-disabled: GKE Clusters Without Critical Notific
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-gke-notifications-disabled
 published: '2025-08-01'
 poc: Public

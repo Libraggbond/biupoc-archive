@@ -3,6 +3,7 @@ title: WordPress插件 Visual Slide Box Builder SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: Visual Slide Box Builder
 published: '2024-02-22'
 poc: Not yet public

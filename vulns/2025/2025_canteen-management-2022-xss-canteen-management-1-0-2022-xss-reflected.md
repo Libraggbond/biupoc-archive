@@ -3,6 +3,7 @@ title: 'canteen-management-2022-xss: Canteen Management 1.0 2022 XSS Reflected'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Canteen Management
 published: '2025-08-01'
 poc: Public

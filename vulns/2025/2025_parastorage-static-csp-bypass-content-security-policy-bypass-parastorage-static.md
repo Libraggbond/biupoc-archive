@@ -3,6 +3,7 @@ title: 'parastorage-static-csp-bypass: Content-Security-Policy Bypass - Parastor
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Parastorage Static
 published: '2025-08-01'
 poc: Public

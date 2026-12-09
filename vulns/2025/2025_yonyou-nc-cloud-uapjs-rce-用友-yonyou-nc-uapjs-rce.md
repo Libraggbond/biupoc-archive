@@ -3,6 +3,7 @@ title: 'yonyou-nc-cloud-uapjs-rce: 用友 Yonyou NC uapjs RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou-nc-cloud-uapjs-rce
 published: '2025-08-01'
 poc: Public

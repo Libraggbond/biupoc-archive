@@ -3,6 +3,7 @@ title: 'rpc-enabled: Unnecessary RPC Service (rstatd) Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rpc enabled
 published: '2025-08-01'
 poc: Public

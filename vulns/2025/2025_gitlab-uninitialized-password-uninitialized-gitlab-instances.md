@@ -3,6 +3,7 @@ title: 'gitlab-uninitialized-password: Uninitialized GitLab instances'
 cve: ''
 severity: 高危
 type: ''
+vendor: gitlab
 product: gitlab
 published: '2025-08-01'
 poc: Public

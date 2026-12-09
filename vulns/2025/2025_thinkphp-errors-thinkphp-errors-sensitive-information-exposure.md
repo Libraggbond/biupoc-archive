@@ -3,6 +3,7 @@ title: 'thinkphp-errors: ThinkPHP Errors - Sensitive Information Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: thinkphp
 product: thinkphp-errors
 published: '2025-08-01'
 poc: Public

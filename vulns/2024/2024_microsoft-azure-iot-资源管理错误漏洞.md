@@ -3,6 +3,7 @@ title: Microsoft Azure IoT 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: microsoft
 product: Azure
 published: '2024-08-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Nagios XI banner_message-ajaxhelper.php SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: nagios
 product: Nagios XI
 published: '2024-07-25'
 poc: Not yet public

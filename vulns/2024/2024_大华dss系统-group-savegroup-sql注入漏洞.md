@@ -3,6 +3,7 @@ title: 大华DSS系统 group_saveGroup SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 大华
 product: 大华DSS系统
 published: '2024-08-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Google Android MediaTek组件权限提升漏洞（CNVD-2018-13167）
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Google Android
 published: '2022-02-08'
 poc: Not yet public

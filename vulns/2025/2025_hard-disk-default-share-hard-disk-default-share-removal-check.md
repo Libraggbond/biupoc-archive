@@ -3,6 +3,7 @@ title: 'hard-disk-default-share: Hard Disk Default Share Removal Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Hard Disk Default Share
 published: '2025-08-01'
 poc: Public

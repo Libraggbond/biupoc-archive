@@ -3,6 +3,7 @@ title: HtmlUnit <3.0.0 存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: HtmlUnit
 published: '2023-04-07'
 poc: Not yet public

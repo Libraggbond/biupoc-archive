@@ -3,6 +3,7 @@ title: 智慧医养综合服务管理平台 InfoUpload 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: ''
 product: 智慧医养综合服务管理平台
 published: '2025-09-12'
 poc: Not yet public

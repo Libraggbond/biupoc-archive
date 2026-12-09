@@ -3,6 +3,7 @@ title: 江南科友HAC config_SSO.php-远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 江南科友
 published: '2021-01-19'
 poc: Not yet public

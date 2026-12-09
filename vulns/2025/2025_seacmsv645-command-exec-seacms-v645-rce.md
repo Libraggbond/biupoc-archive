@@ -3,6 +3,7 @@ title: 'seacmsv645-command-exec: SeaCMS V645 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SeaCMS V645
 published: '2025-09-01'
 poc: Not yet public

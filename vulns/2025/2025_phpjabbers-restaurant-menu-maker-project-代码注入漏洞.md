@@ -3,6 +3,7 @@ title: PHPJABBERS Restaurant Menu Maker Project 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: PHPJABBERS Restaurant Menu Maker Project
 published: '2025-09-26 00:04:40'
 poc: Not yet public

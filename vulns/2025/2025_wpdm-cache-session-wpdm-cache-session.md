@@ -3,6 +3,7 @@ title: 'wpdm-cache-session: Wpdm-Cache Session'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Wpdm Cache Session
 published: '2025-08-01'
 poc: Public

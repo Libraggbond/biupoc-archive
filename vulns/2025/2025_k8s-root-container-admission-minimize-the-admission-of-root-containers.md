@@ -3,6 +3,7 @@ title: 'k8s-root-container-admission: Minimize the admission of root containers'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: k8s
 published: '2025-08-01'
 poc: Public

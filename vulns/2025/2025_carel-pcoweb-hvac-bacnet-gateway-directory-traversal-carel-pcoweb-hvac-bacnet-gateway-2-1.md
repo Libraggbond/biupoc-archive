@@ -3,6 +3,7 @@ title: 'carel-pcoweb-hvac-bacnet-gateway-directory-traversal: Carel pCOWeb HVAC 
 cve: ''
 severity: 高危
 type: ''
+vendor: carel
 product: Carel pCOWeb HVAC BACnet Gateway
 published: '2025-08-01'
 poc: Public

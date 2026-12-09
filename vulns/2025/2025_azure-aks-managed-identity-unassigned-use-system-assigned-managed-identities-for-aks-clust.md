@@ -3,6 +3,7 @@ title: 'azure-aks-managed-identity-unassigned: Use System-Assigned Managed Ident
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure AKS
 published: '2025-08-01'
 poc: Public

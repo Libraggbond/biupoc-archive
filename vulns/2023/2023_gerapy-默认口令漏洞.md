@@ -3,6 +3,7 @@ title: Gerapy 默认口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: Gerapy
 published: '2023-12-04'
 poc: Not yet public

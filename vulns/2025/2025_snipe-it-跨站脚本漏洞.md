@@ -3,6 +3,7 @@ title: Snipe-IT 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: snipeitapp
 product: Snipe-IT
 published: '2025-09-22 00:22:30'
 poc: Not yet public

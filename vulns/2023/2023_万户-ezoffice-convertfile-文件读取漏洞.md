@@ -3,6 +3,7 @@ title: 万户 ezOFFICE convertFile 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 万户
 product: 万户ezOFFICE
 published: '2023-09-22'
 poc: Not yet public

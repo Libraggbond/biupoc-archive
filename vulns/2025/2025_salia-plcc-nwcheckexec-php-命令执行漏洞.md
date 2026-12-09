@@ -3,6 +3,7 @@ title: Salia PLCC nwcheckexec.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: ''
 product: Salia PLCC
 published: '2025-06-06'
 poc: Not yet public

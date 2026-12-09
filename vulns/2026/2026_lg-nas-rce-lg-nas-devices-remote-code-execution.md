@@ -3,6 +3,7 @@ title: 'lg-nas-rce: LG NAS Devices - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: lg
 product: LG NAS
 published: '2026-08-18'
 poc: Public

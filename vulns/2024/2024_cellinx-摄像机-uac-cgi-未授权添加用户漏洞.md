@@ -3,6 +3,7 @@ title: cellinx 摄像机 uac.cgi 未授权添加用户漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: cellinx摄像机
 published: '2024-04-08'
 poc: Not yet public

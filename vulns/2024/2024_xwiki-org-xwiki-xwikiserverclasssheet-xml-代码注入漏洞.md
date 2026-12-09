@@ -3,6 +3,7 @@ title: XWiki.org XWiki XWikiServerClassSheet.xml 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: xwiki
 product: XWiki
 published: '2024-02-22'
 poc: Not yet public

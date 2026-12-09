@@ -3,6 +3,7 @@ title: 'codekit-config-exposure: CodeKit Configuration Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: CodeKit
 published: '2026-01-08'
 poc: Public

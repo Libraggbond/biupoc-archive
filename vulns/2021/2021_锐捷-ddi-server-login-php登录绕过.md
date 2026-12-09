@@ -3,6 +3,7 @@ title: 锐捷/ddi/server/login.php登录绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 锐捷
 product: 锐捷
 published: '2021-09-23'
 poc: Not yet public

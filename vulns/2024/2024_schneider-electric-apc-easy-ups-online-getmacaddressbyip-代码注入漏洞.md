@@ -3,6 +3,7 @@ title: Schneider Electric APC Easy UPS Online getMacAddressByIP 代码注入漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Schneider Electric APC Easy UPS Online
 published: '2024-02-07'
 poc: Not yet public

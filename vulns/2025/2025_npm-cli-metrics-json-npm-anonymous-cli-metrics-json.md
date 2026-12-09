@@ -3,6 +3,7 @@ title: 'npm-cli-metrics-json: NPM Anonymous CLI Metrics Json'
 cve: ''
 severity: 低危
 type: ''
+vendor: npmjs
 product: npm-cli-metrics-json
 published: '2025-08-01'
 poc: Public

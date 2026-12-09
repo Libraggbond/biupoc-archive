@@ -3,6 +3,7 @@ title: Jenkins CI 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 不安全的反序列化
+vendor: jenkins
 product: jenkins
 published: '2018-01-30'
 poc: Not yet public

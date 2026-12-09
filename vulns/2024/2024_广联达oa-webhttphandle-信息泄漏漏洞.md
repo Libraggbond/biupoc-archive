@@ -3,6 +3,7 @@ title: 广联达OA WebHttpHandle 信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 广联达
 product: 广联达OA
 published: '2024-10-17'
 poc: Not yet public

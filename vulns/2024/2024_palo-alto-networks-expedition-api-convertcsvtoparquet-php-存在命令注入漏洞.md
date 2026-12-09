@@ -3,6 +3,7 @@ title: Palo Alto Networks Expedition /API/convertCSVtoParquet.php 存在命令�
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: palo alto
 product: Palo Alto Networks Expedition
 published: '2024-10-14'
 poc: Not yet public

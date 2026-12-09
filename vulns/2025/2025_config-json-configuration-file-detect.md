@@ -3,6 +3,7 @@ title: 'config-json: Configuration File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: config-json
 published: '2025-08-01'
 poc: Public

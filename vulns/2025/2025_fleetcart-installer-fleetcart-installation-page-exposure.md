@@ -3,6 +3,7 @@ title: 'fleetcart-installer: FleetCart Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: fleetcart-installer
 published: '2025-08-01'
 poc: Public

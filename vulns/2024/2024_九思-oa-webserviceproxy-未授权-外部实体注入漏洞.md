@@ -3,6 +3,7 @@ title: 九思 OA WebServiceProxy 未授权 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 九思
 product: 九思OA
 published: '2024-08-22'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress plugin Background Control 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: wordpress
 product: Background Control
 published: '2025-01-17'
 poc: Not yet public

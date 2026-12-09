@@ -3,6 +3,7 @@ title: 泛微 EOffice 10 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微EOffice
 published: '2023-11-28'
 poc: Not yet public

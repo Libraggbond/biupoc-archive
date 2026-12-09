@@ -3,6 +3,7 @@ title: 'dubbo-admin-default-password: Dubbo Admin Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Dubbo Admin
 published: '2025-08-01'
 poc: Public

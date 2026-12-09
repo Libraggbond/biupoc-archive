@@ -3,6 +3,7 @@ title: WVP-GB28181摄像头管理端 /api/user/all 信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄露
+vendor: ''
 product: WVP-GB28181摄像头管理端
 published: '2024-07-12'
 poc: Not yet public

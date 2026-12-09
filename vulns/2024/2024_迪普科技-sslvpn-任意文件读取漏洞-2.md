@@ -3,6 +3,7 @@ title: 迪普科技 SSLVPN 任意文件读取漏洞 2
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: ssl
 published: '2024-02-29'
 poc: Not yet public

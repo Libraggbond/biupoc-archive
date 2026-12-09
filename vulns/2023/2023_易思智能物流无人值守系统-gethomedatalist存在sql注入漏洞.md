@@ -3,6 +3,7 @@ title: 易思智能物流无人值守系统 GetHomeDataList存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 易思智能物流无人值守系统
 published: '2023-11-17'
 poc: Not yet public

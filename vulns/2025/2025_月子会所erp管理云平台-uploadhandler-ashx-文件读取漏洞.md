@@ -3,6 +3,7 @@ title: 月子会所ERP管理云平台 UploadHandler.ashx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 月子会所ERP管理云平台
 published: '2025-06-16'
 poc: Not yet public

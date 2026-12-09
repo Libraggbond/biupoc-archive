@@ -3,6 +3,7 @@ title: 用友-移动系统管理 backup SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友-移动系统管理backup
 published: '2023-10-16'
 poc: Not yet public

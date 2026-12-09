@@ -3,6 +3,7 @@ title: php-files / 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: php-files
 published: '2025-06-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'okta-log4j-rce: Okta - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: okta
 published: '2025-08-01'
 poc: Public

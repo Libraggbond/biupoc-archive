@@ -3,6 +3,7 @@ title: JeecgBoot /online/cgform/head/fileTree 目录遍历漏洞漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: jeecg
 product: Jeecg
 published: '2023-09-04'
 poc: Not yet public

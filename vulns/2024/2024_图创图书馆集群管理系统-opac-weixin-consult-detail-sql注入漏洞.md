@@ -3,6 +3,7 @@ title: 图创图书馆集群管理系统 /opac/weixin/Consult/detail SQL注入�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 图创图书馆集群管理系统
 published: '2024-07-04'
 poc: Not yet public

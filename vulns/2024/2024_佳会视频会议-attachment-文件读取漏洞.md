@@ -3,6 +3,7 @@ title: 佳会视频会议 /attachment 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 佳会视频会议
 published: '2024-11-01'
 poc: Not yet public

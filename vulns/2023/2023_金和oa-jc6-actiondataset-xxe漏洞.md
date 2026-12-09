@@ -3,6 +3,7 @@ title: 金和oa jc6 ActionDataSet XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 金和
 product: 金和OA
 published: '2023-12-21 18:24:14'
 poc: Public

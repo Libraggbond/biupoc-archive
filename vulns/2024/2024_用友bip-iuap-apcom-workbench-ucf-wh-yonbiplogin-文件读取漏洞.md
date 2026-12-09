@@ -3,6 +3,7 @@ title: 用友BIP /iuap-apcom-workbench/ucf-wh/yonbiplogin 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 用友
 product: 用友BIP
 published: '2024-11-21'
 poc: Not yet public

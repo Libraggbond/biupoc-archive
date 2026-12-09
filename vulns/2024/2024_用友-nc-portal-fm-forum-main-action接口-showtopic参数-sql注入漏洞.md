@@ -3,6 +3,7 @@ title: 用友 NC /portal/fm/forum/main_action接口 showTopic参数 SQL注入漏
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-04-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hjtcloud-rest-arbitrary-file-read: HJTcloud - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HJTCloud Rest
 published: '2025-08-01'
 poc: Public

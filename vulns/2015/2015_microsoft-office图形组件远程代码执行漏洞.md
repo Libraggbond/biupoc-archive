@@ -3,6 +3,7 @@ title: Microsoft Office图形组件远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: microsoft
 product: Microsoft Office
 published: '2015-08-15'
 poc: Not yet public

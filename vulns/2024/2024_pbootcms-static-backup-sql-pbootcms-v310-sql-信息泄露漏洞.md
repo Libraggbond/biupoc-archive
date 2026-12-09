@@ -3,6 +3,7 @@ title: PbootCMS /static/backup/sql/pbootcms_v310.sql 信息泄露漏洞
 cve: ''
 severity: 严重
 type: 信息泄露
+vendor: pbootcms
 product: PbootCMS
 published: '2024-11-08'
 poc: Not yet public

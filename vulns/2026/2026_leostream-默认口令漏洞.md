@@ -3,6 +3,7 @@ title: Leostream / 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: leostream
 product: Leostream
 published: '2026-02-25'
 poc: Not yet public

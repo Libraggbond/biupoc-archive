@@ -3,6 +3,7 @@ title: TeamViewer Remote Clients 签名验证不当漏洞 可致权限提升
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: TeamViewer Remote Clients
 published: '2024-10-08'
 poc: Not yet public

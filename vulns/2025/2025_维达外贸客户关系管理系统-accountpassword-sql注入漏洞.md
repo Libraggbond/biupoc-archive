@@ -3,6 +3,7 @@ title: 维达外贸客户关系管理系统 AccountPassword SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 维达外贸客户关系管理系统
 published: '2025-11-10'
 poc: Not yet public

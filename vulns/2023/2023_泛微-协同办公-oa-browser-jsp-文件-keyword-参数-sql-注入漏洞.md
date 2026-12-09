@@ -3,6 +3,7 @@ title: 泛微-协同办公 OA browser.jsp 文件 keyword 参数 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微协同办公OA
 published: '2023-08-04'
 poc: Not yet public

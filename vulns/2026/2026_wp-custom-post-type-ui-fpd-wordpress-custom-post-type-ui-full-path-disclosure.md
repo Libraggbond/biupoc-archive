@@ -3,6 +3,7 @@ title: 'wp-custom-post-type-ui-fpd: WordPress Custom Post Type UI - Full Path Di
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Custom Post Type UI
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 万户ezOffice协同办公管理平台download_old.jsp任意文件下载�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 万户
 product: 万户ezOFFICE
 published: '2021-07-28'
 poc: Not yet public

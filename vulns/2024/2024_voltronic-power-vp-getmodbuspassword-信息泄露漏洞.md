@@ -3,6 +3,7 @@ title: Voltronic Power VP getModbusPassword 信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: Voltronic Power
 published: '2024-08-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'spip-install: SPIP Install - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SPIP Install
 published: '2025-08-01'
 poc: Public

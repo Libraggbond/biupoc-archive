@@ -3,6 +3,7 @@ title: PageOffice /poserver.zz 接口存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: PageOffice
 published: '2024-05-15'
 poc: Public

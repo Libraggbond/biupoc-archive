@@ -3,6 +3,7 @@ title: 'springboot-httpexchanges: Detects Springboot HTTP Exchanges Actuator'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot http exchanges actuator
 published: '2026-05-09'
 poc: Public

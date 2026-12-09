@@ -3,6 +3,7 @@ title: 'homebridge-unfinished-install: Homebridge - Unfinished Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: homebridge
 product: homebridge
 published: '2026-01-24'
 poc: Public

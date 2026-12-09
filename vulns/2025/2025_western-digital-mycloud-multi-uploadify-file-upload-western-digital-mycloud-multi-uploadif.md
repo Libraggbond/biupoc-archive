@@ -3,6 +3,7 @@ title: 'western-digital-mycloud-multi-uploadify-file-upload: Western Digital MyC
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Western Digital MyCloud Multi Uploadify File Upload
 published: '2025-09-01'
 poc: Not yet public

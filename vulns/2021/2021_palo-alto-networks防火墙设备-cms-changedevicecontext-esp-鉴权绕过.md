@@ -3,6 +3,7 @@ title: Palo Alto Networks防火墙设备 cms_changeDeviceContext.esp-鉴权绕�
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: palo alto
 product: Palo Alto Networks
 published: '2021-01-19'
 poc: Not yet public

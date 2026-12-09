@@ -3,6 +3,7 @@ title: 方天云ERP Upload.ashx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 方天云ERP
 published: '2024-08-01'
 poc: Not yet public

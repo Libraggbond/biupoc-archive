@@ -3,6 +3,7 @@ title: 普华科技PowerPms存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,远程命令执行
+vendor: ''
 product: PowerPMS
 published: '2024-04-08'
 poc: Not yet public

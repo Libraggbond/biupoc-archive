@@ -3,6 +3,7 @@ title: 泛微 E-Office /sample.php 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过,两高一弱
+vendor: 泛微
 product: 泛微E-Office
 published: '2024-08-30'
 poc: Not yet public

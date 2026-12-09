@@ -3,6 +3,7 @@ title: Google Chrome UAF漏洞 可致远程代码执行
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Google Chrome
 published: '2024-08-28'
 poc: Not yet public

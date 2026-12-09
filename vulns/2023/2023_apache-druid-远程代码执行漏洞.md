@@ -3,6 +3,7 @@ title: Apache Druid 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: apache
 product: Apache Druid
 published: '2023-03-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SPON IP网络对讲广播系统 /php/addlanguagedata.php 任意文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: SPON IP网络对讲广播系统
 published: '2024-03-27'
 poc: Not yet public

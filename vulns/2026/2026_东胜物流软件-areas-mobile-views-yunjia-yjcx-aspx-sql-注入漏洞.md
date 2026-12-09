@@ -3,6 +3,7 @@ title: 东胜物流软件 /Areas/Mobile/Views/YunJia/YJCX.aspx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2026-01-16'
 poc: Public

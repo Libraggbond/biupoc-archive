@@ -3,6 +3,7 @@ title: 孚盟云 upload.ashx存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 孚盟云
 product: 孚盟云
 published: '2024-07-01'
 poc: Not yet public

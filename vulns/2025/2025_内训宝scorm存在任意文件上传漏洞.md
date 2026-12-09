@@ -3,6 +3,7 @@ title: 内训宝scorm存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 内训宝scorm
 published: '2025-03-13'
 poc: Not yet public

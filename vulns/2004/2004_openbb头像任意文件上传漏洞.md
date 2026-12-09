@@ -3,6 +3,7 @@ title: OpenBB头像任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: OpenBB
 published: '2004-04-25'
 poc: Not yet public

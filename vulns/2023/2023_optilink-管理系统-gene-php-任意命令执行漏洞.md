@@ -3,6 +3,7 @@ title: Optilink 管理系统 gene.php 任意命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: OptiLink
 published: '2023-10-27 14:38:49'
 poc: Not yet public

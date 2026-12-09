@@ -3,6 +3,7 @@ title: jeecg swagger 存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: jeecg
 product: Jeecg
 published: '2024-07-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Keking kkFileview 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: keking
 product: kkFileView
 published: '2022-02-15'
 poc: Not yet public

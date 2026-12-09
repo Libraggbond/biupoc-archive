@@ -3,6 +3,7 @@ title: KubePi 默认密码漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: fit2cloud
 product: KubePi
 published: '2023-08-14'
 poc: Not yet public

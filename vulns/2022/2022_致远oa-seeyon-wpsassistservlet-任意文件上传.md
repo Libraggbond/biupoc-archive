@@ -3,6 +3,7 @@ title: 致远OA /seeyon/wpsAssistServlet 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 致远
 product: 致远OA
 published: '2022-07-26'
 poc: Not yet public

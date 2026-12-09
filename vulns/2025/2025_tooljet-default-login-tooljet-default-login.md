@@ -3,6 +3,7 @@ title: 'tooljet-default-login: ToolJet - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: tooljet
 product: ToolJet
 published: '2025-08-01'
 poc: Public

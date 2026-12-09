@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 LogicGroupAjax 存在SQL注入漏
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2025-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-sql-mi-tde-cmk-not-enabled: Azure SQL MI TDE Not Using Customer-Ma
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure SQL MI
 published: '2025-08-01'
 poc: Public

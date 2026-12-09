@@ -3,6 +3,7 @@ title: 用友NC /portal/pt/office/checkekey 接口存在 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: microsoft
 product: 用友NC
 published: '2025-01-08'
 poc: Public

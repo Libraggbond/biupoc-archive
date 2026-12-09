@@ -3,6 +3,7 @@ title: 'unauth-cyber-power-systems: Cyber Power Systems - Unauthenticated'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Cyber Power Systems
 published: '2025-08-01'
 poc: Public

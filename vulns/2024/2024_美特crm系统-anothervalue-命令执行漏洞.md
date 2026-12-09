@@ -3,6 +3,7 @@ title: 美特CRM系统 anotherValue 命令执行漏洞
 cve: ''
 severity: 严重
 type: HW-2024,命令执行
+vendor: 美特
 product: 美特CRM系统
 published: '2024-08-28'
 poc: Not yet public

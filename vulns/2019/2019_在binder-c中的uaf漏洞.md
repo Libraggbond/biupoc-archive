@@ -3,6 +3,7 @@ title: 在binder.c中的UAF漏洞
 cve: ''
 severity: 高危
 type: 内存释放后再次引用
+vendor: ''
 product: android
 published: '2019-10-12'
 poc: Not yet public

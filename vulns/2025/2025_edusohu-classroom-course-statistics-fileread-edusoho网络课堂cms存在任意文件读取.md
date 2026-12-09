@@ -3,6 +3,7 @@ title: 'edusohu-classroom-course-statistics-fileread: Edusoho网络课堂cms存�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Edusoho网络课堂cms
 published: '2025-08-01'
 poc: Public

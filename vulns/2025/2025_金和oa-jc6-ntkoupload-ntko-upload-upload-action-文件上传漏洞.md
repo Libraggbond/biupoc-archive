@@ -3,6 +3,7 @@ title: 金和OA /jc6/ntkoUpload/ntko-upload!upload.action 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传,两高一弱2025
+vendor: 金和
 product: 金和OA
 published: '2025-07-29'
 poc: Public

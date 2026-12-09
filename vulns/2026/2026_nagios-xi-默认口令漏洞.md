@@ -3,6 +3,7 @@ title: Nagios XI-默认口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: nagios
 product: Nagios XI
 published: '2026-01-08'
 poc: Not yet public

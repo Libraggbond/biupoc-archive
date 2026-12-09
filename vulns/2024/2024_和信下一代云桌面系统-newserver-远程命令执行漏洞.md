@@ -3,6 +3,7 @@ title: 和信下一代云桌面系统 newserver 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 和信下一代云桌面系统
 published: '2024-11-07 19:07:32'
 poc: Not yet public

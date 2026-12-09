@@ -3,6 +3,7 @@ title: 'wp-gallery-file-upload: WordPress Plugin Gallery 3.06 - Arbitrary File U
 cve: ''
 severity: 高危
 type: ''
+vendor: bestwebsoft
 product: WordPress Plugin Gallery 3.06
 published: '2025-08-01'
 poc: Public

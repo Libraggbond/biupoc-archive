@@ -3,6 +3,7 @@ title: 锐捷EWEB路由器 dhcp.php 任意文件读取漏洞
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: 锐捷
 product: 锐捷EWEB路由器
 published: '2025-08-19'
 poc: Not yet public

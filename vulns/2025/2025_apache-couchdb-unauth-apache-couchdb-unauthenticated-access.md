@@ -3,6 +3,7 @@ title: 'apache-couchdb-unauth: Apache CouchDB - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache CouchDB
 published: '2025-08-01'
 poc: Public

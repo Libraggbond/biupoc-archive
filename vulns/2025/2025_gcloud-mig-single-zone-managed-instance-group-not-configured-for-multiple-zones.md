@@ -3,6 +3,7 @@ title: 'gcloud-mig-single-zone: Managed Instance Group Not Configured for Multip
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud mig single zone
 published: '2025-08-01'
 poc: Public

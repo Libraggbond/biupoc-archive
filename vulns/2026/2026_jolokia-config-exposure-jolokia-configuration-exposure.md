@@ -3,6 +3,7 @@ title: 'jolokia-config-exposure: Jolokia Configuration - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Jolokia
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: CRMEB 开源商城 ids 参数 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: crmeb
 product: CRMEB
 published: '2023-10-12'
 poc: Not yet public

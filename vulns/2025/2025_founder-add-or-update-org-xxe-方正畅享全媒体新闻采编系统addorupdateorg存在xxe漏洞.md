@@ -3,6 +3,7 @@ title: 'founder-add-or-update-org-xxe: 方正畅享全媒体新闻采编系统ad
 cve: ''
 severity: 高危
 type: ''
+vendor: 方正
 product: founder add or update org xxe
 published: '2025-08-01'
 poc: Public

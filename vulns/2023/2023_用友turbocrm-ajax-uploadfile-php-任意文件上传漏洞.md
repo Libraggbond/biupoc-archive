@@ -3,6 +3,7 @@ title: 用友TurboCRM /ajax/uploadfile.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友TurboCRM
 published: '2023-04-12'
 poc: Not yet public

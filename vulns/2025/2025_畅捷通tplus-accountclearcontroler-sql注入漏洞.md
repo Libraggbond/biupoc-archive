@@ -3,6 +3,7 @@ title: 畅捷通TPLUS AccountClearControler SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: TPLUS
 published: '2025-07-04'
 poc: Not yet public

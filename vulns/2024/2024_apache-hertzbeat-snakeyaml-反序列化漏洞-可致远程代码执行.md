@@ -3,6 +3,7 @@ title: Apache HertzBeat SnakeYaml 反序列化漏洞 可致远程代码执行
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: apache
 product: Apache HertzBeat
 published: '2024-09-25'
 poc: Not yet public

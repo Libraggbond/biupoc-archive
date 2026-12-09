@@ -3,6 +3,7 @@ title: 用友YonBIP WeChatQyServlet远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 用友
 product: 用友YonBIP
 published: '2024-07-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Beckhoff TwinCAT 操作系统命令注入漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Beckhoff TwinCAT
 published: '2024-11-02'
 poc: Not yet public

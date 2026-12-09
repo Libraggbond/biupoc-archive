@@ -3,6 +3,7 @@ title: Tenda AC10U PowerSaveSet 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda AC10U PowerSaveSet
 published: '2024-07-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友NC /testper.jsp & /testperformance.jsp 路径存在远程命令执�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 用友
 product: 用友NC
 published: '2024-03-28 20:56:50'
 poc: Not yet public

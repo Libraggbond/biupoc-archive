@@ -3,6 +3,7 @@ title: 'generic-db: Generic Database File - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: generic-db
 published: '2025-08-01'
 poc: Public

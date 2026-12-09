@@ -3,6 +3,7 @@ title: 用友 U9 Cloud TransWebService.asmx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U9
 published: '2024-04-15'
 poc: Not yet public

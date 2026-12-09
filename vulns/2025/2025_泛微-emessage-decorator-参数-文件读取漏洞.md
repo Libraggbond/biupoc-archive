@@ -3,6 +3,7 @@ title: 泛微 Emessage / decorator 参数 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,两高一弱2025
+vendor: 泛微
 product: 泛微Emessage
 published: '2025-08-29'
 poc: Not yet public

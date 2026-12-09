@@ -3,6 +3,7 @@ title: 'announcekit-takeover: Announcekit Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Announcekit
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: WayOS路由系统存在信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: WayOS路由系统
 published: '2025-12-14'
 poc: Not yet public

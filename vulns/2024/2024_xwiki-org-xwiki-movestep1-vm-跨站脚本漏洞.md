@@ -3,6 +3,7 @@ title: XWiki.org XWiki moveStep1.vm 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: xwiki
 product: XWiki
 published: '2024-02-22'
 poc: Not yet public

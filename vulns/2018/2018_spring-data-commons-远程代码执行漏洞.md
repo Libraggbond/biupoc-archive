@@ -3,6 +3,7 @@ title: Spring Data Commons 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: pivotal_software
 product: Spring Data Commons
 published: '2018-04-11'
 poc: Not yet public

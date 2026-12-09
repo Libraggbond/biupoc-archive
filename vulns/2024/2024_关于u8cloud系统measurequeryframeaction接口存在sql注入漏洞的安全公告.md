@@ -3,6 +3,7 @@ title: 关于U8cloud系统MeasureQueryFrameAction接口存在SQL注入漏洞的�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2024-07-17'
 poc: Not yet public

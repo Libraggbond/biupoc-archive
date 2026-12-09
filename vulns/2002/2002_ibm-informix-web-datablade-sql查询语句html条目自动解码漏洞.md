@@ -3,6 +3,7 @@ title: IBM Informix Web DataBlade SQL查询语句HTML条目自动解码漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: IBM Informix Web DataBlade
 published: '2002-07-03'
 poc: Not yet public

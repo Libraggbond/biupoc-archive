@@ -3,6 +3,7 @@ title: Apache NiFi H2 Connection String远程代码执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache NiFi
 published: '2024-02-07'
 poc: Not yet public

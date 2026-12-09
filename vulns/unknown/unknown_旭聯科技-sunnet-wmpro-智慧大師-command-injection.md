@@ -3,6 +3,7 @@ title: 旭聯科技 SUNNET WMPro 智慧大師 - Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 旭聯科技SUNNET WMPro智慧大師
 published: ''
 poc: Not yet public

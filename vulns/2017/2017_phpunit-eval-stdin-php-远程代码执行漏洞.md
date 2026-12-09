@@ -3,6 +3,7 @@ title: PHPUnit eval-stdin.php 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: php
 product: PHP
 published: '2017-06-28'
 poc: Not yet public

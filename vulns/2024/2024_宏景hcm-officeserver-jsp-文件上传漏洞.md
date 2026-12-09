@@ -3,6 +3,7 @@ title: 宏景HCM /OfficeServer.jsp 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,两高一弱
+vendor: 宏景
 product: 宏景HCM
 published: '2024-07-26'
 poc: Not yet public

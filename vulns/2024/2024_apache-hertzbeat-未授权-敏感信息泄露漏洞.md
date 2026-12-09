@@ -3,6 +3,7 @@ title: Apache HertzBeat 未授权 敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache HertzBeat
 published: '2024-11-25'
 poc: Not yet public

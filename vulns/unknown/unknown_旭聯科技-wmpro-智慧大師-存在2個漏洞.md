@@ -3,6 +3,7 @@ title: 旭聯科技｜WMPro 智慧大師 - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WMPro智慧大師
 published: ''
 poc: Not yet public

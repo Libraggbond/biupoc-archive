@@ -3,6 +3,7 @@ title: F5 Nginx HTTP2 Rapid Reset 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: nginx
 product: Gin
 published: '2024-04-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本u8capplet.jsp存在XSS漏洞的安全公告
 cve: ''
 severity: 中危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2025-12-24'
 poc: Not yet public

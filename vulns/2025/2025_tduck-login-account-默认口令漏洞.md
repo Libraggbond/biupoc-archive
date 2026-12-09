@@ -3,6 +3,7 @@ title: TDuck /login/account 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: TDuck
 published: '2025-11-14'
 poc: Not yet public

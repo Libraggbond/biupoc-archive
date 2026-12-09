@@ -3,6 +3,7 @@ title: 飞企互联FE企业运营管理平台 /common/common_sort_tree.jsp 远�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 飞企互联
 product: 飞企互联
 published: '2023-08-29'
 poc: Not yet public

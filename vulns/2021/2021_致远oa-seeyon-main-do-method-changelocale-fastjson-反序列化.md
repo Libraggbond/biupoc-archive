@@ -3,6 +3,7 @@ title: 致远OA /seeyon/main.do?method=changeLocale fastjson 反序列化
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 致远
 product: 致远OA
 published: '2021-10-08'
 poc: Not yet public

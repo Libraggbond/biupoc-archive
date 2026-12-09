@@ -3,6 +3,7 @@ title: 'remita-credentials: Remita Merchant ID & API Key - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Remita Credentials
 published: '2026-03-02'
 poc: Public

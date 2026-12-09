@@ -3,6 +3,7 @@ title: 浙江宇视科技 uniview 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: uniview
 published: '2024-10-23'
 poc: Not yet public

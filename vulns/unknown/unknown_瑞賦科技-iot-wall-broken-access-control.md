@@ -3,6 +3,7 @@ title: 瑞賦科技 IOT Wall - Broken Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 瑞賦科技IOT Wall
 published: ''
 poc: Not yet public

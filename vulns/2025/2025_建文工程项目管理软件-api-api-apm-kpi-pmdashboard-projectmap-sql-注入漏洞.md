@@ -3,6 +3,7 @@ title: 建文工程项目管理软件 /api/api/APM/KPI/PMDashBoard/ProjectMap SQ
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 建文工程项目管理软件
 published: '2025-11-21'
 poc: Not yet public

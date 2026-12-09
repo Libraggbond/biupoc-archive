@@ -3,6 +3,7 @@ title: 'cold-fusion-cfcache-map: Discover Cold Fusion cfcache.map Files'
 cve: ''
 severity: 低危
 type: ''
+vendor: adobe
 product: cold-fusion-cfcache-map
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友 U9Cloud FinancialIndexWebService 未授权反序列化漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: 用友
 product: 用友U9Cloud
 published: '2025-12-11'
 poc: Not yet public

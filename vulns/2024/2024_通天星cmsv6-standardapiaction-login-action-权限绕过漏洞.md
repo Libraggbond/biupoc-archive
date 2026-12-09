@@ -3,6 +3,7 @@ title: 通天星CMSV6 StandardApiAction_login.action 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 通天星CMSV6
 published: '2024-03-27'
 poc: Not yet public

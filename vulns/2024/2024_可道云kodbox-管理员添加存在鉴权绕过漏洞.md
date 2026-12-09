@@ -3,6 +3,7 @@ title: 可道云KodBox 管理员添加存在鉴权绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 可道云KodBox
 published: '2024-01-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Zen Cart-curl测试漏洞
 cve: ''
 severity: 低危
 type: 路径泄露
+vendor: ''
 product: Zen Cart
 published: '2021-01-19'
 poc: Not yet public

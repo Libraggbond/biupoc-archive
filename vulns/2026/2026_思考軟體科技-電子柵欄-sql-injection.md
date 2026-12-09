@@ -3,6 +3,7 @@ title: 思考軟體科技｜電子柵欄 - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-14'
 poc: Not yet public

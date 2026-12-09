@@ -3,6 +3,7 @@ title: 为知笔记 /as/user/login 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: ''
 product: 为知笔记
 published: '2025-09-12'
 poc: Not yet public

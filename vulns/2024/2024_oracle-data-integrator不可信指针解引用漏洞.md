@@ -3,6 +3,7 @@ title: Oracle Data Integrator不可信指针解引用漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: Oracle
 published: '2024-01-26'
 poc: Not yet public

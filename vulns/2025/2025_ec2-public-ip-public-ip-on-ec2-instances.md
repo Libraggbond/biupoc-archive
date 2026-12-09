@@ -3,6 +3,7 @@ title: 'ec2-public-ip: Public IP on EC2 Instances'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: ec2 public ip
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'wpconfig-aws-keys: AWS S3 keys Leak'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wpconfig-aws-keys
 published: '2025-08-01'
 poc: Public

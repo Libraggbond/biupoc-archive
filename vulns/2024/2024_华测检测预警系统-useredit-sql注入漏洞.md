@@ -3,6 +3,7 @@ title: 华测检测预警系统 UserEdit SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 华测检测预警系统UserEdit
 published: '2024-07-27'
 poc: Not yet public

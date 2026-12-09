@@ -3,6 +3,7 @@ title: 广联达-Linkworks 协同办公管理平台 /Org/service/Service.asmx/Ge
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 广联达
 product: 广联达Linkworks
 published: '2025-02-08'
 poc: Not yet public

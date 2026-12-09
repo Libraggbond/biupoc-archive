@@ -3,6 +3,7 @@ title: Netty Netty-Codec-Compression等 编码不规范漏洞 可导致 DoS
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Netty
 published: '2025-09-04'
 poc: Not yet public

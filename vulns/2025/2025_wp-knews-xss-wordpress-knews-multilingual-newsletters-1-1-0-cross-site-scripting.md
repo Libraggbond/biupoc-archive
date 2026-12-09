@@ -3,6 +3,7 @@ title: 'wp-knews-xss: WordPress Knews Multilingual Newsletters 1.1.0 - Cross-Sit
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Knews Multilingual Newsletters
 published: '2025-08-01'
 poc: Public

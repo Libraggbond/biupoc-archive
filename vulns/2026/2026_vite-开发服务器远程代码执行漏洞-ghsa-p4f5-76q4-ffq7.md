@@ -3,6 +3,7 @@ title: Vite 开发服务器远程代码执行漏洞（GHSA-p4f5-76q4-ffq7）
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: ''
 published: '2026-11-19 02:40:00'
 poc: Not yet public

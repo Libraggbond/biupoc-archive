@@ -3,6 +3,7 @@ title: Kubernetes 安全漏洞
 cve: ''
 severity: 高危
 type: 指定输入类型的验证不当
+vendor: ''
 product: kubernetes
 published: '2023-06-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: DSMall 移动商城网店系统 cart参数 反序列化代码执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: DSMall
 published: '2024-07-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'karaf-default-login: Apache Karaf - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Karaf
 published: '2025-08-01'
 poc: Public

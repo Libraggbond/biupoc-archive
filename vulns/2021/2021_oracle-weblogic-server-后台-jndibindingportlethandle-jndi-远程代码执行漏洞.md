@@ -3,6 +3,7 @@ title: Oracle WebLogic Server 后台 JNDIBindingPortlethandle JNDI 远程代码�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: oracle
 product: Oracle
 published: '2021-01-20'
 poc: Not yet public

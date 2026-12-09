@@ -3,6 +3,7 @@ title: 宇视科技 Uniview 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 宇视科技Uniview
 published: '2023-07-18'
 poc: Not yet public

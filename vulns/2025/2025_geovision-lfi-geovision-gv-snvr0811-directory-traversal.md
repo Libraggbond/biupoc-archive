@@ -3,6 +3,7 @@ title: 'geovision-lfi: GeoVision GV-SNVR0811 - Directory Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: GeoVision GV-SNVR0811
 published: '2025-08-01'
 poc: Public

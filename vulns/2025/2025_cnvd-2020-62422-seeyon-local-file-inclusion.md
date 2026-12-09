@@ -3,6 +3,7 @@ title: 'CNVD-2020-62422: Seeyon - Local File Inclusion'
 cve: ''
 severity: 中危
 type: ''
+vendor: 致远
 product: Seeyon
 published: '2025-08-01'
 poc: Public

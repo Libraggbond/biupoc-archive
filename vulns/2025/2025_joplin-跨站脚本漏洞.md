@@ -3,6 +3,7 @@ title: Joplin 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: ''
 product: Joplin
 published: '2025-02-10'
 poc: Not yet public

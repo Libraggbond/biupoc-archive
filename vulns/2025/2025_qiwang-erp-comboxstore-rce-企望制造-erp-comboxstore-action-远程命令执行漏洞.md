@@ -3,6 +3,7 @@ title: 'qiwang-erp-comboxstore-rce: 企望制造 ERP comboxstore.action 远程�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 企望制造ERP
 published: '2025-08-01'
 poc: Public

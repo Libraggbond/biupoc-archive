@@ -3,6 +3,7 @@ title: 用友NC Cloud /fs/;/console 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: 用友
 product: 用友NC Cloud
 published: '2024-07-19'
 poc: Not yet public

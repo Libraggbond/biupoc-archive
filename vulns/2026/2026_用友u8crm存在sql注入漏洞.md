@@ -3,6 +3,7 @@ title: 用友U8CRM存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8CRM
 published: '2026-01-21'
 poc: Not yet public

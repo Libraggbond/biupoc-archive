@@ -3,6 +3,7 @@ title: 'gcloud-bigquery-cmk-not-enabled: BigQuery Datasets Not Encrypted with Cu
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-bigquery-cmk-not-enabled
 published: '2025-08-01'
 poc: Public

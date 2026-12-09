@@ -3,6 +3,7 @@ title: OpenTSDB 控制台 未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: opentsdb
 product: OpenTSDB
 published: '2021-12-20'
 poc: Not yet public

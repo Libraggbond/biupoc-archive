@@ -3,6 +3,7 @@ title: MeterSphere 插件接口未授权访问及远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: metersphere
 product: MeterSphere
 published: '2025-07-22 17:02:08'
 poc: Not yet public

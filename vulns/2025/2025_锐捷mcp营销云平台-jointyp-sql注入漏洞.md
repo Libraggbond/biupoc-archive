@@ -3,6 +3,7 @@ title: 锐捷MCP营销云平台 joinTyp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 锐捷
 product: 锐捷MCP营销云平台
 published: '2025-01-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: LVM2 lvm2-cluster集群逻辑卷管理器守护进程拒绝服务漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: LVM2 lvm2-cluster
 published: '2010-08-05'
 poc: Not yet public

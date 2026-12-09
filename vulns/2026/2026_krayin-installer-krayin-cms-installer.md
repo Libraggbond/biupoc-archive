@@ -3,6 +3,7 @@ title: 'krayin-installer: Krayin CMS - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Krayin CMS
 published: '2026-05-09'
 poc: Public

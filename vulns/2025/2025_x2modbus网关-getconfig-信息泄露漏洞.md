@@ -3,6 +3,7 @@ title: X2Modbus网关 GetConfig 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: X2Modbus
 published: '2025-09-10'
 poc: Not yet public

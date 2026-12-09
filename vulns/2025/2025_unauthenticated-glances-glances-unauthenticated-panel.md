@@ -3,6 +3,7 @@ title: 'unauthenticated-glances: Glances Unauthenticated Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: nicolargo
 product: Glances
 published: '2025-08-01'
 poc: Public

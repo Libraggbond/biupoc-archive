@@ -3,6 +3,7 @@ title: 'azure-nic-ip-forwarding-check: Review Network Interfaces with IP Forward
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure nic ip forwarding check
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: ParallelsRAS的RAS HTML5 Gateway页面-目录跳转
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: ParallelsRAS
 published: '2021-01-19'
 poc: Not yet public

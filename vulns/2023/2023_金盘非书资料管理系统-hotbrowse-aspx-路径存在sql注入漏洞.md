@@ -3,6 +3,7 @@ title: 金盘非书资料管理系统 /HotBrowse.aspx 路径存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金盘非书资料管理系统
 published: '2023-03-23'
 poc: Not yet public

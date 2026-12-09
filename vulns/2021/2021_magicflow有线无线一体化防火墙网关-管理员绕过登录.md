@@ -3,6 +3,7 @@ title: MagicFlow有线无线一体化防火墙网关-管理员绕过登录
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: MagicFlow
 published: '2021-01-19'
 poc: Not yet public

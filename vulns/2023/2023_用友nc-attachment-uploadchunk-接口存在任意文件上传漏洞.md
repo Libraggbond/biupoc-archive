@@ -3,6 +3,7 @@ title: 用友NC /attachment/uploadChunk 接口存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友NC
 published: '2023-10-16'
 poc: Not yet public

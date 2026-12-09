@@ -3,6 +3,7 @@ title: 泛微 Eweaver /api/ec/dev/locale/getLabelByModule SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 泛微
 product: Eweaver
 published: '2024-04-01'
 poc: Not yet public

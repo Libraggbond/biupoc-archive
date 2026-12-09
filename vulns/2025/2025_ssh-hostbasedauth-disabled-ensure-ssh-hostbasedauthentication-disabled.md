@@ -3,6 +3,7 @@ title: 'ssh-hostbasedauth-disabled: Ensure SSH HostbasedAuthentication - Disable
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ssh
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'xp-webcam: XP Webcam Viewer Page'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: xp webcam
 published: '2025-08-01'
 poc: Public

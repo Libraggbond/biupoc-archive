@@ -3,6 +3,7 @@ title: 'bravia-signage: BRAVIA Signage - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: BRAVIA Signage
 published: '2025-08-01'
 poc: Public

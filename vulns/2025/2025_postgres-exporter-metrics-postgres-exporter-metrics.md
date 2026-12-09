@@ -3,6 +3,7 @@ title: 'postgres-exporter-metrics: Postgres Exporter Metrics'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Postgres Exporter Metrics
 published: '2025-08-01'
 poc: Public

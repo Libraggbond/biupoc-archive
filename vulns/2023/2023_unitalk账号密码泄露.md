@@ -3,6 +3,7 @@ title: unitalk账号密码泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: unitalk
 published: '2023-05-12'
 poc: Not yet public

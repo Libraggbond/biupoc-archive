@@ -3,6 +3,7 @@ title: 'aspnet-launchsettings-exposure: ASP.NET Launch Settings - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: aspnet launchsettings
 published: '2026-01-24'
 poc: Public

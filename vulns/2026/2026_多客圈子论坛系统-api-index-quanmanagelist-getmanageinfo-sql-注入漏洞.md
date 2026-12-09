@@ -3,6 +3,7 @@ title: 多客圈子论坛系统 /api/index/quanManageList/getManageinfo SQL 注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 多客圈子论坛系统
 published: '2026-04-30'
 poc: Public

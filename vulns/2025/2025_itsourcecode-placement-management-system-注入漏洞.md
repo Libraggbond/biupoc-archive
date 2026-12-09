@@ -3,6 +3,7 @@ title: itsourcecode Placement Management System 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: itsourcecode Placement Management System
 published: '2025-05-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'Jeecg-boot v2.1.2-v3.0.0 后台未授权SQL注入漏洞: Jeecg-boot v2.1
 cve: ''
 severity: 高危
 type: ''
+vendor: jeecg
 product: Jeecg-boot v2.1.2-v3.0.0
 published: '2025-09-01'
 poc: Not yet public

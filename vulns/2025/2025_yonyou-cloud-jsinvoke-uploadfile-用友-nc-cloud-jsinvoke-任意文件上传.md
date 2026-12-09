@@ -3,6 +3,7 @@ title: 'yonyou-cloud-jsinvoke-uploadfile: 用友 NC Cloud jsinvoke 任意文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友NC Cloud jsinvoke
 published: '2025-08-01'
 poc: Public

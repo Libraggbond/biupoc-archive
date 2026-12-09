@@ -3,6 +3,7 @@ title: 迈普pnsr2900x系统接口 /DOWNLOAD_FILE 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 迈普pnsr2900x
 published: '2024-11-15'
 poc: Not yet public

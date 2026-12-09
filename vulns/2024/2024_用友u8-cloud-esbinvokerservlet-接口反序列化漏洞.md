@@ -3,6 +3,7 @@ title: 用友u8-cloud ESBInvokerServlet 接口反序列化漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-08-02'
 poc: Not yet public

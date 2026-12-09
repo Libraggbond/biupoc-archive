@@ -3,6 +3,7 @@ title: 关于畅捷通T+SaveFileInfoToFile接口存在任意文件上传漏洞�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 畅捷通T
 published: '2025-07-11'
 poc: Not yet public

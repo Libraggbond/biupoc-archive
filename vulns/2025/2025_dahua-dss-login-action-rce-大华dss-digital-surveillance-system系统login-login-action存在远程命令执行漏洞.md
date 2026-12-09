@@ -3,6 +3,7 @@ title: 'dahua-dss-login-action-rce: 大华DSS Digital Surveillance System系统l
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: 大华DSS Digital Surveillance System
 published: '2025-08-01'
 poc: Public

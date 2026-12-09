@@ -3,6 +3,7 @@ title: 飛宇高新科技｜多功能智慧校園平台 - Missing Authorization
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 飛宇高新科技多功能智慧校園平台
 published: ''
 poc: Not yet public

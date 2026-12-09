@@ -3,6 +3,7 @@ title: Harbor Project Harbor用户API权限提升漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: linuxfoundation
 product: Harbor
 published: '2024-03-07'
 poc: Not yet public

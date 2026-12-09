@@ -3,6 +3,7 @@ title: ArrayOS SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: ArrayOS
 published: '2017-05-05'
 poc: Not yet public

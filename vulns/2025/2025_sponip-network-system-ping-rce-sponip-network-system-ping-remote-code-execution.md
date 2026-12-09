@@ -3,6 +3,7 @@ title: 'sponip-network-system-ping-rce: Sponip Network System Ping - Remote Code
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sponip network system ping
 published: '2025-08-01'
 poc: Public

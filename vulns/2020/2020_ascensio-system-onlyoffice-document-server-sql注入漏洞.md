@@ -3,6 +3,7 @@ title: Ascensio System ONLYOFFICE Document Server SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: ONLYOFFICE
 published: '2020-04-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: OOP CMS BLOG page.php页面pageid参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: OOP CMS
 published: '2021-01-19'
 poc: Not yet public

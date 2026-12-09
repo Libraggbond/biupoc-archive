@@ -3,6 +3,7 @@ title: 'php-backup-files: PHP Source - Backup File Information Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: PHP Source
 published: '2025-08-01'
 poc: Public

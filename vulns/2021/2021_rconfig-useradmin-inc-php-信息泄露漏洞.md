@@ -3,6 +3,7 @@ title: rConfig /useradmin.inc.php 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: rconfig
 product: rConfig
 published: '2021-05-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 宏景人力资源管理系统 ProcessService XXE实体注入漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 宏景
 product: 宏景人力资源管理系统
 published: '2025-06-09 15:26:36'
 poc: Not yet public

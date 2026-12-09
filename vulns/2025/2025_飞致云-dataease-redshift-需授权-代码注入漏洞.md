@@ -3,6 +3,7 @@ title: 飞致云 Dataease Redshift 需授权 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: dataease
 product: Dataease Redshift
 published: '2025-09-15'
 poc: Not yet public

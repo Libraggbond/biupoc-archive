@@ -3,6 +3,7 @@ title: 'service-pack-check: Latest Service Pack Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Service Pack
 published: '2025-08-01'
 poc: Public

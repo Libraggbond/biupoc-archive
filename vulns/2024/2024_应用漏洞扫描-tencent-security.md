@@ -3,6 +3,7 @@ title: 应用漏洞扫描 - Tencent_Security
 cve: ''
 severity: 中危
 type: Scanner
+vendor: 腾讯
 product: Tencent Security
 published: '2024-07-25'
 poc: Not yet public

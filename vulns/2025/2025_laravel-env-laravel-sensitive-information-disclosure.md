@@ -3,6 +3,7 @@ title: 'laravel-env: Laravel - Sensitive Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: laravel
 published: '2025-08-01'
 poc: Public

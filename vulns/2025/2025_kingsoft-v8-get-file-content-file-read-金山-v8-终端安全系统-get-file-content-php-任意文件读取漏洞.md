@@ -3,6 +3,7 @@ title: 'kingsoft-v8-get-file-content-file-read: 金山 V8 终端安全系统 get
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 金山V8终端安全系统
 published: '2025-08-01'
 poc: Public

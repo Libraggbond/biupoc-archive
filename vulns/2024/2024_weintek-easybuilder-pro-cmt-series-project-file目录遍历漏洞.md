@@ -3,6 +3,7 @@ title: Weintek EasyBuilder Pro cMT Series Project File目录遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Weintek EasyBuilder Pro
 published: '2024-02-07'
 poc: Not yet public

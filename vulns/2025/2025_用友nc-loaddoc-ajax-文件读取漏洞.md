@@ -3,6 +3,7 @@ title: 用友NC loadDoc.ajax 文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 用友
 product: 用友NC
 published: '2025-06-06'
 poc: Not yet public

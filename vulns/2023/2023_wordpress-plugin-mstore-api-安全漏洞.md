@@ -3,6 +3,7 @@ title: WordPress Plugin MStore API 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: wordpress
 product: mstore_api
 published: '2023-05-25'
 poc: Not yet public

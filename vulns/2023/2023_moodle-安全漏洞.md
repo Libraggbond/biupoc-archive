@@ -3,6 +3,7 @@ title: Moodle 安全漏洞
 cve: ''
 severity: 高危
 type: 外部控制参考
+vendor: moodle
 product: moodle
 published: '2023-05-02'
 poc: Not yet public

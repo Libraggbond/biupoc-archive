@@ -3,6 +3,7 @@ title: 'readthedocs-takeover: Read the Docs Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Read the Docs Takeover
 published: '2025-08-01'
 poc: Public

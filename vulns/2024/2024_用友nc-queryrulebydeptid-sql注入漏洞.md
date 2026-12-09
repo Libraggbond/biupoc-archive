@@ -3,6 +3,7 @@ title: 用友NC queryRuleByDeptId SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 用友
 product: 用友NC
 published: '2024-09-14'
 poc: Not yet public

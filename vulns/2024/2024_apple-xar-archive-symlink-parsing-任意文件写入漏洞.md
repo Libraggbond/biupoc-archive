@@ -3,6 +3,7 @@ title: Apple XAR Archive Symlink Parsing 任意文件写入漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: apple
 product: Apple XAR Archive
 published: '2024-02-22'
 poc: Not yet public

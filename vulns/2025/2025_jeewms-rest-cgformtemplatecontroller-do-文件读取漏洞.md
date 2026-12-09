@@ -3,6 +3,7 @@ title: JeeWMS /rest/../cgformTemplateController.do 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: jeewms
 product: JeeWMS
 published: '2025-01-17'
 poc: Not yet public

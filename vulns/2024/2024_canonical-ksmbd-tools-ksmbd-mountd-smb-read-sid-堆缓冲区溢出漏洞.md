@@ -3,6 +3,7 @@ title: Canonical ksmbd-tools ksmbd.mountd smb_read_sid 堆缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Canonical ksmbd-tools
 published: '2024-03-29'
 poc: Not yet public

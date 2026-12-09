@@ -3,6 +3,7 @@ title: 'password-expiration: Ensure Password Expiration is Configured'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: password-expiration
 published: '2025-08-01'
 poc: Public

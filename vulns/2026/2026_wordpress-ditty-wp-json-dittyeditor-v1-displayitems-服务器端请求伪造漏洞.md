@@ -3,6 +3,7 @@ title: WordPress Ditty /wp-json/dittyeditor/v1/displayItems 服务器端请求�
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: wordpress
 product: WordPress
 published: '2026-01-05'
 poc: Not yet public

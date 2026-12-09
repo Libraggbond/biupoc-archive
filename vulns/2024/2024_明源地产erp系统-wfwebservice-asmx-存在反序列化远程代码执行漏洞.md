@@ -3,6 +3,7 @@ title: 明源地产ERP系统 WFWebService.asmx 存在反序列化远程代码执
 cve: ''
 severity: 严重
 type: 远程命令执行,反序列化漏洞
+vendor: 明源云
 product: 明源地产ERP
 published: '2024-11-01'
 poc: Not yet public

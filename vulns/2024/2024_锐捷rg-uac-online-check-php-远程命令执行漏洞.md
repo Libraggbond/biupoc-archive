@@ -3,6 +3,7 @@ title: 锐捷RG-UAC online_check.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷RG-UAC
 published: '2024-03-21 20:08:04'
 poc: Not yet public

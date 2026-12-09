@@ -3,6 +3,7 @@ title: 'weekender-newspaper-open-redirect: WordPress Weekender Newspaper 9.0 - O
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Weekender Newspaper
 published: '2025-08-01'
 poc: Public

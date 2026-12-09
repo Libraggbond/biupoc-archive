@@ -3,6 +3,7 @@ title: 锐明技术Mangrove系统任意用户创建漏洞
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: ''
 product: Mangrove
 published: '2024-10-11'
 poc: Public

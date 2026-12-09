@@ -3,6 +3,7 @@ title: 'mi-huodong-csp-bypass: Content-Security-Policy Bypass - Mi Huodong'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: mi-huodong
 published: '2025-08-01'
 poc: Public

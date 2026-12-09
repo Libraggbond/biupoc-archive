@@ -3,6 +3,7 @@ title: 'unauthenticated-opencode-web: OpenCode Web - Unauthenticated Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: opencode
 product: OpenCode Web
 published: '2026-05-09'
 poc: Public

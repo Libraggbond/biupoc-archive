@@ -3,6 +3,7 @@ title: YonBIP R5旗舰版任意文件读取安全风险通告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: YonBIP R5旗舰版
 published: '2025-06-12'
 poc: Not yet public

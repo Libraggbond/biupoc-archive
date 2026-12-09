@@ -3,6 +3,7 @@ title: Rexroth Bosch BLADEcontrol SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Rexroth Bosch BLADEcontrol
 published: '2016-07-06'
 poc: Not yet public

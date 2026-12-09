@@ -3,6 +3,7 @@ title: Apache Tomcat ChunkedInputFilter畸形Chunk Size拒绝服务漏洞
 cve: ''
 severity: 中危
 type: Dos
+vendor: apache
 product: Apache Tomcat
 published: '2024-06-21'
 poc: Not yet public

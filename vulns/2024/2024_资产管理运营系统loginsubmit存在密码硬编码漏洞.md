@@ -3,6 +3,7 @@ title: 资产管理运营系统loginSubmit存在密码硬编码漏洞
 cve: ''
 severity: 高危
 type: 密码硬编码
+vendor: ''
 product: 资产管理运营系统
 published: '2024-08-22'
 poc: Not yet public

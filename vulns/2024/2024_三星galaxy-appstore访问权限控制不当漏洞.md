@@ -3,6 +3,7 @@ title: 三星Galaxy AppStore访问权限控制不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 三星Galaxy AppStore
 published: '2024-02-07'
 poc: Not yet public

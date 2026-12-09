@@ -3,6 +3,7 @@ title: 用友GRP-U8 info.log 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 用友
 product: 用友GRP-U8
 published: '2023-08-13'
 poc: Not yet public

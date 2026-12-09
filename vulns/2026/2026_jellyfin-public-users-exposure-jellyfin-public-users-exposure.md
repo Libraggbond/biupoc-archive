@@ -3,6 +3,7 @@ title: 'jellyfin-public-users-exposure: Jellyfin Public Users - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: jellyfin
 product: Jellyfin
 published: '2026-01-24'
 poc: Public

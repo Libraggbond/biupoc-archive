@@ -3,6 +3,7 @@ title: Easy Chat Server 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Easy Chat Server
 published: '2022-01-11'
 poc: Not yet public

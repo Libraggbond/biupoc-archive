@@ -3,6 +3,7 @@ title: 'sap-netweaver-portal: SAP NetWeaver Portal - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: SAP NetWeaver Portal
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 预拌砼综合管理系统clsUser.GetData存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 预拌砼综合管理系统
 published: '2026-03-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Lexmark CS725打印机email_alert_setup.html-未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: Lexmark CS725打印机
 published: '2021-01-19'
 poc: Not yet public

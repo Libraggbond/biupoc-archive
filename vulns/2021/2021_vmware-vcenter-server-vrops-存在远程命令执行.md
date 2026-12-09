@@ -3,6 +3,7 @@ title: VMware vCenter Server vROPS 存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: vmware
 product: VMware vCenter Server
 published: '2021-02-25'
 poc: Not yet public

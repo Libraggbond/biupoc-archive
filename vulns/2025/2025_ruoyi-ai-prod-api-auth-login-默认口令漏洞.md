@@ -3,6 +3,7 @@ title: RuoYi AI /prod-api/auth/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ruoyi
 product: RuoYi AI
 published: '2025-06-06'
 poc: Not yet public

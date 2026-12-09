@@ -3,6 +3,7 @@ title: 关于NC Cloud authorize 接口存在sql注入漏洞修复方案通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC Cloud
 published: '2025-06-12'
 poc: Not yet public

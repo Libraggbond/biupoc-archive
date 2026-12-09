@@ -3,6 +3,7 @@ title: 'proposify-takeover: proposify takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: proposify-takeover
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'gcloud-vm-oslogin-2fa-disabled: OS Login with 2FA Authentication Not Ena
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-vm-oslogin
 published: '2025-08-01'
 poc: Public

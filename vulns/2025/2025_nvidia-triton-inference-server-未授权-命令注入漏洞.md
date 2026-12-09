@@ -3,6 +3,7 @@ title: NVIDIA Triton Inference Server 未授权 命令注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: nvidia
 product: NVIDIA Triton Inference Server
 published: '2025-09-28'
 poc: Not yet public

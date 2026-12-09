@@ -3,6 +3,7 @@ title: 'wp-simple-custom-css-fpd: WordPress Simple Custom CSS Plugin - Full Path
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Simple Custom CSS Plugin
 published: '2026-01-08'
 poc: Public

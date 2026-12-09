@@ -3,6 +3,7 @@ title: CrushFTP 身份鉴权绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: FTP
 published: '2025-03-29'
 poc: Not yet public

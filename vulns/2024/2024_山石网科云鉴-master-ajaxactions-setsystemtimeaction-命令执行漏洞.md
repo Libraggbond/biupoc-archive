@@ -3,6 +3,7 @@ title: 山石网科云鉴 /master/ajaxActions/setSystemTimeAction 命令执行�
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: 山石网科云鉴
 published: '2024-10-18'
 poc: Not yet public

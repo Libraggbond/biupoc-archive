@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAEnergie InsertReg 存储型跨站脚本漏
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Delta Industrial Automation
 published: '2024-02-22'
 poc: Not yet public

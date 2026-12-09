@@ -3,6 +3,7 @@ title: 'metadata-service-azure: Microsoft Azure Cloud Metadata Service Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: metadata service azure
 published: '2025-08-01'
 poc: Public

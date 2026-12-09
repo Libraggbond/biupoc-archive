@@ -3,6 +3,7 @@ title: 'hadoop-unauth-rce: Apache Hadoop YARN ResourceManager - Remote Code Exec
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Hadoop YARN ResourceManager
 published: '2025-08-01'
 poc: Public

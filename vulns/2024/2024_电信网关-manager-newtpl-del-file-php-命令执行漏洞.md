@@ -3,6 +3,7 @@ title: 电信网关 /manager/newtpl/del_file.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: 电信网关
 published: '2024-06-14'
 poc: Not yet public

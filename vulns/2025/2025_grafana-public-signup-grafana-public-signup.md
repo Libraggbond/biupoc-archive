@@ -3,6 +3,7 @@ title: 'grafana-public-signup: Grafana Public Signup'
 cve: ''
 severity: 中危
 type: ''
+vendor: grafana
 product: Grafana
 published: '2025-08-01'
 poc: Public

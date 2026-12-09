@@ -3,6 +3,7 @@ title: 'plesk-obsidian-login: Plesk Obsidian Login Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: plesk obsidian login
 published: '2025-08-01'
 poc: Public

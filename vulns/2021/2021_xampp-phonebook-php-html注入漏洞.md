@@ -3,6 +3,7 @@ title: XAMPP Phonebook.php-html注入漏洞
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: ''
 product: XAMPP
 published: '2021-01-19'
 poc: Not yet public

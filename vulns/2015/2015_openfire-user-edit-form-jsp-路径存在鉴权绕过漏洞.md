@@ -3,6 +3,7 @@ title: Openfire /user-edit-form.jsp 路径存在鉴权绕过漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: igniterealtime
 product: Openfire
 published: '2015-10-05'
 poc: Not yet public

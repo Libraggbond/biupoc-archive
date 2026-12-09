@@ -3,6 +3,7 @@ title: 安数云综合日志分析系统 /assetTopo/assetScanns 命令执行漏�
 cve: ''
 severity: 严重
 type: 命令执行,HW-2023,HW-2025
+vendor: ''
 product: 安数云综合日志分析系统
 published: '2025-07-17'
 poc: Public

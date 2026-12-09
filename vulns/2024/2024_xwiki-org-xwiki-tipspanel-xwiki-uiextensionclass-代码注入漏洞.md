@@ -3,6 +3,7 @@ title: XWiki.org XWiki TipsPanel XWiki.UIExtensionClass 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Panel
 published: '2024-02-07'
 poc: Not yet public

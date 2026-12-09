@@ -3,6 +3,7 @@ title: 绿盟下一代防火墙 /bugsInfo 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 绿盟
 product: 下一代防火墙
 published: '2023-08-14'
 poc: Not yet public

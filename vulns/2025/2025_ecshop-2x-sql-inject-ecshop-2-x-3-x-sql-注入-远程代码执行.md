@@ -3,6 +3,7 @@ title: 'ecshop-2x-sql-inject: ECShop 2.x/3.x SQL 注入/远程代码执行'
 cve: ''
 severity: 高危
 type: ''
+vendor: shopex
 product: ECShop
 published: '2025-08-01'
 poc: Public

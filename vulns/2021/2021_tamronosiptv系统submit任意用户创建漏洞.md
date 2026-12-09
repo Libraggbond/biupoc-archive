@@ -3,6 +3,7 @@ title: TamronOSIPTV系统submit任意用户创建漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: TamronOSIPTV
 published: '2021-06-18'
 poc: Not yet public

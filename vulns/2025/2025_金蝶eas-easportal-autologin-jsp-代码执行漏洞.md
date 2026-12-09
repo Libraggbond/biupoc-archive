@@ -3,6 +3,7 @@ title: 金蝶EAS /easportal/autoLogin.jsp 代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码执行,HW-2025
+vendor: 金蝶
 product: 金蝶EAS
 published: '2025-07-03'
 poc: Public

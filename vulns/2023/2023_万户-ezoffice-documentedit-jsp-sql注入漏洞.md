@@ -3,6 +3,7 @@ title: 万户 ezOFFICE DocumentEdit.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户ezOFFICE
 published: '2023-09-25'
 poc: Not yet public

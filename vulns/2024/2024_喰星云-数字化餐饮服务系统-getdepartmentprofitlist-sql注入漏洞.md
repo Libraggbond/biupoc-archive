@@ -3,6 +3,7 @@ title: 喰星云-数字化餐饮服务系统 getdepartmentprofitlist SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 喰星云计算服务系统
 published: '2024-07-29'
 poc: Not yet public

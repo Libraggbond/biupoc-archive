@@ -3,6 +3,7 @@ title: 锐捷EG 易网关 /config.text 路径存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 锐捷
 product: 锐捷EG
 published: '2023-03-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: everything / 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: everything
 published: '2025-04-30'
 poc: Not yet public

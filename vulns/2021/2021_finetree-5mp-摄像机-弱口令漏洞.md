@@ -3,6 +3,7 @@ title: Finetree-5MP-摄像机 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Finetree
 published: '2021-07-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 润乾报表平台 dataSphereServlet存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 润乾报表平台
 published: '2025-09-01'
 poc: Not yet public

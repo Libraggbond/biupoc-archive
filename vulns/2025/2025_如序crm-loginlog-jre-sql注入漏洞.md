@@ -3,6 +3,7 @@ title: 如序CRM /LoginLog.jre SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 如序CRM
 published: '2025-01-07'
 poc: Not yet public

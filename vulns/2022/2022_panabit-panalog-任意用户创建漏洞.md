@@ -3,6 +3,7 @@ title: Panabit panalog 任意用户创建漏洞
 cve: ''
 severity: 中危
 type: 任意用户注册
+vendor: ''
 product: Panabit
 published: '2022-03-02'
 poc: Not yet public

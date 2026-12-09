@@ -3,6 +3,7 @@ title: 'trilithic-viewpoint-default: Trilithic Viewpoint Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Trilithic Viewpoint
 published: '2025-08-01'
 poc: Public

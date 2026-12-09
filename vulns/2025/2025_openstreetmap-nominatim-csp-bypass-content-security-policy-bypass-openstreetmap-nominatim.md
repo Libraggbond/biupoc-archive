@@ -3,6 +3,7 @@ title: 'openstreetmap-nominatim-csp-bypass: Content-Security-Policy Bypass - Ope
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: OpenStreetMap Nominatim
 published: '2025-08-01'
 poc: Public

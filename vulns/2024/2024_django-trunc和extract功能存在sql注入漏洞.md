@@ -3,6 +3,7 @@ title: Django Trunc和Extract功能存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: djangoproject
 product: Django
 published: '2024-02-22'
 poc: Not yet public

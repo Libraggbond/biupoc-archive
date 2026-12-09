@@ -3,6 +3,7 @@ title: HotGo存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: HotGo
 published: '2023-08-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PageOffice 存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: PageOffice
 published: '2024-05-08'
 poc: Not yet public

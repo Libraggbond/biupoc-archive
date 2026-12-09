@@ -3,6 +3,7 @@ title: Dolibarr ERP和CRM套件菜单编辑器dol_eval函数代码注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: dolibarr
 product: Dolibarr
 published: '2024-02-22'
 poc: Not yet public

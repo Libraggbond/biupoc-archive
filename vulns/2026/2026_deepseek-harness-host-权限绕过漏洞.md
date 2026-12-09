@@ -3,6 +3,7 @@ title: DeepSeek Harness HOST 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: ''
 product: ''
 published: '2026-08-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Kamailio up to 5.0.6/5.1.3 SIP Message crcitt_string_array 拒绝服务�
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: Kamailio
 published: '2018-09-07'
 poc: Not yet public

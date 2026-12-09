@@ -3,6 +3,7 @@ title: 锐捷SSLVPN /cgi-bin/main.cgi 路径存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 锐捷
 product: ssl
 published: '2021-10-20'
 poc: Not yet public

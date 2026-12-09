@@ -3,6 +3,7 @@ title: Alibaba Sentinel 控制台未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: hashicorp
 product: Alibaba Sentinel
 published: '2021-12-20'
 poc: Not yet public

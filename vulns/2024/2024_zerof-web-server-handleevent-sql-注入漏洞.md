@@ -3,6 +3,7 @@ title: ZEROF Web Server HandleEvent SQL 注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: zerof
 product: ZEROF Web Server
 published: '2024-07-04'
 poc: Not yet public

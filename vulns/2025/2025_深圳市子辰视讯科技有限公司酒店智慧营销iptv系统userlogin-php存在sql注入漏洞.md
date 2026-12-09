@@ -3,6 +3,7 @@ title: 深圳市子辰视讯科技有限公司酒店智慧营销IPTV系统userlo
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: IPTV系统
 published: '2025-02-18'
 poc: Not yet public

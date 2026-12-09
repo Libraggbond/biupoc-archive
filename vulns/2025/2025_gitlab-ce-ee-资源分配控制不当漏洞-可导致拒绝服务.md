@@ -3,6 +3,7 @@ title: GitLab CE/EE 资源分配控制不当漏洞 可导致拒绝服务
 cve: ''
 severity: 高危
 type: ''
+vendor: gitlab
 product: GitLab
 published: '2025-09-26'
 poc: Not yet public

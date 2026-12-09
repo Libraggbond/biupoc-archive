@@ -3,6 +3,7 @@ title: 契约锁-电子签章系统 pdfverifier 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 契约锁 电子签章系统
 published: '2025-07-10 21:46:02'
 poc: Public

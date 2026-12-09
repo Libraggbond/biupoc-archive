@@ -3,6 +3,7 @@ title: Jenkins Badge Plugin 存储型跨站脚本漏洞
 cve: ''
 severity: ''
 type: XSS
+vendor: jenkins
 product: Jenkins
 published: '2024-02-22'
 poc: Not yet public

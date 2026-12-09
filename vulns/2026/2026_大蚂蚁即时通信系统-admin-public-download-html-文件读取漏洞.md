@@ -3,6 +3,7 @@ title: 大蚂蚁即时通信系统 /Admin/Public/download.html 文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 大蚂蚁即时通信系统
 published: '2026-03-09'
 poc: Public

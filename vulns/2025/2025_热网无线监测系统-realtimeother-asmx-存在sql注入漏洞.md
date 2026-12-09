@@ -3,6 +3,7 @@ title: 热网无线监测系统 RealTimeOther.asmx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 热网无线监测系统
 published: '2025-08-14'
 poc: Public

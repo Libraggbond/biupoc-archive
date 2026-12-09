@@ -3,6 +3,7 @@ title: 同享人力资源管理系统 /MobileService/Web/Handler/hdlUploadFile.a
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 同享人力资源管理系统
 published: '2025-11-07'
 poc: Not yet public

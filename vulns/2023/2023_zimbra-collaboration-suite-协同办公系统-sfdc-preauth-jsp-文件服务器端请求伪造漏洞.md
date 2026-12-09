@@ -3,6 +3,7 @@ title: Zimbra Collaboration Suite 协同办公系统 sfdc_preauth.jsp 文件服�
 cve: ''
 severity: 高危
 type: SSRF
+vendor: zimbra
 product: Zimbra
 published: '2023-06-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'meteor-takeover: Meteor subdomain takeover'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Meteor
 published: '2025-08-01'
 poc: Public

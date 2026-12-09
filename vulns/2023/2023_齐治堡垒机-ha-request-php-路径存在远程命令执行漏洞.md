@@ -3,6 +3,7 @@ title: 齐治堡垒机 /ha_request.php 路径存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 齐治堡垒机
 published: '2023-07-21'
 poc: Not yet public

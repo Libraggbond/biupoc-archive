@@ -3,6 +3,7 @@ title: 联软UniSDP零信任访问控制系统 jwt token泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 联软UniSDP
 published: '2024-08-06'
 poc: Not yet public

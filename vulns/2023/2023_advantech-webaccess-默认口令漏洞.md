@@ -3,6 +3,7 @@ title: ADVANTECH WebAccess 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: ADVANTECH WebAccess
 published: '2023-09-28'
 poc: Not yet public

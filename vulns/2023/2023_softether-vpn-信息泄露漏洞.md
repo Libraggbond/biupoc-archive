@@ -3,6 +3,7 @@ title: SoftEther VPN 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: softether
 product: SoftEther VPN
 published: '2023-10-13'
 poc: Not yet public

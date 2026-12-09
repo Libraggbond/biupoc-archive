@@ -3,6 +3,7 @@ title: 'yunanbao-authservice-fastjson-rce: 云匣子 FastJson反序列化RCE漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: yunanbao-authservice-fastjson-rce
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 云课网校系统 /api/uploader/uploadImage 文件上传漏洞
 cve: ''
 severity: 严重
 type: AI,两高一弱2025,文件上传
+vendor: ''
 product: 云课网校系统
 published: '2025-07-22'
 poc: Not yet public

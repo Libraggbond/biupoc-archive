@@ -3,6 +3,7 @@ title: 'dockerrun-aws-json-exposure: AWS Elastic Beanstalk Dockerrun.aws.json - 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: AWS Elastic Beanstalk
 published: '2026-02-03'
 poc: Public

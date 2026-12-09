@@ -3,6 +3,7 @@ title: Array SSLVPN-任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: ssl
 published: '2023-06-12'
 poc: Not yet public

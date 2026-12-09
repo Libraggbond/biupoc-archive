@@ -3,6 +3,7 @@ title: FreePBX /admin/config.php 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: sangoma
 product: FreePBX
 published: '2026-04-10'
 poc: Not yet public

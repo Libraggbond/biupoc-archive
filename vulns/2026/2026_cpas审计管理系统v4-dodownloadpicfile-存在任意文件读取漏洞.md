@@ -3,6 +3,7 @@ title: CPAS审计管理系统V4 doDownLoadPicFile 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: CPAS审计管理系统V4
 published: '2026-03-24'
 poc: Not yet public

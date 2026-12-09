@@ -3,6 +3,7 @@ title: 章管家 /api/personSeal_jdy/saveUser.htm 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问,AI,HW-2025
+vendor: ''
 product: 章管家
 published: '2025-07-07'
 poc: Not yet public

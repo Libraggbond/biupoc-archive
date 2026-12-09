@@ -3,6 +3,7 @@ title: Splunk Cloud Platform和Splunk Enterprise 日志信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: splunk
 product: Splunk
 published: '2025-03-30'
 poc: Not yet public

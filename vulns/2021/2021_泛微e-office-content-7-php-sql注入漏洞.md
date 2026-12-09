@@ -3,6 +3,7 @@ title: 泛微e-office content_7.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: eoffice
 published: '2021-04-28'
 poc: Not yet public

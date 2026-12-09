@@ -3,6 +3,7 @@ title: JBoss jmx-console控制台未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: JBoss
 published: '2022-09-23'
 poc: Not yet public

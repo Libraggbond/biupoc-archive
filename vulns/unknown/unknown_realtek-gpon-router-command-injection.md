@@ -3,6 +3,7 @@ title: Realtek GPON router - Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Realtek GPON router
 published: ''
 poc: Not yet public

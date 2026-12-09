@@ -3,6 +3,7 @@ title: 'webone-downloadfile-fileread: WebOne劳动力与考勤管理套件Downlo
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: WebOne劳动力与考勤管理套件
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Agentejo Cockpit /auth/resetpassword < 0.12.0 NoSQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Cockpit
 published: '2022-10-20'
 poc: Not yet public

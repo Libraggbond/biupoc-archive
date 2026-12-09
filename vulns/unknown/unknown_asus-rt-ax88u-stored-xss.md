@@ -3,6 +3,7 @@ title: ASUS RT-AX88U - Stored XSS
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS RT-AX88U
 published: ''
 poc: Not yet public

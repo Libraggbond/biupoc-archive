@@ -3,6 +3,7 @@ title: 'wp-updraftplus-fpd: WordPress UpdraftPlus - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress UpdraftPlus
 published: '2026-01-16'
 poc: Public

@@ -3,6 +3,7 @@ title: TP-LINK NCXXX 身份验证绕过漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: tp-link
 product: TPLINKNCXXX
 published: '2024-03-31'
 poc: Not yet public

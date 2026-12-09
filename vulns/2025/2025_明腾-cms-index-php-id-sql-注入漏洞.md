@@ -3,6 +3,7 @@ title: 明腾 CMS /index.php id SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 明腾CMS
 published: '2025-06-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'yonyou-nccloud-ncchr-fileupload: 用友财务系统任意文件上传漏
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友NC_cloud
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 广州讯尔软件科技有限公司讯尔POS系统TxtUserName参数存�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 讯尔POS系统
 published: '2026-01-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'dbgate-anonymous-access: DbGate Anonymous Access - Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: dbgate
 product: DbGate Anonymous Access
 published: '2026-04-16'
 poc: Public

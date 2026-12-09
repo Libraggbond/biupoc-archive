@@ -3,6 +3,7 @@ title: 万户OA attachmentServer.jsp 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 万户
 product: 万户OA
 published: '2024-04-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Gogs Full Name 存储型XSS漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: gogs
 product: Gogs
 published: '2024-02-22'
 poc: Not yet public

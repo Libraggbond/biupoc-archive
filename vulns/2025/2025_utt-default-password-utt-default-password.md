@@ -3,6 +3,7 @@ title: 'utt-default-password: utt-default-password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: utt-default-password
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'yisaitong-getallusers-disclosure: 亿赛通电子文档安全管理系�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2025-08-01'
 poc: Public

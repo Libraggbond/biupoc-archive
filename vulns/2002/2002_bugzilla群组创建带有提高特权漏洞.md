@@ -3,6 +3,7 @@ title: Bugzilla群组创建带有提高特权漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: mozilla
 product: Bugzilla
 published: '2002-10-28'
 poc: Not yet public

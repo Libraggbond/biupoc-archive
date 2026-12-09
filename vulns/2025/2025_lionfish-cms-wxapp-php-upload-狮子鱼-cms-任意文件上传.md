@@ -3,6 +3,7 @@ title: 'lionfish-cms-wxapp-php-upload: 狮子鱼 CMS 任意文件上传'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: lionfish cms
 published: '2025-08-01'
 poc: Public

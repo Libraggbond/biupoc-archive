@@ -3,6 +3,7 @@ title: Panasonic Network Camera Recorder 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Panasonic Network Camera
 published: '2014-10-17'
 poc: Not yet public

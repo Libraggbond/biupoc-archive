@@ -3,6 +3,7 @@ title: 关于U8+ CRM产品存在SQL注入漏洞的公告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8+CRM
 published: '2024-07-26'
 poc: Not yet public

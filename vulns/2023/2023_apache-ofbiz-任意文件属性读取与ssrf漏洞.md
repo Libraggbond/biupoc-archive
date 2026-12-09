@@ -3,6 +3,7 @@ title: Apache OFBiz 任意文件属性读取与SSRF漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: apache
 product: Apache OFBiz
 published: '2023-12-26'
 poc: Not yet public

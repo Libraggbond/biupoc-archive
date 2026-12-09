@@ -3,6 +3,7 @@ title: 用友GRP-U8 ReturnForWcp 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: XXE
+vendor: 用友
 product: 用友GRP-U8
 published: '2023-11-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'apisix-default-login: Apache Apisix Admin - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Apisix
 published: '2025-08-01'
 poc: Public

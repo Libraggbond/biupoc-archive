@@ -3,6 +3,7 @@ title: 锐捷网络-EWEB网管系统/guest_auth/cfg/upLoadCfg.php后台命令注
 cve: ''
 severity: 低危
 type: 命令注入
+vendor: 锐捷
 product: 锐捷网络EWEB网管系统
 published: '2021-10-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Lansweeper lansweeper HelpdeskActions.aspx EditTemplate目录遍历漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: lansweeper
 product: Lansweeper
 published: '2024-02-22'
 poc: Not yet public

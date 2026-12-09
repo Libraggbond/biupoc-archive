@@ -3,6 +3,7 @@ title: 金和OA JC6 /jc6/servlet/Upload 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传,HW-2023
+vendor: 金和
 product: 金和OA
 published: '2024-07-10'
 poc: Not yet public

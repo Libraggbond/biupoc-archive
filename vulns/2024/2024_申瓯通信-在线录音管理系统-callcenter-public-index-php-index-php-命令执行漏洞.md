@@ -3,6 +3,7 @@ title: 申瓯通信-在线录音管理系统 /callcenter/public/index.php/index.
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: 申瓯通信
 published: '2024-06-21'
 poc: Not yet public

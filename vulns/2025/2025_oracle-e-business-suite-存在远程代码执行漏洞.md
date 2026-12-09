@@ -3,6 +3,7 @@ title: Oracle E-Business Suite 存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: oracle
 product: Oracle E Business Suite
 published: '2025-10-06'
 poc: Not yet public

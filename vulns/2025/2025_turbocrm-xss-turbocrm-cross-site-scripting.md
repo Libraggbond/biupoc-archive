@@ -3,6 +3,7 @@ title: 'turbocrm-xss: TurboCRM - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: turbocrm
 published: '2025-08-01'
 poc: Public

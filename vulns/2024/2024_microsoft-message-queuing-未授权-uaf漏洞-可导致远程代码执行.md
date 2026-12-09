@@ -3,6 +3,7 @@ title: Microsoft Message Queuing 未授权 UAF漏洞 可导致远程代码执行
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Microsoft Message Queuing
 published: '2024-12-11'
 poc: Not yet public

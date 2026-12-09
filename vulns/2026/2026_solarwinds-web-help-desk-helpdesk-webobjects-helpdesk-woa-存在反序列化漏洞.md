@@ -3,6 +3,7 @@ title: Solarwinds Web Help Desk /helpdesk/WebObjects/Helpdesk.woa 存在反序�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: solarwinds
 product: Solarwinds Web Help Desk
 published: '2026-03-03'
 poc: Not yet public

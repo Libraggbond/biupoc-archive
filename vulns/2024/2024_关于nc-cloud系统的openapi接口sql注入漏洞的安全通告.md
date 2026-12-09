@@ -3,6 +3,7 @@ title: 关于NC Cloud系统的OpenAPI接口sql注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC Cloud
 published: '2024-10-24'
 poc: Not yet public

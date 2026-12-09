@@ -3,6 +3,7 @@ title: 'attitude-theme-open-redirect: WordPress Attitude 1.1.1 - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Attitude
 published: '2025-08-01'
 poc: Public

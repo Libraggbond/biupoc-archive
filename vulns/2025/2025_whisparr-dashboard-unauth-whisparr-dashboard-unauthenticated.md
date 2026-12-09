@@ -3,6 +3,7 @@ title: 'whisparr-dashboard-unauth: Whisparr Dashboard - Unauthenticated'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Whisparr Dashboard
 published: '2025-08-01'
 poc: Public

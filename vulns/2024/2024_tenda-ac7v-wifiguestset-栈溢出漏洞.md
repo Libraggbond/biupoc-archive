@@ -3,6 +3,7 @@ title: Tenda AC7V WifiGuestSet 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda AC7V
 published: '2024-06-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'dagu-rce: Dagu Workflow Engine - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: dagu-org
 product: Dagu Workflow Engine
 published: '2026-03-05'
 poc: Public

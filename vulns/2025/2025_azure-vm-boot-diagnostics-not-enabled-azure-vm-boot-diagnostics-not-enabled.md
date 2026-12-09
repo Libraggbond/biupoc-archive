@@ -3,6 +3,7 @@ title: 'azure-vm-boot-diagnostics-not-enabled: Azure VM Boot Diagnostics Not Ena
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure VM Boot Diagnostics Not Enabled
 published: '2025-08-01'
 poc: Public

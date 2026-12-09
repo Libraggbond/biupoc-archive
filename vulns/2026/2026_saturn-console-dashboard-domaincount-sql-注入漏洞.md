@@ -3,6 +3,7 @@ title: Saturn /console/dashboard/domainCount SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: Saturn
 published: '2026-01-09'
 poc: Not yet public

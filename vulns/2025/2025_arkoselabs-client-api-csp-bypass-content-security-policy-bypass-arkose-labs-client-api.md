@@ -3,6 +3,7 @@ title: 'arkoselabs-client-api-csp-bypass: Content-Security-Policy Bypass - Arkos
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: arkoselabs client api
 published: '2025-08-01'
 poc: Public

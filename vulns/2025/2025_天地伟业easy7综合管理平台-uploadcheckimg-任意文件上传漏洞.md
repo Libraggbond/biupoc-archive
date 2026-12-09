@@ -3,6 +3,7 @@ title: 天地伟业Easy7综合管理平台 uploadCheckImg 任意文件上传漏�
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: 天地伟业
 product: Easy7综合管理平台
 published: '2025-09-11'
 poc: Not yet public

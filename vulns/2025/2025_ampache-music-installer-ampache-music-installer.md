@@ -3,6 +3,7 @@ title: 'ampache-music-installer: Ampache Music Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ampache
 product: ampache music installer
 published: '2025-08-01'
 poc: Public

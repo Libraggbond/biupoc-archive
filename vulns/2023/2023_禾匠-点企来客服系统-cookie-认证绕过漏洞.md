@@ -3,6 +3,7 @@ title: 禾匠-点企来客服系统 Cookie 认证绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 禾匠点企来
 published: '2023-10-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微OA ProcessOverRequestByXml 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 泛微
 product: 泛微OA
 published: '2024-04-15'
 poc: Not yet public

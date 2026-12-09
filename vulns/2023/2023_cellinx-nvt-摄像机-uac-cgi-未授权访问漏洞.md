@@ -3,6 +3,7 @@ title: Cellinx NVT 摄像机 UAC.cgi 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Cellinx NVT
 published: '2023-08-04'
 poc: Not yet public

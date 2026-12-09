@@ -3,6 +3,7 @@ title: LibreNMS DeviceGroupController Name 参数存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: librenms
 product: LibreNMS
 published: '2024-02-22'
 poc: Not yet public

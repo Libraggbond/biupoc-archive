@@ -3,6 +3,7 @@ title: PbootCMS 安全漏洞
 cve: ''
 severity: 高危
 type: 直接请求（'强制浏览'）
+vendor: pbootcms
 product: PbootCMS
 published: '2025-12-29'
 poc: Not yet public

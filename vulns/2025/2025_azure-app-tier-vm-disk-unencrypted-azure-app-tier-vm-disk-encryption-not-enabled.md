@@ -3,6 +3,7 @@ title: 'azure-app-tier-vm-disk-unencrypted: Azure App-Tier VM Disk Encryption No
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure
 published: '2025-08-01'
 poc: Public

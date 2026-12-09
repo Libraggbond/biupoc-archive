@@ -3,6 +3,7 @@ title: secnet-AC集中管理平台存在弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: secnet AC
 published: '2025-03-19'
 poc: Not yet public

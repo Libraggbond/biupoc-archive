@@ -3,6 +3,7 @@ title: Cisco Asyncos 整数溢出漏洞 可导致远程代码执行
 cve: ''
 severity: 严重
 type: 其它
+vendor: cisco
 product: Cisco Asyncos
 published: '2026-02-13'
 poc: Not yet public

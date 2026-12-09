@@ -3,6 +3,7 @@ title: 锐捷 networksafe.php 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: 锐捷
 product: 锐捷networksafe
 published: '2024-02-07'
 poc: Not yet public

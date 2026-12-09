@@ -3,6 +3,7 @@ title: 'aem-custom-script: Adobe AEM Custom Scripts Exposure'
 cve: ''
 severity: ''
 type: ''
+vendor: adobe
 product: Adobe AEM
 published: '2025-08-01'
 poc: Public

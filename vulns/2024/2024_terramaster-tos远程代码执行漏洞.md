@@ -3,6 +3,7 @@ title: TerraMaster TOS远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: terra-master
 product: TerraMaster TOS
 published: '2024-02-22'
 poc: Not yet public

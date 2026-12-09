@@ -3,6 +3,7 @@ title: 'angular-client-side-template-injection: Angular Client-side-template-inj
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: angular client side template injection
 published: '2025-08-01'
 poc: Public

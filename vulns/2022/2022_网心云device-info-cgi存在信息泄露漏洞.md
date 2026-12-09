@@ -3,6 +3,7 @@ title: 网心云device_info.cgi存在信息泄露漏洞
 cve: ''
 severity: 低危
 type: 任意文件读取
+vendor: ''
 product: 网心云
 published: '2022-03-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Google Chrome libwebp BuildHuffmanTable 堆缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Google Chrome libwebp
 published: '2024-03-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 宝兰德-BESAppServer 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 宝兰德BESAppServer
 published: '2024-07-23'
 poc: Not yet public

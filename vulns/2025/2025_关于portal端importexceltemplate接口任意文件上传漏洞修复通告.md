@@ -3,6 +3,7 @@ title: 关于portal端importExcelTemplate接口任意文件上传漏洞修复通
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: portal
 published: '2025-10-29'
 poc: Not yet public

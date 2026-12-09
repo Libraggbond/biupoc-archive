@@ -3,6 +3,7 @@ title: 锐捷EG网关 /ddi/server/fileupload.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 锐捷
 product: 锐捷EG网关
 published: '2022-12-11'
 poc: Not yet public

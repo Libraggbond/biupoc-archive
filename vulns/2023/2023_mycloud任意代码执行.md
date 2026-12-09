@@ -3,6 +3,7 @@ title: MyCloud任意代码执行
 cve: ''
 severity: 严重
 type: 代码注入,远程命令执行
+vendor: ''
 product: MyCloud
 published: '2023-04-06'
 poc: Not yet public

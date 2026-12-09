@@ -3,6 +3,7 @@ title: Esri Portal for ArcGIS 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Esri Portal for ArcGIS
 published: '2023-05-11'
 poc: Not yet public

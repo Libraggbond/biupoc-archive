@@ -3,6 +3,7 @@ title: 'tomcat-cookie-exposed: Tomcat Cookie Exposed'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Tomcat
 published: '2025-08-01'
 poc: Public

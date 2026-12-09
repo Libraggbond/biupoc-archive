@@ -3,6 +3,7 @@ title: Jeeplus SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeeplus
 product: JeePlus
 published: '2022-11-25'
 poc: Not yet public

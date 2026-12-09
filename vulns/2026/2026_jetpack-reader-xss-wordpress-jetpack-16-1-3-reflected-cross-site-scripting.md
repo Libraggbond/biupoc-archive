@@ -3,7 +3,8 @@ title: 'jetpack-reader-xss: WordPress Jetpack < 16.1.3 - Reflected Cross-Site Sc
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: automattic
+product: jetpack
 published: '2026-11-09'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：jetpack
 - **收录日期**：2026-11-09
 - **PoC 状态**：Public
 

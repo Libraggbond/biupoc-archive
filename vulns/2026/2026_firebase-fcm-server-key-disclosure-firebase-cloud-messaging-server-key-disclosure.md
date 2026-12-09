@@ -3,6 +3,7 @@ title: 'firebase-fcm-server-key-disclosure: Firebase Cloud Messaging - Server Ke
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Firebase Cloud Messaging
 published: '2026-01-24'
 poc: Public

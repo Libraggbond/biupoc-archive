@@ -3,6 +3,7 @@ title: 深澜计费管理系统 bind-ip/cancel-bind-ip 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 深澜计费管理系统
 published: '2024-07-19'
 poc: Not yet public

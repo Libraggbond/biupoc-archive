@@ -3,6 +3,7 @@ title: 中華龍網｜GCB/FCB政府金融資安組態稽核軟體 - Missing Auth
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中華龍網GCB FCB政府金融資安組態稽核軟體
 published: '2026-03-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'netmizer-log-management-data-directory-traversal: NetMizer 日志管理�
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: NetMizer日志管理系统
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'eosine-sys-reportfile-fileupload: 易思无人值守智能物流系统Sy
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: eosine-sys-reportfile-fileupload
 published: '2025-08-01'
 poc: Public

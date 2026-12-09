@@ -3,6 +3,7 @@ title: Tailoring Management System SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Tailoring Management System
 published: '2024-08-06'
 poc: Not yet public

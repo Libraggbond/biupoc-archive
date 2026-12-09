@@ -3,6 +3,7 @@ title: Microsoft Edge 脚本引擎远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: microsoft
 product: Microsoft Edge
 published: '2016-10-14'
 poc: Not yet public

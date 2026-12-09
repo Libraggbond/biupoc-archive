@@ -3,6 +3,7 @@ title: LibreNMS 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: librenms
 product: LibreNMS
 published: '2025-01-19'
 poc: Not yet public

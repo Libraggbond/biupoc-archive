@@ -3,6 +3,7 @@ title: 'RETIRED: PHPmotion ''update_profiel'' 文件中任意文件上传漏洞'
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2008-07-11'
 poc: Not yet public

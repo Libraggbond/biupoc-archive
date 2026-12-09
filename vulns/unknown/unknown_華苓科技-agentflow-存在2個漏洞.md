@@ -3,6 +3,7 @@ title: 華苓科技｜Agentflow - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Agentflow
 published: ''
 poc: Not yet public

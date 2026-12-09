@@ -3,6 +3,7 @@ title: 荷花商品混凝土管理软件stock_id SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 荷花商品混凝土管理软件
 published: '2022-09-26'
 poc: Not yet public

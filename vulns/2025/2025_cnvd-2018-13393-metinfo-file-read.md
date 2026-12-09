@@ -3,6 +3,7 @@ title: 'CNVD-2018-13393: Metinfo file read'
 cve: ''
 severity: 高危
 type: ''
+vendor: metinfo
 product: Metinfo
 published: '2025-08-01'
 poc: Public

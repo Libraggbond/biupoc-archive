@@ -3,6 +3,7 @@ title: 'carrental-xss: Car Rental Management System 1.0 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: car_rental_management_system_project
 product: Car Rental Management System
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 夏普Sharp 多功能打印机 Cookie泄露致登录绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 夏普Sharp
 published: '2024-07-30'
 poc: Not yet public

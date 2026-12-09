@@ -3,6 +3,7 @@ title: 'seeyon-wps-assist-servlet-upload: 致远OA wpsAssistServlet 文件上传
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: 致远OA
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: TOTOLINK EX1200T 登录绕过漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: totolink
 product: TOTOLINK EX1200T
 published: '2024-02-22'
 poc: Not yet public

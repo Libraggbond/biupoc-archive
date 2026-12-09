@@ -3,6 +3,7 @@ title: 泛微E-MOBILE6 messageType.do命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2023-06-06'
 poc: Public

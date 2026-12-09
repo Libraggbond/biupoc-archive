@@ -3,6 +3,7 @@ title: 'azure-nsg-netbios-unrestricted: Unrestricted NetBIOS Access in Azure NSG
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure NSG NetBIOS
 published: '2025-08-01'
 poc: Public

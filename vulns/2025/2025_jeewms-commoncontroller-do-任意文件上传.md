@@ -3,6 +3,7 @@ title: JEEWMS commonController.do 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: jeewms
 product: JeeWMS
 published: '2025-02-18'
 poc: Not yet public

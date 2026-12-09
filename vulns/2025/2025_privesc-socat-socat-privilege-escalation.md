@@ -3,6 +3,7 @@ title: 'privesc-socat: Socat - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Socat
 published: '2025-08-01'
 poc: Public

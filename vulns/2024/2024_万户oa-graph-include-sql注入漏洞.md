@@ -3,6 +3,7 @@ title: 万户OA-graph_include-SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA graph include
 published: '2024-08-08'
 poc: Not yet public

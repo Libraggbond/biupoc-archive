@@ -3,6 +3,7 @@ title: 'github-oauth-token: Github OAuth Access Token'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: github-oauth-token
 published: '2025-08-01'
 poc: Public

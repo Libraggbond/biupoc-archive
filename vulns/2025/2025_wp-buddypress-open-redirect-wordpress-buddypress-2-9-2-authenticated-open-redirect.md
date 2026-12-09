@@ -3,6 +3,7 @@ title: 'wp-buddypress-open-redirect: WordPress BuddyPress < 2.9.2 - Authenticate
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress BuddyPress
 published: '2025-12-12'
 poc: Public

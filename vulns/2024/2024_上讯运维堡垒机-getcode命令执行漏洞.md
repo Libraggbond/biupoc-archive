@@ -3,6 +3,7 @@ title: 上讯运维堡垒机 GetCode命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 上讯运维堡垒机
 published: '2024-04-16'
 poc: Not yet public

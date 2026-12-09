@@ -3,6 +3,7 @@ title: 'lm-hash-storage-enabled: LM Hash Storage Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: lm-hash-storage-enabled
 published: '2025-08-01'
 poc: Public

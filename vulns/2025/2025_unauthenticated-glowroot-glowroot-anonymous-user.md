@@ -3,6 +3,7 @@ title: 'unauthenticated-glowroot: Glowroot Anonymous User'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Glowroot
 published: '2025-08-01'
 poc: Public

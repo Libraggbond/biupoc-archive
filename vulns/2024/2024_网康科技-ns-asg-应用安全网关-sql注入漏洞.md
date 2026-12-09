@@ -3,6 +3,7 @@ title: 网康科技 NS-ASG 应用安全网关 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 网康
 product: NS-ASG应用安全网关
 published: '2024-03-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'panel-detect: Panel Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Panel Detect
 published: '2025-08-01'
 poc: Public

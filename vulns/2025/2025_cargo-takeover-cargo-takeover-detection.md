@@ -3,6 +3,7 @@ title: 'cargo-takeover: cargo takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cargo takeover
 published: '2025-08-01'
 poc: Public

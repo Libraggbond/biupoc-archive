@@ -3,6 +3,7 @@ title: 上尚科技｜EHG2408系列交換器 - Stack-based Buffer Overflow
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 上尚科技EHG2408系列交換器
 published: ''
 poc: Not yet public

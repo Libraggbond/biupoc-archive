@@ -3,6 +3,7 @@ title: 积木报表 /jeecg-boot/jmreport/save 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: jeecg
 product: 积木报表
 published: '2024-07-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'papercut-log4j-rce: Papercut - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: papercut
 product: Papercut
 published: '2025-08-01'
 poc: Public

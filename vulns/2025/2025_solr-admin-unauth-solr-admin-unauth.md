@@ -3,6 +3,7 @@ title: 'solr-admin-unauth: Solr Admin Unauth'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Solr Admin
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 sendFaceInfo 远程代码执行漏�
 cve: ''
 severity: 高危
 type: 远程命令执行,反序列化漏洞
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2024-02-06'
 poc: Not yet public

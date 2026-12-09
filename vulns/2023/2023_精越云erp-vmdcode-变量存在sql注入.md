@@ -3,6 +3,7 @@ title: 精越云ERP vMdCode 变量存在SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 精越云ERPvMdCode
 published: '2023-04-21'
 poc: Not yet public

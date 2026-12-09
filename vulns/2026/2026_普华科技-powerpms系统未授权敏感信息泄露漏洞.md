@@ -3,6 +3,7 @@ title: 普华科技-PowerPMS系统未授权敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 普华科技PowerPMS系统
 published: '2026-08-10 19:00:59'
 poc: Not yet public

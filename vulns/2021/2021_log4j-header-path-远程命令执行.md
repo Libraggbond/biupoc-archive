@@ -3,6 +3,7 @@ title: Log4j-header/path 远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: apache
 product: Log4j header
 published: '2021-12-13'
 poc: Not yet public

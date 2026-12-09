@@ -3,6 +3,7 @@ title: Panalog-日志系统 存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Panalog
 published: '2024-04-18'
 poc: Not yet public

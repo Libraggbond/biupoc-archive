@@ -3,6 +3,7 @@ title: 亿赛通 SecretKeyService SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: SecretKeyService
 published: '2024-05-23'
 poc: Not yet public

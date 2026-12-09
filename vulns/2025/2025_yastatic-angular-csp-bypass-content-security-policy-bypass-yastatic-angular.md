@@ -3,6 +3,7 @@ title: 'yastatic-angular-csp-bypass: Content-Security-Policy Bypass - Yastatic A
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Yastatic Angular
 published: '2025-08-01'
 poc: Public

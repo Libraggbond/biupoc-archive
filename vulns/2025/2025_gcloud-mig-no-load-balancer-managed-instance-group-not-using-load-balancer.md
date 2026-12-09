@@ -3,6 +3,7 @@ title: 'gcloud-mig-no-load-balancer: Managed Instance Group Not Using Load Balan
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud-mig-no-load-balancer
 published: '2025-08-01'
 poc: Public

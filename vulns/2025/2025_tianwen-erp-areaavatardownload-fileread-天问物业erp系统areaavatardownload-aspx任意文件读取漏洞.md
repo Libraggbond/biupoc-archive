@@ -3,6 +3,7 @@ title: 'tianwen-erp-areaavatardownload-fileread: 天问物业ERP系统AreaAvatar
 cve: ''
 severity: 高危
 type: ''
+vendor: 天问
 product: 天问物业ERP系统
 published: '2025-08-01'
 poc: Public

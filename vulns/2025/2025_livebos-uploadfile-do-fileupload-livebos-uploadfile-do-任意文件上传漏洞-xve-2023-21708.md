@@ -3,6 +3,7 @@ title: 'livebos-uploadfile-do-fileupload: LiveBOS UploadFile.do 任意文件上�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: LiveBOS UploadFile.do
 published: '2025-08-01'
 poc: Public

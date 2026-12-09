@@ -3,6 +3,7 @@ title: Tosei 自助洗衣机 web 管理端 network_test.php 存在远程命令�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Tosei
 published: '2023-11-22'
 poc: Not yet public

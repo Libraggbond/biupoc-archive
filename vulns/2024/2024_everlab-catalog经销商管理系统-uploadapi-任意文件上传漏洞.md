@@ -3,6 +3,7 @@ title: Everlab-Catalog经销商管理系统 UploadApi 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: EverlabCatalog
 published: '2024-05-31'
 poc: Not yet public

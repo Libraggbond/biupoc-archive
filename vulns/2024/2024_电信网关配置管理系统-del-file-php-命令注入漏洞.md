@@ -3,6 +3,7 @@ title: 电信网关配置管理系统 del_file.php 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 电信网关配置管理系统
 published: '2024-07-24'
 poc: Not yet public

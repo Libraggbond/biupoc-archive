@@ -3,6 +3,7 @@ title: 大华车载系统 /admin/login_updatePass.action 任意密码重置漏�
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: 大华
 product: 大华车载系统
 published: '2023-08-22'
 poc: Not yet public

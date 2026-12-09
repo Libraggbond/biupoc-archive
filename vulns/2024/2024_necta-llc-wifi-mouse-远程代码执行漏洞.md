@@ -3,6 +3,7 @@ title: Necta LLC WiFi Mouse 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Necta LLC WiFi Mouse
 published: '2024-02-22'
 poc: Not yet public

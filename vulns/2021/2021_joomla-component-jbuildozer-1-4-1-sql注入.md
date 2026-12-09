@@ -3,6 +3,7 @@ title: Joomla! Component JBuildozer 1.4.1-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: joomla
 product: Joomla
 published: '2021-01-19'
 poc: Not yet public

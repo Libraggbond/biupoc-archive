@@ -3,6 +3,7 @@ title: 关于NC系统importExcelTemplate接口的任意文件上传漏洞的安�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2024-09-26'
 poc: Not yet public

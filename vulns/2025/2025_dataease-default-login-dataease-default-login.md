@@ -3,6 +3,7 @@ title: 'dataease-default-login: Dataease - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: dataease_project
 product: Dataease
 published: '2025-08-01'
 poc: Public

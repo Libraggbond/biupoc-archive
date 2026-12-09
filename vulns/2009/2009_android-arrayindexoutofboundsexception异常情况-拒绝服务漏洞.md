@@ -3,6 +3,7 @@ title: android ArrayIndexOutOfBoundsException异常情况 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Android
 published: '2009-10-14'
 poc: Not yet public

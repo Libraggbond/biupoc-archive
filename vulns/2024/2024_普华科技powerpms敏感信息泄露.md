@@ -3,6 +3,7 @@ title: 普华科技PowerPms敏感信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: PowerPMS
 published: '2024-04-08'
 poc: Not yet public

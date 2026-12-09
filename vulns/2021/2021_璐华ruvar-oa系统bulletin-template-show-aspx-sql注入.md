@@ -3,6 +3,7 @@ title: 璐华Ruvar-OA系统bulletin_template_show.aspx-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 璐华Ruvar-OA系统
 published: '2021-01-19'
 poc: Not yet public

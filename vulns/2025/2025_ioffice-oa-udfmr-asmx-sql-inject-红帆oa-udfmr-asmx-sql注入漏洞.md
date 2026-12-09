@@ -3,6 +3,7 @@ title: 'ioffice-oa-udfmr-asmx-sql-inject: 红帆OA udfmr.asmx SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 红帆
 product: 红帆OA
 published: '2025-08-01'
 poc: Public

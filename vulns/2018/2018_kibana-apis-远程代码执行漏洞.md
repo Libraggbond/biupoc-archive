@@ -3,6 +3,7 @@ title: Kibana apis 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: elastic
 product: Kibana
 published: '2018-12-21'
 poc: Not yet public

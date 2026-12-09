@@ -3,6 +3,7 @@ title: 迅饶科技X2Modbus网关多个接口信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 迅饶科技X2 Modbus网关
 published: '2024-04-26'
 poc: Not yet public

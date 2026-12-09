@@ -3,6 +3,7 @@ title: 'solr-admin-query: Solr - Admin Page Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Solr
 published: '2025-08-01'
 poc: Public

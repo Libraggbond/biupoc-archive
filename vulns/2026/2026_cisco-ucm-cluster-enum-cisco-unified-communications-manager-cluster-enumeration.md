@@ -3,6 +3,7 @@ title: 'cisco-ucm-cluster-enum: Cisco Unified Communications Manager - Cluster E
 cve: ''
 severity: 低危
 type: ''
+vendor: cisco
 product: Cisco Unified Communications Manager
 published: '2026-02-03'
 poc: Public

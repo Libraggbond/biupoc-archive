@@ -3,6 +3,7 @@ title: 'unauth-qdrantui: Qdrant UI - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Qdrant UI
 published: '2025-12-02'
 poc: Public

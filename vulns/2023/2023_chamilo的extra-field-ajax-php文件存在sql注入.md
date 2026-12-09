@@ -3,6 +3,7 @@ title: chamilo的extra_field.ajax.php文件存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: chamilo
 product: Chamilo
 published: '2023-10-09'
 poc: Not yet public

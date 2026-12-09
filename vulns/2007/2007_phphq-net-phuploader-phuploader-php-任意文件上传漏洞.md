@@ -3,6 +3,7 @@ title: phphq.Net phUploader 'phUploader.php'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: phUploader
 published: '2007-08-25'
 poc: Not yet public

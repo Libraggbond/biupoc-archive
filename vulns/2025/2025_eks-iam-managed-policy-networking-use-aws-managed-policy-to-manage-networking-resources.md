@@ -3,6 +3,7 @@ title: 'eks-iam-managed-policy-networking: Use AWS-managed policy to Manage Netw
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: eks-iam-managed-policy-networking
 published: '2025-08-01'
 poc: Public

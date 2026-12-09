@@ -3,6 +3,7 @@ title: Microsoft .NET Framework XPS文件解析远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: microsoft
 product: Microsoft .NET Framework
 published: '2024-04-03'
 poc: Not yet public

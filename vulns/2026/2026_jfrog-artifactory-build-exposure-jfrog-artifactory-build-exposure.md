@@ -3,6 +3,7 @@ title: 'jfrog-artifactory-build-exposure: JFrog Artifactory Build - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: jfrog
 product: JFrog Artifactory
 published: '2026-01-08'
 poc: Public

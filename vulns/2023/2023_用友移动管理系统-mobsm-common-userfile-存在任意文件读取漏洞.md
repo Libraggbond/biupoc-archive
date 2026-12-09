@@ -3,6 +3,7 @@ title: 用友移动管理系统 /mobsm/common/userfile 存在任意文件读取�
 cve: ''
 severity: 严重
 type: 敏感信息泄露
+vendor: 用友
 product: 用友
 published: '2023-10-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 苏州科达ViewShot用户登录系统存在目录遍历
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: 苏州科达ViewShot
 published: '2021-09-09'
 poc: Not yet public

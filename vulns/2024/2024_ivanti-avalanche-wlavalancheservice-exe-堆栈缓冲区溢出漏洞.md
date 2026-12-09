@@ -3,6 +3,7 @@ title: Ivanti Avalanche WLAvalancheService.exe 堆栈缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2024-02-07'
 poc: Not yet public

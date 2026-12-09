@@ -3,6 +3,7 @@ title: 'file-limit-ssh-users-access: Limit SSH Users Access'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: file limit ssh users access
 published: '2025-08-01'
 poc: Public

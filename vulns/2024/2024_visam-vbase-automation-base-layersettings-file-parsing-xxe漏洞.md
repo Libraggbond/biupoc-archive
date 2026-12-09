@@ -3,6 +3,7 @@ title: VISAM VBASE Automation Base LayerSettings File Parsing XXE漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: VISAM VBASE Automation Base Layer
 published: '2024-02-07'
 poc: Not yet public

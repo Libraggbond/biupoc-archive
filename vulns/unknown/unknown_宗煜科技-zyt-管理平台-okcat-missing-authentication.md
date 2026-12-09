@@ -3,6 +3,7 @@ title: 宗煜科技 ZYT-管理平台-okcat - Missing Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 宗煜科技ZYT管理平台okcat
 published: ''
 poc: Not yet public

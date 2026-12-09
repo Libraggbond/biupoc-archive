@@ -3,6 +3,7 @@ title: OneDev DevOps平台 访问控制不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: onedev_project
 product: OneDev
 published: '2024-10-23'
 poc: Not yet public

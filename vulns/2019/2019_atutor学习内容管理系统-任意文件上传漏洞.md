@@ -3,6 +3,7 @@ title: ATutor学习内容管理系统 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: ATutor学习内容管理系统
 published: '2019-06-04'
 poc: Not yet public

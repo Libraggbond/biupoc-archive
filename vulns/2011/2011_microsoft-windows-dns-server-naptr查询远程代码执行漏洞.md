@@ -3,6 +3,7 @@ title: Microsoft Windows DNS Server NAPTR查询远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Windows
 published: '2011-08-11'
 poc: Not yet public

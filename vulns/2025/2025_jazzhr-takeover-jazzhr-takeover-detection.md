@@ -3,6 +3,7 @@ title: 'jazzhr-takeover: jazzhr takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: jazzhr
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'oracle-ebs-credentials: Oracle E-Business System Credentials Page - Dete
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: oracle ebs
 published: '2025-08-01'
 poc: Public

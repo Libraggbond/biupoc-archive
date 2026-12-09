@@ -3,6 +3,7 @@ title: 用友U8Cloud pub.sql.query SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2025-01-03'
 poc: Not yet public

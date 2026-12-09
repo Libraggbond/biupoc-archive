@@ -3,6 +3,7 @@ title: 金和OA C6 jQueryUploadify.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2024-09-02'
 poc: Not yet public

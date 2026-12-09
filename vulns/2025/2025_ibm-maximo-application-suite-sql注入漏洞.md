@@ -3,6 +3,7 @@ title: IBM Maximo Application Suite SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: IBM Maximo Application Suite
 published: '2025-01-27'
 poc: Not yet public

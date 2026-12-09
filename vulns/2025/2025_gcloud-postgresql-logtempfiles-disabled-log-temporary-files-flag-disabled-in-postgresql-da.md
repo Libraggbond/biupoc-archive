@@ -3,6 +3,7 @@ title: 'gcloud-postgresql-logtempfiles-disabled: Log Temporary Files Flag Disabl
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: gcloud-postgresql
 published: '2025-08-01'
 poc: Public

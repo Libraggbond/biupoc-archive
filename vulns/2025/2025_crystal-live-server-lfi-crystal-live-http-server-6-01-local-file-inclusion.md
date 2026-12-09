@@ -3,6 +3,7 @@ title: 'crystal-live-server-lfi: Crystal Live HTTP Server 6.01 - Local File Incl
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Crystal Live HTTP Server 6.01
 published: '2025-08-01'
 poc: Public

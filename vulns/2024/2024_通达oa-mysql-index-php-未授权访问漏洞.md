@@ -3,6 +3,7 @@ title: 通达OA /mysql/index.php 未授权访问漏洞
 cve: ''
 severity: 严重
 type: 未授权访问,两高一弱
+vendor: oracle
 product: 通达OA
 published: '2024-09-27'
 poc: Not yet public

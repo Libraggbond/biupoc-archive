@@ -3,6 +3,7 @@ title: Complete Online Job Search System SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: complete_online_job_search_system_project
 product: Complete Online Job Search System
 published: '2024-02-22'
 poc: Not yet public

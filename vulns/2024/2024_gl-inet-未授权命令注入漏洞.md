@@ -3,6 +3,7 @@ title: GL.iNet 未授权命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: gl-inet
 product: GL.iNet
 published: '2024-02-07'
 poc: Not yet public

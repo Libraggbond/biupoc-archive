@@ -3,6 +3,7 @@ title: 'shengjiao-erp-downloadfile-fileread: ShengJiao ERP downloadFile.action A
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ShengjiaoERP
 published: '2025-08-01'
 poc: Public

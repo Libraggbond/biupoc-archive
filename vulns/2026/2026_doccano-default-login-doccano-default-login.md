@@ -3,6 +3,7 @@ title: 'doccano-default-login: Doccano - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: doccano
 product: Doccano
 published: '2026-03-25'
 poc: Public

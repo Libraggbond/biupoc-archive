@@ -3,6 +3,7 @@ title: 'fqtag-s-csp-bypass: Content-Security-Policy Bypass - FQTag S'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: fqtag
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'yonyou-nc-baseapp-deserialization: Yonyou NC BaseApp UploadServlet - Des
 cve: ''
 severity: 高危
 type: ''
+vendor: yonyou
 product: Yonyou NC BaseApp
 published: '2025-08-01'
 poc: Public

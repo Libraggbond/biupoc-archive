@@ -3,6 +3,7 @@ title: Veeam Backup & Replication 未授权 反序列化漏洞 可致远程代�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: Veeam Backup & Replication
 published: '2024-10-11'
 poc: Not yet public

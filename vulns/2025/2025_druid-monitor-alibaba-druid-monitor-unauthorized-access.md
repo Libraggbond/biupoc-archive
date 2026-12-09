@@ -3,6 +3,7 @@ title: 'druid-monitor: Alibaba Druid Monitor Unauthorized Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: 阿里云
 product: druid-monitor
 published: '2025-08-01'
 poc: Public

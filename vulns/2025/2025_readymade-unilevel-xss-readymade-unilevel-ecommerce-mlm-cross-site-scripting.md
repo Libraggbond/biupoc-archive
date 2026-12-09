@@ -3,6 +3,7 @@ title: 'readymade-unilevel-xss: Readymade Unilevel Ecommerce MLM - Cross-Site Sc
 cve: ''
 severity: 高危
 type: ''
+vendor: i-netsolution
 product: Readymade Unilevel Ecommerce MLM
 published: '2025-08-01'
 poc: Public

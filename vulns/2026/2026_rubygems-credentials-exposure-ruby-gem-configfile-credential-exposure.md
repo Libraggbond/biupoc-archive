@@ -3,6 +3,7 @@ title: 'rubygems-credentials-exposure: Ruby Gem::ConfigFile Credential - Exposur
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ruby gems
 published: '2026-01-24'
 poc: Public

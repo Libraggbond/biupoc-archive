@@ -3,6 +3,7 @@ title: Anni 5 in 1 XVR download.rsp-信息泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Anni 5 in 1 XVR
 published: '2021-01-19'
 poc: Not yet public

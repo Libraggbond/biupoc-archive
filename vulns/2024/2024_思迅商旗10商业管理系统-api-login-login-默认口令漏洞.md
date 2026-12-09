@@ -3,6 +3,7 @@ title: 思迅商旗10商业管理系统 /api/Login/Login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: 思迅商旗10商业管理系统
 published: '2024-05-17'
 poc: Not yet public

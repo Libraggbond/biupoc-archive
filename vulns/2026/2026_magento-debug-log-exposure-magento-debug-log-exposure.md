@@ -3,6 +3,7 @@ title: 'magento-debug-log-exposure: Magento Debug Log - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Magento Debug Log
 published: '2026-01-16'
 poc: Public

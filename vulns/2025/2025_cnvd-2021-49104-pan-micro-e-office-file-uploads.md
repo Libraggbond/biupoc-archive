@@ -3,6 +3,7 @@ title: 'CNVD-2021-49104: Pan Micro E-office File Uploads'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: Pan Micro E-office
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Microsoft Windows 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: microsoft
 product: Windows
 published: '2025-01-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress LearnDash LMS < 4.10.3 插件存在信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: wordpress
 product: WordPress
 published: '2024-02-21'
 poc: Not yet public

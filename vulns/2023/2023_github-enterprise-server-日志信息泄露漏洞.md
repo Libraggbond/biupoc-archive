@@ -3,6 +3,7 @@ title: GitHub Enterprise Server 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: github
 product: GitHub Enterprise
 published: '2023-12-23'
 poc: Not yet public

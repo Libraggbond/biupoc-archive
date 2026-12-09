@@ -3,6 +3,7 @@ title: 'bitrix-open-redirect: Bitrix Site Management Russia 2.0 - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Bitrix Site Management Russia 2.0
 published: '2025-08-01'
 poc: Public

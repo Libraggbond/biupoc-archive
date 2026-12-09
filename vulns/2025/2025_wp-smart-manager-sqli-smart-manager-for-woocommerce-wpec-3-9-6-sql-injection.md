@@ -3,6 +3,7 @@ title: 'wp-smart-manager-sqli: Smart Manager for WooCommerce & WPeC <= 3.9.6 - S
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Smart Manager for WooCommerce & WPeC
 published: '2025-08-01'
 poc: Public

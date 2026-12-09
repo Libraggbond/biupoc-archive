@@ -3,6 +3,7 @@ title: 'ecology-filedownload-directory-traversal: Ecology - Local File Inclusion
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ecology
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Fortinet Fortiproxy等 未授权 外部资源引用不当漏洞 可致远
 cve: ''
 severity: 严重
 type: 其它
+vendor: fortinet
 product: Fortinet Fortiproxy
 published: '2024-10-14'
 poc: Not yet public

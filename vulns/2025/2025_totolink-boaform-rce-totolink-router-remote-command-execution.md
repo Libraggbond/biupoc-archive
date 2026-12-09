@@ -3,6 +3,7 @@ title: 'totolink-boaform-rce: TOTOLink Router - Remote Command Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: totolink
 product: TOTOLink Router
 published: '2025-08-01'
 poc: Public

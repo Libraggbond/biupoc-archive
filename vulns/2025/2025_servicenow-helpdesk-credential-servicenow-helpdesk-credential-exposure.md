@@ -3,6 +3,7 @@ title: 'servicenow-helpdesk-credential: ServiceNow Helpdesk Credential Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ServiceNow Helpdesk
 published: '2025-08-01'
 poc: Public

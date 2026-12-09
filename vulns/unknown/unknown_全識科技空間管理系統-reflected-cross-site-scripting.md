@@ -3,6 +3,7 @@ title: 全識科技空間管理系統 - Reflected Cross-Site Scripting
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全識科技空間管理系統
 published: ''
 poc: Not yet public

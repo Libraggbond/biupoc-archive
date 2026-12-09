@@ -3,6 +3,7 @@ title: 齐博CMS V5.0_/hr/listperson.php本地文件包含漏洞
 cve: ''
 severity: 高危
 type: 本地文件包含
+vendor: ''
 product: 齐博CMS V5.0
 published: '2021-01-19'
 poc: Not yet public

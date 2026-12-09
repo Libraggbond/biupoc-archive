@@ -3,6 +3,7 @@ title: 'webp-server-lfi: Webp Server Go - Path Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Webp Server Go
 published: '2025-08-01'
 poc: Public

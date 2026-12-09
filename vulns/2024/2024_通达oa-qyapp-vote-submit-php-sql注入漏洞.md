@@ -3,6 +3,7 @@ title: 通达OA qyapp.vote.submit.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2024-11-20'
 poc: Public

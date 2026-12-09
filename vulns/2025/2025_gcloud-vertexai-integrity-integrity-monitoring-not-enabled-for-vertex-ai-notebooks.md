@@ -3,6 +3,7 @@ title: 'gcloud-vertexai-integrity: Integrity Monitoring Not Enabled for Vertex A
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud vertexai integrity
 published: '2025-08-01'
 poc: Public

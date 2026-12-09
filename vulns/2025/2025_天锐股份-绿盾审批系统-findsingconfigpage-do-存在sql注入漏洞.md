@@ -3,6 +3,7 @@ title: 天锐股份 绿盾审批系统 findSingConfigPage.do 存在SQL注入漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 天锐绿盾
 product: 绿盾审批系统
 published: '2025-12-10'
 poc: Not yet public

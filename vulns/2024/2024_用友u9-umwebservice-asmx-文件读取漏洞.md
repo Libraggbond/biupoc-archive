@@ -3,6 +3,7 @@ title: 用友U9 UMWebService.asmx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,两高一弱
+vendor: 用友
 product: 用友U9
 published: '2024-08-16'
 poc: Not yet public

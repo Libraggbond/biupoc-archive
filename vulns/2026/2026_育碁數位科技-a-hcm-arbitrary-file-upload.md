@@ -3,6 +3,7 @@ title: 育碁數位科技｜a+HCM - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 育碁數位科技aHCM
 published: '2026-04-17'
 poc: Not yet public

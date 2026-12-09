@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台 licenseExpire.do 远程命令注入�
 cve: ''
 severity: 中危
 type: Injection
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2024-07-30'
 poc: Not yet public

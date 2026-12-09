@@ -3,6 +3,7 @@ title: 九麒科技 大蚂蚁通讯系统 PublicController 需授权 访问控�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: 九麒科技 大蚂蚁通讯系统
 published: '2026-02-26'
 poc: Not yet public

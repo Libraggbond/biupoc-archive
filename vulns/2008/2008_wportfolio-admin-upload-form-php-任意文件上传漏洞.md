@@ -3,6 +3,7 @@ title: wPortfolio '/admin/upload_form.php' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: wPortfolio
 published: '2008-11-26'
 poc: Not yet public

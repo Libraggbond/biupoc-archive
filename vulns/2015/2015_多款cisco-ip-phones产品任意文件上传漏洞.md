@@ -3,6 +3,7 @@ title: 多款Cisco IP Phones产品任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: cisco
 product: Cisco IP Phones
 published: '2015-12-15'
 poc: Not yet public

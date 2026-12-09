@@ -3,6 +3,7 @@ title: 才茂通信网关 /goform/formping 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 才茂通信网关
 published: '2023-07-25 18:01:26'
 poc: Not yet public

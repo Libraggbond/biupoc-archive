@@ -3,6 +3,7 @@ title: 'jinher-uploadfileblock-fileupload: 金和OA UploadFileBlock接口任意�
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: jinher
 published: '2025-08-01'
 poc: Public

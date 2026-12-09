@@ -3,6 +3,7 @@ title: Nacos Jraft Hessian反序列漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: alibaba
 product: Nacos
 published: '2024-04-23'
 poc: Not yet public

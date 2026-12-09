@@ -3,6 +3,7 @@ title: WordPress plugin WPAdverts 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: developer
 product: WPAdverts
 published: '2024-11-01'
 poc: Not yet public

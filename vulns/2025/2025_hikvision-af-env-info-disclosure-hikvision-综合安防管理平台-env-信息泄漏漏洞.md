@@ -3,6 +3,7 @@ title: 'hikvision-af-env-info-disclosure: HiKVISION 综合安防管理平台 env
 cve: ''
 severity: 高危
 type: ''
+vendor: hikvision
 product: HiKVISION
 published: '2025-08-01'
 poc: Public

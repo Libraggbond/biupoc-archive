@@ -3,6 +3,7 @@ title: 金碟OA系统get_selected.jsp文件ids参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金碟OA系统
 published: '2021-01-19'
 poc: Not yet public

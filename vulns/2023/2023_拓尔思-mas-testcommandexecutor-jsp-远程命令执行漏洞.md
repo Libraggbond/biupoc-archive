@@ -3,6 +3,7 @@ title: 拓尔思 MAS testCommandExecutor.jsp 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 拓尔思MAS
 published: '2023-03-16'
 poc: Not yet public

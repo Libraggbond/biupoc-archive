@@ -3,6 +3,7 @@ title: 亿赛通 hiddenWatermark uploadFile任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 亿赛通hiddenWatermark
 published: '2024-07-25'
 poc: Not yet public

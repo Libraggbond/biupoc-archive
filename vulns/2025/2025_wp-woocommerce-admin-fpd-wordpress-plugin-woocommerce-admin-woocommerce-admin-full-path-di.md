@@ -3,6 +3,7 @@ title: 'wp-woocommerce-admin-fpd: WordPress Plugin WooCommerce Admin (woocommerc
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WooCommerce Admin
 published: '2025-12-12'
 poc: Public

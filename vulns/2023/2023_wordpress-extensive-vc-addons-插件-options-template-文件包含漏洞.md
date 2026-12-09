@@ -3,6 +3,7 @@ title: WordPress Extensive VC Addons 插件 options[template] 文件包含漏洞
 cve: ''
 severity: 严重
 type: 文件读取,文件包含
+vendor: wordpress
 product: WordPress Extensive VC Addons
 published: '2023-06-15'
 poc: Not yet public

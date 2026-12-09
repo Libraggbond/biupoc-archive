@@ -3,6 +3,7 @@ title: Tplay-cms 存在前台upload任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: Tplay
 published: '2025-03-11'
 poc: Not yet public

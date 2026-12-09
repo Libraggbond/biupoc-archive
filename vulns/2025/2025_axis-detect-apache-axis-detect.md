@@ -3,6 +3,7 @@ title: 'axis-detect: apache-axis-detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: axis-detect
 published: '2025-08-01'
 poc: Public

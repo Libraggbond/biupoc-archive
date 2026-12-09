@@ -3,6 +3,7 @@ title: 'apache-polaris-default-login: Apache Polaris - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Polaris
 published: '2026-03-25'
 poc: Public

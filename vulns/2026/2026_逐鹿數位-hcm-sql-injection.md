@@ -3,6 +3,7 @@ title: 逐鹿數位｜HCM - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 逐鹿數位
 published: '2026-07-15'
 poc: Not yet public

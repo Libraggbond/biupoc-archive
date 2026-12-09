@@ -3,6 +3,7 @@ title: 鲸发卡系统自动发卡网 /pay/xinhui/request_post/ 文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 鲸发卡系统
 published: '2024-07-19'
 poc: Not yet public

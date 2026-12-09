@@ -3,6 +3,7 @@ title: 'ec2-unrestricted-ssh: Unrestricted SSH Access in EC2'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ec2
 published: '2025-08-01'
 poc: Public

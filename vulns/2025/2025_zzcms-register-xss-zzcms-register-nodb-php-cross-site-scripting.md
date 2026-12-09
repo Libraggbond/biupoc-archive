@@ -3,6 +3,7 @@ title: 'zzcms-register-xss: Zzcms `register_nodb.php` - Cross Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: zzcms
 product: Zzcms
 published: '2025-08-01'
 poc: Public

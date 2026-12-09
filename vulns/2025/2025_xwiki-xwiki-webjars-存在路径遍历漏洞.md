@@ -3,6 +3,7 @@ title: XWiki /xwiki/webjars/ 存在路径遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: xwiki
 product: XWiki
 published: '2025-09-09'
 poc: Not yet public

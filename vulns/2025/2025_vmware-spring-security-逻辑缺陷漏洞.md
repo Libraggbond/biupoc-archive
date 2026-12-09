@@ -3,6 +3,7 @@ title: Vmware Spring Security 逻辑缺陷漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: Vmware Spring Security
 published: '2025-09-17'
 poc: Not yet public

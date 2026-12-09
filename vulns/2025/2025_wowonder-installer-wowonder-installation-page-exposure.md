@@ -3,6 +3,7 @@ title: 'wowonder-installer: WoWonder Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: wowonder
 product: Wowonder installer
 published: '2025-08-01'
 poc: Public

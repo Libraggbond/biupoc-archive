@@ -3,6 +3,7 @@ title: Otter Manager 后台反序列化漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: ''
 product: Otter Manager
 published: '2025-05-26'
 poc: Not yet public

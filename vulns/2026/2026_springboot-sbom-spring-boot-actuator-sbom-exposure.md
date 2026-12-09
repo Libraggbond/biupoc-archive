@@ -3,6 +3,7 @@ title: 'springboot-sbom: Spring Boot Actuator SBOM - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: vmware
 product: Spring Boot
 published: '2026-05-14'
 poc: Public

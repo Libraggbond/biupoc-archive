@@ -3,6 +3,7 @@ title: 佳元科技 電子郵差Web Fax - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 佳元科技電子郵差Web Fax
 published: ''
 poc: Not yet public

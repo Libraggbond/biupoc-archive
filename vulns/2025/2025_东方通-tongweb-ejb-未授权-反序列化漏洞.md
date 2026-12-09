@@ -3,6 +3,7 @@ title: 东方通 TongWeb EJB 未授权 反序列化漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: 东方通
 product: 东方通TongWeb
 published: '2025-11-13'
 poc: Not yet public

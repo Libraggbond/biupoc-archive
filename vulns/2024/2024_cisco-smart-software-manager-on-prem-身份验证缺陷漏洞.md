@@ -3,6 +3,7 @@ title: Cisco Smart Software Manager On-Prem 身份验证缺陷漏洞
 cve: ''
 severity: 严重
 type: 安全模式绕过
+vendor: cisco
 product: Cisco Smart Software Manager On Prem
 published: '2024-07-18'
 poc: Not yet public

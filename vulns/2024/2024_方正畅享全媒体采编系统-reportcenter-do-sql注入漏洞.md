@@ -3,6 +3,7 @@ title: 方正畅享全媒体采编系统 reportCenter.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 方正
 product: 方正畅享全媒体采编系统
 published: '2024-12-24'
 poc: Not yet public

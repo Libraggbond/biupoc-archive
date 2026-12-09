@@ -3,6 +3,7 @@ title: WordPress plugin Web Directory Free插件存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: salephpscripts
 product: Web Directory Free
 published: '2024-10-20'
 poc: Not yet public

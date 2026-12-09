@@ -3,6 +3,7 @@ title: Windows Theme API 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: microsoft
 product: Windows
 published: '2018-10-10'
 poc: Not yet public

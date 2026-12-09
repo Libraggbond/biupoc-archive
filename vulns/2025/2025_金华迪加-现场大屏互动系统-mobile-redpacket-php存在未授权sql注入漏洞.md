@@ -3,6 +3,7 @@ title: 金华迪加 现场大屏互动系统 /mobile/redpacket.php存在未授�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金华迪加
 published: '2025-04-03'
 poc: Not yet public

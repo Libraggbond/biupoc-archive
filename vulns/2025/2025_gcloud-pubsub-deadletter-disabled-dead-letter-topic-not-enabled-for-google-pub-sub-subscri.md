@@ -3,6 +3,7 @@ title: 'gcloud-pubsub-deadletter-disabled: Dead Letter Topic Not Enabled for Goo
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud pubsub
 published: '2025-08-01'
 poc: Public

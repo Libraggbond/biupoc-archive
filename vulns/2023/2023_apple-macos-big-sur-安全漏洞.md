@@ -3,6 +3,7 @@ title: Apple macOS Big Sur 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: apple
 product: macos
 published: '2023-07-28'
 poc: Not yet public

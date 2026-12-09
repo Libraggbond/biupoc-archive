@@ -3,6 +3,7 @@ title: 西默智能DNS服务器down.php文件file参数-目录遍历
 cve: ''
 severity: 低危
 type: 目录遍历
+vendor: ''
 product: DNS服务器
 published: '2021-01-19'
 poc: Not yet public

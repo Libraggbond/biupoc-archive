@@ -3,6 +3,7 @@ title: 'alibaba-sentinel-default-user: Alibaba Sentinel 默认用户'
 cve: ''
 severity: 高危
 type: ''
+vendor: hashicorp
 product: alibaba sentinel
 published: '2025-08-01'
 poc: Public

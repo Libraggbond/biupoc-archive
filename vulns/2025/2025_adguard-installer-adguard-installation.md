@@ -3,6 +3,7 @@ title: 'adguard-installer: AdGuard - Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: adguard
 product: adguard installer
 published: '2025-08-01'
 poc: Public

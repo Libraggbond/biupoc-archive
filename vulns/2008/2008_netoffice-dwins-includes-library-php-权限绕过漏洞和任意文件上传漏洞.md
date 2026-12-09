@@ -3,6 +3,7 @@ title: netOffice Dwins 'includes/library.php' 权限绕过漏洞和任意文件�
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: netOffice Dwins
 published: '2008-05-02'
 poc: Not yet public

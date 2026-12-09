@@ -3,6 +3,7 @@ title: 'sangfor-vpn-supersession-rce: Sangfor VPN SuperSession TO RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: sangfor vpn supersession
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'prisma-schema-exposure: Exposed Prisma Database Schema - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: prisma-schema-exposure
 published: '2026-05-09'
 poc: Public

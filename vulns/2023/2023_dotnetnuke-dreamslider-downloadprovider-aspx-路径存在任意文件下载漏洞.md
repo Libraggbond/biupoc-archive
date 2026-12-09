@@ -3,6 +3,7 @@ title: DotNetNuke DreamSlider /DownloadProvider.aspx 路径存在任意文件下
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: dnnsoftware
 product: DotNetNuke
 published: '2023-03-21'
 poc: Not yet public

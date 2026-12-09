@@ -3,6 +3,7 @@ title: CodeAstro Online Leave Application SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: CodeAstro Online Leave Application
 published: '2025-10-02 00:25:58'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 朗新智能人力资源系统GetConditionTable SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 朗新智能人力资源系统
 published: '2023-03-24'
 poc: Not yet public

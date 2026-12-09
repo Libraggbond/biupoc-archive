@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台 config.properties信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2023-10-20'
 poc: Not yet public

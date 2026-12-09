@@ -3,6 +3,7 @@ title: F-logic DataCube3 onfig_time_sync.php 远程命令执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: F-logic DataCube3
 published: '2024-07-26 23:15:09'
 poc: Not yet public

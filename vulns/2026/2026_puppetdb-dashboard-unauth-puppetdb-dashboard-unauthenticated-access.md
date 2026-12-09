@@ -3,6 +3,7 @@ title: 'puppetdb-dashboard-unauth: PuppetDB Dashboard - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: puppet
 product: PuppetDB
 published: '2026-06-17'
 poc: Public

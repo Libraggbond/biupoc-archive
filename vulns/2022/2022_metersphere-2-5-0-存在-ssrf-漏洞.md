@@ -3,6 +3,7 @@ title: MeterSphere <2.5.0 存在 SSRF 漏洞
 cve: ''
 severity: 中危
 type: 逻辑漏洞
+vendor: metersphere
 product: MeterSphere
 published: '2022-12-28'
 poc: Not yet public

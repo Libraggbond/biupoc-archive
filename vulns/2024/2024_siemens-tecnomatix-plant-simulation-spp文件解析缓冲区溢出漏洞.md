@@ -3,6 +3,7 @@ title: Siemens Tecnomatix Plant Simulation SPP文件解析缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Siemens Tecnomatix Plant Simulation
 published: '2024-02-07'
 poc: Not yet public

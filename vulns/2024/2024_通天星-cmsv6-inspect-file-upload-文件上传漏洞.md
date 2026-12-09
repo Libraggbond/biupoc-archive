@@ -3,6 +3,7 @@ title: 通天星 CMSV6 /inspect_file/upload 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 通天星CMSV6
 published: '2024-04-03'
 poc: Not yet public

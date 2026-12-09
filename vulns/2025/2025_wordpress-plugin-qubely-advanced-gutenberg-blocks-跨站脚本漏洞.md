@@ -3,6 +3,7 @@ title: WordPress plugin Qubely – Advanced Gutenberg Blocks 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Qubely Advanced Gutenberg Blocks
 published: '2025-02-19'
 poc: Not yet public

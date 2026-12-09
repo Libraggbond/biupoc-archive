@@ -3,6 +3,7 @@ title: Age Verification up to 0.4 age-verification.php redirect_to 输入验证�
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: wordpress
 product: wordpress
 published: '2013-01-12'
 poc: Not yet public

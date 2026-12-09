@@ -3,6 +3,7 @@ title: 科汛新职教网校系统 CheckOrder SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,HW-2024
+vendor: ''
 product: 科汛新职教网校系统CheckOrder
 published: '2024-08-21'
 poc: Not yet public

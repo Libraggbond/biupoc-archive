@@ -3,6 +3,7 @@ title: JBMC Software JBMC DirectAdmin 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: directadmin
 published: '2019-05-01'
 poc: Not yet public

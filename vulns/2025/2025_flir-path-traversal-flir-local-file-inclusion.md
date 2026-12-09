@@ -3,6 +3,7 @@ title: 'flir-path-traversal: Flir - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Flir
 published: '2025-08-01'
 poc: Public

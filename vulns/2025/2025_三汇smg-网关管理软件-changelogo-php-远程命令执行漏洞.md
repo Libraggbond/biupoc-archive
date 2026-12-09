@@ -3,6 +3,7 @@ title: 三汇SMG 网关管理软件 changelogo.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 三汇SMG网关管理软件
 published: '2025-04-21 18:08:28'
 poc: Not yet public

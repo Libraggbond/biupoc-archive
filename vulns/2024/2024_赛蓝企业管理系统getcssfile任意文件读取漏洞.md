@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统GetCssFile任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-08-08'
 poc: Not yet public

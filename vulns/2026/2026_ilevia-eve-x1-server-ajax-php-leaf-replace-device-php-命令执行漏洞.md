@@ -3,6 +3,7 @@ title: Ilevia EVE X1 Server /ajax/php/leaf_replace_device.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Ilevia EVE X1 Server
 published: '2026-01-05'
 poc: Not yet public

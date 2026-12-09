@@ -3,6 +3,7 @@ title: Greenbone Security Assistant漏洞扫描管理系统默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Greenbone Security Assistant
 published: '2021-10-18'
 poc: Not yet public

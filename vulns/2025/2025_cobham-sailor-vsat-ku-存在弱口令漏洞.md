@@ -3,6 +3,7 @@ title: Cobham SAILOR VSAT Ku 存在弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: Cobham SAILOR VSAT Ku
 published: '2025-04-14'
 poc: Not yet public

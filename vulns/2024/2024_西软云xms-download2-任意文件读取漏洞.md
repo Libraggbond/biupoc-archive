@@ -3,6 +3,7 @@ title: 西软云XMS download2 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 西软云XMS
 published: '2024-12-16'
 poc: Public

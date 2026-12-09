@@ -3,6 +3,7 @@ title: 'wordpress-api-csp-bypass: Content-Security-Policy Bypass - WordPress API
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress API
 published: '2025-08-01'
 poc: Public

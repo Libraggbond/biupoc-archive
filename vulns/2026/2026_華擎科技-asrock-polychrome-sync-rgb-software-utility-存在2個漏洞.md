@@ -3,6 +3,7 @@ title: 華擎科技｜ASRock Polychrome SYNC/RGB software utility - 存在2個�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-14'
 poc: Not yet public

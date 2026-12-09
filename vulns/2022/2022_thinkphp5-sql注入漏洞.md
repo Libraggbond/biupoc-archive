@@ -3,6 +3,7 @@ title: Thinkphp5-SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2022-06-24'
 poc: Not yet public

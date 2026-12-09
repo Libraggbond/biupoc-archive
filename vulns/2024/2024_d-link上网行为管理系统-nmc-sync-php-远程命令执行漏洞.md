@@ -3,6 +3,7 @@ title: D-LINK上网行为管理系统 nmc_sync.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: dlink
 product: D-Link
 published: '2024-10-23 14:52:39'
 poc: Not yet public

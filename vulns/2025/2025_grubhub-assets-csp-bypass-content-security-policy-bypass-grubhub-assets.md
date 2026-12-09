@@ -3,6 +3,7 @@ title: 'grubhub-assets-csp-bypass: Content-Security-Policy Bypass - Grubhub Asse
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: grubhub
 published: '2025-08-01'
 poc: Public

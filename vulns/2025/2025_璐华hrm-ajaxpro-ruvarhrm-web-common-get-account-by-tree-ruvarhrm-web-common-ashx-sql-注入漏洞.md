@@ -3,6 +3,7 @@ title: 璐华HRM /ajaxpro/RuvarHRM.Web.Common.get_account_by_tree.RuvarHRM.Web.C
 cve: ''
 severity: 严重
 type: SQL注入,HW-2023,HW-2025
+vendor: ''
 product: 璐华HRM
 published: '2025-11-03'
 poc: Not yet public

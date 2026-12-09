@@ -3,6 +3,7 @@ title: 'nginx-shards: NGINX Shards Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: f5
 product: nginx
 published: '2025-08-01'
 poc: Public

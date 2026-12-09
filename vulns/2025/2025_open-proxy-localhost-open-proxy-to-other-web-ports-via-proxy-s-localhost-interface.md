@@ -3,6 +3,7 @@ title: 'open-proxy-localhost: Open Proxy to Other Web Ports via Proxy''s localho
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: open-proxy-localhost
 published: '2025-08-01'
 poc: Public

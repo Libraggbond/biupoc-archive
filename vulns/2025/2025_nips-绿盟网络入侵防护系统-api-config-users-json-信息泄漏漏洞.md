@@ -3,6 +3,7 @@ title: NIPS 绿盟网络入侵防护系统 /api/config/users.json 信息泄漏�
 cve: ''
 severity: 高危
 type: 信息泄露,AI,HW-2025
+vendor: 绿盟
 product: NIPS绿盟网络入侵防护系统
 published: '2025-07-02'
 poc: Not yet public

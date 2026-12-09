@@ -3,6 +3,7 @@ title: 'rabbitmq-default-password: RabbitMQ Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RabbitMQ Default Password
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 亞旭｜數據機 - Stack-based Buffer Overflow
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亞旭數據機
 published: ''
 poc: Not yet public

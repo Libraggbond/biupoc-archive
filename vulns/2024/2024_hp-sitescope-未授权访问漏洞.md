@@ -3,6 +3,7 @@ title: HP SiteScope 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: HP SiteScope
 published: '2024-09-09'
 poc: Not yet public

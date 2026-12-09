@@ -3,6 +3,7 @@ title: 湖南建研工程质量检测系统 /Applications/Forms/Custom/Instrumen
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: 湖南建研工程质量检测系统
 published: '2024-11-29'
 poc: Not yet public

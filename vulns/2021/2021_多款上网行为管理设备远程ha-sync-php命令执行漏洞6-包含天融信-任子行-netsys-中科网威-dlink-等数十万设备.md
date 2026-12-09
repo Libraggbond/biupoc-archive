@@ -3,6 +3,7 @@ title: 多款上网行为管理设备远程ha_sync.php命令执行漏洞6(包含
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: d-link
 product: 天融信 任子行NETSYS中科网威DLINK等数十万设备
 published: '2021-03-04'
 poc: Not yet public

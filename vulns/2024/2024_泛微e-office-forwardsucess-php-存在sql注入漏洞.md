@@ -3,6 +3,7 @@ title: 泛微e-office forwardsucess.php 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微eoffice
 published: '2024-07-29'
 poc: Not yet public

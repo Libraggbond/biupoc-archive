@@ -3,6 +3,7 @@ title: 'global-domains-xss: Global Domains International - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: global domains xss
 published: '2025-08-01'
 poc: Public

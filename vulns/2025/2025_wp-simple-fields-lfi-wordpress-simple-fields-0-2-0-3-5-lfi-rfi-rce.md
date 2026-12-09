@@ -3,6 +3,7 @@ title: 'wp-simple-fields-lfi: WordPress Simple Fields 0.2 - 0.3.5 LFI/RFI/RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Simple Fields
 published: '2025-08-01'
 poc: Public

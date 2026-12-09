@@ -3,6 +3,7 @@ title: SATO Printer /WebConfig/lua/auth.lua 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: ''
 product: SATO Printer
 published: '2025-04-30'
 poc: Not yet public

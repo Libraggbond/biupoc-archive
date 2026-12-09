@@ -3,6 +3,7 @@ title: 金华迪加网络科技有限公司现场大屏互动系统mobile.do.php
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 金华迪加网络科技有限公司现场大屏互动系统
 published: '2024-10-25'
 poc: Not yet public

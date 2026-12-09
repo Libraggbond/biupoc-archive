@@ -3,6 +3,7 @@ title: ASUS 無線路由器 - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS無線路由器
 published: ''
 poc: Not yet public

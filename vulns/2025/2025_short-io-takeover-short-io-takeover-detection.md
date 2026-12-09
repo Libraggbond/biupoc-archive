@@ -3,6 +3,7 @@ title: 'short-io-takeover: Short.io takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Short.io
 published: '2025-08-01'
 poc: Public

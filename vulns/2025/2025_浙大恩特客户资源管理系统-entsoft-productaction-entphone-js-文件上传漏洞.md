@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 /entsoft/ProductAction.entphone;.js 
 cve: ''
 severity: 高危
 type: 文件上传,AI
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2025-06-06'
 poc: Not yet public

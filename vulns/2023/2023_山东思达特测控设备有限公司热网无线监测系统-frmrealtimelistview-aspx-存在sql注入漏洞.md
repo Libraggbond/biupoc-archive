@@ -3,6 +3,7 @@ title: 山东思达特测控设备有限公司热网无线监测系统 frmRealTi
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 山东思达特测控设备有限公司热网无线监测系统
 published: '2023-11-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'metadata-service-hetzner: Hetzner Cloud Metadata Service Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: metadata service hetzner
 published: '2025-08-01'
 poc: Public

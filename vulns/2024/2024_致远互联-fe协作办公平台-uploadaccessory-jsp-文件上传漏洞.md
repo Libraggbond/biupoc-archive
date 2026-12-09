@@ -3,6 +3,7 @@ title: 致远互联-FE协作办公平台 uploadAccessory.jsp 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 致远
 product: 致远互联FE协作办公平台
 published: '2024-03-15'
 poc: Not yet public

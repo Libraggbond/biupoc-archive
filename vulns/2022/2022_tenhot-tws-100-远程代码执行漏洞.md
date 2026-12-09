@@ -3,6 +3,7 @@ title: Tenhot TWS-100 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: TenhotTWS-100
 published: '2022-09-16'
 poc: Not yet public

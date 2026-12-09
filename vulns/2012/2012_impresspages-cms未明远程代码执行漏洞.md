@@ -3,6 +3,7 @@ title: ImpressPages CMS未明远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: ImpressPages CMS
 published: '2012-10-07'
 poc: Not yet public

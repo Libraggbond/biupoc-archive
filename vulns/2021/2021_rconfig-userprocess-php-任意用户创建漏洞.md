@@ -3,6 +3,7 @@ title: rConfig userprocess.php 任意用户创建漏洞
 cve: ''
 severity: 高危
 type: 任意用户注册
+vendor: rconfig
 product: rConfig
 published: '2021-05-10'
 poc: Not yet public

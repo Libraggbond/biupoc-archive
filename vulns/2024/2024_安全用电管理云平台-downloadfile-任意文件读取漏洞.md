@@ -3,6 +3,7 @@ title: 安全用电管理云平台 DownLoadFile 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 安全用电管理云平台
 published: '2024-11-12'
 poc: Not yet public

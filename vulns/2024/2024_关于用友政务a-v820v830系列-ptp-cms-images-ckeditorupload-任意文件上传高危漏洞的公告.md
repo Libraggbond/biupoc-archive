@@ -3,6 +3,7 @@ title: 关于用友政务A++V820V830系列（/ptp-cms/images/ckeditorUpload）�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友政务A++
 published: '2024-08-01'
 poc: Not yet public

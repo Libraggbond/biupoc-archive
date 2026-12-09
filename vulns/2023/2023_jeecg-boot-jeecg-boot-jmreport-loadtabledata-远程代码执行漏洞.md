@@ -3,6 +3,7 @@ title: Jeecg-Boot /jeecg-boot/jmreport/loadTableData 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: jeecg
 product: Jeecg
 published: '2023-12-31'
 poc: Public

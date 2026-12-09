@@ -3,6 +3,7 @@ title: Weblogic wls9-async反序列化远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: oracle
 product: Weblogic
 published: '2021-01-19'
 poc: Not yet public

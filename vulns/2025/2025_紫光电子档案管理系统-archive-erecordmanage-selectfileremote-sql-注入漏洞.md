@@ -3,6 +3,7 @@ title: 紫光电子档案管理系统 /Archive/ErecordManage/selectFileRemote SQ
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025
+vendor: 紫光
 product: 紫光电子档案管理系统
 published: '2025-08-22'
 poc: Public

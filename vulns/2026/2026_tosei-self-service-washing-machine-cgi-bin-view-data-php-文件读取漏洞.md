@@ -3,6 +3,7 @@ title: Tosei Self-service Washing Machine /cgi-bin/view_data.php 文件读取漏
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Tosei Self-service Washing Machine
 published: '2026-03-09'
 poc: Not yet public

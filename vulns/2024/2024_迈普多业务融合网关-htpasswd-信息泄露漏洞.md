@@ -3,6 +3,7 @@ title: 迈普多业务融合网关 /.htpasswd 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露,HW-2024
+vendor: ''
 product: 迈普多业务融合网关
 published: '2024-08-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 中興保全 Dr.ID 考勤管理系統 - Unrestricted File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中興保全Dr.ID考勤管理系統
 published: ''
 poc: Not yet public

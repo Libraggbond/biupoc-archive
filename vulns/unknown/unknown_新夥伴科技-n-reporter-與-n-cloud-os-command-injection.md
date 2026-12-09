@@ -3,6 +3,7 @@ title: 新夥伴科技 N-Reporter 與 N-Cloud - Os Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 新夥伴科技N-Reporter與N-Cloud
 published: ''
 poc: Not yet public

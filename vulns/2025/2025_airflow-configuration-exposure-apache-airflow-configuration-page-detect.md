@@ -3,6 +3,7 @@ title: 'airflow-configuration-exposure: Apache Airflow Configuration Page - Dete
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Airflow
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Apache Tomcat 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: apache
 product: Apache Tomcat
 published: '2024-01-23'
 poc: Not yet public

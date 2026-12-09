@@ -3,6 +3,7 @@ title: 秒优科技-供应链管理系统 /Content/page/attachmentImg.aspx 文�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 秒优科技-供应链管理系统
 published: '2026-04-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'glpi-installer: GLPI Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: glpi-project
 product: glpi-installer
 published: '2025-08-01'
 poc: Public

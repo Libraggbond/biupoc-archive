@@ -3,6 +3,7 @@ title: 'elasticsearch: ElasticSearch Information Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: elasticsearch
 product: elasticsearch ElasticSearch
 published: '2025-08-01'
 poc: Public

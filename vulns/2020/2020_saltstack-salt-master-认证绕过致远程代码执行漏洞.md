@@ -3,6 +3,7 @@ title: SaltStack Salt Master 认证绕过致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: saltstack
 product: SaltStack
 published: '2020-05-01'
 poc: Not yet public

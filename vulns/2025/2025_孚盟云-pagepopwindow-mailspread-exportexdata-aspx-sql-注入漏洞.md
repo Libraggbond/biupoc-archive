@@ -3,6 +3,7 @@ title: 孚盟云 /PagePopWindow/MailSpread/ExportExData.aspx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云
 published: '2025-11-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'nocobase-default-login: NocoBase - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: nocobase
 product: NocoBase
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: dahua-智慧园区综合管理平台任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: 大华
 product: dahua
 published: '2023-07-26'
 poc: Not yet public

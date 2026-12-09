@@ -3,6 +3,7 @@ title: wordpress-可远程安装获取权限
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'xss-fuzz: Fuzzing Parameters - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: xss-fuzz
 published: '2025-08-01'
 poc: Public

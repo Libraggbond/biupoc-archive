@@ -3,6 +3,7 @@ title: 智慧平台 HomePageConfig.ashx 存在数据库信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 智慧平台
 published: '2021-11-04'
 poc: Not yet public

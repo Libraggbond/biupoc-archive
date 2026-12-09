@@ -3,6 +3,7 @@ title: 'yonyou-u8-oa-sqli: Yonyou U8 OA sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: Yonyou U8 OA
 published: '2025-09-01'
 poc: Not yet public

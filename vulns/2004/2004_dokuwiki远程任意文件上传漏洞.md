@@ -3,6 +3,7 @@ title: DokuWiki远程任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: dokuwiki
 product: DokuWiki
 published: '2004-12-31'
 poc: Not yet public

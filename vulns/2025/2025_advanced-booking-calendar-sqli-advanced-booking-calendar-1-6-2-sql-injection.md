@@ -3,6 +3,7 @@ title: 'advanced-booking-calendar-sqli: Advanced Booking Calendar < 1.6.2 - SQL 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Advanced Booking Calendar
 published: '2025-08-01'
 poc: Public

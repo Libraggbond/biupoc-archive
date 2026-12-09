@@ -3,6 +3,7 @@ title: OpenSearch Dashboard存在未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: OpenSearch Dashboard
 published: '2025-08-25'
 poc: Not yet public

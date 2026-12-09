@@ -3,6 +3,7 @@ title: 朗坤Liems 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 文件写入
+vendor: ''
 product: 朗坤LiEMS
 published: '2024-08-08'
 poc: Not yet public

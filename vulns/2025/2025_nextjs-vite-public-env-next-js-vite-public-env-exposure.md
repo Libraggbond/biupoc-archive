@@ -3,6 +3,7 @@ title: 'nextjs-vite-public-env: Next.js / Vite Public ENV Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Next.js
 published: '2025-08-01'
 poc: Public

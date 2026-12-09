@@ -3,6 +3,7 @@ title: am-cf-tunnel存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: amcftunnel
 published: '2026-03-12'
 poc: Not yet public

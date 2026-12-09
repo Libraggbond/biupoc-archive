@@ -3,6 +3,7 @@ title: WordPress plugin Navigation Du Lapin Blanc 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Navigation Du Lapin Blanc
 published: '2025-01-17'
 poc: Not yet public

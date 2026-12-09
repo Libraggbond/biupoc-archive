@@ -3,6 +3,7 @@ title: GeoServer wms 接口存在远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: geoserver
 product: GeoServer
 published: '2023-06-13'
 poc: Not yet public

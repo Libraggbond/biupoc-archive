@@ -3,6 +3,7 @@ title: 'unauthenticated-varnish-cache-purge: Varnish Unauthenticated Cache Purge
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Varnish
 published: '2025-08-01'
 poc: Public

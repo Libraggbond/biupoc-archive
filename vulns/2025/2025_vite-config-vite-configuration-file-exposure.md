@@ -3,6 +3,7 @@ title: 'vite-config: Vite Configuration - File Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: vite-config
 published: '2025-08-01'
 poc: Public

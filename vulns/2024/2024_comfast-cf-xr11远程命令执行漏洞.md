@@ -3,6 +3,7 @@ title: COMFAST_CF-XR11远程命令执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: COMFAST CF XR11
 published: '2024-02-07'
 poc: Not yet public

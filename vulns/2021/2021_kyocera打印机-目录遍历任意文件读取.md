@@ -3,6 +3,7 @@ title: Kyocera打印机-目录遍历任意文件读取
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: Kyocera打印机
 published: '2021-01-19'
 poc: Not yet public

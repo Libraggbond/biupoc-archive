@@ -3,6 +3,7 @@ title: Adobe ColdFusion 操作系统命令注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: adobe
 product: Adobe ColdFusion
 published: '2025-04-11'
 poc: Not yet public

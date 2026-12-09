@@ -3,6 +3,7 @@ title: 廣達電腦｜QOCA aim AI醫療雲平台 - 存在6個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 廣達電腦QOCA aim AI醫療雲平台
 published: ''
 poc: Not yet public

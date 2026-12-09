@@ -3,6 +3,7 @@ title: 易天智能EHR CreateUser 任意用户创建漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 易天智能EHR
 published: '2024-07-24'
 poc: Not yet public

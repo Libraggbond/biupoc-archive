@@ -3,6 +3,7 @@ title: OpenCode 存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: opencode
 product: OpenCode
 published: '2026-05-07'
 poc: Not yet public

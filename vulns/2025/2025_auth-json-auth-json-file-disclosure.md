@@ -3,6 +3,7 @@ title: 'auth-json: Auth.json File - Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: auth json
 published: '2025-08-01'
 poc: Public

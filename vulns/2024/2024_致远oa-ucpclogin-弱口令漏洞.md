@@ -3,6 +3,7 @@ title: 致远OA ucpcLogin 弱口令漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 致远
 product: Gin
 published: '2024-07-26'
 poc: Not yet public

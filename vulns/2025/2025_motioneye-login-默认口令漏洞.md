@@ -3,6 +3,7 @@ title: motionEye /login/ 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令,AI
+vendor: motioneye_project
 product: motionEye
 published: '2025-12-05'
 poc: Not yet public

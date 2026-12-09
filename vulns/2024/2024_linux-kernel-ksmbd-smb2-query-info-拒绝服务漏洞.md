@@ -3,6 +3,7 @@ title: Linux Kernel ksmbd SMB2_QUERY_INFO 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Linux Kernel ksmbd
 published: '2024-02-07'
 poc: Not yet public

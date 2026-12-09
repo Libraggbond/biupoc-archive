@@ -3,6 +3,7 @@ title: OpenSSH ProxyCommand命令注入漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: SSH
 published: '2023-12-26'
 poc: Not yet public

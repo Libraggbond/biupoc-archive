@@ -3,6 +3,7 @@ title: 'parallels-hsphere-xss: Parallels H-Sphere - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: parallels
 product: Parallels H-Sphere
 published: '2025-08-01'
 poc: Public

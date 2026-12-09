@@ -3,6 +3,7 @@ title: 东胜物流软件 AttributeAdapter.aspx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2024-11-06'
 poc: Public

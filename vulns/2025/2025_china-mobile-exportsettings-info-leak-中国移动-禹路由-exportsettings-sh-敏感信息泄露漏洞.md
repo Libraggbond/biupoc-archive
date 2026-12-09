@@ -3,6 +3,7 @@ title: 'china-mobile-exportsettings-info-leak: 中国移动 禹路由 ExportSett
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中国移动禹路由
 published: '2025-08-01'
 poc: Public

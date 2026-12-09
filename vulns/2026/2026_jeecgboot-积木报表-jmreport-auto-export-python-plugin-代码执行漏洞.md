@@ -3,6 +3,7 @@ title: JeecgBoot 积木报表 /jmreport/auto/export/python/plugin 代码执行�
 cve: ''
 severity: 严重
 type: 代码执行,热点
+vendor: jeecg
 product: ''
 published: '2026-09-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-popup-maker-fpd: Popup Maker - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Popup Maker
 published: '2026-01-08'
 poc: Public

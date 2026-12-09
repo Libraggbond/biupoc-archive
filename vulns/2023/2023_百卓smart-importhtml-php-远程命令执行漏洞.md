@@ -3,6 +3,7 @@ title: 百卓Smart importhtml.php 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 百卓Smart
 published: '2023-12-29 18:35:26'
 poc: Not yet public

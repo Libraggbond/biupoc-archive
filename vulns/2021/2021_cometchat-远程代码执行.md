@@ -3,6 +3,7 @@ title: cometchat 远程代码执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: cometchat
 published: '2021-01-19'
 poc: Not yet public

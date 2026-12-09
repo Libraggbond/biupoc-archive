@@ -3,6 +3,7 @@ title: Microsoft Speech Application Programming Interface 缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: microsoft
 product: Microsoft Speech Application Programming Interface
 published: '2024-04-11'
 poc: Not yet public

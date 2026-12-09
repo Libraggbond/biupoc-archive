@@ -3,6 +3,7 @@ title: IBM Watson CP4D Data Stores 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: IBM Watson CP4D Data Stores
 published: '2024-05-09'
 poc: Not yet public

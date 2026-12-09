@@ -3,6 +3,7 @@ title: 博采网络-建站服务-uploadify.php文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: langgenius
 product: Dify
 published: '2023-09-11'
 poc: Not yet public

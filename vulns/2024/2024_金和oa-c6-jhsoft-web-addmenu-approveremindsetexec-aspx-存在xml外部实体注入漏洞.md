@@ -3,6 +3,7 @@ title: 金和OA /c6/JHSoft.Web.AddMenu/ApproveRemindSetExec.aspx 存在XML外部
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2024-11-01'
 poc: Not yet public

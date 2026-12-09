@@ -3,6 +3,7 @@ title: Serverless Framework 未授权 命令注入漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: Serverless Framework
 published: '2026-01-06'
 poc: Not yet public

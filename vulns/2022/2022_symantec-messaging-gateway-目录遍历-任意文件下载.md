@@ -3,6 +3,7 @@ title: symantec-messaging-gateway 目录遍历+任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: Gin
 published: '2022-09-06'
 poc: Not yet public

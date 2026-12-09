@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAEnergie DIAE_tagHandler.ashx SQL 注入漏
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: DIAEnergie
 published: '2024-08-20'
 poc: Not yet public

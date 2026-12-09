@@ -3,6 +3,7 @@ title: Microsoft Windows DLL远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: Windows
 published: '2015-07-15'
 poc: Not yet public

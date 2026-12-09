@@ -3,6 +3,7 @@ title: 华天软件Inforcenter BaseHandler 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 华天软件Inforcenter
 published: '2025-06-27 16:16:14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 帆软报表 local_install 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2024-07-25'
 poc: Not yet public

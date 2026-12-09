@@ -3,6 +3,7 @@ title: 'privesc-nice: Nice - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Nice
 published: '2025-08-01'
 poc: Public

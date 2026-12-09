@@ -3,6 +3,7 @@ title: 'samsung-wea453e-default-pwd: Samsung Wea453e Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Samsung Wea453e
 published: '2025-09-01'
 poc: Not yet public

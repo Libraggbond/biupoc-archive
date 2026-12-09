@@ -3,6 +3,7 @@ title: 人大金仓数据库管理系统（KingbaseES）未授权远程代码执
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: KingbaseES
 published: '2024-09-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友crm任意文件上传getshell
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 用友
 product: 用友crm
 published: '2021-01-19'
 poc: Not yet public

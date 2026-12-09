@@ -3,6 +3,7 @@ title: 锐捷 NBR 路由器 ipam.php 文件 path 参数文件读取漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: 锐捷
 product: 锐捷NBR路由器
 published: '2023-10-19'
 poc: Not yet public

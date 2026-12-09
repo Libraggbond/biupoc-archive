@@ -3,6 +3,7 @@ title: 'mantisbt-anonymous-login: mantisbt - Anonymous Login'
 cve: ''
 severity: 中危
 type: ''
+vendor: mantisbt
 product: mantisbt
 published: '2025-08-01'
 poc: Public

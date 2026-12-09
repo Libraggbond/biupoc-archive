@@ -3,6 +3,7 @@ title: 'azure-sql-auditing-disabled: Azure SQL Server Auditing Not Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure SQL Server
 published: '2025-08-01'
 poc: Public

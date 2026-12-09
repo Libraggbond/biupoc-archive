@@ -3,6 +3,7 @@ title: dotCMS _fixconflictsfromremote目录遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: dotcms
 product: dotCMS
 published: '2024-02-07'
 poc: Not yet public

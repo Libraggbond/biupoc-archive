@@ -3,6 +3,7 @@ title: 'litellm-default-login: LiteLLM - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: berriai
 product: LiteLLM
 published: '2026-08-25'
 poc: Public

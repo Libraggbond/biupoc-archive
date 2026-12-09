@@ -3,6 +3,7 @@ title: 泽元-ZCMS /invoke 路径存在任意文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: ZCMS
 published: '2024-04-12'
 poc: Not yet public

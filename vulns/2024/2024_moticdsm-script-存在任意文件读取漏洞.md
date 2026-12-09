@@ -3,6 +3,7 @@ title: MoticDSM script 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: xiamen-motic
 product: MoticDSM
 published: '2024-08-20'
 poc: Not yet public

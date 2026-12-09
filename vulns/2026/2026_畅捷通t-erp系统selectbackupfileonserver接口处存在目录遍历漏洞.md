@@ -3,6 +3,7 @@ title: 畅捷通T+ERP系统SelectBackupFileOnServer接口处存在目录遍历�
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: 用友
 product: ''
 published: '2026-10-10'
 poc: Public

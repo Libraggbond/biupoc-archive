@@ -3,6 +3,7 @@ title: 广联达OA uploadLogo.aspx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 广联达
 product: 广联达OA
 published: '2024-04-07'
 poc: Public

@@ -3,6 +3,7 @@ title: 通天星CMSV6车载定位监控平台 downloadLogger.action SQL注入漏
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 通天星CMSV6车载定位监控平台
 published: '2024-03-15'
 poc: Not yet public

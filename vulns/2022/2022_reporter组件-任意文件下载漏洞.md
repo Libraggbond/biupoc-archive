@@ -3,6 +3,7 @@ title: Reporter组件 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: Reporter组件
 published: '2022-06-15'
 poc: Not yet public

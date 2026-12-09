@@ -3,6 +3,7 @@ title: 用友U8 uploadImg2File 任意文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友U8
 published: '2024-07-10'
 poc: Public

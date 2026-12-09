@@ -3,6 +3,7 @@ title: 智联云采 SRM2.0 /autologin 权限绕过漏洞
 cve: ''
 severity: 中危
 type: 权限绕过
+vendor: ''
 product: 智联云采SRM2.0
 published: '2024-10-18'
 poc: Not yet public

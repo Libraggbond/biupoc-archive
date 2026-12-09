@@ -3,6 +3,7 @@ title: Ollama 越界读取漏洞 可致拒绝服务
 cve: ''
 severity: 高危
 type: ''
+vendor: ollama
 product: Ollama
 published: '2024-11-05'
 poc: Not yet public

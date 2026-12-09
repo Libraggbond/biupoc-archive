@@ -3,6 +3,7 @@ title: Novell GroupWise Messenger HTTP响应处理栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Novell GroupWise Messenger
 published: '2024-06-13'
 poc: Not yet public

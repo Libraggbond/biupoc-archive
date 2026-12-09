@@ -3,6 +3,7 @@ title: Elastic Cloud Enterprise 访问控制不当漏洞 可导致权限提升
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Elastic Cloud Enterprise
 published: '2025-11-04'
 poc: Not yet public

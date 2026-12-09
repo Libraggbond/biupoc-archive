@@ -3,6 +3,7 @@ title: Casdoor /static 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Casdoor
 published: '2024-06-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友U8 Cloud ReleaseRepMngAction SQL注入漏洞(CNVD-2024-33023)
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-12-18'
 poc: Not yet public

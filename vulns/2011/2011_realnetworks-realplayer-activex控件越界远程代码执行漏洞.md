@@ -3,6 +3,7 @@ title: RealNetworks RealPlayer ActiveX控件越界远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: RealNetworks RealPlayer
 published: '2011-08-19'
 poc: Not yet public

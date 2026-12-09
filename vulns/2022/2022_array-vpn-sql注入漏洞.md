@@ -3,6 +3,7 @@ title: Array VPN SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Array VPN
 published: '2022-11-16'
 poc: Not yet public

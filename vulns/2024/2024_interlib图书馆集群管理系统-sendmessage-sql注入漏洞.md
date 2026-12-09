@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统 sendMessage SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Interlib
 published: '2024-09-24'
 poc: Not yet public

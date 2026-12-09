@@ -3,6 +3,7 @@ title: 网神 SecGate 3600 防火墙 app /?g=obj_app_upfile 任意文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 网神SecGate3600
 published: '2023-06-12'
 poc: Not yet public

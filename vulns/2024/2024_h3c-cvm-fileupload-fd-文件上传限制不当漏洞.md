@@ -3,6 +3,7 @@ title: H3C CVM fileUpload/fd 文件上传限制不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: H3C CVM
 published: '2024-11-08'
 poc: Public

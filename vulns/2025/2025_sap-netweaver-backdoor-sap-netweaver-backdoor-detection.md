@@ -3,6 +3,7 @@ title: 'sap-netweaver-backdoor: SAP NetWeaver - Backdoor Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SAP NetWeaver
 published: '2025-08-01'
 poc: Public

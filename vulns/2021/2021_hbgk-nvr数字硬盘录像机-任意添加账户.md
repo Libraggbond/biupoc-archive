@@ -3,6 +3,7 @@ title: HBGK NVR数字硬盘录像机-任意添加账户
 cve: ''
 severity: 中危
 type: 任意用户注册
+vendor: ''
 product: HBGK NVR
 published: '2021-01-19'
 poc: Not yet public

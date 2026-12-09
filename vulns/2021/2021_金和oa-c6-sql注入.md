@@ -3,6 +3,7 @@ title: 金和OA_C6-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2021-01-19'
 poc: Not yet public

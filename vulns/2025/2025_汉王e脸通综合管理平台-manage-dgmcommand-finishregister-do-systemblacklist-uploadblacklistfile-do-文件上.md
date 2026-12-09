@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 /manage/dgmCommand/finishRegister.do/..;/
 cve: ''
 severity: 严重
 type: 文件上传,HW-2025
+vendor: 汉王
 product: 汉王e脸通
 published: '2025-07-29'
 poc: Not yet public

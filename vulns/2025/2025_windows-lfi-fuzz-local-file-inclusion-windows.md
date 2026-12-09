@@ -3,6 +3,7 @@ title: 'windows-lfi-fuzz: Local File Inclusion - Windows'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: windows
 published: '2025-08-01'
 poc: Public

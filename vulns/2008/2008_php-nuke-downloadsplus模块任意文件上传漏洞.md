@@ -3,6 +3,7 @@ title: PHP-Nuke DownloadsPlus模块任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: php
 product: PHP
 published: '2008-10-28'
 poc: Not yet public

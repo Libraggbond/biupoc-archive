@@ -3,6 +3,7 @@ title: 九思OA AppService XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 九思
 product: 九思OA
 published: '2025-05-22 10:52:10'
 poc: Not yet public

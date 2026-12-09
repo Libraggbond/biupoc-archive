@@ -3,6 +3,7 @@ title: 'shopify-private-token: Shopify Private App Access Token'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Shopify Private App
 published: '2025-08-01'
 poc: Public

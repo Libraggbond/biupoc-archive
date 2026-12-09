@@ -3,6 +3,7 @@ title: youkefu 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: youkefu
 published: '2025-04-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 瑞斯康达多业务智能网关list_ip_network.php存在未授权命令
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 瑞斯康达多业务智能网关
 published: '2024-08-22'
 poc: Not yet public

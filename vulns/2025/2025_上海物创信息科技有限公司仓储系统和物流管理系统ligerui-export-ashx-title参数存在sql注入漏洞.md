@@ -3,6 +3,7 @@ title: 上海物创信息科技有限公司仓储系统和物流管理系统lige
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 上海物创信息科技有限公司仓储系统和物流管理系统
 published: '2025-12-20'
 poc: Not yet public

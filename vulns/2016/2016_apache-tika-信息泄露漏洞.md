@@ -3,6 +3,7 @@ title: Apache Tika 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: apache
 product: Apache Tika
 published: '2016-12-16'
 poc: Not yet public

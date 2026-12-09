@@ -3,6 +3,7 @@ title: autoops服务弱口令安全风险通告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: autoops
 published: '2025-06-12'
 poc: Not yet public

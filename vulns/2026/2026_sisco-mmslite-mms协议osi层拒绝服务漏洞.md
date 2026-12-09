@@ -3,6 +3,7 @@ title: SISCO MMSLite MMS协议OSI层拒绝服务漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: ''
 product: ''
 published: '2026-09-23 15:10:45'
 poc: Not yet public

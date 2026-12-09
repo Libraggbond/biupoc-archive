@@ -3,6 +3,7 @@ title: 网域ACF 防火墙 URI 路径存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: 网域ACF
 published: '2023-03-14'
 poc: Not yet public

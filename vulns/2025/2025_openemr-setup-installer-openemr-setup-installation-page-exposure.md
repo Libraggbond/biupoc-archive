@@ -3,6 +3,7 @@ title: 'openemr-setup-installer: OpenEMR Setup Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: open-emr
 product: OpenEMR Setup Installer
 published: '2025-08-01'
 poc: Public

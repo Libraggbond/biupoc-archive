@@ -3,6 +3,7 @@ title: 万户 ezOFFICE DocumentEdit_deal.jsp 文件 RecordID 参数 SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 万户
 product: 万户ezOFFICE
 published: '2023-09-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'springboot-conditions: Detect Springboot Conditions Actuator'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot-conditions
 published: '2025-08-01'
 poc: Public

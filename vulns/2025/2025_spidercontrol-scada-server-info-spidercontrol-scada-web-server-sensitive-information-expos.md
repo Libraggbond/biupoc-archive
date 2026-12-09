@@ -3,6 +3,7 @@ title: 'spidercontrol-scada-server-info: SpiderControl SCADA Web Server - Sensit
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SpiderControl SCADA Web Server
 published: '2025-08-01'
 poc: Public

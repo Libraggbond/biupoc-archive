@@ -3,6 +3,7 @@ title: 'application-pass-xss: WordPress Core 5.6 and 6.3.1 - Cross-Site Scriptin
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Core
 published: '2025-08-01'
 poc: Public

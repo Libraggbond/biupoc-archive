@@ -3,6 +3,7 @@ title: WordPress plugin Avada Builder 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Avada Builder
 published: '2025-01-24'
 poc: Not yet public

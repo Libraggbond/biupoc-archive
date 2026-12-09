@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 /ProductAction.entphone 路径存在
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 浙大恩特
 product: 浙大恩特
 published: '2024-03-26'
 poc: Not yet public

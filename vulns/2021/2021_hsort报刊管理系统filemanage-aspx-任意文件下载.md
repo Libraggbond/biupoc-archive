@@ -3,6 +3,7 @@ title: Hsort报刊管理系统fileManage.aspx-任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: Hsort
 published: '2021-01-19'
 poc: Not yet public

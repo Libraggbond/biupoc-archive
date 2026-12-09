@@ -3,6 +3,7 @@ title: 东胜伟业 东胜物流软件 CrmProxyMailListGridSource.aspx SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2026-02-25'
 poc: Not yet public

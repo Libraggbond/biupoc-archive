@@ -3,6 +3,7 @@ title: 悟空CRM /adminUser/queryUserList///;name=/v2/api-docs 权限绕过漏�
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: ''
 product: 悟空CRM
 published: '2026-01-30'
 poc: Not yet public

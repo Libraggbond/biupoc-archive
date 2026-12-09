@@ -3,6 +3,7 @@ title: 关于U9数据字典应用ClassView存在SQL注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2025-10-31'
 poc: Not yet public

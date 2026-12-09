@@ -3,6 +3,7 @@ title: 'yonyou-u8-crm-fileupload: UFIDA U8-CRM getemaildata - Arbitary File Uplo
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: UFIDA U8-CRM
 published: '2025-08-01'
 poc: Public

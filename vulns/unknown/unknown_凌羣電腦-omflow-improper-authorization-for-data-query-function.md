@@ -3,6 +3,7 @@ title: 凌羣電腦 OMFLOW - Improper Authorization for Data Query Function
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 凌羣電腦OMFLOW
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FLIR AX8 Thermal Camera 1.32.16-硬编码凭证
 cve: ''
 severity: 中危
 type: 密码硬编码
+vendor: ''
 product: FLIR AX8 Thermal Camera
 published: '2021-01-19'
 poc: Not yet public

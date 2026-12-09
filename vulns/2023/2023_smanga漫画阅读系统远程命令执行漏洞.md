@@ -3,6 +3,7 @@ title: smanga漫画阅读系统远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: lkw199711
 product: Smanga
 published: '2023-09-07'
 poc: Not yet public

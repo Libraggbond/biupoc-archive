@@ -3,6 +3,7 @@ title: 多款IBM产品Jazz Team Server信息泄露漏洞（CNVD-2018-09167）
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: rational_quality_manager
 published: '2018-04-25'
 poc: Not yet public

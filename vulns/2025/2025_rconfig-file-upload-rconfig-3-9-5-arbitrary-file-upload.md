@@ -3,6 +3,7 @@ title: 'rconfig-file-upload: rConfig 3.9.5 - Arbitrary File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: rconfig
 product: rConfig
 published: '2025-08-01'
 poc: Public

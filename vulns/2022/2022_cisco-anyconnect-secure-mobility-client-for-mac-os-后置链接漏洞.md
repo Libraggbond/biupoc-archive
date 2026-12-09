@@ -3,6 +3,7 @@ title: Cisco AnyConnect Secure Mobility Client for Mac OS 后置链接漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: apple
 product: Cisco AnyConnect Secure Mobility Client
 published: '2022-02-08'
 poc: Not yet public

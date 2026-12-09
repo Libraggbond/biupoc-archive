@@ -3,6 +3,7 @@ title: 浪潮GSP企业管理软件 gspauditwebservice.asmx 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 浪潮
 product: 浪潮GSP企业管理软件
 published: '2024-08-06'
 poc: Not yet public

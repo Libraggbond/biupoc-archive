@@ -3,6 +3,7 @@ title: Linux Kernel ksmbd ksmbd_decode_ntlmssp_auth_blob 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: Linux Kernel ksmbd
 published: '2024-03-07'
 poc: Not yet public

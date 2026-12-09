@@ -3,6 +3,7 @@ title: WordPress plugin Push Notification for Post and BuddyPress 跨站脚本�
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2025-01-13'
 poc: Not yet public

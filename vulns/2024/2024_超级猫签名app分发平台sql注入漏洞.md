@@ -3,6 +3,7 @@ title: 超级猫签名APP分发平台SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 超级猫
 published: '2024-08-07'
 poc: Not yet public

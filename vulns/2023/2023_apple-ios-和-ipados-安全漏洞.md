@@ -3,6 +3,7 @@ title: Apple iOS 和 iPadOS 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: apple
 product: ipados
 published: '2023-06-23'
 poc: Not yet public

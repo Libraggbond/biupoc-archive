@@ -3,6 +3,7 @@ title: D-Link DIR-2640 HNAP LoginPassword 身份验证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: dlink
 product: D-Link
 published: '2024-05-17'
 poc: Not yet public

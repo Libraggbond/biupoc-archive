@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本IPFxxFileService任意文件上传漏洞的安�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2025-09-17'
 poc: Not yet public

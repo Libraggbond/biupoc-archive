@@ -3,6 +3,7 @@ title: FH Admin Shiro反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: apache
 product: FH Admin Shiro
 published: '2021-07-26'
 poc: Not yet public

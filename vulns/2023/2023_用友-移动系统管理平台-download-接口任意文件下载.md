@@ -3,6 +3,7 @@ title: 用友-移动系统管理平台 download 接口任意文件下载
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友-移动系统管理平台
 published: '2023-10-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Eclipse Eclipse Dataspace Components 身份验证缺陷漏洞
 cve: ''
 severity: 中危
 type: 安全模式绕过
+vendor: ''
 product: Eclipse Dataspace Components
 published: '2024-09-12'
 poc: Not yet public

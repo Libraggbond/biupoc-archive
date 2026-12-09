@@ -3,6 +3,7 @@ title: AJ-Report swagger权限绕过致敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: anji-plus
 product: AJ-Report
 published: '2024-05-28'
 poc: Not yet public

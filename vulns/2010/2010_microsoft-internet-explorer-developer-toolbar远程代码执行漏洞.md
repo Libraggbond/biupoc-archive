@@ -3,6 +3,7 @@ title: Microsoft Internet Explorer Developer Toolbar远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft Internet Explorer Developer Toolbar
 published: '2010-06-09'
 poc: Not yet public

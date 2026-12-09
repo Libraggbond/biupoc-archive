@@ -3,6 +3,7 @@ title: 猫扑OA DataJson.ashx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 猫扑OA
 published: '2025-11-17'
 poc: Public

@@ -3,6 +3,7 @@ title: 金蝶天燕应用服务器 ApusicServer createdatasource 远程命令执
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 金蝶
 product: 金蝶天燕Apusic应用服务器
 published: '2024-03-27 20:23:39'
 poc: Not yet public

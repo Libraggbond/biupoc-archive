@@ -3,6 +3,7 @@ title: Cisco Identity Services Engine 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: cisco
 product: Gin
 published: '2024-11-08'
 poc: Not yet public

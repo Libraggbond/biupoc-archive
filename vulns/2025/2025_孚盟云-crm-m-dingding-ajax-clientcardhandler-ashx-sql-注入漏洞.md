@@ -3,6 +3,7 @@ title: 孚盟云 CRM /m/Dingding/Ajax/ClientCardHandler.ashx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2025-08-22'
 poc: Not yet public

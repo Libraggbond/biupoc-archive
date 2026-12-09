@@ -3,6 +3,7 @@ title: 可视化融合指挥调度平台 uploadImg 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 可视化融合指挥调度平台
 published: '2024-06-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'exposed-kibana: Exposed Kibana'
 cve: ''
 severity: 中危
 type: ''
+vendor: elastic
 product: Kibana
 published: '2025-08-01'
 poc: Public

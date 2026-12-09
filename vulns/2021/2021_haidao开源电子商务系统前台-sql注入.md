@@ -3,6 +3,7 @@ title: Haidao开源电子商务系统前台-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Haidao开源电子商务系统前台
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 全程云 /OA/api/2.0/HR/EntryApply/GetEmployeeData SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 全程云
 published: '2026-05-22'
 poc: Not yet public

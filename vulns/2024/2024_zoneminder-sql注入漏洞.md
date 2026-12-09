@@ -3,6 +3,7 @@ title: ZoneMinder SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: zoneminder
 product: ZoneMinder
 published: '2024-11-02'
 poc: Not yet public

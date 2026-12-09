@@ -3,6 +3,7 @@ title: 'get-access-token-json: Get Access Token Json'
 cve: ''
 severity: 低危
 type: ''
+vendor: constantcontact
 product: get access token json
 published: '2025-08-01'
 poc: Public

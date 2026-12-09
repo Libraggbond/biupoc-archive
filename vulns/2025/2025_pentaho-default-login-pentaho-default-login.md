@@ -3,6 +3,7 @@ title: 'pentaho-default-login: Pentaho Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: hitachi
 product: Pentaho Default Login
 published: '2025-08-01'
 poc: Public

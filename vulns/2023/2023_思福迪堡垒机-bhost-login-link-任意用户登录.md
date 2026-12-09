@@ -3,6 +3,7 @@ title: 思福迪堡垒机 bhost/login_link 任意用户登录
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: ''
 product: 思福迪堡垒机
 published: '2023-11-02'
 poc: Not yet public

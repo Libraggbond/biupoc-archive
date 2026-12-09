@@ -3,6 +3,7 @@ title: WordPress Responsive Menu插件文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: wordpress
 product: WordPress
 published: '2024-07-04'
 poc: Not yet public

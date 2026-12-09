@@ -3,6 +3,7 @@ title: 'shuiwu-formsinstanceget-sqli: 森鑫炬水务企业综合运营平台-Fo
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 森鑫炬水务企业综合运营平台
 published: '2025-08-01'
 poc: Public

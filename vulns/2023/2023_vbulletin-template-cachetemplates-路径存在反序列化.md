@@ -3,6 +3,7 @@ title: vbulletin template/cacheTemplates 路径存在反序列化
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: vbulletin
 product: vBulletin
 published: '2023-03-27'
 poc: Not yet public

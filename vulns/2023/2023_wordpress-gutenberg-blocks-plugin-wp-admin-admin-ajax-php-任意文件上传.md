@@ -3,6 +3,7 @@ title: WordPress Gutenberg Blocks Plugin /wp-admin/admin-ajax.php 任意文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: wordpress
 product: WordPress
 published: '2023-10-23'
 poc: Not yet public

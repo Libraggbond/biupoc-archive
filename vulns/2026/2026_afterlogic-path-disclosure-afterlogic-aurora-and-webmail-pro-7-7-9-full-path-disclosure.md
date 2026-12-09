@@ -3,6 +3,7 @@ title: 'afterlogic-path-disclosure: AfterLogic Aurora and WebMail Pro < 7.7.9 - 
 cve: ''
 severity: 低危
 type: ''
+vendor: afterlogic
 product: AfterLogic Aurora and WebMail Pro
 published: '2026-08-18'
 poc: Public

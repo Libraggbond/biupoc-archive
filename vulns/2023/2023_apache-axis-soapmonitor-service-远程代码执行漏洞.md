@@ -3,6 +3,7 @@ title: Apache Axis SOAPMonitor Service 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 反序列化漏洞
+vendor: apache
 product: Apache Axis SOAPMonitor Service
 published: '2023-06-14'
 poc: Not yet public

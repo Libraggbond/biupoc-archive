@@ -3,6 +3,7 @@ title: 'netbios-disabled: NetBIOS Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: netbios-disabled
 published: '2025-08-01'
 poc: Public

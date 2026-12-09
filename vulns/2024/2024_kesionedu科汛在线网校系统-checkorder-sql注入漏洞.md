@@ -3,6 +3,7 @@ title: KesionEDU科汛在线网校系统 CheckOrder SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: KesionEDU科汛在线网校系统
 published: '2024-08-21'
 poc: Public

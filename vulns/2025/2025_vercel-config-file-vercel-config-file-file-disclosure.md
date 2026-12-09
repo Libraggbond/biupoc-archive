@@ -3,6 +3,7 @@ title: 'vercel-config-file: Vercel Config File - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Vercel
 published: '2025-08-01'
 poc: Public

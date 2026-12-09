@@ -3,6 +3,7 @@ title: 'jinher-c6-rssmoduleshttp-sqli: 金和OA RssModulesHttp.aspx接口SQL注�
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2025-08-01'
 poc: Public

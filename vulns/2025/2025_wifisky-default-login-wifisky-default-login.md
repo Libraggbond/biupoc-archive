@@ -3,6 +3,7 @@ title: 'wifisky-default-login: Wifisky Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wifisky
 published: '2025-08-01'
 poc: Public

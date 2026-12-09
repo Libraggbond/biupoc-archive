@@ -3,6 +3,7 @@ title: 蓝凌 OA 存在 sso 密钥泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2024-07-30'
 poc: Not yet public

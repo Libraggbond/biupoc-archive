@@ -3,6 +3,7 @@ title: 'wp-footnote-xss: WordPress 6.3-6.3.1 Footnotes Block - Cross-Site Script
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Milesight VPN 路径穿越漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: Milesight VPN
 published: '2023-07-06'
 poc: Not yet public

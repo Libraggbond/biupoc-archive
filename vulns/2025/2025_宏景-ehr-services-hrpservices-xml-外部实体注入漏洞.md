@@ -3,6 +3,7 @@ title: 宏景 ehr /services/HrpServices XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入,HW-2025
+vendor: 宏景
 product: 宏景ehr
 published: '2025-07-07'
 poc: Not yet public

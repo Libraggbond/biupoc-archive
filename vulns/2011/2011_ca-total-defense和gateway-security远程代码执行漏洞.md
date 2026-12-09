@@ -3,6 +3,7 @@ title: CA Total Defense和Gateway Security远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: ''
 product: CA Total Defense
 published: '2011-07-29'
 poc: Not yet public

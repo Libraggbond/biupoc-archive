@@ -3,6 +3,7 @@ title: Net-SNMP handle_ipDefaultTTL NULL指针取消引用漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Net-SNMP
 published: '2024-02-22'
 poc: Not yet public

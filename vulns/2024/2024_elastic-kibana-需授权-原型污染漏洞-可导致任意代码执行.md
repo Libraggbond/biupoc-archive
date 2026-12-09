@@ -3,6 +3,7 @@ title: Elastic Kibana 需授权 原型污染漏洞 可导致任意代码执行
 cve: ''
 severity: 严重
 type: 其它
+vendor: elastic
 product: Kibana
 published: '2024-08-08'
 poc: Not yet public

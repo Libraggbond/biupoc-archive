@@ -3,6 +3,7 @@ title: Caucho Resin viewfile-远程文件读取
 cve: ''
 severity: 低危
 type: 任意文件读取
+vendor: ''
 product: Resin
 published: '2021-01-19'
 poc: Not yet public

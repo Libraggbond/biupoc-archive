@@ -3,6 +3,7 @@ title: 联想 Filez 企业网盘鉴权绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 联想Filez企业网盘
 published: '2025-07-29 16:04:08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'symfony-fragment: Symfony _fragment - Detect'
 cve: ''
 severity: ''
 type: ''
+vendor: sensiolabs
 product: symfony fragment
 published: '2025-08-01'
 poc: Public

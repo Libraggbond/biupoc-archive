@@ -3,6 +3,7 @@ title: Sangfor EDR /tool/log/c.php文件 host 参数命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱
+vendor: 深信服
 product: Sangfor EDR
 published: '2025-07-04'
 poc: Not yet public

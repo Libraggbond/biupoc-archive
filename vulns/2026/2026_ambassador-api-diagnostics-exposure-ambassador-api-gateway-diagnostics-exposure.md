@@ -3,6 +3,7 @@ title: 'ambassador-api-diagnostics-exposure: Ambassador API Gateway Diagnostics 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Ambassador API Gateway
 published: '2026-01-08'
 poc: Public

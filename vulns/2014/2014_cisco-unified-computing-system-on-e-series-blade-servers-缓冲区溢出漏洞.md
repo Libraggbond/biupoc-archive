@@ -3,6 +3,7 @@ title: Cisco Unified Computing System on E-Series blade servers 缓冲区溢出�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: cisco
 product: Cisco Unified Computing System
 published: '2014-09-10'
 poc: Not yet public

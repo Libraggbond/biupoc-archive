@@ -3,6 +3,7 @@ title: Boost My Campaign 1.1-未授权管理访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Boost My Campaign
 published: '2021-01-19'
 poc: Not yet public

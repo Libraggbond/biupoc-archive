@@ -3,6 +3,7 @@ title: Apache OFBiz 身份验证绕过漏洞 可导致远程代码执行
 cve: ''
 severity: 严重
 type: ''
+vendor: apache
 product: Apache OFBiz
 published: '2024-09-09'
 poc: Not yet public

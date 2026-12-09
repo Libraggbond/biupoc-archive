@@ -3,6 +3,7 @@ title: 红帆oa ioDesktopData.asmx sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 红帆
 product: 红帆oa
 published: '2022-08-31'
 poc: Not yet public

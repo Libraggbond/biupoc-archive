@@ -3,6 +3,7 @@ title: 'eos-http-browser: EOS HTTP Browser'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: EOS HTTP Browser
 published: '2025-08-01'
 poc: Public

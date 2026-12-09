@@ -3,6 +3,7 @@ title: 上讯信息运维管理审计系统repeatsend远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 上讯信息运维管理审计系统
 published: '2024-07-26'
 poc: Not yet public

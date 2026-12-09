@@ -3,6 +3,7 @@ title: funadmin任意文件读取
 cve: ''
 severity: 高危
 type: 本地文件包含
+vendor: ''
 product: FunAdmin
 published: '2023-09-27'
 poc: Not yet public

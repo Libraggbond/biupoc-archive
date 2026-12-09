@@ -3,6 +3,7 @@ title: 'sabnzbd-installer: SABnzbd Quick-Start Wizard - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: sabnzbd
 product: sabnzbd
 published: '2025-08-01'
 poc: Public

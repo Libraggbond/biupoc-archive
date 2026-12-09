@@ -3,6 +3,7 @@ title: 金蝶 EAS pdfviewlocal 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 金蝶
 product: 金蝶EAS
 published: '2024-05-31'
 poc: Not yet public

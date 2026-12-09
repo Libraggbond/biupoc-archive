@@ -3,6 +3,7 @@ title: 绿盟安全审计系统堡垒机(SAS-H) Exec/index远程命令执行漏�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 绿盟
 product: 绿盟安全审计系统堡垒机
 published: '2021-04-28'
 poc: Not yet public

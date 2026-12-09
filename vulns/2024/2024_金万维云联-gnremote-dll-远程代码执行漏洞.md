@@ -3,6 +3,7 @@ title: 金万维云联 GNRemote.dll 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 金万维云联GNRemote.dll
 published: '2024-07-27'
 poc: Not yet public

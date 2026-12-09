@@ -3,6 +3,7 @@ title: FH Admin登录绕过导致的任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: FH Admin
 published: '2021-07-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Atlassian Bamboo Data Center And Server 需授权 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: Atlassian Bamboo
 published: '2024-08-23'
 poc: Not yet public

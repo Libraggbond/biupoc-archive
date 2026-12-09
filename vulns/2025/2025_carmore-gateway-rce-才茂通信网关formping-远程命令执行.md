@@ -3,6 +3,7 @@ title: 'carmore-gateway-rce: 才茂通信网关formping 远程命令执行'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 才茂通信网关
 published: '2025-08-01'
 poc: Public

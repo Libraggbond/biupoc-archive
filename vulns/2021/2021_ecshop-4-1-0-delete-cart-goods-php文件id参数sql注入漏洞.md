@@ -3,6 +3,7 @@ title: ECShop 4.1.0 delete_cart_goods.php文件id参数SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SHOP++
 published: '2021-01-19'
 poc: Not yet public

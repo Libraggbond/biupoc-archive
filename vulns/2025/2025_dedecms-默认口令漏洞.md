@@ -3,6 +3,7 @@ title: DedeCMS 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令,两高一弱
+vendor: dedecms
 product: DedeCMS
 published: '2025-01-03'
 poc: Not yet public

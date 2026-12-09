@@ -3,6 +3,7 @@ title: 統睿科技DVC文件保險系統 - Arbitrary File Read through Path Trav
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 統睿科技DVC文件保險系統
 published: ''
 poc: Not yet public

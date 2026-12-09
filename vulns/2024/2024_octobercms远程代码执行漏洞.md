@@ -3,6 +3,7 @@ title: Octobercms远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: octobercms
 product: Octobercms
 published: '2024-02-22'
 poc: Not yet public

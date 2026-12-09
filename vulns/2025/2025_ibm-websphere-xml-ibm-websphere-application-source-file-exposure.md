@@ -3,6 +3,7 @@ title: 'ibm-websphere-xml: IBM WebSphere Application - Source File Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: IBM WebSphere Application
 published: '2025-08-01'
 poc: Public

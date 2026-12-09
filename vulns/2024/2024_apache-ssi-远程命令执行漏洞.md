@@ -3,6 +3,7 @@ title: Apache SSI 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: apache
 product: Apache SSI
 published: '2024-07-18'
 poc: Not yet public

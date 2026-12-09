@@ -3,6 +3,7 @@ title: 'wp-vr-view-xss: WP VR-View Plugin - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WP VR-View
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 短视频矩阵营销系统 /index.php/admin/tool/ajax_uplaod 文件上�
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 短视频矩阵营销系统
 published: '2024-11-08'
 poc: Not yet public

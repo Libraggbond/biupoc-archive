@@ -3,6 +3,7 @@ title: 深圳市蓝凌软件股份有限公司-EKP系统-存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 蓝凌
 product: 蓝凌软件EKP系统
 published: '2023-07-11'
 poc: Not yet public

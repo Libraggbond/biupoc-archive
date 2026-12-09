@@ -3,6 +3,7 @@ title: 灵当CRM wechatSession 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 灵当
 product: 灵当CRM
 published: '2024-10-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft Windows Network File System NLM Portmap栈溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-02-22'
 poc: Not yet public

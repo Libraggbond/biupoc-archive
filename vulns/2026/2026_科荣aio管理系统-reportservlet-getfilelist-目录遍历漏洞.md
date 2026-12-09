@@ -3,6 +3,7 @@ title: 科荣AIO管理系统 /ReportServlet getFileList 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: 科荣AIO管理系统
 published: '2026-05-29'
 poc: Not yet public

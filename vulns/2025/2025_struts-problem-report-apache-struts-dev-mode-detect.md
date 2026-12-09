@@ -3,6 +3,7 @@ title: 'struts-problem-report: Apache Struts Dev Mode - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache Struts
 published: '2025-08-01'
 poc: Public

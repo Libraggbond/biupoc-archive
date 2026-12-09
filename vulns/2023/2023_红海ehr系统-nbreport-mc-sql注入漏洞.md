@@ -3,6 +3,7 @@ title: 红海eHR系统 NbReport.mc SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 红海云
 product: 红海云eHR
 published: '2023-08-19'
 poc: Not yet public

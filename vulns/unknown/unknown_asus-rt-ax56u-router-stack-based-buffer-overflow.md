@@ -3,6 +3,7 @@ title: ASUS RT-AX56U Router - Stack-based buffer overflow
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS RT-AX56U Router
 published: ''
 poc: Not yet public

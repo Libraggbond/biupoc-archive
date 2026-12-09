@@ -3,6 +3,7 @@ title: 圣乔ERP /erp/login.action 命令执行漏洞
 cve: ''
 severity: 高危
 type: AI,命令执行
+vendor: ''
 product: 圣乔ERP
 published: '2025-04-01'
 poc: Not yet public

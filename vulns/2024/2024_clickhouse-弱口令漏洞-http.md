@@ -3,6 +3,7 @@ title: ClickHouse 弱口令漏洞（HTTP）
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: ClickHouse
 published: '2024-02-18'
 poc: Not yet public

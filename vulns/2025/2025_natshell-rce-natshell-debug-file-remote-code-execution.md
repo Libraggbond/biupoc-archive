@@ -3,6 +3,7 @@ title: 'natshell-rce: NatShell Debug File - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NatShell
 published: '2025-08-01'
 poc: Public

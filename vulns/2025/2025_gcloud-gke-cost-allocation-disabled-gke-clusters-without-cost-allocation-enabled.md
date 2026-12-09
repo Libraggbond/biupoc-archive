@@ -3,6 +3,7 @@ title: 'gcloud-gke-cost-allocation-disabled: GKE Clusters Without Cost Allocatio
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-gke-cost-allocation-disabled
 published: '2025-08-01'
 poc: Public

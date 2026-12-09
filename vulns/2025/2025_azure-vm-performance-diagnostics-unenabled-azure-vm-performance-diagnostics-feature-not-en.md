@@ -3,6 +3,7 @@ title: 'azure-vm-performance-diagnostics-unenabled: Azure VM Performance Diagnos
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure VM Performance Diagnostics
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 大华-智慧园区综合管理平台 updateAccessChannelByVisit SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: ''
 published: '2026-08-27'
 poc: Not yet public

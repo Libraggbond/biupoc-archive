@@ -3,6 +3,7 @@ title: 'curcy-xss: WordPress CURCY - Multi Currency for WooCommerce <2.1.18 - Cr
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress CURCY
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 泛微 /eoffice10/server/public/iWebOffice2015/OfficeServer.php 任意文
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 泛微
 product: 泛微
 published: '2022-07-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 红帆-ioffice 远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 红帆
 product: 红帆iOffice
 published: '2021-04-01'
 poc: Not yet public

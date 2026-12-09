@@ -3,6 +3,7 @@ title: Microsoft Azure Stack 跨站脚本漏洞
 cve: ''
 severity: 严重
 type: XSS
+vendor: microsoft
 product: Azure
 published: '2024-08-17'
 poc: Not yet public

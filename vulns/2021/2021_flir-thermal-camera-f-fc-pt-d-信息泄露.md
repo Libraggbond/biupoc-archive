@@ -3,6 +3,7 @@ title: FLIR Thermal Camera F/FC/PT/D-信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: FLIR Thermal Camera
 published: '2021-01-19'
 poc: Not yet public

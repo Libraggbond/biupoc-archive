@@ -3,6 +3,7 @@ title: 'indeed-tr-csp-bypass: Content-Security-Policy Bypass - Indeed TR'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: indeed-tr
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'rhaphp-universal-cookie: RHaphp universal cookie'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RHaphp universal cookie
 published: '2025-08-01'
 poc: Public

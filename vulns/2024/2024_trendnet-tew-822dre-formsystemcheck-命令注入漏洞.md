@@ -3,6 +3,7 @@ title: TRENDnet TEW-822DRE formSystemCheck 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: TRENDnet TEW-822DRE
 published: '2024-05-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: ClickHouse 默认口令
 cve: ''
 severity: 高危
 type: 默认口令,两高一弱
+vendor: ''
 product: ClickHouse
 published: '2024-09-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Apache JSPWiki XHRHtml2Markup.jsp 反射型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache JSPWiki
 published: '2024-02-22'
 poc: Not yet public

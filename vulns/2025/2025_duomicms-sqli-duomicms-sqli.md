@@ -3,6 +3,7 @@ title: 'duomicms-sqli: Duomicms sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: duomicms
 product: Duomicms
 published: '2025-09-01'
 poc: Not yet public

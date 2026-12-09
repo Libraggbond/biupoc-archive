@@ -3,6 +3,7 @@ title: 锐捷RG-UAC 6000-ISG-php-存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷RG-UAC 6000 ISG
 published: '2024-07-12'
 poc: Not yet public

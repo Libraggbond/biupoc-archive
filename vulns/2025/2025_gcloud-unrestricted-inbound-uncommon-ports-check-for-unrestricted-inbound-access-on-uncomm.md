@@ -3,6 +3,7 @@ title: 'gcloud-unrestricted-inbound-uncommon-ports: Check for Unrestricted Inbou
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

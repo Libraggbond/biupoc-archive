@@ -3,6 +3,7 @@ title: 广联达OA /msgbroadcastuploadfile.aspx 后台路径存在任意文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 广联达
 product: 广联达OA
 published: '2023-08-22'
 poc: Not yet public

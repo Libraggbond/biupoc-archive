@@ -3,6 +3,7 @@ title: BootstrapAdmin 前台任意用户添加
 cve: ''
 severity: 中危
 type: 任意用户注册
+vendor: ''
 product: Bootstrap Admin
 published: '2023-05-26'
 poc: Not yet public

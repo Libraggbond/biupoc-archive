@@ -3,6 +3,7 @@ title: D-Link nas_sharing.cgi 命令注入
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: dlink
 product: D-Link
 published: '2024-04-08'
 poc: Not yet public

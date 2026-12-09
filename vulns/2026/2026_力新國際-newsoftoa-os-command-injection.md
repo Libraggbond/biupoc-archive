@@ -3,6 +3,7 @@ title: 力新國際｜NewSoftOA - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NewSoftOA
 published: '2026-04-21'
 poc: Not yet public

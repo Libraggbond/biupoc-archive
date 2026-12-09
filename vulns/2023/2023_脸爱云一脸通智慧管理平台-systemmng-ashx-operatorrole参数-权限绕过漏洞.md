@@ -3,6 +3,7 @@ title: 脸爱云一脸通智慧管理平台 /SystemMng.ashx operatorRole参数 �
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: 脸爱云一脸通智慧管理平台
 published: '2023-11-18'
 poc: Not yet public

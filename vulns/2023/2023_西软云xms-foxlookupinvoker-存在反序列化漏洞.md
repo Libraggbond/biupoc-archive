@@ -3,6 +3,7 @@ title: 西软云XMS FoxLookupInvoker 存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 西软云XMS
 published: '2023-12-29'
 poc: Not yet public

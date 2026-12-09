@@ -3,6 +3,7 @@ title: 昂捷ERP接口存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 昂捷ERP
 published: '2024-03-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: NetMizer 日志管理系统 任意代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码注入,本地文件包含
+vendor: ''
 product: NetMizer日志管理系统
 published: '2023-09-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 百卓PatrolFlow多业务安全网关 /useratte/edit.php 任意文件上�
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: PatrolFlow
 published: '2024-11-19'
 poc: Not yet public

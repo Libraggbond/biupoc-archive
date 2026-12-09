@@ -3,6 +3,7 @@ title: NETGEAR SSL VPN Firewall SRX5308 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: netgear
 product: ssl
 published: '2021-12-30'
 poc: Not yet public

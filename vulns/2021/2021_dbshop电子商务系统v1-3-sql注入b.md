@@ -3,6 +3,7 @@ title: DBShop电子商务系统v1.3-SQL注入B
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SHOP++
 published: '2021-01-19'
 poc: Not yet public

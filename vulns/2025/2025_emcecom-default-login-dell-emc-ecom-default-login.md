@@ -3,6 +3,7 @@ title: 'emcecom-default-login: Dell EMC ECOM - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Dell EMC ECOM
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 关于用友NC系统存在getFormItem接口SQL注入漏洞修复通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友NC系统
 published: '2025-07-21'
 poc: Not yet public

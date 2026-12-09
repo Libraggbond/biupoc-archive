@@ -3,6 +3,7 @@ title: 'dlink-default-password: DLink Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: DLink
 published: '2025-09-01'
 poc: Not yet public

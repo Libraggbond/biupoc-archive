@@ -3,6 +3,7 @@ title: 畅捷通CRM newleadhidden.php 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 畅捷通CRM
 published: '2025-07-31'
 poc: Not yet public

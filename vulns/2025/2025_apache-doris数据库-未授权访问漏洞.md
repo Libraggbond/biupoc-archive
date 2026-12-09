@@ -3,6 +3,7 @@ title: Apache Doris数据库 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apache
 product: Apache Doris
 published: '2025-01-23'
 poc: Not yet public

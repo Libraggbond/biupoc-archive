@@ -3,6 +3,7 @@ title: Sapido多款路由器弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Sapido
 published: '2021-08-10'
 poc: Not yet public

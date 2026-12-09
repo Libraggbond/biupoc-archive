@@ -3,6 +3,7 @@ title: 畅捷通T+ DownloadProxy.aspx 文件 Path 参数文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 畅捷通T+
 published: '2023-06-30'
 poc: Not yet public

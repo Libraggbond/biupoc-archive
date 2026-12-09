@@ -3,6 +3,7 @@ title: 'seacms-v654-rce: SeaCMS V654 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SeaCMS V654
 published: '2025-09-01'
 poc: Not yet public

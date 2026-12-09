@@ -3,6 +3,7 @@ title: 博文教育eClass系统 download_attachment 任意文件下载漏洞
 cve: ''
 severity: 严重
 type: 任意文件下载
+vendor: ''
 product: 博文教育eClass系统
 published: '2025-06-11'
 poc: Not yet public

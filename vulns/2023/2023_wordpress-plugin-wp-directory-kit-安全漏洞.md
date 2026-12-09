@@ -3,6 +3,7 @@ title: WordPress Plugin WP Directory Kit 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: wordpress
 product: wp_directory_kit
 published: '2023-06-09'
 poc: Not yet public

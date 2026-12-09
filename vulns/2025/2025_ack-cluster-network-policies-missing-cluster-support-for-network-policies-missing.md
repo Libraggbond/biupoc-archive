@@ -3,6 +3,7 @@ title: 'ack-cluster-network-policies-missing: Cluster Support for Network Polici
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ack-cluster-network-policies
 published: '2025-08-01'
 poc: Public

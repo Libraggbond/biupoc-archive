@@ -3,6 +3,7 @@ title: Cisco Unified Communications Manager 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: cisco
 product: Cisco Unified Communications Manager
 published: '2024-11-08'
 poc: Not yet public

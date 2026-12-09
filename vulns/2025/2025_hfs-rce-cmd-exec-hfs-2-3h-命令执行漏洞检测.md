@@ -3,6 +3,7 @@ title: 'hfs-rce-cmd-exec: HFS 2.3h 命令执行漏洞检测'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HFS 2.3h
 published: '2025-08-01'
 poc: Public

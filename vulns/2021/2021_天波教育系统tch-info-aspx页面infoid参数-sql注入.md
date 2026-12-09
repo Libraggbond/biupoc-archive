@@ -3,6 +3,7 @@ title: 天波教育系统Tch_info.aspx页面infoid参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 天波教育系统
 published: '2021-01-19'
 poc: Not yet public

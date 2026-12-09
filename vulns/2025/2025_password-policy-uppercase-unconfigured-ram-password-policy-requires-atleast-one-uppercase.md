@@ -3,6 +3,7 @@ title: 'password-policy-uppercase-unconfigured: RAM Password Policy requires atl
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: password-policy-uppercase-unconfigured
 published: '2025-08-01'
 poc: Public

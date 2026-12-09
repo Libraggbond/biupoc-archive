@@ -3,6 +3,7 @@ title: 'eibiz-lfi: Eibiz i-Media Server Digital Signage 3.8.0 - Local File Inclu
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Eibiz i-Media Server Digital Signage
 published: '2025-08-01'
 poc: Public

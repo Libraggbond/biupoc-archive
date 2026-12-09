@@ -3,6 +3,7 @@ title: 用友NC /soapFormat.ajax 路径存在XML实体注入
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友NC
 published: '2022-08-18'
 poc: Not yet public

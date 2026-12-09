@@ -3,6 +3,7 @@ title: SonicWall GMS and Analytics searchFilter命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: sonicwall
 product: SonicWall GMS
 published: '2024-02-07'
 poc: Not yet public

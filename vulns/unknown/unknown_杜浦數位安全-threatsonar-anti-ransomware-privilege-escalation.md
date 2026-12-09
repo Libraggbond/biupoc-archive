@@ -3,6 +3,7 @@ title: 杜浦數位安全 ThreatSonar Anti-Ransomware - Privilege Escalation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 杜浦數位安全ThreatSonar Anti-Ransomware
 published: ''
 poc: Not yet public

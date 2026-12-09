@@ -3,6 +3,7 @@ title: 蓝凌EIS智慧协同平台menu_left_edit.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2021-01-19'
 poc: Not yet public

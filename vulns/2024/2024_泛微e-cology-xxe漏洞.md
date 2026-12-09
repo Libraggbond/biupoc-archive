@@ -3,6 +3,7 @@ title: 泛微E-Cology XXE漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 泛微
 product: 泛微E-Cology
 published: '2024-04-23'
 poc: Not yet public

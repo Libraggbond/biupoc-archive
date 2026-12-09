@@ -3,6 +3,7 @@ title: 泛微E-cology 10 /papi/em/transform/getEmDsList 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 泛微
 product: 泛微Ecology
 published: '2026-03-27'
 poc: Public

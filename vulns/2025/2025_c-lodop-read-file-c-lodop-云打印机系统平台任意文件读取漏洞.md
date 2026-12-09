@@ -3,6 +3,7 @@ title: 'c-lodop-read-file: C-Lodop 云打印机系统平台任意文件读取漏
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: C-Lodop
 published: '2025-08-01'
 poc: Public

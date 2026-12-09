@@ -3,6 +3,7 @@ title: CyberPanel upgrademysqlstatus 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Panel
 published: '2024-10-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 飞鱼星-上网行为管理系统 aaa_portal_auth_wchat_submit 远程命
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 飞鱼星 上网行为管理系统
 published: '2024-04-23 17:53:03'
 poc: Not yet public

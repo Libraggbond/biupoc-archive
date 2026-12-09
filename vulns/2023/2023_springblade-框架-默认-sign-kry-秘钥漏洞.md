@@ -3,6 +3,7 @@ title: SpringBlade 框架 默认 SIGN_KRY 秘钥漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: spring
 product: SpringBlade框架
 published: '2023-06-12'
 poc: Not yet public

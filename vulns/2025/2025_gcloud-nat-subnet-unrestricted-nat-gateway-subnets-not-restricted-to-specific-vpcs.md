@@ -3,6 +3,7 @@ title: 'gcloud-nat-subnet-unrestricted: NAT Gateway Subnets Not Restricted to Sp
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

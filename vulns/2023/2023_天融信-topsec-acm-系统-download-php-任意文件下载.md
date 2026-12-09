@@ -3,6 +3,7 @@ title: 天融信 topsec ACM 系统 download.php 任意文件下载
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 天融信
 product: 天融信topsecACM系统
 published: '2023-06-12'
 poc: Not yet public

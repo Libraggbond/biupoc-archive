@@ -3,6 +3,7 @@ title: 'jiusi-oa-userlist3g-sqli: 九思OA软件user_list_3g.jsp存在SQL注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 九思
 product: 九思OA
 published: '2025-08-01'
 poc: Public

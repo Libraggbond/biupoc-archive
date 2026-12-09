@@ -3,6 +3,7 @@ title: 'python-setup-config: Python Setup Configuration - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: python setup config
 published: '2026-01-08'
 poc: Public

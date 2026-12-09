@@ -3,6 +3,7 @@ title: WordPress Woo Bulk Price Update 插件跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: technocrackers
 product: Woo Bulk Price Update
 published: '2024-02-07'
 poc: Not yet public

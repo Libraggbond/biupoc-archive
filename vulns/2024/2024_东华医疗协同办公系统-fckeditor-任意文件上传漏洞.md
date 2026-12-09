@@ -3,6 +3,7 @@ title: 东华医疗协同办公系统 FCKeditor 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 东华医疗协同办公系统
 published: '2024-04-11'
 poc: Not yet public

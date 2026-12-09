@@ -3,6 +3,7 @@ title: 'ruckus-unleashed-install: Ruckus Unleashed Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ruckus Unleashed
 published: '2025-08-01'
 poc: Public

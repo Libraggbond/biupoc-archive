@@ -3,6 +3,7 @@ title: URP教务系统reportAction.do-文件越权访问
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: ''
 product: URP教务系统
 published: '2021-01-19'
 poc: Not yet public

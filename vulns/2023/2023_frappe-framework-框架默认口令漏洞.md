@@ -3,6 +3,7 @@ title: Frappe-Framework 框架默认口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: frappe
 product: Frappe Framework
 published: '2023-08-10'
 poc: Not yet public

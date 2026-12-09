@@ -3,6 +3,7 @@ title: Microsoft Windows UAF漏洞 可导致权限提升
 cve: ''
 severity: 高危
 type: 其它
+vendor: microsoft
 product: Windows
 published: '2024-10-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'typekit-csp-bypass: Content-Security-Policy Bypass - Typekit'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Typekit
 published: '2025-08-01'
 poc: Public

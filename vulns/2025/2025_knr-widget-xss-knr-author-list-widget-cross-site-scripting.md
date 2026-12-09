@@ -3,6 +3,7 @@ title: 'knr-widget-xss: KNR Author List Widget - Cross-site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: KNR Author List Widget
 published: '2025-08-01'
 poc: Public

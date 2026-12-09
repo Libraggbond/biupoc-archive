@@ -3,6 +3,7 @@ title: TOTOLINK密码重置漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: totolink
 product: TOTOLINK
 published: '2021-12-15'
 poc: Not yet public

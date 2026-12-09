@@ -3,6 +3,7 @@ title: 万户OA /defaultroot/govezoffice/custom_documentmanager/smartUpload.jsp 
 cve: ''
 severity: 高危
 type: 文件上传,两高一弱2025
+vendor: 万户
 product: 万户OA
 published: '2025-08-22'
 poc: Not yet public

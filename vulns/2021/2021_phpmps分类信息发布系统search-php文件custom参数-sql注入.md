@@ -3,6 +3,7 @@ title: phpmps分类信息发布系统search.php文件custom参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

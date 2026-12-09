@@ -3,6 +3,7 @@ title: 可道云KodBox 后台存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: KodBox
 published: '2024-04-23'
 poc: Not yet public

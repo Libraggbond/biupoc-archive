@@ -3,6 +3,7 @@ title: IBM WebSphere Application Server SOAP Connector 存在远程代码执行�
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: IBM WebSphere Application Server
 published: '2020-03-26'
 poc: Not yet public

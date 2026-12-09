@@ -3,6 +3,7 @@ title: ThinkPHP SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: php
 product: PHP
 published: '2021-03-15'
 poc: Not yet public

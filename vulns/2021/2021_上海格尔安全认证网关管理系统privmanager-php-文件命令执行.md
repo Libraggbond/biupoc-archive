@@ -3,6 +3,7 @@ title: 上海格尔安全认证网关管理系统PrivManager.php-文件命令执
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 格尔安全认证网关
 published: '2021-01-19'
 poc: Not yet public

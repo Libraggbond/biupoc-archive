@@ -3,6 +3,7 @@ title: TPshop v2.0.8 dlfile-获得Shell
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: SHOP++
 published: '2021-01-19'
 poc: Not yet public

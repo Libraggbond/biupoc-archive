@@ -3,6 +3,7 @@ title: 'kubernetes-metrics: Detect Kubernetes Exposed Metrics'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: kubernetes-metrics
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'dedecms-common-func-rce: DedeCMS common.func.php 远程命令执行漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: dedecms
 product: DedeCMS
 published: '2025-08-01'
 poc: Public

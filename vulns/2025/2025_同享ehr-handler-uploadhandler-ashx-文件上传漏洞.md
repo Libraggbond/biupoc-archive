@@ -3,6 +3,7 @@ title: 同享EHR Handler/UploadHandler.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 同享EHR
 published: '2025-12-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和OA C6 UploadFileEditor.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 金和
 product: 金和OA
 published: '2024-08-15'
 poc: Not yet public

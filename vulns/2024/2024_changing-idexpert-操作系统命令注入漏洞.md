@@ -3,6 +3,7 @@ title: CHANGING IDExpert 操作系统命令注入漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: IDExpert
 published: '2024-11-03'
 poc: Not yet public

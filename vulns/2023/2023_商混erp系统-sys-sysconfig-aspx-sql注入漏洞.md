@@ -3,6 +3,7 @@ title: 商混ERP系统 /Sys/Sysconfig.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 商混ERP
 published: '2023-08-13'
 poc: Not yet public

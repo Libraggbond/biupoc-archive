@@ -3,6 +3,7 @@ title: Homematic CCU2 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Homematic CCU2
 published: '2023-09-05'
 poc: Not yet public

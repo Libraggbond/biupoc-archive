@@ -3,6 +3,7 @@ title: 'dahua-zhyq-getfacecapture-sqli: 大华 智慧园区综合管理平台 ge
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: 大华 智慧园区综合管理平台
 published: '2025-08-01'
 poc: Public

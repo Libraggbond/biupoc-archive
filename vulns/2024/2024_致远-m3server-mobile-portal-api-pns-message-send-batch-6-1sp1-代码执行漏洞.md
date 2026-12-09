@@ -3,6 +3,7 @@ title: 致远-M3server /mobile_portal/api/pns/message/send/batch/6_1sp1 代码�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 致远M3server
 published: '2024-07-12'
 poc: Not yet public

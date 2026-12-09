@@ -3,6 +3,7 @@ title: 东方电子SCADA通用系统 switchControlPanel.php-任意文件包含
 cve: ''
 severity: 中危
 type: 本地文件包含
+vendor: ''
 product: 东方电子SCADA通用系统
 published: '2021-01-19'
 poc: Not yet public

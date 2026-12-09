@@ -3,6 +3,7 @@ title: 万户OA evoInterfaceServlet 接口存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 万户
 product: 万户OA
 published: '2023-09-11'
 poc: Not yet public

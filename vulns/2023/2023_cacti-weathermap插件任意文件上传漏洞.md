@@ -3,6 +3,7 @@ title: Cacti weathermap插件任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: cacti
 product: Cacti
 published: '2023-01-05'
 poc: Not yet public

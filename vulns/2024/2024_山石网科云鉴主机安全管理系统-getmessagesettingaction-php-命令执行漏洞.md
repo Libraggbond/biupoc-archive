@@ -3,6 +3,7 @@ title: 山石网科云鉴主机安全管理系统 getMessageSettingAction.php �
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 山石网科云鉴主机安全管理系统
 published: '2024-07-10'
 poc: Not yet public

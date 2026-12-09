@@ -3,6 +3,7 @@ title: 'wp-securimage-xss: WordPress Securimage-WP 3.2.4 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Securimage
 published: '2025-08-01'
 poc: Public

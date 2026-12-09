@@ -3,6 +3,7 @@ title: 思福迪堡垒机 bhTranDownload 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 思福迪堡垒机
 published: '2023-12-28'
 poc: Not yet public

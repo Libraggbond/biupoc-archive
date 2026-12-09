@@ -3,6 +3,7 @@ title: 'dahua-icc-backdoor-user: 大华 ICC 智能物联综合管理平台后门
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: 大华ICC智能物联综合管理平台
 published: '2025-08-01'
 poc: Public

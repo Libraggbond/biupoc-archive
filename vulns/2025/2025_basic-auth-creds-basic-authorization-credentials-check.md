@@ -3,6 +3,7 @@ title: 'basic-auth-creds: Basic Authorization Credentials Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: basic-auth-creds
 published: '2025-08-01'
 poc: Public

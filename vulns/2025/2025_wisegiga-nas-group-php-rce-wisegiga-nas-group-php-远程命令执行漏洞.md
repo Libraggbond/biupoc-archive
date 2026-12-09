@@ -3,6 +3,7 @@ title: 'wisegiga-nas-group-php-rce: WiseGiga NAS group.php 远程命令执行漏
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WiseGiga NAS group php
 published: '2025-08-01'
 poc: Public

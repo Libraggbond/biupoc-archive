@@ -3,6 +3,7 @@ title: SuperShell share_pwd 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: SuperShell
 published: '2024-02-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: apache solr log4j 远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: Apache Solr
 published: '2021-12-10'
 poc: Not yet public

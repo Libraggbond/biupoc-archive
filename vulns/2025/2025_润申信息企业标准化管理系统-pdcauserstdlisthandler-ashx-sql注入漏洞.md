@@ -3,6 +3,7 @@ title: 润申信息企业标准化管理系统 PdcaUserStdListHandler.ashx SQL�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 润申信息企业标准化管理系统
 published: '2025-08-05'
 poc: Public

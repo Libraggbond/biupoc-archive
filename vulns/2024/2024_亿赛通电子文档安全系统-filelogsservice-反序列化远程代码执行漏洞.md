@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全系统 FileLogsService 反序列化远程代�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 亿赛通电子文档安全系统
 published: '2024-04-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: ShowDoc 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: star7th
 product: ShowDoc
 published: '2021-07-06'
 poc: Not yet public

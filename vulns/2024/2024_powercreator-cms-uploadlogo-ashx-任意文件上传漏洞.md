@@ -3,6 +3,7 @@ title: PowerCreator CMS UploadLogo.ashx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: PowerCreator CMS
 published: '2024-04-28'
 poc: Not yet public

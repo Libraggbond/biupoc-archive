@@ -3,6 +3,7 @@ title: H3C SecCenter SMP 未授权 输入验证不当漏洞 可导致远程代�
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: H3C SecCenter SMP
 published: '2024-11-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Redis 主从复制命令执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: redis
 product: Redis
 published: '2023-09-11 15:38:59'
 poc: Not yet public

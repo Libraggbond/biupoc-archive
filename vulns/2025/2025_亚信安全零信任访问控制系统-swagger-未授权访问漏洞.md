@@ -3,6 +3,7 @@ title: 亚信安全零信任访问控制系统 swagger 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 亚信安全零信任访问控制系统
 published: '2025-02-06'
 poc: Not yet public

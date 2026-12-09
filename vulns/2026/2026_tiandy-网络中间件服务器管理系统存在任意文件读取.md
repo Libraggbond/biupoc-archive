@@ -3,6 +3,7 @@ title: Tiandy-网络中间件服务器管理系统存在任意文件读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: Tiandy网络中间件服务器管理系统
 published: '2026-05-14'
 poc: Not yet public

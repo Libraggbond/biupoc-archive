@@ -3,6 +3,7 @@ title: 'matomo-demo-csp-bypass: Content-Security-Policy Bypass - Matomo Demo'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: matomodemo
 published: '2025-08-01'
 poc: Public

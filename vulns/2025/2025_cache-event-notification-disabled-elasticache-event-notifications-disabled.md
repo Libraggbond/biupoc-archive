@@ -3,6 +3,7 @@ title: 'cache-event-notification-disabled: ElastiCache Event Notifications - Dis
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: cache event notification disabled
 published: '2025-08-01'
 poc: Public

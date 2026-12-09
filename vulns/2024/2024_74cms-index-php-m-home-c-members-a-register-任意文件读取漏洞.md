@@ -3,6 +3,7 @@ title: 74cms /index.php?m=Home&c=Members&a=register 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 74cms
 product: 74cms
 published: '2024-01-04'
 poc: Not yet public

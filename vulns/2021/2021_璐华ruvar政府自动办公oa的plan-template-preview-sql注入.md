@@ -3,6 +3,7 @@ title: 璐华ruvar政府自动办公oa的plan_template_preview-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 政府自动办公oa
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Netgear WN604 siteSurvey.php 未授权访问漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: netgear
 product: Netgear WN604
 published: '2024-07-30'
 poc: Not yet public

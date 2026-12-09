@@ -3,6 +3,7 @@ title: 九佳易 /Service/Ajax_XT.ashx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: 九佳易
 published: '2025-12-05'
 poc: Not yet public

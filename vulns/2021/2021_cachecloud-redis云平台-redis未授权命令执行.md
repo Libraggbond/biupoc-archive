@@ -3,6 +3,7 @@ title: CacheCloud redis云平台 redis未授权命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: redis
 product: CacheCloud
 published: '2021-12-30'
 poc: Not yet public

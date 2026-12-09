@@ -3,6 +3,7 @@ title: eLearningServer远程教育系统news.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: eLearningServer
 published: '2021-01-19'
 poc: Not yet public

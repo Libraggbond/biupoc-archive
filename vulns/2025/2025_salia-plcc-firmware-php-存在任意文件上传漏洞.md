@@ -3,6 +3,7 @@ title: Salia PLCC firmware.php 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: SaliaPLCCfirmware
 published: '2025-06-02'
 poc: Not yet public

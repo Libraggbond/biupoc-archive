@@ -3,6 +3,7 @@ title: 用友GRP-U8 pubDownTemplate 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 用友
 product: 用友GRP-U8
 published: '2024-05-09'
 poc: Not yet public

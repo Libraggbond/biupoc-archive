@@ -3,6 +3,7 @@ title: 'rails-history-exposure: Rails/Ruby Console History - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: rails history exposure
 published: '2026-01-08'
 poc: Public

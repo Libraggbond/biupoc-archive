@@ -3,6 +3,7 @@ title: 'impresspages-installer: ImpressPages Installer'
 cve: ''
 severity: 低危
 type: ''
+vendor: impresspages
 product: ImressPages Installer
 published: '2025-08-01'
 poc: Public

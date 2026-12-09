@@ -3,6 +3,7 @@ title: 'magento-config-disclosure: Magento Configuration Panel - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: magento
 product: Magento
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 金和C6 IncentivePlanFulfillAppprove sql注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 金和
 product: 金和C6
 published: '2025-02-24'
 poc: Not yet public

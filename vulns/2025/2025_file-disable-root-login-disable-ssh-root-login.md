@@ -3,6 +3,7 @@ title: 'file-disable-root-login: Disable SSH Root Login'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: file
 published: '2025-08-01'
 poc: Public

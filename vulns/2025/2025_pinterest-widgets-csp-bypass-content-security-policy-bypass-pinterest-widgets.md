@@ -3,6 +3,7 @@ title: 'pinterest-widgets-csp-bypass: Content-Security-Policy Bypass - Pinterest
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: PinterestWidgets
 published: '2025-08-01'
 poc: Public

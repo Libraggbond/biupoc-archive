@@ -3,6 +3,7 @@ title: 's3-versioning: S3 Bucket Versioning not Enabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: S3
 published: '2025-08-01'
 poc: Public

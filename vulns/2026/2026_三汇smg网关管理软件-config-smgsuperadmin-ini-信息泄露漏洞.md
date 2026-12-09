@@ -3,6 +3,7 @@ title: 三汇SMG网关管理软件 /Config/SMGSuperAdmin.ini 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 三汇SMG网关管理软件
 published: '2026-06-05'
 poc: Not yet public

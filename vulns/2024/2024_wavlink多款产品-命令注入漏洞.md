@@ -3,6 +3,7 @@ title: WAVLINK多款产品 命令注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: wavlink
 product: WAVLINK
 published: '2024-10-29'
 poc: Not yet public

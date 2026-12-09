@@ -3,6 +3,7 @@ title: 'e-mobile-6.0-client-rce: 泛微 e-Mobile 6.0 命令执行'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微e-Mobile
 published: '2025-08-01'
 poc: Public

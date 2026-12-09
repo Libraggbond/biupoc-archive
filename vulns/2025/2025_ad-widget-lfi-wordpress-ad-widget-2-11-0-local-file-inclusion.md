@@ -3,6 +3,7 @@ title: 'ad-widget-lfi: WordPress Ad Widget 2.11.0 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Ad Widget
 published: '2025-08-01'
 poc: Public

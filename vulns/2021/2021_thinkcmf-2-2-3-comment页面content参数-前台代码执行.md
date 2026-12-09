@@ -3,6 +3,7 @@ title: ThinkCMF 2.2.3 comment页面content参数-前台代码执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: ThinkCMF
 published: '2021-01-19'
 poc: Not yet public

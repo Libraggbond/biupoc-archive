@@ -3,6 +3,7 @@ title: 银河麒麟桌面操作系统的日志程序(kyseclogd)存在拒绝服�
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: 银河麒麟桌面操作系统
 published: '2024-05-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 同望科技股份有限公司信息化管理平台 OrgGetOwnerSettingIni
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 信息化管理平台
 published: '2025-03-05'
 poc: Not yet public

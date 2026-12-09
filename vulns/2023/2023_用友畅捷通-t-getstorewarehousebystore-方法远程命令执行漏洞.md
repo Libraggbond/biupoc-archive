@@ -3,6 +3,7 @@ title: 用友畅捷通 T+ GetStoreWarehouseByStore 方法远程命令执行漏�
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 用友
 product: 用友畅捷通T+
 published: '2023-08-11'
 poc: Public

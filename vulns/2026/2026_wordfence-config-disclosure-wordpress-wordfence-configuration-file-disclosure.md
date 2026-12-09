@@ -3,6 +3,7 @@ title: 'wordfence-config-disclosure: WordPress Wordfence - Configuration File Di
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Wordfence
 published: '2026-01-08'
 poc: Public

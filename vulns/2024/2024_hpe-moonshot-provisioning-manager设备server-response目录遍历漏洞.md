@@ -3,6 +3,7 @@ title: HPE Moonshot Provisioning Manager设备server_response目录遍历漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: ''
 product: HPE Moonshot Provisioning Manager
 published: '2024-06-13'
 poc: Not yet public

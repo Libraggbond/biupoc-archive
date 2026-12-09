@@ -3,6 +3,7 @@ title: IBM Security QRadar SIEM 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: IBM Security QRadar SIEM
 published: '2014-09-27'
 poc: Not yet public

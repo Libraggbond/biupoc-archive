@@ -3,6 +3,7 @@ title: 'smokeping-grapher: SmokePing Latency Page for Network Latency Grapher'
 cve: ''
 severity: 低危
 type: ''
+vendor: smokeping
 product: smoke ping grapher
 published: '2025-08-01'
 poc: Public

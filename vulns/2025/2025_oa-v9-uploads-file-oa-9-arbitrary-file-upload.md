@@ -3,6 +3,7 @@ title: 'oa-v9-uploads-file: OA 9 - Arbitrary File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OA 9
 published: '2025-08-01'
 poc: Public

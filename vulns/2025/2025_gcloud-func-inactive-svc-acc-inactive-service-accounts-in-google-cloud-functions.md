@@ -3,6 +3,7 @@ title: 'gcloud-func-inactive-svc-acc: Inactive Service Accounts in Google Cloud 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: g cloud func inactive svc acc
 published: '2025-08-01'
 poc: Public

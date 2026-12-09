@@ -5,6 +5,7 @@ title: 'ASUS Armoury Crate & Aura Creator Installer之ROG Live Service - Imprope
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS Armoury Crate Aura Creator Installer ROG Live Service
 published: ''
 poc: Not yet public

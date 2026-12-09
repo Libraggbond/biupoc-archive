@@ -3,6 +3,7 @@ title: TP-Link AC1350 profile 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: tp-link
 product: TP-Link AC1350
 published: '2024-06-06'
 poc: Not yet public

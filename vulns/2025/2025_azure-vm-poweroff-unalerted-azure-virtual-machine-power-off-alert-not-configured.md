@@ -3,6 +3,7 @@ title: 'azure-vm-poweroff-unalerted: Azure Virtual Machine Power Off Alert Not C
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Virtual Machine
 published: '2025-08-01'
 poc: Public

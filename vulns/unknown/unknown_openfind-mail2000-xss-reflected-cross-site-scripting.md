@@ -3,6 +3,7 @@ title: Openfind Mail2000 - XSS (Reflected Cross-site scripting)
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Openfind Mail2000
 published: ''
 poc: Not yet public

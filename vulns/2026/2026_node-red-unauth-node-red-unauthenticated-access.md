@@ -3,6 +3,7 @@ title: 'node-red-unauth: Node-RED - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Node-RED
 published: '2026-04-09'
 poc: Public

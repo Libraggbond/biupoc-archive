@@ -3,6 +3,7 @@ title: Pivotal Spring Web Flow远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: spring
 product: Pivotal Spring Web Flow
 published: '2017-06-13'
 poc: Not yet public

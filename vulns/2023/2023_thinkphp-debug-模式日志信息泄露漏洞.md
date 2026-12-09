@@ -3,6 +3,7 @@ title: ThinkPHP Debug 模式日志信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: php
 product: PHP
 published: '2023-03-22'
 poc: Not yet public

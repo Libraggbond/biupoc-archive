@@ -3,6 +3,7 @@ title: 'php-debugbar-exposure: Php Debug Bar - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: php debug bar
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Coremail 邮件系统 mailsms 模块敏感信息泄露致任意用户登�
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: Coremail
 published: '2019-06-15'
 poc: Not yet public

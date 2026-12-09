@@ -3,6 +3,7 @@ title: HIKVISION 视频编码设备接入网关 存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: hikvision
 product: HIKVISION
 published: '2021-08-09'
 poc: Not yet public

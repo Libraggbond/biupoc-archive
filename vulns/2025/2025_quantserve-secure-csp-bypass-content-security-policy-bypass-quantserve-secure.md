@@ -3,6 +3,7 @@ title: 'quantserve-secure-csp-bypass: Content-Security-Policy Bypass - Quantserv
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Quantserve Secure
 published: '2025-08-01'
 poc: Public

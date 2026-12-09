@@ -3,6 +3,7 @@ title: 'icinga-dashboard-exposure: Icinga Exposed Dashboard'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Icinga Dashboard
 published: '2026-01-16'
 poc: Public

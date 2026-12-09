@@ -3,6 +3,7 @@ title: 宝兰德BES中间件registerComUserForwad接口存在远程代码执行�
 cve: ''
 severity: 严重
 type: OGNL表达式注入
+vendor: ''
 product: 宝兰德BES中间件
 published: '2026-05-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'theia-lfi-to-rce: Eclipse Theia IDE - LFI to RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Eclipse Theia IDE
 published: '2026-01-24'
 poc: Public

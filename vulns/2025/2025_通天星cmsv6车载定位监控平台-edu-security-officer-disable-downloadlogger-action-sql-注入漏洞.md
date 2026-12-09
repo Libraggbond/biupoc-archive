@@ -3,6 +3,7 @@ title: 通天星CMSV6车载定位监控平台 /edu_security_officer/disable;down
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: ''
 product: 通天星CMS
 published: '2025-11-14'
 poc: Not yet public

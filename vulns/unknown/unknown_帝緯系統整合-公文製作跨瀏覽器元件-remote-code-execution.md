@@ -3,6 +3,7 @@ title: 帝緯系統整合｜公文製作跨瀏覽器元件 - Remote Code Executi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 帝緯系統整合公文製作跨瀏覽器元件
 published: ''
 poc: Not yet public

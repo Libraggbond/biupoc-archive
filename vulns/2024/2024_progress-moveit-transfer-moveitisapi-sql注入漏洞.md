@@ -3,6 +3,7 @@ title: Progress MOVEit Transfer moveitisapi SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Progress MOVEit Transfer
 published: '2024-02-07'
 poc: Not yet public

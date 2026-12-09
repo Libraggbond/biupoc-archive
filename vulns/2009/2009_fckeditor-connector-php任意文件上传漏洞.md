@@ -3,6 +3,7 @@ title: FCKeditor connector.php任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: FCKeditor
 published: '2009-02-20'
 poc: Not yet public

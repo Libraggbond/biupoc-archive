@@ -3,6 +3,7 @@ title: 大华-DSS /portal/attachment_clearTempFile.action SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,HW-2024
+vendor: 大华
 product: 大华DSS
 published: '2024-08-13'
 poc: Not yet public

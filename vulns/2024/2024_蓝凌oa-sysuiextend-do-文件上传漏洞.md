@@ -3,6 +3,7 @@ title: 蓝凌OA sysUiExtend.do 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2024-07-10'
 poc: Not yet public

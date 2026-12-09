@@ -3,6 +3,7 @@ title: 'wowcms-installer: WoW CMS Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wowcmsinstaller
 published: '2025-08-01'
 poc: Public

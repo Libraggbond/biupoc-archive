@@ -3,6 +3,7 @@ title: 泛微E-cology10 getEmDsList 敏感信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 泛微
 product: 泛微E-cology10
 published: '2026-03-20'
 poc: Not yet public

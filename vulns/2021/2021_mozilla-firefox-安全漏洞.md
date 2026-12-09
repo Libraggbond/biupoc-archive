@@ -3,6 +3,7 @@ title: Mozilla Firefox 安全漏洞
 cve: ''
 severity: 高危
 type: 越界写入
+vendor: ''
 product: firefox
 published: '2021-01-08'
 poc: Not yet public

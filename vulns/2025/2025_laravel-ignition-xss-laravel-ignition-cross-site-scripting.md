@@ -3,6 +3,7 @@ title: 'laravel-ignition-xss: Laravel Ignition - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: Laravel Ignition
 published: '2025-08-01'
 poc: Public

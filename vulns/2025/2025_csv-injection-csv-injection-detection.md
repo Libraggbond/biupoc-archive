@@ -3,6 +3,7 @@ title: 'csv-injection: CSV Injection Detection'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: csv
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Wookteam系统 searchinfo 接口存在未授权SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: WookTeam
 published: '2024-08-09'
 poc: Not yet public

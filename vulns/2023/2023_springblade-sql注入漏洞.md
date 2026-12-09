@@ -3,6 +3,7 @@ title: SpringBlade SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: spring
 product: SpringBlade
 published: '2023-08-30'
 poc: Not yet public

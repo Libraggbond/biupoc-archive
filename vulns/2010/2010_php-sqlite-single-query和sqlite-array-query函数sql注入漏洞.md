@@ -3,6 +3,7 @@ title: PHP sqlite_single_query和sqlite_array_query函数SQL注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: php
 product: PHP
 published: '2010-05-08'
 poc: Not yet public

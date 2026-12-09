@@ -3,6 +3,7 @@ title: 禅道项目管理系统 api-getModel-file-parseCSV-fileName 参数存在
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 禅道
 product: 禅道项目管理系统
 published: '2023-03-24'
 poc: Not yet public

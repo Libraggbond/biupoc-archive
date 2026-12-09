@@ -3,6 +3,7 @@ title: 明腾CMS /index.php 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露,AI
+vendor: ''
 product: 明腾CMS
 published: '2025-03-21'
 poc: Not yet public

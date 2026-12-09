@@ -3,6 +3,7 @@ title: 'atom-sync-remote: Atom Synchronization Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: atom sync remote
 published: '2025-08-01'
 poc: Public

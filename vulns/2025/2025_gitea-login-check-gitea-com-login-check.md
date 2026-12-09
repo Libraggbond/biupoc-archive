@@ -3,6 +3,7 @@ title: 'gitea-login-check: gitea.com Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: gitea
 product: gitea
 published: '2025-08-01'
 poc: Public

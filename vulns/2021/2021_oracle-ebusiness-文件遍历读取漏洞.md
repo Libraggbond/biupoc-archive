@@ -3,6 +3,7 @@ title: Oracle EBusiness-文件遍历读取漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: oracle
 product: Oracle
 published: '2021-01-19'
 poc: Not yet public

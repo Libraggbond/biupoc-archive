@@ -3,6 +3,7 @@ title: Chakra 脚本引擎内存损坏漏洞
 cve: ''
 severity: 高危
 type: 越界写入
+vendor: ''
 product: edge
 published: '2018-12-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-jetpack-ssrf: Wordpress Jetpack plugin - Server Side Request Forgery'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: Wordpress Jetpack
 published: '2026-01-09'
 poc: Public

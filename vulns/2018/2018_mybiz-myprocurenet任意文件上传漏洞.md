@@ -3,6 +3,7 @@ title: MyBiz MyProcureNet任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: MyBiz MyProcureNet
 published: '2018-05-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'squid-analysis-report-generator: Squid Analysis Report Generator'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Squid Analysis Report Generator
 published: '2025-08-01'
 poc: Public

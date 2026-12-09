@@ -3,6 +3,7 @@ title: 金和OA /c6/JHSoft.Web.CustomQuery/UploadFileDownLoadnew.aspx 文件读�
 cve: ''
 severity: 中危
 type: 文件读取,HW-2024
+vendor: 金和
 product: 金和OA
 published: '2024-08-13'
 poc: Not yet public

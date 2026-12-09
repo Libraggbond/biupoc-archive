@@ -3,6 +3,7 @@ title: 'nsfocus-sas-exec-rce: 绿盟 SAS堡垒机 Exec 远程命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 绿盟
 product: nsfocus SAS堡垒机
 published: '2025-08-01'
 poc: Public

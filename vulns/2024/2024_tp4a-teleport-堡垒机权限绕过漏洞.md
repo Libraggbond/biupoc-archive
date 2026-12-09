@@ -3,6 +3,7 @@ title: Tp4a TELEPORT 堡垒机权限绕过漏洞
 cve: ''
 severity: 严重
 type: 鉴权绕过
+vendor: ''
 product: Teleport
 published: '2024-10-25'
 poc: Not yet public

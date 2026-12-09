@@ -3,6 +3,7 @@ title: 'wp-the-events-calendar-fpd: WordPress The Events Calendar - Full Path Di
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WordPress The Events Calendar
 published: '2026-01-08'
 poc: Public

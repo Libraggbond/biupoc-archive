@@ -3,6 +3,7 @@ title: 'baiteng-customer-relationship-system-weak-password: 百腾客户关系�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 百腾客户关系系统
 published: '2025-08-01'
 poc: Public

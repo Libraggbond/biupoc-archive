@@ -3,6 +3,7 @@ title: 'inspur-clusterengine-default-login: Inspur Clusterengine 4 - Default Adm
 cve: ''
 severity: 高危
 type: ''
+vendor: inspur
 product: Inspur Clusterengine 4
 published: '2025-08-01'
 poc: Public

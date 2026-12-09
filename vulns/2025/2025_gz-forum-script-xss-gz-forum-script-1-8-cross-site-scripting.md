@@ -3,6 +3,7 @@ title: 'gz-forum-script-xss: GZ Forum Script 1.8 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: GZ Forum Script
 published: '2025-08-01'
 poc: Public

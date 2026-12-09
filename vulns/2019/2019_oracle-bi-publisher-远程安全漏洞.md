@@ -3,6 +3,7 @@ title: Oracle BI Publisher 远程安全漏洞
 cve: ''
 severity: 高危
 type: 代码问题
+vendor: oracle
 product: business_intelligence_publisher
 published: '2019-04-24'
 poc: Not yet public

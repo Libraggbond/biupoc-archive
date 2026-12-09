@@ -3,6 +3,7 @@ title: WordPress /superstorefinder-wp/ssf-wp-admin/pages/import.php 任意文件
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: wordpress
 product: WordPress
 published: '2024-06-06'
 poc: Not yet public

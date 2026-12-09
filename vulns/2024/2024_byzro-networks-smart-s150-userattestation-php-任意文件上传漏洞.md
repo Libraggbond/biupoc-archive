@@ -3,6 +3,7 @@ title: Byzro Networks Smart S150 userattestation.php 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: Byzro Networks Smart S150
 published: '2024-06-21'
 poc: Not yet public

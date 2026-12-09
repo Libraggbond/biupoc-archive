@@ -3,6 +3,7 @@ title: 广联达-Linkworks 协同办公管理平台 GetUserByEmployeeCode 文件
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 广联达
 product: 广联达Linkworks协同办公管理平台
 published: '2023-07-06'
 poc: Not yet public

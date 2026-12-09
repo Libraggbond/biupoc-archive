@@ -3,6 +3,7 @@ title: 'ilias-default-login: ILIAS LMS - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: ilias
 product: ILIAS LMS
 published: '2026-04-09'
 poc: Public

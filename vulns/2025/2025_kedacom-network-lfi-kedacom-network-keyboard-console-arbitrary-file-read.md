@@ -3,6 +3,7 @@ title: 'kedacom-network-lfi: Kedacom Network Keyboard Console - Arbitrary File R
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Kedacom Network Keyboard Console
 published: '2025-08-01'
 poc: Public

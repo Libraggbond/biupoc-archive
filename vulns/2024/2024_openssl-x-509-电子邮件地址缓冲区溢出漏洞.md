@@ -3,6 +3,7 @@ title: OpenSSL x.509 电子邮件地址缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: ssl
 published: '2024-02-22'
 poc: Not yet public

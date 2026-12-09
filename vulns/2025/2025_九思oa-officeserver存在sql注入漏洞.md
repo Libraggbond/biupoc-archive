@@ -3,6 +3,7 @@ title: 九思OA OfficeServer存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 九思
 product: 九思OA
 published: '2025-06-03'
 poc: Not yet public

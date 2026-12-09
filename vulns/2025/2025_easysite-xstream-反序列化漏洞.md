@@ -3,6 +3,7 @@ title: EasySite Xstream 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: xstream_project
 product: XStream
 published: '2025-07-04 10:38:08'
 poc: Not yet public

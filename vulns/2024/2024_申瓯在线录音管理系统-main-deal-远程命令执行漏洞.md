@@ -3,6 +3,7 @@ title: 申瓯在线录音管理系统 /main/deal 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 申瓯
 published: '2024-05-09 18:34:56'
 poc: Public

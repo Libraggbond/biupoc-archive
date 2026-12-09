@@ -3,6 +3,7 @@ title: 'jetbrains-takeover: Jetbrains Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: jetbrains
 product: Jetbrains
 published: '2025-08-01'
 poc: Public

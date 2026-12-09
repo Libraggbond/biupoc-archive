@@ -3,6 +3,7 @@ title: Symantec Web Gateway任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Symantec Web Gateway
 published: '2012-05-22'
 poc: Not yet public

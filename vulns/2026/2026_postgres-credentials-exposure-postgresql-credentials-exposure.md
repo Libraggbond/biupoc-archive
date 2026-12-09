@@ -3,6 +3,7 @@ title: 'postgres-credentials-exposure: PostgreSQL Credentials - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: PostgreSQL
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 图创图书馆集群管理系统SSOServlet 未授权访问漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: 图创图书馆集群管理系统
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友ISM-XSS漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: 用友
 product: 用友
 published: '2021-01-19'
 poc: Not yet public

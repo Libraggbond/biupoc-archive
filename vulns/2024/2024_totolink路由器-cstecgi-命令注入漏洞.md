@@ -3,6 +3,7 @@ title: TOTOLINK路由器 cstecgi 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: totolink
 product: TOTOLINK
 published: '2024-06-28'
 poc: Not yet public

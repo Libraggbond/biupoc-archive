@@ -3,6 +3,7 @@ title: RV320 config.exp 信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: RV320
 published: '2023-06-06'
 poc: Not yet public

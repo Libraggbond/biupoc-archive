@@ -3,6 +3,7 @@ title: Http File Server 2.3m Build 300 缓冲区溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: HTTP
 published: '2024-03-29'
 poc: Not yet public

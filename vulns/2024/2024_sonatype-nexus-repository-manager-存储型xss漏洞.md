@@ -3,6 +3,7 @@ title: Sonatype Nexus Repository Manager 存储型XSS漏洞
 cve: ''
 severity: ''
 type: XSS
+vendor: sonatype
 product: Sonatype Nexus Repository
 published: '2024-04-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 安恒明御堡垒机 /service/ 任意用户注册漏洞
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: 安恒
 product: 安恒明御堡垒机
 published: '2023-08-11'
 poc: Not yet public

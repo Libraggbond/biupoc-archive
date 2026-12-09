@@ -3,6 +3,7 @@ title: SysAid Help Desk 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: sysaid
 product: SysAid
 published: '2015-06-08'
 poc: Not yet public

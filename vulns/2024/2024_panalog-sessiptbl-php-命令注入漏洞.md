@@ -3,6 +3,7 @@ title: Panalog sessiptbl.php 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Panalog
 published: '2024-07-18'
 poc: Not yet public

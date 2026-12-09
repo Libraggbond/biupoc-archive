@@ -3,6 +3,7 @@ title: Belkin无线路由器langchg.cgi页面-泄漏管理密码
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: Belkin
 published: '2021-01-19'
 poc: Not yet public

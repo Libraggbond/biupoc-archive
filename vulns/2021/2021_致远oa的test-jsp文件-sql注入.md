@@ -3,6 +3,7 @@ title: 致远OA的test.jsp文件-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 致远
 product: 致远OA
 published: '2021-01-19'
 poc: Not yet public

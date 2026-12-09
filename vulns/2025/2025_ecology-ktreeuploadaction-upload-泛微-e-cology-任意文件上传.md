@@ -3,6 +3,7 @@ title: 'ecology-ktreeuploadaction-upload: 泛微 e-cology 任意文件上传'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微e-cology
 published: '2025-09-01'
 poc: Not yet public

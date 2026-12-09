@@ -3,6 +3,7 @@ title: 上海建业信息科技 章管家 uploadFileByChunks.htm 需授权 任�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 章管家
 published: '2024-08-05'
 poc: Not yet public

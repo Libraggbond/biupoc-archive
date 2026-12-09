@@ -3,6 +3,7 @@ title: 'nacos-config-server-sql-inject: Naocos Config Server SQL injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: nacos
 product: Nacos Config Server
 published: '2025-08-01'
 poc: Public

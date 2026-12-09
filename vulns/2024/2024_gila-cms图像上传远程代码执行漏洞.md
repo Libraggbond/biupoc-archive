@@ -3,6 +3,7 @@ title: Gila CMS图像上传远程代码执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Gila CMS
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 关于用友GRP-U8Cloud产品getBudgetReleaseProjectList及U8AppProxy及f
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8Cloud
 published: '2026-07-17'
 poc: Not yet public

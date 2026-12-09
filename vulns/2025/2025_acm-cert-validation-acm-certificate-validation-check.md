@@ -3,6 +3,7 @@ title: 'acm-cert-validation: ACM Certificate Validation Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ACM Cert Validation
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 泛微E-Office /group_xml.php 路径存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 泛微
 product: 泛微E-Office
 published: '2023-03-27 17:42:28'
 poc: Not yet public

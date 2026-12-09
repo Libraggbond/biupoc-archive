@@ -3,6 +3,7 @@ title: Proxmox VE身份认证绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: ''
 published: '2026-09-03 16:28:52'
 poc: Not yet public

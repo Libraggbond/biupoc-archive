@@ -3,6 +3,7 @@ title: Microsoft Visual Studio Code Markdown Preview Enhanced扩展命令注入�
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Microsoft Visual Studio Code Markdown Preview Enhanced
 published: '2024-02-22'
 poc: Not yet public

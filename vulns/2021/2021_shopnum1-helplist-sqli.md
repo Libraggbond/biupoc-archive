@@ -3,6 +3,7 @@ title: ShopNum1_HelpList_sqli
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SHOP++
 published: '2021-01-19'
 poc: Not yet public

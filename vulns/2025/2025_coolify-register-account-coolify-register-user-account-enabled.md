@@ -3,6 +3,7 @@ title: 'coolify-register-account: Coolify Register User Account - Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: coolify-register-account
 published: '2025-08-01'
 poc: Public

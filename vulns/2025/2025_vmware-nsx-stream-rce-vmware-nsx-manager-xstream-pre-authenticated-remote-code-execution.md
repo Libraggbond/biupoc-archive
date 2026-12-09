@@ -3,6 +3,7 @@ title: 'vmware-nsx-stream-rce: VMware NSX Manager XStream Pre-authenticated Remo
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: VMware NSX
 published: '2025-08-01'
 poc: Public

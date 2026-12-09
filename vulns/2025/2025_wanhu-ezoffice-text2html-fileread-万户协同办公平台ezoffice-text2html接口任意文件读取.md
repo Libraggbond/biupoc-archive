@@ -3,6 +3,7 @@ title: 'wanhu-ezoffice-text2html-fileread: 万户协同办公平台ezoffice text
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: wanhu-ezoffice
 published: '2025-08-01'
 poc: Public

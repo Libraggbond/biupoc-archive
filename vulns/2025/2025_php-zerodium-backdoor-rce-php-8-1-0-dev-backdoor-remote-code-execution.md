@@ -3,6 +3,7 @@ title: 'php-zerodium-backdoor-rce: PHP 8.1.0-dev - Backdoor Remote Code Executio
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: php zerodium backdoor rce
 published: '2025-08-01'
 poc: Public

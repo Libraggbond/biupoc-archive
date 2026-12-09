@@ -3,6 +3,7 @@ title: JimuReport /jmreport/dict/list 存在权限管理不当漏洞
 cve: ''
 severity: 严重
 type: 越权访问
+vendor: ''
 product: JimuReport
 published: '2024-09-12'
 poc: Not yet public

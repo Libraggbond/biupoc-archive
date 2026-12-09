@@ -3,6 +3,7 @@ title: 亿邮eYou系统storage_explore.php-执行系统命令
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 亿邮eYou系统
 published: '2021-01-19'
 poc: Not yet public

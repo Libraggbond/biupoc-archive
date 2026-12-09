@@ -3,6 +3,7 @@ title: 九思OA /jsoa/services/AppService.AppServiceHttpSoap12Endpoint/ XML 外�
 cve: ''
 severity: 高危
 type: XML外部实体注入,HW-2025
+vendor: 九思
 product: 九思OA
 published: '2025-07-08'
 poc: Not yet public

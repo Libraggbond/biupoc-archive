@@ -3,6 +3,7 @@ title: 'cloudflare-challenges-csp-bypass: Content-Security-Policy Bypass - Cloud
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: cloudflare challenges
 published: '2025-08-01'
 poc: Public

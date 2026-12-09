@@ -3,6 +3,7 @@ title: 百卓Patflow showuser.php 后台SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 百卓Patflow
 published: '2025-07-14 17:07:12'
 poc: Not yet public

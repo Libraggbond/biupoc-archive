@@ -3,6 +3,7 @@ title: 360新天擎系统 LoginCheck 登录绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: 360新天擎系统
 published: '2021-09-28'
 poc: Not yet public

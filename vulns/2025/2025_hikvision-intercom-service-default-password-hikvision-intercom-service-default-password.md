@@ -3,6 +3,7 @@ title: 'hikvision-intercom-service-default-password: Hikvision Intercom Service 
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: Hikvision Intercom Service
 published: '2025-08-01'
 poc: Public

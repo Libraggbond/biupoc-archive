@@ -3,6 +3,7 @@ title: 孚盟云CRM upload.ashx 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2025-08-28'
 poc: Not yet public

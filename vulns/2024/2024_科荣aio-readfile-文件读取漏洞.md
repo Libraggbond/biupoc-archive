@@ -3,6 +3,7 @@ title: 科荣AIO /ReadFile 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 科荣AIO
 published: '2024-11-08'
 poc: Not yet public

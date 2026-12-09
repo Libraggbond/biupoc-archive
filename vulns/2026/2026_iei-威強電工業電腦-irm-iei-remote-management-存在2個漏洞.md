@@ -3,6 +3,7 @@ title: IEI 威強電工業電腦｜iRM-IEI Remote Management - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IEI iRM-IEI Remote Management
 published: '2026-06-12'
 poc: Not yet public

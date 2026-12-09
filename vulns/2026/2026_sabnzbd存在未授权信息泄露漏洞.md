@@ -3,6 +3,7 @@ title: SABnzbd存在未授权信息泄露漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: sabnzbd
 product: SABnzbd
 published: '2026-04-08'
 poc: Not yet public

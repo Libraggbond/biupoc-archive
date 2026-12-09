@@ -3,6 +3,7 @@ title: LanDe Network O2oa 安全漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: zoneland
 product: O2oa
 published: '2022-02-22'
 poc: Not yet public

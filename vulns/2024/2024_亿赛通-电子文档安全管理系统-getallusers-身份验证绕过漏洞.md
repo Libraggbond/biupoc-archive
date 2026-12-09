@@ -3,6 +3,7 @@ title: 亿赛通 电子文档安全管理系统 getAllUsers 身份验证绕过�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-08-21'
 poc: Not yet public

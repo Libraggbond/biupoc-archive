@@ -3,6 +3,7 @@ title: HealthOne 医院信息集成平台 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: HealthOne医院信息集成平台
 published: '2024-03-01'
 poc: Not yet public

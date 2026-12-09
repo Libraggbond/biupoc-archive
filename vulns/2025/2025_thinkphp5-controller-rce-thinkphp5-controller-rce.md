@@ -3,6 +3,7 @@ title: 'thinkphp5-controller-rce: thinkphp5-controller-rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: thinkphp5
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Spring Cloud Data Flow 反序列化漏洞 可导致代码执行
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: spring
 product: Spring Cloud Data Flow
 published: '2024-09-20'
 poc: Not yet public

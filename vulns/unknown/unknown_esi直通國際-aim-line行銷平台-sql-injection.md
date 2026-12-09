@@ -3,6 +3,7 @@ title: ESi直通國際 AIM LINE行銷平台 - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ESi直通國際AIM LINE行銷平台
 published: ''
 poc: Not yet public

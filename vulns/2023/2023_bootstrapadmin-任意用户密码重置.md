@@ -3,6 +3,7 @@ title: BootstrapAdmin 任意用户密码重置
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: BootstrapAdmin
 published: '2023-05-26'
 poc: Not yet public

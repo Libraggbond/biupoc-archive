@@ -3,6 +3,7 @@ title: Chromium libxslt XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: ''
 product: Chromium libxslt
 published: '2023-08-18 22:33:54'
 poc: Not yet public

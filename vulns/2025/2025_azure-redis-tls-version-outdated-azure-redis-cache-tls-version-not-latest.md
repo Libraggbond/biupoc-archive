@@ -3,6 +3,7 @@ title: 'azure-redis-tls-version-outdated: Azure Redis Cache TLS Version Not Late
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Redis Cache
 published: '2025-08-01'
 poc: Public

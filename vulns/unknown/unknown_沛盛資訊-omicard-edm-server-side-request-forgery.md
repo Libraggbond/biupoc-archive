@@ -3,6 +3,7 @@ title: 沛盛資訊 OMICARD EDM - Server-Side Request Forgery
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 沛盛資訊OMICARD EDM
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Toshiba TopAccess /contentwebserver 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: Toshiba TopAccess
 published: '2026-04-17'
 poc: Not yet public

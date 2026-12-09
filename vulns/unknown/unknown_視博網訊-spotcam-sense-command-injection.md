@@ -3,6 +3,7 @@ title: 視博網訊 SpotCam Sense - Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 視博網訊SpotCam Sense
 published: ''
 poc: Not yet public

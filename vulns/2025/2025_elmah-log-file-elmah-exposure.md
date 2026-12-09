@@ -3,6 +3,7 @@ title: 'elmah-log-file: ELMAH Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: elmah-log-file
 published: '2025-08-01'
 poc: Public

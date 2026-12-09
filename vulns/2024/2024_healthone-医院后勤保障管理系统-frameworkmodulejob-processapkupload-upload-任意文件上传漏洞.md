@@ -3,6 +3,7 @@ title: HealthOne-医院后勤保障管理系统 frameworkModuleJob.processApkUpl
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: HealthOne
 published: '2024-04-19'
 poc: Public

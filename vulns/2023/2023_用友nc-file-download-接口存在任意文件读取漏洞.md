@@ -3,6 +3,7 @@ title: 用友NC /file/download 接口存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 用友
 product: 用友NC
 published: '2023-10-09'
 poc: Not yet public

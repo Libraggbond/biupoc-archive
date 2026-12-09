@@ -3,6 +3,7 @@ title: Delta Electronics InfraSuite设备反序列化漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Delta Electronics InfraSuite
 published: '2024-02-07'
 poc: Not yet public

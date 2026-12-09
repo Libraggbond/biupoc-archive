@@ -3,6 +3,7 @@ title: 万户OA graph_include.jsp SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 万户
 product: Wanhu OA
 published: '2024-08-08'
 poc: Not yet public

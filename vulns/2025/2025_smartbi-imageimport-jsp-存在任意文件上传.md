@@ -3,6 +3,7 @@ title: Smartbi /imageimport.jsp 存在任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: smartbi
 product: Smartbi
 published: '2025-09-03'
 poc: Public

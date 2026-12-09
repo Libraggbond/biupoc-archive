@@ -3,6 +3,7 @@ title: 'netflow-default-login: Netflow Analyzer - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: zohocorp
 product: Netflow Analyzer
 published: '2025-08-01'
 poc: Public

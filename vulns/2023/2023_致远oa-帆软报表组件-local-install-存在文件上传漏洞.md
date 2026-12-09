@@ -3,6 +3,7 @@ title: 致远OA 帆软报表组件 local_install 存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2023-01-06'
 poc: Not yet public

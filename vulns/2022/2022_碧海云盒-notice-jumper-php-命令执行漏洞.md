@@ -3,6 +3,7 @@ title: 碧海云盒 /notice/jumper.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 碧海云盒
 published: '2022-06-24'
 poc: Not yet public

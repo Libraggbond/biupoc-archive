@@ -3,6 +3,7 @@ title: 美特CRM /mobile/mobileupload.jsp 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传,HW-2025
+vendor: 美特
 product: 美特CRM
 published: '2025-07-14'
 poc: Not yet public

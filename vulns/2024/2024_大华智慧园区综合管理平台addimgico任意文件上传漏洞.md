@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台addImgIco任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2024-02-07'
 poc: Not yet public

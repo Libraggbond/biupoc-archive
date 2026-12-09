@@ -3,6 +3,7 @@ title: Microsoft Windows Internet Information Services 安全漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: microsoft
 product: windows_server_2019
 published: '2023-05-31'
 poc: Not yet public

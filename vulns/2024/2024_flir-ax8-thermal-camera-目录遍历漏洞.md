@@ -3,6 +3,7 @@ title: FLIR AX8 Thermal Camera 目录遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: FLIR AX8 Thermal Camera
 published: '2024-02-22'
 poc: Not yet public

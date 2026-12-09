@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统asign存在fastjson反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-08-13'
 poc: Public

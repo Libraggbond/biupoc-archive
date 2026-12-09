@@ -3,6 +3,7 @@ title: 'yonyou-uploadicon-do-fileupload: 用友移动系统管理uploadIcon.do�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou-uploadicon-do-fileupload
 published: '2025-09-01'
 poc: Not yet public

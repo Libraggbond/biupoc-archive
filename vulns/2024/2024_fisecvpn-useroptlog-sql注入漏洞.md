@@ -3,6 +3,7 @@ title: FisecVPN userOptLog SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: FisecVPN
 published: '2024-12-23'
 poc: Not yet public

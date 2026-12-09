@@ -3,6 +3,7 @@ title: ASUS VivoMini/Mini PC - improper input validation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS VivoMini Mini PC
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 天融信VPN系统topsvcifsprf 命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 天融信
 product: 天融信VPN系统
 published: '2021-09-27'
 poc: Not yet public

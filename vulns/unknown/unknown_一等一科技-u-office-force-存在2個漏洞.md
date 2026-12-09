@@ -3,6 +3,7 @@ title: 一等一科技｜U-Office Force - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: U-Office Force
 published: ''
 poc: Not yet public

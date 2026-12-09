@@ -3,6 +3,7 @@ title: 电信网关配置管理系统 /manager/teletext/material/rewrite.php 文
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 电信网关配置管理系统
 published: '2024-05-31'
 poc: Not yet public

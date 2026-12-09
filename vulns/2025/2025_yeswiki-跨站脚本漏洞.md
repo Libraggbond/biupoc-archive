@@ -3,6 +3,7 @@ title: YesWiki 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: yeswiki
 product: YesWiki
 published: '2025-05-02'
 poc: Not yet public

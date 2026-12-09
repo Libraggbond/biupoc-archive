@@ -3,6 +3,7 @@ title: 蓝凌OA /sys/webservice/sysNotifyTodoWebServiceEkpj 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,AI
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2025-02-24'
 poc: Not yet public

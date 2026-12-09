@@ -3,6 +3,7 @@ title: 关于U9 cloud智能工厂默认配置修改的公告
 cve: ''
 severity: 中危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2024-09-05'
 poc: Not yet public

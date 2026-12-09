@@ -3,6 +3,7 @@ title: 'python-requirements-disclosure: Python Requirements File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Python Requirements
 published: '2026-01-08'
 poc: Public

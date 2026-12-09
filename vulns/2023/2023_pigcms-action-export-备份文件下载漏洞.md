@@ -3,6 +3,7 @@ title: PigCMS action_export 备份文件下载漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: PigCMS
 published: '2023-08-25'
 poc: Not yet public

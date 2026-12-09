@@ -3,6 +3,7 @@ title: 中成科信票务管理平台 UploadHandler.ashx 任意文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 中成科信票务管理平台
 published: '2024-11-18'
 poc: Public

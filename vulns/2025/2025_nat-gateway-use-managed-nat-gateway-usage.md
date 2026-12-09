@@ -3,6 +3,7 @@ title: 'nat-gateway-use: Managed NAT Gateway Usage'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Nat Gateway Use
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Alibaba Fastjson 不安全的反序列化漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: 阿里云
 product: JSON
 published: '2024-02-22'
 poc: Not yet public

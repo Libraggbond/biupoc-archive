@@ -3,6 +3,7 @@ title: Cisco Adaptive Security Appliance CLI 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: cisco
 product: Cisco Adaptive Security Appliance
 published: '2016-08-19'
 poc: Not yet public

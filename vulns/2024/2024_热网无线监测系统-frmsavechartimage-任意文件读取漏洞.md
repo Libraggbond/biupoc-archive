@@ -3,6 +3,7 @@ title: 热网无线监测系统 frmSaveChartImage 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 热网无线监测系统
 published: '2024-08-01'
 poc: Not yet public

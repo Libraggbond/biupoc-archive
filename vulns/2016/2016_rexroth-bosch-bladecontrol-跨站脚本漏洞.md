@@ -3,6 +3,7 @@ title: Rexroth Bosch BLADEcontrol 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Rexroth Bosch BLADEcontrol
 published: '2016-07-06'
 poc: Not yet public

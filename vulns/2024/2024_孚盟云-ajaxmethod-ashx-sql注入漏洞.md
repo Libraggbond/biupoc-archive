@@ -3,6 +3,7 @@ title: 孚盟云 AjaxMethod.ashx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 孚盟云
 product: 孚盟云
 published: '2024-08-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 微力同步 /rest/f/api/resources/f96956469e7be39d 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 微力同步
 published: '2026-01-09'
 poc: Not yet public

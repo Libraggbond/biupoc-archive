@@ -3,6 +3,7 @@ title: Grafana piechart-panel 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: grafana
 product: Grafana
 published: '2020-05-25'
 poc: Not yet public

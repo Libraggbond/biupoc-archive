@@ -3,6 +3,7 @@ title: Cloudlog /index.php/oqrs/request_form SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: magicbug
 product: Cloudlog
 published: '2024-12-06'
 poc: Not yet public

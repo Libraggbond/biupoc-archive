@@ -3,6 +3,7 @@ title: PaperCut NG SetupCompleted 认证绕过漏洞 (代码执行)
 cve: ''
 severity: 高危
 type: ''
+vendor: papercut
 product: PaperCut NG
 published: '2024-02-07'
 poc: Not yet public

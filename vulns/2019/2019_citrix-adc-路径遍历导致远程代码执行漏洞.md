@@ -3,6 +3,7 @@ title: Citrix ADC 路径遍历导致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 路径遍历
+vendor: citrix
 product: Citrix ADC
 published: '2019-12-27'
 poc: Not yet public

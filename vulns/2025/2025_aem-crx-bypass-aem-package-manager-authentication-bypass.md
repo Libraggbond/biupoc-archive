@@ -3,6 +3,7 @@ title: 'aem-crx-bypass: AEM Package Manager - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: adobe
 product: aem crx bypass
 published: '2025-08-01'
 poc: Public

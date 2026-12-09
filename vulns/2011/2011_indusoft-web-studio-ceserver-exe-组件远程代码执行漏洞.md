@@ -3,6 +3,7 @@ title: InduSoft Web Studio ‘CEServer.exe’ 组件远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: InduSoft Web Studio
 published: '2011-12-05'
 poc: Not yet public

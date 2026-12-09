@@ -3,6 +3,7 @@ title: 弘景 HCM /servlet/DisplayExcelCustomReport 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2023
+vendor: ''
 product: 弘景HCM
 published: '2024-07-10'
 poc: Not yet public

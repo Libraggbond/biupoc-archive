@@ -3,6 +3,7 @@ title: Apache Tomcat 资源分配控制不当漏洞 可致拒绝服务
 cve: ''
 severity: 高危
 type: 其它
+vendor: apache
 product: Apache Tomcat
 published: '2024-09-24'
 poc: Not yet public

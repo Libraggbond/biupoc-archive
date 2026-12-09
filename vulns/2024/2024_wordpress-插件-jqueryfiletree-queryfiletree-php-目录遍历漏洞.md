@@ -3,6 +3,7 @@ title: WordPress 插件 jqueryFileTree queryFileTree.php 目录遍历漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: wordpress
 product: WordPress
 published: '2024-05-31'
 poc: Not yet public

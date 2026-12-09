@@ -3,6 +3,7 @@ title: 'stack-notification-disabled: CloudFormation Stack Notification - Disable
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: 未提取到有效的软件名称
 published: '2025-08-01'
 poc: Public

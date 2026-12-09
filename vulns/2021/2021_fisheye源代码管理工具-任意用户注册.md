@@ -3,6 +3,7 @@ title: FishEye源代码管理工具-任意用户注册
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: ''
 product: FishEye源代码管理工具
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jira-setup: Atlassian JIRA Setup - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: Atlassian JIRA Setup
 published: '2025-08-01'
 poc: Public

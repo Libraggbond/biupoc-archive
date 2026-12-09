@@ -3,6 +3,7 @@ title: 'eaa-fileread: EAA 益和应用接入系统任意文件读取'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EAA益和应用接入系统
 published: '2025-09-01'
 poc: Not yet public

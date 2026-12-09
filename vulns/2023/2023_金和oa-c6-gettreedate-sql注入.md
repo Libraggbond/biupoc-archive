@@ -3,6 +3,7 @@ title: 金和OA-C6-getTreeDate-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2023-07-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'generic-windows-lfi: Windows - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: generic-windows-lfi
 published: '2025-08-01'
 poc: Public

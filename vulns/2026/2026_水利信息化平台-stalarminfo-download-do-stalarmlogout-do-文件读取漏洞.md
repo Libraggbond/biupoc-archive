@@ -3,6 +3,7 @@ title: 水利信息化平台 /stAlarmInfo/download.do;stAlarmlogout.do 文件读
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 水利信息化平台
 published: '2026-06-05'
 poc: Not yet public

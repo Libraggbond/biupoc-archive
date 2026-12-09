@@ -3,6 +3,7 @@ title: URVE Web Manager download.php文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: URVE Web Manager
 published: '2022-07-13'
 poc: Not yet public

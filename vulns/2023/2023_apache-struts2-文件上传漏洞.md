@@ -3,6 +3,7 @@ title: Apache Struts2 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: apache
 product: Apache Struts2
 published: '2023-12-08'
 poc: Not yet public

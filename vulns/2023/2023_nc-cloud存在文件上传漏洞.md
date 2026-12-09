@@ -3,6 +3,7 @@ title: NC-Cloud存在文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: NC-Cloud
 published: '2023-11-20'
 poc: Not yet public

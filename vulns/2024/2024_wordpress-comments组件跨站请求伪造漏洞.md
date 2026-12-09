@@ -3,6 +3,7 @@ title: WordPress Comments组件跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-07'
 poc: Not yet public

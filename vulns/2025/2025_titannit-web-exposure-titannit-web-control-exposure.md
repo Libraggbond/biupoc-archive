@@ -3,6 +3,7 @@ title: 'titannit-web-exposure: TitanNit Web Control - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: TitanNit Web Control
 published: '2025-08-01'
 poc: Public

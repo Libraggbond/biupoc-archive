@@ -3,6 +3,7 @@ title: 驊鉅數位 Easy Test - Incorrect Authorization
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 驊鉅數位Easy Test
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: enjoyscm UploadFile接口存在任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: EnjoySCM
 published: '2023-11-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 海康威视 NCG 联网网关 $DATA 文件读取漏洞
 cve: ''
 severity: 严重
 type: 路径遍历
+vendor: 海康威视
 product: 海康威视NCG联网网关
 published: '2024-03-18'
 poc: Not yet public

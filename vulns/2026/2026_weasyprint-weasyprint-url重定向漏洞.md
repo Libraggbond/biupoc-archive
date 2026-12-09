@@ -3,6 +3,7 @@ title: WeasyPrint WeasyPrint URL重定向漏洞
 cve: ''
 severity: 高危
 type: URL重定向
+vendor: ''
 product: WeasyPrint
 published: '2026-01-22'
 poc: Not yet public

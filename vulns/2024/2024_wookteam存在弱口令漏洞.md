@@ -3,6 +3,7 @@ title: WookTeam存在弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: WookTeam
 published: '2024-08-21'
 poc: Not yet public

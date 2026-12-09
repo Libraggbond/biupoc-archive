@@ -3,6 +3,7 @@ title: dvbbs indivgroup_dispbbs.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: dvbbs
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Google Android System信息泄露漏洞（CNVD-2018-22657）
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Google Android System
 published: '2022-02-08'
 poc: Not yet public

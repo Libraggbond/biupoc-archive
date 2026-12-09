@@ -3,6 +3,7 @@ title: 致远OA 管理员cookie泄露漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 致远
 product: 致远OA
 published: '2021-04-28'
 poc: Not yet public

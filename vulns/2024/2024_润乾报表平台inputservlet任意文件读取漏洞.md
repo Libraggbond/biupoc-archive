@@ -3,6 +3,7 @@ title: 润乾报表平台InputServlet任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: 润乾报表
 published: '2024-07-27'
 poc: Not yet public

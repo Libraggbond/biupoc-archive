@@ -3,6 +3,7 @@ title: 广州丽晶新未来电脑有限公司 Exchange平台存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Exchange
 published: '2022-10-09'
 poc: Not yet public

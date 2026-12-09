@@ -3,6 +3,7 @@ title: 绿麻雀网贷系统 HCommonAction-通用注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 绿麻雀网贷系统
 published: '2021-01-19'
 poc: Not yet public

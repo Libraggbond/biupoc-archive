@@ -3,6 +3,7 @@ title: 'gcloud-dnssec-keysigning-rsasha1: DNSSEC RSASHA1 Algorithm Deprecated Us
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-dnssec-keysigning-rsasha1
 published: '2025-08-01'
 poc: Public

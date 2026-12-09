@@ -3,6 +3,7 @@ title: 'canon-c3325-default-login: Canon R-ADV C3325 - Default-Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Canon R-ADV C3325
 published: '2025-08-01'
 poc: Public

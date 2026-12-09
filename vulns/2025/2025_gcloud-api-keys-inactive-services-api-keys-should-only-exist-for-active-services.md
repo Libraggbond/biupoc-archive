@@ -3,6 +3,7 @@ title: 'gcloud-api-keys-inactive-services: API Keys Should Only Exist for Active
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud api keys inactive services
 published: '2025-08-01'
 poc: Public

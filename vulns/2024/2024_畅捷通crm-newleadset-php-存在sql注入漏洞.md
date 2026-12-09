@@ -3,6 +3,7 @@ title: 畅捷通CRM newleadset.php 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 畅捷通CRM
 published: '2024-08-24'
 poc: Not yet public

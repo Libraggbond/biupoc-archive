@@ -3,6 +3,7 @@ title: 同望OA tooneAssistantAttachement.jsp 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 同望OA
 published: '2024-10-10'
 poc: Not yet public

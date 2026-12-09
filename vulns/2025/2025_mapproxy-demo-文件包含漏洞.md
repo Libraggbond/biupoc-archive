@@ -3,6 +3,7 @@ title: MapProxy /demo 文件包含漏洞
 cve: ''
 severity: 高危
 type: 文件包含
+vendor: mapproxy
 product: MapProxy
 published: '2025-08-29'
 poc: Not yet public

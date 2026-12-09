@@ -3,6 +3,7 @@ title: 'qvisdvr-deserialization-rce: QVISDVR JSF Deserialization - Remote Code E
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: qvisdvr
 published: '2025-08-01'
 poc: Public

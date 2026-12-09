@@ -3,6 +3,7 @@ title: Western Digital MyCloud snmp_mgr.cgi 文件多参数命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Western Digital MyCloud
 published: '2023-06-12 17:38:34'
 poc: Not yet public

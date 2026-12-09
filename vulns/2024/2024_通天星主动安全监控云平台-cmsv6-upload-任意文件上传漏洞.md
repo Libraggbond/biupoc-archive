@@ -3,6 +3,7 @@ title: 通天星主动安全监控云平台(CMSV6) upload 任意文件上传漏�
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 通天星主动安全监控云平台
 published: '2024-07-27'
 poc: Not yet public

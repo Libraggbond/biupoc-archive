@@ -3,6 +3,7 @@ title: 'yonyou-ksoa-dept-sqli: YonYou KSOA common/dept.jsp - SQL injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: YonYou KSOA
 published: '2025-08-01'
 poc: Public

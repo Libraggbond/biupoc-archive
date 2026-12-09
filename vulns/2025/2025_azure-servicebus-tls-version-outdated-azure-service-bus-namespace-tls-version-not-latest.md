@@ -3,6 +3,7 @@ title: 'azure-servicebus-tls-version-outdated: Azure Service Bus Namespace TLS V
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Service Bus
 published: '2025-08-01'
 poc: Public

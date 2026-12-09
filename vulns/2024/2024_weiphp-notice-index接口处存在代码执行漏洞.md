@@ -3,6 +3,7 @@ title: WeiPHP Notice/index接口处存在代码执行漏洞
 cve: ''
 severity: 高危
 type: SQL注入,远程命令执行
+vendor: php
 product: PHP
 published: '2024-03-12'
 poc: Not yet public

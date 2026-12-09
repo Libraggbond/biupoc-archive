@@ -3,6 +3,7 @@ title: 'llmnr-disabled: LLMNR Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: llmnrdisabled
 published: '2025-08-01'
 poc: Public

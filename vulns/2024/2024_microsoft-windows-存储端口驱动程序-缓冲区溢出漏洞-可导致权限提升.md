@@ -3,6 +3,7 @@ title: Microsoft Windows 存储端口驱动程序 缓冲区溢出漏洞 可导�
 cve: ''
 severity: 高危
 type: 缓冲区溢出
+vendor: microsoft
 product: Windows
 published: '2024-10-09'
 poc: Not yet public

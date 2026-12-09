@@ -3,6 +3,7 @@ title: 'azure-apim-public-access-disabled: Azure API Management Public Network A
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure API Management
 published: '2025-08-01'
 poc: Public

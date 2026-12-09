@@ -3,6 +3,7 @@ title: 通天星CMSV6 StandardLoginAction_getAllUser.action 敏感信息泄露�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 通天星CMSV6
 published: '2023-02-07'
 poc: Not yet public

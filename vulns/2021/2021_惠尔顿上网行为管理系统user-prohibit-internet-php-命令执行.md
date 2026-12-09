@@ -3,6 +3,7 @@ title: 惠尔顿上网行为管理系统user_prohibit_internet.php-命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 惠尔顿上网行为管理系统
 published: '2021-01-19'
 poc: Not yet public

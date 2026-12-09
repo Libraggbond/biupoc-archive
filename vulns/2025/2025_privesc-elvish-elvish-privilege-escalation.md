@@ -3,6 +3,7 @@ title: 'privesc-elvish: elvish - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: elvish
 published: '2025-08-01'
 poc: Public

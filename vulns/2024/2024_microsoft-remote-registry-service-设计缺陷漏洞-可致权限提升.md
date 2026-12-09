@@ -3,6 +3,7 @@ title: Microsoft Remote Registry Service 设计缺陷漏洞 可致权限提升
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Microsoft Remote Registry Service
 published: '2024-10-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-vertexai-monitoring: Cloud Monitoring Not Enabled for Vertex AI N
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-vertexai-monitoring
 published: '2025-08-01'
 poc: Public

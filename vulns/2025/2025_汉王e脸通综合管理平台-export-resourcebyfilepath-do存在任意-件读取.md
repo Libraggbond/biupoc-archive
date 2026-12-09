@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 export ResourceByFilePath.do存在任意�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-07-17'
 poc: Not yet public

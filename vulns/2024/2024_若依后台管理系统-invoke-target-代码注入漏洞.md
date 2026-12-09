@@ -3,6 +3,7 @@ title: 若依后台管理系统 invoke_target 代码注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 若依后台管理系统
 published: '2024-03-14'
 poc: Not yet public

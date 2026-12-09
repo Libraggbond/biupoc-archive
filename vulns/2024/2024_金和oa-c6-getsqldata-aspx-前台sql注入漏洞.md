@@ -3,6 +3,7 @@ title: 金和OA C6 GetSqlData.aspx 前台SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,命令执行,HW-2023
+vendor: 金和
 product: 金和OA
 published: '2024-07-10'
 poc: Not yet public

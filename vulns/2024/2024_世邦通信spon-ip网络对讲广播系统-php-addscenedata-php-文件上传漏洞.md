@@ -3,6 +3,7 @@ title: 世邦通信SPON-IP网络对讲广播系统 /php/addscenedata.php 文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 世邦通信SPON-IP
 published: '2024-10-12'
 poc: Public

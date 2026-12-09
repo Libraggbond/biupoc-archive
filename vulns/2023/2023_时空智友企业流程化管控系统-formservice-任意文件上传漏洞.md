@@ -3,6 +3,7 @@ title: 时空智友企业流程化管控系统 /formservice 任意文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 时空智友
 product: 时空智友企业流程化管控系统
 published: '2023-08-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'python-metrics: Detect Python Exposed Metrics'
 cve: ''
 severity: 低危
 type: ''
+vendor: python
 product: python-metrics
 published: '2025-08-01'
 poc: Public

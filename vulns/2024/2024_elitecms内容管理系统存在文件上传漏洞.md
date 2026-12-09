@@ -3,6 +3,7 @@ title: Elitecms内容管理系统存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Elitecms
 published: '2024-04-09'
 poc: Not yet public

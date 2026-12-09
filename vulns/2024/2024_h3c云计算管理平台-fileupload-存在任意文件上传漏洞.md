@@ -3,6 +3,7 @@ title: H3C云计算管理平台 fileUpload 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: H3C云计算管理平台
 published: '2024-04-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'china-telecom-f460-gateway-rce: 电信天翼网关 F460 web_shell_cmd.gc
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: China Telecom F460 Gateway
 published: '2025-08-01'
 poc: Public

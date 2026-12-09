@@ -3,6 +3,7 @@ title: Synway SMG网关管理软件 /changelogo.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: AI,命令执行,HW-2025
+vendor: ''
 product: Synway SMG网关管理软件
 published: '2025-07-04'
 poc: Not yet public

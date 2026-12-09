@@ -3,6 +3,7 @@ title: 百卓Smart S85F 信息泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 百卓Smart S85F
 published: '2023-09-08'
 poc: Not yet public

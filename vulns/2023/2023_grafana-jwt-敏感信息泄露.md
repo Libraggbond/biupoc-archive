@@ -3,6 +3,7 @@ title: Grafana JWT 敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: grafana
 product: Grafana
 published: '2023-04-26'
 poc: Not yet public

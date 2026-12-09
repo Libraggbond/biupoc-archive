@@ -3,6 +3,7 @@ title: 'huijietong-cloud-fileread: Huijietong Cloud File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: huijietong cloud fileread
 published: '2025-09-01'
 poc: Not yet public

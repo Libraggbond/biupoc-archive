@@ -3,6 +3,7 @@ title: 'kyan-network-monitoring-account-password-leakage: Kyan 网络监控设�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Kyan网络监控设备
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Cisco Firepower Threat Defense和Cisco Adaptive Security Appliance 安全
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: cisco
 product: adaptive_security_appliance_software
 published: '2024-10-23'
 poc: Not yet public

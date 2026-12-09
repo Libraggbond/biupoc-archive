@@ -3,6 +3,7 @@ title: 'linux-root-remote-login: Linux Root Remote Login Enabled - Misconfig'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Linux Root Remote Login
 published: '2025-08-01'
 poc: Public

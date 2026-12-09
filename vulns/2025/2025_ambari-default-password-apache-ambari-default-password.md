@@ -3,6 +3,7 @@ title: 'ambari-default-password: Apache Ambari Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Ambari
 published: '2025-08-01'
 poc: Public

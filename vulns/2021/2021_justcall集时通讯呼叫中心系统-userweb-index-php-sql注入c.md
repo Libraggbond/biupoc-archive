@@ -3,6 +3,7 @@ title: justcall集时通讯呼叫中心系统 userweb/index.php-SQL注入C
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: justcall集时通讯呼叫中心系统
 published: '2021-01-19'
 poc: Not yet public

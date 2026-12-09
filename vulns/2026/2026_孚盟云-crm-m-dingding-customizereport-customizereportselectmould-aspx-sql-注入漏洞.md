@@ -3,6 +3,7 @@ title: 孚盟云 CRM /m/Dingding/CustomizeReport/CustomizeReportSelectMould.aspx
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-04-30'
 poc: Public

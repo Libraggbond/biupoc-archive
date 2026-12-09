@@ -3,6 +3,7 @@ title: 'dbeaver-credentials: DBeaver - Credentials Discovery'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: DBeaver
 published: '2025-08-01'
 poc: Public

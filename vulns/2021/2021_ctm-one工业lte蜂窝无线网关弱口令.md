@@ -3,6 +3,7 @@ title: CTM-ONE工业LTE蜂窝无线网关弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: CTM-ONE
 published: '2021-11-16'
 poc: Not yet public

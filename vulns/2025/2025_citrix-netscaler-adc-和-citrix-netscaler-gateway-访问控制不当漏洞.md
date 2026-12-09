@@ -3,6 +3,7 @@ title: Citrix NetScaler ADC 和 Citrix NetScaler Gateway 访问控制不当漏�
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: citrix
 product: Citrix NetScaler ADC和Citrix NetScaler Gateway
 published: '2025-06-20 00:03:55'
 poc: Not yet public

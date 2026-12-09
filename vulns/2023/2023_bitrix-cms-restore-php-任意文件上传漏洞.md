@@ -3,6 +3,7 @@ title: Bitrix cms restore.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Bitrix cms
 published: '2023-10-05'
 poc: Not yet public

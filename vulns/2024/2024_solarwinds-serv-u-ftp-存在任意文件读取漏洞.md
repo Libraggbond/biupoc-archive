@@ -3,6 +3,7 @@ title: SolarWinds Serv-U FTP 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载/读取
+vendor: ''
 product: FTP
 published: '2024-06-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'privesc-nawk: nawk - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: nawk
 published: '2025-08-01'
 poc: Public

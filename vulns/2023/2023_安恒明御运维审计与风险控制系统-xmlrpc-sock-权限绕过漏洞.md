@@ -3,6 +3,7 @@ title: 安恒明御运维审计与风险控制系统 xmlrpc.sock 权限绕过漏
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: 安恒
 product: 安恒明御运维审计与风险控制系统
 published: '2023-12-22'
 poc: Not yet public

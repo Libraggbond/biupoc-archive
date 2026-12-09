@@ -3,6 +3,7 @@ title: 'luftguitar-arbitrary-file-upload: Luftguitar CMS Arbitrary File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Luftguitar CMS
 published: '2025-08-01'
 poc: Public

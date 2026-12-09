@@ -3,6 +3,7 @@ title: 奇安信网神信息技术(北京)股份有限公司SecFox日志收集�
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 奇安信
 product: SecFox
 published: '2024-09-10'
 poc: Not yet public

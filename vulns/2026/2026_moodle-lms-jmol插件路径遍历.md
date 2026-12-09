@@ -3,6 +3,7 @@ title: Moodle LMS Jmol插件路径遍历
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: Moodle LMS
 published: '2026-03-10'
 poc: Not yet public

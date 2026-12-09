@@ -3,6 +3,7 @@ title: 用友网络 U8+ 渠道管理高级版 xwzfile 文件上传限制不当�
 cve: ''
 severity: 严重
 type: ''
+vendor: 用友
 product: 用友网络U8+ 渠道管理高级版
 published: '2025-10-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 大汉JCMS /jsearch/down.jsp 路径存在任意文件下载
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 大汉JCMS
 published: '2024-04-23'
 poc: Not yet public

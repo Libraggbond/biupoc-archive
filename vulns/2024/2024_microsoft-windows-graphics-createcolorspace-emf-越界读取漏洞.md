@@ -3,6 +3,7 @@ title: Microsoft Windows Graphics CREATECOLORSPACE EMF 越界读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: microsoft
 product: Windows
 published: '2024-02-22'
 poc: Not yet public

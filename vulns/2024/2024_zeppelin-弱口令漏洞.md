@@ -3,6 +3,7 @@ title: zeppelin 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: zeppelin
 published: '2024-06-17'
 poc: Not yet public

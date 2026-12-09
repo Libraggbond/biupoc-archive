@@ -3,6 +3,7 @@ title: Hadoop YARN ResourceManager 未授权访问
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Hadoop YARN ResourceManager
 published: '2021-01-19'
 poc: Not yet public

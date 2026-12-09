@@ -3,6 +3,7 @@ title: 'wp-flagem-xss: WordPress FlagEm - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress FlagEm
 published: '2025-08-01'
 poc: Public

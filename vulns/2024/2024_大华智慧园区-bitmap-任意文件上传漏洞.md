@@ -3,6 +3,7 @@ title: 大华智慧园区 bitmap 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2024-07-18'
 poc: Not yet public

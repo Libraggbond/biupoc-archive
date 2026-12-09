@@ -3,6 +3,7 @@ title: draytek路由器addrouting命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: draytek路由器
 published: '2024-04-18'
 poc: Public

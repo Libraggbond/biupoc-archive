@@ -3,6 +3,7 @@ title: OpenSSH ProxyCommand 命令注入漏洞
 cve: ''
 severity: 低危
 type: ''
+vendor: openbsd
 product: OpenSSH
 published: '2025-10-10'
 poc: Not yet public

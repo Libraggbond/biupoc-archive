@@ -3,6 +3,7 @@ title: 关于nmc pullLogFile接口存在任意文件读取漏洞修复方案通�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: nmc
 published: '2025-06-05'
 poc: Not yet public

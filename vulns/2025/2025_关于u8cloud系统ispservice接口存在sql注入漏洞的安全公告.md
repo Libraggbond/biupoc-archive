@@ -3,6 +3,7 @@ title: 关于U8cloud系统ISPService接口存在SQL注入漏洞的安全公告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2025-11-26'
 poc: Not yet public

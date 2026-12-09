@@ -3,6 +3,7 @@ title: 万能门店小程序管理系统 /api/wxapps/_Postrequest 文件读取�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 万能门店小程序管理系统
 published: '2024-12-06'
 poc: Not yet public

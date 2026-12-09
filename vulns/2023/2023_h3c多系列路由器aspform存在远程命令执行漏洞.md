@@ -3,6 +3,7 @@ title: H3C多系列路由器aspForm存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: H3CMultirouters
 published: '2023-08-23'
 poc: Not yet public

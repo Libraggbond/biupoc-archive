@@ -3,6 +3,7 @@ title: 'zenserp-api-key: Zenserp Api Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: zenserapik
 published: '2025-08-01'
 poc: Public

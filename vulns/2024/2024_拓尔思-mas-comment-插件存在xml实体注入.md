@@ -3,6 +3,7 @@ title: 拓尔思-MAS Comment 插件存在XML实体注入
 cve: ''
 severity: 高危
 type: XXE
+vendor: ''
 product: 拓尔思想MASComment插件
 published: '2024-04-23'
 poc: Not yet public

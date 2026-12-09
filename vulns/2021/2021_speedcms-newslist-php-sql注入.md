@@ -3,6 +3,7 @@ title: SpeedCMS NewsList.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SpeedCMS
 published: '2021-01-19'
 poc: Not yet public

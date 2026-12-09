@@ -3,6 +3,7 @@ title: Langflow CSV Agent 未授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: langflow
 product: Langflow CSV Agent
 published: '2026-03-02'
 poc: Not yet public

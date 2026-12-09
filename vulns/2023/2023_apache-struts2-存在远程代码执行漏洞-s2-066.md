@@ -3,6 +3,7 @@ title: Apache Struts2 存在远程代码执行漏洞(S2-066)
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: apache
 product: Apache Struts2
 published: '2023-12-12'
 poc: Not yet public

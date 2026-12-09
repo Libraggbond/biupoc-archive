@@ -3,6 +3,7 @@ title: 'ssl-cert-renewal: SSL/TLS Certificates in AWS IAM about to expire in 30 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ssl-cert-renewal
 published: '2025-08-01'
 poc: Public

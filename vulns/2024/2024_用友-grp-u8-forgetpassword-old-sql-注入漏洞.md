@@ -3,6 +3,7 @@ title: 用友 GRP-U8 forgetPassword_old SQL 注入漏洞
 cve: ''
 severity: 高危
 type: 两高一弱,SQL注入
+vendor: 用友
 product: 用友GRP-U8
 published: '2024-07-26'
 poc: Not yet public

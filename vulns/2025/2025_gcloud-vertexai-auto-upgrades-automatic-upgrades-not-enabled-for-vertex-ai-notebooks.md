@@ -3,6 +3,7 @@ title: 'gcloud-vertexai-auto-upgrades: Automatic Upgrades Not Enabled for Vertex
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud vertex ai auto upgrades
 published: '2025-08-01'
 poc: Public

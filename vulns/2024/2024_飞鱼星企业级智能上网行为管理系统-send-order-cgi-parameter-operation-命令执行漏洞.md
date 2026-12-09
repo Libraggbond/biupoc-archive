@@ -3,6 +3,7 @@ title: 飞鱼星企业级智能上网行为管理系统 /send_order.cgi?paramete
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 飞鱼星企业级智能上网行为管理系统
 published: '2024-04-03'
 poc: Not yet public

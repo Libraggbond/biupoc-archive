@@ -3,6 +3,7 @@ title: 'msa-gateway-read-file: MSA 互联网管理网关 msa 任意文件下载�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MSA互联网管理网关msa
 published: '2025-08-01'
 poc: Public

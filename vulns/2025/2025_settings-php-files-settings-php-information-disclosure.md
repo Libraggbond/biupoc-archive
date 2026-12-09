@@ -3,6 +3,7 @@ title: 'settings-php-files: settings.php - Information Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: settings php files
 published: '2025-08-01'
 poc: Public

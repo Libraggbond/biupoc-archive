@@ -3,6 +3,7 @@ title: 'ec2-unrestricted-ftp: Restrict EC2 FTP Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ec2-unrestricted-ftp
 published: '2025-08-01'
 poc: Public

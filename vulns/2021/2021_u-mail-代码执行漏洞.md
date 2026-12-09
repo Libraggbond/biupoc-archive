@@ -3,6 +3,7 @@ title: U-Mail-代码执行漏洞
 cve: ''
 severity: 低危
 type: 远程命令执行
+vendor: ''
 product: UMail
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友 U8 Cloud FileManageServlet 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 用友
 product: 用友U8 Cloud
 published: '2023-10-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微 e-cology testConnByBasePassword 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 泛微
 product: 泛微ec ology
 published: '2024-08-20'
 poc: Not yet public

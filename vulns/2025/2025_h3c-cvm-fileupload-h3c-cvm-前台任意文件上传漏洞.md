@@ -3,6 +3,7 @@ title: 'h3c-cvm-fileupload: H3C CVM 前台任意文件上传漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H3C CVM
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友GRP-U8 TaskServiceServlet-文件读取漏洞
 cve: ''
 severity: 低危
 type: 任意文件读取
+vendor: 用友
 product: 用友GRP-U8
 published: '2021-01-19'
 poc: Not yet public

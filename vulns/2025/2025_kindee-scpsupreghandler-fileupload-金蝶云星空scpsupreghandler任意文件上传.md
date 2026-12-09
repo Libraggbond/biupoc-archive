@@ -3,6 +3,7 @@ title: 'kindee-scpsupreghandler-fileupload: 金蝶云星空ScpSupRegHandler任�
 cve: ''
 severity: 高危
 type: ''
+vendor: 金蝶
 product: 金蝶云星空
 published: '2025-08-01'
 poc: Public

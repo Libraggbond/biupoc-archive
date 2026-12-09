@@ -3,6 +3,7 @@ title: 'quick-cms-sqli: Quick.CMS v6.7 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: opensolution
 product: Quick.CMS
 published: '2025-08-01'
 poc: Public

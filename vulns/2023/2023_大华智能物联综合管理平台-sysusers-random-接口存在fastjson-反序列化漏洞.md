@@ -3,6 +3,7 @@ title: 大华智能物联综合管理平台 /sysusers/random 接口存在FastJso
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 大华
 product: 大华智能物联综合管理平台
 published: '2023-10-17'
 poc: Not yet public

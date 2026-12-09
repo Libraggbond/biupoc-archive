@@ -3,6 +3,7 @@ title: 'wanhu-download-ftp-file-read: Wanhu OA download_ftp.jsp - Arbitrary File
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: Wanhu OA
 published: '2025-08-01'
 poc: Public

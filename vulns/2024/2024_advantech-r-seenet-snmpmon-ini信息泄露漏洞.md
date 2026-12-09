@@ -3,6 +3,7 @@ title: Advantech R-SeeNet snmpmon.ini信息泄露漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: advantech
 product: Advantech R-SeeNet
 published: '2024-02-07'
 poc: Not yet public

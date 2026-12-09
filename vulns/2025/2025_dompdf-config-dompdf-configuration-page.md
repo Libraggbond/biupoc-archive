@@ -3,6 +3,7 @@ title: 'dompdf-config: DomPDF - Configuration Page'
 cve: ''
 severity: 低危
 type: ''
+vendor: dompdf_project
 product: DomPDF
 published: '2025-08-01'
 poc: Public

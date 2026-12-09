@@ -3,6 +3,7 @@ title: yaoqishan 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: yaoqishan
 published: '2025-03-11'
 poc: Not yet public

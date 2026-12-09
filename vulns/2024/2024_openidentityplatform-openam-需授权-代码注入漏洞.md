@@ -3,6 +3,7 @@ title: OpenIdentityPlatform OpenAM 需授权 代码注入漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: ''
 product: OpenIdentityPlatform OpenAM
 published: '2024-09-26'
 poc: Not yet public

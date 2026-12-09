@@ -3,6 +3,7 @@ title: 'natshell-arbitrary-file-read: Natshell Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Natshell
 published: '2025-08-01'
 poc: Public

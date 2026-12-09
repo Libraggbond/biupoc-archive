@@ -3,6 +3,7 @@ title: 'gcloudignore-file-exposure: Google Cloud Ignore File Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloudignore-file-exposure
 published: '2026-01-16'
 poc: Public

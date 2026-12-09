@@ -3,6 +3,7 @@ title: Django Json/Hstore Field SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: djangoproject
 product: Django
 published: '2024-07-18'
 poc: Not yet public

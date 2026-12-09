@@ -3,6 +3,7 @@ title: Docker Desktop安全缺陷漏洞 可致远程代码执行
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: docker
 published: '2024-10-10'
 poc: Not yet public

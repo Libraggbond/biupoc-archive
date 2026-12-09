@@ -3,6 +3,7 @@ title: Optilink upgrade.php文件写入导致RCE
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: OptiLink
 published: '2025-04-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: strongsoft灾害预警系统AjaxVertifyUserID.ashx页面uid参数-SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: strongsoft灾害预警系统
 published: '2021-01-19'
 poc: Not yet public

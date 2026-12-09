@@ -3,6 +3,7 @@ title: OrangeHRM 登录页 多个未明漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: OrangeHRM
 published: '2007-03-03'
 poc: Not yet public

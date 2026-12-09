@@ -3,6 +3,7 @@ title: 明源云ERP报表服务GetErpConfig存在信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 明源云
 product: 明源云ERP
 published: '2024-10-19'
 poc: Public

@@ -3,6 +3,7 @@ title: 迈普ISG1000安全网关 /cacheck/downloadSSL.php 任意文件读取漏�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 迈普ISG1000
 published: '2024-02-21'
 poc: Not yet public

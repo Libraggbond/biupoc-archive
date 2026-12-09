@@ -3,6 +3,7 @@ title: 哲霖M9机械行业ERP管理软件 DownloadInpFile 存在任意文件读
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 哲霖M9机械行业ERP管理软件
 published: '2024-08-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 大汉JCMS /lm/sys/opr_uploadimg.jsp 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 大汉JCMS
 published: '2024-04-23'
 poc: Not yet public

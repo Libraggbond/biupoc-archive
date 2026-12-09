@@ -3,6 +3,7 @@ title: 润乾报表 InputServlet 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 润乾报表
 published: '2024-07-24'
 poc: Not yet public

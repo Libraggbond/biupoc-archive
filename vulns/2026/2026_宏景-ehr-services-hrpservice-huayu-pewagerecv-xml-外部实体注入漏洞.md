@@ -3,6 +3,7 @@ title: 宏景 ehr /services/HrpService Huayu_peWageRecv XML 外部实体注入�
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 宏景
 product: 宏景ehr
 published: '2026-03-13'
 poc: Not yet public

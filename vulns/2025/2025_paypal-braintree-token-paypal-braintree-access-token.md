@@ -3,6 +3,7 @@ title: 'paypal-braintree-token: Paypal Braintree Access Token'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Paypal Braintree
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 大华DSS数字监控系统 /portal/attachment_downloadAtt.action 文件�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 大华
 product: 大华DSS数字监控系统
 published: '2024-12-13'
 poc: Not yet public

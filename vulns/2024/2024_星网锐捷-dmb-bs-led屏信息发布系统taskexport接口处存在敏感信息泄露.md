@@ -3,6 +3,7 @@ title: 星网锐捷 DMB-BS LED屏信息发布系统taskexport接口处存在敏�
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 锐捷
 product: 星网锐捷DMB-BS LED屏信息发布系统
 published: '2024-05-07'
 poc: Not yet public

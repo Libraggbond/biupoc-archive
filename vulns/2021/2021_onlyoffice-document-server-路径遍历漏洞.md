@@ -3,6 +3,7 @@ title: ONLYOFFICE Document Server 路径遍历漏洞
 cve: ''
 severity: 严重
 type: 路径遍历
+vendor: ''
 product: ONLYOFFICE
 published: '2021-01-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'youtube-api-csp-bypass: Content-Security-Policy Bypass - YouTube API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: youtube-api-csp-bypass
 published: '2025-08-01'
 poc: Public

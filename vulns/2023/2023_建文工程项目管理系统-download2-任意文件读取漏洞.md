@@ -3,6 +3,7 @@ title: 建文工程项目管理系统 DownLoad2 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 建文工程项目管理系统
 published: '2023-08-29'
 poc: Not yet public

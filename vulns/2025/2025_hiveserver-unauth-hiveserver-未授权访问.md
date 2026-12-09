@@ -3,6 +3,7 @@ title: 'hiveserver-unauth: HiveServer 未授权访问'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HiveServer
 published: '2025-08-01'
 poc: Public

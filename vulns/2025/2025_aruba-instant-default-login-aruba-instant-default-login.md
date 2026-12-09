@@ -3,6 +3,7 @@ title: 'aruba-instant-default-login: Aruba Instant - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: arubanetworks
 product: Aruba Instant
 published: '2025-08-01'
 poc: Public

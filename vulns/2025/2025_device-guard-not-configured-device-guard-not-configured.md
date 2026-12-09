@@ -3,6 +3,7 @@ title: 'device-guard-not-configured: Device Guard Not Configured'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Device Guard
 published: '2025-08-01'
 poc: Public

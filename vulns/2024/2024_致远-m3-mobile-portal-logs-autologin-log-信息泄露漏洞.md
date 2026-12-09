@@ -3,6 +3,7 @@ title: 致远 M3 /mobile_portal/logs/autoLogin.log 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 致远M3
 published: '2024-05-17'
 poc: Not yet public

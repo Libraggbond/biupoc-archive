@@ -3,6 +3,7 @@ title: 普华 Powerpms /PowerPlat/Control/FileBrowserPdf.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025,AI
+vendor: ''
 product: 普华Powerpms
 published: '2025-07-24'
 poc: Public

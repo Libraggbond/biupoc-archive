@@ -3,6 +3,7 @@ title: 灵当 CRM /crm/WeiXinApp/yunzhijia/yunzhijiaApi.php SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: 灵当
 product: 灵当CRM
 published: '2025-11-21'
 poc: Not yet public

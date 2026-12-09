@@ -3,6 +3,7 @@ title: 3CX Management Console 目录遍历
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 3cx
 product: 3CX Management Console
 published: '2022-04-12'
 poc: Not yet public

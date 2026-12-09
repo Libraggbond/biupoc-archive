@@ -3,6 +3,7 @@ title: ICL ScadaFlex II SCADA Controllers任意文件修改漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ScadaFlex II SCADA Controllers
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 蓝凌OA /getLoginSessionId.html 路径存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: landray
 product: 蓝凌EKP
 published: '2023-10-24'
 poc: Not yet public

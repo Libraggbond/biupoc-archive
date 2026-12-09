@@ -3,6 +3,7 @@ title: BrowserUp Proxy <= 2.1.2 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: BrowserUp Proxy
 published: '2020-12-25'
 poc: Not yet public

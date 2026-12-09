@@ -3,6 +3,7 @@ title: 'azure-redis-nonssl-port-disabled: Azure Redis Cache In-Transit Encryptio
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Redis Cache
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: FreeHostShop Website Generator任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: SHOP++
 published: '2006-02-28'
 poc: Not yet public

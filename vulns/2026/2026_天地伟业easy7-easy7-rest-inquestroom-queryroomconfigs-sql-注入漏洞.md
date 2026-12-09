@@ -3,6 +3,7 @@ title: 天地伟业Easy7 /Easy7/rest/inquestRoom/queryRoomConfigs SQL 注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2026-05-09'
 poc: Public

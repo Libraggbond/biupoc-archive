@@ -3,6 +3,7 @@ title: Grafana 存在敏感信息泄露
 cve: ''
 severity: 严重
 type: 敏感信息泄露
+vendor: grafana
 product: Grafana
 published: '2022-03-22'
 poc: Not yet public

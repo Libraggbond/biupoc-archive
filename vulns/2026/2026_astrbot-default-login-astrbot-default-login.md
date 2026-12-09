@@ -3,6 +3,7 @@ title: 'astrbot-default-login: AstrBot - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: soulter
 product: AstrBot
 published: '2026-04-16'
 poc: Public

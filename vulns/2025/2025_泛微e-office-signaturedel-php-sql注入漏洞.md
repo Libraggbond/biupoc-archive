@@ -3,6 +3,7 @@ title: 泛微E-Office SignatureDel.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微EOffice
 published: '2025-05-20'
 poc: Not yet public

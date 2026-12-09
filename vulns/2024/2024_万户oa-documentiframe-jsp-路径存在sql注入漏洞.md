@@ -3,6 +3,7 @@ title: 万户OA /DocumentIframe.jsp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万华OA
 published: '2024-03-28'
 poc: Not yet public

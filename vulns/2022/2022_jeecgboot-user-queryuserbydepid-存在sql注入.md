@@ -3,6 +3,7 @@ title: JeecgBoot /user/queryUserByDepId 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeecg
 product: Jeecg
 published: '2022-02-22'
 poc: Not yet public

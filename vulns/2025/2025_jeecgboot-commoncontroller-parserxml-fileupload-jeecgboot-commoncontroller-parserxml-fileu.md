@@ -3,6 +3,7 @@ title: 'jeecgboot-commoncontroller-parserxml-fileupload: Jeecgboot commonControl
 cve: ''
 severity: 高危
 type: ''
+vendor: jeecg
 product: Jeecgboot Common Controller ParserXml Fileupload
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和OA jc6 GetAttOut SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 金和
 product: 金和OA
 published: '2024-02-29'
 poc: Not yet public

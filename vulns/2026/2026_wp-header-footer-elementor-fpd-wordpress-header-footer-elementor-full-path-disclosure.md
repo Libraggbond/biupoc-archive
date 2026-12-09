@@ -3,6 +3,7 @@ title: 'wp-header-footer-elementor-fpd: WordPress Header Footer Elementor - Full
 cve: ''
 severity: 低危
 type: ''
+vendor: brainstormforce
 product: WordPress Header Footer Elementor
 published: '2026-01-24'
 poc: Public

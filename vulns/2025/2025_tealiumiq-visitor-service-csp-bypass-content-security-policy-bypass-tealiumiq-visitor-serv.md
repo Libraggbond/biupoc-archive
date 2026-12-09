@@ -3,6 +3,7 @@ title: 'tealiumiq-visitor-service-csp-bypass: Content-Security-Policy Bypass - T
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: tealiumiq visitor service
 published: '2025-08-01'
 poc: Public

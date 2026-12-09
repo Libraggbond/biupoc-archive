@@ -3,6 +3,7 @@ title: 用友 U8 cloud nc.itf.uap.pfxx.IPFxxFileService 存在任意文件上传
 cve: ''
 severity: 严重
 type: ''
+vendor: 用友
 product: 用友U8cloud
 published: '2025-09-17'
 poc: Not yet public

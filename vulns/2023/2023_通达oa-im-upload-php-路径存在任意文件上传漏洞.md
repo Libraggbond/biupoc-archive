@@ -3,6 +3,7 @@ title: 通达OA /im/upload.php 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: tongda2000
 product: Tongda OA
 published: '2023-03-22'
 poc: Not yet public

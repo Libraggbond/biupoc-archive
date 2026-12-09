@@ -3,6 +3,7 @@ title: 蓝凌-EIS智慧协同平台 /third/DingTalk/Pages/DingTalkMessage.aspx S
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2026-02-28'
 poc: Public

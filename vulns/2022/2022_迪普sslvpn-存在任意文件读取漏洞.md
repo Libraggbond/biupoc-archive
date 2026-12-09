@@ -3,6 +3,7 @@ title: 迪普SSLVPN 存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: ssl
 published: '2022-07-29'
 poc: Not yet public

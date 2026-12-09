@@ -3,6 +3,7 @@ title: 五位一体安全管控系统 /PageApp/AQXJ/AQXJ.aspx SQL漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 五位一体安全管控系统
 published: '2023-09-05'
 poc: Not yet public

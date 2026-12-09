@@ -3,6 +3,7 @@ title: Apache Storm 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: apache
 product: Apache Storm
 published: '2021-11-16'
 poc: Not yet public

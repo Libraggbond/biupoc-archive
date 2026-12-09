@@ -3,6 +3,7 @@ title: Online Birth Certificate System 存储型XSS漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Online Birth Certificate System
 published: '2024-02-22'
 poc: Not yet public

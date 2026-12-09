@@ -3,6 +3,7 @@ title: WIFISKY-7层流控路由器（碧海威 L7多款产品） /portal/ibillin
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: WIFISKY
 published: '2021-08-24'
 poc: Not yet public

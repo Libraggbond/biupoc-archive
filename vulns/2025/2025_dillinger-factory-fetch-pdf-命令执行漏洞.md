@@ -3,6 +3,7 @@ title: dillinger /factory/fetch_pdf 命令执行漏洞
 cve: ''
 severity: 严重
 type: AI,命令执行
+vendor: ''
 product: dillinger
 published: '2025-12-12'
 poc: Not yet public

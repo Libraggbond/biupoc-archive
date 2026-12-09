@@ -3,6 +3,7 @@ title: forticlient 漏洞
 cve: ''
 severity: 高危
 type: 加密强度不足
+vendor: ''
 product: forticlient_sslvpn_client
 published: '2018-04-27'
 poc: Not yet public

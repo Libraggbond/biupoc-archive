@@ -3,6 +3,7 @@ title: TPLINK-FW系列防火墙 /stok=/admin/ipgroup/upload_ipgroups 存在命�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: tp-link
 product: TPLINKFW
 published: '2023-09-11 14:11:39'
 poc: Not yet public

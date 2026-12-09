@@ -3,6 +3,7 @@ title: 'uptime-kuma-installer: Uptime Kuma - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: louislam
 product: Uptime Kuma
 published: '2026-06-17'
 poc: Public

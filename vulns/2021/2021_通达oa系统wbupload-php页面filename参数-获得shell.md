@@ -3,6 +3,7 @@ title: 通达OA系统wbUpload.php页面fileName参数-获得Shell
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 通达
 product: 通达OA
 published: '2021-01-19'
 poc: Not yet public

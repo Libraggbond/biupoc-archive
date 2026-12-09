@@ -3,6 +3,7 @@ title: Novell File Reporter FSFUI任意文件检索漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Novell File Reporter
 published: '2024-02-07'
 poc: Not yet public

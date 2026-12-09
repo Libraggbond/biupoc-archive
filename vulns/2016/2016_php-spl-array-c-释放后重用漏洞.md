@@ -3,6 +3,7 @@ title: PHP‘spl_array.c’释放后重用漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2016-01-19'
 poc: Not yet public

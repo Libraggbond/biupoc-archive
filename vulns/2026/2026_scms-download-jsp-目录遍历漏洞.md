@@ -3,6 +3,7 @@ title: SCMS /download.jsp 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: SCMS
 published: '2026-01-30'
 poc: Not yet public

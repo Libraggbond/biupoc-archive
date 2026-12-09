@@ -3,6 +3,7 @@ title: 'yonyou-ufida-oa-uapws-xxe: 用友 UFIDA OA XXE'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友UFIDA OA
 published: '2025-09-01'
 poc: Not yet public

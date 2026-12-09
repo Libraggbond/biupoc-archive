@@ -3,6 +3,7 @@ title: 'chefio-login-check: Chef.io Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Chef.io
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: DALIM SOFTWARE ES Core 5.0 build 7184.1-SSRF
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: DALIM SOFTWARE ES Core
 published: '2021-01-19'
 poc: Not yet public

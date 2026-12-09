@@ -3,6 +3,7 @@ title: 'codeigniter-errorpage: CodeIgniter - Error Page'
 cve: ''
 severity: 低危
 type: ''
+vendor: codeigniter
 product: CodeIgniter
 published: '2025-08-01'
 poc: Public

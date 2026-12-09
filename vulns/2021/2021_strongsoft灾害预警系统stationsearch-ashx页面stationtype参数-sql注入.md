@@ -3,6 +3,7 @@ title: strongsoft灾害预警系统StationSearch.ashx页面stationType参数-SQL
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: strongsoft
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 百为路由器后台webDown 文件存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 百为路由器
 published: '2022-01-17'
 poc: Not yet public

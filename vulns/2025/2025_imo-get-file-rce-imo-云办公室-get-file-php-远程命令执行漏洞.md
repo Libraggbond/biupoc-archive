@@ -3,6 +3,7 @@ title: 'imo-get-file-rce: imo 云办公室 get_file.php 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: imo云办公室
 published: '2025-08-01'
 poc: Public

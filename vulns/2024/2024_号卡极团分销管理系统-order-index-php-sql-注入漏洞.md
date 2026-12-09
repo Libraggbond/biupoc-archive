@@ -3,6 +3,7 @@ title: 号卡极团分销管理系统 /order/index.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 号卡极团分销管理系统
 published: '2024-11-01'
 poc: Not yet public

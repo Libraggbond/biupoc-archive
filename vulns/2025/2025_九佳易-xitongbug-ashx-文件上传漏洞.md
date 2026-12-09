@@ -3,6 +3,7 @@ title: 九佳易 XiTongBug.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 九佳易XiTongBug
 published: '2025-11-28'
 poc: Public

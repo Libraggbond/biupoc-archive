@@ -3,6 +3,7 @@ title: HPE智能管理中心ByteMessageResource不安全的反序列化漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: HPE智能 管理中心
 published: '2024-04-11'
 poc: Not yet public

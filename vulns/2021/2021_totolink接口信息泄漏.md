@@ -3,6 +3,7 @@ title: totolink接口信息泄漏
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: totolink
 product: totolink
 published: '2021-12-02'
 poc: Not yet public

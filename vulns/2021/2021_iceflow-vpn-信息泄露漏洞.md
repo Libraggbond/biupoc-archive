@@ -3,6 +3,7 @@ title: ICEFlow VPN 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: ICEFLOW VPN
 published: '2021-06-07'
 poc: Not yet public

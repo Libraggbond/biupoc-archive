@@ -3,6 +3,7 @@ title: vBulletin 'subject' 参数跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: vbulletin
 product: vBulletin
 published: '2012-07-04'
 poc: Not yet public

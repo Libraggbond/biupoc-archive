@@ -3,6 +3,7 @@ title: WordPress plugin Gutenberg Blocks with AI by Kadence WP – Page Builder 
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Gutenberg Blocks with AI
 published: '2024-11-03'
 poc: Not yet public

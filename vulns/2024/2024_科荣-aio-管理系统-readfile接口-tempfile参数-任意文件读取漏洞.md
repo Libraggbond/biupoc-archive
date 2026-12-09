@@ -3,6 +3,7 @@ title: 科荣 AIO 管理系统 /ReadFile接口 tempFile参数 任意文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 科荣AIO管理系统
 published: '2024-04-23'
 poc: Not yet public

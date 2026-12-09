@@ -3,6 +3,7 @@ title: 心理云CT系统V2.0存在SSRF
 cve: ''
 severity: 低危
 type: SSRF
+vendor: ''
 product: 心理云CT系统V2.0
 published: '2026-05-14'
 poc: Not yet public

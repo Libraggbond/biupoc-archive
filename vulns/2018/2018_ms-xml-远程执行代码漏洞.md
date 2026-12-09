@@ -3,6 +3,7 @@ title: MS XML 远程执行代码漏洞
 cve: ''
 severity: 高危
 type: XML 外部实体注入
+vendor: microsoft
 product: windows_10
 published: '2018-09-11'
 poc: Not yet public

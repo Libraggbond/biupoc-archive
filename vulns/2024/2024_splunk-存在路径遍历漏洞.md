@@ -3,6 +3,7 @@ title: Splunk 存在路径遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: splunk
 product: Splunk
 published: '2024-07-06'
 poc: Not yet public

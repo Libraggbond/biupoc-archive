@@ -3,6 +3,7 @@ title: 'getdrip-api-csp-bypass: Content-Security-Policy Bypass - GetDrip API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: GetDrip API
 published: '2025-08-01'
 poc: Public

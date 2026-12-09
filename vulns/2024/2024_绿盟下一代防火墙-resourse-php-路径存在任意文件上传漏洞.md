@@ -3,6 +3,7 @@ title: 绿盟下一代防火墙 /resourse.php 路径存在任意文件上传漏�
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 绿盟
 product: 下一代防火墙
 published: '2024-04-23'
 poc: Not yet public

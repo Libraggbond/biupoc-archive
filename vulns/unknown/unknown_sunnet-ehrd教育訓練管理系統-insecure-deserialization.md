@@ -3,6 +3,7 @@ title: Sunnet eHRD教育訓練管理系統 - Insecure Deserialization
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Sunnet eHRD教育訓練管理系統
 published: ''
 poc: Not yet public

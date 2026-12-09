@@ -3,6 +3,7 @@ title: 'ecology-oa-file-sqli: E-cology FileDownloadForOutDocSQL - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: ecology-oa-file
 published: '2025-08-01'
 poc: Public

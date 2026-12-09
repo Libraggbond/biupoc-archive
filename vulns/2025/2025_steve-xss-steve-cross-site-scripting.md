@@ -3,6 +3,7 @@ title: 'steve-xss: SteVe - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: steve-community
 product: Steve
 published: '2025-08-01'
 poc: Public

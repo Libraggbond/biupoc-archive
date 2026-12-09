@@ -3,6 +3,7 @@ title: 'jinhuadijia-daping-ajax-act-get-data-sqli: 金华迪加现场大屏互�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 金华迪加现场大屏互动系统
 published: '2025-08-01'
 poc: Public

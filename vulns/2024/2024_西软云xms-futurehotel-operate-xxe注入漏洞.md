@@ -3,6 +3,7 @@ title: 西软云XMS futurehotel_operate XXE注入漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: ''
 product: 西软云XMS futurehotel operate
 published: '2024-03-15 18:23:18'
 poc: Not yet public

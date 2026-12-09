@@ -3,6 +3,7 @@ title: 时空智友企业流程化管控系统 updater.getStudioFile 任意文�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 时空智友
 product: 时空智友企业流程化管控系统
 published: '2025-03-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 易宇通 KingTrans 物流管理系统 /WebTrack SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: 易宇通KingTrans
 published: '2026-04-03'
 poc: Not yet public

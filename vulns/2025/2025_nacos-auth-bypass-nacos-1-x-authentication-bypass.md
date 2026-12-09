@@ -3,6 +3,7 @@ title: 'nacos-auth-bypass: Nacos 1.x - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: alibaba
 product: Nacos
 published: '2025-08-01'
 poc: Public

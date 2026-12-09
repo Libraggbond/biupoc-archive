@@ -3,6 +3,7 @@ title: Real Networks RealPlayer远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: RealPlayer
 published: '2011-02-22'
 poc: Not yet public

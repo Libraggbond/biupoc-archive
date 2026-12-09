@@ -3,6 +3,7 @@ title: 'dahua-wpms-rce: Dahua Smart Park Integrated Management Platform - Remote
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: Dahua Smart Park Integrated Management Platform
 published: '2025-08-01'
 poc: Public

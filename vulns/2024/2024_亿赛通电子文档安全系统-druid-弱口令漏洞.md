@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全系统 druid 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: 亿赛通电子文档安全系统
 published: '2024-07-24'
 poc: Not yet public

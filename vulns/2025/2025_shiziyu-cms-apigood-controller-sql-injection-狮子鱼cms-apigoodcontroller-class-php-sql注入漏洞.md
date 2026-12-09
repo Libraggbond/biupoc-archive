@@ -3,6 +3,7 @@ title: 'shiziyu-cms-apigood-controller-sql-injection: 狮子鱼CMS ApigoodContro
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 狮子鱼CMS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Ilevia EVE X1 服务器 login.php 身份认证绕过漏洞
 cve: ''
 severity: 高危
 type: 失效的身份认证
+vendor: ''
 product: ilevia_eve_x1_server
 published: '2025-09-05'
 poc: Not yet public

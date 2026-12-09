@@ -3,6 +3,7 @@ title: Roundcube Webmail rcube_string_replacer.php 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: roundcube
 product: Roundcube Webmail
 published: '2024-02-29'
 poc: Not yet public

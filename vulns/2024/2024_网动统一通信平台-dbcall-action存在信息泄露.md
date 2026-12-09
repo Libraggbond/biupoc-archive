@@ -3,6 +3,7 @@ title: 网动统一通信平台 dbcall.action存在信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 网动统一通信平台
 published: '2024-07-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 深信服SSLVPN 存在弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: 深信服
 product: ssl
 published: '2024-04-23'
 poc: Not yet public

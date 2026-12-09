@@ -3,6 +3,7 @@ title: 微软主机集成服务器snabase.exe拒绝服务漏洞
 cve: ''
 severity: 中危
 type: Dos
+vendor: ''
 product: 微软主机集成服务器
 published: '2024-06-13'
 poc: Not yet public

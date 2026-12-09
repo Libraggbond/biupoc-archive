@@ -3,6 +3,7 @@ title: 铭飞CMS /cms/content/list.do 接口 sqlWhere 参数 SQL 注入漏洞（
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 铭飞CMS
 published: '2024-05-31'
 poc: Not yet public

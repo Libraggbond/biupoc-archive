@@ -3,6 +3,7 @@ title: Avaya IP Office Customer Call Reporter ‘ImageUpload.ashx’远程代码
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: Avaya IP Office
 published: '2012-07-04'
 poc: Not yet public

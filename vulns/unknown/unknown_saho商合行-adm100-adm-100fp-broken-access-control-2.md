@@ -3,6 +3,7 @@ title: Saho商合行 ADM100 & ADM-100FP - Broken Access Control - 2
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Saho商合行ADM100 & ADM-100FP
 published: ''
 poc: Not yet public

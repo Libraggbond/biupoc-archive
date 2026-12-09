@@ -3,6 +3,7 @@ title: NginxWebUI /adminPage/main/upload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Gin
 published: '2024-09-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 重庆中联信息产业有限责任公司-中联Web服务托管工具接
 cve: ''
 severity: 低危
 type: SQL注入
+vendor: ''
 product: 中联Web服务托管工具接口文档管理ExecuteQuery
 published: '2025-11-26'
 poc: Not yet public

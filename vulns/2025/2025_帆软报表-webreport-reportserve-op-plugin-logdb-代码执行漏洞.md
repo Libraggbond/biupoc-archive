@@ -3,6 +3,7 @@ title: 帆软报表 /WebReport/ReportServe?op=plugin_logdb 代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码执行,两高一弱2025
+vendor: 帆软
 product: 帆软报表
 published: '2025-09-05'
 poc: Not yet public

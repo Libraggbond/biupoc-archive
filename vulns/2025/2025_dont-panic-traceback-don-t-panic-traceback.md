@@ -3,6 +3,7 @@ title: 'dont-panic-traceback: DON''T PANIC Traceback'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: DON'T PANIC
 published: '2025-08-01'
 poc: Public

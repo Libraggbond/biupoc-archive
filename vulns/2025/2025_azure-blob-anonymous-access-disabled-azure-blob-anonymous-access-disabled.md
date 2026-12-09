@@ -3,6 +3,7 @@ title: 'azure-blob-anonymous-access-disabled: Azure Blob Anonymous Access Disabl
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Blob Anonymous Access Disabled
 published: '2025-08-01'
 poc: Public

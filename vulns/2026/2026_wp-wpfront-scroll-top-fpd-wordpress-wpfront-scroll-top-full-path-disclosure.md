@@ -3,6 +3,7 @@ title: 'wp-wpfront-scroll-top-fpd: WordPress WPFront Scroll Top - Full Path Disc
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress WPFront Scroll Top
 published: '2026-01-16'
 poc: Public

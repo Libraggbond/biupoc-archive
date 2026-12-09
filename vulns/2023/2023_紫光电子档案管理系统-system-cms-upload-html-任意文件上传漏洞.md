@@ -3,6 +3,7 @@ title: 紫光电子档案管理系统 /System/Cms/upload.html 任意文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 紫光
 product: 紫光电子档案管理系统
 published: '2023-09-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 拓尔思WAS4.0 Login脚本信息泄露漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: 拓尔思WAS
 published: '2022-02-08'
 poc: Not yet public

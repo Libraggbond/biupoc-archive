@@ -3,6 +3,7 @@ title: Cisco ISE和Cisco ISE-PIC 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: cisco
 product: Cisco ISE
 published: '2025-07-19 00:06:02'
 poc: Not yet public

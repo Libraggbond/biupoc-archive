@@ -3,6 +3,7 @@ title: D-Link路由器-任意SQL语句执行
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: dlink
 product: D-Link
 published: '2021-01-19'
 poc: Not yet public

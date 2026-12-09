@@ -3,6 +3,7 @@ title: 'gcloud-sql-log-connections-disabled: Log Connections Disabled for Postgr
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: gcloud sql log connections disabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'web-config: Web Configuration File - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: web-config
 published: '2026-08-18'
 poc: Public

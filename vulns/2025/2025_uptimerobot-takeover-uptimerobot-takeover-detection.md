@@ -3,6 +3,7 @@ title: 'uptimerobot-takeover: uptimerobot takeover detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: uptimerobot
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'gcloud-unrestricted-ftp-access: Check for Unrestricted FTP Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

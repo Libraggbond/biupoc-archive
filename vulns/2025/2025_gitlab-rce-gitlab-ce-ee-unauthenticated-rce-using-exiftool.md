@@ -3,6 +3,7 @@ title: 'gitlab-rce: GitLab CE/EE Unauthenticated RCE Using ExifTool'
 cve: ''
 severity: 高危
 type: ''
+vendor: gitlab
 product: GitLab CE EE
 published: '2025-08-01'
 poc: Public

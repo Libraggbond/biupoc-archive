@@ -3,6 +3,7 @@ title: PHP ext/standard/array.c 拒绝服务攻击漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2007-05-24'
 poc: Not yet public

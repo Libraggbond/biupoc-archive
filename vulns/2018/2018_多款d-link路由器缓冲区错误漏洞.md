@@ -3,6 +3,7 @@ title: 多款D-Link路由器缓冲区错误漏洞
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: d-link
 product: dir-823_firmware
 published: '2018-07-14'
 poc: Not yet public

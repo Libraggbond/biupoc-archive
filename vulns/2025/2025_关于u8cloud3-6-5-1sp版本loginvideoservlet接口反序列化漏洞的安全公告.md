@@ -3,6 +3,7 @@ title: 关于U8cloud3.6-5.1sp版本LoginVideoServlet接口反序列化漏洞的�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2025-07-25'
 poc: Not yet public

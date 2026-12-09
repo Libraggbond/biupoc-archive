@@ -3,6 +3,7 @@ title: H3C 多款企业路由器 actionpolicy_status 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: H3C多款企业路由器
 published: '2024-08-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 网康NS-ASG应用安全网关 任意用户登陆漏洞
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: 网康
 product: 网康NS-ASG应用安全网关
 published: '2025-01-08'
 poc: Not yet public

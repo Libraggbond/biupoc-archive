@@ -3,6 +3,7 @@ title: 'generic-blind-xxe: Generic Blind XXE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Generic
 published: '2025-08-01'
 poc: Public

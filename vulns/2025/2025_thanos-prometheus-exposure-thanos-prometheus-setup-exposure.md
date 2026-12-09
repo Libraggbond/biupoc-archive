@@ -3,6 +3,7 @@ title: 'thanos-prometheus-exposure: Thanos Prometheus Setup - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: thanos-prometheus-exposure
 published: '2025-08-01'
 poc: Public

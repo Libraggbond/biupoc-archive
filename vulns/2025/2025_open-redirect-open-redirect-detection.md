@@ -3,6 +3,7 @@ title: 'open-redirect: Open Redirect Detection'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: open-redirect
 published: '2025-08-01'
 poc: Public

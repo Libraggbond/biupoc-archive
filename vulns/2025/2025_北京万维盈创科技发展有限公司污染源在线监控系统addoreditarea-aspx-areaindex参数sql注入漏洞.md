@@ -3,6 +3,7 @@ title: 北京万维盈创科技发展有限公司污染源在线监控系统Addo
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 污染源在线监控系统
 published: '2025-12-23'
 poc: Not yet public

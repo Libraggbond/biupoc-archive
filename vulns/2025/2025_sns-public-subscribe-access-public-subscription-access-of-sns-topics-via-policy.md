@@ -3,6 +3,7 @@ title: 'sns-public-subscribe-access: Public Subscription Access of SNS Topics vi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SNS
 published: '2025-08-01'
 poc: Public

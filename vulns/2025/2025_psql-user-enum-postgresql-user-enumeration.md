@@ -3,6 +3,7 @@ title: 'psql-user-enum: PostgreSQL - User Enumeration'
 cve: ''
 severity: 低危
 type: ''
+vendor: postgresql
 product: PostgreSQL
 published: '2025-08-01'
 poc: Public

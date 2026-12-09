@@ -3,6 +3,7 @@ title: 全程云 /OA/api/2.0/Common/AttachFile/UploadEditorFile 文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 全程云
 published: '2025-12-05'
 poc: Not yet public

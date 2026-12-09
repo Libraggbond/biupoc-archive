@@ -3,6 +3,7 @@ title: Apache Solr 存在身份验证缺陷漏洞
 cve: ''
 severity: 严重
 type: 安全模式绕过
+vendor: apache
 product: Apache Solr
 published: '2024-10-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Human Metapneumovirus (HMPV) – Testing Management System 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Testing Management System
 published: '2025-03-07'
 poc: Not yet public

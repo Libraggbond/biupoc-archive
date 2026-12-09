@@ -3,6 +3,7 @@ title: ilas 网上图书馆存在 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ilas
 published: '2025-03-10'
 poc: Not yet public

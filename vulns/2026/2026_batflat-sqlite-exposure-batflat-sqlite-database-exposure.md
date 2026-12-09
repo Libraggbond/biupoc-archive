@@ -3,6 +3,7 @@ title: 'batflat-sqlite-exposure: Batflat SQLite Database - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Batflat SQLite Database
 published: '2026-01-16'
 poc: Public

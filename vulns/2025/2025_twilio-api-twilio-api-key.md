@@ -3,6 +3,7 @@ title: 'twilio-api: Twilio API Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Twilio API
 published: '2025-08-01'
 poc: Public

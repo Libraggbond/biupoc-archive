@@ -3,6 +3,7 @@ title: 'gcloud-vm-default-service-account: VM Instance Using Default Service Acc
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-vm-default-service-account
 published: '2025-08-01'
 poc: Public

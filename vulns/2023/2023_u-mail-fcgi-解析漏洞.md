@@ -3,6 +3,7 @@ title: U-mail FCGI 解析漏洞
 cve: ''
 severity: 中危
 type: 不安全的配置
+vendor: ''
 product: U-mail
 published: '2023-03-27'
 poc: Not yet public

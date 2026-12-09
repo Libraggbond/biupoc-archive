@@ -3,6 +3,7 @@ title: WordPress plugin Social Login and Register 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: wordpress
 product: wordpress_social_login_and_register_(discord,_google,_twitter,_linkedin)
 published: '2023-06-29'
 poc: Not yet public

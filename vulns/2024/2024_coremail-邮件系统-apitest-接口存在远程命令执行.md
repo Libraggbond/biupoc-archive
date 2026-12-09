@@ -3,6 +3,7 @@ title: Coremail 邮件系统 apiTest 接口存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Coremail
 published: '2024-04-12 18:49:33'
 poc: Not yet public

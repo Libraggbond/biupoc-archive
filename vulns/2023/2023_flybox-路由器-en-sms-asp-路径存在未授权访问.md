@@ -3,6 +3,7 @@ title: Flybox 路由器 /en/sms.asp 路径存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Flybox
 published: '2023-03-23'
 poc: Not yet public

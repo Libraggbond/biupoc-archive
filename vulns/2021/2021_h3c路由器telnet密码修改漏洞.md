@@ -3,6 +3,7 @@ title: H3C路由器telnet密码修改漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: H3C路由器
 published: '2021-09-28'
 poc: Not yet public

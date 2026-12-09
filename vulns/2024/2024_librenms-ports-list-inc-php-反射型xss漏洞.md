@@ -3,6 +3,7 @@ title: LibreNMS Ports list.inc.php 反射型XSS漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: librenms
 product: LibreNMS
 published: '2024-02-07'
 poc: Not yet public

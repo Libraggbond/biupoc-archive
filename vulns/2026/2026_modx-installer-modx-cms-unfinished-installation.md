@@ -3,6 +3,7 @@ title: 'modx-installer: ModX CMS - Unfinished Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ModX CMS
 published: '2026-04-09'
 poc: Public

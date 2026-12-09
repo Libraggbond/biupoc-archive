@@ -3,6 +3,7 @@ title: 飞企互联-FE企业运营管理平台 efficientCodewidget39.jsp 存在S
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 飞企互联
 product: feiqiFengweiYunGuanLiTaiduPlat
 published: '2024-06-26'
 poc: Not yet public

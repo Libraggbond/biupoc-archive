@@ -3,6 +3,7 @@ title: 通达oa存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2023-09-08'
 poc: Not yet public

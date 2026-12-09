@@ -3,6 +3,7 @@ title: 泛微 E-Office 10 /eoffice10/server/public/api/welink/welink-move 远程
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: weaver
 product: E-Office
 published: '2023-09-26'
 poc: Not yet public

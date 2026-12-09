@@ -3,6 +3,7 @@ title: 'wp-tutor-lfi: WordPress tutor 1.5.3 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress tutor 1.5.3
 published: '2025-08-01'
 poc: Public

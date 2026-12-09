@@ -3,6 +3,7 @@ title: WordPress plugin Related Posts Lite 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: WordPress plugin Related Posts Lite
 published: '2025-09-02 00:04:46'
 poc: Not yet public

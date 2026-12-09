@@ -3,6 +3,7 @@ title: 'tongda-meeting-unauth: Tongda OA Meeting - Unauthorized Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: tongda2000
 product: Tongda OA Meeting
 published: '2025-08-01'
 poc: Public

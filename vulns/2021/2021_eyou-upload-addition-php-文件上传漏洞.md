@@ -3,6 +3,7 @@ title: eYou upload_addition.php-文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: eYou upload addition
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 章管家 /api/personSeal/UserCreateService 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过,HW-2025
+vendor: ''
 product: 章管家
 published: '2025-07-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hikvision-downfle-fileread: 海康威视流媒体管理服务器后台�
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: 海康威视
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 数字通/portal/default/login前台任意登录
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: 数字通
 published: '2024-07-17'
 poc: Not yet public

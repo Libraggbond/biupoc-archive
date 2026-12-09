@@ -3,6 +3,7 @@ title: 锐捷 EWEB路由器 flwo.control.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷EWEB
 published: '2024-05-14 18:07:33'
 poc: Not yet public

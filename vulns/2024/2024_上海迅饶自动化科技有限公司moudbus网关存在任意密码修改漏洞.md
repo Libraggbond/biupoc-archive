@@ -3,6 +3,7 @@ title: 上海迅饶自动化科技有限公司moudbus网关存在任意密码修
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: moudbus网关
 published: '2024-03-05'
 poc: Not yet public

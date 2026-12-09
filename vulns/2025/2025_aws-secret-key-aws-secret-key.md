@@ -3,6 +3,7 @@ title: 'aws-secret-key: AWS Secret Key'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: AWS Secret Key
 published: '2025-08-01'
 poc: Public

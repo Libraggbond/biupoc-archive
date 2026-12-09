@@ -3,6 +3,7 @@ title: Supervisor-弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Supervisor
 published: '2021-01-19'
 poc: Not yet public

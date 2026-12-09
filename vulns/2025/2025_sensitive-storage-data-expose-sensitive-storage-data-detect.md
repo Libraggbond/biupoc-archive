@@ -3,6 +3,7 @@ title: 'sensitive-storage-data-expose: Sensitive Storage Data - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: sensitive-storage
 published: '2025-08-01'
 poc: Public

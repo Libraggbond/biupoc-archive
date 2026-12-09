@@ -3,6 +3,7 @@ title: Jeecg Boot jmreport/queryFieldBySql 接口代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: jeecg
 product: Jeecg Boot
 published: '2023-09-08'
 poc: Public

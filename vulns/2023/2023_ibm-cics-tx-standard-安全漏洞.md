@@ -3,6 +3,7 @@ title: IBM CICS TX Standard 安全漏洞
 cve: ''
 severity: 高危
 type: 时序差异导致信息泄露
+vendor: ''
 product: hp-ux
 published: '2023-08-22'
 poc: Not yet public

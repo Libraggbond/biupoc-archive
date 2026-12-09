@@ -3,6 +3,7 @@ title: 金和OAC6download.jsp任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 金和
 product: 金和OA
 published: '2021-06-18'
 poc: Not yet public

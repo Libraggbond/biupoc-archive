@@ -3,6 +3,7 @@ title: 'resin-inputfile-fileread-or-ssrf: resin inputfile fileread'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: resin
 published: '2025-08-01'
 poc: Public

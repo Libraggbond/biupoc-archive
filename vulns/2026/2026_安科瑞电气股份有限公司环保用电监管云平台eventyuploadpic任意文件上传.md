@@ -3,6 +3,7 @@ title: 安科瑞电气股份有限公司环保用电监管云平台EventyUpLoadP
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 安科瑞电气股份有限公司环保用电监管云平台
 published: '2026-03-15'
 poc: Not yet public

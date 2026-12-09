@@ -3,6 +3,7 @@ title: Netdata Streaming Alert 命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Netdata
 published: '2024-02-07'
 poc: Not yet public

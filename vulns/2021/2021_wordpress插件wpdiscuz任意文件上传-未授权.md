@@ -3,6 +3,7 @@ title: Wordpress插件wpDiscuz任意文件上传（未授权）
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: wordpress
 product: WordPress
 published: '2021-08-27'
 poc: Not yet public

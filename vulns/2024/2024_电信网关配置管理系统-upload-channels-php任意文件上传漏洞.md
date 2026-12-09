@@ -3,6 +3,7 @@ title: 电信网关配置管理系统 upload_channels.php任意文件上传漏�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 电信网关配置管理系统
 published: '2024-11-05'
 poc: Not yet public

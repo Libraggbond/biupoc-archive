@@ -3,6 +3,7 @@ title: Panabit iXCache /cgi-bin/Maintain/date_config 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Panabit iXCache
 published: '2023-08-15 09:58:43'
 poc: Not yet public

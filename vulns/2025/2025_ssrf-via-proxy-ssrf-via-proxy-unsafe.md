@@ -3,6 +3,7 @@ title: 'ssrf-via-proxy: SSRF via Proxy Unsafe'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: ssrf-via-proxy
 published: '2025-08-01'
 poc: Public

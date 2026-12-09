@@ -3,6 +3,7 @@ title: 'azure-openai-public-access-disabled: Azure OpenAI Public Network Access 
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: azure-openai-public-access-disabled
 published: '2025-08-01'
 poc: Public

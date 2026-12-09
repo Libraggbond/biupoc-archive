@@ -3,6 +3,7 @@ title: Mambo MOStlyCE Module Image Manager Utility任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Mambo
 published: '2009-09-12'
 poc: Not yet public

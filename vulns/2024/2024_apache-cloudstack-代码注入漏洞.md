@@ -3,6 +3,7 @@ title: Apache CloudStack 代码注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: apache
 product: Apache CloudStack
 published: '2024-07-07'
 poc: Not yet public

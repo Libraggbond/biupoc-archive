@@ -3,6 +3,7 @@ title: 深信服下一代防火墙 /cgi-bin/login.cgi 路径存在远程命令�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 深信服
 product: 下一代防火墙
 published: '2024-04-23'
 poc: Not yet public

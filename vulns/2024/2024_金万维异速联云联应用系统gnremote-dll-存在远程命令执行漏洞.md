@@ -3,6 +3,7 @@ title: 金万维异速联云联应用系统GNRemote.dll 存在远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 金万维异速联云联应用系统
 published: '2024-07-17'
 poc: Not yet public

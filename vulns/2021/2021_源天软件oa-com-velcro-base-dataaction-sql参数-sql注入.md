@@ -3,6 +3,7 @@ title: 源天软件OA com.velcro.base.DataAction sql参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 源天软件OA
 published: '2021-01-19'
 poc: Not yet public

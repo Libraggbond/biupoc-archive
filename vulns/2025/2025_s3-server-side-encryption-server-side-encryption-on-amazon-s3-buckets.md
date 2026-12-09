@@ -3,6 +3,7 @@ title: 's3-server-side-encryption: Server-Side Encryption on Amazon S3 Buckets'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Amazon S3
 published: '2025-08-01'
 poc: Public

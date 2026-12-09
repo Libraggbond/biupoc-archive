@@ -3,6 +3,7 @@ title: 泛微 E-cology OA 数据库配置信息泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 泛微
 product: 泛微E-cologyOA
 published: '2021-01-19'
 poc: Not yet public

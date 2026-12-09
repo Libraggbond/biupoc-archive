@@ -3,6 +3,7 @@ title: WordPress Timthumb Plugin timthumb目录任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: wordpress
 product: WordPress
 published: '2013-10-27'
 poc: Not yet public

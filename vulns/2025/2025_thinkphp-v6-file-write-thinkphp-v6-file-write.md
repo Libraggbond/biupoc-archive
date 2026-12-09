@@ -3,6 +3,7 @@ title: 'thinkphp-v6-file-write: thinkphp-v6-file-write'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: thinkphp-v6-file-write
 published: '2025-09-01'
 poc: Not yet public

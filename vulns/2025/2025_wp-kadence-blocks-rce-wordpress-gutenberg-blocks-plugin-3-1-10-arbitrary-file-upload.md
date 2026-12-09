@@ -3,6 +3,7 @@ title: 'wp-kadence-blocks-rce: WordPress Gutenberg Blocks Plugin <= 3.1.10 - Arb
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Gutenberg Blocks Plugin
 published: '2025-08-01'
 poc: Public

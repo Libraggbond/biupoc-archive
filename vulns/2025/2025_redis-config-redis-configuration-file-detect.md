@@ -3,6 +3,7 @@ title: 'redis-config: Redis Configuration File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: redis
 product: Redis Config
 published: '2025-08-01'
 poc: Public

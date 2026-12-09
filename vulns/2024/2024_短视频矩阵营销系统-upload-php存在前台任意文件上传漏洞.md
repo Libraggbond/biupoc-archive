@@ -3,6 +3,7 @@ title: 短视频矩阵营销系统 upload.php存在前台任意文件上传漏�
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 短视频矩阵营销系统
 published: '2024-04-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Easy7综合管理平台 /file/uploadCheckImg 接口 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2023
+vendor: ''
 product: Easy7
 published: '2025-11-07'
 poc: Not yet public

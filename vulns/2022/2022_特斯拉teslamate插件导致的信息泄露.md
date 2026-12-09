@@ -3,6 +3,7 @@ title: 特斯拉TeslaMate插件导致的信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: teslamate_project
 product: TeslaMate
 published: '2022-02-11'
 poc: Not yet public

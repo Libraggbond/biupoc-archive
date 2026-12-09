@@ -3,6 +3,7 @@ title: 'targa-camera-lfi: Selea Targa IP OCR-ANPR Camera - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Selea Targa IP OCR-ANPR Camera
 published: '2025-08-01'
 poc: Public

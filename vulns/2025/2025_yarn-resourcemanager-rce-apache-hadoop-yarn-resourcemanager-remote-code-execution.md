@@ -3,6 +3,7 @@ title: 'yarn-resourcemanager-rce: Apache Hadoop YARN ResourceManager - Remote Co
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache Hadoop YARN ResourceManager
 published: '2025-08-01'
 poc: Public

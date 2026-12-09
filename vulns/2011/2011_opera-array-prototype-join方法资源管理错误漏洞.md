@@ -3,6 +3,7 @@ title: Opera Array.prototype.join方法资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Opera
 published: '2011-07-01'
 poc: Not yet public

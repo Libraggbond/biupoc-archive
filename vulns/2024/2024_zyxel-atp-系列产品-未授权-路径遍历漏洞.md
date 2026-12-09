@@ -3,6 +3,7 @@ title: Zyxel ATP 系列产品 未授权 路径遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: zyxel
 product: Zyxel
 published: '2024-12-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Zoho manageengine fileName 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: Gin
 published: '2024-07-18'
 poc: Not yet public

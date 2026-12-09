@@ -3,6 +3,7 @@ title: 'amtt-eflow-hsia-language-sqli: 安美数字酒店宽带运营系统SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 安美数字酒店宽带运营系统
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'panabit-ixcache-rce: Panabit iXCache date_config - Remote Code Execution
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Panabit iXCache
 published: '2025-08-01'
 poc: Public

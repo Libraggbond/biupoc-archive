@@ -3,6 +3,7 @@ title: Citrix Virtual Apps and Desktops 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: citrix
 product: Citrix Virtual Apps and Desktops
 published: '2024-11-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 迈普无线网络管理系统 /form/exportConfigByHttp 信息泄露漏�
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 迈普无线网络管理系统
 published: '2026-06-12'
 poc: Public

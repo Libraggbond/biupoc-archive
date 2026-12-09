@@ -3,6 +3,7 @@ title: GitLab CE/EE 权限管理不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: gitlab
 product: GitLab
 published: '2024-09-12'
 poc: Not yet public

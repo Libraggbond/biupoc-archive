@@ -3,6 +3,7 @@ title: Bullwark Momentum系列IP摄像头-弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Bullwark Momentum
 published: '2021-01-19'
 poc: Not yet public

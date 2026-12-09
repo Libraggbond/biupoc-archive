@@ -3,6 +3,7 @@ title: V-Join泛组织管理平台Log4j远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: V-Join泛组织管理平台
 published: '2021-12-21'
 poc: Not yet public

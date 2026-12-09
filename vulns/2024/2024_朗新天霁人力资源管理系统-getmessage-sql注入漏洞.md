@@ -3,6 +3,7 @@ title: 朗新天霁人力资源管理系统 GetMessage SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 朗新天霁人力资源管理系统
 published: '2024-08-28'
 poc: Not yet public

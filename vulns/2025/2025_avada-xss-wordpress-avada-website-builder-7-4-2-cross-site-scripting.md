@@ -3,6 +3,7 @@ title: 'avada-xss: WordPress Avada Website Builder <7.4.2 - Cross-Site Scripting
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Avada Website Builder
 published: '2025-08-01'
 poc: Public

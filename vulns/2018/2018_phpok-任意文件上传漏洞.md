@@ -3,6 +3,7 @@ title: PHPOK 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2018-06-16'
 poc: Not yet public

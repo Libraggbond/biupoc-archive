@@ -3,6 +3,7 @@ title: PHP Smarty smarty_internal_runtime_codeframe 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: php
 product: PHP
 published: '2018-01-04'
 poc: Not yet public

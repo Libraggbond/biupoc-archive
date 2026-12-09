@@ -3,6 +3,7 @@ title: Hpe Oneview 未授权 命令注入漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: HPE OneView
 published: '2026-01-12'
 poc: Not yet public

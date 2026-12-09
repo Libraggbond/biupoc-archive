@@ -3,6 +3,7 @@ title: Milesight工业路由器敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: milesight
 product: Milesight
 published: '2024-02-07'
 poc: Not yet public

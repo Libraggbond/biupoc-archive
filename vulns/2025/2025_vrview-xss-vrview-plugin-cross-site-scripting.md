@@ -3,6 +3,7 @@ title: 'vrview-xss: VRview Plugin - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: VRview Plugin
 published: '2025-08-01'
 poc: Public

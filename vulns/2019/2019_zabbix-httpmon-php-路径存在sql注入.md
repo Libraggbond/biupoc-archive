@@ -3,6 +3,7 @@ title: Zabbix /httpmon.php 路径存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: zabbix
 product: Zabbix
 published: '2019-12-12'
 poc: Not yet public

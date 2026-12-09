@@ -3,6 +3,7 @@ title: WSO2 Carbon /shindig/gadgets/proxy SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: WSO2 Carbon
 published: '2023-07-26'
 poc: Not yet public

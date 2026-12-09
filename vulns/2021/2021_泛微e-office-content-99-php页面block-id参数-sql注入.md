@@ -3,6 +3,7 @@ title: 泛微E-office content_-99.php页面block_id参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微Eoffice
 published: '2021-01-19'
 poc: Not yet public

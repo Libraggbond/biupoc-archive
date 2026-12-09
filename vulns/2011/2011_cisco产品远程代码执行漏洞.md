@@ -3,6 +3,7 @@ title: Cisco产品远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: cisco
 product: Cisco
 published: '2011-09-19'
 poc: Not yet public

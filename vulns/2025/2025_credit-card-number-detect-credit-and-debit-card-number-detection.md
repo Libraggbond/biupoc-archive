@@ -3,6 +3,7 @@ title: 'credit-card-number-detect: Credit and Debit Card Number - Detection'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: credit card number detect
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Prometheus 输入验证错误漏洞
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: prometheus
 product: prometheus
 published: '2021-05-19'
 poc: Not yet public

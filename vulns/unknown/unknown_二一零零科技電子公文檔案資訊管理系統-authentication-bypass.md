@@ -3,6 +3,7 @@ title: 二一零零科技電子公文檔案資訊管理系統 - Authentication B
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 二一零零科技電子公文檔案資訊管理系統
 published: ''
 poc: Not yet public

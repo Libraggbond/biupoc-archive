@@ -3,6 +3,7 @@ title: 安科瑞智能环保云平台 GetDates存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 安科瑞智能环保云平台
 published: '2026-01-15'
 poc: Not yet public

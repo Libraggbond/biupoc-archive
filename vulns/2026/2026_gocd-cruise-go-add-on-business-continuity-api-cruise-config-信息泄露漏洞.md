@@ -3,6 +3,7 @@ title: GoCD Cruise /go/add-on/business-continuity/api/cruise_config 信息泄露
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: thoughtworks
 product: GoCD
 published: '2026-05-22'
 poc: Not yet public

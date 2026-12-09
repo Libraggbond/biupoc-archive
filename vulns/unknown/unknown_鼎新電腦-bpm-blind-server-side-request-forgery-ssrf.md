@@ -3,6 +3,7 @@ title: 鼎新電腦 BPM - Blind Server-Side Request Forgery (SSRF)
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鼎新電腦BPM
 published: ''
 poc: Not yet public

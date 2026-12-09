@@ -3,6 +3,7 @@ title: 杜特订单系统Login.ashx页面存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 杜特订单系统
 published: '2021-08-18'
 poc: Not yet public

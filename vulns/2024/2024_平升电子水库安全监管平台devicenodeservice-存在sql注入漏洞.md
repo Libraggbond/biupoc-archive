@@ -3,6 +3,7 @@ title: 平升电子水库安全监管平台DeviceNodeService 存在sql注入漏�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 平升电子水库安全监管平台
 published: '2024-02-27'
 poc: Not yet public

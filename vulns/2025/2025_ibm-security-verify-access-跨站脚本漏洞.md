@@ -3,6 +3,7 @@ title: IBM Security Verify Access 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM Security Verify Access
 published: '2025-02-06'
 poc: Not yet public

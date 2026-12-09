@@ -3,6 +3,7 @@ title: Grafana Azure AD 账户接管
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: grafana
 product: Grafana
 published: '2023-06-23'
 poc: Not yet public

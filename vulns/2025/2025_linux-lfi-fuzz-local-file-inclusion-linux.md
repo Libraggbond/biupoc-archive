@@ -3,6 +3,7 @@ title: 'linux-lfi-fuzz: Local File Inclusion - Linux'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: linux lfi fuzz
 published: '2025-08-01'
 poc: Public

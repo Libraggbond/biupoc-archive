@@ -3,6 +3,7 @@ title: 关于U8cloud系统NCUserBean类存在SQL注入漏洞的安全公告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2025-06-04'
 poc: Not yet public

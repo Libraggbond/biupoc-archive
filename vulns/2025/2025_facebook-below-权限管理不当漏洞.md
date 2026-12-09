@@ -3,6 +3,7 @@ title: Facebook Below 权限管理不当漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Facebook Below
 published: '2025-11-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: AnalyticsCloud 分析云 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: AnalyticsCloud
 published: '2024-07-22'
 poc: Not yet public

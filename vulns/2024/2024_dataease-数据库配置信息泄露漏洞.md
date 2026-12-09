@@ -3,6 +3,7 @@ title: DataEase 数据库配置信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: dataease
 product: DataEase
 published: '2024-04-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'browserless-debugger: Exposed Browserless debugger'
 cve: ''
 severity: 中危
 type: ''
+vendor: browserless
 product: browserless-debugger
 published: '2025-08-01'
 poc: Public

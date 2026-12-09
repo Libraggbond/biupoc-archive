@@ -3,6 +3,7 @@ title: 新人類資訊科技｜NT OneAPP企業雲端管理系統 - 存在5個漏
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-22'
 poc: Not yet public

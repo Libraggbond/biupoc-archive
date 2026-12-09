@@ -3,6 +3,7 @@ title: 'szhe-default-login: Szhe Default Login'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Szhe
 published: '2025-08-01'
 poc: Public

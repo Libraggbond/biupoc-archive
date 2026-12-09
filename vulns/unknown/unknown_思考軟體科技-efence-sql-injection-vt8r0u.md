@@ -3,6 +3,7 @@ title: 思考軟體科技 Efence - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 思考軟體科技Efence
 published: ''
 poc: Not yet public

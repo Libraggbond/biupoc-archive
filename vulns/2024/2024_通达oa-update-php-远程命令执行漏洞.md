@@ -3,6 +3,7 @@ title: 通达OA update.php 远程命令执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 通达
 product: 通达OA
 published: '2024-05-31'
 poc: Not yet public

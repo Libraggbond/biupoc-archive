@@ -3,6 +3,7 @@ title: 'wp-publishpress-capabilities-xss: PublishPress Capabilities < 2.3.3 - Cr
 cve: ''
 severity: 中危
 type: ''
+vendor: publishpress
 product: PublishPress Capabilities
 published: '2025-08-01'
 poc: Public

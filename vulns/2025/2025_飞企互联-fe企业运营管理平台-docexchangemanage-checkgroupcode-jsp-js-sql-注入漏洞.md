@@ -3,6 +3,7 @@ title: 飞企互联-FE企业运营管理平台 /docexchangeManage/checkGroupCode
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱2025,盲注
+vendor: 飞企互联
 product: FE企业运营管理平台
 published: '2025-08-22'
 poc: Not yet public

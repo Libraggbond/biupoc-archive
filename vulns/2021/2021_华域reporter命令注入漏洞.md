@@ -3,6 +3,7 @@ title: 华域Reporter命令注入漏洞
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: ''
 product: 华域reporter
 published: '2021-11-15'
 poc: Not yet public

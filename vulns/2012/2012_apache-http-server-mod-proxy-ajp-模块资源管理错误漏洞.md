@@ -3,6 +3,7 @@ title: Apache HTTP Server ‘mod_proxy_ajp’模块资源管理错误漏洞
 cve: ''
 severity: 低危
 type: 其他
+vendor: apache
 product: HTTP
 published: '2012-12-01'
 poc: Not yet public

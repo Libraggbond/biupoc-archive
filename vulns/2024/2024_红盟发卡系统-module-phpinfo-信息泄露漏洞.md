@@ -3,6 +3,7 @@ title: 红盟发卡系统 /module/phpinfo 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: 红盟发卡系统
 published: '2024-06-07'
 poc: Not yet public

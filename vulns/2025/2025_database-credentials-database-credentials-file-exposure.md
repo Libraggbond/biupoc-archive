@@ -3,6 +3,7 @@ title: 'database-credentials: Database Credentials File Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: database-credentials
 published: '2025-08-01'
 poc: Public

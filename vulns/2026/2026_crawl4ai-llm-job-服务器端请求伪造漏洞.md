@@ -3,6 +3,7 @@ title: crawl4ai /llm/job 服务器端请求伪造漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造,信息泄露
+vendor: unclecode
 product: crawl4ai
 published: '2026-07-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: F22服装管理软件系统openfile.aspx前台任意文件下载
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: F22
 published: '2023-10-23'
 poc: Not yet public

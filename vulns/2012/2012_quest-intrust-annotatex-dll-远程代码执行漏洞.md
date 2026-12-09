@@ -3,6 +3,7 @@ title: Quest InTrust ‘AnnotateX.dll’ 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Rust
 published: '2012-11-18'
 poc: Not yet public

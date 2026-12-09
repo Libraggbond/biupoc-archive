@@ -3,6 +3,7 @@ title: SimplePHPBlog img_upload_cgi.php 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 不安全的配置
+vendor: php
 product: PHP
 published: '2007-09-25'
 poc: Not yet public

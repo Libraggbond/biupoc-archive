@@ -3,6 +3,7 @@ title: 'shutdown-without-logon-allowed: System Allows Shutdown Without Logging O
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: shutdown-without-logon-allowed
 published: '2025-08-01'
 poc: Public

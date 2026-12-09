@@ -3,6 +3,7 @@ title: Wireless HART Fieldgate SWG70 wgestcgi filename参数-目录遍历
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: Wireless HART Fieldgate SWG70
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 智邦国际ERP /SYSN/json/pcclient/RecordPrint.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 智邦国际ERP
 published: '2025-11-14'
 poc: Not yet public

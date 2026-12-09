@@ -3,6 +3,7 @@ title: 'open-proxy-internal: Open Proxy To Internal Network'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: open proxy internal
 published: '2025-08-01'
 poc: Public

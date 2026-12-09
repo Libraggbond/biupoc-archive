@@ -3,6 +3,7 @@ title: 'hubspot-forms-csp-bypass: Content-Security-Policy Bypass - HubSpot Forms
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: HubSpot Forms
 published: '2025-08-01'
 poc: Public

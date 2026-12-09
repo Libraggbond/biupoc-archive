@@ -3,6 +3,7 @@ title: PowerJob 安全漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: powerjob
 product: PowerJob
 published: '2023-08-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'web-inf-web-xml-disclosure: WEB-INF Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: web-inf-web-xml-disclosure
 published: '2025-09-01'
 poc: Not yet public

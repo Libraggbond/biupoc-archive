@@ -3,6 +3,7 @@ title: 普华PowerPMS /weixin3.0/Reg.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 普华PowerPMS
 published: '2025-10-15'
 poc: Public

@@ -3,6 +3,7 @@ title: 万户 ezOFFICE /defaultroot/public/iWebPDF/DocumentEdit.jsp;.js SQL 注�
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: 万户
 product: 万户ezOFFICE
 published: '2025-02-08'
 poc: Not yet public

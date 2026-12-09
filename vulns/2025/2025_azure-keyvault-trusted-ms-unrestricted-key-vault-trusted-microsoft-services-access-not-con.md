@@ -3,6 +3,7 @@ title: 'azure-keyvault-trusted-ms-unrestricted: Key Vault Trusted Microsoft Serv
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure key vault trusted ms
 published: '2025-08-01'
 poc: Public

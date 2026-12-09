@@ -3,6 +3,7 @@ title: 飞鱼星-路由器 htpasswd 敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 飞鱼星路由器
 published: '2024-12-24'
 poc: Not yet public

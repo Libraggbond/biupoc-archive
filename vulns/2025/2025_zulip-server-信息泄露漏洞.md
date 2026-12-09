@@ -3,6 +3,7 @@ title: Zulip server 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Zulip
 published: '2025-01-18'
 poc: Not yet public

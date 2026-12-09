@@ -3,6 +3,7 @@ title: SDT-CS3B1 路由器 /nas/ftpsrv.shtml 路径存在鉴权绕过
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: SDT-CS3B1
 published: '2023-03-13'
 poc: Not yet public

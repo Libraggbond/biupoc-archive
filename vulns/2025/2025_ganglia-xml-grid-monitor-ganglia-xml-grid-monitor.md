@@ -3,6 +3,7 @@ title: 'ganglia-xml-grid-monitor: Ganglia XML Grid Monitor'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ganglia-xml-grid-monitor
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 关于U8cloud系统3.5-5.1sp存在so.saleorder.briefing接口SQL注入漏
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2025-04-02'
 poc: Not yet public

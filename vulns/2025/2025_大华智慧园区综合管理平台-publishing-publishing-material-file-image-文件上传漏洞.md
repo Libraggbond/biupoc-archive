@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 /publishing/publishing/material/file
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2025-11-28'
 poc: Public

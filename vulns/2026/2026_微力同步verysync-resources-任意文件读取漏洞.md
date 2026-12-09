@@ -3,6 +3,7 @@ title: 微力同步Verysync resources 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: ''
 product: 微力同步
 published: '2026-01-07'
 poc: Public

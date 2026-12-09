@@ -3,6 +3,7 @@ title: 'android-user-certificates-trust: Android Trusts User Certificates'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: android user certificates trust
 published: '2025-08-01'
 poc: Public

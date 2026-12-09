@@ -3,6 +3,7 @@ title: Apache Archiva 任意密码重置漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apache
 product: Apache Archiva
 published: '2025-01-09'
 poc: Not yet public

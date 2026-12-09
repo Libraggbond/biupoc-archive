@@ -3,6 +3,7 @@ title: 广联达 OA WriteAllBytes 接口存在任意文件写入漏洞
 cve: ''
 severity: 严重
 type: 任意文件写入
+vendor: 广联达
 product: 广联达OA
 published: '2024-09-10'
 poc: Not yet public

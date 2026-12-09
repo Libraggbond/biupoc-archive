@@ -3,6 +3,7 @@ title: PlanetGallery 'gallery_admin.php'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: PlanetGallery
 published: '2006-07-24'
 poc: Not yet public

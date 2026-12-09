@@ -3,6 +3,7 @@ title: Oracle WebLogic Console HTTP 协议远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: oracle
 product: Oracle
 published: '2020-10-21'
 poc: Not yet public

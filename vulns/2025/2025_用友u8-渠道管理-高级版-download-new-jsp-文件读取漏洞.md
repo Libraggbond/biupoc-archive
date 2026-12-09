@@ -3,6 +3,7 @@ title: 用友U8+渠道管理(高级版) /download-new.jsp 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友U8+
 published: '2025-08-21'
 poc: Not yet public

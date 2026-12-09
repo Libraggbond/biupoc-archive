@@ -3,6 +3,7 @@ title: 关于NC、NC Cloud、YonBIP高级版存在sql注入以及XML实体注入
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC、NC Cloud、YonBIP高级版
 published: '2025-04-24'
 poc: Not yet public

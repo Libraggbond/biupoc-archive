@@ -3,6 +3,7 @@ title: 泛微E-cology ifNewsCheckOutByCurrentUser.dwr 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微E-cology
 published: '2024-04-25'
 poc: Not yet public

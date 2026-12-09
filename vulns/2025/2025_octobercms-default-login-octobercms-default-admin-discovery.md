@@ -3,6 +3,7 @@ title: 'octobercms-default-login: OctoberCMS - Default Admin Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: octobercms
 product: OctoberCMS
 published: '2025-08-01'
 poc: Public

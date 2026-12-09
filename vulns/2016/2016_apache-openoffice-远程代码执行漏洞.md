@@ -3,6 +3,7 @@ title: Apache OpenOffice 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: apache
 product: Apache OpenOffice
 published: '2016-08-05'
 poc: Not yet public

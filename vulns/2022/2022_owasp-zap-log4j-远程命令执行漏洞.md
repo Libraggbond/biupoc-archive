@@ -3,6 +3,7 @@ title: OWASP ZAP Log4j 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: OWASP ZAP
 published: '2022-03-17'
 poc: Not yet public

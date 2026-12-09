@@ -3,6 +3,7 @@ title: Java JMX 存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Java JMX
 published: '2025-07-30'
 poc: Not yet public

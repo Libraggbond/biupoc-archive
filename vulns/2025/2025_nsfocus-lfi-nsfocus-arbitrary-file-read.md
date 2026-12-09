@@ -3,6 +3,7 @@ title: 'nsfocus-lfi: Nsfocus - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: 绿盟
 product: nsfocus
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'azure-functionapp-system-assigned-missing: System-Assigned Managed Ident
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Function App
 published: '2025-08-01'
 poc: Public

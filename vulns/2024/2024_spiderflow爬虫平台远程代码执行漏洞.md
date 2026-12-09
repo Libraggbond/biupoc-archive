@@ -3,6 +3,7 @@ title: SpiderFlow爬虫平台远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: SpiderFlow
 published: '2024-07-25'
 poc: Not yet public

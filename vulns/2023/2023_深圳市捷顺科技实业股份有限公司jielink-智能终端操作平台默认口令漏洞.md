@@ -3,6 +3,7 @@ title: 深圳市捷顺科技实业股份有限公司JieLink+智能终端操作�
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: JieLink+智能终端操作平台
 published: '2023-12-04'
 poc: Not yet public

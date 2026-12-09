@@ -3,6 +3,7 @@ title: Consul平台 /v1/agent/self接口配置信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Consul
 published: '2021-11-15'
 poc: Not yet public

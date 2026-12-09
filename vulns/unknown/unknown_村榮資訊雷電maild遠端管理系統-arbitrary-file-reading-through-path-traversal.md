@@ -3,6 +3,7 @@ title: 村榮資訊雷電MAILD遠端管理系統 - Arbitrary File Reading throug
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 村榮資訊雷電MAILD遠端管理系統
 published: ''
 poc: Not yet public

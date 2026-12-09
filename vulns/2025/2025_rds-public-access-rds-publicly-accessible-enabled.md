@@ -3,6 +3,7 @@ title: 'rds-public-access: RDS Publicly Accessible - Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rds-public-access
 published: '2025-08-01'
 poc: Public

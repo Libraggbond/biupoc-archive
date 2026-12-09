@@ -3,6 +3,7 @@ title: Davinci /druid/submitLogin 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令,AI
+vendor: apache
 product: Davinci
 published: '2025-03-21'
 poc: Not yet public

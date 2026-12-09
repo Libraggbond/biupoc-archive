@@ -3,6 +3,7 @@ title: 金蝶EAS /appUtil.jsp 路径存在 FasJson 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 金蝶
 product: 金蝶EAS
 published: '2023-09-11'
 poc: Public

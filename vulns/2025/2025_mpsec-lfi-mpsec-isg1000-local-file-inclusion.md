@@ -3,6 +3,7 @@ title: 'mpsec-lfi: MPSec ISG1000 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MPSec ISG1000
 published: '2025-08-01'
 poc: Public

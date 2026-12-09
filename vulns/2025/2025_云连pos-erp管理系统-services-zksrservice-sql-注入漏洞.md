@@ -3,6 +3,7 @@ title: 云连POS-ERP管理系统 /services/ZksrService SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,AI
+vendor: ''
 product: 云连POS ERP管理系统
 published: '2025-05-23'
 poc: Not yet public

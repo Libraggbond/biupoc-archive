@@ -3,6 +3,7 @@ title: IBM CICS TX Advanced 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: ''
 product: IBM CICS TX Advanced
 published: '2025-01-18'
 poc: Not yet public

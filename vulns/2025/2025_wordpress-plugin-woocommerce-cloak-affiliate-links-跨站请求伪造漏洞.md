@@ -3,6 +3,7 @@ title: WordPress plugin WooCommerce Cloak Affiliate Links 跨站请求伪造漏�
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: WooCommerce
 published: '2025-01-27'
 poc: Not yet public

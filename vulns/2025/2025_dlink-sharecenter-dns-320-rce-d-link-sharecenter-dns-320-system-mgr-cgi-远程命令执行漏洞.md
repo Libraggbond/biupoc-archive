@@ -3,6 +3,7 @@ title: 'dlink-sharecenter-dns-320-rce: D-Link ShareCenter DNS-320 system_mgr.cgi
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: D-Link ShareCenter DNS-320
 published: '2025-08-01'
 poc: Public

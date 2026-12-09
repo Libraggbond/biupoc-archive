@@ -3,6 +3,7 @@ title: 'springboot-actuators-jolokia-xxe: Spring Boot Actuators (Jolokia) XXE'
 cve: ''
 severity: 高危
 type: ''
+vendor: spring
 product: Spring Boot Actuators Jolokia
 published: '2025-08-01'
 poc: Public

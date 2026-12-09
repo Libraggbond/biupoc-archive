@@ -3,6 +3,7 @@ title: 'windows-script-host-enabled: Windows Script Host Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: windows-script-host-enabled
 published: '2025-08-01'
 poc: Public

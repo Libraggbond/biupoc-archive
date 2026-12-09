@@ -3,6 +3,7 @@ title: 'zabbix-default-login: Zabbix Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: zabbix
 product: Zabbix
 published: '2025-08-01'
 poc: Public

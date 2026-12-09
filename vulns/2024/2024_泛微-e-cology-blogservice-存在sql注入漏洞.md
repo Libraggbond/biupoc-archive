@@ -3,6 +3,7 @@ title: 泛微 E-Cology BlogService 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微E-Cology BlogService
 published: '2024-08-21'
 poc: Not yet public

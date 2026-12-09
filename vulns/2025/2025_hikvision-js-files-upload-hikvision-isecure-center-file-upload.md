@@ -3,6 +3,7 @@ title: 'hikvision-js-files-upload: Hikvision iSecure Center - File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: hikvision iSecure Center
 published: '2025-08-01'
 poc: Public

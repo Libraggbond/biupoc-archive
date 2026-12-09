@@ -3,6 +3,7 @@ title: Progress LoadMaster 输入验证不当漏洞 可致命令执行
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Progress LoadMaster
 published: '2024-09-10'
 poc: Not yet public

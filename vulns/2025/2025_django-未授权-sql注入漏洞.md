@@ -3,6 +3,7 @@ title: Django 未授权 SQL注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: djangoproject
 product: Django
 published: '2025-11-06'
 poc: Not yet public

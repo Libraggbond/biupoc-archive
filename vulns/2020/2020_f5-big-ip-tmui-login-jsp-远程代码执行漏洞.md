@@ -3,6 +3,7 @@ title: F5 BIG-IP /tmui/login.jsp 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: f5
 product: F5 BIG-IP
 published: '2020-07-01'
 poc: Not yet public

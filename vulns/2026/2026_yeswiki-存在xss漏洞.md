@@ -3,6 +3,7 @@ title: Yeswiki 存在XSS漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: yeswiki
 product: Yeswiki
 published: '2026-06-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wordpress-wordfence-waf-bypass-xss: Wordpress Wordfence - Cross-Site Scr
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: Wordpress Wordfence
 published: '2025-08-01'
 poc: Public

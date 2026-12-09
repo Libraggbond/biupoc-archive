@@ -3,6 +3,7 @@ title: 关于NC Cloud系统FS未授权访问漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC Cloud
 published: '2024-11-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft Windows Secure Socket Tunneling Protocol远程代码执行漏�
 cve: ''
 severity: 高危
 type: 条件竞争
+vendor: microsoft
 product: Windows
 published: '2022-12-14'
 poc: Not yet public

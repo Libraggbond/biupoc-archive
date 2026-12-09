@@ -3,6 +3,7 @@ title: 'anonymous-distribution-point-sccm: Microsoft SCCM - Anonymous Distributi
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Microsoft SCCM
 published: '2025-08-01'
 poc: Public

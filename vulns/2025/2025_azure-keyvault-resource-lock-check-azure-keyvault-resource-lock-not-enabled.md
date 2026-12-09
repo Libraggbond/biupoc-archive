@@ -3,6 +3,7 @@ title: 'azure-keyvault-resource-lock-check: Azure KeyVault Resource Lock Not Ena
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure KeyVault
 published: '2025-08-01'
 poc: Public

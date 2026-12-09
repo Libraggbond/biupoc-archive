@@ -3,6 +3,7 @@ title: 'taobao-suggest-csp-bypass: Content-Security-Policy Bypass - Taobao Sugge
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: taobao-suggest
 published: '2025-08-01'
 poc: Public

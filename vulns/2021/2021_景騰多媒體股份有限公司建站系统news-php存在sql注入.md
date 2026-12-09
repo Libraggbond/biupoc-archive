@@ -3,6 +3,7 @@ title: 景騰多媒體股份有限公司建站系统news.php存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 景腾多媒体股份有限公司建站系统
 published: '2021-11-26'
 poc: Not yet public

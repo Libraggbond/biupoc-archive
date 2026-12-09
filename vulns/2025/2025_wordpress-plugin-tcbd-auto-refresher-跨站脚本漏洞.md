@@ -3,6 +3,7 @@ title: WordPress plugin TCBD Auto Refresher 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: TCBD Auto Refresher
 published: '2025-01-13'
 poc: Not yet public

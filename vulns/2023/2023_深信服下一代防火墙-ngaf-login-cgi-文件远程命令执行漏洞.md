@@ -3,6 +3,7 @@ title: 深信服下一代防火墙 NGAF login.cgi 文件远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 深信服
 product: 深信服下一代防火墙NGAF
 published: '2023-10-10'
 poc: Not yet public

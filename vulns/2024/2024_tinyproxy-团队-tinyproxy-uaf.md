@@ -3,6 +3,7 @@ title: Tinyproxy 团队 Tinyproxy UAF
 cve: ''
 severity: 严重
 type: 其它
+vendor: tinyproxy_project
 product: Tinyproxy
 published: '2024-05-08'
 poc: Not yet public

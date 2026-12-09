@@ -3,6 +3,7 @@ title: Openfire User Import Export Plugin 存在XML实体注入
 cve: ''
 severity: 中危
 type: XXE
+vendor: openfire
 product: Gin
 published: '2018-05-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 快普M6 MediaUpload处存在前台SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 快普M6
 published: '2024-03-29'
 poc: Public

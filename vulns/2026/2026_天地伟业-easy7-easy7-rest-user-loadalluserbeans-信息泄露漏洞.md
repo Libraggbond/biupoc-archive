@@ -3,6 +3,7 @@ title: 天地伟业 Easy7 /Easy7/rest/user/loadAllUserBeans 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2026-03-09'
 poc: Public

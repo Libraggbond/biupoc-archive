@@ -3,6 +3,7 @@ title: corebos未授权远程文件包含
 cve: ''
 severity: 严重
 type: 远程文件包含
+vendor: ''
 product: corebos
 published: '2023-01-16'
 poc: Not yet public

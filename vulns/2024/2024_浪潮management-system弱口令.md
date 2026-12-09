@@ -3,6 +3,7 @@ title: 浪潮Management System弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 浪潮
 product: 浪潮Management System
 published: '2024-04-15'
 poc: Not yet public

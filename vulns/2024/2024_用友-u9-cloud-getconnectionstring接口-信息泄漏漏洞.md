@@ -3,6 +3,7 @@ title: 用友 U9 Cloud GetConnectionString接口 信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 用友
 product: 用友U9
 published: '2024-04-15'
 poc: Not yet public

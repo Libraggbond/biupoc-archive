@@ -3,6 +3,7 @@ title: 用友CRM客户关系管理系统 import.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友CRM客户关系管理系统
 published: '2024-07-19'
 poc: Not yet public

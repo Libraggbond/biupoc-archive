@@ -3,6 +3,7 @@ title: 'quantserve-segapi-csp-bypass: Content-Security-Policy Bypass - Quantserv
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Quantserve SegAPI
 published: '2025-08-01'
 poc: Public

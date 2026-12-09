@@ -3,6 +3,7 @@ title: 'time-based-sqli: Time-Based Blind SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: time based sqli
 published: '2025-08-01'
 poc: Public

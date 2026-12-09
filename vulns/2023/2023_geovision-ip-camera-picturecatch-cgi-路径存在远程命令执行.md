@@ -3,6 +3,7 @@ title: Geovision IP Camera /PictureCatch.cgi 路径存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Geovision
 published: '2023-03-23'
 poc: Not yet public

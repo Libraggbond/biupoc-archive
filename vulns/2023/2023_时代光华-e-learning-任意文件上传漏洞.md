@@ -3,6 +3,7 @@ title: 时代光华 e-learning 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: e-learning
 published: '2023-07-21'
 poc: Not yet public

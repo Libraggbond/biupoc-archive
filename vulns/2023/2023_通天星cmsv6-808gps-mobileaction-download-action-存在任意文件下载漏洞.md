@@ -3,6 +3,7 @@ title: 通天星CMSV6 /808gps/MobileAction_downLoad.action 存在任意文件下
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 通天星
 published: '2023-10-09'
 poc: Not yet public

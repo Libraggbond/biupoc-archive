@@ -3,6 +3,7 @@ title: 'pqube-power-analyzers: PQube 3 Power Analyzers'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: PQube 3 Power Analyzers
 published: '2025-08-01'
 poc: Public

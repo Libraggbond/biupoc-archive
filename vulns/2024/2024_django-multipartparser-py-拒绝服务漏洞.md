@@ -3,6 +3,7 @@ title: Django multipartparser.py 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: djangoproject
 product: Django
 published: '2024-02-07'
 poc: Not yet public

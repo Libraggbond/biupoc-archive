@@ -3,6 +3,7 @@ title: IBM BladeCenter 固件BPET48L目录遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: IBM BladeCenter
 published: '2010-07-08'
 poc: Not yet public

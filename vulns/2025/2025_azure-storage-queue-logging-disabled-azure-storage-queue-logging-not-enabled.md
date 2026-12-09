@@ -3,6 +3,7 @@ title: 'azure-storage-queue-logging-disabled: Azure Storage Queue Logging Not En
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Storage Queue
 published: '2025-08-01'
 poc: Public

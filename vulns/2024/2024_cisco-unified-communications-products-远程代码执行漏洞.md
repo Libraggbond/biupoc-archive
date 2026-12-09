@@ -3,6 +3,7 @@ title: Cisco Unified Communications Products 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: cisco
 product: Cisco Unified Communications Products
 published: '2024-01-28'
 poc: Not yet public

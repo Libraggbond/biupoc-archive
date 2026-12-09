@@ -3,6 +3,7 @@ title: Atlassian Jira addon Netic Group Export未授权访问漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: atlassian
 product: Atlassian Jira
 published: '2024-02-22'
 poc: Not yet public

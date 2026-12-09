@@ -3,6 +3,7 @@ title: Panasonic Sanyo CCTV Network Cameras 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Panasonic
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 拓尔思-WCM /trs:templateservicefacade 路径存在任意文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 拓尔思WCM
 published: '2024-04-12'
 poc: Not yet public

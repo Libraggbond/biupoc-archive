@@ -3,6 +3,7 @@ title: 慧点OA /wordOperationRest/taoda 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 慧点OA
 published: '2023-08-28'
 poc: Not yet public

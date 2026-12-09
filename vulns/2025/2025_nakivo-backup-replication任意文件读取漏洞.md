@@ -3,6 +3,7 @@ title: NAKIVO Backup & Replication任意文件读取漏洞
 cve: ''
 severity: 严重
 type: 任意文件读取
+vendor: ''
 product: NAKIVO Backup Replication
 published: '2025-02-27'
 poc: Not yet public

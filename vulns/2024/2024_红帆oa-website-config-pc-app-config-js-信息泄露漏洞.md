@@ -3,6 +3,7 @@ title: 红帆OA /website/config/pc-app-config.js 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 红帆
 product: 红帆OA
 published: '2024-12-02'
 poc: Not yet public

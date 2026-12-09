@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 /CDGServer3/GetMakeOutSendFileInf
 cve: ''
 severity: 严重
 type: 代码执行,两高一弱
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2025-01-17'
 poc: Not yet public

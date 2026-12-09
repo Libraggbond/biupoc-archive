@@ -3,6 +3,7 @@ title: 才茂通信网关 formping 远程命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 才茂通信网关
 published: '2024-07-26'
 poc: Not yet public

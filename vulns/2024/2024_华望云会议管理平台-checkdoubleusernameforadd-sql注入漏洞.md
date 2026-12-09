@@ -3,6 +3,7 @@ title: 华望云会议管理平台 checkDoubleUserNameForAdd SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 华望云会议管理平台
 published: '2024-09-18'
 poc: Not yet public

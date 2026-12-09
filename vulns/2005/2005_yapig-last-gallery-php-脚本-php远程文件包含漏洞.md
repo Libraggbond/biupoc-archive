@@ -3,6 +3,7 @@ title: YaPiG 'last_gallery.php'脚本 PHP远程文件包含漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: YaPiG
 published: '2005-06-09'
 poc: Not yet public

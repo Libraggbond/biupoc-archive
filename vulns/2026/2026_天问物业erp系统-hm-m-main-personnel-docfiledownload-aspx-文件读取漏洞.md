@@ -3,6 +3,7 @@ title: 天问物业ERP系统 /HM/M_Main/Personnel/docfileDownLoad.aspx 文件读
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 天问
 product: 天问物业ERP系统
 published: '2026-04-24'
 poc: Public

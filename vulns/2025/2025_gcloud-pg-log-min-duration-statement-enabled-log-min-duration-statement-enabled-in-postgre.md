@@ -3,6 +3,7 @@ title: 'gcloud-pg-log-min-duration-statement-enabled: Log Min Duration Statement
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: gcloud-pg
 published: '2025-08-01'
 poc: Public

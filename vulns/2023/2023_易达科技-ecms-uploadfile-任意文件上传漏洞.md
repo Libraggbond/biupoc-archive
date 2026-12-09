@@ -3,6 +3,7 @@ title: 易达科技-ECMS uploadFile 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 易达科技ECMS
 published: '2023-09-27'
 poc: Not yet public

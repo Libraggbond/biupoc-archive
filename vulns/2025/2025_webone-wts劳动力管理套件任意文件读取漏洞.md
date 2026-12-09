@@ -3,6 +3,7 @@ title: Webone-WTS劳动力管理套件任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: Webone WTS
 published: '2025-07-01'
 poc: Not yet public

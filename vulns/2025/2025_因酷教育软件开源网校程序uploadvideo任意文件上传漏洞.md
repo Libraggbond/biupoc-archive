@@ -3,6 +3,7 @@ title: 因酷教育软件开源网校程序uploadvideo任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 因酷教育软件
 published: '2025-09-04'
 poc: Public

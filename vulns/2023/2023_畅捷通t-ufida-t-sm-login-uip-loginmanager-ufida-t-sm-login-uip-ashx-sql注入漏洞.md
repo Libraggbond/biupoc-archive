@@ -3,6 +3,7 @@ title: 畅捷通T+ Ufida.T.SM.Login.UIP.LoginManager,Ufida.T.SM.Login.UIP.ashx S
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 畅捷通T+
 published: '2023-11-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: XETUX 软件 dynamiccontent.properties.xhtml 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: XETUX软件
 published: '2023-07-03'
 poc: Not yet public

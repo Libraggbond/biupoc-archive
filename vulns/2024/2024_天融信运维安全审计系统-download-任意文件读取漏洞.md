@@ -3,6 +3,7 @@ title: 天融信运维安全审计系统 download 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 天融信
 product: 天融信运维安全审计系统
 published: '2024-10-28'
 poc: Not yet public

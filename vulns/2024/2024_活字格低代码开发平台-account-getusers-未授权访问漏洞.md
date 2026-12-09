@@ -3,6 +3,7 @@ title: 活字格低代码开发平台 /Account/GetUsers 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 活字格
 published: '2024-12-09'
 poc: Public

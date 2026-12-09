@@ -3,6 +3,7 @@ title: 蓝凌OA /sys/webservice/hrStaffWebService 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2024-11-15'
 poc: Not yet public

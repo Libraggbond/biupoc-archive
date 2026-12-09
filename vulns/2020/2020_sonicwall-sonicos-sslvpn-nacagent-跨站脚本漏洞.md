@@ -3,6 +3,7 @@ title: SonicWall SonicOS SSLVPN NACagent 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: sonicwall
 product: ssl
 published: '2020-10-12'
 poc: Not yet public

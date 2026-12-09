@@ -3,6 +3,7 @@ title: 用友U8Cloud /u8cloud/openapi/so.saleorder.briefing SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友U8Cloud
 published: '2026-04-24'
 poc: Public

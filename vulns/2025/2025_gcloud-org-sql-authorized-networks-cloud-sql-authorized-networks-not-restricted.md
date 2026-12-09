@@ -3,6 +3,7 @@ title: 'gcloud-org-sql-authorized-networks: Cloud SQL Authorized Networks Not Re
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud org sql authorized networks
 published: '2025-08-01'
 poc: Public

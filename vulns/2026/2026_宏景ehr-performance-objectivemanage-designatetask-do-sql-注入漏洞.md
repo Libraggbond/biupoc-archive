@@ -3,6 +3,7 @@ title: 宏景eHR /performance/objectiveManage/designateTask.do SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景eHR
 published: '2026-04-17'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友NC PrintTemplateFileServlet 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 用友
 product: 用友NC
 published: '2024-02-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: OpenMetadata存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: open-metadata
 product: OpenMetadata
 published: '2024-04-04'
 poc: Not yet public

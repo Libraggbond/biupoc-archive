@@ -3,6 +3,7 @@ title: 任我行CRM UploadFile 反序列化漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 任我行CRM
 published: '2024-07-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gstatic-angular-csp-bypass: Content-Security-Policy Bypass - GStatic Ang
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: GStatic Angular
 published: '2025-08-01'
 poc: Public

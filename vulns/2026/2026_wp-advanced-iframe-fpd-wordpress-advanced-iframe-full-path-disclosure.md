@@ -3,6 +3,7 @@ title: 'wp-advanced-iframe-fpd: WordPress Advanced iFrame - Full Path Disclosure
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Advanced iFrame
 published: '2026-01-16'
 poc: Public

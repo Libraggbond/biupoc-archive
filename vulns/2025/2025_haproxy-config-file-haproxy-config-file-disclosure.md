@@ -3,6 +3,7 @@ title: 'haproxy-config-file: Haproxy Config - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: haproxy
 published: '2025-08-01'
 poc: Public

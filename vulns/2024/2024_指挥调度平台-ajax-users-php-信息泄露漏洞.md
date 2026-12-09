@@ -3,6 +3,7 @@ title: 指挥调度平台 ajax_users.php 信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: 指挥调度平台
 published: '2024-05-08'
 poc: Not yet public

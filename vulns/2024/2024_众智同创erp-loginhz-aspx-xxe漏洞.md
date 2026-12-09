@@ -3,6 +3,7 @@ title: 众智同创ERP loginHZ.aspx XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: ''
 product: 众智同创ERP
 published: '2024-12-31 15:04:48'
 poc: Not yet public

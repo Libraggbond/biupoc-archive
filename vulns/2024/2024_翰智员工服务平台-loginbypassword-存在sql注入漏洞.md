@@ -3,6 +3,7 @@ title: 翰智员工服务平台 loginByPassword 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 翰智员工服务平台
 published: '2024-05-30'
 poc: Not yet public

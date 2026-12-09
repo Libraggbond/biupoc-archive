@@ -3,6 +3,7 @@ title: 'kpcms-socket-login-info-disclosure: 快排CMS Socket.php 日志信息泄
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: kpcms
 published: '2025-08-01'
 poc: Public

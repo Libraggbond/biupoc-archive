@@ -3,7 +3,8 @@ title: 'apache-skywalking-horizon-ui-config: Apache SkyWalking Horizon UI - Conf
 cve: ''
 severity: 低危
 type: ''
-product: ''
+vendor: apache
+product: skywalking-horizon-ui
 published: '2026-10-15'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：低危
+- **影响产品**：skywalking-horizon-ui
 - **收录日期**：2026-10-15
 - **PoC 状态**：Public
 

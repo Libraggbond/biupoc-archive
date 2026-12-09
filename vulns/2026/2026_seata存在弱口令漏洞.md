@@ -3,6 +3,7 @@ title: Seata存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Seata
 published: '2026-02-28'
 poc: Not yet public

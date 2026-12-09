@@ -3,6 +3,7 @@ title: Apache Superset 权限管理不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Superset
 published: '2024-12-10'
 poc: Not yet public

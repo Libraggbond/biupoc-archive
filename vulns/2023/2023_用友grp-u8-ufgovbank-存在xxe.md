@@ -3,6 +3,7 @@ title: 用友grp u8 ufgovbank 存在xxe
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友grp u8 ufgovbank
 published: '2023-11-06'
 poc: Not yet public

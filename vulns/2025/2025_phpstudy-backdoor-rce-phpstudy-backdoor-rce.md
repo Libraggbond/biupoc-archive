@@ -3,6 +3,7 @@ title: 'phpstudy-backdoor-rce: Phpstudy backdoor rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: phpstudy
 published: '2025-08-01'
 poc: Public

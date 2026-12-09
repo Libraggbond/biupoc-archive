@@ -3,6 +3,7 @@ title: 'global-domains-lfi: Global Domains International - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Global Domains International
 published: '2025-08-01'
 poc: Public

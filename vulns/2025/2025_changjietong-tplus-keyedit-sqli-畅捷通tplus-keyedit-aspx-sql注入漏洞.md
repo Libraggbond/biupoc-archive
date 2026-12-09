@@ -3,6 +3,7 @@ title: 'changjietong-tplus-keyedit-sqli: 畅捷通TPlus-keyEdit.aspx-SQL注入�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ChangPoint TPlus
 published: '2025-08-01'
 poc: Public

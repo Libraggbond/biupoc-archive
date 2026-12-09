@@ -3,6 +3,7 @@ title: 蓝凌 EIS pdf.aspx 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2024-01-18'
 poc: Not yet public

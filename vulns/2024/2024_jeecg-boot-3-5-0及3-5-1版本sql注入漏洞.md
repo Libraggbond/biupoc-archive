@@ -3,6 +3,7 @@ title: Jeecg-boot 3.5.0及3.5.1版本SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: jeecg
 product: Jeecg
 published: '2024-02-07'
 poc: Not yet public

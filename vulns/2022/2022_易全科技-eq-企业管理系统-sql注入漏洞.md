@@ -3,6 +3,7 @@ title: 易全科技 EQ 企业管理系统 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 易全科技EQ企业管理系统
 published: '2022-03-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 汉王EFaceGO /manage/systemLogMgr/queryManageDeviceLogs.do SQL 注入漏
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 汉王
 product: 汉王EFaceGO
 published: '2026-04-24'
 poc: Not yet public

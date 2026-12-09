@@ -3,6 +3,7 @@ title: D-Link HNAP1未授权访问/信息泄露
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: dlink
 product: D-Link
 published: '2021-01-19'
 poc: Not yet public

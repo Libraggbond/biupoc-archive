@@ -3,6 +3,7 @@ title: ZOHO WebNMS Framework存在多个漏洞（CNVD-2016-06371）
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: webnms_framework
 published: '2017-01-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 's3-access-logging: S3 Bucket - Access Logging Not Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: S3
 published: '2025-08-01'
 poc: Public

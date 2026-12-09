@@ -3,6 +3,7 @@ title: OpenSSL 心脏滴血漏洞
 cve: ''
 severity: 高危
 type: 越界读取
+vendor: ''
 product: enterprise_linux_server_eus
 published: '2014-04-08'
 poc: Not yet public

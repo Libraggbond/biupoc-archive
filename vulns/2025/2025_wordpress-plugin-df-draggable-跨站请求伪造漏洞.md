@@ -3,6 +3,7 @@ title: WordPress plugin DF Draggable 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: DF Draggable
 published: '2025-01-18'
 poc: Not yet public

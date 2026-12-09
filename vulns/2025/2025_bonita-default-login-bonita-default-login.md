@@ -3,6 +3,7 @@ title: 'bonita-default-login: Bonita - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Bonita
 published: '2025-08-01'
 poc: Public

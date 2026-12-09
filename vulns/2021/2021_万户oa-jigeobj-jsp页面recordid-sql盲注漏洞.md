@@ -3,6 +3,7 @@ title: 万户OA jigeObj.jsp页面RecordID-SQL盲注漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2021-01-19'
 poc: Not yet public

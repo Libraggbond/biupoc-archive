@@ -3,6 +3,7 @@ title: 'appsettings-file-disclosure: Application Setting file disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: appsettings-file-disclosure
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'geowebserver-lfi: GeoVision Geowebserver 5.3.3 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: geovision
 product: GeoVision Geowebserver
 published: '2025-08-01'
 poc: Public

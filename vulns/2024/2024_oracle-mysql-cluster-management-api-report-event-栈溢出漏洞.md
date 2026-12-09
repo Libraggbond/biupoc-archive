@@ -3,6 +3,7 @@ title: Oracle MySQL Cluster Management API report_event 栈溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: Oracle
 published: '2024-02-22'
 poc: Not yet public

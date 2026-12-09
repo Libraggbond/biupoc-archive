@@ -3,6 +3,7 @@ title: 华天动力OA downloadWpsFile.jsp 任意文件下载漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 华天动力
 product: 华天动力OA
 published: '2024-07-26'
 poc: Not yet public

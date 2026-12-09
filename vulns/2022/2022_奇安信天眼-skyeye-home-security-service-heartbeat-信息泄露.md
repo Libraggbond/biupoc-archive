@@ -3,6 +3,7 @@ title: 奇安信天眼 /skyeye/home/security_service/heartbeat 信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 奇安信
 product: 奇安信天眼
 published: '2022-08-02'
 poc: Not yet public

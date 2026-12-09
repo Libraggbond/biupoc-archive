@@ -3,6 +3,7 @@ title: 'oracle-ebs-bispgrapgh-file-read: Oracle eBusiness Suite - Improper File 
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: oracle-ebs-bispgrapgh-file-read
 published: '2025-08-01'
 poc: Public

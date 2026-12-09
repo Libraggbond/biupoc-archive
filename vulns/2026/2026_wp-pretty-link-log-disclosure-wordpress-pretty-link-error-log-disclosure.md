@@ -3,6 +3,7 @@ title: 'wp-pretty-link-log-disclosure: WordPress Pretty Link - Error Log Disclos
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Pretty Link
 published: '2026-01-08'
 poc: Public

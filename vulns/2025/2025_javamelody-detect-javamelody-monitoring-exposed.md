@@ -3,6 +3,7 @@ title: 'javamelody-detect: JavaMelody Monitoring Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: JavaMelody
 published: '2025-08-01'
 poc: Public

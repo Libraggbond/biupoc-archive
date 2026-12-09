@@ -3,6 +3,7 @@ title: 'gcloud-org-uniform-bucket-access: Uniform Bucket-Level Access Not Enforc
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud org uniform bucket access
 published: '2025-08-01'
 poc: Public

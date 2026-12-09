@@ -3,6 +3,7 @@ title: 'wp-nextgen-gallery-log: WordPress Gallery Plugin / NextGEN Gallery (next
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Gallery Plugin
 published: '2026-01-08'
 poc: Public

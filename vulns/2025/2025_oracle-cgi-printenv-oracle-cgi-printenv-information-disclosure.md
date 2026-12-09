@@ -3,6 +3,7 @@ title: 'oracle-cgi-printenv: Oracle CGI printenv - Information Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: oracle cgi printenv
 published: '2025-08-01'
 poc: Public

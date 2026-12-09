@@ -3,6 +3,7 @@ title: Ech0 /api/system/logs 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: lin-snow
 product: Ech0
 published: '2026-04-17'
 poc: Not yet public

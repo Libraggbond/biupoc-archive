@@ -3,6 +3,7 @@ title: PbootCMS backurl接口 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: pbootcms
 product: PbootCMS
 published: '2024-06-04'
 poc: Not yet public

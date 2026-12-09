@@ -3,6 +3,7 @@ title: 金和JC6 /jc6/servlet/PathFile?GetUrl 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 金和
 product: 金和JC6
 published: '2025-07-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft Windows GDI EMR_SETPIXELV Handling 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: microsoft
 product: Windows
 published: '2024-03-14'
 poc: Not yet public

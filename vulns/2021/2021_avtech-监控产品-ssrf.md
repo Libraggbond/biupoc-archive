@@ -3,6 +3,7 @@ title: AVTECH 监控产品-SSRF
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: AVTECH
 published: '2021-01-19'
 poc: Not yet public

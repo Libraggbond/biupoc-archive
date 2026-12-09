@@ -3,6 +3,7 @@ title: IP-guard getdatarecord 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: IP-guard
 published: '2024-04-18'
 poc: Not yet public

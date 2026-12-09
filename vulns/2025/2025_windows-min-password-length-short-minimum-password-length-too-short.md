@@ -3,6 +3,7 @@ title: 'windows-min-password-length-short: Minimum Password Length Too Short'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: windows
 published: '2025-08-01'
 poc: Public

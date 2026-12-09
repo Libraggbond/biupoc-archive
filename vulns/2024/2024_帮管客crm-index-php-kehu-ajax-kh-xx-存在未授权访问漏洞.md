@@ -3,6 +3,7 @@ title: 帮管客CRM /index.php/kehu/ajax_kh_xx 存在未授权访问漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: Banguanke CRM
 published: '2024-03-23'
 poc: Not yet public

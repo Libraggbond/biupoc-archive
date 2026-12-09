@@ -3,6 +3,7 @@ title: 信呼OA办公系统 fname 需授权 SQL注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: 信呼OA
 published: '2024-11-06'
 poc: Not yet public

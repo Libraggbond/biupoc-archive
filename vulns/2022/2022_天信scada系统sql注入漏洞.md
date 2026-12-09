@@ -3,6 +3,7 @@ title: 天信SCADA系统Sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 天信SCADA系统
 published: '2022-01-05'
 poc: Not yet public

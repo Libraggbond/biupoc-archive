@@ -3,6 +3,7 @@ title: 中成科信票务管理平台 TicketManager.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 中成科信票务管理平台TicketManager
 published: '2024-08-12'
 poc: Not yet public

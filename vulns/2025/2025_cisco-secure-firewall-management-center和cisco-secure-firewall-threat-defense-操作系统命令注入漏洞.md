@@ -3,6 +3,7 @@ title: Cisco Secure Firewall Management Center和Cisco Secure Firewall Threat De
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: cisco
 product: Cisco Secure Firewall Management Center和Cisco Secure Firewall Threat Defense
 published: '2025-08-17 00:10:56'
 poc: Not yet public

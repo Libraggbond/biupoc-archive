@@ -3,6 +3,7 @@ title: 关于U8cloud系统MeasureQResultAction接口存在SQL注入漏洞的安�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2024-08-23'
 poc: Not yet public

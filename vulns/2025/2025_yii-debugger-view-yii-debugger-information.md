@@ -3,6 +3,7 @@ title: 'yii-debugger: View Yii Debugger Information'
 cve: ''
 severity: 低危
 type: ''
+vendor: yii_software
 product: yii-debugger
 published: '2025-08-01'
 poc: Public

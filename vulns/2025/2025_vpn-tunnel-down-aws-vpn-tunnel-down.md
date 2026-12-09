@@ -3,6 +3,7 @@ title: 'vpn-tunnel-down: AWS VPN Tunnel Down'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AWS VPN Tunnel Down
 published: '2025-08-01'
 poc: Public

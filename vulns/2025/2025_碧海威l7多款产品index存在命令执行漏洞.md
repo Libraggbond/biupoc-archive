@@ -3,6 +3,7 @@ title: 碧海威L7多款产品index存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 碧海威L7
 published: '2025-07-21 16:57:20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Oracle Business Intelligence Mobile App Designer信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: oracle
 product: Oracle
 published: '2024-06-21'
 poc: Not yet public

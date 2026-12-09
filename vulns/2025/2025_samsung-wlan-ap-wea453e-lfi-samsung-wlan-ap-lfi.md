@@ -3,6 +3,7 @@ title: 'samsung-wlan-ap-wea453e-lfi: Samsung WLAN AP LFI'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Samsung WLAN AP
 published: '2025-09-01'
 poc: Not yet public

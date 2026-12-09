@@ -3,6 +3,7 @@ title: 平升水库水文监测系统 /WebServices/UserAdminService.asmx/LoginEx
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 平升水库水文监测系统
 published: '2024-06-21'
 poc: Not yet public

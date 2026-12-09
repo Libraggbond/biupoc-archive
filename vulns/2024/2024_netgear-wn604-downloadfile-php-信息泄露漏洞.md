@@ -3,6 +3,7 @@ title: Netgear-WN604 downloadFile.php 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: netgear
 product: Netgear WN604
 published: '2024-08-02'
 poc: Not yet public

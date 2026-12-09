@@ -3,6 +3,7 @@ title: Apache Camel camel-xstream组件远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: apache
 product: Apache Camel
 published: '2016-02-04'
 poc: Not yet public

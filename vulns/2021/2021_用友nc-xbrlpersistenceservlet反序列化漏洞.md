@@ -3,6 +3,7 @@ title: 用友NC XbrlPersistenceServlet反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 用友NC
 published: '2021-06-09'
 poc: Not yet public

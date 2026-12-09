@@ -3,6 +3,7 @@ title: 'ruijie-rg-uac-account-password-leakage: 锐捷RG-UAC存在管理账号�
 cve: ''
 severity: 中危
 type: ''
+vendor: 锐捷
 product: 锐捷RG UAC
 published: '2025-08-01'
 poc: Public

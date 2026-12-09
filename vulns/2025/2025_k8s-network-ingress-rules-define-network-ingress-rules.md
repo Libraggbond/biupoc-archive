@@ -3,6 +3,7 @@ title: 'k8s-network-ingress-rules: Define network ingress rules'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s network ingress rules
 published: '2025-08-01'
 poc: Public

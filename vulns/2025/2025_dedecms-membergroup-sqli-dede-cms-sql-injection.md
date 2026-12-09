@@ -3,6 +3,7 @@ title: 'dedecms-membergroup-sqli: Dede CMS - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: dedecms
 product: Dede CMS
 published: '2025-08-01'
 poc: Public

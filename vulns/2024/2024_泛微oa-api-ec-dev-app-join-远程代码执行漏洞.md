@@ -3,6 +3,7 @@ title: 泛微OA /api/ec/dev/app/join 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 泛微
 product: 泛微OA
 published: '2024-11-21'
 poc: Not yet public

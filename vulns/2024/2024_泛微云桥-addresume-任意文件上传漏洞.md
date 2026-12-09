@@ -3,6 +3,7 @@ title: 泛微云桥 addResume 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 泛微
 product: 泛微云桥
 published: '2024-08-06'
 poc: Not yet public

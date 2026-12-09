@@ -3,6 +3,7 @@ title: 昂捷商业连锁管理信息系统 cwsuploadpicture.asmx 任意文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 昂捷商业连锁管理信息系统
 published: '2024-02-21'
 poc: Not yet public

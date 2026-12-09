@@ -3,6 +3,7 @@ title: 绿盟 Web 应用防火墙代 upgrade 模块文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 绿盟
 product: 绿盟Web应用防火墙
 published: '2024-02-22'
 poc: Not yet public

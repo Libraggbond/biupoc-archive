@@ -3,6 +3,7 @@ title: SUNNET CTMS培訓大師 - Path Traversal
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SUNNET CTMS培訓大師
 published: ''
 poc: Not yet public

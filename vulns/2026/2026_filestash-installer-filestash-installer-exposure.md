@@ -3,6 +3,7 @@ title: 'filestash-installer: Filestash - Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: filestash
 product: Filestash
 published: '2026-05-09'
 poc: Public

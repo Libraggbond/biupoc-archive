@@ -3,6 +3,7 @@ title: Hadoop_YARN_ResourceManager log文件未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Hadoop YARN ResourceManager
 published: '2021-01-19'
 poc: Not yet public

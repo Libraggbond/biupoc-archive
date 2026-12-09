@@ -3,6 +3,7 @@ title: API接口平台存在前台SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: API接口平台
 published: '2024-11-09'
 poc: Not yet public

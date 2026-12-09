@@ -3,6 +3,7 @@ title: 厦门网中网财会实训平台 dojsp 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 厦门网中网财会实训平台
 published: '2024-06-06'
 poc: Not yet public

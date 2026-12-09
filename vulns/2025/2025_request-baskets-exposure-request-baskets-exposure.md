@@ -3,6 +3,7 @@ title: 'request-baskets-exposure: Request Baskets - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: rbaskets
 product: Request Baskets
 published: '2025-08-01'
 poc: Public

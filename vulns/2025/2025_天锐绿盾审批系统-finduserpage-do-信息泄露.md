@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 findUserPage.do 信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-08-21'
 poc: Public

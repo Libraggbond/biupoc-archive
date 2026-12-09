@@ -3,6 +3,7 @@ title: Atlassian Jira Software Data Center And Server 需授权 路径遍历漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: Atlassian Jira Software Data Center And Server
 published: '2025-10-24'
 poc: Not yet public

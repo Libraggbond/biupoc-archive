@@ -3,6 +3,7 @@ title: Argo CD 访问控制不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: argoproj
 product: Argo CD
 published: '2025-09-05'
 poc: Not yet public

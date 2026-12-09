@@ -3,6 +3,7 @@ title: 泛微E-Mobile /client.do 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2024-04-03'
 poc: Not yet public

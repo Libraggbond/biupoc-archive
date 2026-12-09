@@ -3,6 +3,7 @@ title: 'qiyuesuo-template-param-edits-rce: 契约锁电子签章平台edits远�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Qiyuesuo契约锁
 published: '2025-08-01'
 poc: Public

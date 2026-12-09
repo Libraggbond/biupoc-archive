@@ -3,6 +3,7 @@ title: 金宇恒内容管理系统downLoadFile.jsp-任意页面下载漏洞
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: 金宇恒内容管理系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 喰星云·数字化餐饮服务系统 home_check 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 娠星云 数字化餐饮服务系统
 published: '2025-12-08'
 poc: Not yet public

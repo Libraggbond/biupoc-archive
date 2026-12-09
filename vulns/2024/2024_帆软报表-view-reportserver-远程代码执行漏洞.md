@@ -3,6 +3,7 @@ title: 帆软报表 /view/ReportServer 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2024-07-23'
 poc: Not yet public

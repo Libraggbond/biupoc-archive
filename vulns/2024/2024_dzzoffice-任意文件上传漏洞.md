@@ -3,6 +3,7 @@ title: DzzOffice 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: dzzoffice
 product: DzzOffice
 published: '2024-12-24'
 poc: Not yet public

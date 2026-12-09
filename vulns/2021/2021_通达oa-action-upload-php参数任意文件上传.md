@@ -3,6 +3,7 @@ title: 通达OA action_upload.php参数任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 通达
 product: 通达OA
 published: '2021-01-19'
 poc: Not yet public

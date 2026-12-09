@@ -3,6 +3,7 @@ title: Kyocera Mita Scanner File Utility 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Kyocera Mita Scanner File Utility
 published: '2009-08-28'
 poc: Not yet public

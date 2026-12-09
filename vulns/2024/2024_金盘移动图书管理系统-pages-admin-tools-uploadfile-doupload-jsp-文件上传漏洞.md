@@ -3,6 +3,7 @@ title: 金盘移动图书管理系统 /pages/admin/tools/uploadFile/doUpload.jsp
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 金盘移动图书管理系统
 published: '2024-04-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: DSShop单店铺移动商城网店系统存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: SHOP++
 published: '2023-12-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'yonyou-maportal-unauth: 用友移动系统管理 maportal 未授权访�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou maportal
 published: '2025-08-01'
 poc: Public

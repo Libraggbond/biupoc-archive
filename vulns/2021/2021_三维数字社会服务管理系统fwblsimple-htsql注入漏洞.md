@@ -3,6 +3,7 @@ title: 三维数字社会服务管理系统fwblSimple.htsql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 三维数字社会服务管理系统
 published: '2021-07-29'
 poc: Not yet public

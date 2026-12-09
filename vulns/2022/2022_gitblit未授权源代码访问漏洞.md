@@ -3,6 +3,7 @@ title: GitBlit未授权源代码访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: gitblit
 product: Gitblit
 published: '2022-02-17'
 poc: Not yet public

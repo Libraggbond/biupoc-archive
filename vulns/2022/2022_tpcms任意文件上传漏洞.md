@@ -3,6 +3,7 @@ title: TPCMS任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: ''
 product: TPCMS
 published: '2022-06-04'
 poc: Not yet public

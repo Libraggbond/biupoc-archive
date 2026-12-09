@@ -3,6 +3,7 @@ title: WordPress plugin WP Ultimate Exporter 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: wordpress
 product: WordPress
 published: '2025-01-27'
 poc: Not yet public

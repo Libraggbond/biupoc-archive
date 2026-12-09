@@ -3,6 +3,7 @@ title: 'chatgpt-web-unauth: ChatGPT Web - Unauthorized Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: chanzhaoyu
 product: ChatGPT Web
 published: '2025-08-01'
 poc: Public

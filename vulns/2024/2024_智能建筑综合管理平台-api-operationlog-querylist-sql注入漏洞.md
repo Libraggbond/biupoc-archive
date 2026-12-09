@@ -3,6 +3,7 @@ title: 智能建筑综合管理平台 /api/operationlog/querylist SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智能建筑综合管理平台
 published: '2024-10-15'
 poc: Not yet public

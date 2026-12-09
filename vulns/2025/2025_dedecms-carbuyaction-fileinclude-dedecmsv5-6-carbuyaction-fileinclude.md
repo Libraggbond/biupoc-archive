@@ -3,6 +3,7 @@ title: 'dedecms-carbuyaction-fileinclude: DedeCmsV5.6 Carbuyaction Fileinclude'
 cve: ''
 severity: 高危
 type: ''
+vendor: dedecms
 product: DedeCms
 published: '2025-08-01'
 poc: Public

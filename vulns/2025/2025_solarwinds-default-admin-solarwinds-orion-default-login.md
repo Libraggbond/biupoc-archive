@@ -3,6 +3,7 @@ title: 'solarwinds-default-admin: SolarWinds Orion Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: solarwinds
 product: SolarWinds Orion
 published: '2025-08-01'
 poc: Public

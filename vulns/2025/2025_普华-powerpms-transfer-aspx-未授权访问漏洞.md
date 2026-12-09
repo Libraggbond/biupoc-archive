@@ -3,6 +3,7 @@ title: 普华 PowerPMS Transfer.aspx 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 不正确的访问控制
+vendor: ''
 product: powerpms
 published: '2025-10-13'
 poc: Public

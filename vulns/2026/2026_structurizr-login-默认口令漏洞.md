@@ -3,6 +3,7 @@ title: Structurizr /login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: structurizr
 product: Structurizr
 published: '2026-05-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Tenda G3 modifyDhcpRule 栈缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda G3
 published: '2024-07-12'
 poc: Not yet public

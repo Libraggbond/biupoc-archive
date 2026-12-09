@@ -3,6 +3,7 @@ title: Microsoft Office WordPerfect栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: microsoft
 product: Microsoft Office WordPerfect
 published: '2024-06-21'
 poc: Not yet public

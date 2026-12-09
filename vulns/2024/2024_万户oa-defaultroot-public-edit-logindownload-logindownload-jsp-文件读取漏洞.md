@@ -3,6 +3,7 @@ title: 万户OA /defaultroot/public/edit/logindownload/Logindownload.jsp 文件�
 cve: ''
 severity: 中危
 type: 两高一弱,文件读取
+vendor: 万户
 product: 万户OA
 published: '2024-09-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Google Chrome 类型混淆漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: Google Chrome
 published: '2024-05-25'
 poc: Not yet public

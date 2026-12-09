@@ -3,6 +3,7 @@ title: EMC ViPR SRM跨站请求伪造漏洞（NVD-C-2016-22474）
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: EMC ViPR SRM
 published: '2022-02-08'
 poc: Not yet public

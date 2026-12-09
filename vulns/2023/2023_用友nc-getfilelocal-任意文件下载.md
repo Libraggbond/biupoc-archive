@@ -3,6 +3,7 @@ title: 用友NC getFileLocal 任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: 用友
 product: 用友NC
 published: '2023-12-01'
 poc: Not yet public

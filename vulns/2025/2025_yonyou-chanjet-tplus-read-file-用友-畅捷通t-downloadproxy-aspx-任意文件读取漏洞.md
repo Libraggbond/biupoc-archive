@@ -3,6 +3,7 @@ title: 'yonyou-chanjet-tplus-read-file: 用友 畅捷通T+ DownloadProxy.aspx �
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友 畅捷通T+
 published: '2025-08-01'
 poc: Public

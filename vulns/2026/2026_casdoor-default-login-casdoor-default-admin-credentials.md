@@ -3,6 +3,7 @@ title: 'casdoor-default-login: Casdoor - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: casdoor
 product: Casdoor
 published: '2026-04-09'
 poc: Public

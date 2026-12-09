@@ -3,6 +3,7 @@ title: Apache Ambari 未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apache
 product: Apache Ambari
 published: '2024-12-04'
 poc: Not yet public

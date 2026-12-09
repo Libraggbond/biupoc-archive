@@ -3,6 +3,7 @@ title: 致翔 OA /DocManage/WorkFlow/uploaddisk.aspx 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 致翔OA
 published: '2025-01-03'
 poc: Not yet public

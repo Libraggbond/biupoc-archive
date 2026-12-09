@@ -3,6 +3,7 @@ title: 致翔OA uploaddisk 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 致翔OA
 published: '2025-01-02'
 poc: Not yet public

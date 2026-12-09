@@ -3,6 +3,7 @@ title: 'openemr-default-login: OpenEMR - Default Admin Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: open-emr
 product: OpenEMR
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: VMware ESXi /sdk 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: vmware
 product: VMware ESXi
 published: '2026-08-07'
 poc: Not yet public

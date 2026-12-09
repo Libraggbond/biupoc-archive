@@ -3,6 +3,7 @@ title: 'aem-dispatcher-bypass: Adobe Experience Manager - Dispatcher Bypass'
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: Adobe Experience Manager
 published: '2025-08-01'
 poc: Public

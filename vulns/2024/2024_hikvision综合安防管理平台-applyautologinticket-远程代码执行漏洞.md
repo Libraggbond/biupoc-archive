@@ -3,6 +3,7 @@ title: Hikvision综合安防管理平台 applyAutoLoginTicket 远程代码执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: hikvision
 product: Hikvision
 published: '2024-06-07'
 poc: Not yet public

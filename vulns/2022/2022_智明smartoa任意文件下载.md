@@ -3,6 +3,7 @@ title: 智明SmartOA任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: 智明SmartOA
 published: '2022-04-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微EOffice10 leave_record.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微EOffice10
 published: '2023-03-06'
 poc: Not yet public

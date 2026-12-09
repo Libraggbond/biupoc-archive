@@ -3,6 +3,7 @@ title: 泛微 /portal/SptmForPortalThumbnail.jsp 任意文件下载漏洞
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: 泛微
 product: 泛微
 published: '2022-07-27'
 poc: Not yet public

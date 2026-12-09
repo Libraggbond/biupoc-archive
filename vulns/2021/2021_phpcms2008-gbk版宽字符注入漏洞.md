@@ -3,6 +3,7 @@ title: phpcms2008-GBK版宽字符注入漏洞
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

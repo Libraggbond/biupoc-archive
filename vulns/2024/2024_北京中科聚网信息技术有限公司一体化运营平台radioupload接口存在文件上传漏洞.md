@@ -3,6 +3,7 @@ title: 北京中科聚网信息技术有限公司一体化运营平台radiouploa
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 北京中科聚网信息技术有限公司一体化运营平台
 published: '2024-03-20'
 poc: Not yet public

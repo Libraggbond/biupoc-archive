@@ -3,6 +3,7 @@ title: 海康威视-综合安防管理平台 /artemis/env 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2023-08-01'
 poc: Not yet public

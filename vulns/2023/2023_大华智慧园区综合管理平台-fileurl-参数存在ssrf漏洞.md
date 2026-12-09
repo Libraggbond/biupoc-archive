@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 fileUrl 参数存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2023-08-19'
 poc: Not yet public

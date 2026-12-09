@@ -3,6 +3,7 @@ title: 智慧芽-知识产权信息管理系统 /innoe-passport/sso/get_token_by
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 智慧芽
 published: '2026-04-03'
 poc: Not yet public

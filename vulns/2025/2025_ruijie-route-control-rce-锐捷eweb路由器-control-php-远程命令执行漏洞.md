@@ -3,6 +3,7 @@ title: 'ruijie-route-control-rce: 锐捷EWEB路由器 control.php 远程命令�
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: ruijie-route-control-rce锐捷EWEB路由器
 published: '2025-08-01'
 poc: Public

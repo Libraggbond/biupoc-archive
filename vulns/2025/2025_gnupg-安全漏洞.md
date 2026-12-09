@@ -3,6 +3,7 @@ title: GNUPG 安全漏洞
 cve: ''
 severity: 高危
 type: 在单操作上下文中对资源执行多次操作
+vendor: ''
 product: GNUPG
 published: '2025-12-29'
 poc: Not yet public

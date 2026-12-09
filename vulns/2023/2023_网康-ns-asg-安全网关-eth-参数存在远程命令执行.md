@@ -3,6 +3,7 @@ title: 网康 NS-ASG 安全网关 eth 参数存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 网康
 product: 网康NS-ASG安全网关
 published: '2023-03-14'
 poc: Not yet public

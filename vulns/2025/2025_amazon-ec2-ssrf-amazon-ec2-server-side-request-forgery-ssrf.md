@@ -3,6 +3,7 @@ title: 'amazon-ec2-ssrf: Amazon EC2 - Server-side request forgery (SSRF)'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Amazon EC2
 published: '2025-08-01'
 poc: Public

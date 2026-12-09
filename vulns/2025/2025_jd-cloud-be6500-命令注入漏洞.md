@@ -3,6 +3,7 @@ title: JD Cloud BE6500 命令注入漏洞
 cve: ''
 severity: 高危
 type: 注入
+vendor: ''
 product: JD Cloud BE6500
 published: '2025-12-25'
 poc: Public

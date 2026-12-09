@@ -3,6 +3,7 @@ title: 若依(RuoYi)管理系统 后台任意文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ruoyi
 product: RuoYi
 published: '2021-07-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'privesc-sqlite3: sqlite3 - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sqlite3
 published: '2025-08-01'
 poc: Public

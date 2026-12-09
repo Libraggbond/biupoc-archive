@@ -3,6 +3,7 @@ title: 'CNVD-2020-67113: H5S CONSOLE - Unauthorized Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: H5S CONSOLE
 published: '2025-08-01'
 poc: Public

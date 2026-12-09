@@ -3,6 +3,7 @@ title: 用友U8+渠道管理(高级版) datacollectfile.jsp 任意文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友U8+
 published: '2025-08-14 15:47:43'
 poc: Not yet public

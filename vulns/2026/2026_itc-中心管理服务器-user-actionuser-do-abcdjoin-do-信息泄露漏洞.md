@@ -3,6 +3,7 @@ title: itC 中心管理服务器 /user/actionUser.do;abcdjoin.do 信息泄露漏
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: itC中心管理服务器
 published: '2026-05-15'
 poc: Not yet public

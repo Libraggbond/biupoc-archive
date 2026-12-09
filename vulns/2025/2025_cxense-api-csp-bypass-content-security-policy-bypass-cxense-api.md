@@ -3,6 +3,7 @@ title: 'cxense-api-csp-bypass: Content-Security-Policy Bypass - Cxense API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Cxense API
 published: '2025-08-01'
 poc: Public

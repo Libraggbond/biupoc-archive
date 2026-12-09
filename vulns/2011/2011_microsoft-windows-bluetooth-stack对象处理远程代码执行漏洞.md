@@ -3,6 +3,7 @@ title: Microsoft Windows Bluetooth Stack对象处理远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: Windows
 published: '2011-07-14'
 poc: Not yet public

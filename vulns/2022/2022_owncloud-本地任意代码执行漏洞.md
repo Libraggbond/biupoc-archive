@@ -3,6 +3,7 @@ title: OwnCloud 本地任意代码执行漏洞
 cve: ''
 severity: 低危
 type: 远程代码执行
+vendor: owncloud
 product: OwnCloud
 published: '2022-02-08'
 poc: Not yet public

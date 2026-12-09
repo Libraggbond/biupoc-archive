@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统xstream反序列化
 cve: ''
 severity: 严重
 type: 远程命令执行,反序列化漏洞
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2023-09-15'
 poc: Not yet public

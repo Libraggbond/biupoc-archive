@@ -3,6 +3,7 @@ title: Microsoft PowerPoint无效'TimeColorBehaviorContainer'记录远程代码�
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: microsoft
 product: Microsoft PowerPoint
 published: '2011-04-14'
 poc: Not yet public

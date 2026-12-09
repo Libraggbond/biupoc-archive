@@ -3,6 +3,7 @@ title: Zabbix Ping脚本 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: zabbix
 product: Zabbix
 published: '2024-08-14'
 poc: Not yet public

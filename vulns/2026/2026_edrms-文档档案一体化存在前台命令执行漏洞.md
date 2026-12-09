@@ -3,6 +3,7 @@ title: EDRMS-文档档案一体化存在前台命令执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: EDRMS文档档案一体化
 published: '2026-05-15'
 poc: Not yet public

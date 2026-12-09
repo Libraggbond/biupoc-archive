@@ -3,6 +3,7 @@ title: 'nuxtjs-config-file: Nuxtjs Config File - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: nuxtjs-config-file
 published: '2025-08-01'
 poc: Public

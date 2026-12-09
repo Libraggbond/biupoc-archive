@@ -3,6 +3,7 @@ title: 'supermicro-default-login: Supermicro Ipmi - Default Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Supermicro Ipmi
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress plugin Cardealer 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: wordpress
 product: Cardealer
 published: '2025-03-03'
 poc: Not yet public

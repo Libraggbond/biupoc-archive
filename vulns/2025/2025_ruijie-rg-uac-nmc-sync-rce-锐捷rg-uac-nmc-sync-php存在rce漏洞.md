@@ -3,6 +3,7 @@ title: 'ruijie-rg-uac-nmc-sync-rce: 锐捷RG-UAC nmc_sync.php存在RCE漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: Ruijie RG UAC
 published: '2025-08-01'
 poc: Public

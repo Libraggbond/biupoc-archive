@@ -3,6 +3,7 @@ title: phpMyFAQ /api/captcha SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: phpmyfaq
 product: phpMyFAQ
 published: '2026-05-15'
 poc: Not yet public

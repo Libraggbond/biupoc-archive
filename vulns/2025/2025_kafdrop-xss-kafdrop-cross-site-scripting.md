@@ -3,6 +3,7 @@ title: 'kafdrop-xss: KafDrop - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: KafDrop
 published: '2025-08-01'
 poc: Public

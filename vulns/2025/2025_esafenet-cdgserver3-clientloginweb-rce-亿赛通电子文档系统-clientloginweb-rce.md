@@ -3,6 +3,7 @@ title: 'esafenet-cdgserver3-clientloginweb-rce: 亿赛通电子文档系统 Clie
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: esafenet cdgserver3 clientloginweb rce亿赛通电子文档系统ClientLoginWeb
 published: '2025-09-01'
 poc: Not yet public

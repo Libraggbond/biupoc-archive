@@ -3,6 +3,7 @@ title: Node.js llhttp 模块 HTTP 请求走私漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: nodejs
 product: Node.js
 published: '2024-02-22'
 poc: Not yet public

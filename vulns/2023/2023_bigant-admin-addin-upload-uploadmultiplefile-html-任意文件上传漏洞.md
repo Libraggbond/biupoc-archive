@@ -3,6 +3,7 @@ title: BigAnt admin /Addin/Upload/uploadMultipleFile.html 任意文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: BigAnt
 published: '2023-09-11'
 poc: Not yet public

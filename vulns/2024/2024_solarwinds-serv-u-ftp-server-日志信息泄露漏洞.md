@@ -3,6 +3,7 @@ title: SolarWinds Serv-U FTP Server 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: FTP
 published: '2024-05-04'
 poc: Not yet public

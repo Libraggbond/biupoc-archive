@@ -3,6 +3,7 @@ title: NETGEAR R系列路由器 身份验证绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: netgear
 product: NETGEAR R系列路由器
 published: '2021-12-20'
 poc: Not yet public

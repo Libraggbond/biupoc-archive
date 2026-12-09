@@ -3,6 +3,7 @@ title: 用友NC fwd XSS漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: 用友
 product: ufida-nc
 published: '2025-10-10'
 poc: Not yet public

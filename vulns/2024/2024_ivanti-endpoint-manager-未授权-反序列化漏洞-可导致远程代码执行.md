@@ -3,6 +3,7 @@ title: Ivanti Endpoint Manager 未授权 反序列化漏洞 可导致远程代�
 cve: ''
 severity: 严重
 type: ''
+vendor: ivanti
 product: Ivanti Endpoint Manager
 published: '2024-09-11'
 poc: Not yet public

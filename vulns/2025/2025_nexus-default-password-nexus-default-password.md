@@ -3,6 +3,7 @@ title: 'nexus-default-password: Nexus Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Nexus Default Password
 published: '2025-08-01'
 poc: Public

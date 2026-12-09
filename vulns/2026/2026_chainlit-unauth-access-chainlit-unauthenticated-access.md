@@ -3,6 +3,7 @@ title: 'chainlit-unauth-access: Chainlit - Unauthenticated Access'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Chainlit
 published: '2026-05-09'
 poc: Public

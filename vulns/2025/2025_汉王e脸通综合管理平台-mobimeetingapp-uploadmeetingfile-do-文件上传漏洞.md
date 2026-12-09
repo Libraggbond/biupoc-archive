@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 /mobiMeetingApp/uploadMeetingFile.do 文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 汉王
 product: 汉王e脸通
 published: '2025-10-10'
 poc: Public

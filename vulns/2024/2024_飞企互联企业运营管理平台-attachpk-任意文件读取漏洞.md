@@ -3,6 +3,7 @@ title: 飞企互联企业运营管理平台 attachPK 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: 飞企互联
 product: 飞企互联企业运营管理平台
 published: '2024-05-31'
 poc: Not yet public

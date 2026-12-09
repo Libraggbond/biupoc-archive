@@ -3,6 +3,7 @@ title: 多款IBM产品Jazz Team Server 安全漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: Jazz Team Server
 published: '2018-04-24'
 poc: Not yet public

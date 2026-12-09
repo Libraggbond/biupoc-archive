@@ -3,6 +3,7 @@ title: 'hpe-system-management-anonymous-access: HPE System Management Anonymous 
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: HPE System Management Anonymous Access
 published: '2025-08-01'
 poc: Public

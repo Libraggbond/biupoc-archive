@@ -3,6 +3,7 @@ title: WordPress WP_HTML_Token反序列化代码执行漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: wordpress
 product: WordPress
 published: '2025-07-22 15:37:47'
 poc: Not yet public

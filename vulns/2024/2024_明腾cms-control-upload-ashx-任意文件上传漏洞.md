@@ -3,6 +3,7 @@ title: 明腾CMS /control/upload.ashx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 明腾CMS
 published: '2024-10-15'
 poc: Not yet public

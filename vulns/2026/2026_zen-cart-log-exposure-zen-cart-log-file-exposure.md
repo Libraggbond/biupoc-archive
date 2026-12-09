@@ -3,6 +3,7 @@ title: 'zen-cart-log-exposure: Zen Cart Log File Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Zen Cart
 published: '2026-01-24'
 poc: Public

@@ -3,6 +3,7 @@ title: 泛微-E-Weaver VerifyGDLogin 登录绕过漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: 泛微
 product: Gin
 published: '2024-03-31'
 poc: Not yet public

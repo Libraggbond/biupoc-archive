@@ -3,6 +3,7 @@ title: 'blackbox-exporter-exposure: Blackbox Exporter - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: blackboxexporterexposure
 published: '2025-12-02'
 poc: Public

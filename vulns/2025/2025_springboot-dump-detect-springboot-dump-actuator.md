@@ -3,6 +3,7 @@ title: 'springboot-dump: Detect Springboot Dump Actuator'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot dump
 published: '2025-08-01'
 poc: Public

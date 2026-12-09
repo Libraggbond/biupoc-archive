@@ -3,6 +3,7 @@ title: 'CNVD-2019-16798: Coremail Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Coremail
 published: '2025-09-01'
 poc: Not yet public

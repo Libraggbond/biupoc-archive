@@ -3,6 +3,7 @@ title: 'azure-storage-account-update-unalerted: Azure Storage Account Create/Upd
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Storage Account
 published: '2025-08-01'
 poc: Public

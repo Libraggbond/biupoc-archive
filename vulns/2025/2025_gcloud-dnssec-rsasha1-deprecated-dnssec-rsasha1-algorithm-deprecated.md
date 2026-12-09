@@ -3,6 +3,7 @@ title: 'gcloud-dnssec-rsasha1-deprecated: DNSSEC RSASHA1 Algorithm Deprecated'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-dnssec-rsasha1-deprecated
 published: '2025-08-01'
 poc: Public

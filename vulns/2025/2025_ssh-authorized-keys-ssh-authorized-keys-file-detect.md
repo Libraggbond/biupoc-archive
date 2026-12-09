@@ -3,6 +3,7 @@ title: 'ssh-authorized-keys: SSH Authorized Keys File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ssh-authorized-keys
 published: '2025-08-01'
 poc: Public

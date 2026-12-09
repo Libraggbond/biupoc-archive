@@ -3,6 +3,7 @@ title: WordPress plugin Easy Forms for Mailchimp 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: wordpress
 product: Easy Forms for Mailchimp
 published: '2024-06-14'
 poc: Not yet public

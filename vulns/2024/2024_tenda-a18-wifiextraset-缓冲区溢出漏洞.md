@@ -3,6 +3,7 @@ title: Tenda A18 WifiExtraSet 缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda A18 WifiExtraSet
 published: '2024-06-21'
 poc: Not yet public

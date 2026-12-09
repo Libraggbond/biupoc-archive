@@ -3,6 +3,7 @@ title: 锐捷RIIL-BMC综合业务管理系统 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷RIILBMC综合业务管理系统
 published: '2022-11-17'
 poc: Not yet public

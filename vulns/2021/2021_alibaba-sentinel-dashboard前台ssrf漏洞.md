@@ -3,6 +3,7 @@ title: Alibaba Sentinel-Dashboard前台SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: hashicorp
 product: Alibaba Sentinel
 published: '2021-11-18'
 poc: Not yet public

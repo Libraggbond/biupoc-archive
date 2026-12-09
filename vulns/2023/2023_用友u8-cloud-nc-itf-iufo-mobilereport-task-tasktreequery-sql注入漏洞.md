@@ -3,6 +3,7 @@ title: 用友U8 Cloud nc.itf.iufo.mobilereport.task.TaskTreeQuery SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2023-10-11'
 poc: Not yet public

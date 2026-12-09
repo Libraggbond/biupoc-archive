@@ -3,6 +3,7 @@ title: 速达软件 /common/print/print!doSavePrintTpl.action SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱2025,盲注
+vendor: ''
 product: 速达软件
 published: '2025-08-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-aks-api-unrestricted: Azure AKS API Server Access Unrestricted'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: azure-aks-api
 published: '2025-08-01'
 poc: Public

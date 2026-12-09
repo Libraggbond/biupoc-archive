@@ -3,6 +3,7 @@ title: Mrs. Shiromuku Perl CGI shiromuku(bu2)BBS 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Shiromuku
 published: '2015-02-01'
 poc: Not yet public

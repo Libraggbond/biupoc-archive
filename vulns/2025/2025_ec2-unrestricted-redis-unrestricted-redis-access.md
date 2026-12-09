@@ -3,6 +3,7 @@ title: 'ec2-unrestricted-redis: Unrestricted Redis Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: redis
 product: ec2-unrestricted-redis
 published: '2025-08-01'
 poc: Public

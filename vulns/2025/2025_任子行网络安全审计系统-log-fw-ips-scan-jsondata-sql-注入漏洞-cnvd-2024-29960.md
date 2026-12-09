@@ -3,6 +3,7 @@ title: 任子行网络安全审计系统 log_fw_ips_scan_jsondata SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025
+vendor: ''
 product: 任子行网络安全审计系统
 published: '2025-08-08'
 poc: Not yet public

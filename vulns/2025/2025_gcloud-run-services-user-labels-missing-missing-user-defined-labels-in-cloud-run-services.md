@@ -3,6 +3,7 @@ title: 'gcloud-run-services-user-labels-missing: Missing User-Defined Labels in 
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud run services user labels missing
 published: '2025-08-01'
 poc: Public

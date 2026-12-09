@@ -3,6 +3,7 @@ title: 'dataease-default-account: Dataease Default Account'
 cve: ''
 severity: 高危
 type: ''
+vendor: dataease
 product: Dataease Default Account
 published: '2025-08-01'
 poc: Public

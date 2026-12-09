@@ -3,6 +3,7 @@ title: BootstrapAdmin order 参数存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: BootstrapAdmin
 published: '2023-05-26'
 poc: Not yet public

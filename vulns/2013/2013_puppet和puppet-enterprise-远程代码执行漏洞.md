@@ -3,6 +3,7 @@ title: Puppet和Puppet Enterprise 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Puppet和Puppet Enterprise
 published: '2013-03-21'
 poc: Not yet public

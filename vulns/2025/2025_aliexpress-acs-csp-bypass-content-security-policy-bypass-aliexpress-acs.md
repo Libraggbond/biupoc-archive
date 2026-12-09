@@ -3,6 +3,7 @@ title: 'aliexpress-acs-csp-bypass: Content-Security-Policy Bypass - AliExpress A
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: aliexpress-acs-csp-bypass
 published: '2025-08-01'
 poc: Public

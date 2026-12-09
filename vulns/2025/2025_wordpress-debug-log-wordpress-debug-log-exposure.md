@@ -3,6 +3,7 @@ title: 'wordpress-debug-log: WordPress Debug Log - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: wordpressdebuglog
 published: '2025-08-01'
 poc: Public

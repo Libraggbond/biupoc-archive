@@ -3,6 +3,7 @@ title: TanStack Query 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: TanStack Query
 published: '2024-02-01'
 poc: Not yet public

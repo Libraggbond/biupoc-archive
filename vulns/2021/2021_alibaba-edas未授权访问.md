@@ -3,6 +3,7 @@ title: Alibaba EDAS未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 阿里云
 product: Alibaba EDAS
 published: '2021-02-05'
 poc: Not yet public

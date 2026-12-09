@@ -3,6 +3,7 @@ title: 东胜物流 /SoftMng/FileInputHandler/Upload 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2025,AI
+vendor: 东胜
 product: 东胜物流
 published: '2025-07-08'
 poc: Public

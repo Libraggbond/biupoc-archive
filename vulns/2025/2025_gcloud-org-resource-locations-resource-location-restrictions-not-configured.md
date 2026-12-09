@@ -3,6 +3,7 @@ title: 'gcloud-org-resource-locations: Resource Location Restrictions Not Config
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-org-resource-locations
 published: '2025-08-01'
 poc: Public

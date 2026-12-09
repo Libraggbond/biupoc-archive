@@ -3,6 +3,7 @@ title: mongoDB 存在默认口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: mongoDB
 published: '2026-02-09'
 poc: Not yet public

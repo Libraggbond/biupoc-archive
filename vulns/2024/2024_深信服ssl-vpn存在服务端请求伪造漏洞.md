@@ -3,6 +3,7 @@ title: 深信服SSL VPN存在服务端请求伪造漏洞
 cve: ''
 severity: 高危
 type: 服务端请求伪造
+vendor: 深信服
 product: ssl
 published: '2024-07-18 20:39:06'
 poc: Not yet public

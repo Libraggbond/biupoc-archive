@@ -3,6 +3,7 @@ title: 日躍科技｜App好校通 - Insecure Direct Object Reference
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 日躍科技App好校通
 published: '2026-04-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友NC /portal/pt/oacoSchedulerEvents/uncancelEvent SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 用友
 product: 用友NC
 published: '2025-11-14'
 poc: Not yet public

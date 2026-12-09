@@ -3,6 +3,7 @@ title: 'helpdocs-takeover: HelpDocs Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HelpDocs
 published: '2025-08-01'
 poc: Public

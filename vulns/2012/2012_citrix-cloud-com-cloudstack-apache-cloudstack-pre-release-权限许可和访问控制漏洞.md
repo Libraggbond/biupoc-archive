@@ -3,6 +3,7 @@ title: Citrix Cloud.com CloudStack/Apache CloudStack pre-release 权限许可和
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: apache
 product: Apache CloudStack
 published: '2012-10-26'
 poc: Not yet public

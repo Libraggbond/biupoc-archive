@@ -3,6 +3,7 @@ title: 用友U8 CRM attrlist.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 用友
 product: 用友U8+
 published: '2024-08-19'
 poc: Not yet public

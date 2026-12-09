@@ -3,6 +3,7 @@ title: 九思OA /jsoa/workflow/dwr/exec/workflowSync.getUserStatusByRole.dwr SQL
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 九思
 product: 九思OA
 published: '2025-12-19'
 poc: Public

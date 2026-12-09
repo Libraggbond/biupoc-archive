@@ -3,6 +3,7 @@ title: 神州数码 DCME-320出口网关 /function/auth/user/black_list.php 文�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 神州数码
 product: 神州数码DCME-320
 published: '2025-07-04'
 poc: Not yet public

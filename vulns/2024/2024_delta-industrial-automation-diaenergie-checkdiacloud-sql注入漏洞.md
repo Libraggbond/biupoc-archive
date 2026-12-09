@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAEnergie CheckDIACloud SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Delta Industrial Automation DIAEnergie CheckDIACloud
 published: '2024-03-21'
 poc: Not yet public

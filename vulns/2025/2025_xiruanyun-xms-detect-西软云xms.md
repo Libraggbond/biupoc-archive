@@ -3,6 +3,7 @@ title: 'xiruanyun-xms-detect: 西软云XMS'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: xiruanyun-xms-detect
 published: '2025-08-01'
 poc: Public

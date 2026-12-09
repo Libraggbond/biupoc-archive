@@ -3,6 +3,7 @@ title: Mirai.Octopus 僵尸网络流量 (漏洞利用)
 cve: ''
 severity: 高危
 type: Botnet
+vendor: ''
 product: Mirai.Octopus
 published: '2024-07-04'
 poc: Not yet public

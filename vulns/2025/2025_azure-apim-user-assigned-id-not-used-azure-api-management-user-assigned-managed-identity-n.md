@@ -3,6 +3,7 @@ title: 'azure-apim-user-assigned-id-not-used: Azure API Management User-Assigned
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure API Management
 published: '2025-08-01'
 poc: Public

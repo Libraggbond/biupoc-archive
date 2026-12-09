@@ -3,6 +3,7 @@ title: GitHub GitHub Enterprise Server 签名验证不当漏洞
 cve: ''
 severity: 严重
 type: 其它
+vendor: github
 product: GitHub Enterprise
 published: '2024-10-14'
 poc: Not yet public

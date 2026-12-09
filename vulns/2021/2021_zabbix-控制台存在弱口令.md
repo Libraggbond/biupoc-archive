@@ -3,6 +3,7 @@ title: Zabbix 控制台存在弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: zabbix
 product: Zabbix
 published: '2021-03-15'
 poc: Not yet public

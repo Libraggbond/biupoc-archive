@@ -3,6 +3,7 @@ title: Juniper Networks Junos OS和Juniper Networks Junos OS Evolved 信息泄�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Juniper Networks Junos OS Juniper Networks Junos OS Evolved
 published: '2025-04-12'
 poc: Not yet public

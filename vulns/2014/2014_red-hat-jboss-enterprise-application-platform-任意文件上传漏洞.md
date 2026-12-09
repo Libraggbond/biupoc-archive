@@ -3,6 +3,7 @@ title: Red Hat JBoss Enterprise Application Platform 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Red Hat
 published: '2014-01-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'k8s-image-tag-not-fixed: Image Tag should be fixed - not latest or blank
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: k8s-image-tag-not-fixed
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: jeecg-boot 任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: jeecg
 product: Jeecg
 published: '2023-04-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress ‘MM Forms Community’ 插件‘doajaxfileupload.php’ 任�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: wordpress
 product: WordPress
 published: '2012-06-16'
 poc: Not yet public

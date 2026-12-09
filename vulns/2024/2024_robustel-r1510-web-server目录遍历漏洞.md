@@ -3,6 +3,7 @@ title: Robustel R1510 web_server目录遍历漏洞
 cve: ''
 severity: ''
 type: Dir-traversal
+vendor: ''
 product: Robustel R1510
 published: '2024-02-22'
 poc: Not yet public

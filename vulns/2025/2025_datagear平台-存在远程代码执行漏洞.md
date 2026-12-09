@@ -3,6 +3,7 @@ title: DataGear平台 存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: DataGear平台
 published: '2025-08-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: IP-guard WebServer mApplyList 权限绕过漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: IP-guard WebServer
 published: '2024-05-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Apple Safari WebKit SVG远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: apple
 product: Apple Safari
 published: '2010-06-12'
 poc: Not yet public

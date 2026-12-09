@@ -3,6 +3,7 @@ title: 网康 NS-ASG-命令执行漏洞A
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 网康
 product: 网康NS-ASG
 published: '2021-01-19'
 poc: Not yet public

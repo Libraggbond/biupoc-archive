@@ -3,6 +3,7 @@ title: 'gitlab-public-snippets: GitLab public snippets'
 cve: ''
 severity: 高危
 type: ''
+vendor: gitlab
 product: gitlab public snippets
 published: '2025-08-01'
 poc: Public

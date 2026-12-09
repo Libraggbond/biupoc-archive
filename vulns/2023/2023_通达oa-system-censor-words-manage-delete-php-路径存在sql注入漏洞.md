@@ -3,6 +3,7 @@ title: 通达OA /system/censor_words/manage/delete.php 路径存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2023-10-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'news-script-xss: News Script Pro 2.4 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: News Script Pro
 published: '2025-08-01'
 poc: Public

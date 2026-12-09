@@ -3,6 +3,7 @@ title: 汉得SRM tomcat.jsp 登陆绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: apache
 product: 汉得SRM
 published: '2023-08-09'
 poc: Not yet public

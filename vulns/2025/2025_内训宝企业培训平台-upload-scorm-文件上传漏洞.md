@@ -3,6 +3,7 @@ title: 内训宝企业培训平台 /upload/scorm 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 内训宝企业培训平台
 published: '2025-01-03'
 poc: Not yet public

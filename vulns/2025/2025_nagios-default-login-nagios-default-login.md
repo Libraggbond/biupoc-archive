@@ -3,6 +3,7 @@ title: 'nagios-default-login: Nagios Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: nagios
 product: Nagios
 published: '2025-08-01'
 poc: Public

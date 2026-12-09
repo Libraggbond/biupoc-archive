@@ -3,6 +3,7 @@ title: 'smartbi-bypass-builtin-user-login: Smartbi Default User Weak Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: smartbi
 product: Smartbi
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 天问物业ERP系统 /HM/M_Main/AjaxUpload.aspx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 天问
 product: 天问物业ERP系统
 published: '2026-04-24'
 poc: Public

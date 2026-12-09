@@ -3,6 +3,7 @@ title: 'generic-tokens: Generic Tokens'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: generic-tokens
 published: '2025-08-01'
 poc: Public

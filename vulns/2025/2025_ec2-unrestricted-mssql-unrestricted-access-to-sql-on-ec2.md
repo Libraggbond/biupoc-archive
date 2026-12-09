@@ -3,6 +3,7 @@ title: 'ec2-unrestricted-mssql: Unrestricted Access to SQL on EC2'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: ec2 unrestricted mssql
 published: '2025-08-01'
 poc: Public

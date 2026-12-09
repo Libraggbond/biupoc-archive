@@ -3,6 +3,7 @@ title: 'baget-exposure: BaGet - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: BaGet
 published: '2026-04-09'
 poc: Public

@@ -3,6 +3,7 @@ title: 'dot-credentials-exposure: Dot Credentials - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Dot Credentials
 published: '2026-01-24'
 poc: Public

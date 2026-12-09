@@ -3,6 +3,7 @@ title: Zoho ManageEngine OpManager getObjectData不安全的反序列化漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Gin
 published: '2024-02-07'
 poc: Not yet public

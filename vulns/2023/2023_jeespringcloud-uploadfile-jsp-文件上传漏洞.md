@@ -3,6 +3,7 @@ title: JeeSpringCloud uploadFile.jsp 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: JeeSpringCloud
 published: '2023-10-12'
 poc: Not yet public

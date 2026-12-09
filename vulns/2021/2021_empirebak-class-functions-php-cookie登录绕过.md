@@ -3,6 +3,7 @@ title: Empirebak /class/functions.php-cookie登录绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Empirebak
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 瑞斯康达 wireless存在未授权访问漏洞
 cve: ''
 severity: 低危
 type: 认证绕过/未认证
+vendor: ''
 product: 瑞斯康达wireless
 published: '2024-12-12'
 poc: Not yet public

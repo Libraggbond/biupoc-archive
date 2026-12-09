@@ -3,6 +3,7 @@ title: 金智智慧校园系统 userAttributesView.portal 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 金智智慧校园系统
 published: '2024-11-21'
 poc: Not yet public

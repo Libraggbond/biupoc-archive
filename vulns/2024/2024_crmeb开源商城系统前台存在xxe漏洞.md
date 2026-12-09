@@ -3,6 +3,7 @@ title: CRMEB开源商城系统前台存在XXE漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: crmeb
 product: CRMEB
 published: '2024-02-27'
 poc: Not yet public

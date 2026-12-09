@@ -3,6 +3,7 @@ title: MinIO 权限管理不当漏洞 可导致权限提升
 cve: ''
 severity: 高危
 type: ''
+vendor: minio
 product: MinIO
 published: '2025-10-24'
 poc: Not yet public

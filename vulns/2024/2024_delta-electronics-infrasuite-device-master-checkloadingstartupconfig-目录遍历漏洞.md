@@ -3,6 +3,7 @@ title: Delta Electronics InfraSuite Device Master CheckLoadingStartupConfig 目�
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: ''
 product: Delta Electronics InfraSuite Device Master CheckLoadingStartupConfig
 published: '2024-02-22'
 poc: Not yet public

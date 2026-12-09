@@ -3,6 +3,7 @@ title: JieLink+ 日志泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: JieLink
 published: '2023-08-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Smartbi FileResource SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: smartbi
 product: Smartbi
 published: '2024-08-19'
 poc: Not yet public

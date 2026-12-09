@@ -3,6 +3,7 @@ title: 'wp-wp-mail-smtp-fpd: WordPress WP Mail SMTP - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WordPress WP Mail SMTP
 published: '2026-01-08'
 poc: Public

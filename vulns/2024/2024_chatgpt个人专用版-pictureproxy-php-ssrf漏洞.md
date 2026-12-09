@@ -3,6 +3,7 @@ title: ChatGPT个人专用版 pictureproxy.php SSRF漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: ChatGPT
 published: '2024-03-19'
 poc: Not yet public

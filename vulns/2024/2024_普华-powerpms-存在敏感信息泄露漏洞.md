@@ -3,6 +3,7 @@ title: 普华 PowerPMS 存在敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: PowerPMS
 published: '2024-06-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'pixplug-visitor-csp-bypass: Content-Security-Policy Bypass - PixPlug Vis
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: PixPlug Visitor
 published: '2025-08-01'
 poc: Public

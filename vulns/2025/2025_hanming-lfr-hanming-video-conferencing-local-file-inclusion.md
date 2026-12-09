@@ -3,6 +3,7 @@ title: 'hanming-lfr: Hanming Video Conferencing - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hanming Video Conferencing
 published: '2025-08-01'
 poc: Public

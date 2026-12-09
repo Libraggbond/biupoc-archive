@@ -3,6 +3,7 @@ title: 'postman-login-check: Postman Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Postman
 published: '2025-08-01'
 poc: Public

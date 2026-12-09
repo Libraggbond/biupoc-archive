@@ -3,6 +3,7 @@ title: 脸爱云一脸通智慧平台 SelOperators 存在信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 脸爱云一脸通智慧平台SelOperators
 published: '2024-04-29'
 poc: Not yet public

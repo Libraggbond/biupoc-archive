@@ -3,6 +3,7 @@ title: Xiaozhi ESP32 Server Java 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Xiaozhi ESP32
 published: '2025-04-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: TOTOLINK LR350 host_time 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: totolink
 product: TOTOLINK LR350
 published: '2024-07-04'
 poc: Not yet public

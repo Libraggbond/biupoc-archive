@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本NCCloudGatewayServlet接口存在未授权访问
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-12-07'
 poc: Not yet public

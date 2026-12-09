@@ -3,6 +3,7 @@ title: 皓峰防火墙 setdomain.php-越权访问漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 皓峰防火墙
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Centreon updateDirectory SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Centreon
 published: '2024-05-23'
 poc: Not yet public

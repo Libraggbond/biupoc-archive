@@ -3,6 +3,7 @@ title: 大华智能物联综合管理平台 /evo-apigw/evo-cirs/file/readPic 路
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 大华
 product: 大华智能物联综合管理平台
 published: '2023-10-30'
 poc: Not yet public

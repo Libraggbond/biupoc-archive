@@ -3,6 +3,7 @@ title: vBulletin 5 反序列化远程代码执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: vbulletin
 product: vBulletin
 published: '2024-01-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友-UFIDA-NC_SupdocDo.JSp sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友UFIDANC
 published: '2021-01-19'
 poc: Not yet public

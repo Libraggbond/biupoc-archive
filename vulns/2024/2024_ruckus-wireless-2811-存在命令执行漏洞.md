@@ -3,6 +3,7 @@ title: Ruckus Wireless 2811 存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Ruckus Wireless
 published: '2024-10-23 15:06:03'
 poc: Not yet public

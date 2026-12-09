@@ -3,6 +3,7 @@ title: 施耐德PLC多个功能模块Web管理端-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 施耐德PLC
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 懒人网址导航 search.html 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 懒人网址导航
 published: '2024-05-22'
 poc: Not yet public

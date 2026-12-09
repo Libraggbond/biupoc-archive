@@ -3,6 +3,7 @@ title: 用友NC /servlet/FileParserServlet 接口存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 永中OFD ePub阅读器
 published: '2024-04-23'
 poc: Not yet public

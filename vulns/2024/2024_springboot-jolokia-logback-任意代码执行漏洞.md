@@ -3,6 +3,7 @@ title: SpringBoot jolokia logback 任意代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: ''
 product: SpringBoot
 published: '2024-07-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'elb-delete-protection-disabled: ELB Delete Protection - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ELB
 published: '2025-08-01'
 poc: Public

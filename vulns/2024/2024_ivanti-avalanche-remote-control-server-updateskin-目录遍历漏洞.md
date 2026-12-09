@@ -3,6 +3,7 @@ title: Ivanti Avalanche Remote Control Server updateSkin 目录遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2024-02-07'
 poc: Not yet public

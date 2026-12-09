@@ -3,6 +3,7 @@ title: 'trilithic-viewpoint-default-password: Trilithic Viewpoint Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: trilithic-viewpoint-default-password
 published: '2025-09-01'
 poc: Not yet public

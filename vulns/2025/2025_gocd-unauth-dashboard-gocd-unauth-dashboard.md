@@ -3,6 +3,7 @@ title: 'gocd-unauth-dashboard: GoCd Unauth Dashboard'
 cve: ''
 severity: 中危
 type: ''
+vendor: thoughtworks
 product: gocd
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'strapi-admin-installer: Strapi Admin - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: strapi-admin-installer
 published: '2025-08-01'
 poc: Public

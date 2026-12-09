@@ -3,6 +3,7 @@ title: 'nextgen-gallery-pro-error-log: WordPress NextGEN Gallery Pro - Error Log
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress NextGEN Gallery Pro
 published: '2026-01-08'
 poc: Public

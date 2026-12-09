@@ -3,6 +3,7 @@ title: 'ctrlpanel-installer: CtrlPanel Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ctrlpanel-installer
 published: '2026-07-09'
 poc: Public

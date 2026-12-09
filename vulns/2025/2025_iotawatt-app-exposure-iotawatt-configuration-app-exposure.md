@@ -3,6 +3,7 @@ title: 'iotawatt-app-exposure: IoTaWatt Configuration App Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IoTAWATT-APP-EXPOSURE
 published: '2025-08-01'
 poc: Public

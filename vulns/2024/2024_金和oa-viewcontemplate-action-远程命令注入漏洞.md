@@ -3,6 +3,7 @@ title: 金和OA viewConTemplate.action 远程命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 金和
 product: JinhuaOA
 published: '2024-03-21'
 poc: Not yet public

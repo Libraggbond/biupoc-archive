@@ -3,6 +3,7 @@ title: SPON IP网络对讲广播系统 my_parser.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: SPON IP
 published: '2021-09-02'
 poc: Not yet public

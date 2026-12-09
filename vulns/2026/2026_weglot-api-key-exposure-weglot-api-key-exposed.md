@@ -3,6 +3,7 @@ title: 'weglot-api-key-exposure: Weglot API Key - Exposed'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: weglot
 published: '2026-05-09'
 poc: Public

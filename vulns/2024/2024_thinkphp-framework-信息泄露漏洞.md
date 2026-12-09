@@ -3,6 +3,7 @@ title: ThinkPHP Framework 信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: php
 product: PHP
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'mysql-show-databases: MySQL - Show Databases'
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: mysql
 published: '2025-08-01'
 poc: Public

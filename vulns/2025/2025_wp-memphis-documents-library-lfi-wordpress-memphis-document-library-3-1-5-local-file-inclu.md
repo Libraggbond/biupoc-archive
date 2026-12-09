@@ -3,6 +3,7 @@ title: 'wp-memphis-documents-library-lfi: WordPress Memphis Document Library 3.1
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Memphis Document Library 3.1.5
 published: '2025-08-01'
 poc: Public

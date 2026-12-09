@@ -3,6 +3,7 @@ title: 'haofeng-firewall-setdomain-unauth: 皓峰防火墙 setdomain.php 越权�
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: 皓峰防火墙
 published: '2025-08-01'
 poc: Public

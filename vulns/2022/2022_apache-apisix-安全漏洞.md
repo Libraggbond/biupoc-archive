@@ -3,6 +3,7 @@ title: Apache APISIX 安全漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: apache
 product: Apache APISIX
 published: '2022-02-21'
 poc: Not yet public

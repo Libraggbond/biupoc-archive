@@ -3,6 +3,7 @@ title: HIKVISION 视频编码设备接入网关 showFile.php任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: hikvision
 product: HIKVISION
 published: '2021-09-09'
 poc: Not yet public

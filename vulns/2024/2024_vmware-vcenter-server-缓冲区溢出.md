@@ -3,6 +3,7 @@ title: VMware VCenter Server 缓冲区溢出
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: vmware
 product: VMware vCenter Server
 published: '2024-06-19'
 poc: Not yet public

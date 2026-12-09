@@ -3,6 +3,7 @@ title: 大华智能物联综合管理平台 heapdump 敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 大华
 product: 大华智能物联综合管理平台
 published: '2024-06-25'
 poc: Not yet public

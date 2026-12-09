@@ -3,6 +3,7 @@ title: 'fastcgi-config: FastCGI Configuration - File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: fastcgi-config
 published: '2025-08-01'
 poc: Public

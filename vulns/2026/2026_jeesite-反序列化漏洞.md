@@ -3,6 +3,7 @@ title: JeeSite 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: JeeSite
 published: '2026-07-30 14:17:39'
 poc: Not yet public

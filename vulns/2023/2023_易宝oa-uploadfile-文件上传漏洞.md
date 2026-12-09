@@ -3,6 +3,7 @@ title: 易宝OA UploadFile 文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 易宝
 product: 易宝OA
 published: '2023-08-28'
 poc: Not yet public

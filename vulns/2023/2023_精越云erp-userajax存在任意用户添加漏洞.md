@@ -3,6 +3,7 @@ title: 精越云ERP UserAjax存在任意用户添加漏洞
 cve: ''
 severity: 高危
 type: 任意用户注册,弱口令
+vendor: ''
 product: 精越云ERP
 published: '2023-10-20'
 poc: Not yet public

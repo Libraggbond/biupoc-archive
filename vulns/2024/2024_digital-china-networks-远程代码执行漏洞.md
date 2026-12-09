@@ -3,6 +3,7 @@ title: Digital China Networks 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 神州数码
 product: Digital China Networks
 published: '2024-02-07'
 poc: Not yet public

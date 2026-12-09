@@ -3,6 +3,7 @@ title: 泛微 E-cology getResourceInfo 存在认证绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 泛微
 product: 泛微E-cology
 published: '2024-07-29'
 poc: Not yet public

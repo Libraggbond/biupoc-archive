@@ -3,6 +3,7 @@ title: 'hjtcloud-arbitrary-fileread: HjtCloud Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: hjtcloud
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'seeyon-a8-management-monitor-default-password: A8 Management Monitor Def
 cve: ''
 severity: 中危
 type: ''
+vendor: 致远
 product: seeyon A8 Management Monitor
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'clodop-printer-lfi: C-Lodop Printer - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: C-Lodop Printer
 published: '2025-08-01'
 poc: Public

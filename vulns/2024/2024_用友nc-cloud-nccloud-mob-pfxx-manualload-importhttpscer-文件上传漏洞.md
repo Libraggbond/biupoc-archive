@@ -3,6 +3,7 @@ title: 用友NC-Cloud /nccloud/mob/pfxx/manualload/importhttpscer 文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友NC Cloud
 published: '2024-11-01'
 poc: Not yet public

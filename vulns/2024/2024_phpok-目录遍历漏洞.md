@@ -3,6 +3,7 @@ title: Phpok 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: php
 product: PHP
 published: '2024-12-24'
 poc: Not yet public

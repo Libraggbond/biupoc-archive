@@ -3,6 +3,7 @@ title: WordPress plugin Database Backup and check Tables Automated With Schedule
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: wordpress
 product: WordPress
 published: '2024-12-26'
 poc: Not yet public

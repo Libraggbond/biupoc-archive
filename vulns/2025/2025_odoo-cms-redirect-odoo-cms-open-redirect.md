@@ -3,6 +3,7 @@ title: 'odoo-cms-redirect: Odoo CMS - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Odoo CMS
 published: '2025-08-01'
 poc: Public

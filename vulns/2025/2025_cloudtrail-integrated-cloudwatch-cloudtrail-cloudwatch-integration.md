@@ -3,6 +3,7 @@ title: 'cloudtrail-integrated-cloudwatch: CloudTrail CloudWatch Integration'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CloudTrail
 published: '2025-08-01'
 poc: Public

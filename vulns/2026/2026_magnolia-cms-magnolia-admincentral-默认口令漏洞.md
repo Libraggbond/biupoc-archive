@@ -3,6 +3,7 @@ title: Magnolia CMS /.magnolia/admincentral 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: magnolia-cms
 product: Magnolia CMS
 published: '2026-04-30'
 poc: Not yet public

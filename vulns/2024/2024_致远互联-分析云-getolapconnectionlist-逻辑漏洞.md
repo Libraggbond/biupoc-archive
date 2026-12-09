@@ -3,6 +3,7 @@ title: 致远互联-分析云 GetOlapConnectionList 逻辑漏洞
 cve: ''
 severity: 中危
 type: 逻辑漏洞
+vendor: 致远
 product: 致远互联分析云
 published: '2024-08-19'
 poc: Not yet public

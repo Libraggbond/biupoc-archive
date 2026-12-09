@@ -3,6 +3,7 @@ title: 杭州九麒科技大蚂蚁即时通讯 /Api/Update/down.html 文件读�
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: ''
 product: 杭州九麒科技大蚂蚁即时通讯
 published: '2025-07-18'
 poc: Not yet public

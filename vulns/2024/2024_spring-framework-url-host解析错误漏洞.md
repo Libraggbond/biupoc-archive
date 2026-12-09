@@ -3,6 +3,7 @@ title: Spring Framework URL Host解析错误漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: vmware
 product: Spring Framework
 published: '2024-03-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 英飞达影像存档与通讯(PACS)系统 /webservices/WebUserLogin.asmx
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: 英飞达影像存档与通讯PACS系统
 published: '2024-10-25'
 poc: Not yet public

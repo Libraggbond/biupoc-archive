@@ -3,6 +3,7 @@ title: 亿赛通电子文档管理系统 NavigationAjax SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 亿赛通电子文档管理系统NavigationAjax
 published: '2024-07-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'remotely-registration-enabled: Remotely Registration Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: lucent-sea
 product: remotely registration enabled
 published: '2026-01-24'
 poc: Public

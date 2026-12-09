@@ -3,6 +3,7 @@ title: 'springblade-export-user-sqli: SpringBlade 框架后台 export-user 路�
 cve: ''
 severity: 高危
 type: ''
+vendor: spring
 product: SpringBlade框架
 published: '2025-09-01'
 poc: Not yet public

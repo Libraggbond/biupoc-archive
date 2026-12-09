@@ -3,6 +3,7 @@ title: 'h2-database-web-console-unauthorized-access: H2 Database Web Console Una
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H2 Database Web Console
 published: '2025-08-01'
 poc: Public

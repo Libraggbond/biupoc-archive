@@ -3,6 +3,7 @@ title: SIEMENS 摄像头 /readfile.cgi 路径存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: SIEMENS
 published: '2023-03-22'
 poc: Not yet public

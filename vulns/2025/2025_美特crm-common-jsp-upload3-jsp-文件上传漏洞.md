@@ -3,6 +3,7 @@ title: 美特CRM /common/jsp/upload3.jsp 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 美特
 product: 美特CRM
 published: '2025-11-14'
 poc: Not yet public

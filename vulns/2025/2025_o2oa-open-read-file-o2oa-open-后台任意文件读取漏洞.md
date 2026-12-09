@@ -3,6 +3,7 @@ title: 'o2oa-open-read-file: O2OA open 后台任意文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: zoneland
 product: O2OA
 published: '2025-08-01'
 poc: Public

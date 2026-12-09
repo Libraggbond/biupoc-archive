@@ -3,6 +3,7 @@ title: 蓝凌OA /admin.do 后台存在 JNDI 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: landray
 product: 蓝凌EKP
 published: '2024-04-23 17:25:09'
 poc: Not yet public

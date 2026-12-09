@@ -3,6 +3,7 @@ title: Hitachi JP1/Cm2/Network Node Manager多个未明远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Hitachi JP1 Cm2 Network Node Manager
 published: '2012-09-20'
 poc: Not yet public

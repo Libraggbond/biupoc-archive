@@ -3,6 +3,7 @@ title: itC 中心管理服务器 uploadFileApp.do 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: ''
 product: itC 中心管理服务器
 published: '2025-09-15'
 poc: Not yet public

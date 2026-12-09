@@ -3,6 +3,7 @@ title: Aphpkb Andy's PHP Knowledgebase 'saa.php'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: php
 product: PHP
 published: '2009-03-24'
 poc: Not yet public

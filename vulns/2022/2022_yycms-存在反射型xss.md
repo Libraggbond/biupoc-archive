@@ -3,6 +3,7 @@ title: yycms 存在反射型XSS
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: yycms
 published: '2022-01-25'
 poc: Not yet public

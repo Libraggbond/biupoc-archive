@@ -3,6 +3,7 @@ title: yearning /api/v2/fetch/fields SSRF&任意文件读取漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: yearning
 product: yearning
 published: '2024-08-26'
 poc: Not yet public

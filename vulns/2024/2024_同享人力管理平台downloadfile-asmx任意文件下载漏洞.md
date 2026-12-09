@@ -3,6 +3,7 @@ title: 同享人力管理平台DownloadFile.asmx任意文件下载漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: 同享人力管理平台
 published: '2024-07-24'
 poc: Not yet public

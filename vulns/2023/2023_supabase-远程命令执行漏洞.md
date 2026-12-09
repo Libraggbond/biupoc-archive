@@ -3,6 +3,7 @@ title: Supabase 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Supabase
 published: '2023-12-05'
 poc: Not yet public

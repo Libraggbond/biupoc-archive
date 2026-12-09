@@ -3,6 +3,7 @@ title: 关于用友NC6.5 portal rmwebImage download接口存在SQL注入漏洞�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友NC
 published: '2025-02-27'
 poc: Not yet public

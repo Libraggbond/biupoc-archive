@@ -3,6 +3,7 @@ title: 宏景 人力资源信息管理系统 uploadLogo 未授权 文件上传�
 cve: ''
 severity: 严重
 type: ''
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2024-11-12'
 poc: Not yet public

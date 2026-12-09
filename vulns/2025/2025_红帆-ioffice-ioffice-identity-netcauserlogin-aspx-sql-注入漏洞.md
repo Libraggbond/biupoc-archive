@@ -3,6 +3,7 @@ title: 红帆 ioffice /iOffice/Identity/NetCAUserLogin.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025,AI
+vendor: 红帆
 product: 红帆ioffice
 published: '2025-07-29'
 poc: Public

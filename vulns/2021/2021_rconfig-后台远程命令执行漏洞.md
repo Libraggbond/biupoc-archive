@@ -3,6 +3,7 @@ title: rConfig 后台远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: rconfig
 product: rConfig
 published: '2021-08-19'
 poc: Not yet public

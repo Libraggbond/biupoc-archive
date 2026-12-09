@@ -3,6 +3,7 @@ title: 'cmsv6-inspect-file-upload: 通天星-CMSV6-inspect_file-upload存在任�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 通天星CMSV6
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress plugin S-DEV SEO 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: S-DEV SEO
 published: '2025-01-17'
 poc: Not yet public

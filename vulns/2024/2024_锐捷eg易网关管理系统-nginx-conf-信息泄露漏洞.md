@@ -3,6 +3,7 @@ title: 锐捷EG易网关管理系统 nginx.conf 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露,HW-2024
+vendor: nginx
 product: 锐捷EG易网关管理系统
 published: '2024-08-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Kibana 弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: elastic
 product: Kibana
 published: '2023-12-20'
 poc: Not yet public

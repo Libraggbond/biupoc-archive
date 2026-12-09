@@ -3,6 +3,7 @@ title: 锐捷EG 易网关 /login.php 路径存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 锐捷
 product: 锐捷EG
 published: '2023-03-13'
 poc: Not yet public

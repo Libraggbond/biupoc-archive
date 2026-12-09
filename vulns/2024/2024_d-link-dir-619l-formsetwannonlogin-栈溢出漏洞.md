@@ -3,6 +3,7 @@ title: D-Link DIR-619L formSetWanNonLogin 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: dlink
 product: D-Link
 published: '2024-05-31'
 poc: Not yet public

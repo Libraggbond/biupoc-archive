@@ -3,6 +3,7 @@ title: BladeX usual/list SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: BladeX
 published: '2024-08-05'
 poc: Not yet public

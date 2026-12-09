@@ -3,6 +3,7 @@ title: 'acme-xss: Let''s Encrypt - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Let's Encrypt
 published: '2025-08-01'
 poc: Public

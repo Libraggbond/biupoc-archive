@@ -3,6 +3,7 @@ title: 'maccmsv10-backdoor: Maccmsv10 - Backdoor Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Maccmsv10
 published: '2025-08-01'
 poc: Public

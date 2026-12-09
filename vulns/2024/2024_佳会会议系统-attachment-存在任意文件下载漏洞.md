@@ -3,6 +3,7 @@ title: 佳会会议系统 attachment 存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: 佳会会议系统
 published: '2024-05-15'
 poc: Not yet public

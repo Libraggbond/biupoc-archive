@@ -3,6 +3,7 @@ title: TYPO3 Lux Extension SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: mmc
 product: TYPO3
 published: '2024-02-22'
 poc: Not yet public

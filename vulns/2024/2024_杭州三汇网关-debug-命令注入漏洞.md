@@ -3,6 +3,7 @@ title: 杭州三汇网关 debug 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 杭州三汇网关
 published: '2024-08-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Tiny-File-Manager /index.php 路径未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: tinyfilemanager_project
 product: Tiny File Manager
 published: '2023-10-20'
 poc: Not yet public

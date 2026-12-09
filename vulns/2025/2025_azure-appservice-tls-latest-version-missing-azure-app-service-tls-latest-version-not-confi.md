@@ -3,6 +3,7 @@ title: 'azure-appservice-tls-latest-version-missing: Azure App Service TLS Lates
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure App Service
 published: '2025-08-01'
 poc: Public

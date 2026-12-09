@@ -3,6 +3,7 @@ title: 易优CMS /Uploadify/preview 路径存在任意文件写入
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 易优CMS
 published: '2023-03-21'
 poc: Not yet public

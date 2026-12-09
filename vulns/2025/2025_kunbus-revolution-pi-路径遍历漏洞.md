@@ -3,6 +3,7 @@ title: KUNBUS Revolution Pi 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: KUNBUS Revolution Pi
 published: '2025-02-12'
 poc: Not yet public

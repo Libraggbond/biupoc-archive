@@ -3,6 +3,7 @@ title: Apache ActiveMQ Jolokia REST API未授权访问漏洞
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: apache
 product: EMQ
 published: '2024-05-08'
 poc: Not yet public

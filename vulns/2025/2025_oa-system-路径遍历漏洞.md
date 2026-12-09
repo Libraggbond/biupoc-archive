@@ -3,6 +3,7 @@ title: oa_system 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: oa_system
 published: '2025-06-07'
 poc: Not yet public

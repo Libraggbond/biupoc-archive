@@ -3,6 +3,7 @@ title: DMXReady Registration Manager 'assetmanager.asp'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: DMXReady Registration Manager
 published: '2009-06-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: HP SiteScope 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: HPSiteScope
 published: '2012-09-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FineCMS style.php-任意文件写入
 cve: ''
 severity: 高危
 type: 任意文件写入
+vendor: finecms
 product: FineCMS
 published: '2021-01-19'
 poc: Not yet public

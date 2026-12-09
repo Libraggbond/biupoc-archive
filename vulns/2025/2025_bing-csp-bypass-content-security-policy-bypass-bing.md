@@ -3,6 +3,7 @@ title: 'bing-csp-bypass: Content-Security-Policy Bypass - Bing'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: bing
 published: '2025-08-01'
 poc: Public

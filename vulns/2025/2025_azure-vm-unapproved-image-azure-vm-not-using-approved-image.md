@@ -3,6 +3,7 @@ title: 'azure-vm-unapproved-image: Azure VM Not Using Approved Image'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure-vm
 published: '2025-08-01'
 poc: Public

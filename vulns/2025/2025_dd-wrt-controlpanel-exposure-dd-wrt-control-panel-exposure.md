@@ -3,6 +3,7 @@ title: 'dd-wrt-controlpanel-exposure: DD-WRT Control Panel - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: dd-wrt-controlpanel-exposure
 published: '2025-08-01'
 poc: Public

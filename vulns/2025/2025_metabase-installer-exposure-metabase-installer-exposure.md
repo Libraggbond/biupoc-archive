@@ -3,6 +3,7 @@ title: 'metabase-installer-exposure: Metabase Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Metabase Installer
 published: '2025-12-12'
 poc: Public

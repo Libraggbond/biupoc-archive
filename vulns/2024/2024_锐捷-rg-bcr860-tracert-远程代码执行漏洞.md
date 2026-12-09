@@ -3,6 +3,7 @@ title: 锐捷 RG-BCR860 tracert 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: 锐捷
 product: 锐捷RG-BCR860tracert
 published: '2024-02-07'
 poc: Not yet public

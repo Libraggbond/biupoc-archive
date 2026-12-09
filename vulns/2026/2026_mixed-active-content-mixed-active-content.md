@@ -3,6 +3,7 @@ title: 'mixed-active-content: Mixed Active Content'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: mixed-active-content
 published: '2026-08-18'
 poc: Public

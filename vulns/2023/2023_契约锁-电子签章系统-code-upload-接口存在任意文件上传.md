@@ -3,6 +3,7 @@ title: 契约锁-电子签章系统 /code/upload 接口存在任意文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 契约锁电子签章系统
 published: '2023-08-13'
 poc: Not yet public

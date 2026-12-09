@@ -3,6 +3,7 @@ title: NUUO NVRmini deletefile.php 任意文件删除
 cve: ''
 severity: 中危
 type: 任意文件删除
+vendor: nuuo
 product: NUUO NVRmini
 published: '2021-11-16'
 poc: Not yet public

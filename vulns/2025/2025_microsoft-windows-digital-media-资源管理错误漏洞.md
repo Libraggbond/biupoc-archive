@@ -3,6 +3,7 @@ title: Microsoft Windows Digital Media 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: microsoft
 product: Windows
 published: '2025-04-11'
 poc: Not yet public

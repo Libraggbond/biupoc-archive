@@ -3,6 +3,7 @@ title: 'google-gemini-key-exposure: Google Gemini API Key - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Google Gemini
 published: '2026-04-09'
 poc: Public

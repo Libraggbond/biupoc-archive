@@ -3,6 +3,7 @@ title: 汉王人脸考勤管理系统getUserById.do信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 汉王
 product: 汉王人脸考勤管理系统
 published: '2024-07-01'
 poc: Not yet public

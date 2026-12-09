@@ -3,6 +3,7 @@ title: Telesquare多款路由器ExportSettings.sh信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Telesquare
 published: '2022-05-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PHPWEB /down/class/index.php-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

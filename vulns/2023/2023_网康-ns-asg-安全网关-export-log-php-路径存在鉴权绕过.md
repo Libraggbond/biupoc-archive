@@ -3,6 +3,7 @@ title: 网康 NS-ASG 安全网关 /export_log.php 路径存在鉴权绕过
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 网康
 product: 网康NSASG
 published: '2023-03-14'
 poc: Not yet public

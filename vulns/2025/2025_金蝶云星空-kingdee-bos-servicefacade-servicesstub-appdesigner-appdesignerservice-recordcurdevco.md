@@ -3,6 +3,7 @@ title: 金蝶云星空 /Kingdee.BOS.ServiceFacade.ServicesStub.AppDesigner.AppDe
 cve: ''
 severity: 严重
 type: AI,HW-2025,命令执行
+vendor: 金蝶
 product: 金蝶云星空
 published: '2025-07-15'
 poc: Public

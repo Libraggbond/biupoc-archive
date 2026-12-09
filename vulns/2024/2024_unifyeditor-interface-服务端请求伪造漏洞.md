@@ -3,6 +3,7 @@ title: UnifyEditor Interface 服务端请求伪造漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: UnifyEditor Interface
 published: '2024-10-25'
 poc: Not yet public

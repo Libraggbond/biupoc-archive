@@ -3,6 +3,7 @@ title: Oracle Fusion Middleware WebLogic Server 访问控制错误漏洞
 cve: ''
 severity: 高危
 type: 代码问题
+vendor: oracle
 product: weblogic_server
 published: '2019-04-24'
 poc: Not yet public

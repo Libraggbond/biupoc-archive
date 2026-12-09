@@ -3,6 +3,7 @@ title: 'xoops-installation-wizard: XOOPS Installation Wizard Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: xoops
 product: xoops installation wizard
 published: '2025-08-01'
 poc: Public

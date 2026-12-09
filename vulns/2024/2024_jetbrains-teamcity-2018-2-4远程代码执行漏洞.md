@@ -3,6 +3,7 @@ title: JetBrains TeamCity 2018.2.4远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: jetbrains
 product: JetBrains TeamCity
 published: '2024-03-29'
 poc: Not yet public

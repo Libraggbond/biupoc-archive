@@ -3,6 +3,7 @@ title: 美特CRM /sync_emp_weixin.jsp 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 美特
 product: 美特CRM
 published: '2024-11-01'
 poc: Not yet public

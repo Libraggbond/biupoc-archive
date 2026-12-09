@@ -3,6 +3,7 @@ title: 全新UI自助打印小程序系统 /api/controller/Upload.php 文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 全新UI自助打印小程序系统
 published: '2024-11-21'
 poc: Not yet public

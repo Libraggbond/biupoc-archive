@@ -3,6 +3,7 @@ title: 华望云会议管理平台syslog.inc存在后台SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 华望云会议管理平台
 published: '2024-09-14'
 poc: Not yet public

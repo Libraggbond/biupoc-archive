@@ -3,6 +3,7 @@ title: 基點資訊 Secure Email Gateway - Buffer Overflow
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 基點資訊Secure Email Gateway
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友畅捷通T+ KeyEdit接口 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 畅捷通T+
 published: '2024-05-08'
 poc: Public

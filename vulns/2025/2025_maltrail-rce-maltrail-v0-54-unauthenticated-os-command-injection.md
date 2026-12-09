@@ -3,6 +3,7 @@ title: 'maltrail-rce: Maltrail <= v0.54 - Unauthenticated OS Command Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Maltrail
 published: '2025-08-01'
 poc: Public

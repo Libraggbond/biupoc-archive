@@ -3,6 +3,7 @@ title: Twonky多媒体服务器dir页面path参数-目录泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: Twonky多媒体服务器
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 章管家印章智慧管理平台 list.htm SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 章管家印章智慧管理平台
 published: '2024-08-15'
 poc: Not yet public

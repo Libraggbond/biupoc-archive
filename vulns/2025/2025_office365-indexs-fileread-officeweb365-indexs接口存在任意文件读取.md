@@ -3,6 +3,7 @@ title: 'office365-indexs-fileread: officeWeb365 Indexs接口存在任意文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: officeWeb365
 published: '2025-08-01'
 poc: Public

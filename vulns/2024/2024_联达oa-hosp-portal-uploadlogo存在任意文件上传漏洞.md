@@ -3,6 +3,7 @@ title: 联达OA Hosp_Portal-uploadLogo存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 联达OA
 published: '2024-03-18'
 poc: Not yet public

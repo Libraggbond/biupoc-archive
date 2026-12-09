@@ -3,7 +3,8 @@ title: 'grafana-loki-api-exposure: Grafana Loki - Unauthenticated API Access'
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: grafana
+product: loki
 published: '2026-09-01'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：loki
 - **收录日期**：2026-09-01
 - **PoC 状态**：Public
 

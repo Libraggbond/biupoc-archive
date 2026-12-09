@@ -3,6 +3,7 @@ title: SKT LTE SDT-CS3B1 路由器 WebDAV PUT 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: SKT LTE SDT-CS3B1
 published: '2023-03-22'
 poc: Not yet public

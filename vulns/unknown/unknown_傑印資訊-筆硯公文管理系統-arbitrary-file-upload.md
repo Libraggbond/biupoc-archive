@@ -3,6 +3,7 @@ title: 傑印資訊｜筆硯公文管理系統 - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 傑印資訊 筆硯公文管理系統
 published: ''
 poc: Not yet public

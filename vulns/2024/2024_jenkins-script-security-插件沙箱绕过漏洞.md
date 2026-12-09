@@ -3,6 +3,7 @@ title: Jenkins Script Security 插件沙箱绕过漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: jenkins
 product: Jenkins
 published: '2024-05-09'
 poc: Not yet public

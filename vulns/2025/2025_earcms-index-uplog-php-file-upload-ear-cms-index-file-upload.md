@@ -3,6 +3,7 @@ title: 'earcms-index-uplog-php-file-upload: Ear CMS index file upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ear CMS
 published: '2025-08-01'
 poc: Public

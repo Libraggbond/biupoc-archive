@@ -3,6 +3,7 @@ title: 富勒仓储管理系统 /expcenter/getExportTemplateFileAction 文件读
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: 富勒仓储管理系统
 published: '2025-09-26'
 poc: Not yet public

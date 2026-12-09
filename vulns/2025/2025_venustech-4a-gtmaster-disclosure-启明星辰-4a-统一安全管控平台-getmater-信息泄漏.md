@@ -3,6 +3,7 @@ title: 'venustech-4a-gtmaster-disclosure: 启明星辰-4A 统一安全管控平�
 cve: ''
 severity: 高危
 type: ''
+vendor: 启明星辰
 product: 启明星辰-4A统一安全管控平台
 published: '2025-08-01'
 poc: Public

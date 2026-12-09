@@ -3,6 +3,7 @@ title: 'manage-cabinet-register: Manage Cabinet Register - Exposed'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Manage Cabinet Register
 published: '2025-08-01'
 poc: Public

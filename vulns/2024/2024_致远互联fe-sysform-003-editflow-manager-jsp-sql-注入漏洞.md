@@ -3,6 +3,7 @@ title: 致远互联FE /sysform/003/editflow_manager.jsp SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 致远
 product: 致远互联FE
 published: '2024-04-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 云服务 AccessKey 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: 云服务
 published: '2024-06-14'
 poc: Not yet public

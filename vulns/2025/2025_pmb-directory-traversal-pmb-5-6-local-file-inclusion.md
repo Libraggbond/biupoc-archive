@@ -3,6 +3,7 @@ title: 'pmb-directory-traversal: PMB 5.6 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: sigb
 product: PMB
 published: '2025-08-01'
 poc: Public

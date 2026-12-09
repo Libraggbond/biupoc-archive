@@ -3,6 +3,7 @@ title: Jenkins Plugin GitLab 存储型跨站脚本漏洞
 cve: ''
 severity: ''
 type: ''
+vendor: gitlab
 product: GitLab
 published: '2024-02-22'
 poc: Not yet public

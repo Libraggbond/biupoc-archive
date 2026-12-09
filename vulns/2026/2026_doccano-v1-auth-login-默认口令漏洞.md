@@ -3,6 +3,7 @@ title: Doccano /v1/auth/login/ 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: doccano
 product: Doccano
 published: '2026-03-27'
 poc: Not yet public

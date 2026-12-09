@@ -3,6 +3,7 @@ title: 铭飞CMS list.do 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 铭飞CMS
 published: '2024-04-30'
 poc: Not yet public

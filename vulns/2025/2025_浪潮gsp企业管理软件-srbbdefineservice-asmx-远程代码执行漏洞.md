@@ -3,6 +3,7 @@ title: 浪潮GSP企业管理软件 srbbdefineservice.asmx 远程代码执行漏�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 浪潮
 product: 浪潮GSP企业管理软件
 published: '2025-07-07 17:09:03'
 poc: Public

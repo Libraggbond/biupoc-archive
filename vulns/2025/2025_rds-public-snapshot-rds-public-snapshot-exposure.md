@@ -3,6 +3,7 @@ title: 'rds-public-snapshot: RDS Public Snapshot Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rds-public-snapshot
 published: '2025-08-01'
 poc: Public

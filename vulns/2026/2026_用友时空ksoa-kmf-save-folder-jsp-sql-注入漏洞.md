@@ -3,6 +3,7 @@ title: 用友时空KSOA /kmf/save_folder.jsp SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 用友
 product: 用友时空KSOA
 published: '2026-03-09'
 poc: Public

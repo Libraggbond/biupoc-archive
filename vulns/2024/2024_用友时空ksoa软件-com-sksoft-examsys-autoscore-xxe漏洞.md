@@ -3,6 +3,7 @@ title: 用友时空KSOA软件 com.sksoft.examsys.AutoScore XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友时空KSOA
 published: '2024-07-08 20:16:34'
 poc: Not yet public

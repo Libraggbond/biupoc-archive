@@ -3,6 +3,7 @@ title: 好视通云会议系统/fm/systemConfig/upLoad2.jsp任意文件上传漏
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 好视通云会议
 published: '2021-09-06'
 poc: Not yet public

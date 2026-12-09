@@ -3,6 +3,7 @@ title: Japanese PHP Gallery Hosting 'upload.php' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: php
 product: PHP
 published: '2007-10-31'
 poc: Not yet public

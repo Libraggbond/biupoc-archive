@@ -3,6 +3,7 @@ title: 'nps-default-password: Nps Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Nps
 published: '2025-08-01'
 poc: Public

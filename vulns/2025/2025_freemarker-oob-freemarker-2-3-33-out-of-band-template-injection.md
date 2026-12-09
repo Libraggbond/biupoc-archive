@@ -3,6 +3,7 @@ title: 'freemarker-oob: Freemarker 2.3.33 - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Freemarker 2.3.33
 published: '2025-08-01'
 poc: Public

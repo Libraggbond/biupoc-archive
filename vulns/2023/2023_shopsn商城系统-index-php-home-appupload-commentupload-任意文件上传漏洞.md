@@ -3,6 +3,7 @@ title: ShopsN商城系统 /index.php/Home/AppUpload/commentUpload 任意文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: SHOP++
 published: '2023-07-25'
 poc: Not yet public

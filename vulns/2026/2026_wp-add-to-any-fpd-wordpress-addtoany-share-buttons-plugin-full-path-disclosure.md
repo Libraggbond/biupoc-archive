@@ -3,6 +3,7 @@ title: 'wp-add-to-any-fpd: WordPress AddToAny Share Buttons Plugin - Full Path D
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress AddToAny Share Buttons Plugin
 published: '2026-01-08'
 poc: Public

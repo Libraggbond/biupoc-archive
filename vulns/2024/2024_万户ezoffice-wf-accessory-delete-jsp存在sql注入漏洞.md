@@ -3,6 +3,7 @@ title: 万户ezOFFICE wf_accessory_delete.jsp存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: ezOFFICE
 published: '2024-02-19'
 poc: Not yet public

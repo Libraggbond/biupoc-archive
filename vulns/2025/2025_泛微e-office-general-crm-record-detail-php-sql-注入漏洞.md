@@ -3,6 +3,7 @@ title: 泛微E-Office /general/crm/record/detail.php SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025
+vendor: 泛微
 product: 泛微E-Office
 published: '2025-08-22'
 poc: Not yet public

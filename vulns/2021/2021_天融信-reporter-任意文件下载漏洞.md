@@ -3,6 +3,7 @@ title: 天融信 Reporter 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: 天融信
 product: 天融信Reporter
 published: '2021-07-29'
 poc: Not yet public

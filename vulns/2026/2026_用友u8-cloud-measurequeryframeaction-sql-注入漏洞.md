@@ -3,6 +3,7 @@ title: 用友U8 Cloud MeasureQueryFrameAction SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 用友
 product: 用友U8 Cloud
 published: '2026-07-20'
 poc: Not yet public

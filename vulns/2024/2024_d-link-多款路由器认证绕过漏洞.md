@@ -3,6 +3,7 @@ title: D-Link 多款路由器认证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: dlink
 product: D-Link
 published: '2024-05-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'codeigniter-installer: Codeigniter Application Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: codeigniter
 product: Codeigniter
 published: '2025-08-01'
 poc: Public

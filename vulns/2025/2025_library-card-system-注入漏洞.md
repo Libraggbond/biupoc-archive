@@ -3,6 +3,7 @@ title: Library Card System 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Library Card System
 published: '2025-02-18'
 poc: Not yet public

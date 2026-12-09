@@ -3,6 +3,7 @@ title: Novell iPrint Client ‘nipplib.dll’ 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 缓冲区溢出
+vendor: ''
 product: Novell iPrint Client
 published: '2011-11-30'
 poc: Not yet public

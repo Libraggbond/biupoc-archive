@@ -3,6 +3,7 @@ title: 关于NC系统getAuth的sql注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC
 published: '2024-11-19'
 poc: Not yet public

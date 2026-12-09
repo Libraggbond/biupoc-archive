@@ -3,6 +3,7 @@ title: SMG网关管理软件 /9-12ping.php 存在远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: SMG网关管理软件
 published: '2025-03-20'
 poc: Not yet public

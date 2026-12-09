@@ -3,6 +3,7 @@ title: 用友CRM downloadfile.php 任意文件下载漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 用友
 product: 用友CRM
 published: '2024-04-30'
 poc: Not yet public

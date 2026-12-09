@@ -3,6 +3,7 @@ title: 网神 SecGate3600 authManageSet.cgi 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: 网神SecGate3600
 published: '2023-12-14'
 poc: Not yet public

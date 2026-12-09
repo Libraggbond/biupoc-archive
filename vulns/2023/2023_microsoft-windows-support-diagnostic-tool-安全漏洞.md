@@ -3,6 +3,7 @@ title: Microsoft Windows Support Diagnostic Tool 安全漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: windows_rt_8.1
 published: '2023-05-31'
 poc: Not yet public

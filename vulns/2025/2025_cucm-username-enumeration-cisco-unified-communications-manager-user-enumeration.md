@@ -3,6 +3,7 @@ title: 'cucm-username-enumeration: Cisco Unified Communications Manager - User E
 cve: ''
 severity: 中危
 type: ''
+vendor: cisco
 product: Cisco Unified Call Manager
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Ivanti 多款产品缓冲区溢出漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Ivanti
 published: '2025-01-09'
 poc: Not yet public

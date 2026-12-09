@@ -3,6 +3,7 @@ title: IBM Tivoli Application Dependency Discovery Manager 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM Tivoli Application Dependency Discovery Manager
 published: '2025-01-25'
 poc: Not yet public

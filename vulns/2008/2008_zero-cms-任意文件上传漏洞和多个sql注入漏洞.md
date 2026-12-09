@@ -3,6 +3,7 @@ title: Zero CMS 任意文件上传漏洞和多个SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Zero CMS
 published: '2008-01-11'
 poc: Not yet public

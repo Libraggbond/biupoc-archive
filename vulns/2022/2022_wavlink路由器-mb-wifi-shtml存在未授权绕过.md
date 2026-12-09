@@ -3,6 +3,7 @@ title: wavlink路由器 mb_wifi.shtml存在未授权绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: wavlink
 product: wavlink
 published: '2022-06-30'
 poc: Not yet public

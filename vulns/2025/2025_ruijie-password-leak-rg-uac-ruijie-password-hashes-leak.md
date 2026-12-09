@@ -3,6 +3,7 @@ title: 'ruijie-password-leak: RG-UAC Ruijie - Password Hashes Leak'
 cve: ''
 severity: 高危
 type: ''
+vendor: ruijie
 product: Ruijie RG-UAC
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Telos Alliance Omnia MPX Node 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Telos Alliance Omnia MPX Node
 published: '2023-04-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Nacos Derby远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: nacos
 product: Nacos Derby
 published: '2025-07-22 17:18:23'
 poc: Not yet public

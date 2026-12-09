@@ -3,6 +3,7 @@ title: Apache IoTDB 认证绕过与远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: apache
 product: Apache IoTDB
 published: '2026-08-18 17:13:06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: swagger-ui未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: SWAG
 published: '2021-05-27'
 poc: Not yet public

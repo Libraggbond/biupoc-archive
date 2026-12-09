@@ -3,6 +3,7 @@ title: WordPress plugin DarkMySite 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: DarkMySite
 published: '2024-10-31'
 poc: Not yet public

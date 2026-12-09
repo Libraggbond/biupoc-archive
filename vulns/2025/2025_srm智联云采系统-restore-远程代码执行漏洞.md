@@ -3,6 +3,7 @@ title: SRM智联云采系统 restore 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: srm
 published: '2025-10-27'
 poc: Not yet public

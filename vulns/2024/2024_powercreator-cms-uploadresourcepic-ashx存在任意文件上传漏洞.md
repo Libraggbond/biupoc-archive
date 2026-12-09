@@ -3,6 +3,7 @@ title: PowerCreator-CMS UploadResourcePic.ashx存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: PowerCreator CMS
 published: '2024-07-12'
 poc: Not yet public

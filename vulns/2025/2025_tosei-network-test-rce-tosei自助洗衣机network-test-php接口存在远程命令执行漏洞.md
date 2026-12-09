@@ -3,6 +3,7 @@ title: 'tosei-network-test-rce: Tosei自助洗衣机network_test.php接口存在
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: tosei-network-test-rce
 published: '2025-08-01'
 poc: Public

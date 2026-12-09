@@ -3,6 +3,7 @@ title: VMware vCenter Server 存在特权提升漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: vmware
 product: VMware vCenter Server
 published: '2021-09-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: NPS api默认key
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: NPS
 published: '2022-07-26'
 poc: Not yet public

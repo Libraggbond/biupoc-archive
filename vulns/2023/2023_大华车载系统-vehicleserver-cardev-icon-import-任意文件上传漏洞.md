@@ -3,6 +3,7 @@ title: 大华车载系统 /vehicleServer/carDev/icon/import 任意文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 大华
 product: 大华车载系统
 published: '2023-08-18'
 poc: Not yet public

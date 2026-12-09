@@ -3,6 +3,7 @@ title: SmarterTools SmarterMail 权限管理不当漏洞
 cve: ''
 severity: 严重
 type: 越权访问
+vendor: ''
 product: SmarterTools SmarterMail
 published: '2026-01-28'
 poc: Not yet public

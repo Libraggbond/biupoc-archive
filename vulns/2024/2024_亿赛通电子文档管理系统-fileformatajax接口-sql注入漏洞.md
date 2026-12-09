@@ -3,6 +3,7 @@ title: 亿赛通电子文档管理系统-FileFormatAjax接口-SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 亿赛通电子文档管理系统
 published: '2024-02-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'crocus-lfi: Crocus system Service.do - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Crocus system Service do
 published: '2025-08-01'
 poc: Public

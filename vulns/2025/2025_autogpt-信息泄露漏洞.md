@@ -3,6 +3,7 @@ title: AutoGPT 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: AutoGPT
 published: '2025-04-18'
 poc: Not yet public

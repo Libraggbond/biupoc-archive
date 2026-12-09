@@ -3,6 +3,7 @@ title: 关于NC系统oncelogin getAuth 接口存在sql注入漏洞的修复通�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2025-08-12'
 poc: Not yet public

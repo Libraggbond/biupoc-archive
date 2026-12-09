@@ -3,6 +3,7 @@ title: 'contacam: ContaCam Snapshot Images - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ContaCam
 published: '2025-08-01'
 poc: Public

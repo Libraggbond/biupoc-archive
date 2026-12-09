@@ -3,6 +3,7 @@ title: 'unibox-router-fileread: Unibox路由器任意文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: unibox router fileread
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 蓝凌OA dataxml.jsp 前台绕过RCE漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: landray
 product: 蓝凌EKP
 published: '2024-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FUJI XEROX DocuCentre-V 3065 Printer存在未授权的远程文件查看
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: FUJI XEROX DocuCentre-V 3065 Printer
 published: '2021-08-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 新视窗新一代物业管理系统 /OfficeManagement/RegisterManager/Re
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 新视窗新一代物业管理系统
 published: '2025-11-28'
 poc: Not yet public

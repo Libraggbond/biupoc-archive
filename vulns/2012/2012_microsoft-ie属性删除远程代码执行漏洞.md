@@ -3,6 +3,7 @@ title: Microsoft IE属性删除远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft IE
 published: '2012-07-11'
 poc: Not yet public

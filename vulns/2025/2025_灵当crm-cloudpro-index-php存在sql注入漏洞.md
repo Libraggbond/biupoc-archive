@@ -3,6 +3,7 @@ title: 灵当CRM cloudpro/index.php存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 灵当
 product: 灵当CRM
 published: '2025-05-23'
 poc: Not yet public

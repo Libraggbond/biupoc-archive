@@ -3,6 +3,7 @@ title: EasyCVR /api/v1/userlist 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: EasyCVR
 published: '2023-09-04'
 poc: Not yet public

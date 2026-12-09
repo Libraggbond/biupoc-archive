@@ -3,6 +3,7 @@ title: 关于U8+ U8CRM存在SQL注入漏洞导致RCE的公告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8 U8CRM
 published: '2024-09-19'
 poc: Not yet public

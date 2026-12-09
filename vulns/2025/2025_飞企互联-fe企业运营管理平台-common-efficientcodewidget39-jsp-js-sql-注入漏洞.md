@@ -3,6 +3,7 @@ title: 飞企互联-FE企业运营管理平台 /common/efficientCodewidget39.jsp
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱2025,盲注
+vendor: 飞企互联
 product: 飞企互联FE企业运营管理平台
 published: '2025-08-08'
 poc: Not yet public

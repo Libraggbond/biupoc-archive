@@ -3,6 +3,7 @@ title: DLink-路由器 formPingDiagnosticRun 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: d-link
 product: DLink路由器
 published: '2024-12-02 17:31:16'
 poc: Not yet public

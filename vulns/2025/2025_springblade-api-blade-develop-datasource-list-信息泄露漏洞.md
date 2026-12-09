@@ -3,6 +3,7 @@ title: SpringBlade /api/blade-develop/datasource/list 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: spring
 product: SpringBlade
 published: '2025-03-21'
 poc: Not yet public

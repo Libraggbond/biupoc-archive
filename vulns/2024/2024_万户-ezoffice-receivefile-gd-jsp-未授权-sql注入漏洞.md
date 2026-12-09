@@ -3,6 +3,7 @@ title: 万户 ezOFFICE receivefile_gd.jsp 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: 万户ezOFFICE
 published: '2024-08-22'
 poc: Not yet public

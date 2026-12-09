@@ -3,6 +3,7 @@ title: siteserver_3.6.4-目录遍历
 cve: ''
 severity: 低危
 type: 目录遍历
+vendor: ''
 product: siteserver
 published: '2021-01-19'
 poc: Not yet public

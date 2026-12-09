@@ -3,6 +3,7 @@ title: H3C SecPath local_cert_delete_both 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: H3C SecPath
 published: '2024-08-10'
 poc: Not yet public

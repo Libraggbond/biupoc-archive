@@ -3,6 +3,7 @@ title: 'commax-biometric-auth-bypass: COMMAX Biometric Access Control System 1.0
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: COMMAX Biometric Access Control System
 published: '2025-08-01'
 poc: Public

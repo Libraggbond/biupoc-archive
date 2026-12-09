@@ -3,6 +3,7 @@ title: Wifi-soft UniBox Controller /authentication/test_userlogin.php 命令执�
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Wifi-soft UniBox
 published: '2026-04-24'
 poc: Not yet public

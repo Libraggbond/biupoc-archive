@@ -3,6 +3,7 @@ title: 'file-disable-directory-listing: Disable Apache2 Directory Listing'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: file disable directory listing
 published: '2025-08-01'
 poc: Public

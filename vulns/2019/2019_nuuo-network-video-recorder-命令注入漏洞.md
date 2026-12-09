@@ -3,6 +3,7 @@ title: NUUO Network Video Recorder 命令注入漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: nuuonetworkvideorecorder
 published: '2019-06-01'
 poc: Not yet public

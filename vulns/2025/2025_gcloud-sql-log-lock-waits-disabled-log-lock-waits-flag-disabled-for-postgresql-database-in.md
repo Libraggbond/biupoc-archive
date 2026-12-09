@@ -3,6 +3,7 @@ title: 'gcloud-sql-log-lock-waits-disabled: Log Lock Waits Flag Disabled for Pos
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: gcloud sql log
 published: '2025-08-01'
 poc: Public

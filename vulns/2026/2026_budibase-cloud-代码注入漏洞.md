@@ -3,6 +3,7 @@ title: Budibase Cloud 代码注入漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: Budibase Cloud
 published: '2026-03-03'
 poc: Not yet public

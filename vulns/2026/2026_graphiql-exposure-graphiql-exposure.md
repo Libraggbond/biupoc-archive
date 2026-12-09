@@ -3,6 +3,7 @@ title: 'graphiql-exposure: GraphiQL - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: GraphiQL
 published: '2026-03-25'
 poc: Public

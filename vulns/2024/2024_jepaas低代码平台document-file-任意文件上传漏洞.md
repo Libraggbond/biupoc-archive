@@ -3,6 +3,7 @@ title: JEPaaS低代码平台document/file 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: JEPaaS低代码平台
 published: '2024-11-18'
 poc: Public

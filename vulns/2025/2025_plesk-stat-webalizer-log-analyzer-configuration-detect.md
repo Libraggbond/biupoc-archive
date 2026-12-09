@@ -3,6 +3,7 @@ title: 'plesk-stat: Webalizer Log Analyzer Configuration - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: plesk-stat
 published: '2025-08-01'
 poc: Public

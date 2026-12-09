@@ -3,6 +3,7 @@ title: 'coinbase-investor-csp-bypass: Content-Security-Policy Bypass - Coinbase 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Coinbase Investor
 published: '2025-08-01'
 poc: Public

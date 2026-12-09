@@ -3,6 +3,7 @@ title: 用友时空 KSOA linkadd.jsp 文件 id 参数 SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友时空KSOA
 published: '2023-09-07'
 poc: Not yet public

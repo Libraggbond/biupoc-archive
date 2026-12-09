@@ -3,6 +3,7 @@ title: Jsish 安全漏洞
 cve: ''
 severity: 高危
 type: 类型混乱
+vendor: ''
 product: jsish
 published: '2025-12-29'
 poc: Not yet public

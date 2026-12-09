@@ -3,6 +3,7 @@ title: News Magazine & Blog CMS-SQL注入
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: News Magazine Blog CMS
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和-c6 FileDownLoad存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 金和
 product: 金和c6 FileDownLoad
 published: '2024-05-08'
 poc: Not yet public

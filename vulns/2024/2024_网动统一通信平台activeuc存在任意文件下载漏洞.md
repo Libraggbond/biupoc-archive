@@ -3,6 +3,7 @@ title: 网动统一通信平台ActiveUC存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 网通统一通信平台ActiveUC
 published: '2024-04-23'
 poc: Public

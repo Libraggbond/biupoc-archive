@@ -3,6 +3,7 @@ title: YzmCMS pay_callback.html 远程命令执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: mingsoft
 product: MCMS
 published: '2024-05-09'
 poc: Not yet public

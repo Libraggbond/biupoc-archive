@@ -3,6 +3,7 @@ title: 企企通采购数字化及供应链协同平台 getUserInfo 信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 企企通采购数字化及供应链协同平台
 published: '2024-12-30'
 poc: Not yet public

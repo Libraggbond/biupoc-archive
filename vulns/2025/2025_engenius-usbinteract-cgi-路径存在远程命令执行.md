@@ -3,6 +3,7 @@ title: EnGenius /usbinteract.cgi 路径存在远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: EnGenius
 published: '2025-02-25'
 poc: Not yet public

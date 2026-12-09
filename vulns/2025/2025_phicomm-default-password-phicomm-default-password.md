@@ -3,6 +3,7 @@ title: 'phicomm-default-password: Phicomm Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Phicomm
 published: '2025-08-01'
 poc: Public

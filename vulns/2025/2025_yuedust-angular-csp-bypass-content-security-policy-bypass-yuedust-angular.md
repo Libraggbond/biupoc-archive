@@ -3,6 +3,7 @@ title: 'yuedust-angular-csp-bypass: Content-Security-Policy Bypass - Yuedust Ang
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: yuedustangular
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 泛微ecology 9.0 LoginSSO.%2520jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微ecology 9.0
 published: '2023-09-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 建文工程项目管理软件 /AppInterface/Business/BusinessManger SQL 
 cve: ''
 severity: 中危
 type: SQL注入,HW-2024
+vendor: ''
 product: 建文工程项目管理软件
 published: '2024-10-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Stock-Forecaster SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Stock-Forecaster
 published: '2025-02-14'
 poc: Not yet public

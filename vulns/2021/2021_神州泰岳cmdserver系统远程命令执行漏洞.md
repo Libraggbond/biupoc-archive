@@ -3,6 +3,7 @@ title: 神州泰岳cmdserver系统远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 神州泰岳cmd server
 published: '2021-04-28'
 poc: Not yet public

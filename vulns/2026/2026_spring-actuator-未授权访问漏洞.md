@@ -3,6 +3,7 @@ title: Spring Actuator 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: spring
 product: Spring Actuator
 published: '2026-06-01'
 poc: Not yet public

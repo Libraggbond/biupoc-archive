@@ -3,6 +3,7 @@ title: 'windows-administrator-blank-password: Built-in Administrator Account Has
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: windows administrator
 published: '2025-08-01'
 poc: Public

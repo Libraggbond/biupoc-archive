@@ -3,6 +3,7 @@ title: 万户ezOFFICE协同管理平台存在SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: 万户
 product: 万户ezOFFICE
 published: '2023-11-30'
 poc: Not yet public

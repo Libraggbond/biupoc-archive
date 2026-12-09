@@ -3,6 +3,7 @@ title: BrightSign多媒体设备uploads.html-文件上传
 cve: ''
 severity: 中危
 type: 任意文件上传
+vendor: ''
 product: BrightSign
 published: '2021-01-19'
 poc: Not yet public

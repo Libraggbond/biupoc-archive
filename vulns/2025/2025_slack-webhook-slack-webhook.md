@@ -3,6 +3,7 @@ title: 'slack-webhook: Slack Webhook'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: slack webhook
 published: '2025-08-01'
 poc: Public

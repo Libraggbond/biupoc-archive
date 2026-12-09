@@ -3,6 +3,7 @@ title: YII2-CMS 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Yii
 published: '2019-09-09'
 poc: Not yet public

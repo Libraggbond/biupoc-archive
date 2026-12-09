@@ -3,6 +3,7 @@ title: 用友 政务财务系统 /pub/fe/config 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友
 published: '2024-06-07'
 poc: Not yet public

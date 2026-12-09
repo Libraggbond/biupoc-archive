@@ -3,6 +3,7 @@ title: 'ketuo-webservice-asmx-fileupload: 科拓全智能停车收费系统任�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 科拓全智能停车收费系统
 published: '2025-08-01'
 poc: Public

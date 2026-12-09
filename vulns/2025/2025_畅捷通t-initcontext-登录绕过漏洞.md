@@ -3,6 +3,7 @@ title: 畅捷通T+ InitContext 登录绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 用友
 product: 畅捷通T+
 published: '2025-07-02 11:17:47'
 poc: Not yet public

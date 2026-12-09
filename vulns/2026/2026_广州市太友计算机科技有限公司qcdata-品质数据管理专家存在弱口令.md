@@ -3,6 +3,7 @@ title: 广州市太友计算机科技有限公司QCData 品质数据管理专家
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 广州市太友计算机科技有限公司QCData
 published: '2026-02-28'
 poc: Not yet public

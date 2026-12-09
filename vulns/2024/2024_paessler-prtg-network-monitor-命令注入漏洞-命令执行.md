@@ -3,6 +3,7 @@ title: Paessler PRTG Network Monitor 命令注入漏洞(命令执行)
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ssl
 published: '2024-02-07'
 poc: Not yet public

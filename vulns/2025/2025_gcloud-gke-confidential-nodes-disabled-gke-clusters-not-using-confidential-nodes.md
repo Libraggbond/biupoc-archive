@@ -3,6 +3,7 @@ title: 'gcloud-gke-confidential-nodes-disabled: GKE Clusters Not Using Confident
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke
 published: '2025-08-01'
 poc: Public

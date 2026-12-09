@@ -3,6 +3,7 @@ title: 深信服DC数据中心管理系统 /src/sangforindex XML 外部实体注
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 深信服
 product: Deepin Fussion DC Data Center Management System
 published: '2026-06-05'
 poc: Not yet public

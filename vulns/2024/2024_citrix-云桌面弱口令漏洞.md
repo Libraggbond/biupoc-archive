@@ -3,6 +3,7 @@ title: Citrix-云桌面弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: citrix
 product: Citrix云桌面
 published: '2024-12-12'
 poc: Not yet public

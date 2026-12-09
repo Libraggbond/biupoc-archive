@@ -3,6 +3,7 @@ title: 'pfsense-default-login: pfSense - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: netgate
 product: pfSense
 published: '2026-04-09'
 poc: Public

@@ -3,6 +3,7 @@ title: SourceCodester Online Tutor Portal 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: SourceCodester Online Tutor Portal
 published: '2025-04-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微E-ecology 10 /papi/file/module/upload SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微Ecology
 published: '2026-06-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft Configuration Manager SQL注入漏洞 可导致远程代码执�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: microsoft
 product: Microsoft Configuration Manager
 published: '2024-10-09'
 poc: Not yet public

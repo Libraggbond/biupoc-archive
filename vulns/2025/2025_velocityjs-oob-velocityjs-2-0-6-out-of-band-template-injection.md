@@ -3,6 +3,7 @@ title: 'velocityjs-oob: VelocityJS 2.0.6 - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: VelocityJS 2.0.6
 published: '2025-08-01'
 poc: Public

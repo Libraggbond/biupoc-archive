@@ -3,6 +3,7 @@ title: 'prestashop-blocktestimonial-file-upload: Prestashop Blocktestimonial Mod
 cve: ''
 severity: 高危
 type: ''
+vendor: apollotheme
 product: Prestashop Blocktestimonial Modules
 published: '2025-08-01'
 poc: Public

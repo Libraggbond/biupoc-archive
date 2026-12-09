@@ -3,6 +3,7 @@ title: HiKVISION 综合安防管理平台 report 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 海康威视
 product: HiKVISION综合安防管理平台
 published: '2023-08-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 快普M6 /WebService/SeatManageService.asmx/GetCallInfo SQL 注入漏洞
 cve: ''
 severity: 严重
 type: AI,SQL注入
+vendor: ''
 product: 快普M6
 published: '2025-08-29'
 poc: Public

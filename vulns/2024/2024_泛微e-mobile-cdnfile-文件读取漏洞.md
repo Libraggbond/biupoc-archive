@@ -3,6 +3,7 @@ title: 泛微E-Mobile /cdnfile 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 泛微
 product: 泛微E Mobile
 published: '2024-10-12'
 poc: Not yet public

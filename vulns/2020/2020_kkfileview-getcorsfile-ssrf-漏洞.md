@@ -3,6 +3,7 @@ title: kkFileView getCorsFile ssrf 漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: keking
 product: kkFileView
 published: '2020-06-14'
 poc: Not yet public

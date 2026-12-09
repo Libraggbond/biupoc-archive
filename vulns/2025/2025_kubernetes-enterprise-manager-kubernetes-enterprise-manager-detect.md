@@ -3,6 +3,7 @@ title: 'kubernetes-enterprise-manager: Kubernetes Enterprise Manager Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Kubernetes Enterprise Manager
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 禾匠榜店商城 store-list 模块存在sql漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 禾匠榜店商城
 published: '2023-09-07'
 poc: Not yet public

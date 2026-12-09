@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 /fort/user;help/getLdap 代码执行漏
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2026-03-13'
 poc: Public

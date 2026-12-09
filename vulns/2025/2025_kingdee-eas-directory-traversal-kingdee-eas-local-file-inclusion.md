@@ -3,6 +3,7 @@ title: 'kingdee-eas-directory-traversal: Kingdee EAS - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: 金蝶
 product: Kingdee EAS
 published: '2025-08-01'
 poc: Public

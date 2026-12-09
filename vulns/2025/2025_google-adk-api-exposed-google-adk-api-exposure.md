@@ -3,6 +3,7 @@ title: 'google-adk-api-exposed: Google ADK API Exposure'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: Google ADK
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友政务 GRP-A++Cloud政府财务云 /ma/api/selectMaEmpByPage 未授
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: 用友
 product: 用友政务GRP-A++Cloud
 published: '2024-05-21'
 poc: Public

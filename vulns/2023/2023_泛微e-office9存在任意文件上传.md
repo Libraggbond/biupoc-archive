@@ -3,6 +3,7 @@ title: 泛微E-office9存在任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 泛微
 product: 泛微Eoffice
 published: '2023-10-08'
 poc: Not yet public

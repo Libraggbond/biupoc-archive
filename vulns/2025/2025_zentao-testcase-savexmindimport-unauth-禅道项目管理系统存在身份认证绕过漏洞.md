@@ -3,6 +3,7 @@ title: 'zentao-testcase-savexmindimport-unauth: 禅道项目管理系统存在�
 cve: ''
 severity: 严重
 type: ''
+vendor: 禅道
 product: 禅道项目管理系统
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Gitlab Project import 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: gitlab
 product: GitLab
 published: '2022-07-06'
 poc: Not yet public

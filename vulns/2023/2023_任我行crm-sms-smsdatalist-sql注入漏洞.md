@@ -3,6 +3,7 @@ title: 任我行CRM /SMS/SmsDataList SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 任我行
 published: '2023-06-12'
 poc: Not yet public

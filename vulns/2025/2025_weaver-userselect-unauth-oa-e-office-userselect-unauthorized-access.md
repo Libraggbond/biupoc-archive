@@ -3,6 +3,7 @@ title: 'weaver-userselect-unauth: OA E-Office UserSelect Unauthorized Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: weaver
 published: '2025-08-01'
 poc: Public

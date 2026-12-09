@@ -3,6 +3,7 @@ title: LTE WIFI Gateway默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: LTE WIFI Gateway
 published: '2021-12-22'
 poc: Not yet public

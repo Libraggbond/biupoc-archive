@@ -3,6 +3,7 @@ title: 'sap-router: SAPRouter Detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: SAPRouter
 published: '2025-08-01'
 poc: Public

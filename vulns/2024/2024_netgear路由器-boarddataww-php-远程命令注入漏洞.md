@@ -3,6 +3,7 @@ title: NetGear路由器 boardDataWW.php 远程命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: netgear
 product: NetGear路由器
 published: '2024-05-31'
 poc: Not yet public

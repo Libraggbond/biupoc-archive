@@ -3,6 +3,7 @@ title: 通达OA get_cal_list.php未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: 通达
 product: 通达OA
 published: '2021-01-19'
 poc: Not yet public

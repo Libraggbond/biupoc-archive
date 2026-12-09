@@ -3,6 +3,7 @@ title: 龙腾码支付 /pay/service/curl 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 龙腾码支付
 published: '2025-03-07'
 poc: Not yet public

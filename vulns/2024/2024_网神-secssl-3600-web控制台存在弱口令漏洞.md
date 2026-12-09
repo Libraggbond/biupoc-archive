@@ -3,6 +3,7 @@ title: 网神-SecSSL-3600 Web控制台存在弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: ''
 product: ssl
 published: '2024-04-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Unibox路由器 create_pms_user_intraserv.php 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Unibox路由器
 published: '2025-05-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 全景軟體｜IDExpert Windows Logon Agent - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: IDExpert Windows Logon Agent
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: vBulletin‘/apilog.php’跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: vbulletin
 product: vBulletin
 published: '2014-10-25'
 poc: Not yet public

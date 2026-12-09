@@ -3,6 +3,7 @@ title: 用友-u9 patchfile存在任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 用友
 product: 用友U9
 published: '2024-01-25'
 poc: Not yet public

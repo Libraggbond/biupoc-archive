@@ -3,6 +3,7 @@ title: ainopol IPTV 网关 /network/net/login.php 文件 host 参数 命令执�
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱2025
+vendor: ''
 product: ainopol IPTV网关
 published: '2025-08-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 同享TXEHR V15人力管理管理平台DownloadFile存在任意文件下�
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: 同享TXEHR V15人力管理管理平台
 published: '2024-07-10'
 poc: Not yet public

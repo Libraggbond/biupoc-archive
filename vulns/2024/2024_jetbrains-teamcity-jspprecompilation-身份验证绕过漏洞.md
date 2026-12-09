@@ -3,6 +3,7 @@ title: JetBrains TeamCity JspPrecompilation 身份验证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: jetbrains
 product: JetBrains TeamCity
 published: '2024-06-06'
 poc: Not yet public

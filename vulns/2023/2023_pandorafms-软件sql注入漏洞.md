@@ -3,6 +3,7 @@ title: PandoraFMS 软件sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: PandoraFMS
 published: '2023-12-12'
 poc: Not yet public

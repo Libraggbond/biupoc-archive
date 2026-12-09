@@ -3,6 +3,7 @@ title: OnlyIT 进销存财务管理软件默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: OnlyIT
 published: '2023-12-06'
 poc: Not yet public

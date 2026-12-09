@@ -3,6 +3,7 @@ title: x5music3.0 admin_index.php 存在后台权限绕过漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: x5music3.0
 published: '2025-01-23'
 poc: Not yet public

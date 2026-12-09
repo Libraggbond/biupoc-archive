@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 logincontroller 远程代码执�
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-08-17'
 poc: Not yet public

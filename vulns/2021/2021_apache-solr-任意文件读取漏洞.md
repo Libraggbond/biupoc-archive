@@ -3,6 +3,7 @@ title: Apache Solr 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: apache
 product: Apache Solr
 published: '2021-03-18'
 poc: Not yet public

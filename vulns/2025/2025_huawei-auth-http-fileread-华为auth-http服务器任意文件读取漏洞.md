@@ -3,6 +3,7 @@ title: 'huawei-auth-http-fileread: 华为Auth-HTTP服务器任意文件读取漏
 cve: ''
 severity: 高危
 type: ''
+vendor: 华为
 product: 华为Auth-HTTP服务器
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 湖南建研工程质量检测系统 /Applications/Bid/Download.cshtml �
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: 湖南建研工程质量检测系统
 published: '2024-11-21'
 poc: Not yet public

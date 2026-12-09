@@ -3,6 +3,7 @@ title: yunucms 城市分站管理系统 request_uri 参数代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程命令执行
+vendor: ''
 product: yunucms
 published: '2024-02-27'
 poc: Not yet public

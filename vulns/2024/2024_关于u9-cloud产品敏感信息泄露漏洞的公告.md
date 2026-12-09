@@ -3,6 +3,7 @@ title: 关于U9 Cloud产品敏感信息泄露漏洞的公告
 cve: ''
 severity: 低危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2024-10-22'
 poc: Not yet public

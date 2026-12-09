@@ -3,6 +3,7 @@ title: Opera远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Opera
 published: '2011-07-01'
 poc: Not yet public

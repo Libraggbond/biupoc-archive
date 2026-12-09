@@ -3,6 +3,7 @@ title: 用友 NC /portal/pt/erfile/down/bill SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-05-17'
 poc: Not yet public

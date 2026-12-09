@@ -3,6 +3,7 @@ title: 'weiphp3-sessionid-fileupload: WeiPHP3.0 session_id 任意文件上传漏
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WeiPHP3
 published: '2025-08-01'
 poc: Public

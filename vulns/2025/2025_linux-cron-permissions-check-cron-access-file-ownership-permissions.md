@@ -3,6 +3,7 @@ title: 'linux-cron-permissions-check: Cron Access File Ownership & Permissions'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Cron
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'readme-takeover: Readme.io Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Readme io
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: SolarWinds Web Help Desk 存在硬编码漏洞
 cve: ''
 severity: 严重
 type: 其它
+vendor: solarwinds
 product: SolarWinds Web Help Desk
 published: '2024-10-16'
 poc: Not yet public

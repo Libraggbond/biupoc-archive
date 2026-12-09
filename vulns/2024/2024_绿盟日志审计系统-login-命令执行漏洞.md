@@ -3,6 +3,7 @@ title: 绿盟日志审计系统 /login 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 绿盟
 product: 绿盟日志审计系统
 published: '2024-10-25'
 poc: Not yet public

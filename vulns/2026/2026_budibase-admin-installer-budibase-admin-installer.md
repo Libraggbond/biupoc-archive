@@ -3,6 +3,7 @@ title: 'budibase-admin-installer: Budibase - Admin Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: budibase
 product: Budibase
 published: '2026-06-17'
 poc: Public

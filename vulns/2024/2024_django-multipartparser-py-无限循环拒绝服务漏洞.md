@@ -3,6 +3,7 @@ title: Django multipartparser.py 无限循环拒绝服务漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: djangoproject
 product: Django
 published: '2024-02-22'
 poc: Not yet public

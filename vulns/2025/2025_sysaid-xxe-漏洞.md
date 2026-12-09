@@ -3,6 +3,7 @@ title: SysAid XXE 漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: sysaid
 product: SysAid
 published: '2025-05-10 00:18:26'
 poc: Not yet public

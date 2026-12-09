@@ -3,6 +3,7 @@ title: Xen Orchestra /rest/v0/users/me 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: ''
 product: ''
 published: '2026-11-20'
 poc: Not yet public

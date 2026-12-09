@@ -3,6 +3,7 @@ title: 齐治堡垒机 /tui_download.php 路径存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Qishi Fort Gateway
 published: '2023-06-12 18:17:16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 华天软件inforcenter BaseHandler 文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: 华天软件inforcenter
 published: '2024-01-03'
 poc: Not yet public

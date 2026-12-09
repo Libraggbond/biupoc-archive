@@ -3,6 +3,7 @@ title: XXL-JOB默认accessToken身份绕过RCE漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: xuxueli
 product: XXL-JOB
 published: '2023-11-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: MOVEit进程 ExternalTokenAuthenticator 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: MOVEit
 published: '2024-02-07'
 poc: Not yet public

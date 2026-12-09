@@ -3,6 +3,7 @@ title: Vendure 存在路径遍历漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: vendure-ecommerce
 product: Vendure
 published: '2024-11-07'
 poc: Not yet public

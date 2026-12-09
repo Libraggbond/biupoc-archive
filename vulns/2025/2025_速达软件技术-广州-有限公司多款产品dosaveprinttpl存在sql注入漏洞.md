@@ -3,6 +3,7 @@ title: 速达软件技术（广州）有限公司多款产品doSavePrintTpl存�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: doSavePrintTpl
 published: '2025-02-14'
 poc: Public

@@ -3,6 +3,7 @@ title: 'jolokia-file-read-compilerdirectivesadd: Jolokia - CompilerDirectivesAdd
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Jolokia
 published: '2025-08-01'
 poc: Public

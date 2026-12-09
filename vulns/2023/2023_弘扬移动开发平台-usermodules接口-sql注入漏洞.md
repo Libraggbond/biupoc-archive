@@ -3,6 +3,7 @@ title: 弘扬移动开发平台 usermodules接口 sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 弘扬移动开发平台
 published: '2023-08-31'
 poc: Not yet public

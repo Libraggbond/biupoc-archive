@@ -3,6 +3,7 @@ title: 通天星CMSV6 LoggerManagement/logIndex.html 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 通天星CMSV6
 published: '2024-06-07'
 poc: Not yet public

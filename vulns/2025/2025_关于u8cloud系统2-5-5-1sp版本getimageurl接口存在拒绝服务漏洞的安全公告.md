@@ -3,6 +3,7 @@ title: 关于U8cloud系统2.5-5.1sp版本getImageURL接口存在拒绝服务漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2025-11-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'linux-rlogin-service: rlogin Service Should Be Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: linux rlogin service
 published: '2025-08-01'
 poc: Public

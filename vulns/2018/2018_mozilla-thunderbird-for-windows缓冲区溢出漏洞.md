@@ -3,6 +3,7 @@ title: Mozilla Thunderbird for Windows缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: microsoft
 product: windows
 published: '2018-06-12'
 poc: Not yet public

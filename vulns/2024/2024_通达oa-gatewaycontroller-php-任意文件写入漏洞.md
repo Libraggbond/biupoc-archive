@@ -3,6 +3,7 @@ title: 通达OA gatewaycontroller.php 任意文件写入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA
 published: '2024-02-07'
 poc: Not yet public

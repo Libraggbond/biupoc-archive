@@ -3,6 +3,7 @@ title: 深澜计费管理系统 down-load 任意文件下载漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 深澜计费管理系统
 published: '2024-07-29'
 poc: Not yet public

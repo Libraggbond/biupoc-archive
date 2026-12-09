@@ -3,6 +3,7 @@ title: Nexus Repository Manager 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: Nexus Repository Manager
 published: '2024-07-25'
 poc: Not yet public

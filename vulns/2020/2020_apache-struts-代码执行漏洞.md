@@ -3,6 +3,7 @@ title: Apache Struts 代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: apache
 product: Apache Struts
 published: '2020-09-15'
 poc: Not yet public

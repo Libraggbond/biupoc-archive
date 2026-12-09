@@ -3,6 +3,7 @@ title: 奇豐資訊 KFOX - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 奇豐資訊KFOX
 published: ''
 poc: Not yet public

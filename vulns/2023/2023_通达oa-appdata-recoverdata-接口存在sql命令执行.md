@@ -3,6 +3,7 @@ title: 通达OA /appdata/recoverdata 接口存在SQL命令执行
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2023-06-12 18:04:09'
 poc: Not yet public

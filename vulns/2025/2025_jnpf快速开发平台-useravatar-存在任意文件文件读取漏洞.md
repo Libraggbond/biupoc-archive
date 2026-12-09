@@ -3,6 +3,7 @@ title: JNPF快速开发平台 userAvatar 存在任意文件文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: JNPF快速开发平台
 published: '2025-12-16'
 poc: Not yet public

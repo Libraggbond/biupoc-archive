@@ -3,6 +3,7 @@ title: 'imo-rce: IMO - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IMO
 published: '2025-08-01'
 poc: Public

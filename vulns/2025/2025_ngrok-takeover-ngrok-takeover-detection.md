@@ -3,6 +3,7 @@ title: 'ngrok-takeover: Ngrok Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ngrok Takeover
 published: '2025-08-01'
 poc: Public

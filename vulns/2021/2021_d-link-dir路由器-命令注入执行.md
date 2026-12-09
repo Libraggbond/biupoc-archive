@@ -3,6 +3,7 @@ title: D-Link DIR路由器-命令注入执行
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: dlink
 product: D-Link
 published: '2021-01-19'
 poc: Not yet public

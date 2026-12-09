@@ -3,6 +3,7 @@ title: 'privesc-nsenter: Nsenter - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Nsenter
 published: '2025-08-01'
 poc: Public

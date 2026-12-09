@@ -3,6 +3,7 @@ title: 'wp-contact-form-fpd: WordPress Contact Form - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Contact Form
 published: '2026-01-08'
 poc: Public

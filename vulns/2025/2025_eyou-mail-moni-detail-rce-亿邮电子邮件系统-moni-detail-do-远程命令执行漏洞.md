@@ -3,6 +3,7 @@ title: 'eyou-mail-moni-detail-rce: 亿邮电子邮件系统 moni_detail.do 远�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亿邮电子邮件系统
 published: '2025-08-01'
 poc: Public

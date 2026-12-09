@@ -3,6 +3,7 @@ title: 同享人力资源管理系统 /Administration.asmx 路径存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 同享人力资源管理系统
 published: '2023-03-27'
 poc: Not yet public

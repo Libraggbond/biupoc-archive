@@ -3,6 +3,7 @@ title: totolink默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: totolink
 product: totolink
 published: '2021-12-02'
 poc: Not yet public

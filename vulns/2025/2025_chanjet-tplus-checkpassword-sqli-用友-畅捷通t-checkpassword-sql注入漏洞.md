@@ -3,6 +3,7 @@ title: 'chanjet-tplus-checkpassword-sqli: 用友 畅捷通T+ CheckPassword SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: chanjet-tplus
 published: '2025-09-01'
 poc: Not yet public

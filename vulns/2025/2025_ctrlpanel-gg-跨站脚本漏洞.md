@@ -3,6 +3,7 @@ title: CtrlPanel-gg 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: ''
 product: Panel
 published: '2025-02-15'
 poc: Not yet public

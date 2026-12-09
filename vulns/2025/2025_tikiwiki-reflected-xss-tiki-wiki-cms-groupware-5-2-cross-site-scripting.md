@@ -3,6 +3,7 @@ title: 'tikiwiki-reflected-xss: Tiki Wiki CMS Groupware 5.2 - Cross-Site Scripti
 cve: ''
 severity: 高危
 type: ''
+vendor: tiki
 product: Tiki Wiki CMS Groupware
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'sse-smk-disabled: Server-Side Encryption with Service Managed Key - Disa
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Server-Side Encryption with Service Managed Key - Disabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Enesys客户服务管理平台登录处存在Sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Enesys客户服务管理平台
 published: '2021-10-25'
 poc: Not yet public

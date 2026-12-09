@@ -3,6 +3,7 @@ title: 'tiny-filemanager-default-login: Tiny File Manager - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: tinyfilemanager_project
 product: Tiny File Manager
 published: '2025-08-01'
 poc: Public

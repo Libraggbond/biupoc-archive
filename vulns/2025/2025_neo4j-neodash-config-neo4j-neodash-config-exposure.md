@@ -3,6 +3,7 @@ title: 'neo4j-neodash-config: Neo4j Neodash Config - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: neo4j
 product: Neo4j
 published: '2025-08-01'
 poc: Public

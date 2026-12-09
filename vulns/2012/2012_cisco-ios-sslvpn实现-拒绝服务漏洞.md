@@ -3,6 +3,7 @@ title: Cisco IOS SSLVPN实现 拒绝服务漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: cisco
 product: Cisco IOS
 published: '2012-09-16'
 poc: Not yet public

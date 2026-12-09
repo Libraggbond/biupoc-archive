@@ -3,6 +3,7 @@ title: 'nacos-create-user: Alibaba Nacos - Unauthorized Account Creation'
 cve: ''
 severity: 高危
 type: ''
+vendor: alibaba
 product: Alibaba Nacos
 published: '2025-08-01'
 poc: Public

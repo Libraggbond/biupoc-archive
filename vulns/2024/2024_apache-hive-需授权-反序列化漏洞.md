@@ -3,6 +3,7 @@ title: Apache Hive 需授权 反序列化漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Hive
 published: '2024-12-06'
 poc: Not yet public

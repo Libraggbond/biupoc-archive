@@ -3,6 +3,7 @@ title: Apache CloudStack 多个跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: apache
 product: Apache CloudStack
 published: '2013-08-20'
 poc: Not yet public

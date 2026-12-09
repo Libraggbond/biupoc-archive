@@ -3,6 +3,7 @@ title: 多个型号DVR设备 /cgi-bin/wappwd 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: DVR
 published: '2023-09-04'
 poc: Not yet public

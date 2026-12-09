@@ -3,6 +3,7 @@ title: 'kingdee-eas-myuploadfile-fileupload: 金蝶EAS myUploadFile接口任意�
 cve: ''
 severity: 高危
 type: ''
+vendor: 金蝶
 product: kingdee-eas
 published: '2025-08-01'
 poc: Public

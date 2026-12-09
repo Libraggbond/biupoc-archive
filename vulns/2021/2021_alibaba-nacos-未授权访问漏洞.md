@@ -3,6 +3,7 @@ title: Alibaba Nacos 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: alibaba
 product: Alibaba Nacos
 published: '2021-01-22'
 poc: Not yet public

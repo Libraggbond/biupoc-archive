@@ -3,6 +3,7 @@ title: 关于U8cloud系统lDataSourceServletForDA接口存在敏感信息泄露�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2025-06-06'
 poc: Not yet public

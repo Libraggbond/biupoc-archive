@@ -3,6 +3,7 @@ title: 'automatic-windows-updates-disabled: Automatic Windows Updates Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Automatic Windows Updates Disabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 绿盟运维安全管理系统 chgplay 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: 绿盟
 product: 绿盟运维安全管理系统
 published: '2025-11-05'
 poc: Public

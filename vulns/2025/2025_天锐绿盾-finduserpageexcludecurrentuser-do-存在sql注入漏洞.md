@@ -3,6 +3,7 @@ title: 天锐绿盾 findUserPageExcludeCurrentUser.do 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天锐绿盾
 product: 天锐绿盾
 published: '2025-12-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'github-login-check: Github Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: github login check
 published: '2025-08-01'
 poc: Public

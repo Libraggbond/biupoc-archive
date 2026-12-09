@@ -3,6 +3,7 @@ title: 泛微ecology10 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微ecology10
 published: '2026-05-15'
 poc: Not yet public

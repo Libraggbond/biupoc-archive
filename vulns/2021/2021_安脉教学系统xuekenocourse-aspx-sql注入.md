@@ -3,6 +3,7 @@ title: 安脉教学系统XueKeNocourse.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 安脉教学系统XueKeNocourse
 published: '2021-01-19'
 poc: Not yet public

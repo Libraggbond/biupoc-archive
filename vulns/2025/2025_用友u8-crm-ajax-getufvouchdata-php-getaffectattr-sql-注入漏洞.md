@@ -3,6 +3,7 @@ title: 用友U8 CRM /ajax/getufvouchdata.php getAffectAttr SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: 用友
 product: 用友U8 CRM
 published: '2025-04-01'
 poc: Not yet public

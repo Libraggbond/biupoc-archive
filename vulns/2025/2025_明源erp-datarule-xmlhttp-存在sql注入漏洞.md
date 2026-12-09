@@ -3,6 +3,7 @@ title: 明源ERP DataRule_XMLHTTP 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 明源云
 product: HTTP
 published: '2025-07-18'
 poc: Public

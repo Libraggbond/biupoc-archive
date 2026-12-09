@@ -3,6 +3,7 @@ title: 海康威视流媒体管理服务器 /config/user.xml 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 海康威视
 product: 海康威视流媒体管理服务器
 published: '2021-07-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 深圳勤杰软件有限公司勤杰DHR数智人力资源共享平台Scan
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 勤杰DHR数智人力资源共享平台
 published: '2025-12-23'
 poc: Public

@@ -3,6 +3,7 @@ title: Gitlab SAML 身份认证绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: gitlab
 product: GitLab
 published: '2024-09-19'
 poc: Not yet public

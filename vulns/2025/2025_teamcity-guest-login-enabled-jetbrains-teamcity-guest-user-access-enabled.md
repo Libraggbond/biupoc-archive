@@ -3,6 +3,7 @@ title: 'teamcity-guest-login-enabled: JetBrains TeamCity - Guest User Access Ena
 cve: ''
 severity: 高危
 type: ''
+vendor: jetbrains
 product: JetBrains TeamCity
 published: '2025-08-01'
 poc: Public

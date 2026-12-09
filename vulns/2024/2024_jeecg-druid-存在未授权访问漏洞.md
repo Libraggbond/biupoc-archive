@@ -3,6 +3,7 @@ title: jeecg druid 存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏,认证绕过/未认证
+vendor: apache
 product: Jeecg
 published: '2024-07-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: CODING平台idna目录存在目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历,信息泄漏
+vendor: ''
 product: CODING平台
 published: '2023-08-14'
 poc: Not yet public

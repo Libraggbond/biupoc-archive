@@ -3,6 +3,7 @@ title: 泛微E-Office /webservice-json/online_person/online_person.wsdl.php Get_
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: 泛微
 product: 泛微E Office
 published: '2025-03-21'
 poc: Not yet public

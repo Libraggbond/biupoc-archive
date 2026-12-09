@@ -3,6 +3,7 @@ title: nginxWebUI runCmd 文件命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: nginxWebUI
 published: '2023-05-12'
 poc: Not yet public

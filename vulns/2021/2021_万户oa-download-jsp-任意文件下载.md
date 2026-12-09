@@ -3,6 +3,7 @@ title: 万户oa download.jsp-任意文件下载
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: 万户
 product: 万户oa
 published: '2021-01-19'
 poc: Not yet public

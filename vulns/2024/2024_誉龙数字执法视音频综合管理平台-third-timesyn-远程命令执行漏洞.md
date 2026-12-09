@@ -3,6 +3,7 @@ title: 誉龙数字执法视音频综合管理平台 Third/TimeSyn 远程命令�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 譽龍數字執法視音頻綜合管理平臺
 published: '2024-09-18 17:55:52'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微eoffice-config-信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: 泛微
 product: eoffice
 published: '2023-10-31'
 poc: Not yet public

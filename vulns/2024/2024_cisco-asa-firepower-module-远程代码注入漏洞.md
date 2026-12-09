@@ -3,6 +3,7 @@ title: Cisco ASA FirePOWER Module 远程代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: cisco
 product: Cisco ASA FirePOWER Module
 published: '2024-02-22'
 poc: Not yet public

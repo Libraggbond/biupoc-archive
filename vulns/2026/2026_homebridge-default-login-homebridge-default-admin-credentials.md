@@ -3,6 +3,7 @@ title: 'homebridge-default-login: Homebridge - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: homebridge
 product: Homebridge
 published: '2026-04-09'
 poc: Public

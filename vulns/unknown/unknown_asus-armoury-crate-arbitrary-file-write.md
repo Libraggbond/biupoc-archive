@@ -3,6 +3,7 @@ title: ASUS Armoury Crate - Arbitrary File Write
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS Armoury Crate
 published: ''
 poc: Not yet public

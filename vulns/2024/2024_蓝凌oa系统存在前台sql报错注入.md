@@ -3,6 +3,7 @@ title: 蓝凌OA系统存在前台SQL报错注入
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 蓝凌
 product: 蓝凌OA系统
 published: '2024-07-10'
 poc: Not yet public

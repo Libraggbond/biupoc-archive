@@ -3,6 +3,7 @@ title: Redis XACKDEL 缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: redis
 product: Redis
 published: '2025-11-06'
 poc: Not yet public

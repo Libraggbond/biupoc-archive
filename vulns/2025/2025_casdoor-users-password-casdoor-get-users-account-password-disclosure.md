@@ -3,6 +3,7 @@ title: 'casdoor-users-password: Casdoor get-users Account Password Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: casbin
 product: Casdoor
 published: '2025-08-01'
 poc: Public

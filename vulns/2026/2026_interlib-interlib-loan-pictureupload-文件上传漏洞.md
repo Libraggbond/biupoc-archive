@@ -3,6 +3,7 @@ title: Interlib /interlib/loan/PictureUpload 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Interlib
 published: '2026-05-15'
 poc: Not yet public

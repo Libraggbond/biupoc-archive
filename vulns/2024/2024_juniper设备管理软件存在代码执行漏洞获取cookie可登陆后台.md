@@ -3,6 +3,7 @@ title: Juniper设备管理软件存在代码执行漏洞获取Cookie可登陆后
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Juniper设备管理软件
 published: '2024-02-23'
 poc: Not yet public

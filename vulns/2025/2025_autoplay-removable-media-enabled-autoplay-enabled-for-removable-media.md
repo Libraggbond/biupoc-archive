@@ -3,6 +3,7 @@ title: 'autoplay-removable-media-enabled: AutoPlay Enabled for Removable Media'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: AutoPlay Enabled for Removable Media
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 网神SecGate 3600 防火墙sys_hand_upfile 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 网神SecGate 3600
 published: '2024-01-23'
 poc: Public

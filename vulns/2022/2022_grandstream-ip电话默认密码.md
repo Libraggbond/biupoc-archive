@@ -3,6 +3,7 @@ title: GRANDSTREAM-IP电话默认密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: GRANDSTREAM
 published: '2022-01-20'
 poc: Not yet public

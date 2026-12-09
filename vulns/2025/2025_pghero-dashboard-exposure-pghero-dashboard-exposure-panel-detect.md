@@ -3,6 +3,7 @@ title: 'pghero-dashboard-exposure: PgHero Dashboard Exposure Panel - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: pghero_project
 product: pghero
 published: '2025-08-01'
 poc: Public

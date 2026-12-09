@@ -3,6 +3,7 @@ title: 'firehose-server-destination-encryption: Firehose Delivery Stream Destina
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: firehose-server-destination-encryption
 published: '2025-08-01'
 poc: Public

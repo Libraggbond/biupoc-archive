@@ -3,6 +3,7 @@ title: SourceCodester E-Learning System 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: SourceCodester E-Learning System
 published: '2025-02-26'
 poc: Not yet public

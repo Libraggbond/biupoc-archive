@@ -3,6 +3,7 @@ title: 网康NS-ASG-命令注入可获得Shell
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: 网康
 product: 网康NS-ASG
 published: '2021-01-19'
 poc: Not yet public

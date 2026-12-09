@@ -3,6 +3,7 @@ title: 'smtp-user-enum: SMTP User Enumeration'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: smtp-user-enum
 published: '2025-08-01'
 poc: Public

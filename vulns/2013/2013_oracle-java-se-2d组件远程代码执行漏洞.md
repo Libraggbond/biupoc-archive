@@ -3,6 +3,7 @@ title: Oracle Java SE 2D组件远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: oracle
 product: Java
 published: '2013-03-06'
 poc: Not yet public

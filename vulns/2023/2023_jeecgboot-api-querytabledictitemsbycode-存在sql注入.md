@@ -3,6 +3,7 @@ title: JeecgBoot /api/queryTableDictItemsByCode 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeecg
 product: Jeecg
 published: '2023-06-28'
 poc: Not yet public

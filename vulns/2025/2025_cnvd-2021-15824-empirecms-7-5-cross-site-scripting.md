@@ -3,6 +3,7 @@ title: 'CNVD-2021-15824: EmpireCMS 7.5 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EmpireCMS
 published: '2025-08-01'
 poc: Public

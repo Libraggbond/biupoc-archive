@@ -3,6 +3,7 @@ title: 普华科技PowerPMS /APPAccount/APPGetUser SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,HW-2023
+vendor: ''
 product: 普华科技PowerPMS
 published: '2024-10-25'
 poc: Not yet public

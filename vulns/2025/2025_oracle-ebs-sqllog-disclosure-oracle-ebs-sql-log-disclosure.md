@@ -3,6 +3,7 @@ title: 'oracle-ebs-sqllog-disclosure: Oracle EBS - SQL Log Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: Oracle EBS
 published: '2025-08-01'
 poc: Public

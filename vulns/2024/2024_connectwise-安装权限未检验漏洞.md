@@ -3,6 +3,7 @@ title: ConnectWise 安装权限未检验漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: ConnectWise
 published: '2024-02-21'
 poc: Not yet public

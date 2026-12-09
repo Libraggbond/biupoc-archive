@@ -3,6 +3,7 @@ title: 泛微 E-Office 10 Phar文件远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 泛微
 product: 泛微E-Office
 published: '2024-07-25'
 poc: Not yet public

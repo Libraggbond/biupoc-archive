@@ -3,6 +3,7 @@ title: 汉王EFaceGO-queryManageDeviceLogs-sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 汉王
 product: 汉王EFaceGO
 published: '2025-09-16'
 poc: Not yet public

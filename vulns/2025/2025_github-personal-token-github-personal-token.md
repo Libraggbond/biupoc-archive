@@ -3,6 +3,7 @@ title: 'github-personal-token: Github Personal Token'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Github Personal Token
 published: '2025-08-01'
 poc: Public

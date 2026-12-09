@@ -3,6 +3,7 @@ title: 关于用友GRP-U8Cloud产品getSjjk接口存在SQL注入漏洞的安全�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-10-21'
 poc: Not yet public

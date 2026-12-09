@@ -3,6 +3,7 @@ title: 用友 U8 Cloud ExportUfoFormatAction接口 SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-04-25'
 poc: Not yet public

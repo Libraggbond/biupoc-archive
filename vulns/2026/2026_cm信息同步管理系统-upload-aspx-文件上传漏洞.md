@@ -3,6 +3,7 @@ title: CM信息同步管理系统 /upload.aspx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: CM信息同步管理系统
 published: '2026-08-07'
 poc: Not yet public

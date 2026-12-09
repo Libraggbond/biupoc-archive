@@ -3,6 +3,7 @@ title: 'rds-backtrack-disabled: AWS RDS Backtrack - Disabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: AWS RDS
 published: '2025-08-01'
 poc: Public

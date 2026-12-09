@@ -3,6 +3,7 @@ title: 禅道项目管理软件 /api.php 存在身份认证绕过漏洞
 cve: ''
 severity: 高危
 type: 登录绕过
+vendor: 禅道
 product: 禅道项目管理软件
 published: '2024-04-26'
 poc: Not yet public

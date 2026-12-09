@@ -3,6 +3,7 @@ title: 方维o2o商业系统index.php页面img_ids[1]参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 方维o2o商业系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Apache Struts2(S2-005)远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: Apache Struts2
 published: '2021-08-03'
 poc: Not yet public

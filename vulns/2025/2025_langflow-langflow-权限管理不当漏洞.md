@@ -3,6 +3,7 @@ title: Langflow Langflow 权限管理不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: langflow
 product: Langflow
 published: '2025-12-19'
 poc: Not yet public

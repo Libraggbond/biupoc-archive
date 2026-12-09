@@ -3,6 +3,7 @@ title: 福建科立讯通信指挥调度管理平台 /custom/zx/fax/send_fax.php
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 福建科立讯通信指挥调度管理平台
 published: '2025-01-03'
 poc: Not yet public

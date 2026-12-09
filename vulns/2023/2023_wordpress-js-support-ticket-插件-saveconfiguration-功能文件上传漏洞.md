@@ -3,6 +3,7 @@ title: WordPress js-support-ticket 插件 saveconfiguration 功能文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: wordpress
 product: WordPress
 published: '2023-06-30'
 poc: Not yet public

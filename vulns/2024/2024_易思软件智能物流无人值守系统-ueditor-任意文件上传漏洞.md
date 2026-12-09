@@ -3,6 +3,7 @@ title: 易思软件智能物流无人值守系统 ueditor 任意文件上传漏�
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 易思软件智能物流无人值守系统
 published: '2024-07-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 明源云-ERP /Sldzkp/DZKP/MyPub_XMLHTTP.aspx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 明源云
 product: 明源云ERP
 published: '2025-08-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: TongWeb jqueryFileTree 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: 东方通
 product: TongWeb
 published: '2024-10-25'
 poc: Not yet public

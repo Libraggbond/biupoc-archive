@@ -3,6 +3,7 @@ title: 'shortcode-lfi: WordPress Download Shortcode 0.2.3 - Local File Inclusion
 cve: ''
 severity: 高危
 type: ''
+vendor: halulu
 product: WordPress Download Shortcode
 published: '2025-08-01'
 poc: Public

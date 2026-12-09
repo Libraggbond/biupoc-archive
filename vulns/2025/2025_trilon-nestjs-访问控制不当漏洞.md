@@ -3,6 +3,7 @@ title: Trilon NestJS 访问控制不当漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Trilon NestJS
 published: '2025-12-30'
 poc: Not yet public

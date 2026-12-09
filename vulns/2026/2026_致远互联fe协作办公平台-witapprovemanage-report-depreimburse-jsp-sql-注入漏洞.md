@@ -3,6 +3,7 @@ title: 致远互联FE协作办公平台 /witapprovemanage/report/depReimburse.js
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 致远
 product: 致远互联FE协作办公平台
 published: '2026-06-05'
 poc: Not yet public

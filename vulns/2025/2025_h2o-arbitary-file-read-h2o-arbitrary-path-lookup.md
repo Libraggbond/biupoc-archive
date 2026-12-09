@@ -3,6 +3,7 @@ title: 'h2o-arbitary-file-read: H2O - Arbitrary Path Lookup'
 cve: ''
 severity: 中危
 type: ''
+vendor: h2o
 product: h2o
 published: '2025-08-01'
 poc: Public

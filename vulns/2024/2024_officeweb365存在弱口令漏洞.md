@@ -3,6 +3,7 @@ title: officeweb365存在弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: officeweb365
 published: '2024-07-17'
 poc: Not yet public

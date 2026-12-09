@@ -3,6 +3,7 @@ title: NetMizer 日志管理系统 /data/search/position.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: NetMizer
 published: '2024-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 英福達科技 電子公文系統 - Server-Side Request Forgery (SSRF)
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 英福達科技 電子公文系統
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Parallels Desktop 后置链接漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: Parallels Desktop
 published: '2025-02-07'
 poc: Not yet public

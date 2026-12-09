@@ -3,6 +3,7 @@ title: 'gcloud-gke-integrity-monitoring-disabled: GKE Node Pools Without Integri
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-gke-integrity-monitoring-disabled
 published: '2025-08-01'
 poc: Public

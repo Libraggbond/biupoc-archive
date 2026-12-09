@@ -3,6 +3,7 @@ title: 'seowon-router-rce: Seowon 130-SLC router - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Seowon 130-SLC router
 published: '2025-08-01'
 poc: Public

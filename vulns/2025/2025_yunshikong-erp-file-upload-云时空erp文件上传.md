@@ -3,6 +3,7 @@ title: 'yunshikong-erp-file-upload: 云时空ERP文件上传'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: yunshikong erp file upload
 published: '2025-08-01'
 poc: Public

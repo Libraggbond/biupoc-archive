@@ -3,6 +3,7 @@ title: 'ruckus-smartzone-install: Ruckus SmartZone Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ruckus SmartZone
 published: '2025-08-01'
 poc: Public

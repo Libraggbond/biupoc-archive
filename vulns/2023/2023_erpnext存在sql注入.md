@@ -3,6 +3,7 @@ title: erpnext存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: frappe
 product: ERPNext
 published: '2023-12-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 关于NC、NC Cloud及YonBIP高级版系统的反序列化漏洞安全通
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-10-21'
 poc: Not yet public

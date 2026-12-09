@@ -3,6 +3,7 @@ title: 'dms-version-upgrade: DMS Auto Minor Version Upgrade'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: DMS Auto Minor Version Upgrade
 published: '2025-08-01'
 poc: Public

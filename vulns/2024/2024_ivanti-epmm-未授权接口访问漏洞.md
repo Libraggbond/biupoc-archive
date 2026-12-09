@@ -3,6 +3,7 @@ title: Ivanti EPMM 未授权接口访问漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: Ivanti EPMM
 published: '2024-07-04'
 poc: Not yet public

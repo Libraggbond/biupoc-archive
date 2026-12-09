@@ -3,6 +3,7 @@ title: 'geoserver-login-panel: GeoServer Login Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: geoserver
 product: GeoServer Login Panel
 published: '2025-08-01'
 poc: Public

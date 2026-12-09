@@ -3,6 +3,7 @@ title: 大汉Hanweb /jis/down.jsp 路径存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 大汉Hanweb
 published: '2023-03-23'
 poc: Not yet public

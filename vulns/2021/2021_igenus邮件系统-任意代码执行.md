@@ -3,6 +3,7 @@ title: iGenus邮件系统-任意代码执行
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: iGENUS邮件系统
 published: '2021-01-19'
 poc: Not yet public

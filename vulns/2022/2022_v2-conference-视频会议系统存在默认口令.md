@@ -3,6 +3,7 @@ title: V2 Conference 视频会议系统存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: V2 Conference
 published: '2022-06-14'
 poc: Not yet public

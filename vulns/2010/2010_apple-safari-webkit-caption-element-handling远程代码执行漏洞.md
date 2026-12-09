@@ -3,6 +3,7 @@ title: Apple Safari WebKit Caption Element Handling远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: apple
 product: Safari
 published: '2010-06-12'
 poc: Not yet public

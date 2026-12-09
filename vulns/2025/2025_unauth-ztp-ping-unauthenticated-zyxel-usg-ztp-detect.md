@@ -3,6 +3,7 @@ title: 'unauth-ztp-ping: Unauthenticated ZyXEL USG ZTP - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: zyxel
 product: ZyXEL USG ZTP
 published: '2025-08-01'
 poc: Public

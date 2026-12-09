@@ -3,6 +3,7 @@ title: 'tongda-down-php-unauthorized-access: 通达OA down.php存在未授权访
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA
 published: '2025-08-01'
 poc: Public

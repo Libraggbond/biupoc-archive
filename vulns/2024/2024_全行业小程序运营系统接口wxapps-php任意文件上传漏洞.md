@@ -3,6 +3,7 @@ title: 全行业小程序运营系统接口Wxapps.php任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 全行业小程序运营系统
 published: '2024-07-26'
 poc: Not yet public

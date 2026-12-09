@@ -3,6 +3,7 @@ title: 'dahua-bitmap-fileupload: Dahua Bitmap - File Upload Remote Code Executio
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: Dahua Bitmap
 published: '2025-08-01'
 poc: Public

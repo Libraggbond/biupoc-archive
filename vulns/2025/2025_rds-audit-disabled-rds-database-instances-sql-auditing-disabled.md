@@ -3,6 +3,7 @@ title: 'rds-audit-disabled: RDS Database Instances - SQL Auditing Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RDS Database Instances
 published: '2025-08-01'
 poc: Public

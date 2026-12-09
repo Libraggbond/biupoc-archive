@@ -3,6 +3,7 @@ title: Ruby on Rails 反序列化远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: Ruby
 published: '2020-06-20'
 poc: Not yet public

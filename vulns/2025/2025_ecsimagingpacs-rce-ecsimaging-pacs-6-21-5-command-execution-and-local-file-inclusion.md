@@ -3,6 +3,7 @@ title: 'ecsimagingpacs-rce: ECSIMAGING PACS <= 6.21.5 - Command Execution and Lo
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ECSIMAGING PACS
 published: '2025-08-01'
 poc: Public

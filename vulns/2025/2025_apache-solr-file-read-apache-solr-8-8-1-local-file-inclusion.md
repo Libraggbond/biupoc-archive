@@ -3,6 +3,7 @@ title: 'apache-solr-file-read: Apache Solr <=8.8.1 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Solr
 published: '2025-08-01'
 poc: Public

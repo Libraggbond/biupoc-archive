@@ -3,6 +3,7 @@ title: 'privesc-tmate: tmate - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: tmate
 published: '2025-08-01'
 poc: Public

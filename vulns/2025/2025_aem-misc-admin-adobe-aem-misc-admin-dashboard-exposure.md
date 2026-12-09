@@ -3,6 +3,7 @@ title: 'aem-misc-admin: Adobe AEM Misc Admin Dashboard Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: adobe
 product: Adobe AEM
 published: '2025-08-01'
 poc: Public

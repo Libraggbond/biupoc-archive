@@ -3,6 +3,7 @@ title: AspCMS cookie manger-伪造
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: AspCMS
 published: '2021-01-19'
 poc: Not yet public

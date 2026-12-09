@@ -3,6 +3,7 @@ title: WordPress plugin Photo Gallery – Image Gallery by Ape 跨站脚本漏�
 cve: ''
 severity: 高危
 type: XSS
+vendor: wordpress
 product: Photo Gallery Image Gallery by Ape
 published: '2025-01-17'
 poc: Not yet public

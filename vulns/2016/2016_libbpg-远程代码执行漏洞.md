@@ -3,6 +3,7 @@ title: libbpg 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: libbpg
 published: '2016-07-16'
 poc: Not yet public

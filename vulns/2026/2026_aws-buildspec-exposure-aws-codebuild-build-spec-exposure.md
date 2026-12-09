@@ -3,6 +3,7 @@ title: 'aws-buildspec-exposure: AWS CodeBuild Build Spec - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: aws buildspec
 published: '2026-01-16'
 poc: Public

@@ -3,6 +3,7 @@ title: 'shoowbiz-xss: SHOOWBIZ - Cross Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SHOOWBIZ
 published: '2025-08-01'
 poc: Public

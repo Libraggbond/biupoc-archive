@@ -3,6 +3,7 @@ title: 'netmizer-cmd-rce: NetMizer LogManagement System cmd.php - Remote Code Ex
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NetMizer
 published: '2025-08-01'
 poc: Public

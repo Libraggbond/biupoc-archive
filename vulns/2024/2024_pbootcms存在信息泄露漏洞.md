@@ -3,6 +3,7 @@ title: PbootCMS存在信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: pbootcms
 product: PbootCMS
 published: '2024-04-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-unrestricted-ssh-access: Check for Unrestricted SSH Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

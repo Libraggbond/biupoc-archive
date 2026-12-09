@@ -3,6 +3,7 @@ title: 赛普EAP企业适配管理平台FillData.ashx存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 赛普EAP企业适配管理平台
 published: '2025-12-27'
 poc: Not yet public

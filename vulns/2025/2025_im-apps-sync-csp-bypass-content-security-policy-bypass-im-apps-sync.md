@@ -3,6 +3,7 @@ title: 'im-apps-sync-csp-bypass: Content-Security-Policy Bypass - IM Apps Sync'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: im-apps-sync
 published: '2025-08-01'
 poc: Public

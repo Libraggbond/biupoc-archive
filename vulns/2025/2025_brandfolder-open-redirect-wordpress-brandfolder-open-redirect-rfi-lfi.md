@@ -3,6 +3,7 @@ title: 'brandfolder-open-redirect: WordPress Brandfolder - Open Redirect (RFI & 
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Brandfolder
 published: '2025-08-01'
 poc: Public

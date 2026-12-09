@@ -3,6 +3,7 @@ title: Node-RED未授权任意命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Node-RED
 published: '2022-01-05'
 poc: Not yet public

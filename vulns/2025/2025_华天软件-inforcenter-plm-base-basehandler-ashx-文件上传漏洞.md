@@ -3,6 +3,7 @@ title: 华天软件 InforCenter PLM /Base/BaseHandler.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: HW-2023,文件上传
+vendor: ''
 product: 华天软件InforCenter PLM
 published: '2025-07-04'
 poc: Not yet public

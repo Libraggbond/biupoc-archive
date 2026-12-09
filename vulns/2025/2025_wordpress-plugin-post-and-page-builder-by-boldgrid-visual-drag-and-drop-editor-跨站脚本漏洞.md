@@ -3,6 +3,7 @@ title: WordPress plugin Post and Page Builder by BoldGrid – Visual Drag and Dr
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Post and Page Builder by BoldGrid
 published: '2025-01-17'
 poc: Not yet public

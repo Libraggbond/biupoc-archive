@@ -3,6 +3,7 @@ title: 金蝶EAS /uploadLogo.action 路径存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 金蝶
 product: 金蝶EAS
 published: '2023-09-13'
 poc: Not yet public

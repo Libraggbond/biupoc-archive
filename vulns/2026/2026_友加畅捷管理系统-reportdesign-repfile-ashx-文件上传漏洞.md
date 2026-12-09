@@ -3,6 +3,7 @@ title: 友加畅捷管理系统 /ReportDesign/RepFile.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 友加畅捷
 product: 友加畅捷管理系统
 published: '2026-06-05'
 poc: Not yet public

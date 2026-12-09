@@ -3,6 +3,7 @@ title: Android libjhead 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Android libjhead
 published: '2016-08-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: hanweb-任意文件下载(down.jsp pathfile bypass)
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: hanweb
 published: '2021-01-19'
 poc: Not yet public

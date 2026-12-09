@@ -3,6 +3,7 @@ title: 'qianxin-360tianqing-getsimilarlist-sqli: 奇安信360天擎getsimilarlis
 cve: ''
 severity: 高危
 type: ''
+vendor: 奇安信
 product: 奇安信360天擎
 published: '2025-08-01'
 poc: Public

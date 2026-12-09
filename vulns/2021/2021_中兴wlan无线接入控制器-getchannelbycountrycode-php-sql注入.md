@@ -3,6 +3,7 @@ title: 中兴WLAN无线接入控制器 getChannelByCountryCode.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 中兴
 product: 中兴WLAN无线接入控制器
 published: '2021-01-19'
 poc: Not yet public

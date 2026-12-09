@@ -3,6 +3,7 @@ title: 利凌企業 AH55B04 & AH55B08 DVR - Hard-coded Credentials
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 利凌企業AH55B04 AH55B08 DVR
 published: ''
 poc: Not yet public

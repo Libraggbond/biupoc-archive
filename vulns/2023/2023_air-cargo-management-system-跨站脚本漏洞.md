@@ -3,6 +3,7 @@ title: Air Cargo Management System 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: air_cargo_management_system
 published: '2023-04-18'
 poc: Not yet public

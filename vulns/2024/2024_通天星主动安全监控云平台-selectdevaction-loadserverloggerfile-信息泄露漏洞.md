@@ -3,6 +3,7 @@ title: 通天星主动安全监控云平台 SelectDevAction_loadServerLoggerFile
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 通天星主动安全监控云平台
 published: '2024-07-26'
 poc: Not yet public

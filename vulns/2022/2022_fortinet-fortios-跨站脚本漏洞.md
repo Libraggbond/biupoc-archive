@@ -3,6 +3,7 @@ title: Fortinet FortiOS 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: fortinet
 product: Fortinet FortiOS
 published: '2022-02-08'
 poc: Not yet public

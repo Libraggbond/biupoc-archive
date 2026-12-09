@@ -3,6 +3,7 @@ title: 广联达LinkWorks test.aspx 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露,两高一弱
+vendor: 广联达
 product: 广联达LinkWorks
 published: '2024-09-14'
 poc: Not yet public

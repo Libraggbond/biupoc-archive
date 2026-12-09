@@ -3,6 +3,7 @@ title: dst-admin masterConsole 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: ''
 product: dst-admin
 published: '2023-06-29'
 poc: Not yet public

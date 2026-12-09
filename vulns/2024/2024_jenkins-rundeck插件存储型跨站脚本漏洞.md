@@ -3,6 +3,7 @@ title: Jenkins Rundeck插件存储型跨站脚本漏洞
 cve: ''
 severity: ''
 type: XSS
+vendor: jenkins
 product: Jenkins
 published: '2024-03-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 上海必智科技有限公司律E通emp_office_id参数存在SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: microsoft
 product: 律E通
 published: '2026-04-06'
 poc: Not yet public

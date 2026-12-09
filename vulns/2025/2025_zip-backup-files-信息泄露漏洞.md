@@ -3,6 +3,7 @@ title: zip-backup-files 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: Zip Backup Files
 published: '2025-06-20'
 poc: Not yet public

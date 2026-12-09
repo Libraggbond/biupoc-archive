@@ -3,6 +3,7 @@ title: 'wp-insert-php-xss: WordPress Woody Code Snippets <2.4.6 - Cross-Site Scr
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: wp-insert-php-xss
 published: '2025-08-01'
 poc: Public

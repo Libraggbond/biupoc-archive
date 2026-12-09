@@ -3,6 +3,7 @@ title: 日月晶耀 神網電腦終端防護系統 - Improper Input Validation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 日月晶耀 神網電腦終端防護系統
 published: ''
 poc: Not yet public

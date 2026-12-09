@@ -3,6 +3,7 @@ title: 污染源在线监控系统AES_B_DDL.ashx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 污染源在线监控系统
 published: '2025-12-18'
 poc: Not yet public

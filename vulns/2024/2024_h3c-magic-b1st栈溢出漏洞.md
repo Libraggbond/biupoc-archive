@@ -3,6 +3,7 @@ title: H3C Magic B1ST栈溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H3C Magic B1ST
 published: '2024-02-07'
 poc: Not yet public

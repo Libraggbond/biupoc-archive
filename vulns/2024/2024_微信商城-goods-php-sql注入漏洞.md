@@ -3,6 +3,7 @@ title: 微信商城 goods.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: 微信商城
 published: '2024-08-20'
 poc: Not yet public

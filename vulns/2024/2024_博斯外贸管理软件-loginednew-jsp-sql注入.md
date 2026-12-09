@@ -3,6 +3,7 @@ title: 博斯外贸管理软件 loginednew.jsp SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 博斯外贸管理软件
 published: '2024-12-25'
 poc: Not yet public

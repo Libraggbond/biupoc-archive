@@ -3,6 +3,7 @@ title: Windows VBScript 引擎远程执行代码漏洞
 cve: ''
 severity: 高危
 type: 内存释放后再次引用
+vendor: microsoft
 product: windows_rt_8.1
 published: '2018-12-11'
 poc: Not yet public

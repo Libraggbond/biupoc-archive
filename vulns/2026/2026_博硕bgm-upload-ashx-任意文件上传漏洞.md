@@ -3,6 +3,7 @@ title: 博硕BGM Upload.ashx 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: ''
 product: 博硕BGM
 published: '2026-02-05'
 poc: Public

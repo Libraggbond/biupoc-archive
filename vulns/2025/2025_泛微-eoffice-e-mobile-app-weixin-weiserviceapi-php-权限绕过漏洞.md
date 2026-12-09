@@ -3,6 +3,7 @@ title: 泛微 eoffice /E-mobile/App/Weixin/WeiServiceApi.php 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: 泛微
 product: 泛微eoffice
 published: '2025-11-14'
 poc: Public

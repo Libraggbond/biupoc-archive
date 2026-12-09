@@ -3,6 +3,7 @@ title: 'springboot-h2-db-rce: Spring Boot H2 Database - Remote Command Execution
 cve: ''
 severity: 高危
 type: ''
+vendor: h2database
 product: Spring Boot H2 Database
 published: '2025-08-01'
 poc: Public

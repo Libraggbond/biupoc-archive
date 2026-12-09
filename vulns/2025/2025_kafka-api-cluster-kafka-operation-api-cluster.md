@@ -3,6 +3,7 @@ title: 'kafka-api-cluster: Kafka Operation API - Cluster'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: kafka
 published: '2025-12-02'
 poc: Public

@@ -3,6 +3,7 @@ title: opencms 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: alkacon
 product: OpenCms
 published: '2025-04-09'
 poc: Not yet public

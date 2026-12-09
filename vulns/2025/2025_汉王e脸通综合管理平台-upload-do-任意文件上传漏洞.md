@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 upload.do 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-04-25'
 poc: Not yet public

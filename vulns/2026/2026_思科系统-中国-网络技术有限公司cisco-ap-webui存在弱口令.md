@@ -3,6 +3,7 @@ title: 思科系统（中国）网络技术有限公司Cisco AP WebUI存在弱�
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: cisco
 product: Cisco AP WebUI
 published: '2026-05-09'
 poc: Not yet public

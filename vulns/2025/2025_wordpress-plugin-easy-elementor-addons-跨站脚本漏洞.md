@@ -3,6 +3,7 @@ title: WordPress plugin Easy Elementor Addons 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2025-02-19'
 poc: Not yet public

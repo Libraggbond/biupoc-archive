@@ -3,6 +3,7 @@ title: SearchBlox 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: searchblox
 product: SearchBlox
 published: '2015-04-18'
 poc: Not yet public

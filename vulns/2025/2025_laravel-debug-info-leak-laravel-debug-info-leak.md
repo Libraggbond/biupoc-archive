@@ -3,6 +3,7 @@ title: 'laravel-debug-info-leak: Laravel Debug Info Leak'
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: Laravel
 published: '2025-08-01'
 poc: Public

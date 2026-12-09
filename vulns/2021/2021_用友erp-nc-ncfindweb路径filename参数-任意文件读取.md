@@ -3,6 +3,7 @@ title: 用友ERP-NC NCFindWeb路径filename参数-任意文件读取
 cve: ''
 severity: 低危
 type: 任意文件读取
+vendor: 用友
 product: 用友ERP NC
 published: '2021-01-19'
 poc: Not yet public

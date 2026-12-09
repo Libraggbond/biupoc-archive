@@ -3,6 +3,7 @@ title: 百卓Smart uploadfile存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 百卓Smart
 published: '2025-09-01'
 poc: Not yet public

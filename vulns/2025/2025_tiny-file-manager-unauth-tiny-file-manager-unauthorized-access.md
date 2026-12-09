@@ -3,6 +3,7 @@ title: 'tiny-file-manager-unauth: Tiny File Manager - Unauthorized Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: tinyfilemanager_project
 product: Tiny File Manager
 published: '2025-08-01'
 poc: Public

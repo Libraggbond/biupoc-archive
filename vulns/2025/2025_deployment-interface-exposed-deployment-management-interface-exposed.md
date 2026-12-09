@@ -3,6 +3,7 @@ title: 'deployment-interface-exposed: Deployment Management Interface - Exposed'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Deployment Management Interface
 published: '2025-08-01'
 poc: Public

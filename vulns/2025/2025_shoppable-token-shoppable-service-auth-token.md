@@ -3,6 +3,7 @@ title: 'shoppable-token: Shoppable Service Auth Token'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: shoppable
 published: '2025-08-01'
 poc: Public

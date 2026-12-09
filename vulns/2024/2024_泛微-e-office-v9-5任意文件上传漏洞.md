@@ -3,6 +3,7 @@ title: 泛微 E-Office v9.5任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微E-Office
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'unauth-etherpad: Unauthenticated Etherpad'
 cve: ''
 severity: 低危
 type: ''
+vendor: etherpad
 product: etherpad
 published: '2025-08-01'
 poc: Public

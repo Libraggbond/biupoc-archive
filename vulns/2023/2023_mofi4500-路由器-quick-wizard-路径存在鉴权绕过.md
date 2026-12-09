@@ -3,6 +3,7 @@ title: MoFi4500 路由器 /quick/wizard/ 路径存在鉴权绕过
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: MoFi4500
 published: '2023-03-14'
 poc: Not yet public

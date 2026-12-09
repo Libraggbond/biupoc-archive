@@ -3,6 +3,7 @@ title: 欧奥PicHome index.php存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 欧奥PicHome
 published: '2025-08-23'
 poc: Not yet public

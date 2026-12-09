@@ -3,6 +3,7 @@ title: DeDecms sys_verifies.php 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: dedecms
 product: DedeCMS
 published: '2024-08-19'
 poc: Not yet public

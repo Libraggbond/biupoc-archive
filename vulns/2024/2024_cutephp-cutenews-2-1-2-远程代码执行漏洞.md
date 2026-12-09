@@ -3,6 +3,7 @@ title: CutePHP CuteNews 2.1.2 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: php
 product: PHP
 published: '2024-08-07'
 poc: Not yet public

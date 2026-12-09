@@ -3,6 +3,7 @@ title: 立即科技 Ragic 企業雲端資料庫 - Stored XSS
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 立即科技Ragic企業雲端資料庫
 published: ''
 poc: Not yet public

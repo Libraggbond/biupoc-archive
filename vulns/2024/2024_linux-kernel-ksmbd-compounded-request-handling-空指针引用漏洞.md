@@ -3,6 +3,7 @@ title: Linux Kernel ksmbd Compounded Request Handling 空指针引用漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: Linux Kernel
 published: '2024-03-14'
 poc: Not yet public

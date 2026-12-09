@@ -3,6 +3,7 @@ title: 泛微E-office9 ajaxLists_CoopSQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微Eoffice 9
 published: '2024-08-01'
 poc: Not yet public

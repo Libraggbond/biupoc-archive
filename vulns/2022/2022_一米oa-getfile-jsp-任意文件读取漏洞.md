@@ -3,6 +3,7 @@ title: 一米OA getfile.jsp 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 一米OA
 published: '2022-04-06'
 poc: Not yet public

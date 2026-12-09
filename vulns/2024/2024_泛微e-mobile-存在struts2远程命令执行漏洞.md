@@ -3,6 +3,7 @@ title: 泛微E-Mobile 存在Struts2远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2024-03-26 11:52:34'
 poc: Not yet public

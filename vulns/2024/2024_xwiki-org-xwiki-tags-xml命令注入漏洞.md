@@ -3,6 +3,7 @@ title: XWiki.org XWiki Tags.xml命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: xwiki
 product: XWiki
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'rds-removal-check: RDS Removal Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RDS Removal Check
 published: '2025-08-01'
 poc: Public

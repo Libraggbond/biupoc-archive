@@ -3,6 +3,7 @@ title: EMC M&R和ViPR SRM 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: EMC M&R ViPR SRM
 published: '2015-01-21'
 poc: Not yet public

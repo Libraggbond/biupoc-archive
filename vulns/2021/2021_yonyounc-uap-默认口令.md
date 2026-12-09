@@ -3,6 +3,7 @@ title: YonyouNC_UAP-默认口令
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: YonyouNC_UAP
 published: '2021-01-19'
 poc: Not yet public

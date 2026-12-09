@@ -3,6 +3,7 @@ title: 用友网络 NC Cloud CA 文件上传限制不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: 用友
 product: 用友网络NC CloudCA
 published: '2024-11-06'
 poc: Not yet public

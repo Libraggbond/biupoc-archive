@@ -3,6 +3,7 @@ title: 网康 NS-ASG 安全网关 /getsysdatetime.php 路径存在远程命令�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 网康
 product: 网康NS-ASG
 published: '2023-03-14'
 poc: Not yet public

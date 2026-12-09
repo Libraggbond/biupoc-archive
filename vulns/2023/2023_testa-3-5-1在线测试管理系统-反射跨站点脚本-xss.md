@@ -3,6 +3,7 @@ title: Testa 3.5.1在线测试管理系统-反射跨站点脚本（XSS）
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: Testa
 published: '2023-01-05'
 poc: Not yet public

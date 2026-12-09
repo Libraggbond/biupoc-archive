@@ -3,6 +3,7 @@ title: itsourcecode Online Tour and Travel Management System 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: itsourcecode Online Tour and Travel Management System
 published: '2025-08-17 00:10:55'
 poc: Not yet public

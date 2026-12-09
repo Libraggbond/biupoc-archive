@@ -3,6 +3,7 @@ title: 'python-history-disclosure: Python History File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Python
 published: '2026-01-08'
 poc: Public

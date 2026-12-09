@@ -3,6 +3,7 @@ title: Saltstack 需授权 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: saltstack
 product: Saltstack
 published: '2024-06-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Apache-airflow默认密码登陆
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Apache-airflow
 published: '2023-04-07'
 poc: Not yet public

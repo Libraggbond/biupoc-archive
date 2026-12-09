@@ -3,6 +3,7 @@ title: 网课交单平台epay.php SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: epay
 published: '2024-08-03'
 poc: Not yet public

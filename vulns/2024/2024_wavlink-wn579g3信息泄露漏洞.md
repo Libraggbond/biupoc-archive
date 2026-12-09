@@ -3,6 +3,7 @@ title: Wavlink WN579G3信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: Wavlink WN579G3
 published: '2024-02-22'
 poc: Not yet public

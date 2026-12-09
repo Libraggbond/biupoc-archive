@@ -3,6 +3,7 @@ title: 顶点软件 LiveBOS /feed/UploadImage.do 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 顶点软件LiveBOS
 published: '2024-08-05'
 poc: Not yet public

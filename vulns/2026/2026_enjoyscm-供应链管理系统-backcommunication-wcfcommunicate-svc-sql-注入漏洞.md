@@ -3,6 +3,7 @@ title: EnjoySCM 供应链管理系统 /BackCommunication/wcfCommunicate.svc SQL 
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: EnjoySCM
 published: '2026-07-20'
 poc: Not yet public

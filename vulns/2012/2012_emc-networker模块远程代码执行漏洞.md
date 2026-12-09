@@ -3,6 +3,7 @@ title: EMC NetWorker模块远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: EMC NetWorker
 published: '2012-10-19'
 poc: Not yet public

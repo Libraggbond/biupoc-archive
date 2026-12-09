@@ -3,6 +3,7 @@ title: 'shufu-crm-file-download-fileread: 数夫CRM客户关系管理系统 file
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 数夫CRM客户关系管理系统
 published: '2025-08-01'
 poc: Public

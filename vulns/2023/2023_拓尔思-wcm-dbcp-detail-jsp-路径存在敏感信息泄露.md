@@ -3,6 +3,7 @@ title: 拓尔思-WCM /dbcp.detail.jsp 路径存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 拓尔思
 published: '2023-01-13'
 poc: Not yet public

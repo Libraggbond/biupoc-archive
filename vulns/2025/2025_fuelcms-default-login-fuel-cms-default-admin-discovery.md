@@ -3,6 +3,7 @@ title: 'fuelcms-default-login: Fuel CMS - Default Admin Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: thedaylightstudio
 product: Fuel CMS
 published: '2025-08-01'
 poc: Public

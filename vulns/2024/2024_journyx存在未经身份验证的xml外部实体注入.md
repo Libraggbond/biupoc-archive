@@ -3,6 +3,7 @@ title: Journyx存在未经身份验证的XML外部实体注入
 cve: ''
 severity: 高危
 type: XML注入
+vendor: journyx
 product: Journyx
 published: '2024-08-08'
 poc: Public

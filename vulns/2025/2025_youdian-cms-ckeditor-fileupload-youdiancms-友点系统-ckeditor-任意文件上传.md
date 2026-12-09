@@ -3,6 +3,7 @@ title: 'youdian-cms-ckeditor-fileupload: YouDianCMS 友点系统 CKEditor 任意
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: YouDian CMS
 published: '2025-08-01'
 poc: Public

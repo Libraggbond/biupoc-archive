@@ -3,6 +3,7 @@ title: Raonet SER-500 路由器 /inc/conn_db.inc数据库账户-密码泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: RaonetSER500
 published: '2021-01-19'
 poc: Not yet public

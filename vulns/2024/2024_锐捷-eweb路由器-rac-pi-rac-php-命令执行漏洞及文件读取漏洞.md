@@ -3,6 +3,7 @@ title: 锐捷 EWEB路由器 /rac_pi/rac.php 命令执行漏洞及文件读取漏
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷EWB路由器
 published: '2024-05-14 18:12:53'
 poc: Not yet public

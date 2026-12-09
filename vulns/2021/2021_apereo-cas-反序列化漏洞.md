@@ -3,6 +3,7 @@ title: Apereo CAS 反序列化漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: apereo
 product: Apereo CAS
 published: '2021-01-19'
 poc: Not yet public

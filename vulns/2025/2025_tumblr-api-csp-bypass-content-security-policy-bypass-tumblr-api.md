@@ -3,6 +3,7 @@ title: 'tumblr-api-csp-bypass: Content-Security-Policy Bypass - Tumblr API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: tumblr-api
 published: '2025-08-01'
 poc: Public

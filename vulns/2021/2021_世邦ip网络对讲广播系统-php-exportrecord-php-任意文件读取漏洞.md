@@ -3,6 +3,7 @@ title: 世邦IP网络对讲广播系统 /php/exportrecord.php 任意文件读取
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 世邦IP网络对讲广播系统
 published: '2021-12-03'
 poc: Not yet public

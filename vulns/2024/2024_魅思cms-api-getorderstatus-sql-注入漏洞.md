@@ -3,6 +3,7 @@ title: 魅思CMS /api/getOrderStatus SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 魅思CMS
 published: '2024-11-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友BIP数据应用服务 /bi/api/Portal/LoginWithV8 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 用友
 product: 用友BIP
 published: '2025-11-28'
 poc: Public

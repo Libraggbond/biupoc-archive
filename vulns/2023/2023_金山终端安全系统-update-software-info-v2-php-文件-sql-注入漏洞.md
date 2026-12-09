@@ -3,6 +3,7 @@ title: 金山终端安全系统 update_software_info_v2.php 文件 SQL 注入漏
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 金山终端安全系统
 published: '2023-10-18'
 poc: Not yet public

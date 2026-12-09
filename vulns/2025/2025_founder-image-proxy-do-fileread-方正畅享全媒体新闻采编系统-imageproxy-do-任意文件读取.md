@@ -3,6 +3,7 @@ title: 'founder-image-proxy-do-fileread: 方正畅享全媒体新闻采编系统
 cve: ''
 severity: 高危
 type: ''
+vendor: 方正
 product: 方正畅享全媒体新闻采编系统
 published: '2025-08-01'
 poc: Public

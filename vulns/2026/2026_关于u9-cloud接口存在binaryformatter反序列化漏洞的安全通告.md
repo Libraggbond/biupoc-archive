@@ -3,6 +3,7 @@ title: 关于U9 cloud接口存在BinaryFormatter反序列化漏洞的安全通�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2026-08-11'
 poc: Not yet public

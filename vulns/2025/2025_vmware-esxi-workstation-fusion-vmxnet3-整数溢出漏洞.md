@@ -3,6 +3,7 @@ title: VMware ESXi、Workstation、Fusion VMXNET3 整数溢出漏洞
 cve: ''
 severity: 严重
 type: 整数溢出
+vendor: vmware
 product: VMware ESXi Workstation Fusion
 published: '2025-07-17 11:39:01'
 poc: Not yet public

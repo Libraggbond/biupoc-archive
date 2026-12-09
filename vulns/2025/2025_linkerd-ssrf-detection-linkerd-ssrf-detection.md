@@ -3,6 +3,7 @@ title: 'linkerd-ssrf-detection: Linkerd SSRF detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: linkerd
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: IBM BigFix Platform 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ibm
 product: IBM BigFix Platform
 published: '2017-02-09'
 poc: Not yet public

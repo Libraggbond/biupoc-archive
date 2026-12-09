@@ -3,6 +3,7 @@ title: 'gnuboard-sms-xss: Gnuboard CMS - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: gnuboard
 product: Gnuboard CMS
 published: '2025-08-01'
 poc: Public

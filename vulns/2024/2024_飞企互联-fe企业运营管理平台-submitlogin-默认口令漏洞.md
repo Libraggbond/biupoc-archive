@@ -3,6 +3,7 @@ title: 飞企互联-FE企业运营管理平台 /submitLogin 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: 飞企互联
 product: 飞企互联FE企业运营管理平台
 published: '2024-11-15'
 poc: Not yet public

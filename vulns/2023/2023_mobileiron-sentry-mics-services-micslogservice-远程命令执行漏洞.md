@@ -3,6 +3,7 @@ title: MobileIron Sentry /mics/services/MICSLogService 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: MobileIron
 published: '2023-08-29 23:13:34'
 poc: Not yet public

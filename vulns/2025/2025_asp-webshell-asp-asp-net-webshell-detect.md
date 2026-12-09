@@ -3,6 +3,7 @@ title: 'asp-webshell: ASP/ASP.NET Webshell - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: asp-webshell
 published: '2025-08-01'
 poc: Public

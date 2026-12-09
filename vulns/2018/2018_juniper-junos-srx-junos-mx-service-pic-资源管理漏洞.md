@@ -3,6 +3,7 @@ title: Juniper Junos SRX/Junos MX Service PIC 资源管理漏洞
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: ''
 product: srx650
 published: '2018-01-11'
 poc: Not yet public

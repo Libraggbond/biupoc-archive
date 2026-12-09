@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台 /daf/daf/v1/drivers/install 远程�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2024-07-23'
 poc: Not yet public

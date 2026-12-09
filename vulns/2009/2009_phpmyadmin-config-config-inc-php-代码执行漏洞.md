@@ -3,6 +3,7 @@ title: PHPMyAdmin /config/config.inc.php 代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: phpmyadmin
 product: phpmyadmin
 published: '2009-03-27'
 poc: Not yet public

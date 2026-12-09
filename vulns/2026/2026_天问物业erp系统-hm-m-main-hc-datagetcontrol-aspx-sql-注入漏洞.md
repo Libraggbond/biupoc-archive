@@ -3,6 +3,7 @@ title: 天问物业ERP系统 /HM/M_Main/HC/DataGetControl.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 天问
 product: 天问物业ERP系统
 published: '2026-07-20'
 poc: Not yet public

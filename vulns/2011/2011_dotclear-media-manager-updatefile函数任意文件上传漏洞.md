@@ -3,6 +3,7 @@ title: Dotclear Media Manager updateFile函数任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Dotclear Media Manager
 published: '2011-06-08'
 poc: Not yet public

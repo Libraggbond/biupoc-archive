@@ -3,6 +3,7 @@ title: SAS Institute SAS Visual Analytics 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: SAS Visual Analytics
 published: '2014-08-26'
 poc: Not yet public

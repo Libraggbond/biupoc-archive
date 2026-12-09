@@ -3,6 +3,7 @@ title: 网康网关NSASG resetpwd.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 网康
 product: 网康网关NSASG
 published: '2021-01-19'
 poc: Not yet public

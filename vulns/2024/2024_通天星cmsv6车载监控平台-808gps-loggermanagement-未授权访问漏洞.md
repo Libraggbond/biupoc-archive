@@ -3,6 +3,7 @@ title: 通天星CMSV6车载监控平台 /808gps/LoggerManagement 未授权访问
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: ''
 product: 通天星CMSV6 车载监控平台
 published: '2024-11-21'
 poc: Not yet public

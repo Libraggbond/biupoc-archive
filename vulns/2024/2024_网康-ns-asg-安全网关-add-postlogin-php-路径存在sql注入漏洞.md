@@ -3,6 +3,7 @@ title: 网康 NS-ASG 安全网关 /add_postlogin.php 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 网康
 product: 网康NS-ASG安全网关
 published: '2024-04-10'
 poc: Not yet public

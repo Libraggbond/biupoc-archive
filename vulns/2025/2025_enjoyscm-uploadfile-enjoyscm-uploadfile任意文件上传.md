@@ -3,6 +3,7 @@ title: 'enjoyscm-uploadfile: enjoyscm UploadFile任意文件上传'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: enjoyscm uploadfile
 published: '2025-08-01'
 poc: Public

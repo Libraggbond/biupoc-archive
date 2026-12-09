@@ -3,6 +3,7 @@ title: 村榮資訊 雷電MAILD Mail Server -- Cross-Site Scripting
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 村榮資訊雷電MAILD Mail Server
 published: ''
 poc: Not yet public

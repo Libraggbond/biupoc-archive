@@ -3,6 +3,7 @@ title: 华天动力OA getFileListWithIdList存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 华天动力
 product: 华天动力OA
 published: '2025-12-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'error-based-sql-injection: Error based SQL injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: errorbasedsqlinjection
 published: '2025-08-01'
 poc: Public

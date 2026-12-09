@@ -3,6 +3,7 @@ title: 网神 下一代防火墙 pki_file_download 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 网神
 published: '2023-06-12'
 poc: Not yet public

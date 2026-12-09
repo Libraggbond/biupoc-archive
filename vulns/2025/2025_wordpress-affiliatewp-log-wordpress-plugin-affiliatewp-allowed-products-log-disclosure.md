@@ -3,6 +3,7 @@ title: 'wordpress-affiliatewp-log: WordPress Plugin "AffiliateWP -- Allowed Prod
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: wordpress-affiliatewp-log
 published: '2025-08-01'
 poc: Public

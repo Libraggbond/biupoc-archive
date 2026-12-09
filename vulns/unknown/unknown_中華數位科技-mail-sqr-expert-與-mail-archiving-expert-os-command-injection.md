@@ -3,6 +3,7 @@ title: 中華數位科技 Mail SQR Expert 與 Mail Archiving Expert - OS Command
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中華數位科技Mail SQR Expert與Mail Archiving Expert
 published: ''
 poc: Not yet public

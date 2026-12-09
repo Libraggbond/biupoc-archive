@@ -3,6 +3,7 @@ title: 网神防火墙 sec_web_auth_custom_setting_confsave 任意文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 网神防火墙
 published: '2024-03-18'
 poc: Not yet public

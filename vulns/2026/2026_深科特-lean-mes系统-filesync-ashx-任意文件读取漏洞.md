@@ -3,6 +3,7 @@ title: 深科特 LEAN MES系统 FileSync.ashx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: 深科特
 product: lean-mes
 published: '2026-01-22'
 poc: Not yet public

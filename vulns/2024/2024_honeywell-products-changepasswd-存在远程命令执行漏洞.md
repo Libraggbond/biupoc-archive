@@ -3,6 +3,7 @@ title: Honeywell Products changepasswd 存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Honeywell Products
 published: '2024-03-01'
 poc: Not yet public

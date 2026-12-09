@@ -3,6 +3,7 @@ title: OpenSSL TLS/DTLS Heartbeat信息泄露漏洞（心脏滴血）
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: ssl
 published: '2024-05-09'
 poc: Not yet public

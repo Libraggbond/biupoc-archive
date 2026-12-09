@@ -3,6 +3,7 @@ title: 云之家智能协同云OA XML实体注入漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: ''
 product: 云之家
 published: '2024-12-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'self-signed-ssl: Self Signed SSL Certificate'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: self-signed-ssl
 published: '2025-08-01'
 poc: Public

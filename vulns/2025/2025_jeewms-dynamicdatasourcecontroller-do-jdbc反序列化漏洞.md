@@ -3,6 +3,7 @@ title: JEEWMS dynamicDataSourceController.do JDBC反序列化漏洞
 cve: ''
 severity: 中危
 type: 反序列化漏洞
+vendor: jeewms
 product: JeeWMS
 published: '2025-02-18'
 poc: Not yet public

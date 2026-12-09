@@ -3,6 +3,7 @@ title: 'jupyterhub-default-login: Jupyterhub - Default Admin Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: jupyter
 product: Jupyterhub
 published: '2025-08-01'
 poc: Public

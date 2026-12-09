@@ -3,6 +3,7 @@ title: 'rconfig-default-login: rConfig - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: rconfig
 product: rConfig
 published: '2025-08-01'
 poc: Public

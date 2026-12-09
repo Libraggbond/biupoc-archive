@@ -3,6 +3,7 @@ title: JeeWMS /rest/../commonController.do 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: jeewms
 product: JeeWMS
 published: '2025-02-28'
 poc: Not yet public

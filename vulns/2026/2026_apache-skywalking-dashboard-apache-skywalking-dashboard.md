@@ -3,6 +3,7 @@ title: 'apache-skywalking-dashboard: Apache SkyWalking - Dashboard'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: apache skywalking dashboard
 published: '2026-05-09'
 poc: Public

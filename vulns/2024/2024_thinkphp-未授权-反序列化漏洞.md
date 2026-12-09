@@ -3,6 +3,7 @@ title: Thinkphp 未授权 反序列化漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: php
 product: PHP
 published: '2024-11-07'
 poc: Not yet public

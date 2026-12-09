@@ -3,6 +3,7 @@ title: Codezips Blood Bank Management System 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Codezips Blood Bank Management System
 published: '2024-12-31'
 poc: Not yet public

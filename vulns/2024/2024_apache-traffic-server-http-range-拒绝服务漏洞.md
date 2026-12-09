@@ -3,6 +3,7 @@ title: Apache Traffic Server HTTP range 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: apache
 product: Apache Traffic Server
 published: '2024-03-14'
 poc: Not yet public

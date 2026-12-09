@@ -3,6 +3,7 @@ title: Packagist microweber prior 反射型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: microweber
 product: Microweber
 published: '2024-02-22'
 poc: Not yet public

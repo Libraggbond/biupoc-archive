@@ -3,6 +3,7 @@ title: Adobe Flash Player 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: adobe
 product: Adobe Flash Player
 published: '2016-11-02'
 poc: Not yet public

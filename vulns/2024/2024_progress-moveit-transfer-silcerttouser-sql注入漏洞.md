@@ -3,6 +3,7 @@ title: Progress MOVEit Transfer SILCertToUser SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Progress MOVEit Transfer
 published: '2024-04-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'redash-installer: Redash Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: redash
 product: Redash Installer
 published: '2025-08-01'
 poc: Public

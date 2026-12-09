@@ -3,6 +3,7 @@ title: 'wp-ninja-tables-lfi: Ninja Tables <4.1.9 - Unauthenticated Arbitrary Fil
 cve: ''
 severity: 高危
 type: ''
+vendor: wpxpo
 product: Ninja Tables
 published: '2025-08-01'
 poc: Public

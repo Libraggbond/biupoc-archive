@@ -3,6 +3,7 @@ title: Ivanti Pulse Connect Secure VPN 存在命令注入漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Ivanti Pulse Connect Secure VPN
 published: '2024-01-14'
 poc: Not yet public

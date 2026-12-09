@@ -3,6 +3,7 @@ title: 'gcloud-gke-shielded-nodes-disabled: GKE Cluster Not Using Shielded Nodes
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke
 published: '2025-08-01'
 poc: Public

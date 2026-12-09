@@ -3,6 +3,7 @@ title: Zoho ManageEngine 多个产品 getNmapInitialOption 函数命令注入漏
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Gin
 published: '2024-05-31'
 poc: Not yet public

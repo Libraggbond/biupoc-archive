@@ -3,6 +3,7 @@ title: Landray-蓝凌-智慧协同平台存在-SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 蓝凌
 product: Landray蓝凌智慧协同平台
 published: '2024-12-18'
 poc: Not yet public

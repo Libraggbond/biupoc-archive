@@ -3,6 +3,7 @@ title: XStream Library ReflectionConverter不安全反序列化漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: xstream_project
 product: XStream
 published: '2024-03-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 天地伟业Easy7 queryRoomName SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2026-04-14'
 poc: Not yet public

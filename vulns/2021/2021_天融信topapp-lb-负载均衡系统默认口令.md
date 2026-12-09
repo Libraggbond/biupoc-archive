@@ -3,6 +3,7 @@ title: 天融信TopApp-LB 负载均衡系统默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 天融信
 product: 天融信TopApp-LB
 published: '2021-10-15'
 poc: Not yet public

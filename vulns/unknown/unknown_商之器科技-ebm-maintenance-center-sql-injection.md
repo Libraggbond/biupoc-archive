@@ -3,6 +3,7 @@ title: 商之器科技 EBM Maintenance Center - SQL injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 商之器科技EBM Maintenance Center
 published: ''
 poc: Not yet public

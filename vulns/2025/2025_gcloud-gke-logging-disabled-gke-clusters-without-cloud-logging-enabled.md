@@ -3,6 +3,7 @@ title: 'gcloud-gke-logging-disabled: GKE Clusters Without Cloud Logging Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke logging disabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'joomla-jvehicles-lfi: Joomla! Component com_sef - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: joomla
 product: Joomla Jvehicles LFI
 published: '2025-08-01'
 poc: Public

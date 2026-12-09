@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本存在ServiceDispatcherServlet反序列化补丁
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2025-07-29'
 poc: Public

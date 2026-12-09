@@ -3,6 +3,7 @@ title: Django MarkdownX 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: djangoproject
 product: Django
 published: '2024-03-19'
 poc: Not yet public

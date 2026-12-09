@@ -3,6 +3,7 @@ title: 'aspnuke-openredirect: ASP-Nuke - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ASP-Nuke
 published: '2025-08-01'
 poc: Public

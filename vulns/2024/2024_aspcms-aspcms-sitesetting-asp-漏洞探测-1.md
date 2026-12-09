@@ -3,6 +3,7 @@ title: ASPCMS AspCms_SiteSetting.asp 漏洞探测 1
 cve: ''
 severity: 高危
 type: Scanner
+vendor: ''
 product: AspCMS
 published: '2024-07-18'
 poc: Not yet public

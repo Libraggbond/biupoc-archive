@@ -3,6 +3,7 @@ title: Enesys客户服务管理平台dwr未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Enesys客户服务管理平台
 published: '2021-10-25'
 poc: Not yet public

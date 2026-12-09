@@ -3,6 +3,7 @@ title: 泛微 OA getLabelByModule SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 泛微
 product: 泛微OA
 published: '2024-07-10'
 poc: Not yet public

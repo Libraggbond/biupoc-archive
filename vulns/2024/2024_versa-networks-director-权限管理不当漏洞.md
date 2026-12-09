@@ -3,6 +3,7 @@ title: Versa Networks Director 权限管理不当漏洞
 cve: ''
 severity: 中危
 type: 越权访问
+vendor: ''
 product: Versa Networks Director
 published: '2024-09-23'
 poc: Not yet public

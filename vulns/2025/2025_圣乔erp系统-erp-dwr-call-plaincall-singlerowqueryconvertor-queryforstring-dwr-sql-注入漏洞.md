@@ -3,6 +3,7 @@ title: 圣乔ERP系统 /erp/dwr/call/plaincall/SingleRowQueryConvertor.queryForS
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 圣乔ERP系统
 published: '2025-02-08'
 poc: Not yet public

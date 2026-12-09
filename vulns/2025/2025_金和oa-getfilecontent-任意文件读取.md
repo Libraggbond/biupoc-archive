@@ -3,6 +3,7 @@ title: 金和OA GetFileContent 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 金和
 product: JinhuaOA
 published: '2025-06-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: TomatoCMS任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: TomatoCMS
 published: '2010-06-15'
 poc: Not yet public

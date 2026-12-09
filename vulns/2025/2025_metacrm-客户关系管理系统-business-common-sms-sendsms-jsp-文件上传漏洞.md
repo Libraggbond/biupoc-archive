@@ -3,6 +3,7 @@ title: MetaCRM 客户关系管理系统 /business/common/sms/sendsms.jsp 文件�
 cve: ''
 severity: 严重
 type: 文件上传,HW-2025,AI
+vendor: ''
 product: MetaCRM
 published: '2025-07-02'
 poc: Not yet public

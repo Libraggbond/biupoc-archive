@@ -3,6 +3,7 @@ title: 'codimd-unauth-file-upload: CodiMD - File Upload'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CodiMD
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'jinja2-oob: Jinja2 - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Jinja2
 published: '2025-08-01'
 poc: Public

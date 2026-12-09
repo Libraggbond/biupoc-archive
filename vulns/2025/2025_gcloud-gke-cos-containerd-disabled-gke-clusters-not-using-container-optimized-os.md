@@ -3,6 +3,7 @@ title: 'gcloud-gke-cos-containerd-disabled: GKE Clusters Not Using Container-Opt
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke cos containerd disabled
 published: '2025-08-01'
 poc: Public

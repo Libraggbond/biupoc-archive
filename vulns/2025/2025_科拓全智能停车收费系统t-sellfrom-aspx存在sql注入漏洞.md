@@ -3,6 +3,7 @@ title: 科拓全智能停车收费系统T_SellFrom.aspx存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 科拓全智能停车收费系统
 published: '2025-03-26'
 poc: Not yet public

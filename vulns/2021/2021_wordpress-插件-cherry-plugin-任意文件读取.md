@@ -3,6 +3,7 @@ title: WordPress 插件'cherry-plugin'任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: wordpress
 product: Gin
 published: '2021-03-24'
 poc: Not yet public

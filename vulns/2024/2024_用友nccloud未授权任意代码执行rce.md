@@ -3,6 +3,7 @@ title: 用友NCCloud未授权任意代码执行RCE
 cve: ''
 severity: 高危
 type: 其他
+vendor: 用友
 product: 用友NC
 published: '2024-07-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hanwang-detect: hanwang-detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: hanwangdetect
 published: '2025-08-01'
 poc: Public

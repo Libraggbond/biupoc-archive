@@ -3,6 +3,7 @@ title: 小羚羊ERP系统存在硬编码 Druid 监控账号密码漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: ''
 published: '2026-10-12'
 poc: Public

@@ -3,6 +3,7 @@ title: 盛達電業路由器- Plaintext Storage of a Password
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 盛達電業路由器
 published: ''
 poc: Not yet public

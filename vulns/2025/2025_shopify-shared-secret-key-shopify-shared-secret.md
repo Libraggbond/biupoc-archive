@@ -3,6 +3,7 @@ title: 'shopify-shared-secret-key: Shopify Shared Secret'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Shopify Shared Secret
 published: '2025-08-01'
 poc: Public

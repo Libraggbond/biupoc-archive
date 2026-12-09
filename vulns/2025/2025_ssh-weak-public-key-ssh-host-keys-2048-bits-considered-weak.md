@@ -3,6 +3,7 @@ title: 'ssh-weak-public-key: SSH Host Keys < 2048 Bits Considered Weak'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ssh
 published: '2025-08-01'
 poc: Public

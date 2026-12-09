@@ -3,6 +3,7 @@ title: 'glodon-oa-msgbroadcastuploadfile-uploadfile: 广联达oa 后台文件上
 cve: ''
 severity: 高危
 type: ''
+vendor: 广联达
 product: 广联达oa
 published: '2025-09-01'
 poc: Not yet public

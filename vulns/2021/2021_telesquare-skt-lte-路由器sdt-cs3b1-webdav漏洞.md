@@ -3,6 +3,7 @@ title: Telesquare SKT LTE 路由器SDT-CS3B1-WebDAV漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: Telesquare SKT LTE
 published: '2021-01-19'
 poc: Not yet public

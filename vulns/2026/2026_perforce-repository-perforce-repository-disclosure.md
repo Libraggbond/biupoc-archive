@@ -3,6 +3,7 @@ title: 'perforce-repository: Perforce Repository Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Perforce Repository
 published: '2026-01-24'
 poc: Public

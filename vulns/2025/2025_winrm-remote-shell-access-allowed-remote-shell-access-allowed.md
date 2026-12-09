@@ -3,6 +3,7 @@ title: 'winrm-remote-shell-access-allowed: Remote Shell Access Allowed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: winrm
 published: '2025-08-01'
 poc: Public

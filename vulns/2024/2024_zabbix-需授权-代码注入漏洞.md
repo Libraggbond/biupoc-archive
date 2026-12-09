@@ -3,6 +3,7 @@ title: Zabbix 需授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: zabbix
 product: Zabbix
 published: '2024-08-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 视联指挥调度平台 invite_one_ptter.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 视联指挥调度平台
 published: '2024-02-20 23:10:23'
 poc: Not yet public

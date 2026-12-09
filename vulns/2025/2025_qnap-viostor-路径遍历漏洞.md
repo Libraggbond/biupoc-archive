@@ -3,6 +3,7 @@ title: QNAP VioStor 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: QNAP VioStor
 published: '2025-09-18 18:08:04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: NginxWebUI runCmd 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Gin
 published: '2023-05-17 12:07:25'
 poc: Not yet public

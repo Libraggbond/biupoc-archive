@@ -3,6 +3,7 @@ title: 信呼OA index.php SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 信呼OA
 published: '2024-08-05'
 poc: Not yet public

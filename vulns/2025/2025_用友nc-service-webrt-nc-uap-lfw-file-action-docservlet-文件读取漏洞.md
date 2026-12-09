@@ -3,6 +3,7 @@ title: 用友NC /service/~webrt/nc.uap.lfw.file.action.DocServlet 文件读取�
 cve: ''
 severity: 高危
 type: 文件读取,两高一弱
+vendor: 用友
 product: 用友NC
 published: '2025-02-08'
 poc: Public

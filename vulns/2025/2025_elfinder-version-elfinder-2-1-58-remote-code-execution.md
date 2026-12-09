@@ -3,6 +3,7 @@ title: 'elfinder-version: elFinder 2.1.58 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: elFinder
 published: '2025-08-01'
 poc: Public

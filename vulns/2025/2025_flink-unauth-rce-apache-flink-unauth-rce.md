@@ -3,6 +3,7 @@ title: 'flink-unauth-rce: Apache Flink Unauth RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Flink
 published: '2025-09-01'
 poc: Not yet public

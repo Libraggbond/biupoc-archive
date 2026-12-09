@@ -3,6 +3,7 @@ title: 远秋医学培训报名系统 ManagerList.aspx 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 远秋医学培训报名系统
 published: '2024-09-03'
 poc: Not yet public

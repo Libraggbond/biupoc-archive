@@ -3,6 +3,7 @@ title: 安美数字酒店宽带运营系统 online_status sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 安美数字酒店宽带运营系统
 published: '2023-12-04'
 poc: Not yet public

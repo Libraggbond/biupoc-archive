@@ -3,6 +3,7 @@ title: 三星Galaxy AppStore Javascript代码执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: 三星Galaxy AppStore
 published: '2024-02-07'
 poc: Not yet public

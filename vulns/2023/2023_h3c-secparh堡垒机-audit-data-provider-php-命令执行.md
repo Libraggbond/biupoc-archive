@@ -3,6 +3,7 @@ title: h3c secparh堡垒机 /audit/data_provider.php 命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: h3c secparh
 published: '2023-10-23 15:18:24'
 poc: Not yet public

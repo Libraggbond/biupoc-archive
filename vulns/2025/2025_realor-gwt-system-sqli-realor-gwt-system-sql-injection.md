@@ -3,6 +3,7 @@ title: 'realor-gwt-system-sqli: Realor GWT System SQL injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Realor GWT System
 published: '2025-08-01'
 poc: Public

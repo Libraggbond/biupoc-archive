@@ -3,6 +3,7 @@ title: PACSOne Server 6.6.2 DICOM Web Viewer-列出目录
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: PACSOne Server DICOM Web Viewer
 published: '2021-01-19'
 poc: Not yet public

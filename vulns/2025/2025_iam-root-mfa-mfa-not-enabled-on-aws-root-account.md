@@ -3,6 +3,7 @@ title: 'iam-root-mfa: MFA not enabled on AWS Root Account'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: iam root mfa
 published: '2025-08-01'
 poc: Public

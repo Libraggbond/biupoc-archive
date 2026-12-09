@@ -3,6 +3,7 @@ title: H2 database Console login.jsp 未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: H2 database Console
 published: '2021-11-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'limesurvey-installer: Limesurvey Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: limesurvey
 product: limesurvey-installer
 published: '2025-08-01'
 poc: Public

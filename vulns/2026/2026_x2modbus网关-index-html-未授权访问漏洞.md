@@ -3,6 +3,7 @@ title: X2Modbus网关 /index.html 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: X2Modbus网关
 published: '2026-01-23'
 poc: Not yet public

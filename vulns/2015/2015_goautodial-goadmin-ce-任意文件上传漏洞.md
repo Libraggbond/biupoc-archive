@@ -3,6 +3,7 @@ title: GoAutoDial GoAdmin CE 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: GoAutoDial GoAdmin CE
 published: '2015-05-13'
 poc: Not yet public

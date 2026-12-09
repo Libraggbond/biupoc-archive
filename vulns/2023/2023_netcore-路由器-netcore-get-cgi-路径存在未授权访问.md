@@ -3,6 +3,7 @@ title: NetCore 路由器 /netcore_get.cgi 路径存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: NetCore
 published: '2023-03-14'
 poc: Not yet public

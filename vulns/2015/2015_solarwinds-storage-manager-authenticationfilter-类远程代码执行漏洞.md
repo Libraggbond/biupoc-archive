@@ -3,6 +3,7 @@ title: SolarWinds Storage Manager‘AuthenticationFilter’类远程代码执行
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: SolarWinds Storage Manager
 published: '2015-07-06'
 poc: Not yet public

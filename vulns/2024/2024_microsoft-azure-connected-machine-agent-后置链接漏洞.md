@@ -3,6 +3,7 @@ title: Microsoft Azure Connected Machine Agent 后置链接漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: microsoft
 product: Azure
 published: '2024-08-17'
 poc: Not yet public

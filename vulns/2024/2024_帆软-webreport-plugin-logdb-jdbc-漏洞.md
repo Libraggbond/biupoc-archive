@@ -3,6 +3,7 @@ title: 帆软 WebReport plugin_logdb JDBC 漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2024-12-10'
 poc: Public

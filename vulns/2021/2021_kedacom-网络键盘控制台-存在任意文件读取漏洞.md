@@ -3,6 +3,7 @@ title: kedacom 网络键盘控制台 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: kedacom
 published: '2021-09-02'
 poc: Not yet public

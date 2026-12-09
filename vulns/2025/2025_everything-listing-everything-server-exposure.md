@@ -3,6 +3,7 @@ title: 'everything-listing: Everything Server Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: voidtools
 product: Everything Server
 published: '2025-08-01'
 poc: Public

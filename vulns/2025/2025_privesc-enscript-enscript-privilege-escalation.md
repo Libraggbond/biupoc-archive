@@ -3,6 +3,7 @@ title: 'privesc-enscript: enscript - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: enscript
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 安达通SJW74系列安全网关和PN-2G安全网关Overall_app.jsp-信�
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: 安达通SJW74系列安全网关PN-2G安全网关
 published: '2021-01-19'
 poc: Not yet public

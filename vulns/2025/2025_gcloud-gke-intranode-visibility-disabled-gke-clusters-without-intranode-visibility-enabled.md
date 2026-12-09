@@ -3,6 +3,7 @@ title: 'gcloud-gke-intranode-visibility-disabled: GKE Clusters Without Intranode
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke
 published: '2025-08-01'
 poc: Public

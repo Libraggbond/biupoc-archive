@@ -3,6 +3,7 @@ title: Apple macOS High Sierra权限提升漏洞（CNVD-2022-15493）
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: apple
 product: Apple macOS High Sierra
 published: '2022-03-01'
 poc: Not yet public

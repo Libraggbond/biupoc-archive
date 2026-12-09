@@ -3,6 +3,7 @@ title: 金叶仪器(山东)有限公司物联网大数据管理平台存在druid
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: apache
 product: ''
 published: '2026-10-26'
 poc: Not yet public

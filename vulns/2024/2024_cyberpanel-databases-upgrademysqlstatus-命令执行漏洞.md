@@ -3,6 +3,7 @@ title: CyberPanel /dataBases/upgrademysqlstatus 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: cyberpanel
 product: CyberPanel
 published: '2024-10-29'
 poc: Public

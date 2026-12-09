@@ -3,6 +3,7 @@ title: Yonyou UFIDA ERP-NC 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: 用友
 product: Yonyou UFIDA ERP NC
 published: '2025-03-26'
 poc: Not yet public

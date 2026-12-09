@@ -3,6 +3,7 @@ title: 'yongyou-grp-u8-smartupload01-fileupload: 用友 GRP u8 SmartUpload01 文
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yongyou grp u8 smartupload01
 published: '2025-09-01'
 poc: Not yet public

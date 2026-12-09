@@ -3,6 +3,7 @@ title: EMC M&R和ViPR SRM 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: EMC M R和ViPR SRM
 published: '2015-01-21'
 poc: Not yet public

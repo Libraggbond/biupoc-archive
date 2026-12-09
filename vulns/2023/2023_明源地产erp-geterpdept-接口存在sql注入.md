@@ -3,6 +3,7 @@ title: 明源地产ERP GetErpDept 接口存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 明源云
 product: 明源地产ERP
 published: '2023-10-07'
 poc: Public

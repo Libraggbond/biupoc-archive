@@ -3,6 +3,7 @@ title: 'wp-wpforms-lite-fpd: WordPress WPForms - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress WPForms
 published: '2026-01-16'
 poc: Public

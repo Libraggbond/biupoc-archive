@@ -3,6 +3,7 @@ title: Centreon 2.2-2.5.2 GetXMLTrapsForVendor-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Centreon
 published: '2021-01-19'
 poc: Not yet public

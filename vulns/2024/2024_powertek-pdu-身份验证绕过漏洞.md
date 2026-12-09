@@ -3,6 +3,7 @@ title: Powertek PDU 身份验证绕过漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: ''
 product: Powertek PDU
 published: '2024-02-22'
 poc: Not yet public

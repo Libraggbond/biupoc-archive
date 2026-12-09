@@ -3,6 +3,7 @@ title: 泛微E-mobile V6 /messageType.do SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,代码执行
+vendor: 泛微
 product: 泛微E-mobile
 published: '2024-07-12'
 poc: Not yet public

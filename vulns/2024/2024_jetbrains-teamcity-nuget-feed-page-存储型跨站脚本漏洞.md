@@ -3,6 +3,7 @@ title: JetBrains TeamCity NuGet Feed Page 存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: jetbrains
 product: JetBrains TeamCity
 published: '2024-02-07'
 poc: Not yet public

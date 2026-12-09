@@ -3,6 +3,7 @@ title: 'yonyou-ufida-cloud-sqli: UFIDA NC Cloud - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou-ufida-cloud-sqli
 published: '2025-08-01'
 poc: Public

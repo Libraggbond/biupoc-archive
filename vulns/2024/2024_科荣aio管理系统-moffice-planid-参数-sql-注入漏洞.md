@@ -3,6 +3,7 @@ title: 科荣AIO管理系统 /moffice planId 参数 SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 科荣AIO
 published: '2024-11-01'
 poc: Not yet public

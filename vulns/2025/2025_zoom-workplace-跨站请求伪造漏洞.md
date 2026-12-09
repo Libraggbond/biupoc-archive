@@ -3,6 +3,7 @@ title: Zoom Workplace 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: ''
 product: Zoom Workplace
 published: '2025-04-11'
 poc: Not yet public

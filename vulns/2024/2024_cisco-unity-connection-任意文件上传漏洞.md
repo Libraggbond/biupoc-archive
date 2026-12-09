@@ -3,6 +3,7 @@ title: Cisco Unity Connection 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: cisco
 product: Cisco Unity Connection
 published: '2024-01-19'
 poc: Not yet public

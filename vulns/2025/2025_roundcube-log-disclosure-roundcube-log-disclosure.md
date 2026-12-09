@@ -3,6 +3,7 @@ title: 'roundcube-log-disclosure: Roundcube Log Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: roundcube
 published: '2025-08-01'
 poc: Public

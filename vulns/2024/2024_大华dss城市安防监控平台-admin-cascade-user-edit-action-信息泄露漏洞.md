@@ -3,6 +3,7 @@ title: 大华DSS城市安防监控平台 /admin/cascade_/user_edit.action 信息
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 大华
 product: 大华DSS城市安防监控平台
 published: '2024-06-14'
 poc: Not yet public

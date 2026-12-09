@@ -3,6 +3,7 @@ title: 'rails-admin-dashboard-exposure: RailsAdmin Dashboard Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RailsAdmin
 published: '2026-02-03'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress plugin Oshine Modules 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: wordpress
 product: Oshine Modules
 published: '2025-02-19'
 poc: Not yet public

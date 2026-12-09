@@ -3,6 +3,7 @@ title: 'huatiandongli-myhttpservlet-fileupload: 华天动力 MyHttpServlet 任�
 cve: ''
 severity: 高危
 type: ''
+vendor: 华天动力
 product: 华天动力MyHttpServlet
 published: '2025-08-01'
 poc: Public

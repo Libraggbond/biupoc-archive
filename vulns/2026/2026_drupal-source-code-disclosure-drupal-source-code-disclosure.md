@@ -3,6 +3,7 @@ title: 'drupal-source-code-disclosure: Drupal - Source Code Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: drupal
 product: drupal
 published: '2026-01-24'
 poc: Public

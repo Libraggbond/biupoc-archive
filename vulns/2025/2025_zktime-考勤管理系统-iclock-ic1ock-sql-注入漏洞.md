@@ -3,6 +3,7 @@ title: ZKTime 考勤管理系统 /iclock/ic1ock SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,AI,HW-2025
+vendor: ''
 product: ZKTime考勤管理系统
 published: '2025-07-08'
 poc: Not yet public

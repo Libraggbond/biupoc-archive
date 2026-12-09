@@ -3,6 +3,7 @@ title: 月子护理ERP管理平台 UploadHandler 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 月子护理ERP管理平台
 published: '2024-12-24'
 poc: Not yet public

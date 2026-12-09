@@ -3,6 +3,7 @@ title: PHP‘__wakeup()’远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: php
 product: PHP
 published: '2016-09-12'
 poc: Not yet public

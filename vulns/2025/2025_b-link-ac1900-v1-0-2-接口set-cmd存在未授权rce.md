@@ -3,6 +3,7 @@ title: B-LINK AC1900 V1.0.2 接口set_cmd存在未授权RCE
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: ''
 product: B-LINK AC1900 V1.0.2
 published: '2025-04-07'
 poc: Not yet public

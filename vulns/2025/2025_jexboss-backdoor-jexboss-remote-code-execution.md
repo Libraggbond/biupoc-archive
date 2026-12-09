@@ -3,6 +3,7 @@ title: 'jexboss-backdoor: JexBoss - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: JexBoss
 published: '2025-08-01'
 poc: Public

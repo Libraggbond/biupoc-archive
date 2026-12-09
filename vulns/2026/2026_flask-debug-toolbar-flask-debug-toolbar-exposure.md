@@ -3,6 +3,7 @@ title: 'flask-debug-toolbar: Flask Debug Toolbar - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Flask Debug Toolbar
 published: '2026-01-24'
 poc: Public

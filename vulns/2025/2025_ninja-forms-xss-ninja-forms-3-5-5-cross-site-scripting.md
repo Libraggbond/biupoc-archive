@@ -3,6 +3,7 @@ title: 'ninja-forms-xss: Ninja Forms < 3.5.5 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ninjaforms
 product: Ninja Forms
 published: '2025-08-01'
 poc: Public

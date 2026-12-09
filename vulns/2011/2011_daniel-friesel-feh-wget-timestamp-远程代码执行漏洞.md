@@ -3,6 +3,7 @@ title: Daniel Friesel feh '--wget-timestamp'远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: feh
 published: '2011-05-27'
 poc: Not yet public

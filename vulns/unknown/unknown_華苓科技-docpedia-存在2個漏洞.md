@@ -3,6 +3,7 @@ title: 華苓科技｜Docpedia - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 華苓科技Docpedia
 published: ''
 poc: Not yet public

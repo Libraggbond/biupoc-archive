@@ -3,6 +3,7 @@ title: 'next-js-cache-poisoning: Next.js Cache Poisoning'
 cve: ''
 severity: 高危
 type: ''
+vendor: vercel
 product: next js cache poisoning
 published: '2025-08-01'
 poc: Public

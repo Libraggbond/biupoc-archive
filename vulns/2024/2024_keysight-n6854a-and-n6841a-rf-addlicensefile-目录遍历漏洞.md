@@ -3,6 +3,7 @@ title: KeySight N6854A and N6841A RF addLicenseFile 目录遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: KeySight N6854A and N6841A
 published: '2024-02-22'
 poc: Not yet public

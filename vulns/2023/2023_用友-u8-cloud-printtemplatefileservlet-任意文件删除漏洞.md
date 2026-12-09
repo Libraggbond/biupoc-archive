@@ -3,6 +3,7 @@ title: 用友 U8 Cloud PrintTemplateFileServlet 任意文件删除漏洞
 cve: ''
 severity: 严重
 type: 文件删除
+vendor: 用友
 product: 用友U8 Cloud
 published: '2023-07-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Cisco Common Services Devices Center 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: cisco
 product: Cisco Common Services Devices Center
 published: '2024-04-26'
 poc: Not yet public

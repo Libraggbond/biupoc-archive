@@ -3,6 +3,7 @@ title: 用友U8 CRM /lead/leadconversion.php SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友U8 CRM
 published: '2025-12-05'
 poc: Not yet public

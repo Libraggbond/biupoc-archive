@@ -3,6 +3,7 @@ title: 宏景 eHR fileDownLoad SQL注入漏洞 2
 cve: ''
 severity: 中危
 type: Injection
+vendor: 宏景
 product: 宏景eHR
 published: '2024-02-29'
 poc: Not yet public

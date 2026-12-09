@@ -3,6 +3,7 @@ title: 'webmin-default-login: Webmin - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: webmin
 product: Webmin
 published: '2025-08-01'
 poc: Public

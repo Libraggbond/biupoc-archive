@@ -3,6 +3,7 @@ title: USDTAdmin收费管理系统 get_trc20 任意文件写入漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: USDTAdmin收费管理系统
 published: '2024-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Veeam Backup and Replication身份验证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: Veeam Backup and Replication
 published: '2024-03-29'
 poc: Not yet public

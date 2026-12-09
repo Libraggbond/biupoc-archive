@@ -3,6 +3,7 @@ title: 'tamronos-rce: TamronOS IPTV/VOD - Remote Command Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: tamronos
 product: TamronOS IPTV VOD
 published: '2025-08-01'
 poc: Public

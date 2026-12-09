@@ -3,6 +3,7 @@ title: 'royalevent-stored-xss: Royal Event Management System - Stored Cross-Site
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Royal Event Management System
 published: '2025-08-01'
 poc: Public

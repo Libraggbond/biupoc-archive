@@ -3,6 +3,7 @@ title: 泛微OA E-Cology /messager/users.data 信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄露,两高一弱
+vendor: 泛微
 product: 泛微OA
 published: '2024-09-20'
 poc: Not yet public

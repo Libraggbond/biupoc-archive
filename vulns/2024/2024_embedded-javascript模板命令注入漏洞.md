@@ -3,6 +3,7 @@ title: Embedded JavaScript模板命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Java
 published: '2024-02-22'
 poc: Not yet public

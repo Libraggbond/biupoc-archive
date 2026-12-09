@@ -3,6 +3,7 @@ title: 'openfire-setup: Openfire Setup - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: igniterealtime
 product: openfire
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 泛微E-Cology9 ModeDateService 前台SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微E-Cology9
 published: '2024-08-22'
 poc: Not yet public

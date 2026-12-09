@@ -3,6 +3,7 @@ title: 安捷Coral物联网管控平台任意用户密码重置漏洞
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: ''
 product: 安捷Coral
 published: '2024-11-01'
 poc: Not yet public

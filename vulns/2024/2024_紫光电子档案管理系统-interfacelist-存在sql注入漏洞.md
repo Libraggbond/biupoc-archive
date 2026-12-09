@@ -3,6 +3,7 @@ title: 紫光电子档案管理系统 InterfaceList 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 紫光
 product: 紫光电子档案管理系统InterfaceList
 published: '2024-11-20'
 poc: Not yet public

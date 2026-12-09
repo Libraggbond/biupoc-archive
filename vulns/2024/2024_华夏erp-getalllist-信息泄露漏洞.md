@@ -3,6 +3,7 @@ title: 华夏ERP getAllList 信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: 华夏ERP
 published: '2024-02-29'
 poc: Not yet public

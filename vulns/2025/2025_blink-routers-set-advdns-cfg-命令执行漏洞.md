@@ -3,6 +3,7 @@ title: BLINK routers set_AdvDns_cfg 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: BLINK routers
 published: '2025-09-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 银达云创 智慧校园管理系统 FileUpAd.aspx 未授权 任意文�
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: 智慧校园管理系统
 published: '2024-08-15'
 poc: Public

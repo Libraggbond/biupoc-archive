@@ -3,6 +3,7 @@ title: 灵当CRM UploadExcel.php 任意文件删除漏洞
 cve: ''
 severity: 高危
 type: 文件删除
+vendor: 灵当
 product: 灵当CRM
 published: '2024-12-06'
 poc: Not yet public

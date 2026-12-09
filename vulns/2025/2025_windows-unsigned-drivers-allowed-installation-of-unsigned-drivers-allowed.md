@@ -3,6 +3,7 @@ title: 'windows-unsigned-drivers-allowed: Installation of Unsigned Drivers Allow
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: windows
 published: '2025-08-01'
 poc: Public

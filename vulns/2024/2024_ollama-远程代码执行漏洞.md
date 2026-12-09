@@ -3,6 +3,7 @@ title: Ollama 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ollama
 product: Ollama
 published: '2024-06-14'
 poc: Not yet public

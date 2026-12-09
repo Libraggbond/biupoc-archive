@@ -3,6 +3,7 @@ title: JeePlus快速开发平台 validateMobileExist接口 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeeplus
 product: JeePlus
 published: '2024-03-07'
 poc: Not yet public

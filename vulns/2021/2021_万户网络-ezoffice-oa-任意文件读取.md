@@ -3,6 +3,7 @@ title: 万户网络 ezOffice OA 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 万户
 product: ezOffice OA
 published: '2021-09-23'
 poc: Not yet public

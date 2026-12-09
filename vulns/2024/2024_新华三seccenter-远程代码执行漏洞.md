@@ -3,6 +3,7 @@ title: 新华三SecCenter 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 新华三SecCenter
 published: '2024-09-26'
 poc: Not yet public

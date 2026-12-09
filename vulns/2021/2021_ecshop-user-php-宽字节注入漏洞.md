@@ -3,6 +3,7 @@ title: ECShop user.php-宽字节注入漏洞
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: ''
 product: SHOP++
 published: '2021-01-19'
 poc: Not yet public

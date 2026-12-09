@@ -3,6 +3,7 @@ title: WWBN AVideo image403.php页面错误信息跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wwbn
 product: AVideo
 published: '2024-02-22'
 poc: Not yet public

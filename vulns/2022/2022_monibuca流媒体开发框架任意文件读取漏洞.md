@@ -3,6 +3,7 @@ title: Monibuca流媒体开发框架任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Monibuca
 published: '2022-09-16'
 poc: Not yet public

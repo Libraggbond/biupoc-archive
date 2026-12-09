@@ -3,6 +3,7 @@ title: 'jeecg-boot-unauth: Jeecg Boot Unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: jeecg
 product: jeecg boot
 published: '2025-08-01'
 poc: Public

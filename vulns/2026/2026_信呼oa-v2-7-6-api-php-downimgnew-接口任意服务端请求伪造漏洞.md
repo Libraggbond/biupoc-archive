@@ -3,6 +3,7 @@ title: 信呼oa v2.7.6 api.php downimgnew 接口任意服务端请求伪造漏�
 cve: ''
 severity: 低危
 type: SSRF
+vendor: ''
 product: ''
 published: '2026-08-13'
 poc: Not yet public

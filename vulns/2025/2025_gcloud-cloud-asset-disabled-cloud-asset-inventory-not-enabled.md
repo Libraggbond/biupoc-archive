@@ -3,6 +3,7 @@ title: 'gcloud-cloud-asset-disabled: Cloud Asset Inventory Not Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud cloud asset disabled
 published: '2025-08-01'
 poc: Public

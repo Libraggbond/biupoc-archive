@@ -3,6 +3,7 @@ title: WordPress plugin HT Conctact Form 7 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: HT Contact Form 7
 published: '2025-01-27'
 poc: Not yet public

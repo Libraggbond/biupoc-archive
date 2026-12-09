@@ -3,6 +3,7 @@ title: WordPress JS Support Ticket 插件任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: wordpress
 product: WordPress
 published: '2024-04-26'
 poc: Not yet public

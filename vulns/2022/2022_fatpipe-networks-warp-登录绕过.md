@@ -3,6 +3,7 @@ title: FatPipe Networks WARP 登录绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: FatPipe Networks WARP
 published: '2022-10-08'
 poc: Not yet public

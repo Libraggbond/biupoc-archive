@@ -3,6 +3,7 @@ title: 科威資訊 企業旅遊管理系統 - Reflected XSS
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 科威資訊 企業旅遊管理系統
 published: ''
 poc: Not yet public

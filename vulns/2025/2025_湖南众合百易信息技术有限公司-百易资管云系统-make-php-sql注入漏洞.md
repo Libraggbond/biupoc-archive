@@ -3,6 +3,7 @@ title: 湖南众合百易信息技术有限公司-百易资管云系统-make.php
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 百易
 product: 百易资管云系统
 published: '2025-04-15'
 poc: Not yet public

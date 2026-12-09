@@ -3,6 +3,7 @@ title: OpenMediaVault /rpc.php 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: openmediavault
 product: OpenMediaVault
 published: '2026-02-28'
 poc: Public

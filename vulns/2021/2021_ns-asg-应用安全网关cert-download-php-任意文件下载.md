@@ -3,6 +3,7 @@ title: NS-ASG 应用安全网关cert_download.php-任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: NS-ASG应用安全网关
 published: '2021-01-19'
 poc: Not yet public

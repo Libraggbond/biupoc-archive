@@ -3,6 +3,7 @@ title: 华德安-移动执法综合管理平台 timeSyn 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 华德安
 published: '2024-12-04 14:26:45'
 poc: Not yet public

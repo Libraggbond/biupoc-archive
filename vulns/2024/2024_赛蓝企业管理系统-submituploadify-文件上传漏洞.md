@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统 SubmitUploadify 文件上传漏洞
 cve: ''
 severity: 严重
 type: HW-2024,文件上传
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-08-09'
 poc: Not yet public

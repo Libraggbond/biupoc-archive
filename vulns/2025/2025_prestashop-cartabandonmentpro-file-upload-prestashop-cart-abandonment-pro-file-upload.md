@@ -3,6 +3,7 @@ title: 'prestashop-cartabandonmentpro-file-upload: Prestashop Cart Abandonment P
 cve: ''
 severity: 高危
 type: ''
+vendor: apollotheme
 product: prestashop
 published: '2025-08-01'
 poc: Public

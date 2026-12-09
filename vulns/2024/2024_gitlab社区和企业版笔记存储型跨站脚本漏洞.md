@@ -3,6 +3,7 @@ title: GitLab社区和企业版笔记存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: gitlab
 product: GitLab
 published: '2024-02-22'
 poc: Not yet public

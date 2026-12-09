@@ -3,6 +3,7 @@ title: D-Link NAS设备 /cgi-bin/sc_mgr.cgi 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: dlink
 product: D-Link
 published: '2024-11-29'
 poc: Not yet public

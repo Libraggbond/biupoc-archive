@@ -3,6 +3,7 @@ title: foxcms /index.php/plus/Access/stat 服务器端请求伪造漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: ''
 product: foxcms
 published: '2026-03-13'
 poc: Not yet public

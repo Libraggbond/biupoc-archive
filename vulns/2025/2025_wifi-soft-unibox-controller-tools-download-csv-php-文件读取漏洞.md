@@ -3,6 +3,7 @@ title: Wifi-soft UniBox controller /tools/download_csv.php 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: ''
 product: Wifi-soft UniBox
 published: '2025-07-02'
 poc: Not yet public

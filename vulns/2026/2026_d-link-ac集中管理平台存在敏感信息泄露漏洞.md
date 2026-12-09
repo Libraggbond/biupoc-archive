@@ -3,6 +3,7 @@ title: D-Link AC集中管理平台存在敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: d-link
 product: D-Link AC集中管理平台
 published: '2026-04-03'
 poc: Not yet public

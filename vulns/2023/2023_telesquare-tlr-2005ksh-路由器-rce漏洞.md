@@ -3,6 +3,7 @@ title: Telesquare TLR-2005Ksh 路由器 RCE漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: telesquare
 product: Telesquare TLR-2005KSH
 published: '2023-11-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 万户-ezEIP /member/success.aspx 存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 万户
 product: 万huezEIP
 published: '2024-04-09'
 poc: Not yet public

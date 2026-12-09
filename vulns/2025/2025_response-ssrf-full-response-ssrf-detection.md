@@ -3,6 +3,7 @@ title: 'response-ssrf: Full Response SSRF Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: response-ssrf
 published: '2025-08-01'
 poc: Public

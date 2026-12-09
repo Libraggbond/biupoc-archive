@@ -3,6 +3,7 @@ title: 新华通工程质量检测试验中心网上委托系统DskToolsUpImage.
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 新华通工程质量检测试验中心网上委托系统
 published: '2022-04-15'
 poc: Not yet public

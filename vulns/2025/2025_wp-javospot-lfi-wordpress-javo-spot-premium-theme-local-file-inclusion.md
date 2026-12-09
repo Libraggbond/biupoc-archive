@@ -3,6 +3,7 @@ title: 'wp-javospot-lfi: WordPress Javo Spot Premium Theme - Local File Inclusio
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Javo Spot Premium Theme
 published: '2025-08-01'
 poc: Public

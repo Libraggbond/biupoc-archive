@@ -3,6 +3,7 @@ title: Microweber HTML注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: microweber
 product: Microweber
 published: '2024-02-22'
 poc: Not yet public

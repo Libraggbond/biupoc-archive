@@ -3,6 +3,7 @@ title: Flask（Jinja2） 服务端模板注入漏洞
 cve: ''
 severity: 低危
 type: 远程命令执行
+vendor: ''
 product: Flask
 published: '2021-08-31'
 poc: Not yet public

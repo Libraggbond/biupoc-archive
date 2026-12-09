@@ -3,6 +3,7 @@ title: Tenda Devices PPPOEPassword 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda Devices
 published: '2024-08-07'
 poc: Not yet public

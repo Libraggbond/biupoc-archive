@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统findFileServerPage存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-09-03'
 poc: Not yet public

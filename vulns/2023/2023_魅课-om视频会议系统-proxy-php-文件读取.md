@@ -3,6 +3,7 @@ title: 魅课 OM视频会议系统-proxy.php-文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: OM视频会议系统
 published: '2023-09-11'
 poc: Not yet public

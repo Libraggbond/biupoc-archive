@@ -3,6 +3,7 @@ title: 佰鼎OA /ReportCenter/FangAnManage.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 佰鼎OA
 published: '2023-09-08'
 poc: Not yet public

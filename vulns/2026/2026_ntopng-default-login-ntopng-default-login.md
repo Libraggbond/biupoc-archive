@@ -3,6 +3,7 @@ title: 'ntopng-default-login: ntopng - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ntop
 product: ntopng
 published: '2026-03-25'
 poc: Public

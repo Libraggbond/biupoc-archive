@@ -3,6 +3,7 @@ title: 网动云视讯平台 meetingShow!downloadDocument.action 任意文件读
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 网动云视讯平台
 published: '2024-05-10'
 poc: Not yet public

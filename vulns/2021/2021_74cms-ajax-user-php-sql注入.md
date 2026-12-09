@@ -3,6 +3,7 @@ title: 74CMS-ajax_user.php-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 74cms
 product: 74CMS
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-inno-csp-bypass: Content-Security-Policy Bypass - Azure Inno'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Inno
 published: '2025-08-01'
 poc: Public

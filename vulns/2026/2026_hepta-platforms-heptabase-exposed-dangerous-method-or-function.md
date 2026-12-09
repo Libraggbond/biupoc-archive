@@ -3,6 +3,7 @@ title: Hepta Platforms｜Heptabase - Exposed Dangerous Method or Function
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Heptabase
 published: '2026-06-12'
 poc: Not yet public

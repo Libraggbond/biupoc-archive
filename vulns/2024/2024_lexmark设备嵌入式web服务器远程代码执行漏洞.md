@@ -3,6 +3,7 @@ title: Lexmark设备嵌入式Web服务器远程代码执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 设备嵌入式Web服务器
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'unauth-mulesoft-dataweave: MuleSoft DataWeave Interactive Learning Envir
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MuleSoft DataWeave
 published: '2026-06-17'
 poc: Public

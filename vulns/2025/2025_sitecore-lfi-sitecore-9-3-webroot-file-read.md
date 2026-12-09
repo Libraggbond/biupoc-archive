@@ -3,6 +3,7 @@ title: 'sitecore-lfi: Sitecore 9.3 - Webroot File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Sitecore 9.3
 published: '2025-08-01'
 poc: Public

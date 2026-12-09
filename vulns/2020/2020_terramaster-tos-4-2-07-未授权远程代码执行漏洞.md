@@ -3,6 +3,7 @@ title: TerraMaster TOS < 4.2.07 未授权远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: terra-master
 product: TerraMaster TOS
 published: '2020-12-24'
 poc: Not yet public

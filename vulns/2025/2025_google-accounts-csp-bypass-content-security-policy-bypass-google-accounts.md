@@ -3,6 +3,7 @@ title: 'google-accounts-csp-bypass: Content-Security-Policy Bypass - Google Acco
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: google-accounts
 published: '2025-08-01'
 poc: Public

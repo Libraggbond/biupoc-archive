@@ -3,6 +3,7 @@ title: 'CNVD-2024-38747: Zhejiang Dahua Smart Cloud Gateway Registration Platfor
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: Zhejiang Dahua Smart Cloud Gateway Registration Platform
 published: '2025-08-01'
 poc: Public

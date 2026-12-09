@@ -3,6 +3,7 @@ title: 'google-clients1-csp-bypass: Content-Security-Policy Bypass - Google Clie
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: google-clients1
 published: '2025-08-01'
 poc: Public

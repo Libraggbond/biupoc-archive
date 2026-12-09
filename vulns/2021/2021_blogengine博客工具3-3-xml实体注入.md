@@ -3,6 +3,7 @@ title: BlogEngine博客工具3.3-XML实体注入
 cve: ''
 severity: 中危
 type: XML注入
+vendor: ''
 product: Gin
 published: '2021-01-19'
 poc: Not yet public

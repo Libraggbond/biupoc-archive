@@ -3,6 +3,7 @@ title: 智石开PLM系统 /services/MessageService 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露,AI,两高一弱2025
+vendor: ''
 product: 智石开PLM系统
 published: '2025-07-10'
 poc: Not yet public

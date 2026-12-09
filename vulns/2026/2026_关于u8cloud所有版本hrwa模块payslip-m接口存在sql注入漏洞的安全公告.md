@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本hrwa模块payslip.m接口存在SQL注入漏洞�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-11-04'
 poc: Not yet public

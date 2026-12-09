@@ -3,6 +3,7 @@ title: 云网oa WXCallBack 存在xxe漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: ''
 product: yunwang oa WXCallBack
 published: '2025-02-18'
 poc: Not yet public

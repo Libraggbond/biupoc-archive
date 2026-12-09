@@ -3,6 +3,7 @@ title: 'CNVD-2021-15822: ShopXO Download File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: shopxo
 product: ShopXO
 published: '2025-08-01'
 poc: Public

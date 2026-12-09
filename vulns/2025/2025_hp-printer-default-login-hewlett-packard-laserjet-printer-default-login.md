@@ -3,6 +3,7 @@ title: 'hp-printer-default-login: Hewlett Packard LaserJet Printer - Default Log
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hewlett Packard LaserJet Printer
 published: '2025-08-01'
 poc: Public

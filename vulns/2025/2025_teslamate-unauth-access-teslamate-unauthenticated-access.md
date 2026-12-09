@@ -3,6 +3,7 @@ title: 'teslamate-unauth-access: TeslaMate - Unauthenticated Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: teslamate_project
 product: TeslaMate
 published: '2025-08-01'
 poc: Public

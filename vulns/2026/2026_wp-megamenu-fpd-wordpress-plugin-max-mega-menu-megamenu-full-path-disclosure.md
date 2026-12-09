@@ -3,6 +3,7 @@ title: 'wp-megamenu-fpd: WordPress Plugin Max Mega Menu (megamenu) - Full Path D
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Plugin Max Mega Menu
 published: '2026-01-08'
 poc: Public

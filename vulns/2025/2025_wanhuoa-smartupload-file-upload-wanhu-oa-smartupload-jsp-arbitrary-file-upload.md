@@ -3,6 +3,7 @@ title: 'wanhuoa-smartupload-file-upload: Wanhu OA smartUpload.jsp - Arbitrary Fi
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: Wanhu OA
 published: '2025-08-01'
 poc: Public

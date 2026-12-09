@@ -3,6 +3,7 @@ title: 'coremail-config-disclosure: Coremail - Config Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Coremail
 published: '2025-08-01'
 poc: Public

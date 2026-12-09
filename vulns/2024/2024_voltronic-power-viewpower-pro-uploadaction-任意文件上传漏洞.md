@@ -3,6 +3,7 @@ title: Voltronic Power ViewPower Pro UpLoadAction 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: Voltronic Power ViewPower Pro
 published: '2024-06-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ftp-access-control-check: FTP Access Control Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: FTP
 published: '2025-08-01'
 poc: Public

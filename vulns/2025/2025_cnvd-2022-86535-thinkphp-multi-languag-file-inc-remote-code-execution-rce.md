@@ -3,6 +3,7 @@ title: 'CNVD-2022-86535: ThinkPHP Multi Languag - File Inc & Remote Code Executi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ThinkPHP Multi Languag
 published: '2025-08-01'
 poc: Public

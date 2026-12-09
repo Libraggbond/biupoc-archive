@@ -3,6 +3,7 @@ title: 锐捷 EWEB /ddi/server/common.php 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,AI
+vendor: 锐捷
 product: 锐捷EWEB
 published: '2025-05-23'
 poc: Not yet public

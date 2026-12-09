@@ -3,6 +3,7 @@ title: 'drupal7-elfinder-rce: Drupal 7 Elfinder - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: drupal
 product: Drupal 7 Elfinder
 published: '2025-08-01'
 poc: Public

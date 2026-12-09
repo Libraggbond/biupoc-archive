@@ -3,6 +3,7 @@ title: tpAdmin命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: yuan1994
 product: tpAdmin
 published: '2021-06-01'
 poc: Not yet public

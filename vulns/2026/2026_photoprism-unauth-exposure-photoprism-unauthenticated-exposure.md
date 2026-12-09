@@ -3,6 +3,7 @@ title: 'photoprism-unauth-exposure: PhotoPrism - Unauthenticated Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: photoprism
 product: PhotoPrism
 published: '2026-04-09'
 poc: Public

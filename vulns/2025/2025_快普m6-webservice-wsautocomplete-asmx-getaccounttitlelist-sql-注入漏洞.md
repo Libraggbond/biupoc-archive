@@ -3,6 +3,7 @@ title: 快普M6 /WebService/wsAutoComplete.asmx/GetAccountTitleList SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 快普M6
 published: '2025-08-21'
 poc: Not yet public

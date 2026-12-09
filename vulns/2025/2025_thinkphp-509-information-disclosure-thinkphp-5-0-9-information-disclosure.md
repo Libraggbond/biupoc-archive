@@ -3,6 +3,7 @@ title: 'thinkphp-509-information-disclosure: ThinkPHP 5.0.9 Information Disclosu
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ThinkPHP
 published: '2025-08-01'
 poc: Public

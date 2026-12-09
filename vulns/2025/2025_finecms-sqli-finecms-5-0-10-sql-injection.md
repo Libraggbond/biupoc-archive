@@ -3,6 +3,7 @@ title: 'finecms-sqli: FineCMS 5.0.10 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: finecms
 product: FineCMS
 published: '2025-08-01'
 poc: Public

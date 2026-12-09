@@ -3,6 +3,7 @@ title: 华天动力-OA8000 MyHttpServlet 文件 reportFile 参数文件上传漏
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 华天动力
 product: 华天动力OA8000
 published: '2023-07-06'
 poc: Not yet public

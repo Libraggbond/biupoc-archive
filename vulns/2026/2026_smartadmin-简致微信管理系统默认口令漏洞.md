@@ -3,6 +3,7 @@ title: Smartadmin 简致微信管理系统默认口令漏洞
 cve: ''
 severity: 中危
 type: 两高一弱2025,默认口令
+vendor: ''
 product: Smartadmin简致微信管理系统
 published: '2026-01-05'
 poc: Not yet public

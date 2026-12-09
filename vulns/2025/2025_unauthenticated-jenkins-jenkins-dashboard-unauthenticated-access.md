@@ -3,6 +3,7 @@ title: 'unauthenticated-jenkins: Jenkins Dashboard - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: jenkins
 product: jenkins
 published: '2025-08-01'
 poc: Public

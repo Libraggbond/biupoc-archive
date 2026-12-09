@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本ILogin3Service接口存在SQL注入漏洞的安�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2026-03-04'
 poc: Not yet public

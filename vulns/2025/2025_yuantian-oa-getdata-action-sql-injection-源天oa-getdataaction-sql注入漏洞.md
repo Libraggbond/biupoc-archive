@@ -3,6 +3,7 @@ title: 'yuantian-oa-getdata-action-sql-injection: 源天OA GetDataAction SQL注�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: yuantian oa getdata action sql injection
 published: '2025-08-01'
 poc: Public

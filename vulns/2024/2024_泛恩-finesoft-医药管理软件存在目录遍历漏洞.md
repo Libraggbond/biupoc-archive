@@ -3,6 +3,7 @@ title: 泛恩(FineSoft)医药管理软件存在目录遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: FineSoft
 published: '2024-10-16'
 poc: Not yet public

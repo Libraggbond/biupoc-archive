@@ -3,6 +3,7 @@ title: 致远OA fileUpload.do 权限绕过致文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 致远
 product: 致远OA
 published: '2024-06-05'
 poc: Not yet public

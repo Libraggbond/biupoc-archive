@@ -3,6 +3,7 @@ title: Splunk Enterprise Data Model存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: splunk
 product: Splunk
 published: '2024-02-22'
 poc: Not yet public

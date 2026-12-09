@@ -3,6 +3,7 @@ title: 宝兰德 BES 管理控制台 EJB 协议反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 宝兰德BES
 published: '2024-08-15'
 poc: Public

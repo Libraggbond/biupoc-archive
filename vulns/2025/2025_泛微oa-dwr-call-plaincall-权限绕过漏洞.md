@@ -3,6 +3,7 @@ title: 泛微OA /dwr/call/plaincall/ 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: 泛微
 product: 泛微OA
 published: '2025-09-19'
 poc: Not yet public

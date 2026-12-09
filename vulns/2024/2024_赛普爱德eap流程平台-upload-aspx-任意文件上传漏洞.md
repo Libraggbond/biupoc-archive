@@ -3,6 +3,7 @@ title: 赛普爱德EAP流程平台 Upload.aspx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 赛普爱德EAP流程平台
 published: '2024-11-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: H3C ER Series 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: H3C ER Series
 published: '2023-09-26'
 poc: Not yet public

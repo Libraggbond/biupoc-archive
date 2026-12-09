@@ -3,6 +3,7 @@ title: Array.pop中Type混淆导致代码执行漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: ''
 product: Array.pop
 published: '2019-07-23'
 poc: Not yet public

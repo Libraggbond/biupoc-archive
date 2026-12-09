@@ -3,6 +3,7 @@ title: 多款Emerson Process Management RTUs产品任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Emerson Process Management RTUs
 published: '2013-10-03'
 poc: Not yet public

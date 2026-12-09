@@ -3,6 +3,7 @@ title: Microsoft OneNote 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft OneNote
 published: '2014-08-13'
 poc: Not yet public

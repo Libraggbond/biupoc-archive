@@ -3,6 +3,7 @@ title: sober 融媒体信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: sober
 published: '2023-11-15'
 poc: Not yet public

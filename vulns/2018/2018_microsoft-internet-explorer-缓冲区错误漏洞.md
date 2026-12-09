@@ -3,6 +3,7 @@ title: Microsoft Internet Explorer 缓冲区错误漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: windows_rt_8.1
 published: '2018-12-12'
 poc: Not yet public

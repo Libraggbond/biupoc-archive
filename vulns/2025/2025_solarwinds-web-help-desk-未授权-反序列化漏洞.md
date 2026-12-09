@@ -3,6 +3,7 @@ title: SolarWinds Web Help Desk 未授权 反序列化漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: solarwinds
 product: SolarWinds Web Help Desk
 published: '2025-09-24'
 poc: Not yet public

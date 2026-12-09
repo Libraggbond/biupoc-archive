@@ -3,6 +3,7 @@ title: 好视通云会议 Roominfo SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 好视通云会议
 published: '2025-05-26'
 poc: Not yet public

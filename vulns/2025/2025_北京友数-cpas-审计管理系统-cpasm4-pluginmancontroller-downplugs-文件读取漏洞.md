@@ -3,6 +3,7 @@ title: 北京友数 CPAS 审计管理系统 /cpasm4/plugInManController/downPlug
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 北京友数
 published: '2025-05-16'
 poc: Not yet public

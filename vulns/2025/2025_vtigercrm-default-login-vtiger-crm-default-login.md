@@ -3,6 +3,7 @@ title: 'vtigercrm-default-login: Vtiger CRM - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Vtiger CRM
 published: '2025-11-21'
 poc: Public

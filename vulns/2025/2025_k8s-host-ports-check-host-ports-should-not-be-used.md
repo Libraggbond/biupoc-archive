@@ -3,6 +3,7 @@ title: 'k8s-host-ports-check: Host ports should not be used'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s
 published: '2025-08-01'
 poc: Public

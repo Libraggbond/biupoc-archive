@@ -3,6 +3,7 @@ title: 'apache-apollo-default-login: Apache Apollo - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Apollo
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 好视通视频会议平台 /dbbackup/adminMgr/download.jsp 路径存在�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 好视通视频会议平台
 published: '2024-02-26'
 poc: Public

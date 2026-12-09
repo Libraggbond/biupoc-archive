@@ -3,6 +3,7 @@ title: 'epp-server-lfi: EPP Server - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EPP Server
 published: '2025-08-01'
 poc: Public

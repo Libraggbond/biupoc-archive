@@ -3,6 +3,7 @@ title: WordPress plugin MD Custom content after or before of post 跨站请求�
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: WordPress
 published: '2025-01-18'
 poc: Not yet public

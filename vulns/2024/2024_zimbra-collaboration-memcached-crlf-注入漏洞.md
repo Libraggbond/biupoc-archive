@@ -3,6 +3,7 @@ title: Zimbra Collaboration Memcached CRLF 注入漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: zimbra
 product: Zimbra
 published: '2024-02-22'
 poc: Not yet public

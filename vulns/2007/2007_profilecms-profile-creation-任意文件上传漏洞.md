@@ -3,6 +3,7 @@ title: ProfileCMS Profile Creation 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: ProfileCMS
 published: '2007-10-31'
 poc: Not yet public

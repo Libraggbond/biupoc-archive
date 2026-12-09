@@ -3,6 +3,7 @@ title: 通达OA /gateway/? 反序列化代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码执行,两高一弱
+vendor: 通达
 product: 通达OA
 published: '2024-08-16'
 poc: Not yet public

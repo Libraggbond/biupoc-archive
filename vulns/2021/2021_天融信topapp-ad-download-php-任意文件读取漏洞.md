@@ -3,6 +3,7 @@ title: 天融信TopApp-AD download.php-任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 天融信
 product: 天融信TopApp
 published: '2021-01-19'
 poc: Not yet public

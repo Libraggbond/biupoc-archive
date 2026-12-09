@@ -3,6 +3,7 @@ title: Seq日志服务器4.2.476 apikeys-未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Seq日志服务器
 published: '2021-01-19'
 poc: Not yet public

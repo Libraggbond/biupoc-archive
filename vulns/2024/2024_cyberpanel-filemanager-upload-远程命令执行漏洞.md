@@ -3,6 +3,7 @@ title: CyberPanel filemanager/upload 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Panel
 published: '2024-11-14 19:43:43'
 poc: Not yet public

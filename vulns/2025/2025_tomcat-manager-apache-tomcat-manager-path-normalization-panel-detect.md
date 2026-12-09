@@ -3,6 +3,7 @@ title: 'tomcat-manager: Apache Tomcat Manager Path Normalization Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache Tomcat Manager
 published: '2025-08-01'
 poc: Public

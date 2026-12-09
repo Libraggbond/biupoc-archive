@@ -3,6 +3,7 @@ title: Jumpserver 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: fit2cloud
 product: Jumpserver
 published: '2023-09-26'
 poc: Not yet public

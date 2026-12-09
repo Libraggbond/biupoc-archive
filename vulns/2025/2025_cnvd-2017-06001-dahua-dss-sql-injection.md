@@ -3,6 +3,7 @@ title: 'CNVD-2017-06001: Dahua DSS - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: Dahua DSS
 published: '2025-08-01'
 poc: Public

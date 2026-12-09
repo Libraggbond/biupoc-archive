@@ -3,6 +3,7 @@ title: 'traccar-settings-disclosure: Traccar Server Settings - Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: traccar
 product: Traccar
 published: '2025-08-01'
 poc: Public

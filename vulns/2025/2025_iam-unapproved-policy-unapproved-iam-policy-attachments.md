@@ -3,6 +3,7 @@ title: 'iam-unapproved-policy: Unapproved IAM Policy Attachments'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: iam-unapproved-policy
 published: '2025-08-01'
 poc: Public

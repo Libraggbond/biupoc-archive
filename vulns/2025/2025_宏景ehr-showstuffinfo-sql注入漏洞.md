@@ -3,6 +3,7 @@ title: 宏景eHR ShowStuffInfo SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景eHR
 published: '2025-12-16'
 poc: Not yet public

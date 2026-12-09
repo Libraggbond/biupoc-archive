@@ -3,6 +3,7 @@ title: 西软云XMS /fox-invoker/FoxLookupInvoker/?return-exception=true 反序�
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 西软云XMS
 published: '2024-07-12'
 poc: Not yet public

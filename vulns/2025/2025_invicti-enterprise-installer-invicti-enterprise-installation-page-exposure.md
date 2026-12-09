@@ -3,6 +3,7 @@ title: 'invicti-enterprise-installer: Invicti Enterprise Installation Page - Exp
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: invicti enterprise installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: OpenCart So Newsletter Custom Popup 4.0 模块 email 参数 SQL 注入漏
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: OpenCart
 published: '2024-02-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress plugin LTL Freight Quotes – Worldwide Express Edition 跨站�
 cve: ''
 severity: 高危
 type: XSS
+vendor: wordpress
 product: Express
 published: '2025-02-19'
 poc: Not yet public

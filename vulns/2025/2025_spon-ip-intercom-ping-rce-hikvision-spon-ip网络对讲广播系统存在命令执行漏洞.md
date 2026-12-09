@@ -3,6 +3,7 @@ title: 'spon-ip-intercom-ping-rce: Hikvision SPON IP网络对讲广播系统存�
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: Hikvision SPON IP网络对讲广播系统
 published: '2025-09-01'
 poc: Not yet public

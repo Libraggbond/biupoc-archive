@@ -3,6 +3,7 @@ title: F5 BIG-IP dbquery.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: f5
 product: F5 BIG-IP
 published: '2024-03-21'
 poc: Not yet public

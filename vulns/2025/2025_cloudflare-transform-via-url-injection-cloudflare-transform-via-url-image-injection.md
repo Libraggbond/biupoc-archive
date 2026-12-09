@@ -3,6 +3,7 @@ title: 'cloudflare-transform-via-url-injection: Cloudflare Transform via URL - I
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: Cloudflare
 published: '2025-08-01'
 poc: Public

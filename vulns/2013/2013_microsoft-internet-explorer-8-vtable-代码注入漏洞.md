@@ -3,6 +3,7 @@ title: Microsoft Internet Explorer 8 'vtable' 代码注入漏洞
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: microsoft
 product: windows_vista
 published: '2013-05-06'
 poc: Not yet public

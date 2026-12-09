@@ -3,6 +3,7 @@ title: 关于NC Cloud及YonBIP高级版系统ActionExecutor的任意代码执行
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2025-09-26'
 poc: Not yet public

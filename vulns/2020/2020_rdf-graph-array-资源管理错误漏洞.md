@@ -3,6 +3,7 @@ title: rdf-graph-array 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: rdf-graph-array
 published: '2020-02-25'
 poc: Not yet public

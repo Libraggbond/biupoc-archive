@@ -3,6 +3,7 @@ title: 同享eHR人力资源管理系统 hdlUploadFile 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 同享eHR人力资源管理系统
 published: '2024-08-08'
 poc: Not yet public

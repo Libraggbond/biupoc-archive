@@ -3,6 +3,7 @@ title: 泰博云平台 /solr/collection1/replication SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: apache
 product: 泰博云平台
 published: '2024-04-25'
 poc: Not yet public

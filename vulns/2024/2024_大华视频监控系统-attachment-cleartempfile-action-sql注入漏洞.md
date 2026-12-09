@@ -3,6 +3,7 @@ title: 大华视频监控系统 attachment_clearTempFile.action SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华视频监控系统
 published: '2024-04-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 華苓科技 Agentflow BPM 企業流程管理系統 - Path Traversal
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 華苓科技Agentflow BPM企業流程管理系統
 published: ''
 poc: Not yet public

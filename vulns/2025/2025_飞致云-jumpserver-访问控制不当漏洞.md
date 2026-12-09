@@ -3,6 +3,7 @@ title: 飞致云 JumpServer 访问控制不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: jumpserver
 product: 飞致云JumpServer
 published: '2025-10-30'
 poc: Not yet public

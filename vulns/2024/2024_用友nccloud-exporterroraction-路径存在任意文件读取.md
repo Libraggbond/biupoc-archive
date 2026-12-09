@@ -3,6 +3,7 @@ title: 用友NCCloud /ExportErrorAction 路径存在任意文件读取
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 用友
 product: 用友NC
 published: '2024-03-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'redmine-default-login: Redmine - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: redmine
 product: Redmine
 published: '2026-04-09'
 poc: Public

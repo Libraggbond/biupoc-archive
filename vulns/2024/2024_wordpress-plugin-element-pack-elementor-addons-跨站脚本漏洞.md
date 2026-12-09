@@ -3,6 +3,7 @@ title: WordPress plugin Element Pack Elementor Addons 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Element Pack Elementor Addons
 published: '2024-11-04'
 poc: Not yet public

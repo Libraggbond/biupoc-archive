@@ -3,6 +3,7 @@ title: 异度云教育Users敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 异度云教育
 published: '2022-03-21'
 poc: Not yet public

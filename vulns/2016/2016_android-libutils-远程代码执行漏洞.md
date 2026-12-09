@@ -3,6 +3,7 @@ title: Android LibUtils 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Android LibUtils
 published: '2016-09-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 微厦在线学习平台Uploading.ashx文件-任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 微厦在线学习平台Uploading.ashx
 published: '2021-01-19'
 poc: Not yet public

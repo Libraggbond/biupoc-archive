@@ -3,6 +3,7 @@ title: 'sugarcrm-install: SugarCRM Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: sugarcrm
 product: SugarCRM
 published: '2025-08-01'
 poc: Public

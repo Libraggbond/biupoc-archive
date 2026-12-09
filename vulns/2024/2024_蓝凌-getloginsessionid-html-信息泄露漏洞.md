@@ -3,6 +3,7 @@ title: 蓝凌 getLoginSessionId.html 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露,两高一弱
+vendor: 蓝凌
 product: 蓝凌
 published: '2024-09-20'
 poc: Not yet public

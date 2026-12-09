@@ -3,6 +3,7 @@ title: 红海云 eHR pc.mob SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 红海云
 product: 红海云eHR
 published: '2024-08-19'
 poc: Not yet public

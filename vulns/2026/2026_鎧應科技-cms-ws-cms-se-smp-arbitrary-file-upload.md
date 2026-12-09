@@ -3,6 +3,7 @@ title: 鎧應科技｜CMS-WS/CMS-SE/SMP - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鎧應科技CMS-WS CMS-SE SMP
 published: '2026-08-26'
 poc: Not yet public

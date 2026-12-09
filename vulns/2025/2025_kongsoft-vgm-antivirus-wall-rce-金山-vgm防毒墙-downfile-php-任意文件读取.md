@@ -3,6 +3,7 @@ title: 'kongsoft-vgm-antivirus-wall-rce: 金山 VGM防毒墙 downFile.php 任意
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: kongsoft vgm antivirus wall
 published: '2025-08-01'
 poc: Public

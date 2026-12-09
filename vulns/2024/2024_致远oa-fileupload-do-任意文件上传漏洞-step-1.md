@@ -3,6 +3,7 @@ title: 致远OA fileUpload.do 任意文件上传漏洞 - step 1
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 致远
 product: 致远OA
 published: '2024-08-07'
 poc: Not yet public

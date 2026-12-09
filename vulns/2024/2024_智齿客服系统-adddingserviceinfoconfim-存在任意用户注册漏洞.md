@@ -3,6 +3,7 @@ title: 智齿客服系统 addDingServiceInfoConfim 存在任意用户注册漏�
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: 智齿客服系统
 published: '2024-04-29'
 poc: Not yet public

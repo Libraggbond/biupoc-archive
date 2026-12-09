@@ -3,6 +3,7 @@ title: U8CRM存在任意文件读取和SSRF漏洞的安全公告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: U8CRM
 published: '2024-10-17'
 poc: Not yet public

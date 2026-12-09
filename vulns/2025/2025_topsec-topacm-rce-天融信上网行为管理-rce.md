@@ -3,6 +3,7 @@ title: 'topsec-topacm-rce: 天融信上网行为管理 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: 天融信
 product: 天融信上网行为管理
 published: '2025-08-01'
 poc: Public

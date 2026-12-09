@@ -3,6 +3,7 @@ title: 关于NC及NC Cloud系统的fastjson漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC NC Cloud系统
 published: '2024-09-03'
 poc: Not yet public

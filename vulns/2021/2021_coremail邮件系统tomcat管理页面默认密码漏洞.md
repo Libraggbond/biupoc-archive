@@ -3,6 +3,7 @@ title: Coremail邮件系统Tomcat管理页面默认密码漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Coremail
 published: '2021-04-28'
 poc: Not yet public

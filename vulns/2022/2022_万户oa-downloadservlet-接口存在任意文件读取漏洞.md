@@ -3,6 +3,7 @@ title: 万户OA DownloadServlet 接口存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: 万户
 product: 万户OA
 published: '2022-09-02'
 poc: Not yet public

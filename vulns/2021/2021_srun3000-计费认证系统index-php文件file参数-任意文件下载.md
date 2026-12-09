@@ -3,6 +3,7 @@ title: Srun3000-计费认证系统index.php文件file参数-任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: Srun3000
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 指掌易移动安全管理平台 download 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 指掌易移动安全管理平台download
 published: '2024-07-05'
 poc: Not yet public

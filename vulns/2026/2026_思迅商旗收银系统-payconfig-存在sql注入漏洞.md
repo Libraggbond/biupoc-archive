@@ -3,6 +3,7 @@ title: 思迅商旗收银系统 PayConfig 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 思迅商旗收银系统PayConfig
 published: '2026-01-15'
 poc: Not yet public

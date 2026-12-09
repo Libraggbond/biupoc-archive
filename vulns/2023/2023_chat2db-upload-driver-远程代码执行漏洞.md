@@ -3,6 +3,7 @@ title: Chat2DB Upload driver 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Chat2DB
 published: '2023-07-31'
 poc: Not yet public

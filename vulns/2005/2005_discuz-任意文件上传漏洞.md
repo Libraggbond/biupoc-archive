@@ -3,6 +3,7 @@ title: Discuz! 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Discuz!
 published: '2005-08-17'
 poc: Not yet public

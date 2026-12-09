@@ -3,6 +3,7 @@ title: Bitbucket Server V4.8 /admin / 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问,两高一弱
+vendor: atlassian
 product: Bitbucket Server
 published: '2024-09-20'
 poc: Not yet public

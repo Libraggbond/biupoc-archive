@@ -3,6 +3,7 @@ title: Tenda W6 wifiSSIDset 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda W6 wifiSSIDset
 published: '2024-07-12'
 poc: Not yet public

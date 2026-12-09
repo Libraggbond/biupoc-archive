@@ -3,6 +3,7 @@ title: CRMEB开源商城系统 /api/public/wechat/message/webHook XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: crmeb
 product: CRMEB
 published: '2024-03-27 21:30:08'
 poc: Not yet public

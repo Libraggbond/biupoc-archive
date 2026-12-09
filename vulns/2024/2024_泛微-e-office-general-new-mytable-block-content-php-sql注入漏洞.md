@@ -3,6 +3,7 @@ title: 泛微 E-Office /general/new_mytable/block_content.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微E-Office
 published: '2024-05-21'
 poc: Not yet public

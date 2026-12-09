@@ -3,6 +3,7 @@ title: CodeAstro Student Grading System SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: CodeAstro Student Grading System
 published: '2025-10-02 00:25:57'
 poc: Not yet public

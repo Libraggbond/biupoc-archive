@@ -3,6 +3,7 @@ title: 'hjsoft-uploadlogo-fileupload: 宏景人力资源信息管理系统 uploa
 cve: ''
 severity: 高危
 type: ''
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Jenkins 系统-越权漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: jenkins
 product: Jenkins
 published: '2021-01-19'
 poc: Not yet public

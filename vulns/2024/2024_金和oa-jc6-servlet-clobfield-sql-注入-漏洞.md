@@ -3,6 +3,7 @@ title: 金和OA /jc6/servlet/clobfield SQL 注入 漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2024-05-17'
 poc: Not yet public

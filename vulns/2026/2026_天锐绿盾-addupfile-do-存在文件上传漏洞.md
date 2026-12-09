@@ -3,6 +3,7 @@ title: 天锐绿盾 addUpFile.do 存在文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 天锐绿盾
 product: 天锐绿盾
 published: '2026-01-07'
 poc: Not yet public

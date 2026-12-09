@@ -3,6 +3,7 @@ title: ray-project存在本地文件包含漏洞
 cve: ''
 severity: 高危
 type: 本地文件包含
+vendor: ''
 product: ray-project
 published: '2023-11-17'
 poc: Not yet public

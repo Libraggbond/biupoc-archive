@@ -3,6 +3,7 @@ title: LTE Wireless Router /login.cgi 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: LTE Wireless Router
 published: '2025-05-09'
 poc: Not yet public

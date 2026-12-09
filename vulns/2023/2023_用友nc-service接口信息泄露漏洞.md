@@ -3,6 +3,7 @@ title: 用友nc service接口信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 用友
 product: 用友NC
 published: '2023-01-06'
 poc: Not yet public

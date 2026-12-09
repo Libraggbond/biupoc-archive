@@ -3,6 +3,7 @@ title: LotWan广域网优化系统 static_arp.php 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: LotWan广域网优化系统
 published: '2021-11-09'
 poc: Not yet public

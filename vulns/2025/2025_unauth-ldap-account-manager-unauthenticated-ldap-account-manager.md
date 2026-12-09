@@ -3,6 +3,7 @@ title: 'unauth-ldap-account-manager: Unauthenticated LDAP Account Manager'
 cve: ''
 severity: 中危
 type: ''
+vendor: ldap-account-manager
 product: LDAP Account Manager
 published: '2025-08-01'
 poc: Public

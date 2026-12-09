@@ -3,6 +3,7 @@ title: Bits Video Script 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Bits Video Script
 published: '2010-01-22'
 poc: Not yet public

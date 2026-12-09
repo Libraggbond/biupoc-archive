@@ -3,6 +3,7 @@ title: 海天OA系统UserInfor.asp页面UserName参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 海天OA
 published: '2021-01-19'
 poc: Not yet public

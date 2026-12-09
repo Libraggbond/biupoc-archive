@@ -3,6 +3,7 @@ title: vymeet视频会议系统存在SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: ''
 product: vymeet
 published: '2024-02-21'
 poc: Not yet public

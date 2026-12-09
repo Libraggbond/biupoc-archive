@@ -3,6 +3,7 @@ title: spider-flow 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: spider-flow
 published: '2022-08-18'
 poc: Not yet public

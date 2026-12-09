@@ -3,6 +3,7 @@ title: 金盘移动图书馆管理系统 tabShow 敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 金盘移动图书馆管理系统
 published: '2025-04-24'
 poc: Not yet public

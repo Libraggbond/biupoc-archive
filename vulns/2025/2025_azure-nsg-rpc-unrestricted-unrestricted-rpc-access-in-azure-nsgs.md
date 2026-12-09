@@ -3,6 +3,7 @@ title: 'azure-nsg-rpc-unrestricted: Unrestricted RPC Access in Azure NSGs'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure NSGs
 published: '2025-08-01'
 poc: Public

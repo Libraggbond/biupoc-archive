@@ -3,6 +3,7 @@ title: 'yonyou-ksoa-previewkpqt-sqli: 用友时空KSOA系统接口PreviewKPQT.js
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友时空KSOA
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 福建银达汇智信息 智慧综合管理平台SysPermission.ashx SQL�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智慧综合管理平台
 published: '2022-06-20'
 poc: Not yet public

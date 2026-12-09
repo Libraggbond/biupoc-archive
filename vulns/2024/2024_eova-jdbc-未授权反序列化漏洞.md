@@ -3,6 +3,7 @@ title: EOVA JDBC 未授权反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: EOVA JDBC
 published: '2024-08-21'
 poc: Not yet public

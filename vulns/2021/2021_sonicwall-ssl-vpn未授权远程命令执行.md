@@ -3,6 +3,7 @@ title: SonicWall SSL-VPN未授权远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: sonicwall
 product: ssl
 published: '2021-01-26'
 poc: Not yet public

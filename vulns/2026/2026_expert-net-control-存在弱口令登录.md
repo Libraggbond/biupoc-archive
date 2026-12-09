@@ -3,6 +3,7 @@ title: Expert Net Control 存在弱口令登录
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: Expert Net Control
 published: '2026-01-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微E-cology sql注入
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 泛微
 product: 泛微E-cology
 published: '2023-07-11'
 poc: Not yet public

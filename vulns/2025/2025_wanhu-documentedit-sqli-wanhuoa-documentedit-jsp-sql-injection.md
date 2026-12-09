@@ -3,6 +3,7 @@ title: 'wanhu-documentedit-sqli: WanhuOA DocumentEdit.jsp - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: WanhuOA
 published: '2025-08-01'
 poc: Public

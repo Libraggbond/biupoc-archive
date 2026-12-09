@@ -3,6 +3,7 @@ title: SPAM SQR反垃圾邮件系统 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: SPAM SQR
 published: '2021-01-19'
 poc: Not yet public

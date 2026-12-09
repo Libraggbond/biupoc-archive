@@ -3,6 +3,7 @@ title: 'google-complete-csp-bypass: Content-Security-Policy Bypass - Google Comp
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google Complete
 published: '2025-08-01'
 poc: Public

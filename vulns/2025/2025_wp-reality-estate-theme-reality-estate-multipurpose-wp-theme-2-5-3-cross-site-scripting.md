@@ -3,6 +3,7 @@ title: 'wp-reality-estate-theme: Reality Estate Multipurpose WP-Theme < 2.5.3 - 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: wp-reality-estate-theme
 published: '2025-08-01'
 poc: Public

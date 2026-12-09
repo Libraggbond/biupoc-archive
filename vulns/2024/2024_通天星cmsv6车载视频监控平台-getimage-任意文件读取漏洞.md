@@ -3,6 +3,7 @@ title: 通天星CMSV6车载视频监控平台 getImage 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取,信息泄漏
+vendor: ''
 product: 通天星CMSV6 车载视频监控平台
 published: '2024-02-26'
 poc: Not yet public

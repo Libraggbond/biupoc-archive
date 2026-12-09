@@ -3,6 +3,7 @@ title: 拓尔思-WCM FileService 接口存在任意文件写入
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 拓尔思WCM
 published: '2023-01-13'
 poc: Not yet public

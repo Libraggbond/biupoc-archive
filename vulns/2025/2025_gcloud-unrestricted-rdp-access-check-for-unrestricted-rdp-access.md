@@ -3,6 +3,7 @@ title: 'gcloud-unrestricted-rdp-access: Check for Unrestricted RDP Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

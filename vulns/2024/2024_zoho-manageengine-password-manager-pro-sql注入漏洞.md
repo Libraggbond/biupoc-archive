@@ -3,6 +3,7 @@ title: Zoho ManageEngine Password Manager Pro SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Gin
 published: '2024-02-22'
 poc: Not yet public

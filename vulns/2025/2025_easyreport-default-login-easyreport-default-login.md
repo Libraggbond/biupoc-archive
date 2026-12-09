@@ -3,6 +3,7 @@ title: 'easyreport-default-login: EasyReport - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EasyReport
 published: '2025-08-01'
 poc: Public

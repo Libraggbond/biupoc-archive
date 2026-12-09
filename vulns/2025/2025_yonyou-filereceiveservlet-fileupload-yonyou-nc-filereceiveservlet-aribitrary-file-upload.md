@@ -3,6 +3,7 @@ title: 'yonyou-filereceiveservlet-fileupload: Yonyou NC FileReceiveServlet - Ari
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: Yonyou NC FileReceiveServlet
 published: '2025-08-01'
 poc: Public

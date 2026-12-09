@@ -3,6 +3,7 @@ title: H3C SSL VPN 安全漏洞
 cve: ''
 severity: 高危
 type: 响应差异导致信息泄露
+vendor: h3c
 product: H3C SSL VPN
 published: '2025-12-31'
 poc: Not yet public

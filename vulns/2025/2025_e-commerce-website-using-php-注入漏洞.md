@@ -3,6 +3,7 @@ title: E-Commerce-Website-Using-PHP 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: php
 product: PHP
 published: '2025-03-09'
 poc: Not yet public

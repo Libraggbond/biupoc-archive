@@ -3,6 +3,7 @@ title: 'wp-intuitive-custom-post-order-fpd: WordPress Plugin Intuitive Custom Po
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Plugin Intuitive Custom Post Order
 published: '2026-01-08'
 poc: Public

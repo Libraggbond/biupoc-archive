@@ -3,6 +3,7 @@ title: FFmpeg mov_read_keys 整数溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: FFmpeg
 published: '2024-04-26'
 poc: Not yet public

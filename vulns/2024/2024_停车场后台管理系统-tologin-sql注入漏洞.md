@@ -3,6 +3,7 @@ title: 停车场后台管理系统 ToLogin SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 停车场后台管理系统
 published: '2024-08-16'
 poc: Not yet public

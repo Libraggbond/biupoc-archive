@@ -3,6 +3,7 @@ title: Google Chrome Safe Browsing 释放后重用漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: Google Chrome
 published: '2024-02-22'
 poc: Not yet public

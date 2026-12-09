@@ -3,6 +3,7 @@ title: 'wp-adaptive-xss: WordPress Adaptive Images < 0.6.69 - Cross-Site Scripti
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Adaptive Images
 published: '2025-08-01'
 poc: Public

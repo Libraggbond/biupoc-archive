@@ -3,6 +3,7 @@ title: Rsync 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: Rsync
 published: '2025-01-16'
 poc: Not yet public

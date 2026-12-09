@@ -3,6 +3,7 @@ title: H3C IMC 用户自助服务系统 primefaces 表达式注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: H3C IMC用户 自助 服务 系统primefaces
 published: '2024-03-28'
 poc: Not yet public

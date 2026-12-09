@@ -3,6 +3,7 @@ title: RMI-JMX 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: RMI-JMX
 published: '2024-09-26'
 poc: Not yet public

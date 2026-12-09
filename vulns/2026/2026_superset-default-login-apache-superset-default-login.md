@@ -3,6 +3,7 @@ title: 'superset-default-login: Apache Superset - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Superset
 published: '2026-04-09'
 poc: Public

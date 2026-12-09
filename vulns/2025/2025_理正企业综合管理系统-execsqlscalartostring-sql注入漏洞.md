@@ -3,6 +3,7 @@ title: 理正企业综合管理系统 ExecSQLScalarToString SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 理正企业综合管理系统
 published: '2025-09-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 set_port 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2025-11-21'
 poc: Not yet public

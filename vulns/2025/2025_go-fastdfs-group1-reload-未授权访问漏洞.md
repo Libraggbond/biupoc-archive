@@ -3,6 +3,7 @@ title: Go-fastdfs /group1/reload 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问,AI
+vendor: ''
 product: Go fastdfs
 published: '2025-07-10'
 poc: Not yet public

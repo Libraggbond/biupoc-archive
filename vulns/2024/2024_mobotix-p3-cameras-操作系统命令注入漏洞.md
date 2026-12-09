@@ -3,6 +3,7 @@ title: MOBOTIX P3 Cameras 操作系统命令注入漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: MOBOTIX P3 Cameras
 published: '2024-02-10'
 poc: Not yet public

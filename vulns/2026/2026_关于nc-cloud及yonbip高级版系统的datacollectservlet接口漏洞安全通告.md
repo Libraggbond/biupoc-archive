@@ -3,6 +3,7 @@ title: 关于NC Cloud及YonBIP高级版系统的datacollectservlet接口漏洞�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC Cloud
 published: '2026-07-17'
 poc: Not yet public

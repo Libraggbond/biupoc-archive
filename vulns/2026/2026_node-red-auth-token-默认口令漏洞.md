@@ -3,6 +3,7 @@ title: Node-RED /auth/token 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: Node-RED
 published: '2026-04-17'
 poc: Public

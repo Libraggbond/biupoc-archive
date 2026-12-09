@@ -3,6 +3,7 @@ title: Redis-Commander弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: redis
 product: Redis
 published: '2024-04-30'
 poc: Not yet public

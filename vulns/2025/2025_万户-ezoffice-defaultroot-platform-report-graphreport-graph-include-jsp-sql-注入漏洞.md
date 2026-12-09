@@ -3,6 +3,7 @@ title: 万户 ezOFFICE /defaultroot/platform/report/graphreport/graph_include.js
 cve: ''
 severity: 严重
 type: SQL注入,盲注,两高一弱2025
+vendor: 万户
 product: 万户ezOFFICE
 published: '2025-08-21'
 poc: Not yet public

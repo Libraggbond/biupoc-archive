@@ -3,6 +3,7 @@ title: 'wp-hostinger-fpd: WordPress Hostinger Tools - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Hostinger Tools
 published: '2026-01-16'
 poc: Public

@@ -3,6 +3,7 @@ title: 百为路由器 readping 文件 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 百为路由器
 published: '2021-12-06'
 poc: Not yet public

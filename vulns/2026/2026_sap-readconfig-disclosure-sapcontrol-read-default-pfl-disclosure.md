@@ -3,6 +3,7 @@ title: 'sap-readconfig-disclosure: SAPControl Read DEFAULT.PFL - Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: sap
 product: sap
 published: '2026-02-24'
 poc: Public

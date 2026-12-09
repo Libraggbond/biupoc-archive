@@ -3,6 +3,7 @@ title: 大唐电信NVS3000综合视频监控平台getencoderlist存在未授权�
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 大唐电信NVS3000综合视频监控平台
 published: '2024-07-09'
 poc: Public

@@ -3,6 +3,7 @@ title: 'rockmongo-xss: RockMongo 1.1.8 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RockMongo
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 福建科立讯通信有限公司指挥调度管理平台多路径imei参
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 福建科立讯通信有限公司指挥调度管理平台
 published: '2024-03-20'
 poc: Not yet public

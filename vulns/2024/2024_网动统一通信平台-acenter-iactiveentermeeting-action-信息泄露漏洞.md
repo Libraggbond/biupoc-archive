@@ -3,6 +3,7 @@ title: 网动统一通信平台 /acenter/iactiveEnterMeeting.action 信息泄露
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: 网动统一通信平台
 published: '2024-10-25'
 poc: Not yet public

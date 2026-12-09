@@ -3,6 +3,7 @@ title: Contec Smart Home 4.15 用户管理-未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Contec Smart Home
 published: '2021-01-19'
 poc: Not yet public

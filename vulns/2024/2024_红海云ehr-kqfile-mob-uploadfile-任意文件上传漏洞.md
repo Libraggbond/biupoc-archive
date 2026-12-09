@@ -3,6 +3,7 @@ title: 红海云EHR kqFile.mob uploadFile 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 红海云
 product: 红海云eHR
 published: '2024-08-01'
 poc: Not yet public

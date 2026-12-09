@@ -3,6 +3,7 @@ title: WordPress QuadMenu 插件 admin-ajax.php 文件 output 参数任意文件
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: wordpress
 product: WordPress QuadMenu
 published: '2023-06-30'
 poc: Not yet public

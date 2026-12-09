@@ -3,6 +3,7 @@ title: JeecgBoot LoadTreeData SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: jeecg
 product: Jeecg
 published: '2024-02-07'
 poc: Not yet public

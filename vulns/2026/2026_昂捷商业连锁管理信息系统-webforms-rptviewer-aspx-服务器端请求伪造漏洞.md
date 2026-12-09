@@ -3,6 +3,7 @@ title: 昂捷商业连锁管理信息系统 /WebForms/RptViewer.aspx 服务器�
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: ''
 product: 昂捷商业连锁管理信息系统
 published: '2026-05-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Atlassian Jira Mobile 插件 SSRF 漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: atlassian
 product: Atlassian Jira
 published: '2024-07-18'
 poc: Not yet public

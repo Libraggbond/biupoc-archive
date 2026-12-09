@@ -3,6 +3,7 @@ title: 'gcloud-sql-pgaudit-not-enabled: pgAudit Flags Not Enabled for PostgreSQL
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: Google Cloud SQL
 published: '2025-08-01'
 poc: Public

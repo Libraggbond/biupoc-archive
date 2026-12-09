@@ -3,6 +3,7 @@ title: 金蝶云星空 RecordCurDevCodeInfo.common.kdsvc 存在反序列化
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 金蝶
 product: 金蝶云星空
 published: '2024-04-23'
 poc: Public

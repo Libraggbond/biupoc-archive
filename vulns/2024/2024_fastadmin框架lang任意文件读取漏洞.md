@@ -3,6 +3,7 @@ title: Fastadmin框架lang任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: fastadmin
 product: FastAdmin
 published: '2024-06-16'
 poc: Not yet public

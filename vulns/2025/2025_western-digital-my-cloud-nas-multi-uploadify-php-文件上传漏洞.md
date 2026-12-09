@@ -3,6 +3,7 @@ title: Western Digital My Cloud NAS multi_uploadify.php 文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: Western Digital My Cloud NAS
 published: '2025-06-08'
 poc: Not yet public

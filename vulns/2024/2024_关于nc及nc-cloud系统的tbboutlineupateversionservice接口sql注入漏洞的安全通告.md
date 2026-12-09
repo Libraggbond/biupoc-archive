@@ -3,6 +3,7 @@ title: 关于NC及NC Cloud系统的TbbOutlineUpateVersionService接口sql注入�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC NC Cloud系统
 published: '2024-09-04'
 poc: Not yet public

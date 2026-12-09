@@ -3,6 +3,7 @@ title: 'rds-event-notify: RDS Event Notification Absence'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: rds-event-notify
 published: '2025-08-01'
 poc: Public

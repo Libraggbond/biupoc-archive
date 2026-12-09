@@ -3,6 +3,7 @@ title: FreeSWITCH 默认口令
 cve: ''
 severity: 高危
 type: 两高一弱,默认口令
+vendor: ''
 product: FreeSWITCH
 published: '2024-09-30'
 poc: Not yet public

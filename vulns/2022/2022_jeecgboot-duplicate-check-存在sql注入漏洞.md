@@ -3,6 +3,7 @@ title: JeecgBoot /duplicate/check 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeecg
 product: Jeecg
 published: '2022-12-10'
 poc: Not yet public

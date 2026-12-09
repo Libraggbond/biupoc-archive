@@ -3,6 +3,7 @@ title: pgAdmin validate_binary_path 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: pgAdmin
 published: '2024-04-26'
 poc: Not yet public

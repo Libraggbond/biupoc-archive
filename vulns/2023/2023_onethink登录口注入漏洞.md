@@ -3,6 +3,7 @@ title: OneThink登录口注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: OneThink
 published: '2023-04-06'
 poc: Not yet public

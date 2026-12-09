@@ -3,6 +3,7 @@ title: 畅捷通T+ /tplus/UFAQD/InitServerInfo.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 畅捷通T+
 published: '2024-04-12'
 poc: Not yet public

@@ -5,6 +5,7 @@ title: '聯銓資訊科技 Smart eVision - Exposure of Sensitive Information to 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 聯銓資訊科技Smart eVision
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'seacms-rce: SeaCMS V6.4.5 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: seacms
 published: '2025-08-01'
 poc: Public

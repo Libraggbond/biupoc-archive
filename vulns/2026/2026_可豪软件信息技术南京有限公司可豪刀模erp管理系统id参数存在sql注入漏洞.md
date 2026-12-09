@@ -3,6 +3,7 @@ title: 可豪软件信息技术南京有限公司可豪刀模ERP管理系统Id�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 可豪刀模ERP管理系统
 published: '2026-02-08'
 poc: Not yet public

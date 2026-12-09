@@ -3,6 +3,7 @@ title: 网动统一通信平台 /acenter/meetingShow!downloadDocument.action 文
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 网动统一通信平台
 published: '2024-11-01'
 poc: Not yet public

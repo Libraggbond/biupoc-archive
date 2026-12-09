@@ -3,6 +3,7 @@ title: Schneider Electric Pelco VideoXpert Enterprise目录遍历漏洞（CNVD-2
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: pelco_videoxpert
 published: '2018-01-02'
 poc: Not yet public

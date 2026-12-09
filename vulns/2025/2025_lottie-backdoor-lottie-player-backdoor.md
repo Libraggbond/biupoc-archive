@@ -3,6 +3,7 @@ title: 'lottie-backdoor: Lottie Player - Backdoor'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: lottie
 published: '2025-08-01'
 poc: Public

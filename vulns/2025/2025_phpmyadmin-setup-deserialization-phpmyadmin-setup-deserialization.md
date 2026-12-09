@@ -3,6 +3,7 @@ title: 'phpmyadmin-setup-deserialization: Phpmyadmin Setup Deserialization'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpmyadmin
 product: phpmyadmin
 published: '2025-08-01'
 poc: Public

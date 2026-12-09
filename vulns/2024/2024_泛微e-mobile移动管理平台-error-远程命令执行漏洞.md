@@ -3,6 +3,7 @@ title: 泛微E-Mobile移动管理平台 error 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2024-11-06 18:53:43'
 poc: Not yet public

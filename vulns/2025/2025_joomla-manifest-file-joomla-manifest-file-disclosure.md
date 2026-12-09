@@ -3,6 +3,7 @@ title: 'joomla-manifest-file: Joomla! Manifest File - Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: joomla
 product: Joomla! Manifest File
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'The Waiting: One-click Countdowns WordPress Plugin SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: The Waiting
 published: '2024-02-07'
 poc: Not yet public

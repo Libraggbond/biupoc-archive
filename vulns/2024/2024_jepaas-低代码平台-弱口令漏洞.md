@@ -3,6 +3,7 @@ title: JEPaaS-低代码平台 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: JEPaaS低代码平台
 published: '2024-05-22'
 poc: Not yet public

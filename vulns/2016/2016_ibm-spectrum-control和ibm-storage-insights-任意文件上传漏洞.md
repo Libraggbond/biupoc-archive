@@ -3,6 +3,7 @@ title: IBM Spectrum Control和IBM Storage Insights 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: IBM Spectrum Control IBM Storage Insights
 published: '2016-09-26'
 poc: Not yet public

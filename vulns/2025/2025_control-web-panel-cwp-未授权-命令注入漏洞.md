@@ -3,6 +3,7 @@ title: Control Web Panel CWP 未授权 命令注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Control Web Panel CWP
 published: '2025-11-05'
 poc: Not yet public

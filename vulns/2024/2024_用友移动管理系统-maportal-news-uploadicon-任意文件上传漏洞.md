@@ -3,6 +3,7 @@ title: 用友移动管理系统 /maportal/news/uploadIcon 任意文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友
 published: '2024-04-17'
 poc: Not yet public

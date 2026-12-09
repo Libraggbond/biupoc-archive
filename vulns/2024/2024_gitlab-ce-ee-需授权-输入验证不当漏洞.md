@@ -3,6 +3,7 @@ title: GitLab CE/EE 需授权 输入验证不当漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: gitlab
 product: GitLab
 published: '2024-10-10'
 poc: Not yet public

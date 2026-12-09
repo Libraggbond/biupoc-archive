@@ -3,6 +3,7 @@ title: Wavlink username 远程命令执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: Wavlink username
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wordpress-xmlrpc-brute-force: Wordpress XMLRPC.php username and password
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: wordpress
 published: '2025-08-01'
 poc: Public

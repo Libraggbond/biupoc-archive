@@ -3,6 +3,7 @@ title: 'yonyou-grp-u8-logs-disclosure: 用友 GRP-U8 管理平台 logs 敏感信
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8
 published: '2025-09-01'
 poc: Not yet public

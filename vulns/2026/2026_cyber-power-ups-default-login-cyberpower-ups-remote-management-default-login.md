@@ -3,7 +3,8 @@ title: 'cyber-power-ups-default-login: CyberPower UPS Remote Management - Defaul
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: cyberpower
+product: remote_management_card
 published: '2026-11-29'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：remote_management_card
 - **收录日期**：2026-11-29
 - **PoC 状态**：Public
 

@@ -3,6 +3,7 @@ title: 'kingsoft-vgm-lfi: Kingsoft VGM Antivirus - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: kingsoft
 product: Kingsoft VGM Antivirus
 published: '2025-08-01'
 poc: Public

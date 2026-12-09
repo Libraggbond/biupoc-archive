@@ -3,6 +3,7 @@ title: TerraMaster <= 4.2.41 未授权远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: TerraMaster
 published: '2023-08-30 10:18:34'
 poc: Not yet public

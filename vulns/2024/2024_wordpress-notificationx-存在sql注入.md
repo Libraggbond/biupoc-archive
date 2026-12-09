@@ -3,6 +3,7 @@ title: WordPress notificationx 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2024-03-19'
 poc: Not yet public

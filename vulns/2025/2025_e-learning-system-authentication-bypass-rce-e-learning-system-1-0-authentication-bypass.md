@@ -3,6 +3,7 @@ title: 'e-learning-system-authentication-bypass-rce: E-Learning System 1.0 - Aut
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: E-Learning System 1.0
 published: '2025-08-01'
 poc: Public

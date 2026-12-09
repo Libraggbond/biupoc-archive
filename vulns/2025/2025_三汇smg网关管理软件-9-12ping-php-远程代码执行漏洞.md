@@ -3,6 +3,7 @@ title: 三汇SMG网关管理软件 9-12ping.php 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 三汇SMG网关管理软件
 published: '2025-03-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'founder-newsedit-syslogin-detect: 方正全媒体采编系统管理后�
 cve: ''
 severity: 低危
 type: ''
+vendor: 方正
 product: 方正全媒体采编系统管理后台
 published: '2025-08-01'
 poc: Public

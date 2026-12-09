@@ -3,6 +3,7 @@ title: 泛微e-mobile移动管理平台 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: 泛微
 product: 泛微e-mobile移动管理平台
 published: '2024-11-29'
 poc: Not yet public

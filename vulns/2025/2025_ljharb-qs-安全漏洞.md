@@ -3,6 +3,7 @@ title: ljharb qs 安全漏洞
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: ''
 product: ljharb qs
 published: '2025-12-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress MailCWP插件任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: wordpress
 product: MailCWP
 published: '2016-10-06'
 poc: Not yet public

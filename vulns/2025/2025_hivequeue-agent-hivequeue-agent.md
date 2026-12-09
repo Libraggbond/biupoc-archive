@@ -3,6 +3,7 @@ title: 'hivequeue-agent: HiveQueue Agent'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: hivequeue-agent
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: gpt_academic 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: gpt_academic
 published: '2023-06-02'
 poc: Not yet public

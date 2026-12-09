@@ -3,6 +3,7 @@ title: 'secret-rotation-interval: Secret Rotation Interval'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: secret-rotation-interval
 published: '2025-08-01'
 poc: Public

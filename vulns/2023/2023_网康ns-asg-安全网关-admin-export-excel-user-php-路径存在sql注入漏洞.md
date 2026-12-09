@@ -3,6 +3,7 @@ title: 网康NS-ASG 安全网关 admin/export_excel_user.php 路径存在SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 网康
 product: 网康NS-ASG安全网关
 published: '2023-03-14'
 poc: Not yet public

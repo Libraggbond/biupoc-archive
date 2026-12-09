@@ -3,6 +3,7 @@ title: WordPress plugin Booking Calendar WpDevArt SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: wordpress
 product: Booking Calendar
 published: '2024-12-26'
 poc: Not yet public

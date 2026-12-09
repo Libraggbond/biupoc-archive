@@ -3,6 +3,7 @@ title: 多款Apple产品内存破坏漏洞
 cve: ''
 severity: 高危
 type: 越界写入
+vendor: apple
 product: ipados
 published: '2020-12-09'
 poc: Not yet public

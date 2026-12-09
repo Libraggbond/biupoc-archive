@@ -3,6 +3,7 @@ title: 方正全媒体采编系统 /newsedit/assess/syn.do 信息泄露漏洞
 cve: ''
 severity: 严重
 type: 信息泄露
+vendor: 方正
 product: 方正全媒体采编系统
 published: '2024-11-08'
 poc: Not yet public

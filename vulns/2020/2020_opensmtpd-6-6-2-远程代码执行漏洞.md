@@ -3,6 +3,7 @@ title: OpenSMTPD < 6.6.2 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: openbsd
 product: OpenSMTPD
 published: '2020-01-30'
 poc: Not yet public

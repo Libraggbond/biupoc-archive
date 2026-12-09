@@ -3,6 +3,7 @@ title: 大华智能物联综合管理平台 /evo-apigw/evo-oauth/oauth/token 存
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 大华
 product: 大华智能物联综合管理平台
 published: '2023-10-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hongfan-ioffice-sqli: Hongfan OA udfmr.asmx - SQL injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hongfan OA
 published: '2025-08-01'
 poc: Public

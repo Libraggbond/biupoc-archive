@@ -3,6 +3,7 @@ title: 'temenos-t24-xss: Temenos T24 R20 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: temenos
 product: Temenos T24
 published: '2026-08-18'
 poc: Public

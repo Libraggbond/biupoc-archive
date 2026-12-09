@@ -3,6 +3,7 @@ title: RALAB WinRAR Recovery Volume 越界写入漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: RALAB WinRAR
 published: '2024-03-07'
 poc: Not yet public

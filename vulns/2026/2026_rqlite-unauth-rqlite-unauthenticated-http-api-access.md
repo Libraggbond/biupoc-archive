@@ -3,7 +3,8 @@ title: 'rqlite-unauth: rqlite - Unauthenticated HTTP API Access'
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: rqlite
+product: rqlite
 published: '2026-12-08'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：rqlite
 - **收录日期**：2026-12-08
 - **PoC 状态**：Public
 

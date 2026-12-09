@@ -3,6 +3,7 @@ title: 'yonyou-nc-portalfile-fileread: 用友NC portal/file 任意文件读取�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou-nc-portal
 published: '2025-09-01'
 poc: Not yet public

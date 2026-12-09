@@ -3,6 +3,7 @@ title: Beijing Baichuo Smart S85F sys1.php 命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Smart S85F
 published: '2023-09-11 13:47:35'
 poc: Not yet public

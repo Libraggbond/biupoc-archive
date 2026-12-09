@@ -3,6 +3,7 @@ title: Eaton Intelligent Power Management 存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Eaton Intelligent Power Management
 published: '2024-02-22'
 poc: Not yet public

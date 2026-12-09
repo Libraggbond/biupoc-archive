@@ -3,6 +3,7 @@ title: MindsDB Web 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: mindsdb
 product: MindsDB
 published: '2024-12-05'
 poc: Not yet public

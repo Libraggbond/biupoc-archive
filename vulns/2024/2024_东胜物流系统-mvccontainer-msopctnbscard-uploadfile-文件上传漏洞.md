@@ -3,6 +3,7 @@ title: 东胜物流系统/MvcContainer/MsOpCtnBsCard/UploadFile 文件上传漏�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2024-07-12'
 poc: Not yet public

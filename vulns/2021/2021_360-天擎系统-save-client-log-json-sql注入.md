@@ -3,6 +3,7 @@ title: 360-天擎系统 save_client_log.json sql注入
 cve: ''
 severity: 高危
 type: sql注入
+vendor: ''
 product: 360天擎系统
 published: '2021-09-27'
 poc: Not yet public

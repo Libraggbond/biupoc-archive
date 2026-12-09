@@ -3,6 +3,7 @@ title: 致远OA /getAjaxDataServlet 路径存在XML实体注入
 cve: ''
 severity: 高危
 type: XXE
+vendor: 致远
 product: 致远OA
 published: '2023-08-10'
 poc: Not yet public

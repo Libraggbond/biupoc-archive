@@ -3,6 +3,7 @@ title: 泽元2.X MetaDataFile存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 泽元2X_MetaDataFile
 published: '2024-09-10'
 poc: Not yet public

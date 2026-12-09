@@ -3,6 +3,7 @@ title: 润乾报表 dataSphereServlet 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 润乾报表
 published: '2024-07-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'lfi-keyed: LFI Detection - Keyed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: lfi keyed
 published: '2025-08-01'
 poc: Public

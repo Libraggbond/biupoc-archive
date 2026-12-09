@@ -3,6 +3,7 @@ title: 广联达 linkworks GB/LK/ArchiveManagement/Js/GWGDWebService.asmx 文件
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 广联达
 product: 广联达linkworks
 published: '2023-08-17'
 poc: Not yet public

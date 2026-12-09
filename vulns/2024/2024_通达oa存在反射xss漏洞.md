@@ -3,6 +3,7 @@ title: 通达OA存在反射XSS漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: 通达
 product: 通达OA
 published: '2024-02-27'
 poc: Not yet public

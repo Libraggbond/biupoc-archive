@@ -3,6 +3,7 @@ title: 'zipkin-config-exposure: Zipkin Configuration - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: zipkin-config-exposure
 published: '2026-01-24'
 poc: Public

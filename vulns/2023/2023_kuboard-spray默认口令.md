@@ -3,6 +3,7 @@ title: Kuboard Spray默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: kuboard
 product: Kuboard
 published: '2023-08-13'
 poc: Not yet public

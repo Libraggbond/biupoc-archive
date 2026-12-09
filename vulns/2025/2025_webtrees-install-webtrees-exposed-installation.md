@@ -3,6 +3,7 @@ title: 'webtrees-install: WebTrees Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: webtrees
 product: WebTrees
 published: '2025-08-01'
 poc: Public

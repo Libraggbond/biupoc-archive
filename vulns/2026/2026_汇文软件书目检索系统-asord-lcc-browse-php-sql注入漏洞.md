@@ -3,6 +3,7 @@ title: 汇文软件书目检索系统 asord_lcc_browse.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 汇文软件书目检索系统
 published: '2026-01-05'
 poc: Not yet public

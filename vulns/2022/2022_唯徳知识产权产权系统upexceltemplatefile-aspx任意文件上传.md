@@ -3,6 +3,7 @@ title: 唯徳知识产权产权系统UpExcelTemplateFile.aspx任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 唯徳知识产权产权系统
 published: '2022-10-11'
 poc: Not yet public

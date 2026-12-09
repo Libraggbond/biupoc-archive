@@ -3,6 +3,7 @@ title: 'weaver-ebridge-file-read: 泛微云桥e-bridge任意文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: weaver ebridge
 published: '2025-08-01'
 poc: Public

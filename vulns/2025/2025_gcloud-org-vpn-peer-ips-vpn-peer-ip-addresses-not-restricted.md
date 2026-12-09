@@ -3,6 +3,7 @@ title: 'gcloud-org-vpn-peer-ips: VPN Peer IP Addresses Not Restricted'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-org-vpn-peer-ips
 published: '2025-08-01'
 poc: Public

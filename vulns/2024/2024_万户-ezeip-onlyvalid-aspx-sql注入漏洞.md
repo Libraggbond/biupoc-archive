@@ -3,6 +3,7 @@ title: 万户-ezEIP onlyvalid.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户ezEIP
 published: '2024-11-01'
 poc: Not yet public

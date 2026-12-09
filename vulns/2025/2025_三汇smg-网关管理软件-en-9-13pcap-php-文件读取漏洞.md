@@ -3,6 +3,7 @@ title: 三汇SMG 网关管理软件 /en/9-13pcap.php 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,AI
+vendor: ''
 product: 三汇SMG
 published: '2025-04-25'
 poc: Not yet public

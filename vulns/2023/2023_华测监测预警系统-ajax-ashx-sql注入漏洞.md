@@ -3,6 +3,7 @@ title: 华测监测预警系统 Ajax.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 华测监测预警系统
 published: '2023-03-30'
 poc: Not yet public

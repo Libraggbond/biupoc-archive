@@ -3,6 +3,7 @@ title: 万能门店小程序 doPageGuiz 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 万能门店小程序
 published: '2025-02-10'
 poc: Not yet public

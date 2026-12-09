@@ -3,6 +3,7 @@ title: 浪潮GS-ImportResource-任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 浪潮
 product: 浪潮GS
 published: '2024-07-17'
 poc: Not yet public

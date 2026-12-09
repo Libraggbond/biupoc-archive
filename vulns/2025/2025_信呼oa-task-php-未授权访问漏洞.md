@@ -3,6 +3,7 @@ title: 信呼OA /task.php 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Xinhu OA
 published: '2025-02-12'
 poc: Not yet public

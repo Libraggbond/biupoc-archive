@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 getLdap 代码执行漏洞
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2026-03-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'transparent-encryption-disabled: Transparent Data Encryption - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: transparent encryption disabled
 published: '2025-08-01'
 poc: Public

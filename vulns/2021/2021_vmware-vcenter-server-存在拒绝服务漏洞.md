@@ -3,6 +3,7 @@ title: VMware vCenter Server 存在拒绝服务漏洞
 cve: ''
 severity: 中危
 type: 拒绝服务
+vendor: vmware
 product: VMware vCenter Server
 published: '2021-09-23'
 poc: Not yet public

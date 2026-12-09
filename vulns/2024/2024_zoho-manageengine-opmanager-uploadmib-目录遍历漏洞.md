@@ -3,6 +3,7 @@ title: Zoho ManageEngine OpManager UploadMib 目录遍历漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: ''
 product: Gin
 published: '2024-03-14'
 poc: Not yet public

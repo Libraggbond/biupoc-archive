@@ -3,6 +3,7 @@ title: 'apache-hbase-unauth: Apache Hbase Unauth'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Hbase
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'simple-crm-sql-injection: Simple CRM 3.0 SQL Injection and Authenticatio
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Simple CRM
 published: '2025-08-01'
 poc: Public

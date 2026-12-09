@@ -3,6 +3,7 @@ title: 4GEE WiFi设备-敏感信息泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 4GEE WiFi
 published: '2021-01-19'
 poc: Not yet public

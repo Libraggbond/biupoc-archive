@@ -3,6 +3,7 @@ title: 昌佳企業財產管理資訊系統 - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 昌佳企業財產管理資訊系統
 published: ''
 poc: Not yet public

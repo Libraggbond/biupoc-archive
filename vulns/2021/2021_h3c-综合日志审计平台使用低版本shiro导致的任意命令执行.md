@@ -3,6 +3,7 @@ title: H3C 综合日志审计平台使用低版本shiro导致的任意命令执�
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: apache
 product: H3C综合日志审计平台
 published: '2021-10-09'
 poc: Not yet public

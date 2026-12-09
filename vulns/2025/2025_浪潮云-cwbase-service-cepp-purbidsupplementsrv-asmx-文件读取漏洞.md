@@ -3,6 +3,7 @@ title: 浪潮云 /cwbase/service/cepp/PurBidSupplementSrv.asmx 文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 浪潮
 product: 浪潮云
 published: '2025-07-08'
 poc: Public

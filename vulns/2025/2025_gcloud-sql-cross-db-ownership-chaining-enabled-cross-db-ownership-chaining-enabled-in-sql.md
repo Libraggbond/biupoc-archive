@@ -3,6 +3,7 @@ title: 'gcloud-sql-cross-db-ownership-chaining-enabled: Cross DB Ownership Chain
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: gcloud sql
 published: '2025-08-01'
 poc: Public

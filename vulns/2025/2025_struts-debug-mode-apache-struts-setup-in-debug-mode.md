@@ -3,6 +3,7 @@ title: 'struts-debug-mode: Apache Struts setup in Debug-Mode'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache Struts
 published: '2025-08-01'
 poc: Public

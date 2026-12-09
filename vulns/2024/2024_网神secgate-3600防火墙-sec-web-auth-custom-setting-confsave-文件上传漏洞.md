@@ -3,6 +3,7 @@ title: 网神SecGate 3600防火墙 sec_web_auth_custom_setting_confsave 文件�
 cve: ''
 severity: 中危
 type: Other
+vendor: ''
 product: 网神SecGate 3600防火墙
 published: '2024-07-18'
 poc: Not yet public

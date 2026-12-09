@@ -3,6 +3,7 @@ title: TOTOLINK密码泄露
 cve: ''
 severity: 中危
 type: CGI漏洞,信息泄漏
+vendor: totolink
 product: TOTOLINK
 published: '2022-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 万户ezOFFICE协同管理平台存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户ezOFFICE协同管理平台
 published: '2023-11-20'
 poc: Not yet public

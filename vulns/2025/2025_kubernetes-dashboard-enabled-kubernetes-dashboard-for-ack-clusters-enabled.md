@@ -3,6 +3,7 @@ title: 'kubernetes-dashboard-enabled: Kubernetes Dashboard for ACK Clusters - En
 cve: ''
 severity: 中危
 type: ''
+vendor: kubernetes
 product: Kubernetes Dashboard
 published: '2025-08-01'
 poc: Public

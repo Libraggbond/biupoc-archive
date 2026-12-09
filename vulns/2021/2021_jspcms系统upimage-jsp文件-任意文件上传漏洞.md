@@ -3,6 +3,7 @@ title: jspcms系统upimage.jsp文件-任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: JSPCMS
 published: '2021-01-19'
 poc: Not yet public

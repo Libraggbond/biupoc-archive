@@ -3,6 +3,7 @@ title: 万户 ezOFFICE WeiXin!callback.action XXE漏洞
 cve: ''
 severity: 高危
 type: XML 外部实体注入
+vendor: 万户
 product: 万户OA ezoffice
 published: '2025-09-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 科拓全智能停车收费系统 Webservice.asmx//UploadResume 任意文
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 科拓全智能停车收费系统
 published: '2024-05-23'
 poc: Not yet public

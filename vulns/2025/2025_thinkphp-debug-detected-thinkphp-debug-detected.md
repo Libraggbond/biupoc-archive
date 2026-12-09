@@ -3,6 +3,7 @@ title: 'thinkphp-debug-detected: Thinkphp Debug Detected'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Thinkphp
 published: '2025-08-01'
 poc: Public

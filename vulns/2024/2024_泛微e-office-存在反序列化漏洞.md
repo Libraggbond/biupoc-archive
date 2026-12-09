@@ -3,6 +3,7 @@ title: 泛微E-Office 存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 泛微
 product: 泛微E-Office
 published: '2024-03-27'
 poc: Not yet public

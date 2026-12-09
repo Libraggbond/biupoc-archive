@@ -3,6 +3,7 @@ title: 'secworld-secgate3600-objappupfile-uploadfile: 网神 SecGate 3600 防火
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 网神SecGate3600防火墙
 published: '2025-08-01'
 poc: Public

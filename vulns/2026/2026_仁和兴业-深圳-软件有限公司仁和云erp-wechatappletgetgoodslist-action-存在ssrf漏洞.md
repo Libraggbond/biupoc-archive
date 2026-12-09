@@ -3,6 +3,7 @@ title: 仁和兴业（深圳）软件有限公司仁和云ERP weChatAppletgetGoo
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: ''
 published: '2026-08-26'
 poc: Not yet public

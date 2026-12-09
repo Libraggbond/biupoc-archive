@@ -3,6 +3,7 @@ title: Owncast /api/admin/serverconfig 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: owncast_project
 product: Owncast
 published: '2026-04-10'
 poc: Not yet public

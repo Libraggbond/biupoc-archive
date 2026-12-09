@@ -3,6 +3,7 @@ title: 章管家 updatePwd 任意账号密码重置漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: ''
 product: 章管家
 published: '2024-08-14'
 poc: Not yet public

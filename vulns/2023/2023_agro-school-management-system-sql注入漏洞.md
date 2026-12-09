@@ -3,6 +3,7 @@ title: Agro-School Management System SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: agro-school_management_system
 published: '2023-06-04'
 poc: Not yet public

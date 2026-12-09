@@ -3,6 +3,7 @@ title: Microsoft SharePoint 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft SharePoint
 published: '2024-05-16'
 poc: Public

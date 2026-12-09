@@ -3,6 +3,7 @@ title: 网神SecGate 3600防火墙 sys_export_conf_local_save 文件读取漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: 网神SecGate 3600防火墙
 published: '2023-06-15'
 poc: Not yet public

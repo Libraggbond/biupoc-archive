@@ -3,6 +3,7 @@ title: Apache Hadoop cluster 未授权访问漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: apache
 product: Apache Hadoop cluster
 published: '2023-12-22'
 poc: Not yet public

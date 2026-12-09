@@ -3,6 +3,7 @@ title: 'vrealize-operations-log4j-rce: VMware vRealize Operations Tenant App Log
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: vrealize operations
 published: '2025-08-01'
 poc: Public

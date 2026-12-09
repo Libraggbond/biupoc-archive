@@ -3,6 +3,7 @@ title: 万户OA freemarkeService 接口存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 万户
 product: 万户OA
 published: '2024-02-21 08:59:26'
 poc: Not yet public

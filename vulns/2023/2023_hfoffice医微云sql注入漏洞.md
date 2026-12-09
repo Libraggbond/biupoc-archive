@@ -3,6 +3,7 @@ title: HFOffice医微云SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: HFOffice
 published: '2023-11-07'
 poc: Not yet public

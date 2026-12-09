@@ -3,6 +3,7 @@ title: Logbase堡垒机远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Logbase
 published: '2024-12-09'
 poc: Not yet public

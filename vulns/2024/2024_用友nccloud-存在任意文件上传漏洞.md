@@ -3,6 +3,7 @@ title: 用友NCCloud 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友NC
 published: '2024-04-23'
 poc: Not yet public

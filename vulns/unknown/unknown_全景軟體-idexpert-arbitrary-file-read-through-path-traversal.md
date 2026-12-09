@@ -3,6 +3,7 @@ title: 全景軟體 IDExpert - Arbitrary File Read through Path Traversal
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全景軟體IDExpert
 published: ''
 poc: Not yet public

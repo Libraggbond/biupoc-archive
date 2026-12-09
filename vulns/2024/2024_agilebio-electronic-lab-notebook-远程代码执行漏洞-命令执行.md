@@ -3,6 +3,7 @@ title: AgileBio Electronic Lab Notebook 远程代码执行漏洞(命令执行)
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: AgileBio Electronic Lab Notebook
 published: '2024-03-14'
 poc: Not yet public

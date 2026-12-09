@@ -3,6 +3,7 @@ title: 'open-proxy-portscan: Open Proxy to Ports on the Proxy''s localhost Inter
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: open-proxy-portscan
 published: '2025-08-01'
 poc: Public

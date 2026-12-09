@@ -3,6 +3,7 @@ title: 'xidite-wifi-web-cookie-bypass: 西迪特 Wi-Fi Web管理系统 未授权
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 西迪特Wi-Fi Web管理系统
 published: '2025-08-01'
 poc: Public

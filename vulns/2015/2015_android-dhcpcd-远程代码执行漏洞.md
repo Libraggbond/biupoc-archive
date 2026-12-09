@@ -3,6 +3,7 @@ title: Android dhcpcd 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Android dhcpcd
 published: '2015-07-30'
 poc: Not yet public

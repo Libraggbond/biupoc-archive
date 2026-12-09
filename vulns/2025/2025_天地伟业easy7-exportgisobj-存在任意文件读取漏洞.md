@@ -3,6 +3,7 @@ title: 天地伟业Easy7 exportGisObj 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2025-10-15'
 poc: Public

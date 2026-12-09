@@ -3,6 +3,7 @@ title: 'dell-idrac-default-login: Dell iDRAC6/7/8 Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: dell-idrac-default-login
 published: '2025-08-01'
 poc: Public

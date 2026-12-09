@@ -3,6 +3,7 @@ title: 锐捷EWEB路由器 timeout.php任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 锐捷
 product: 锐捷EWEB路由器
 published: '2025-03-24'
 poc: Not yet public

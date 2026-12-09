@@ -3,6 +3,7 @@ title: 'jboss-jmx-console-unauth: JBoss JMX Console - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: redhat
 product: JBoss JMX Console
 published: '2026-01-08'
 poc: Public

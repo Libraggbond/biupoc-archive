@@ -3,6 +3,7 @@ title: 金蝶云Apusic 应用服务器任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 金蝶
 product: 金蝶天燕Apusic应用服务器
 published: '2023-12-01'
 poc: Not yet public

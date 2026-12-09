@@ -3,6 +3,7 @@ title: 'file-limit-ssh-group: Limit SSH Users Group Access'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: file-limit-ssh-group
 published: '2025-08-01'
 poc: Public

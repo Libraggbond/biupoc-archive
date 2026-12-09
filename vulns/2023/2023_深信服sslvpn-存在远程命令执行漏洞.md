@@ -3,6 +3,7 @@ title: 深信服SSLVPN 存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 深信服
 product: ssl
 published: '2023-07-21'
 poc: Not yet public

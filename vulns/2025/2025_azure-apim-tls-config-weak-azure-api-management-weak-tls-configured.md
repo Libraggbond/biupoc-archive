@@ -3,6 +3,7 @@ title: 'azure-apim-tls-config-weak: Azure API Management Weak TLS Configured'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure API Management
 published: '2025-08-01'
 poc: Public

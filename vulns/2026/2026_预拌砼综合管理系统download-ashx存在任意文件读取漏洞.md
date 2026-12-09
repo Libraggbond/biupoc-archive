@@ -3,6 +3,7 @@ title: 预拌砼综合管理系统Download.ashx存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 预拌砼综合管理系统
 published: '2026-03-08'
 poc: Not yet public

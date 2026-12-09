@@ -3,6 +3,7 @@ title: Ericom AccessNow服务器栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Ericom AccessNow
 published: '2024-06-13'
 poc: Not yet public

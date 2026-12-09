@@ -3,6 +3,7 @@ title: WordPress XStore theme SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: wordpress
 product: WordPress
 published: '2024-07-26'
 poc: Not yet public

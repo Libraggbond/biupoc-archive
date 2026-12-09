@@ -3,6 +3,7 @@ title: Microsoft Internet Explorer InjectHTMLStream 释放后使用远程代码�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft Internet Explorer
 published: '2012-12-12'
 poc: Not yet public

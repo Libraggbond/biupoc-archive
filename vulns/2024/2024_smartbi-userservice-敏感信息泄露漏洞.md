@@ -3,6 +3,7 @@ title: Smartbi UserService 敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: smartbi
 product: Smartbi
 published: '2024-08-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Adobe Commerce and Magento Open Source Shipping Policy 存储型跨站脚
 cve: ''
 severity: ''
 type: XSS
+vendor: adobe
 product: Magento
 published: '2024-02-22'
 poc: Not yet public

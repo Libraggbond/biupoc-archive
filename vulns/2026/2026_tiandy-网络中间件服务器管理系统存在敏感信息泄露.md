@@ -3,6 +3,7 @@ title: Tiandy-网络中间件服务器管理系统存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Tiandy网络中间件服务器管理系统
 published: '2026-05-14'
 poc: Not yet public

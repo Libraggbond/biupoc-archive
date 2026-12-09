@@ -3,6 +3,7 @@ title: 'asus-rtn16-default-login: ASUS RT-N16 - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: asus
 product: ASUS RT-N16
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 仁和兴业（深圳）软件有限公司仁和云ERP purchaseOrdersaveO
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: ''
 published: '2026-08-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: LibreOffice 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: ''
 product: debian_linux
 published: '2023-05-25'
 poc: Not yet public

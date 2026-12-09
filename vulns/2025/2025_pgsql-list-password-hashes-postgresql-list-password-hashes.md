@@ -3,6 +3,7 @@ title: 'pgsql-list-password-hashes: PostgreSQL List Password Hashes'
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: PostgreSQL
 published: '2025-08-01'
 poc: Public

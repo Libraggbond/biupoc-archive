@@ -3,6 +3,7 @@ title: 'gcloud-vm-public-ip-enabled: VM Instance Using Public IP Address'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-vm
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Rocketmq Broker弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: ''
 product: Rocketmq Broker
 published: '2024-01-25'
 poc: Not yet public

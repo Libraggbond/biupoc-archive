@@ -3,6 +3,7 @@ title: Explore CMS 1.0 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Explore CMS
 published: '2024-02-22'
 poc: Not yet public

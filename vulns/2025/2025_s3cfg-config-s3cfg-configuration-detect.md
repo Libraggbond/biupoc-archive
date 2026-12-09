@@ -3,6 +3,7 @@ title: 's3cfg-config: S3CFG Configuration - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: s3cfg config
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: San Diego Patch 4b与Patch 6反射型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: San Diego
 published: '2024-02-22'
 poc: Not yet public

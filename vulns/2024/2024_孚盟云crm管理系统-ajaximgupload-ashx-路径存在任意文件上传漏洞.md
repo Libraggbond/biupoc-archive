@@ -3,6 +3,7 @@ title: 孚盟云CRM管理系统 /AjaxImgUpload.ashx 路径存在任意文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 孚盟云
 product: Funlingyun CRM Management System
 published: '2024-04-23'
 poc: Not yet public

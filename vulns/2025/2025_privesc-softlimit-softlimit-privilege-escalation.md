@@ -3,6 +3,7 @@ title: 'privesc-softlimit: softlimit - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: softlimit
 published: '2025-08-01'
 poc: Public

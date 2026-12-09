@@ -3,6 +3,7 @@ title: Aethra集成接入设备通信操作系统默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Aethra
 published: '2021-10-18'
 poc: Not yet public

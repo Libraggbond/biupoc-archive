@@ -3,6 +3,7 @@ title: 用友 U8Cloud QuerySoapServlet XXE注入漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 用友
 product: 用友U8+
 published: '2025-01-07 18:43:31'
 poc: Not yet public

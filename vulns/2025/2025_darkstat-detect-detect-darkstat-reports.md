@@ -3,6 +3,7 @@ title: 'darkstat-detect: Detect Darkstat Reports'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: darkstat detect
 published: '2025-08-01'
 poc: Public

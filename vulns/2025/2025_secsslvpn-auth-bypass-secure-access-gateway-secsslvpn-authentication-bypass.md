@@ -3,6 +3,7 @@ title: 'secsslvpn-auth-bypass: Secure Access Gateway SecSSLVPN - Authentication 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Secure Access Gateway SecSSLVPN
 published: '2025-08-01'
 poc: Public

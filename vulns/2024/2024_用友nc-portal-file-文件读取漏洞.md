@@ -3,6 +3,7 @@ title: 用友NC /portal/file 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友NC
 published: '2024-05-24'
 poc: Not yet public

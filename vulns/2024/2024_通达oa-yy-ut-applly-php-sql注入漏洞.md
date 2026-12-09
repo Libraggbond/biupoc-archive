@@ -3,6 +3,7 @@ title: 通达OA yy_ut_applly.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2024-07-05'
 poc: Not yet public

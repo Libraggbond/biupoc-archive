@@ -3,6 +3,7 @@ title: Windows Kerberos 安全功能绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: microsoft
 product: windows_server_2012
 published: '2024-03-12'
 poc: Not yet public

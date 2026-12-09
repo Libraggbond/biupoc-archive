@@ -3,6 +3,7 @@ title: 大华ICC readPic 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 大华
 product: 大华ICC
 published: '2024-07-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 天一信德监测系统Login.ashx-username接口存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 天一信德监测系统
 published: '2024-08-08'
 poc: Not yet public

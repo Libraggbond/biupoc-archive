@@ -3,6 +3,7 @@ title: 华宇-rdapp shiro反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: apache
 product: rdapp
 published: '2024-12-06'
 poc: Not yet public

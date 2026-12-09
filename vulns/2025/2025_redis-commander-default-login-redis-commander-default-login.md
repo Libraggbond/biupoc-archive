@@ -3,6 +3,7 @@ title: 'redis-commander-default-login: Redis Commander - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: redis
 product: Redis Commander
 published: '2025-12-02'
 poc: Public

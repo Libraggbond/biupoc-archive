@@ -3,6 +3,7 @@ title: 海洋CMS(SEACMS)V6.55-执行任意代码
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 海洋CMS
 published: '2021-01-19'
 poc: Not yet public

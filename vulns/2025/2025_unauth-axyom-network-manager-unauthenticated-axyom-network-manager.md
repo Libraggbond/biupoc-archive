@@ -3,6 +3,7 @@ title: 'unauth-axyom-network-manager: Unauthenticated Axyom Network Manager'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Axyom Network Manager
 published: '2025-08-01'
 poc: Public

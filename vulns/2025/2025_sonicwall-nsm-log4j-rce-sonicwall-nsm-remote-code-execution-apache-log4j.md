@@ -3,6 +3,7 @@ title: 'sonicwall-nsm-log4j-rce: Sonicwall NSM - Remote Code Execution (Apache L
 cve: ''
 severity: 高危
 type: ''
+vendor: sonicwall
 product: Sonicwall NSM
 published: '2025-08-01'
 poc: Public

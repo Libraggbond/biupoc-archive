@@ -3,6 +3,7 @@ title: Smartbi smartbi/vision/RMIServlet 接口权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: smartbi
 product: Smartbi
 published: '2023-08-13'
 poc: Not yet public

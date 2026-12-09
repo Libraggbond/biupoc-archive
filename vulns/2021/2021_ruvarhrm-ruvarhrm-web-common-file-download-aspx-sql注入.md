@@ -3,6 +3,7 @@ title: RuvarHRM /RuvarHRM/web_common/file_download.aspx-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: RuvarHRM
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress 插件 Better Search Replace wp-comments-post 不安全的反�
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: wordpress
 product: WordPress
 published: '2024-08-14'
 poc: Not yet public

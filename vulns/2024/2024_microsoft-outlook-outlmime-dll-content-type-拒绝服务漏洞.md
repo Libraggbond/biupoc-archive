@@ -3,6 +3,7 @@ title: Microsoft Outlook outlmime.dll Content-Type 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: microsoft
 product: Microsoft Outlook
 published: '2024-02-22'
 poc: Not yet public

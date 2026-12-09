@@ -3,6 +3,7 @@ title: 'novnc-login-panel: noVNC Login Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: noVNC
 published: '2025-08-01'
 poc: Public

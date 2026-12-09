@@ -3,6 +3,7 @@ title: 'unauth-mercurial: Unauthenticated Mercurial Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: mercurial
 product: Mercurial
 published: '2025-08-01'
 poc: Public

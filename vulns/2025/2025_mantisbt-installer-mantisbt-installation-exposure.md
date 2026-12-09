@@ -3,6 +3,7 @@ title: 'mantisbt-installer: MantisBT Installation Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: mantisbt
 product: MantisBT
 published: '2025-08-01'
 poc: Public

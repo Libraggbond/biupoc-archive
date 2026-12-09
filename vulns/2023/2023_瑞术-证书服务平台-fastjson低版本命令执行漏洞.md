@@ -3,6 +3,7 @@ title: 瑞术-证书服务平台-fastjson低版本命令执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 瑞术证书服务平台
 published: '2023-08-04 17:09:03'
 poc: Not yet public

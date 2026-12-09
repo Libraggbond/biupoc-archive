@@ -3,6 +3,7 @@ title: 深圳市锐明技术股份有限公司Crocus系统存在敏感信息泄�
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 深圳市锐明技术股份有限公司Crocus
 published: '2024-09-11'
 poc: Not yet public

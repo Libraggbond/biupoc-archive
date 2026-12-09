@@ -3,6 +3,7 @@ title: 指挥调度管理平台notify存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 指挥调度管理平台
 published: '2024-01-30'
 poc: Not yet public

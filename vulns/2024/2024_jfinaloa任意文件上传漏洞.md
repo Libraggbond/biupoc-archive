@@ -3,6 +3,7 @@ title: JFinalOA任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: JFinal
 published: '2024-11-13'
 poc: Not yet public

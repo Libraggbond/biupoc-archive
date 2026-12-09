@@ -3,6 +3,7 @@ title: 'aem-gql-servlet: AEM GQLServlet'
 cve: ''
 severity: 低危
 type: ''
+vendor: adobe
 product: AEM GQLServlet
 published: '2025-08-01'
 poc: Public

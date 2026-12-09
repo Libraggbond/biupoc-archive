@@ -3,6 +3,7 @@ title: 泛微 E-Cology 身份验证缺陷漏洞 可致越权登录
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微E-Cology
 published: '2024-08-14'
 poc: Not yet public

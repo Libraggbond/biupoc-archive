@@ -3,6 +3,7 @@ title: 企业标准化管理系统 CommentStandardHandler.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 企业标准化管理系统Comment Standard Handler
 published: '2023-02-01'
 poc: Not yet public

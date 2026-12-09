@@ -3,6 +3,7 @@ title: Fortinet FortiWeb 需授权 命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: fortinet
 product: Fortinet FortiWeb
 published: '2025-11-19'
 poc: Not yet public

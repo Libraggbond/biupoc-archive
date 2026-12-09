@@ -3,6 +3,7 @@ title: 浪潮ClusterEngine 任意用户登录漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 浪潮
 product: Gin
 published: '2021-04-27'
 poc: Not yet public

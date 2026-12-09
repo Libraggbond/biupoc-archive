@@ -3,6 +3,7 @@ title: 'phpmemcached-admin-panel: phpMemcachedAdmin Panel'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: phpmemcached admin panel
 published: '2025-08-01'
 poc: Public

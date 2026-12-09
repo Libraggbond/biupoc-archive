@@ -3,6 +3,7 @@ title: 微星科技｜主機板 - Protection Mechanism Failure
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 微星科技主機板
 published: ''
 poc: Not yet public

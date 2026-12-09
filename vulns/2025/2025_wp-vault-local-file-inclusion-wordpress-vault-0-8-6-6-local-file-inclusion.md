@@ -3,6 +3,7 @@ title: 'wp-vault-local-file-inclusion: WordPress Vault 0.8.6.6 - Local File Incl
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Vault
 published: '2025-08-01'
 poc: Public

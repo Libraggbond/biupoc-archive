@@ -3,6 +3,7 @@ title: 'opache-control-panel: Opache control Panel - Unauthenticated Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Opache control panel
 published: '2025-08-01'
 poc: Public

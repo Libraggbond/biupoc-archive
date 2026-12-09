@@ -3,6 +3,7 @@ title: 'aem-dump-contentnode: AEM Dump Content Node Properties'
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: AEM Dump Content Node
 published: '2025-08-01'
 poc: Public

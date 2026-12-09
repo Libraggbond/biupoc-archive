@@ -3,6 +3,7 @@ title: 新开普掌上校园服务管理平台 /invoke.action 远程代码执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 新开普掌上校园服务管理平台
 published: '2024-11-20'
 poc: Not yet public

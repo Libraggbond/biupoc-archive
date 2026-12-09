@@ -3,6 +3,7 @@ title: Wayos AC集中管理系统默认弱口令漏洞(包含OEM)
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Wayos AC
 published: '2021-04-28'
 poc: Not yet public

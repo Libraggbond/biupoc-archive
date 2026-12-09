@@ -3,6 +3,7 @@ title: 'kyan-network-module-php-rce: Kyan 网络监控设备 module.php 远程�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: kyan network module php
 published: '2025-08-01'
 poc: Public

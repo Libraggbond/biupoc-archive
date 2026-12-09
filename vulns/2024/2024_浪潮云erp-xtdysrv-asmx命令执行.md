@@ -3,6 +3,7 @@ title: 浪潮云ERP xtdysrv.asmx命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 浪潮
 product: 浪潮云ERP
 published: '2024-07-26'
 poc: Not yet public

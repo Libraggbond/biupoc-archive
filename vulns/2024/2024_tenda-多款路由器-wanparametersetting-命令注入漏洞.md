@@ -3,6 +3,7 @@ title: Tenda 多款路由器 WanParameterSetting 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Tenda
 published: '2024-07-18'
 poc: Not yet public

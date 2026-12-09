@@ -3,6 +3,7 @@ title: 美特CRM headimgsave存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 美特
 product: 美特CRM
 published: '2025-07-03'
 poc: Not yet public

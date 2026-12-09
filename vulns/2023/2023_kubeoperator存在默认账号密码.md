@@ -3,6 +3,7 @@ title: KubeOperator存在默认账号密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: KubeOperator
 published: '2023-06-25'
 poc: Not yet public

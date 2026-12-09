@@ -3,6 +3,7 @@ title: Oracle WebLogic Server组件 XXE 漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: oracle
 product: Oracle
 published: '2018-10-17 09:31:00'
 poc: Not yet public

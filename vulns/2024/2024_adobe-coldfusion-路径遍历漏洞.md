@@ -3,6 +3,7 @@ title: Adobe ColdFusion 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: adobe
 product: Adobe ColdFusion
 published: '2024-12-25'
 poc: Not yet public

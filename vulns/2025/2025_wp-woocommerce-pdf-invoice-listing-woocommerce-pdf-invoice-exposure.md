@@ -3,6 +3,7 @@ title: 'wp-woocommerce-pdf-invoice-listing: Woocommerce - PDF Invoice Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: WooCommerce
 published: '2025-08-01'
 poc: Public

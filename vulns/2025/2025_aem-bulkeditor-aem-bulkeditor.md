@@ -3,6 +3,7 @@ title: 'aem-bulkeditor: AEM BulkEditor'
 cve: ''
 severity: ''
 type: ''
+vendor: adobe
 product: aem-bulkeditor
 published: '2025-08-01'
 poc: Public

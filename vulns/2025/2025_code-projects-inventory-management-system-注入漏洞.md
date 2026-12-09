@@ -3,6 +3,7 @@ title: Code-Projects Inventory Management System 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Code-Projects Inventory Management System
 published: '2025-06-29 00:28:06'
 poc: Not yet public

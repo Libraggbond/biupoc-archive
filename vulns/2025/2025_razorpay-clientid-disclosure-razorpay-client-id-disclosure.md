@@ -3,6 +3,7 @@ title: 'razorpay-clientid-disclosure: Razorpay Client ID Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Razorpay Client
 published: '2025-08-01'
 poc: Public

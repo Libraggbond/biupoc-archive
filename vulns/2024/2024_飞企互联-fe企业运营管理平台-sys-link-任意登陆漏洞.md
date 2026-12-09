@@ -3,6 +3,7 @@ title: 飞企互联 FE企业运营管理平台 SYS_LINK 任意登陆漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: 飞企互联
 product: FE企业运营管理平台
 published: '2024-02-29'
 poc: Not yet public

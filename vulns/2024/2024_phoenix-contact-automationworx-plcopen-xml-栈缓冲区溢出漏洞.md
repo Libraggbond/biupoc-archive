@@ -3,6 +3,7 @@ title: Phoenix Contact Automationworx PLCOpen XML 栈缓冲区溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: Phoenix Contact Automationworx PLCOpen
 published: '2024-03-21'
 poc: Not yet public

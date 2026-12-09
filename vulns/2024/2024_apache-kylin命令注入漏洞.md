@@ -3,6 +3,7 @@ title: Apache Kylin命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: apache
 product: Apache Kylin
 published: '2024-02-22'
 poc: Not yet public

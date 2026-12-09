@@ -3,6 +3,7 @@ title: 明源地产ERP系统 /Kfxt/Service.asmx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱
+vendor: 明源云
 product: 明源地产ERP系统
 published: '2025-01-10'
 poc: Not yet public

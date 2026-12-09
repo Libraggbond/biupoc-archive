@@ -3,6 +3,7 @@ title: Sharetronix 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Sharetronix
 published: '2014-06-13'
 poc: Not yet public

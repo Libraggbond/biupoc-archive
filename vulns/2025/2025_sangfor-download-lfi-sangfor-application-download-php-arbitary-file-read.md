@@ -3,6 +3,7 @@ title: 'sangfor-download-lfi: Sangfor Application download.php - Arbitary File R
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: sangfor-download-lfi
 published: '2025-08-01'
 poc: Public

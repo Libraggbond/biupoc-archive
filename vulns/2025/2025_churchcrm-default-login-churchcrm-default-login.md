@@ -3,6 +3,7 @@ title: 'churchcrm-default-login: ChurchCRM - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: churchcrm
 product: ChurchCRM
 published: '2025-11-07'
 poc: Public

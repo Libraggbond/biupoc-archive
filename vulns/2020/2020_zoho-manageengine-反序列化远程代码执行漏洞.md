@@ -3,6 +3,7 @@ title: Zoho ManageEngine 反序列化远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: Gin
 published: '2020-03-07'
 poc: Not yet public

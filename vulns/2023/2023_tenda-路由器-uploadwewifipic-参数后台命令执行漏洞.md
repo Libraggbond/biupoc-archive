@@ -3,6 +3,7 @@ title: Tenda 路由器 uploadWewifiPic 参数后台命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Tenda
 published: '2023-06-12 18:05:23'
 poc: Not yet public

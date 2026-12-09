@@ -3,6 +3,7 @@ title: 'event-debug-server-status: Event Debug Server Status'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Event Debug
 published: '2025-08-01'
 poc: Public

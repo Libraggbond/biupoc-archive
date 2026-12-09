@@ -3,6 +3,7 @@ title: 'checkmk-default-login: Checkmk - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Checkmk
 published: '2026-04-09'
 poc: Public

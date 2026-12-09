@@ -3,6 +3,7 @@ title: jeesite任意文件读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: JeeSite
 published: '2023-09-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'doubleclick-securepubads-csp-bypass: Content-Security-Policy Bypass - Do
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: DoubleClick SecurePubAds
 published: '2025-08-01'
 poc: Public

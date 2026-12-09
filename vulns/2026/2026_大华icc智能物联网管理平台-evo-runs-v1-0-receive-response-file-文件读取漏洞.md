@@ -3,6 +3,7 @@ title: 大华ICC智能物联网管理平台 /evo-runs/v1.0/receive/response/file
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 大华
 product: 大华ICC智能物联网管理平台
 published: '2026-07-24'
 poc: Not yet public

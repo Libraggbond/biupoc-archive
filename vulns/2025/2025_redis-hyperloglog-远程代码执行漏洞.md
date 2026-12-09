@@ -3,6 +3,7 @@ title: Redis hyperloglog 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 越界访问
+vendor: redis
 product: Redis
 published: '2025-07-08 14:00:55'
 poc: Not yet public

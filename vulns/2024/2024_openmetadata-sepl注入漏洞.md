@@ -3,6 +3,7 @@ title: OpenMetadata SEPL注入漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: open-metadata
 product: OpenMetadata
 published: '2024-05-15'
 poc: Not yet public

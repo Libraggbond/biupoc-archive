@@ -3,6 +3,7 @@ title: 'turbo-website-installer: Turbo Website Reviewer Installer Panel'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: turbo-website-installer
 published: '2025-08-01'
 poc: Public

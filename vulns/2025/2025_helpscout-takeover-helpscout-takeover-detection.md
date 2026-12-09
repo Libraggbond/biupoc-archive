@@ -3,6 +3,7 @@ title: 'helpscout-takeover: helpscout takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: helpscout
 published: '2025-08-01'
 poc: Public

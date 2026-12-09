@@ -3,6 +3,7 @@ title: 'ruby-rail-storage: Ruby on Rails storage.yml File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: rubyonrails
 product: ruby rail storage
 published: '2025-08-01'
 poc: Public

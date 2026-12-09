@@ -3,6 +3,7 @@ title: 金和OA XmlHttp.aspx XML外部实体注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2025-08-11'
 poc: Not yet public

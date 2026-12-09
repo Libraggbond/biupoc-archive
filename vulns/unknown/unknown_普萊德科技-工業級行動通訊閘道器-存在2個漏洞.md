@@ -3,6 +3,7 @@ title: 普萊德科技｜工業級行動通訊閘道器 - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 普萊德科技工業級行動通訊閘道器
 published: ''
 poc: Not yet public

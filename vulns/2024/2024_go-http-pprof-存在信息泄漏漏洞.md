@@ -3,6 +3,7 @@ title: Go http pprof 存在信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: pprof
 published: '2024-08-19'
 poc: Not yet public

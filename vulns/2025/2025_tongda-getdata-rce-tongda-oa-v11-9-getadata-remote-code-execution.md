@@ -3,6 +3,7 @@ title: 'tongda-getdata-rce: Tongda OA v11.9 getadata - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: tongda2000
 product: Tongda OA
 published: '2025-08-01'
 poc: Public

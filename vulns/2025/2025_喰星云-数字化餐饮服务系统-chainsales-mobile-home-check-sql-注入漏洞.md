@@ -3,6 +3,7 @@ title: 喰星云·数字化餐饮服务系统 /chainsales/mobile/home/check SQL 
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 吞噬星云
 published: '2025-12-19'
 poc: Not yet public

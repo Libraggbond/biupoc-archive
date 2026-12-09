@@ -3,6 +3,7 @@ title: The Rat CMS 'admin/add_album.php'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: The Rat CMS
 published: '2009-09-12'
 poc: Not yet public

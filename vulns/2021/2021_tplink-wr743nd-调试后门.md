@@ -3,6 +3,7 @@ title: TPLINK WR743ND-调试后门
 cve: ''
 severity: 高危
 type: 后门
+vendor: tp-link
 product: TPLINK WR743ND
 published: '2021-01-19'
 poc: Not yet public

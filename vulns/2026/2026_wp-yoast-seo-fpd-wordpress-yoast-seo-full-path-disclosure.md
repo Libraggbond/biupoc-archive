@@ -3,6 +3,7 @@ title: 'wp-yoast-seo-fpd: WordPress Yoast SEO - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: yoast
 product: WordPress Yoast SEO
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友NC /smartweb2.RPC.d 路径存在XML实体注入漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友NC
 published: '2024-01-19'
 poc: Not yet public

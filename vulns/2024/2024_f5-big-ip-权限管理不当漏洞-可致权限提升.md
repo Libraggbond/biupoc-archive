@@ -3,6 +3,7 @@ title: F5 BIG-IP 权限管理不当漏洞 可致权限提升
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: f5
 product: F5 BIG-IP
 published: '2024-10-21'
 poc: Not yet public

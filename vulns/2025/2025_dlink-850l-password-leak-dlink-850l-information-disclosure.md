@@ -3,6 +3,7 @@ title: 'dlink-850l-password-leak: Dlink 850l Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: Dlink 850l
 published: '2025-08-01'
 poc: Public

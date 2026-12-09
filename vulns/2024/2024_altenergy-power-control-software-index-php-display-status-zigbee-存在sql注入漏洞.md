@@ -3,6 +3,7 @@ title: Altenergy Power Control Software /index.php/display/status_zigbee 存在S
 cve: ''
 severity: 高危
 type: ''
+vendor: apsystems
 product: Altenergy Power Control Software
 published: '2024-11-19'
 poc: Not yet public

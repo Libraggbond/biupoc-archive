@@ -3,6 +3,7 @@ title: 'hongyun-808gps-filedownload: 鸿运主动安全监控云平台任意文�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鸿运主动安全监控云平台
 published: '2025-08-01'
 poc: Public

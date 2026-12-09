@@ -3,6 +3,7 @@ title: 'empirec2-default-login: Empire C2 / Starkiller Interface - Default Login
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Empire C2
 published: '2025-08-01'
 poc: Public

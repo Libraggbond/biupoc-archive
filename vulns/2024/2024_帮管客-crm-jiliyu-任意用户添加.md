@@ -3,6 +3,7 @@ title: 帮管客-CRM-jiliyu-任意用户添加
 cve: ''
 severity: 高危
 type: 鉴权绕过,任意用户注册
+vendor: ''
 product: 帮管客
 published: '2024-03-16'
 poc: Not yet public

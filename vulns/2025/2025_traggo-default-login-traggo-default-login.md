@@ -3,6 +3,7 @@ title: 'traggo-default-login: Traggo - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Traggo
 published: '2025-12-02'
 poc: Public

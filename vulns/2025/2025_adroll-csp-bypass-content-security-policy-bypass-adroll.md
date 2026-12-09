@@ -3,6 +3,7 @@ title: 'adroll-csp-bypass: Content-Security-Policy Bypass - AdRoll'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: AdRoll
 published: '2025-08-01'
 poc: Public

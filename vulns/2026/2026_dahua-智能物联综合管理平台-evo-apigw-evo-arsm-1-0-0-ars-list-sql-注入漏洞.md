@@ -3,6 +3,7 @@ title: Dahua-智能物联综合管理平台 /evo-apigw/evo-arsm/1.0.0/ars/list S
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 大华
 product: Dahua
 published: '2026-01-16'
 poc: Public

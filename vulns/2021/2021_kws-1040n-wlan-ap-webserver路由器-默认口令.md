@@ -3,6 +3,7 @@ title: KWS-1040N WLAN AP Webserver路由器-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: KWS-1040N WLAN AP Webserver
 published: '2021-01-19'
 poc: Not yet public

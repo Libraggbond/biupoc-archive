@@ -3,6 +3,7 @@ title: Hessian HessianServlet Resin链 反序列化RCE漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Resin
 published: '2024-04-29'
 poc: Not yet public

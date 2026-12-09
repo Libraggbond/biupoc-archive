@@ -3,6 +3,7 @@ title: 年特資訊建站系统products_index.php sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 年特資訊建站系统
 published: '2021-11-29'
 poc: Not yet public

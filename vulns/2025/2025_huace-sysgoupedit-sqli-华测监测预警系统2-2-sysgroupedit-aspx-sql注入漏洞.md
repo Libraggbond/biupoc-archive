@@ -3,6 +3,7 @@ title: 'huace-sysgoupedit-sqli: 华测监测预警系统2.2 sysGroupEdit.aspx SQ
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 华测监测预警系统2.2
 published: '2025-08-01'
 poc: Public

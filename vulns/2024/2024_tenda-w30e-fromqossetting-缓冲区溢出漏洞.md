@@ -3,6 +3,7 @@ title: Tenda W30E fromqossetting 缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda W30E
 published: '2024-08-07'
 poc: Not yet public

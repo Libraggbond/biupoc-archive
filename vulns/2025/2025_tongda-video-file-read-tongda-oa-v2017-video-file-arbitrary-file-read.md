@@ -3,6 +3,7 @@ title: 'tongda-video-file-read: Tongda OA V2017 Video File - Arbitrary File Read
 cve: ''
 severity: 中危
 type: ''
+vendor: tongda2000
 product: Tongda OA V2017
 published: '2025-08-01'
 poc: Public

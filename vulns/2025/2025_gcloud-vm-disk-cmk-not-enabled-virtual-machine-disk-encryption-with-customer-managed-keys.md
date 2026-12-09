@@ -3,6 +3,7 @@ title: 'gcloud-vm-disk-cmk-not-enabled: Virtual Machine Disk Encryption with Cus
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-vm-disk-cmk-not-enabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: pgAdmin 4 反序列化漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: ''
 product: pgAdmin
 published: '2024-04-12'
 poc: Not yet public

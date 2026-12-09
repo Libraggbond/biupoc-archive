@@ -3,6 +3,7 @@ title: 'mpsec-isg1000-file-read: 迈普 ISG1000安全网关 sys_dia_data_down �
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 迈普ISG1000安全网关
 published: '2025-08-01'
 poc: Public

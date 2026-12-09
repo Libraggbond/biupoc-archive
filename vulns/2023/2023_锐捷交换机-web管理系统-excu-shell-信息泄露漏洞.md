@@ -3,6 +3,7 @@ title: 锐捷交换机 WEB管理系统 EXCU_SHELL 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 锐捷
 product: 锐捷新交换机WEB管理系统
 published: '2023-08-12'
 poc: Not yet public

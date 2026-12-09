@@ -3,6 +3,7 @@ title: WikiWebWeaver'index.php' 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: WikiWebWeaver
 published: '2007-08-08'
 poc: Not yet public

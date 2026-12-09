@@ -3,6 +3,7 @@ title: 泛微e-office /webservice-json/email/email.wsdl.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: AI,SQL注入
+vendor: 泛微
 product: 泛微e-office
 published: '2025-04-03'
 poc: Not yet public

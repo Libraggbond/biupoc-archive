@@ -3,6 +3,7 @@ title: Chamilo xml 命令执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: chamilo
 product: Chamilo
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SpringBlade export-user 存在 SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: spring
 product: SpringBlade
 published: '2023-12-19'
 poc: Not yet public

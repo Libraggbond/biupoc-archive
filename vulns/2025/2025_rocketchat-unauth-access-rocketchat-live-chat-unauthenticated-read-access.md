@@ -3,6 +3,7 @@ title: 'rocketchat-unauth-access: RocketChat Live Chat - Unauthenticated Read Ac
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RocketChat Live Chat
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'dlink-config-dump: D-Link DAP-1325 - Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: D-Link DAP-1325
 published: '2025-08-01'
 poc: Public

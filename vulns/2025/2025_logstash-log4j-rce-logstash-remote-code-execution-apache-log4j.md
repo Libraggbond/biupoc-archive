@@ -3,6 +3,7 @@ title: 'logstash-log4j-rce: Logstash - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: elastic
 product: logstash
 published: '2025-08-01'
 poc: Public

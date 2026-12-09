@@ -3,6 +3,7 @@ title: RAISECOM网关设备list_base_config.php存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: RAISECOM
 published: '2024-07-26'
 poc: Public

@@ -3,6 +3,7 @@ title: 契约锁-电子签章系统 /template/param/edits 接口存在远程代�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 契约锁电子签章系统
 published: '2023-08-09'
 poc: Not yet public

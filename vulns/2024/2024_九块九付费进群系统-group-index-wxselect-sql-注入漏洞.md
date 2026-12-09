@@ -3,6 +3,7 @@ title: 九块九付费进群系统 /group/index/wxselect SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 九块九付费进群系统
 published: '2024-11-08'
 poc: Not yet public

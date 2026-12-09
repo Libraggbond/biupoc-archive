@@ -3,6 +3,7 @@ title: 万户ezOFFICE govdocumentmanager_judge_receivenum.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户ezOFFICE
 published: '2025-05-29'
 poc: Not yet public

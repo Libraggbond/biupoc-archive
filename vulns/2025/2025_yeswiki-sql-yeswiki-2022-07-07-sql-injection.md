@@ -3,6 +3,7 @@ title: 'yeswiki-sql: YesWiki <2022-07-07 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: yeswiki
 product: YesWiki
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: YiShaAdmin存在任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: YiShaAdmin
 published: '2022-10-09'
 poc: Not yet public

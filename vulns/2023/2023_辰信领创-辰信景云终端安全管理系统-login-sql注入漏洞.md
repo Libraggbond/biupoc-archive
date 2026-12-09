@@ -3,6 +3,7 @@ title: 辰信领创 辰信景云终端安全管理系统 login SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 辰信景云终端安全管理系统
 published: '2023-08-09'
 poc: Not yet public

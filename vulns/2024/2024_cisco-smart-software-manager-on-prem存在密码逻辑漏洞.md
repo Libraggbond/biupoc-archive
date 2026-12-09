@@ -3,6 +3,7 @@ title: Cisco Smart Software Manager On-Prem存在密码逻辑漏洞
 cve: ''
 severity: 高危
 type: 权限管理不当
+vendor: cisco
 product: smart_software_manager_on-prem
 published: '2024-07-18'
 poc: Not yet public

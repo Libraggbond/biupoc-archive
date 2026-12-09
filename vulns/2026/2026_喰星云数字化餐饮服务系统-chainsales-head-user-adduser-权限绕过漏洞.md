@@ -3,6 +3,7 @@ title: 喰星云数字化餐饮服务系统 /chainsales/head/user/addUser 权限
 cve: ''
 severity: 中危
 type: 权限绕过
+vendor: ''
 product: 喰星云数字化餐饮服务系统
 published: '2026-07-20'
 poc: Public

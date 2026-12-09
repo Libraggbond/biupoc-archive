@@ -3,6 +3,7 @@ title: Metinfo系统message.class.php文件id参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: metinfo
 product: MetInfo
 published: '2021-01-19'
 poc: Not yet public

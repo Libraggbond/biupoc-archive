@@ -3,6 +3,7 @@ title: HIKVISION 综合安防管理平台Springboot信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: hikvision
 product: HIKVISION
 published: '2023-08-01'
 poc: Not yet public

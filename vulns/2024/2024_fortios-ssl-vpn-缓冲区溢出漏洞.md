@@ -3,6 +3,7 @@ title: FortiOS SSL-VPN 缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: fortinet
 product: FortiOS
 published: '2024-06-28'
 poc: Not yet public

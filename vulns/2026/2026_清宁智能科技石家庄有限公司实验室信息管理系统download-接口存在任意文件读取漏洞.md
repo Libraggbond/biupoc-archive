@@ -3,6 +3,7 @@ title: 清宁智能科技石家庄有限公司实验室信息管理系统downloa
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: ''
 published: '2026-10-16'
 poc: Not yet public

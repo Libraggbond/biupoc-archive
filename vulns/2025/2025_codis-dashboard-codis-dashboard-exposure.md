@@ -3,6 +3,7 @@ title: 'codis-dashboard: Codis Dashboard Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: codis dashboard
 published: '2025-08-01'
 poc: Public

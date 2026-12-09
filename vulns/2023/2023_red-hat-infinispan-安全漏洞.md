@@ -3,6 +3,7 @@ title: Red Hat Infinispan 安全漏洞
 cve: ''
 severity: 高危
 type: 认证过程中缺少关键步骤
+vendor: redhat
 product: jboss_enterprise_application_platform
 published: '2023-12-18'
 poc: Not yet public

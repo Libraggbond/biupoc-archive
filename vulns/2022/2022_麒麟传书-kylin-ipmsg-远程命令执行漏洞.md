@@ -3,6 +3,7 @@ title: 麒麟传书(kylin-ipmsg)远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: kylin
 published: '2022-11-11'
 poc: Not yet public

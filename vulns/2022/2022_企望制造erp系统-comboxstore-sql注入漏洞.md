@@ -3,6 +3,7 @@ title: 企望制造ERP系统 comboxstore SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 企望制造ERP系统
 published: '2022-09-02'
 poc: Public

@@ -3,6 +3,7 @@ title: 信研科技 SOOP-CLM - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 信研科技SOOP-CLM
 published: ''
 poc: Not yet public

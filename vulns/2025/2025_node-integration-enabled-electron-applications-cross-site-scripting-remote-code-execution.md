@@ -3,6 +3,7 @@ title: 'node-integration-enabled: Electron Applications - Cross-Site Scripting &
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: node-integration-enabled Electron Applications
 published: '2025-08-01'
 poc: Public

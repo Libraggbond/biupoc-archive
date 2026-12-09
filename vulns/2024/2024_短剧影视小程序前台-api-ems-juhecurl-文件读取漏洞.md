@@ -3,6 +3,7 @@ title: 短剧影视小程序前台 /api/ems/juhecurl 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 短剧影视小程序
 published: '2024-10-18'
 poc: Not yet public

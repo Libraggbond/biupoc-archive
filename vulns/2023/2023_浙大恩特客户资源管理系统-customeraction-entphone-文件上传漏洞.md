@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 CustomerAction.entphone 文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统CustomerAction entphone
 published: '2023-11-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'unauth-wavink-panel: Wavlink Panel - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Wavlink Panel
 published: '2025-08-01'
 poc: Public

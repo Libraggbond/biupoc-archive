@@ -3,6 +3,7 @@ title: 致远互联-OA getAjaxDataServlet XML外部实体注入漏洞
 cve: ''
 severity: 高危
 type: 两高一弱,XML外部实体注入
+vendor: 致远
 product: 致远互联OA
 published: '2024-09-06'
 poc: Not yet public

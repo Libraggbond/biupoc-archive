@@ -3,6 +3,7 @@ title: 科荣AIO PublicServlet任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: 科荣AIO PublicServlet
 published: '2024-01-09'
 poc: Not yet public

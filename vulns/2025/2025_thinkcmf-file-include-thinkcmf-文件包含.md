@@ -3,6 +3,7 @@ title: 'thinkcmf-file-include: thinkCMF 文件包含'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: thinkCMF
 published: '2025-08-01'
 poc: Public

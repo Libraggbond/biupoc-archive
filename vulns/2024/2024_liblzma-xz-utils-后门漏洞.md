@@ -3,6 +3,7 @@ title: liblzma/XZ-Utils 后门漏洞
 cve: ''
 severity: 严重
 type: 后门
+vendor: ''
 product: liblzma XZ Utils
 published: '2024-04-02'
 poc: Not yet public

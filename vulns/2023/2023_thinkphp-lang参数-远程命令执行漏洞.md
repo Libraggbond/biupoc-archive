@@ -3,6 +3,7 @@ title: ThinkPHP lang参数 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 路径遍历
+vendor: php
 product: PHP
 published: '2023-07-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WWBN AVideo unzipDirectory ZIP 目录遍历漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: ''
 product: WWBN
 published: '2024-04-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Django Channels 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: djangoproject
 product: Django
 published: '2021-02-22'
 poc: Not yet public

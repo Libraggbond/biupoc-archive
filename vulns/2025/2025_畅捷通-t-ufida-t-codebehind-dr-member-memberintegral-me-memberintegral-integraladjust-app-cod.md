@@ -3,6 +3,7 @@ title: 畅捷通 T+ /Ufida.T.CodeBehind.DR.Member.MemberIntegral.ME_MemberIntegr
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱
+vendor: 用友
 product: 畅捷通T+
 published: '2025-02-28'
 poc: Not yet public

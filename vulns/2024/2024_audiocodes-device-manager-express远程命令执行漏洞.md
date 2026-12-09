@@ -3,6 +3,7 @@ title: Audiocodes Device Manager Express远程命令执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Express
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress plugin Woo Manage Fraud Orders 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: wordpress
 product: Woo Manage Fraud Orders
 published: '2024-11-02'
 poc: Not yet public

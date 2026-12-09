@@ -3,6 +3,7 @@ title: 思迅商旗商业管理系统 QueryBackendLog SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 思迅商旗商业管理系统
 published: '2024-12-02'
 poc: Not yet public

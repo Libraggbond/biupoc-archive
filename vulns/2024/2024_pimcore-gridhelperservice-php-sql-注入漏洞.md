@@ -3,6 +3,7 @@ title: Pimcore GridHelperService.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Pimcore
 published: '2024-02-07'
 poc: Not yet public

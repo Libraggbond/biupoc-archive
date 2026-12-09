@@ -3,6 +3,7 @@ title: 企语iFair协同管理系统默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 企语iFair协同管理系统
 published: '2024-02-26'
 poc: Not yet public

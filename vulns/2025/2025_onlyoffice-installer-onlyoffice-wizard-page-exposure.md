@@ -3,6 +3,7 @@ title: 'onlyoffice-installer: OnlyOffice Wizard Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: onlyoffice
 product: onlyoffice-installer
 published: '2025-08-01'
 poc: Public

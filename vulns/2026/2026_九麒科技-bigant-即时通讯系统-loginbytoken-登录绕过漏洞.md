@@ -3,6 +3,7 @@ title: 九麒科技 BigAnt 即时通讯系统 loginByToken 登录绕过漏洞
 cve: ''
 severity: 高危
 type: 失效的身份认证
+vendor: ''
 product: 即时通讯系统
 published: '2026-02-06'
 poc: Not yet public

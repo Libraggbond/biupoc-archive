@@ -3,6 +3,7 @@ title: 'yonyou-chanjet-tplus-file-upload: 用友 畅捷通T+ Upload.aspx 任意�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 畅捷通T Plus
 published: '2025-08-01'
 poc: Public

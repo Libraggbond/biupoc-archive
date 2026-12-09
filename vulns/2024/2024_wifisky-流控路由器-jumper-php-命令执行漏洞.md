@@ -3,6 +3,7 @@ title: WIFISKY-流控路由器 jumper.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: WIFISKY
 published: '2024-04-19 16:18:56'
 poc: Not yet public

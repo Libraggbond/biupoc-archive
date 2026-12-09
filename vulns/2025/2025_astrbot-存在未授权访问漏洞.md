@@ -3,6 +3,7 @@ title: AstrBot 存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: AstrBot
 published: '2025-11-20'
 poc: Not yet public

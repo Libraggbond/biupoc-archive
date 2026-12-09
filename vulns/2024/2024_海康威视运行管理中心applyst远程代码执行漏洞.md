@@ -3,6 +3,7 @@ title: 海康威视运行管理中心applyST远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 海康威视
 product: 海康威视运行管理中心
 published: '2024-12-14'
 poc: Not yet public

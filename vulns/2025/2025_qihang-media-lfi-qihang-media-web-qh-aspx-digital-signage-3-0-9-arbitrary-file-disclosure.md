@@ -3,6 +3,7 @@ title: 'qihang-media-lfi: QiHang Media Web (QH.aspx) Digital Signage 3.0.9 - Arb
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: qihang media web digital signage
 published: '2025-08-01'
 poc: Public

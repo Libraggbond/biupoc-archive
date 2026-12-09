@@ -3,6 +3,7 @@ title: 育碁數位科技 aEnrich a+HRD - Insecure Deserialization
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 育碁數位科技aEnrich a+HRD
 published: ''
 poc: Not yet public

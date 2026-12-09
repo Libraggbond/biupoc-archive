@@ -3,6 +3,7 @@ title: 福建科立讯通信指挥调度平台 /api/client/event/phoneeventlist.
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 福建科立讯通信指挥调度平台
 published: '2026-02-06'
 poc: Public

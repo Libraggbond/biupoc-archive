@@ -3,6 +3,7 @@ title: 'secgate-3600-file-upload: SecGate 3600 Firewall obj_app_upfile - Arbitra
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SecGate 3600 Firewall
 published: '2025-08-01'
 poc: Public

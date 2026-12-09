@@ -3,6 +3,7 @@ title: PbootCMS list SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: pbootcms
 product: PbootCMS
 published: '2024-12-05'
 poc: Not yet public

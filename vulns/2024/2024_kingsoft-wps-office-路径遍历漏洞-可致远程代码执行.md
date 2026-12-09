@@ -3,6 +3,7 @@ title: Kingsoft Wps Office 路径遍历漏洞 可致远程代码执行
 cve: ''
 severity: 高危
 type: 任意文件下载/读取
+vendor: microsoft
 product: Kingsoft Wps Office
 published: '2024-09-30'
 poc: Not yet public

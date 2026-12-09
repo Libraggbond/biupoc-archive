@@ -3,6 +3,7 @@ title: 'yonyou-u8-crm-tb-sqli: UFIDA U8 CRM fillbacksetting.php - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou-u8-crm-tb-sqli
 published: '2025-08-01'
 poc: Public

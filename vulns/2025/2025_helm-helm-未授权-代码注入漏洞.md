@@ -3,6 +3,7 @@ title: Helm Helm 未授权 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Helm Helm
 published: '2025-10-11'
 poc: Not yet public

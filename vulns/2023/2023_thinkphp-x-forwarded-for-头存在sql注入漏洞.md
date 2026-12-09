@@ -3,6 +3,7 @@ title: ThinkPHP X-Forwarded-For 头存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2023-03-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 正邦資訊 ISOinsight - Missing Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 正邦資訊ISOinsight
 published: ''
 poc: Not yet public

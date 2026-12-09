@@ -3,6 +3,7 @@ title: 'freemarker-sandbox-bypass-ssti: Freemarker < 2.3.30 Sandbox Bypass - Ser
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Freemarker
 published: '2025-08-01'
 poc: Public

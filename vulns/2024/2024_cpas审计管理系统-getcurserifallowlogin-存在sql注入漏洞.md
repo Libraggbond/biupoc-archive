@@ -3,6 +3,7 @@ title: CPAS审计管理系统 getCurserIfAllowLogin 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: CPASSystem
 published: '2024-12-25'
 poc: Not yet public

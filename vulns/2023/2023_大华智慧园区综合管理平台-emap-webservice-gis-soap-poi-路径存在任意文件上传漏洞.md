@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 /emap/webservice/gis/soap/poi 路径
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2023-08-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Unibox路由器 content_adoption_update_site 存在sql注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Unibox
 published: '2025-06-06'
 poc: Not yet public

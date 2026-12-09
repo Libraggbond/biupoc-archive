@@ -3,6 +3,7 @@ title: LG LED Assistant thumbnail 目录遍历漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: LG LED Assistant
 published: '2024-08-01'
 poc: Not yet public

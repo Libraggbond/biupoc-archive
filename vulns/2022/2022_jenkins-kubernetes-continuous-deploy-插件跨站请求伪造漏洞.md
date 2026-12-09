@@ -3,6 +3,7 @@ title: Jenkins Kubernetes Continuous Deploy 插件跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: jenkins
 product: Jenkins
 published: '2022-03-16'
 poc: Not yet public

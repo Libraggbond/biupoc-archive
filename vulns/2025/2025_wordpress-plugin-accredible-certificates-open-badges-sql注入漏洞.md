@@ -3,6 +3,7 @@ title: WordPress plugin Accredible Certificates & Open Badges SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2025-04-13'
 poc: Not yet public

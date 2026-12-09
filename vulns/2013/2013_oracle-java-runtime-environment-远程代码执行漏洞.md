@@ -3,6 +3,7 @@ title: Oracle Java Runtime Environment 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: oracle
 product: Java
 published: '2013-01-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'go-demo: Go Demo'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: go demo
 published: '2025-09-01'
 poc: Not yet public

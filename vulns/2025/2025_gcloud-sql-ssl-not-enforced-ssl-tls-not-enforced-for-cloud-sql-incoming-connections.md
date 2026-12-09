@@ -3,6 +3,7 @@ title: 'gcloud-sql-ssl-not-enforced: SSL/TLS Not Enforced for Cloud SQL Incoming
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud sql ssl not enforced
 published: '2025-08-01'
 poc: Public

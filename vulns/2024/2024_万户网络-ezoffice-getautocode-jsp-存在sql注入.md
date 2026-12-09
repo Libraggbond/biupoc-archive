@@ -3,6 +3,7 @@ title: 万户网络-ezOFFICE getAutoCode.jsp 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万维网络ezOFFICE
 published: '2024-07-26'
 poc: Not yet public

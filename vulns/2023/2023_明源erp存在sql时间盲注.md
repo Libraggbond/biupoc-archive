@@ -3,6 +3,7 @@ title: 明源ERP存在SQL时间盲注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 明源云
 product: 明源ERP
 published: '2023-08-14'
 poc: Not yet public

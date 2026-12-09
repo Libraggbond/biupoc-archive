@@ -3,6 +3,7 @@ title: H3C IMC dynamiccontent.properties.xhtm 远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: H3C IMC
 published: '2021-05-20'
 poc: Not yet public

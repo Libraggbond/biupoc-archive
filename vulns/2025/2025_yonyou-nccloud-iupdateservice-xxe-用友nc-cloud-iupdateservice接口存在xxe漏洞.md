@@ -3,6 +3,7 @@ title: 'yonyou-nccloud-iupdateservice-xxe: 用友NC Cloud IUpdateService接口�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou nc cloud iupdate service
 published: '2025-08-01'
 poc: Public

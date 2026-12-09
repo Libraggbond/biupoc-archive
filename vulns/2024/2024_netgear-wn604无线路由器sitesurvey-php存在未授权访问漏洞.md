@@ -3,6 +3,7 @@ title: Netgear WN604无线路由器siteSurvey.php存在未授权访问漏洞
 cve: ''
 severity: 低危
 type: 认证绕过/未认证
+vendor: netgear
 product: Netgear WN604
 published: '2024-07-29'
 poc: Not yet public

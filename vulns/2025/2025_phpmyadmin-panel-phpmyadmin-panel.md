@@ -3,6 +3,7 @@ title: 'phpmyadmin-panel: phpMyAdmin Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: phpMyAdmin Panel
 published: '2025-08-01'
 poc: Public

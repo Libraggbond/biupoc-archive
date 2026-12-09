@@ -3,6 +3,7 @@ title: 泛微e-office /general/weibo/javascript/uploadify/uploadify.php 文件�
 cve: ''
 severity: 严重
 type: 文件上传,AI,两高一弱
+vendor: 泛微
 product: 泛微eoffice
 published: '2025-04-03'
 poc: Not yet public

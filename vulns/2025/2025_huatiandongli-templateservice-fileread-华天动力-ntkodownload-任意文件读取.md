@@ -3,6 +3,7 @@ title: 'huatiandongli-templateservice-fileread: 华天动力 ntkoDownload 任意
 cve: ''
 severity: 高危
 type: ''
+vendor: 华天动力
 product: 华天动力ntkoDownload
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sabnzbd-unauth-access: SABnzbd - Unauthenticated Web Interface Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: sabnzbd
 product: SABnzbd
 published: '2026-04-09'
 poc: Public

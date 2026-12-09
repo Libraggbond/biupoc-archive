@@ -3,6 +3,7 @@ title: 中兴F460及F660 web_shell_cmd.gch-后门
 cve: ''
 severity: 高危
 type: 后门
+vendor: 中兴
 product: 中兴F460及F660
 published: '2021-01-19'
 poc: Not yet public

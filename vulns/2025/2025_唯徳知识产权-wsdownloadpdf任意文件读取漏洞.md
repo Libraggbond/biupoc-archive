@@ -3,6 +3,7 @@ title: 唯徳知识产权-WSDownloadPDF任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: WSDownloadPDF
 published: '2025-07-05'
 poc: Not yet public

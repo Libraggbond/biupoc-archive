@@ -3,6 +3,7 @@ title: 'jkstatus-manager: JK Status Manager - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: jkstatus manager
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'kkfileview-panel: kkFileView Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: kkfileview
 product: kkfileviewpanel
 published: '2025-08-01'
 poc: Public

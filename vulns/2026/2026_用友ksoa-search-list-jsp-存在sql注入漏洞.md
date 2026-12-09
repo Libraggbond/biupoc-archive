@@ -3,6 +3,7 @@ title: 用友KSOA search_list.jsp 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友KSOA
 published: '2026-05-18'
 poc: Not yet public

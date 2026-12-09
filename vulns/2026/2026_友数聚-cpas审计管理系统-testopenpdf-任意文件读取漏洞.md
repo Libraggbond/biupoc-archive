@@ -3,6 +3,7 @@ title: 友数聚 CPAS审计管理系统 testOpenPDF 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: ''
 product: CPAS审计管理系统
 published: '2026-01-23'
 poc: Not yet public

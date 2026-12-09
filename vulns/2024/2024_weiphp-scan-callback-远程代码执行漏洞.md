@@ -3,6 +3,7 @@ title: WeiPHP scan_callback 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: php
 product: PHP
 published: '2024-03-20'
 poc: Not yet public

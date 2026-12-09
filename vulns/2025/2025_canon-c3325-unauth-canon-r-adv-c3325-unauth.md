@@ -3,6 +3,7 @@ title: 'canon-c3325-unauth: Canon R-ADV C3325 - Unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Canon R-ADV C3325
 published: '2025-08-01'
 poc: Public

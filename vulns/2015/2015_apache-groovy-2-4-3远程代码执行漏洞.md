@@ -3,6 +3,7 @@ title: Apache Groovy < 2.4.3远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: apache
 product: Apache Groovy
 published: '2015-08-13'
 poc: Not yet public

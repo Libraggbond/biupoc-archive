@@ -3,6 +3,7 @@ title: 灵当CRM /crm/WeiXinApp/marketing/index.php 服务器端请求伪造漏�
 cve: ''
 severity: 高危
 type: HW-2025,服务器端请求伪造
+vendor: 灵当
 product: 灵当CRM
 published: '2025-07-23'
 poc: Not yet public

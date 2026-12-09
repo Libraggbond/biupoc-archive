@@ -3,6 +3,7 @@ title: Fortinet FortiManager 安全漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: fortinet
 product: fortimanager
 published: '2023-03-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: ZZZCMS /install/ 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: zzzcms
 product: ZZZCMS
 published: '2025-04-30'
 poc: Not yet public

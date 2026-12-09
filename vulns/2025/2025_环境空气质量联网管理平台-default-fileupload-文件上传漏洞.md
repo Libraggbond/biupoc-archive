@@ -3,6 +3,7 @@ title: 环境空气质量联网管理平台 /Default/FileUpload 文件上传漏�
 cve: ''
 severity: 严重
 type: HW-2023,文件上传
+vendor: ''
 product: 环境空气质量联网管理平台
 published: '2025-07-10'
 poc: Not yet public

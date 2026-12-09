@@ -3,6 +3,7 @@ title: SeaCMS 12.9 admin_config_mark.php 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: SEACMS
 published: '2024-07-30'
 poc: Not yet public

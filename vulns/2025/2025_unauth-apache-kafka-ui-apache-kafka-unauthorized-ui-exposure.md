@@ -3,6 +3,7 @@ title: 'unauth-apache-kafka-ui: Apache Kafka - Unauthorized UI Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Kafka UI
 published: '2025-08-01'
 poc: Public

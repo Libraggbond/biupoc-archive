@@ -3,6 +3,7 @@ title: 'pgsql-empty-password: Postgresql Empty Password - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: Postgresql
 published: '2025-08-01'
 poc: Public

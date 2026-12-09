@@ -3,6 +3,7 @@ title: 海康威视摄像头 /onvif-http/snapshot 敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 海康威视
 product: 海康威视摄像头
 published: '2023-09-11'
 poc: Not yet public

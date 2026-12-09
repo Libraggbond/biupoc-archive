@@ -3,6 +3,7 @@ title: 'seeyon-a6-config-disclosure: 致远OA A6 config.jsp 敏感信息泄漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: 致远OA A6
 published: '2025-08-01'
 poc: Public

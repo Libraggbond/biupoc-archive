@@ -3,6 +3,7 @@ title: unitalk存在默认弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: unitalk
 published: '2023-05-12'
 poc: Not yet public

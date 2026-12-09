@@ -3,6 +3,7 @@ title: 'kafka-cruise-control: Kafka Cruise Control UI'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Kafka Cruise Control
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'ecshop-rce: ECshop RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: shopex
 product: ECshop
 published: '2025-09-01'
 poc: Not yet public

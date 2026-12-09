@@ -3,6 +3,7 @@ title: ELOG Project ELOG show_uploader_json drop-count空指针解引用漏洞
 cve: ''
 severity: 中危
 type: Dos
+vendor: ''
 product: ELOG
 published: '2024-04-03'
 poc: Not yet public

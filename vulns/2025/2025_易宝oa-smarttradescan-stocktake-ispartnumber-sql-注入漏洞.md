@@ -3,6 +3,7 @@ title: 易宝OA /SmartTradeScan/StockTake/IsPartNumber SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 易宝
 product: 易宝OA
 published: '2025-12-19'
 poc: Public

@@ -3,6 +3,7 @@ title: Zyxel Keenetic路由器存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: zyxel
 product: Zyxel Keenetic
 published: '2026-04-15'
 poc: Not yet public

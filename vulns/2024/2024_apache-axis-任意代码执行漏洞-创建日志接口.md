@@ -3,6 +3,7 @@ title: Apache Axis 任意代码执行漏洞 (创建日志接口)
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Axis
 published: '2024-02-07'
 poc: Not yet public

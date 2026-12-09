@@ -3,6 +3,7 @@ title: 'starnet-dmb-bs-ftp-credentials-disclosure: StarNet DMB-BS - FTP Credenti
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: StarNet DMB BS
 published: '2025-08-01'
 poc: Public

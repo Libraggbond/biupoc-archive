@@ -3,6 +3,7 @@ title: 'siteminder-dom-xss: SiteMinder - DOM Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: broadcom
 product: SiteMinder
 published: '2025-08-01'
 poc: Public

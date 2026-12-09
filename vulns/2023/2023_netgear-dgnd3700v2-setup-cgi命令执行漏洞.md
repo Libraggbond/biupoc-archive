@@ -3,6 +3,7 @@ title: NETGEAR DGND3700v2 /setup.cgi命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: netgear
 product: NETGEAR
 published: '2023-09-06 14:15:59'
 poc: Not yet public

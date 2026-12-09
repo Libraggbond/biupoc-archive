@@ -3,6 +3,7 @@ title: Mumara Classic license_update.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Mumara Classic
 published: '2021-11-15'
 poc: Not yet public

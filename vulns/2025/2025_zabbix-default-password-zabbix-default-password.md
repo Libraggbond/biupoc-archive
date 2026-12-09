@@ -3,6 +3,7 @@ title: 'zabbix-default-password: Zabbix Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: zabbix
 product: zabbix
 published: '2025-08-01'
 poc: Public

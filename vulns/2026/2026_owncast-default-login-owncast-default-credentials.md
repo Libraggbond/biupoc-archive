@@ -3,6 +3,7 @@ title: 'owncast-default-login: Owncast - Default Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: owncast_project
 product: Owncast
 published: '2026-04-09'
 poc: Public

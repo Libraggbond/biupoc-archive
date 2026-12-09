@@ -3,6 +3,7 @@ title: 'age-gate-open-redirect: WordPress Age Gate <2.13.5 - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Age Gate
 published: '2025-08-01'
 poc: Public

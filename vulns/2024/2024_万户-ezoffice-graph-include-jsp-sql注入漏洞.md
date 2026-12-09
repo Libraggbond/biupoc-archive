@@ -3,6 +3,7 @@ title: 万户 ezOFFICE graph_include.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 万户
 product: ezOFFICE
 published: '2024-08-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友OA operaFileActionController 任意文件上传&覆盖漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 用友
 product: 用友OA
 published: '2024-07-30'
 poc: Not yet public

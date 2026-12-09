@@ -3,6 +3,7 @@ title: 金和OA ArchivesAdviceAdd.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2025-11-07'
 poc: Public

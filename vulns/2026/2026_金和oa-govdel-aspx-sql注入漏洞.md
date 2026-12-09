@@ -3,6 +3,7 @@ title: 金和OA GovDel.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2026-01-26'
 poc: Not yet public

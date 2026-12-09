@@ -3,6 +3,7 @@ title: 'dongsheng-uploadmailfile-fileupload: 东胜物流软件CommMngPrintUploa
 cve: ''
 severity: 高危
 type: ''
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'yandex-social-csp-bypass: Content-Security-Policy Bypass - Yandex Social
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Yandex Social
 published: '2025-08-01'
 poc: Public

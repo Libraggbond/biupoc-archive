@@ -3,6 +3,7 @@ title: XXL-JOB 任务调度中心 后台任意命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: xuxueli
 product: XXL-JOB
 published: '2025-07-21 15:32:17'
 poc: Not yet public

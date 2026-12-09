@@ -3,6 +3,7 @@ title: Grafana 用户信息枚举
 cve: ''
 severity: 低危
 type: 敏感信息泄露
+vendor: grafana
 product: Grafana
 published: '2022-11-10'
 poc: Not yet public

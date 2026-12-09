@@ -3,6 +3,7 @@ title: Opengear-默认账号
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Opengear
 published: '2021-01-19'
 poc: Not yet public

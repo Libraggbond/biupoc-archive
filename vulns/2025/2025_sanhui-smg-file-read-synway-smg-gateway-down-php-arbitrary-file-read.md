@@ -3,6 +3,7 @@ title: 'sanhui-smg-file-read: Synway SMG Gateway down.php - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sanhui smg
 published: '2025-08-01'
 poc: Public

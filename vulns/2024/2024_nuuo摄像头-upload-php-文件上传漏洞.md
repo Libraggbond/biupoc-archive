@@ -3,6 +3,7 @@ title: NUUO摄像头 /upload.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: NUUO
 published: '2024-11-08'
 poc: Not yet public

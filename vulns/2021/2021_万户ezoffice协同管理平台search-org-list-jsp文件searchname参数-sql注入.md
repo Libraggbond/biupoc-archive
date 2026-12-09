@@ -3,6 +3,7 @@ title: 万户ezOFFICE协同管理平台search_org_list.jsp文件searchName参数
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户ezOFFICE
 published: '2021-01-19'
 poc: Not yet public

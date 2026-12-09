@@ -3,6 +3,7 @@ title: 天钥运维安全网关未授权命令执行index.php DeviceManage功能
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 天钥运维安全网关
 published: '2021-10-08'
 poc: Not yet public

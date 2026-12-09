@@ -3,6 +3,7 @@ title: 用友OA test.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友OA
 published: '2021-07-07'
 poc: Not yet public

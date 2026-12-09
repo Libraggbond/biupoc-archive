@@ -3,6 +3,7 @@ title: 建业科技 印章智慧管理平台 /app/department/list.htm 存在SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 建业科技印章智慧管理平台
 published: '2024-11-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'nacos-jraftserver-deserialization-rce: Nacos Jraft 远程代码执行 RC
 cve: ''
 severity: 高危
 type: ''
+vendor: nacos
 product: Nacos Jraft
 published: '2025-08-01'
 poc: Public

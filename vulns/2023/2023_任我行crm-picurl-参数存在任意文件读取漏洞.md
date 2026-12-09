@@ -3,6 +3,7 @@ title: 任我行CRM picurl 参数存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 任我行CRM
 published: '2023-03-27'
 poc: Public

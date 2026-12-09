@@ -3,6 +3,7 @@ title: 大华dss城市平安 login_getPasswordErrorNum.action sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华dss城市平安
 published: '2025-08-12'
 poc: Not yet public

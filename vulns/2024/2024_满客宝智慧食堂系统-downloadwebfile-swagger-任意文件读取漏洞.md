@@ -3,6 +3,7 @@ title: 满客宝智慧食堂系统 downloadWebFile.swagger 任意文件读取漏
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: 满客宝智慧食堂系统
 published: '2024-08-02'
 poc: Not yet public

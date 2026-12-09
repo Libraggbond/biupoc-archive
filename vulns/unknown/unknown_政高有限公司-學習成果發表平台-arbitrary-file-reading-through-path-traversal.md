@@ -3,6 +3,7 @@ title: 政高有限公司｜學習成果發表平台 - Arbitrary File Reading th
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 政高有限公司學習成果發表平台
 published: ''
 poc: Not yet public

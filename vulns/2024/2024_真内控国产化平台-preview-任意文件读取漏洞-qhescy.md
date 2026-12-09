@@ -3,6 +3,7 @@ title: 真内控国产化平台 preview 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 真内控国产化平台
 published: '2024-06-21'
 poc: Not yet public

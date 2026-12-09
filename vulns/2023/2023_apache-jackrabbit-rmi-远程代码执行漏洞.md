@@ -3,6 +3,7 @@ title: Apache Jackrabbit RMI 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: apache
 product: Apache Jackrabbit
 published: '2023-07-28'
 poc: Not yet public

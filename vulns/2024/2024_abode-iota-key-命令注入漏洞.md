@@ -3,6 +3,7 @@ title: Abode iota key 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Abode iota key
 published: '2024-02-22'
 poc: Not yet public

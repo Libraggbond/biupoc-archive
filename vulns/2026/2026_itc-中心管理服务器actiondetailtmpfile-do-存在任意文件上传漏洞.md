@@ -3,6 +3,7 @@ title: itC 中心管理服务器actionDetailTmpFile.do 存在任意文件上传�
 cve: ''
 severity: 中危
 type: 任意文件上传
+vendor: ''
 product: ''
 published: '2026-08-21'
 poc: Not yet public

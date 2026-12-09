@@ -3,6 +3,7 @@ title: 'feiyuxing-default-login: Feiyuxing Enterprise-Level Management System - 
 cve: ''
 severity: 高危
 type: ''
+vendor: feiyuxing
 product: Feiyuxing Enterprise-Level Management System
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 樂衍 樂薪人資管理系統 - Hard-coded password
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 樂衍 樂薪人資管理系統
 published: ''
 poc: Not yet public

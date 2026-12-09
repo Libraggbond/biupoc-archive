@@ -3,6 +3,7 @@ title: 'lijit-ap-csp-bypass: Content-Security-Policy Bypass - Lijit AP'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: lijitapcspbypass
 published: '2025-08-01'
 poc: Public

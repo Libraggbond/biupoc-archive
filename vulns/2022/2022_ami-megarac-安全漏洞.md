@@ -3,6 +3,7 @@ title: AMI MegaRAC 安全漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: megarac_sp-x
 published: '2022-12-05'
 poc: Not yet public

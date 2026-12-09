@@ -3,6 +3,7 @@ title: 用友NC系统 /portal/pt/file/upload 文件上传漏洞
 cve: ''
 severity: 严重
 type: HW-2024,文件上传
+vendor: 用友
 product: 用友NC系统
 published: '2024-10-12'
 poc: Not yet public

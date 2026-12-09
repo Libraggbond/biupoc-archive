@@ -3,6 +3,7 @@ title: Elementor远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: elementor
 product: Elementor
 published: '2024-02-22'
 poc: Not yet public

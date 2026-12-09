@@ -3,6 +3,7 @@ title: 'ecology-changeuserinfo-info-leak: 泛微 e-cology changeuserinfo 信息�
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微e-cology
 published: '2025-08-01'
 poc: Public

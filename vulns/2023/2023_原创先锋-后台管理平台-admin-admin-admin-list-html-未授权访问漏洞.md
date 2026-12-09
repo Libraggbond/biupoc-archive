@@ -3,6 +3,7 @@ title: 原创先锋 后台管理平台 /admin/admin/admin_list.html 未授权访
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 原创先锋
 published: '2023-09-06'
 poc: Not yet public

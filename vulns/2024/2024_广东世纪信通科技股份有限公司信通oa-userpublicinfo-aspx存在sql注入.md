@@ -3,6 +3,7 @@ title: 广东世纪信通科技股份有限公司信通oa userpublicinfo.aspx存
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 信通oa
 published: '2024-04-11'
 poc: Not yet public

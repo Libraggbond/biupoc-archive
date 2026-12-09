@@ -3,6 +3,7 @@ title: AstrBot /api/auth/login 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: ''
 product: AstrBot
 published: '2025-08-22'
 poc: Not yet public

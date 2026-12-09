@@ -3,6 +3,7 @@ title: 'misconfigured-concrete5: Misconfigured Concrete5'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: concrete5
 published: '2025-08-01'
 poc: Public

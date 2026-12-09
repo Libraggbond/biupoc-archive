@@ -3,6 +3,7 @@ title: 'lighttpd-config-file: Lighttpd Config File - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: lighttpd
 product: lighttpd
 published: '2025-08-01'
 poc: Public

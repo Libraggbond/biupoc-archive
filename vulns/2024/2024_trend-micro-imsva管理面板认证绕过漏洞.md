@@ -3,6 +3,7 @@ title: Trend Micro IMSVA管理面板认证绕过漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: ''
 product: Trend Micro IMSVA
 published: '2024-05-31'
 poc: Not yet public

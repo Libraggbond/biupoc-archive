@@ -3,6 +3,7 @@ title: Bash Shellshock 命令执行漏洞
 cve: ''
 severity: 高危
 type: 操作系统命令注入
+vendor: ''
 product: studio_onsite
 published: '2014-09-25'
 poc: Not yet public

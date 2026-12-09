@@ -3,6 +3,7 @@ title: 用友 U8 Cloud /ServiceDispatcherServlet IPFxxFileService 文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友U8 Cloud
 published: '2025-10-10'
 poc: Not yet public

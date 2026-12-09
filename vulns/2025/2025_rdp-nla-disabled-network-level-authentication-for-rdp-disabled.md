@@ -3,6 +3,7 @@ title: 'rdp-nla-disabled: Network Level Authentication for RDP Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RDP NLA Disabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 /CDGServer3/document/UploadFileMa
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-05-13'
 poc: Not yet public

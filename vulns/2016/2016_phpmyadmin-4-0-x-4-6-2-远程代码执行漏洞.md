@@ -3,6 +3,7 @@ title: phpMyAdmin 4.0.x ～4.6.2 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: php
 product: PHP
 published: '2016-07-03'
 poc: Not yet public

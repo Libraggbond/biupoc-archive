@@ -3,6 +3,7 @@ title: OfficeWeb365存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: OfficeWeb365
 published: '2023-12-28'
 poc: Not yet public

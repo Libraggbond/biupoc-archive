@@ -3,6 +3,7 @@ title: MySpace Content Zone 'uploadgames.php' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: MySpace
 published: '2008-01-08'
 poc: Not yet public

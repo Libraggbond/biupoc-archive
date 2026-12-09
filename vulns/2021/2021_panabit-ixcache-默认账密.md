@@ -3,6 +3,7 @@ title: Panabit iXCache 默认账密
 cve: ''
 severity: 高危
 type: 不安全的配置
+vendor: ''
 product: iXCache
 published: '2021-07-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 惠尔顿上网行为管理平台 clearScreenImg.php 存在命令执行�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 惠尔顿上网行为管理平台
 published: '2021-11-08'
 poc: Not yet public

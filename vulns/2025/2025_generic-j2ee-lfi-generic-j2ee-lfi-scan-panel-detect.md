@@ -3,6 +3,7 @@ title: 'generic-j2ee-lfi: Generic J2EE LFI Scan Panel - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Generic J2EE
 published: '2025-08-01'
 poc: Public

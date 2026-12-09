@@ -3,6 +3,7 @@ title: Metinfo /admin/index.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: metinfo
 product: MetInfo
 published: '2023-08-01'
 poc: Not yet public

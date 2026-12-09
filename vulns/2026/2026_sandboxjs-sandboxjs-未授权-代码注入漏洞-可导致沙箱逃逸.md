@@ -3,6 +3,7 @@ title: SandboxJS SandboxJS 未授权 代码注入漏洞 可导致沙箱逃逸
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: SandboxJS SandboxJS
 published: '2026-01-30'
 poc: Not yet public

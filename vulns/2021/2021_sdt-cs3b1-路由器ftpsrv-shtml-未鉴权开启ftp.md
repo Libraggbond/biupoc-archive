@@ -3,6 +3,7 @@ title: SDT-CS3B1 路由器ftpsrv.shtml-未鉴权开启FTP
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 路由器
 published: '2021-01-19'
 poc: Not yet public

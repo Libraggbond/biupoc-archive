@@ -3,6 +3,7 @@ title: Fortra GoAnywhere MFT 身份认证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: GoAnywhere MFT
 published: '2024-03-21'
 poc: Not yet public

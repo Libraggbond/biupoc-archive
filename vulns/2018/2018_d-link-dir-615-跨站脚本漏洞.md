@@ -3,6 +3,7 @@ title: D-Link DIR-615 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: d-link
 product: rational_rhapsody_design_manager
 published: '2018-07-20'
 poc: Not yet public

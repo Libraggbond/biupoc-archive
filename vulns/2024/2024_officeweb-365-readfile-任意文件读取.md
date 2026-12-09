@@ -3,6 +3,7 @@ title: OfficeWeb-365-Readfile-任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: microsoft
 product: Office Web 365
 published: '2024-01-29'
 poc: Not yet public

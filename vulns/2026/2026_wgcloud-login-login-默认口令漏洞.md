@@ -3,6 +3,7 @@ title: WGCLOUD /login/login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: WGCLOUD
 published: '2026-06-05'
 poc: Not yet public

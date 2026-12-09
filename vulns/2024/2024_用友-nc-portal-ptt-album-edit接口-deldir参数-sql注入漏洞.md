@@ -3,6 +3,7 @@ title: 用友 NC /portal/ptt/album/edit接口 delDir参数 SQL注入漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友NC
 published: '2024-04-17'
 poc: Not yet public

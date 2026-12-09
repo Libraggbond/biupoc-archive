@@ -3,6 +3,7 @@ title: 畅捷通T+ /tplus/FormReport/FormReportOperateAction.aspx 文件读取�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 畅捷通T+
 published: '2026-02-28'
 poc: Public

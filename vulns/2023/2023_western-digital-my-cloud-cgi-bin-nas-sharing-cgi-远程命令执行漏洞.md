@@ -3,6 +3,7 @@ title: Western Digital My Cloud /cgi-bin/nas_sharing.cgi 远程命令执行漏�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Western Digital My Cloud
 published: '2023-08-19 23:15:55'
 poc: Not yet public

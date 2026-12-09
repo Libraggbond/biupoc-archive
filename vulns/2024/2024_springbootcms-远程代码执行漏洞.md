@@ -3,6 +3,7 @@ title: SpringBootCms 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: SpringBootCms
 published: '2024-12-09'
 poc: Not yet public

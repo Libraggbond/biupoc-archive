@@ -3,6 +3,7 @@ title: 科立讯通信指挥调度平台 /event/uploadfile.php 文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传,HW-2024
+vendor: ''
 product: 科立讯通信指挥调度平台
 published: '2024-07-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Cisco Nexus 3000 Series Switches和Cisco Nexus 9000 Series Switches 操�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: cisco
 product: Cisco Nexus 3000 Series Switches Cisco Nexus 9000 Series Switches
 published: '2025-03-01'
 poc: Not yet public

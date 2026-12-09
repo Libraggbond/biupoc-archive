@@ -3,6 +3,7 @@ title: WordPress File Manager 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: wordpress
 product: WordPress
 published: '2024-04-18'
 poc: Not yet public

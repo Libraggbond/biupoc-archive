@@ -3,6 +3,7 @@ title: TPLink NC系列摄像头存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: tp-link
 product: TPLinkNC系列摄像头
 published: '2022-01-05'
 poc: Not yet public

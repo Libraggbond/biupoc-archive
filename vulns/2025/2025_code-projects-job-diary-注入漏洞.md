@@ -3,6 +3,7 @@ title: Code-Projects Job Diary 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Code-Projects
 published: '2025-07-16 00:07:13'
 poc: Not yet public

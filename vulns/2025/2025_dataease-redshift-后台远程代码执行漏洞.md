@@ -3,6 +3,7 @@ title: DataEase Redshift 后台远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: dataease
 product: DataEase
 published: '2025-07-01 10:54:58'
 poc: Not yet public

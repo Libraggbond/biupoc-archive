@@ -3,6 +3,7 @@ title: 红盟发卡系统 /index/chadan/queryorderpage 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 红盟发卡系统
 published: '2024-06-07'
 poc: Not yet public

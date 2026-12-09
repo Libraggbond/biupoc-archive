@@ -3,6 +3,7 @@ title: 'roundcube-installer-exposure: Roundcube Webmail Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Roundcube Webmail Installer
 published: '2026-01-08'
 poc: Public

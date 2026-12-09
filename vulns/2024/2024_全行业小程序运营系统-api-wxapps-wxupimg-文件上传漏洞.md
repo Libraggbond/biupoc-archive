@@ -3,6 +3,7 @@ title: 全行业小程序运营系统 /api/wxapps/wxupimg 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 全行业小程序运营系统
 published: '2024-10-18'
 poc: Not yet public

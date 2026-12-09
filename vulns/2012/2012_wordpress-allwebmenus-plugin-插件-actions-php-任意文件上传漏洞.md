@@ -3,6 +3,7 @@ title: WordPress AllWebMenus Plugin 插件‘actions.php’ 任意文件上传�
 cve: ''
 severity: 高危
 type: 其他
+vendor: wordpress
 product: WordPress
 published: '2012-02-08'
 poc: Not yet public

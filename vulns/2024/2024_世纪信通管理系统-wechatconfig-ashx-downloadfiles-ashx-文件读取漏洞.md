@@ -3,6 +3,7 @@ title: 世纪信通管理系统 /WeChatConfig/ashx/DownLoadFiles.ashx 文件读�
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: 世纪信通管理系统
 published: '2024-11-29'
 poc: Not yet public

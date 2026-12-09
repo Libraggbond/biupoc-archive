@@ -3,6 +3,7 @@ title: 'gcloud-vm-confidential-computing-disabled: VM Instance Confidential Comp
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

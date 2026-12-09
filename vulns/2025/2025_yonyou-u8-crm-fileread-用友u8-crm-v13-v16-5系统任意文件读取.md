@@ -3,6 +3,7 @@ title: 'yonyou-u8-crm-fileread: 用友U8 CRM V13-V16.5系统任意文件读取'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U8 CRM
 published: '2025-08-01'
 poc: Public

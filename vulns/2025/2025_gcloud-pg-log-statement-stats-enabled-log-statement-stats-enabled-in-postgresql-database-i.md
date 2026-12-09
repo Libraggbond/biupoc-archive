@@ -3,6 +3,7 @@ title: 'gcloud-pg-log-statement-stats-enabled: Log Statement Stats Enabled in Po
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: gcloud-pg
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'mysql-dump: MySQL - Dump Files'
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: MySQL
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Openfire Console 存在鉴权绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: igniterealtime
 product: Openfire
 published: '2023-07-11'
 poc: Not yet public

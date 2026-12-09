@@ -3,6 +3,7 @@ title: 'allow-unencrypted-ftp: Allow Unencrypted FTP'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: allow unencrypted ftp
 published: '2025-08-01'
 poc: Public

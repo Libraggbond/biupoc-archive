@@ -3,6 +3,7 @@ title: 智联云采 SRM2.0 /adpweb/static/..;/a/db/dbBackupScheme/restore 命令
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: 智联云采SRM2.0
 published: '2025-12-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 空气质量检测联网检测管理平台/Default/FileUpload存在任意
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 空气质量检测联网检测管理平台
 published: '2024-08-02'
 poc: Not yet public

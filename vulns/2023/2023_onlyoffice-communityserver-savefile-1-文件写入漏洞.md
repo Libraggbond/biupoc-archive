@@ -3,6 +3,7 @@ title: OnlyOffice CommunityServer /savefile/1 文件写入漏洞
 cve: ''
 severity: 严重
 type: 文件写入
+vendor: ''
 product: ONLYOFFICE
 published: '2023-09-11'
 poc: Not yet public

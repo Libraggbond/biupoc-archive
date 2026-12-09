@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 /portal/itc/attachment_downloadByUrl
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2026-05-29'
 poc: Not yet public

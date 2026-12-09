@@ -3,6 +3,7 @@ title: 'music-store-open-redirect: WordPress eCommerce Music Store <=1.0.14 - Op
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress eCommerce Music Store
 published: '2025-08-01'
 poc: Public

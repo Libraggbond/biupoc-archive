@@ -3,6 +3,7 @@ title: 小黄豆crm 2.0存在ssrf漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: 小黄豆CRM
 published: '2024-03-01'
 poc: Not yet public

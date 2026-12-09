@@ -3,6 +3,7 @@ title: 'jinher-jc6-servlet-upload-fileupload: 金和OA jc6/servlet/Upload接口�
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA jc6
 published: '2025-08-01'
 poc: Public

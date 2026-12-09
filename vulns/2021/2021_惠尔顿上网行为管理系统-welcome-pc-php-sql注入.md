@@ -3,6 +3,7 @@ title: 惠尔顿上网行为管理系统 welcome_pc.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 惠尔顿上网行为管理系统
 published: '2021-01-19'
 poc: Not yet public

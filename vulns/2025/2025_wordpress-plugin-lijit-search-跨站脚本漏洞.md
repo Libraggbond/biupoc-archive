@@ -3,6 +3,7 @@ title: WordPress plugin Lijit Search 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: wordpress
 product: Lijit Search
 published: '2025-01-17'
 poc: Not yet public

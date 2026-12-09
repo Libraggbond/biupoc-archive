@@ -3,6 +3,7 @@ title: 'freshrss-unauth: Freshrss Admin Dashboard - Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: freshrss
 product: Fresh rss
 published: '2025-08-01'
 poc: Public

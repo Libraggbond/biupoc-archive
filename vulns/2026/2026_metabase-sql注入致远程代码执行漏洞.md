@@ -3,6 +3,7 @@ title: Metabase SQL注入致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: metabase
 product: Metabase
 published: '2026-08-10 16:02:06'
 poc: Public

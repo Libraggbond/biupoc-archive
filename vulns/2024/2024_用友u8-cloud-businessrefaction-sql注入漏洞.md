@@ -3,6 +3,7 @@ title: 用友U8 Cloud BusinessRefAction SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-08-14'
 poc: Not yet public

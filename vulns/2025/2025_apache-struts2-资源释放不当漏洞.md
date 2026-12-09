@@ -3,6 +3,7 @@ title: Apache Struts2 资源释放不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Struts2
 published: '2025-12-04'
 poc: Not yet public

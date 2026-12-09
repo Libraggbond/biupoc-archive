@@ -3,6 +3,7 @@ title: 'unauth-hawkeye-dashboard: Unauth Hawkeye Dashboard - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hawkeye Dashboard
 published: '2025-12-02'
 poc: Public

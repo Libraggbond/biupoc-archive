@@ -3,6 +3,7 @@ title: 'gcloud-oslogin-disabled: OS Login Not Enabled for GCP Projects'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud oslogin
 published: '2025-08-01'
 poc: Public

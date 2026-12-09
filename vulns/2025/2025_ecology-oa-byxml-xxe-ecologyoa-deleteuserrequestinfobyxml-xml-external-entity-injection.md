@@ -3,6 +3,7 @@ title: 'ecology-oa-byxml-xxe: EcologyOA deleteUserRequestInfoByXml - XML Externa
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ecology-oa-byxml-xxe
 published: '2025-08-01'
 poc: Public

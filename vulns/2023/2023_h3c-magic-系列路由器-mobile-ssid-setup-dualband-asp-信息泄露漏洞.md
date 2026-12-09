@@ -3,6 +3,7 @@ title: H3C Magic 系列路由器 /mobile_ssid_setup_dualband.asp 信息泄露漏
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: H3C Magic
 published: '2023-09-05'
 poc: Not yet public

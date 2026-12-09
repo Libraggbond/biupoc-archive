@@ -3,6 +3,7 @@ title: NginxWebUI /adminPage/login/getAuth 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: NginxWebUI
 published: '2026-07-24'
 poc: Public

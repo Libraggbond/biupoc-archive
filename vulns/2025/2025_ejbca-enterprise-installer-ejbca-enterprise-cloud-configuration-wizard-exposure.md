@@ -3,6 +3,7 @@ title: 'ejbca-enterprise-installer: EJBCA Enterprise Cloud Configuration Wizard 
 cve: ''
 severity: 高危
 type: ''
+vendor: primekey
 product: ejbca-enterprise-installer
 published: '2025-08-01'
 poc: Public

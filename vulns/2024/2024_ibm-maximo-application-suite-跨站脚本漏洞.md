@@ -3,6 +3,7 @@ title: IBM Maximo Application Suite 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM Maximo Application Suite
 published: '2024-11-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-vm-entra-id-unenabled: Azure VM Microsoft Entra ID Authentication 
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Microsoft Entra ID
 published: '2025-08-01'
 poc: Public

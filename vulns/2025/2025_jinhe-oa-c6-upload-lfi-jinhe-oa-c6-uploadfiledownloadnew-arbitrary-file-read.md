@@ -3,6 +3,7 @@ title: 'jinhe-oa-c6-upload-lfi: Jinhe OA_C6_UploadFileDownLoadnew - Arbitrary Fi
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: Jinhe OA C6
 published: '2025-08-01'
 poc: Public

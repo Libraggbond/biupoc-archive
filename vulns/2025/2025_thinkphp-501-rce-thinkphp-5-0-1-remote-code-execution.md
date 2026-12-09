@@ -3,6 +3,7 @@ title: 'thinkphp-501-rce: ThinkPHP 5.0.1 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ThinkPHP 5.0.1
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'zbintel-erp-getpersonalsealdata-sqli: 智邦国际ERP-GetPersonalSealDat
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: zbintel-erp-getpersonalsealdata-sqli
 published: '2025-08-01'
 poc: Public

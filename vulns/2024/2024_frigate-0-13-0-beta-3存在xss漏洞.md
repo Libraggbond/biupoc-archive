@@ -3,6 +3,7 @@ title: Frigate < 0.13.0 Beta 3存在xss漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: frigate
 product: Frigate
 published: '2024-02-23'
 poc: Not yet public

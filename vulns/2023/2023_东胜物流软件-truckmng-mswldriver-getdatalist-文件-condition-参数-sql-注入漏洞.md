@@ -3,6 +3,7 @@ title: 东胜物流软件 /TruckMng/MsWlDriver/GetDataList 文件 condition 参�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2023-09-07'
 poc: Not yet public

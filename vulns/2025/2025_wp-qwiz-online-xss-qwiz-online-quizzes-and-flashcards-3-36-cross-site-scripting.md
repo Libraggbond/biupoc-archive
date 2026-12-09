@@ -3,6 +3,7 @@ title: 'wp-qwiz-online-xss: Qwiz Online Quizzes And Flashcards <= 3.36 - Cross-S
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Qwiz Online Quizzes And Flashcards
 published: '2025-08-01'
 poc: Public

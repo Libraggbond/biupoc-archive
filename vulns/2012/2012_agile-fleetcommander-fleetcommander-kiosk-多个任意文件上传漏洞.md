@@ -3,6 +3,7 @@ title: Agile FleetCommander/FleetCommander Kiosk 多个任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Agile FleetCommander Fleet Commander Kiosk
 published: '2012-11-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 天锐绿盘云文档安全管理平台存在FastJson反序列化漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 天锐绿盾
 product: 天锐绿盘云文档安全管理平台
 published: '2025-09-05'
 poc: Not yet public

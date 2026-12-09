@@ -3,6 +3,7 @@ title: Apache-HertzBeat开源实时监控系统存在默认口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: apache
 product: HertzBeat
 published: '2025-02-18'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友政务 GRP-A++Cloud政府财务云 /ma/api/selectMaEmpByPage SQL注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友政务GRP-A++Cloud
 published: '2024-05-21'
 poc: Public

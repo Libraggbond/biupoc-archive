@@ -3,6 +3,7 @@ title: 孚盟云CRM LicManage.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2025-11-03'
 poc: Not yet public

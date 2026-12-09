@@ -3,6 +3,7 @@ title: 用友分析云 mdfUserPwdByName 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 用友
 product: 用友分析云
 published: '2024-05-17'
 poc: Not yet public

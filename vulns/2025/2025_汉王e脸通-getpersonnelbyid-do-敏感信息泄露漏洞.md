@@ -3,6 +3,7 @@ title: 汉王e脸通 getPersonnelById.do 敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 汉王
 product: 汉王e脸通
 published: '2025-06-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'rw-sudoers: /etc/sudoers writable or readable - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rw sudoers
 published: '2025-08-01'
 poc: Public

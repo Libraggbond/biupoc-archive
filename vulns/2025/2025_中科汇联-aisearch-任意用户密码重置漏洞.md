@@ -3,6 +3,7 @@ title: 中科汇联 AiSearch 任意用户密码重置漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 中科汇联AiSearch
 published: '2025-07-11 14:50:19'
 poc: Not yet public

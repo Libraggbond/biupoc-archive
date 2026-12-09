@@ -3,6 +3,7 @@ title: 天智云智造管理平台 Usermanager.ashx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 天智云智造管理平台
 published: '2024-06-21'
 poc: Not yet public

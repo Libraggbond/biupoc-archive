@@ -3,6 +3,7 @@ title: Apache APISIX Dashboard /apisix/admin/migrate/import 未授权访问漏�
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: apache
 product: Apache APISIX
 published: '2023-10-19'
 poc: Not yet public

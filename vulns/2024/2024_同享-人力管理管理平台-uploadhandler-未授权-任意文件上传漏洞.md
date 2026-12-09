@@ -3,6 +3,7 @@ title: 同享 人力管理管理平台 UploadHandler 未授权 任意文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 同享人力管理平台
 published: '2024-08-05'
 poc: Not yet public

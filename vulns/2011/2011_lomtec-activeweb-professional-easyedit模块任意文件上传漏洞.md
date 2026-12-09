@@ -3,6 +3,7 @@ title: Lomtec ActiveWeb Professional EasyEdit模块任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Lomtec ActiveWeb Professional
 published: '2011-01-29'
 poc: Not yet public

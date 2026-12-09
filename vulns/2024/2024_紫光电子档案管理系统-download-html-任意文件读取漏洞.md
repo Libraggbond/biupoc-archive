@@ -3,6 +3,7 @@ title: 紫光电子档案管理系统 downLoad.html 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 紫光
 product: 紫光电子档案管理系统
 published: '2024-07-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ruijie-excu-shell-disclosure: 锐捷交换机 WEB 管理系统 EXCU_SHEL
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: 锐捷交换机管理系统
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Optilink 管理系统 /cgi/fsystem/gene.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: Optilink管理系统
 published: '2025-11-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-data-access-audit-logs-not-enabled: Enable Data Access Audit Logs
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud data access audit logs not enabled
 published: '2025-08-01'
 poc: Public

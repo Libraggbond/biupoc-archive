@@ -3,6 +3,7 @@ title: 杭州九麒科技-BigAnt即时通讯系统 /index.php/Api/DispersedAddin
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 杭州九麒科技BigAnt即时通讯系统
 published: '2026-02-06'
 poc: Not yet public

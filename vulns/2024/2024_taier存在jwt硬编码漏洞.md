@@ -3,6 +3,7 @@ title: Taier存在JWT硬编码漏洞，
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: ''
 product: Taier
 published: '2024-01-17'
 poc: Not yet public

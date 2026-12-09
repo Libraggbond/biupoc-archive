@@ -3,6 +3,7 @@ title: 'metadata-service-digitalocean: DigitalOcean Metadata Service Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: metadata service digitalocean
 published: '2025-08-01'
 poc: Public

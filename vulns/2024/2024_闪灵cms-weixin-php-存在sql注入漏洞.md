@@ -3,6 +3,7 @@ title: 闪灵cms weixin.php 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 闪灵cms
 published: '2024-06-21'
 poc: Not yet public

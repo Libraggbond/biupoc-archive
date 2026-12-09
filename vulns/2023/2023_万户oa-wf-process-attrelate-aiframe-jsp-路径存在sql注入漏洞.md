@@ -3,6 +3,7 @@ title: 万户OA /wf_process_attrelate_aiframe.jsp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2023-10-24'
 poc: Not yet public

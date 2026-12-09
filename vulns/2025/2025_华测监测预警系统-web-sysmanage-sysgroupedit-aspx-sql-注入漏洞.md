@@ -3,6 +3,7 @@ title: 华测监测预警系统 /Web/SysManage/sysGroupEdit.aspx SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025,AI
+vendor: ''
 product: 华测监测预警系统
 published: '2025-07-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'snipe-it-installer: Snipe-IT Setup Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: snipeitapp
 product: Snipe-IT
 published: '2025-08-01'
 poc: Public

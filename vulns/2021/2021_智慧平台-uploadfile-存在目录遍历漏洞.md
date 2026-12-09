@@ -3,6 +3,7 @@ title: 智慧平台 uploadFile 存在目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: 智慧平台
 published: '2021-11-04'
 poc: Not yet public

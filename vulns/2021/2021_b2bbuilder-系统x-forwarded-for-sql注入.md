@@ -3,6 +3,7 @@ title: B2BBuilder 系统X-Forwarded-For-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: B2BBuilder
 published: '2021-01-19'
 poc: Not yet public

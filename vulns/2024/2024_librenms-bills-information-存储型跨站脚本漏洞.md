@@ -3,6 +3,7 @@ title: LibreNMS Bills Information 存储型跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: librenms
 product: LibreNMS
 published: '2024-02-22'
 poc: Not yet public

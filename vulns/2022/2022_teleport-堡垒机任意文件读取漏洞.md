@@ -3,6 +3,7 @@ title: Teleport 堡垒机任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Teleport
 published: '2022-12-14'
 poc: Not yet public

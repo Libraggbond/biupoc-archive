@@ -3,6 +3,7 @@ title: 安科瑞智能环保云平台uploadAttachment存在任意文件上传漏
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 安科瑞智能环保云平台
 published: '2026-05-15'
 poc: Not yet public

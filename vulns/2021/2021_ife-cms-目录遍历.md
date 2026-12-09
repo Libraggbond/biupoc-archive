@@ -3,6 +3,7 @@ title: IFE CMS-目录遍历
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: IFECMS
 published: '2021-01-19'
 poc: Not yet public

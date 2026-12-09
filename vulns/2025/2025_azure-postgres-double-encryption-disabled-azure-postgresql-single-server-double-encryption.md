@@ -3,6 +3,7 @@ title: 'azure-postgres-double-encryption-disabled: Azure PostgreSQL Single Serve
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: Azure Postgres
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友-时空KSOA chatconfirm 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友时空KSOA
 published: '2025-12-19'
 poc: Public

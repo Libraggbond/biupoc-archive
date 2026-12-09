@@ -3,6 +3,7 @@ title: 'slack-bot-token: Slack Bot token'
 cve: ''
 severity: 高危
 type: ''
+vendor: slack_archivebot_project
 product: Slack Bot
 published: '2025-08-01'
 poc: Public

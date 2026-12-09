@@ -3,6 +3,7 @@ title: 金蝶云星空 /FileProxyHandler.kdfile 路径存在任意文件下载
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 金蝶
 product: 金蝶云星空
 published: '2023-10-23'
 poc: Public

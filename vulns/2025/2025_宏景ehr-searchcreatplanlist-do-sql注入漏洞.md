@@ -3,6 +3,7 @@ title: 宏景eHR searchCreatPlanList.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景eHR search Creat Plan List
 published: '2025-03-31'
 poc: Not yet public

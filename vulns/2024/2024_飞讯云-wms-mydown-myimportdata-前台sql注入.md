@@ -3,6 +3,7 @@ title: 飞讯云 WMS /MyDown/MyImportData 前台SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 飞迅WMS
 published: '2024-07-25'
 poc: Not yet public

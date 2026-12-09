@@ -3,6 +3,7 @@ title: LevelOne WBR-6012 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: LevelOne WBR-6012
 published: '2024-11-01'
 poc: Not yet public

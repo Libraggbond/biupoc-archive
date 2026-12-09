@@ -3,6 +3,7 @@ title: 'wordpress-wordfence-xss: WordPress Wordfence 7.4.6 - Cross0Site Scriptin
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: wordpress-wordfense
 published: '2025-08-01'
 poc: Public

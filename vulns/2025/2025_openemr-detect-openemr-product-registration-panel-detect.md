@@ -3,6 +3,7 @@ title: 'openemr-detect: OpenEMR Product Registration Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: OpenEMR
 published: '2025-08-01'
 poc: Public

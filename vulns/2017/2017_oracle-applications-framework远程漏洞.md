@@ -3,6 +3,7 @@ title: Oracle Applications Framework远程漏洞
 cve: ''
 severity: 高危
 type: 任意重定向
+vendor: oracle
 product: applications_framework
 published: '2017-04-25'
 poc: Not yet public

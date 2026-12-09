@@ -3,6 +3,7 @@ title: 维达外贸客户关系管理系统 sendmailview.jsp存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 维达外贸客户关系管理系统
 published: '2025-07-23'
 poc: Public

@@ -3,6 +3,7 @@ title: 邦永PM2 login.ashx 存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 邦永PM2
 published: '2024-04-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金蝶云星空 /ScpSupRegHandler 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 金蝶
 product: 金蝶云星空
 published: '2023-11-01'
 poc: Public

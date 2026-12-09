@@ -3,6 +3,7 @@ title: Zabbix 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 内存安全
+vendor: zabbix
 product: Zabbix
 published: '2023-10-13 23:13:42'
 poc: Not yet public

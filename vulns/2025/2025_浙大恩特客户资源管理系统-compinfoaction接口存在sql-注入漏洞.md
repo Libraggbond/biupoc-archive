@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 CompInfoAction接口存在SQL 注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2025-06-11'
 poc: Not yet public

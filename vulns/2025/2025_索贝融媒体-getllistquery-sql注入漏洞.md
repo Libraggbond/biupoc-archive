@@ -3,6 +3,7 @@ title: 索贝融媒体 getLlistQuery SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 索贝
 product: 索贝融媒体
 published: '2025-07-31 15:57:47'
 poc: Not yet public

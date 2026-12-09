@@ -3,6 +3,7 @@ title: WordPress thimpress_hotel_booking 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: wordpress
 product: WordPress
 published: '2024-04-25'
 poc: Not yet public

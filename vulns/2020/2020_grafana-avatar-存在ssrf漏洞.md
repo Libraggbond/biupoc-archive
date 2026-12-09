@@ -3,6 +3,7 @@ title: Grafana avatar 存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: grafana
 product: Grafana
 published: '2020-06-04'
 poc: Not yet public

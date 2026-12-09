@@ -3,6 +3,7 @@ title: Citrix ADC 存在弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: citrix
 product: Citrix ADC
 published: '2024-04-23'
 poc: Not yet public

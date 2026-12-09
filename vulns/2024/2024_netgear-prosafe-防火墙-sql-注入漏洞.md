@@ -3,6 +3,7 @@ title: Netgear ProSafe 防火墙 SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: netgear
 product: Netgear ProSafe
 published: '2024-07-10'
 poc: Not yet public

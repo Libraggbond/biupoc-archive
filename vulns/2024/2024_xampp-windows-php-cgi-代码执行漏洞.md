@@ -3,6 +3,7 @@ title: XAMPP Windows PHP-CGI 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: microsoft
 product: XAMPP Windows PHP-CGI
 published: '2024-06-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 世邦通信IP网络对讲广播系统 addmediadata 任意文件上传漏
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 世邦通信IP网络对讲广播系统
 published: '2024-08-10'
 poc: Not yet public

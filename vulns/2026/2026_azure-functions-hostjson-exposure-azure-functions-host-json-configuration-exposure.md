@@ -3,6 +3,7 @@ title: 'azure-functions-hostjson-exposure: Azure Functions host.json Configurati
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Functions host.json
 published: '2026-01-24'
 poc: Public

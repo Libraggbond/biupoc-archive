@@ -3,6 +3,7 @@ title: 泛微OA E-Cology ReceiveRequestInfoByJson SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微OA
 published: '2024-12-26'
 poc: Not yet public

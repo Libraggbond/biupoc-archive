@@ -3,6 +3,7 @@ title: 'sharp-printers-lfi: Sharp Multifunction Printers - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: sharp
 product: Sharp Multifunction Printers
 published: '2025-08-01'
 poc: Public

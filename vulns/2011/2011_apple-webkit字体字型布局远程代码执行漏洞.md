@@ -3,6 +3,7 @@ title: Apple Webkit字体字型布局远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: apple
 product: Apple Webkit
 published: '2011-03-04'
 poc: Not yet public

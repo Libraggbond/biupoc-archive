@@ -3,6 +3,7 @@ title: elecV2P /store 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: elecV2P
 published: '2026-04-10'
 poc: Not yet public

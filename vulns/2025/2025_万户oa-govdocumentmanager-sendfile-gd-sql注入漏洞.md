@@ -3,6 +3,7 @@ title: 万户OA govdocumentmanager_sendfile_gd SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2025-01-13'
 poc: Public

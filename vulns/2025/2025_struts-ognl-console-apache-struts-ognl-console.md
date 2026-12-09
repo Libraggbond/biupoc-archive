@@ -3,6 +3,7 @@ title: 'struts-ognl-console: Apache Struts - OGNL Console'
 cve: ''
 severity: ''
 type: ''
+vendor: apache
 product: Apache Struts
 published: '2025-08-01'
 poc: Public

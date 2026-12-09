@@ -3,6 +3,7 @@ title: 搜狗输入法绕过windows登录任意命令执行
 cve: ''
 severity: 严重
 type: 认证绕过/未认证
+vendor: microsoft
 product: 搜狗输入法
 published: '2024-08-01'
 poc: Not yet public

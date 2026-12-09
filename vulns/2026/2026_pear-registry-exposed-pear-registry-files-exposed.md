@@ -3,6 +3,7 @@ title: 'pear-registry-exposed: PEAR Registry Files Exposed'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: PEAR Registry
 published: '2026-01-24'
 poc: Public

@@ -3,6 +3,7 @@ title: Progress Telerik Report Server 数据类型转换错误 可致远程代�
 cve: ''
 severity: 严重
 type: 其它
+vendor: progress
 product: Progress Telerik Report Server
 published: '2024-10-12'
 poc: Not yet public

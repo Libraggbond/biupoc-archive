@@ -3,6 +3,7 @@ title: Advanced Booking Calendar WordPress plugin反射型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Advanced Booking Calendar
 published: '2024-02-22'
 poc: Not yet public

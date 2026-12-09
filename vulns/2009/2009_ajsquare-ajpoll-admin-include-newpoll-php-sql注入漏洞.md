@@ -3,6 +3,7 @@ title: Ajsquare AJPoll 'admin/include/newpoll.php' SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Ajsquare AJPoll
 published: '2009-08-24'
 poc: Not yet public

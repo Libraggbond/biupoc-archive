@@ -3,6 +3,7 @@ title: SkyBridge /cgi-bin/ping_exec.cgi 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: SkyBridge
 published: '2023-09-05 17:01:06'
 poc: Not yet public

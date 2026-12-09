@@ -3,6 +3,7 @@ title: 'unauthorized-puppet-node-manager: Puppet Node Manager - Unauthorized Acc
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Puppet Node Manager
 published: '2025-08-01'
 poc: Public

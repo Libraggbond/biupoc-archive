@@ -3,6 +3,7 @@ title: vBulletin 注入漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: vbulletin
 product: vBulletin
 published: '2020-08-12'
 poc: Not yet public

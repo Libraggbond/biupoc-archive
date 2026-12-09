@@ -3,6 +3,7 @@ title: 'twonky-server-exposure: Twonky Server - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Twonky Server
 published: '2025-08-01'
 poc: Public

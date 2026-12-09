@@ -3,6 +3,7 @@ title: 'phpipam-installer: PHP IPAM Installation Page - Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpipam
 product: phpipam installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 飞企互联 FE企业运营管理平台 /loginService.fe 权限绕过漏�
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: 飞企互联
 product: 飞企互联FE企业运营管理平台
 published: '2026-05-29'
 poc: Not yet public

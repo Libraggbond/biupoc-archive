@@ -3,6 +3,7 @@ title: 金蝶oa fileDownload.do-任意文件下载
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: 金蝶
 product: 金蝶OA
 published: '2021-01-19'
 poc: Not yet public

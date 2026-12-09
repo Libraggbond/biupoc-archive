@@ -3,6 +3,7 @@ title: 誉龙数字执法视音频综合管理平台 RelMedia/FindById SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 譽龍數字執法視音頻綜合管理平臺
 published: '2024-09-18'
 poc: Not yet public

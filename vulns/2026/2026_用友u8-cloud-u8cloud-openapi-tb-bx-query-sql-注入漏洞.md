@@ -3,6 +3,7 @@ title: 用友U8 Cloud /u8cloud/openapi/tb.bx.query SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2026-04-17'
 poc: Not yet public

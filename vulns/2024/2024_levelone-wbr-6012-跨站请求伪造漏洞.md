@@ -3,6 +3,7 @@ title: LevelOne WBR-6012 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: ''
 product: LevelOne WBR-6012
 published: '2024-11-01'
 poc: Not yet public

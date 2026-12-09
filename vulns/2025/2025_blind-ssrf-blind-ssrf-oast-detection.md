@@ -3,6 +3,7 @@ title: 'blind-ssrf: Blind SSRF OAST Detection'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: blind-ssrf
 published: '2025-08-01'
 poc: Public

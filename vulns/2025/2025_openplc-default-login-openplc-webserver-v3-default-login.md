@@ -3,6 +3,7 @@ title: 'openplc-default-login: OpenPLC Webserver v3 - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OpenPLC Webserver
 published: '2025-08-01'
 poc: Public

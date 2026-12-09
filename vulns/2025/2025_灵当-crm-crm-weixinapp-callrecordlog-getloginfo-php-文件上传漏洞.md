@@ -3,6 +3,7 @@ title: 灵当 CRM /crm/WeiXinApp/CallRecordLog/getLogInfo.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2025
+vendor: 灵当
 product: 灵当CRM
 published: '2025-07-14'
 poc: Not yet public

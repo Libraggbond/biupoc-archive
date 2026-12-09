@@ -3,6 +3,7 @@ title: 关于用友GRP-U8Cloud产品getUsersList及getNoteCode存在信息泄露
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-09-02'
 poc: Not yet public

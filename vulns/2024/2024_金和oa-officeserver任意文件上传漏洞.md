@@ -3,6 +3,7 @@ title: 金和OA OfficeServer任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 金和
 product: 金和OA
 published: '2024-07-25'
 poc: Not yet public

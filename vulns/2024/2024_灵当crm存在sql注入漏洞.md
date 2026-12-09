@@ -3,6 +3,7 @@ title: 灵当crm存在sql注入漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 灵当
 product: 灵当CRM
 published: '2024-07-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SPON IP广播系统 uploadjson.php 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: SPON IP广播系统
 published: '2023-10-11'
 poc: Not yet public

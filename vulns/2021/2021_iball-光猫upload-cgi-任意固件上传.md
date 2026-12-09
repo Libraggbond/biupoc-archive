@@ -3,6 +3,7 @@ title: iBall 光猫upload.cgi-任意固件上传
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: iBall
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sangfor-ba-rce: Sangfor BA - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: 深信服BA
 published: '2025-08-01'
 poc: Public

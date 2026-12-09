@@ -3,6 +3,7 @@ title: 万户ezEIP反序列化
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 万户
 product: 万户ezEIP
 published: '2023-09-12'
 poc: Not yet public

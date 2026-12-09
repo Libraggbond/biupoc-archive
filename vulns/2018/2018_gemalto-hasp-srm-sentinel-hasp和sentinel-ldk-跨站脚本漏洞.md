@@ -3,6 +3,7 @@ title: Gemalto HASP SRM、Sentinel HASP和Sentinel LDK 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Gemalto HASP SRM、Sentinel HASP和Sentinel LDK
 published: '2018-05-03'
 poc: Not yet public

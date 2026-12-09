@@ -3,6 +3,7 @@ title: FlexNet License Server Manager远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 路径遍历
+vendor: flexera
 product: FlexNet
 published: '2022-02-08'
 poc: Not yet public

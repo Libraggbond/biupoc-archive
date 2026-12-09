@@ -3,6 +3,7 @@ title: CrushFTP /WebInterface/function 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: crushftp
 product: CrushFTP
 published: '2024-04-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 资管云 comfileup.php 文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 资管云
 published: '2024-07-26'
 poc: Not yet public

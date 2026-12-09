@@ -3,6 +3,7 @@ title: 万户OA DocumentEdit_unite.jsp SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 万户
 product: 万户OA
 published: '2024-07-24'
 poc: Not yet public

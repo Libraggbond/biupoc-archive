@@ -3,6 +3,7 @@ title: WordPress plugin Arconix Shortcodes 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Arconix Shortcodes
 published: '2024-10-31'
 poc: Not yet public

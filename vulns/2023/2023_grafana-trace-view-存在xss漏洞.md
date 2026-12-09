@@ -3,6 +3,7 @@ title: Grafana Trace View 存在XSS漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: grafana
 product: Grafana
 published: '2023-03-02'
 poc: Not yet public

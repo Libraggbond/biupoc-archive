@@ -3,6 +3,7 @@ title: 'CNVD-2021-10543: EEA Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EEA
 published: '2025-08-01'
 poc: Public

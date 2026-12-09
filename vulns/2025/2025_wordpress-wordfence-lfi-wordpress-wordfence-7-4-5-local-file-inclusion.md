@@ -3,6 +3,7 @@ title: 'wordpress-wordfence-lfi: WordPress Wordfence 7.4.5 - Local File Inclusio
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Wordfence
 published: '2025-08-01'
 poc: Public

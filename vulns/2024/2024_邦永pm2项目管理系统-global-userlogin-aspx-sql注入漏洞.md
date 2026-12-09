@@ -3,6 +3,7 @@ title: 邦永PM2项目管理系统 Global_UserLogin.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 邦永PM2项目管理系统
 published: '2024-06-03'
 poc: Public

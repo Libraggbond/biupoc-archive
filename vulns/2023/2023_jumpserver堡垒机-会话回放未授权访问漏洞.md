@@ -3,6 +3,7 @@ title: JumpServer堡垒机 会话回放未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: jumpserver
 product: Jumpserver堡垒机
 published: '2023-09-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Node.js Windows下路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: nodejs
 product: Node.js
 published: '2025-07-18 17:16:00'
 poc: Not yet public

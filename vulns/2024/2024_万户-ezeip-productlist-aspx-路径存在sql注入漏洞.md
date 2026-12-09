@@ -3,6 +3,7 @@ title: 万户-ezEIP /productlist.aspx 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万维ezEIP
 published: '2024-02-20'
 poc: Not yet public

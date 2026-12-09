@@ -3,6 +3,7 @@ title: 'vpc-endpoint-exposed: Exposed VPC Endpoint'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: VPC Endpoint
 published: '2025-08-01'
 poc: Public

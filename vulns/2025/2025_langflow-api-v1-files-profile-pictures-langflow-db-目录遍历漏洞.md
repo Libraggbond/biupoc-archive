@@ -3,6 +3,7 @@ title: Langflow /api/v1/files/profile_pictures/../langflow.db 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: langflow
 product: Langflow
 published: '2025-12-05'
 poc: Not yet public

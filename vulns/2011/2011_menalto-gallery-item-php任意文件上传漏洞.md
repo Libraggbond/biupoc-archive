@@ -3,6 +3,7 @@ title: Menalto Gallery item.php任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Menalto Gallery
 published: '2011-01-25'
 poc: Not yet public

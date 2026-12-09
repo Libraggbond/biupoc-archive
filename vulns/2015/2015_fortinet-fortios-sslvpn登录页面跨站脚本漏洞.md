@@ -3,6 +3,7 @@ title: Fortinet FortiOS sslvpn登录页面跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: fortinet
 product: Fortinet FortiOS
 published: '2015-05-13'
 poc: Not yet public

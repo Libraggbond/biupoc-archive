@@ -3,6 +3,7 @@ title: 'google-api-key: Google API Key'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Google API Key
 published: '2026-08-18'
 poc: Public

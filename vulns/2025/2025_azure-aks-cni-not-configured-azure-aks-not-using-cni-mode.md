@@ -3,6 +3,7 @@ title: 'azure-aks-cni-not-configured: Azure AKS Not Using CNI Mode'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure AKS
 published: '2025-08-01'
 poc: Public

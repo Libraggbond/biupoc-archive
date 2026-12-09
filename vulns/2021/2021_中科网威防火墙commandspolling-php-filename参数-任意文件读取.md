@@ -3,6 +3,7 @@ title: 中科网威防火墙CommandsPolling.php filename参数-任意文件读�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 中科网威防火墙
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 喰星云·数字化餐饮服务系统 /listuser 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: 数字化餐饮服务系统
 published: '2024-11-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'seeyon-management-default-password: 致远OA存在默认口令导致敏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: seeyon-management-default-password致远OA
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Microsoft Windows MSI文件签名欺骗漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: microsoft
 product: Windows
 published: '2024-07-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wisegiga-nas-down-data-php-file-read: WiseGiga NAS down_data.php 任意�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WiseGiga NAS
 published: '2025-08-01'
 poc: Public

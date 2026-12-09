@@ -3,6 +3,7 @@ title: 畅捷通-TPlus /tplus/ajaxpro/ASP_sm_setupaccount_versionupdate_selectba
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: 用友
 product: 畅捷通TPlus
 published: '2026-01-09'
 poc: Not yet public

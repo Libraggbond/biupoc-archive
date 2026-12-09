@@ -3,6 +3,7 @@ title: 'ruijie-nbr1300g-exposure: Ruijie NBR1300G Cli Password Leak - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: ruijenbr1300g
 published: '2025-08-01'
 poc: Public

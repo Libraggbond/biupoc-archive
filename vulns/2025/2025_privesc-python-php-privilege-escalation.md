@@ -3,6 +3,7 @@ title: 'privesc-python: PHP - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: privesc python
 published: '2025-08-01'
 poc: Public

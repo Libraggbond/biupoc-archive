@@ -3,6 +3,7 @@ title: 'wp-duplicate-page-fpd: WordPress Duplicate Page - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Duplicate Page
 published: '2026-01-16'
 poc: Public

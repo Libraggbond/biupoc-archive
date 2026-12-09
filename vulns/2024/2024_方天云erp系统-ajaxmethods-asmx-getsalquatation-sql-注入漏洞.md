@@ -3,6 +3,7 @@ title: 方天云ERP系统 /AjaxMethods.asmx/GetSalQuatation SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,HW-2024
+vendor: ''
 product: 方天云ERP系统
 published: '2024-08-06'
 poc: Public

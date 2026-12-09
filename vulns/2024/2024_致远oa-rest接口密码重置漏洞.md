@@ -3,6 +3,7 @@ title: 致远OA Rest接口密码重置漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: 致远
 product: 致远OA
 published: '2024-03-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 雨诺调度客户端 GetFile 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 雨诺调度客户端
 published: '2026-04-15'
 poc: Not yet public

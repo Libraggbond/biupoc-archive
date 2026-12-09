@@ -3,6 +3,7 @@ title: 'joomla-iproperty-xss: Joomla iProperty Real Estate 4.1.1 - Cross-Site Sc
 cve: ''
 severity: 中危
 type: ''
+vendor: joomla
 product: Joomla iProperty Real Estate
 published: '2025-08-01'
 poc: Public

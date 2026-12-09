@@ -3,6 +3,7 @@ title: OpenCode /file/content 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,热点
+vendor: opencode
 product: OpenCode
 published: '2026-04-29'
 poc: Not yet public

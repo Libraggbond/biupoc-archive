@@ -3,6 +3,7 @@ title: 'universal-media-xss: Universal Media Server v13.2.1 - Cross Site Scripti
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Universal Media Server
 published: '2025-08-01'
 poc: Public

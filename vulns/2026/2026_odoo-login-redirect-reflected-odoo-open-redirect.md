@@ -3,6 +3,7 @@ title: 'odoo-login-redirect: Reflected Odoo - Open Redirect'
 cve: ''
 severity: 低危
 type: ''
+vendor: odoo
 product: Odoo
 published: '2026-04-16'
 poc: Public

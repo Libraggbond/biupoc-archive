@@ -3,6 +3,7 @@ title: GNU GIMP PSP图像通道块解析缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: GNU GIMP
 published: '2024-08-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Drupal Restful API 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: drupal
 product: Drupal
 published: '2019-02-22'
 poc: Not yet public

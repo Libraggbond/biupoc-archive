@@ -3,6 +3,7 @@ title: MSService 服务 /base/WCFDBService/mex SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: MSService服务
 published: '2025-12-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 帆软报表 fr_log & fr_dialog 未授权远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2022-12-30'
 poc: Not yet public

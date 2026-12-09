@@ -3,6 +3,7 @@ title: TeamT5杜浦數位安全 ThreatSonar Anti-Ransomware - Arbitrary File Upl
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: TeamT5杜浦數位安全ThreatSonar Anti-Ransomware
 published: ''
 poc: Not yet public

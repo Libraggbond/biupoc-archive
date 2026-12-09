@@ -3,6 +3,7 @@ title: vBSEO ‘proc_deutf()’ 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: vBSEO
 published: '2012-10-02'
 poc: Not yet public

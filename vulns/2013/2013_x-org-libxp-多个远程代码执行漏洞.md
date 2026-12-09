@@ -3,6 +3,7 @@ title: X.Org libXp 多个远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 整数溢出
+vendor: ''
 product: X.Org libXp
 published: '2013-06-16'
 poc: Not yet public

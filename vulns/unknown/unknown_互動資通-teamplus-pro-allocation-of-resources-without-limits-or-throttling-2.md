@@ -3,6 +3,7 @@ title: 互動資通 Teamplus Pro - Allocation of Resources Without Limits or Thr
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 互動資通Teamplus Pro
 published: ''
 poc: Not yet public

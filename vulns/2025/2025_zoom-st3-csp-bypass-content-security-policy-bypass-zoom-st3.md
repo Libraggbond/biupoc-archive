@@ -3,6 +3,7 @@ title: 'zoom-st3-csp-bypass: Content-Security-Policy Bypass - Zoom ST3'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: zoom
 published: '2025-08-01'
 poc: Public

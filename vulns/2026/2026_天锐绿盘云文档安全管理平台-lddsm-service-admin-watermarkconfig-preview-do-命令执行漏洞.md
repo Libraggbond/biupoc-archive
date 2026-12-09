@@ -3,6 +3,7 @@ title: 天锐绿盘云文档安全管理平台 /lddsm/service/../admin/waterMark
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 天锐绿盾
 product: 天锐绿盘云文档安全管理平台
 published: '2026-02-25'
 poc: Public

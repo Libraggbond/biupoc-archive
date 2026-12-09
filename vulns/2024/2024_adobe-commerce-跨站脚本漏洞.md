@@ -3,6 +3,7 @@ title: Adobe Commerce 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: adobe
 product: Adobe Commerce
 published: '2024-08-17'
 poc: Not yet public

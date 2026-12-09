@@ -3,6 +3,7 @@ title: 29网课交单平台epay.php存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 网课交单平台
 published: '2024-06-07'
 poc: Public

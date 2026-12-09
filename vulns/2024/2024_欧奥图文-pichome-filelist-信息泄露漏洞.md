@@ -3,6 +3,7 @@ title: 欧奥图文 Pichome filelist 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: zyx0814
 product: PicHome
 published: '2024-10-25'
 poc: Not yet public

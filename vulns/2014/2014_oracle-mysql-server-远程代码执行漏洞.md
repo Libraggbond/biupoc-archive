@@ -3,6 +3,7 @@ title: Oracle MySQL Server 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: oracle
 product: Oracle
 published: '2014-07-17'
 poc: Not yet public

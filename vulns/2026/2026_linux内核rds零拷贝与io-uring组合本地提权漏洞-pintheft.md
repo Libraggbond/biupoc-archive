@@ -3,6 +3,7 @@ title: Linux内核RDS零拷贝与io_uring组合本地提权漏洞（PinTheft）
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: Linux内核RDS
 published: '2026-05-20'
 poc: Not yet public

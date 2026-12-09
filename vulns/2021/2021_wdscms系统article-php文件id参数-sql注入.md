@@ -3,6 +3,7 @@ title: wdscms系统article.php文件ID参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: wdscms系统
 published: '2021-01-19'
 poc: Not yet public

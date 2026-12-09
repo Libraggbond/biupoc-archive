@@ -3,6 +3,7 @@ title: 银达汇智智慧综合管理平台ERP filehandle.aspx 任意文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 银达汇智智慧综合管理平台
 published: '2024-07-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'windows-lsa-protection-not-enabled: LSA Protection Not Enabled or Not Co
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: windows
 published: '2025-08-01'
 poc: Public

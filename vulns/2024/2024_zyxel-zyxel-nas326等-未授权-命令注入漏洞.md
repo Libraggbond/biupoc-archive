@@ -3,6 +3,7 @@ title: Zyxel Zyxel NAS326等 未授权 命令注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: zyxel
 product: Zyxel
 published: '2024-09-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 山大鲁能数字化校园平台Video.aspx页面FID参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 山大鲁能
 product: 山大鲁能数字化校园平台
 published: '2021-01-19'
 poc: Not yet public

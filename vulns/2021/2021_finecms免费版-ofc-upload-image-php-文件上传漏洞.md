@@ -3,6 +3,7 @@ title: FIneCMS免费版 ofc_upload_image.php-文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: FineCMS免费版
 published: '2021-01-19'
 poc: Not yet public

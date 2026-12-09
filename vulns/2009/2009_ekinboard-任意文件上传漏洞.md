@@ -3,6 +3,7 @@ title: EkinBoard 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: EkinBoard
 published: '2009-09-03'
 poc: Not yet public

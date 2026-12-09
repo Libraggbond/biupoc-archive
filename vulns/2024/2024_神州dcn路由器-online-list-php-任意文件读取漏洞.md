@@ -3,6 +3,7 @@ title: 神州DCN路由器 online_list.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 神州DCN路由器
 published: '2024-12-17'
 poc: Not yet public

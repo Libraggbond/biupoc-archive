@@ -3,6 +3,7 @@ title: 'aem-xss-childlist: Adobe Experience Manager Childlist Selector - Cross-S
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: Adobe Experience Manager Childlist Selector
 published: '2025-08-01'
 poc: Public

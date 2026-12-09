@@ -3,6 +3,7 @@ title: 'wp-better-wp-security-login-disclosure: WordPress Solid Security < 9.0.1
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Solid Security
 published: '2026-01-08'
 poc: Public

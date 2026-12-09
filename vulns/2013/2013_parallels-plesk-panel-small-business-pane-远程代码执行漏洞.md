@@ -3,6 +3,7 @@ title: Parallels Plesk Panel/Small Business Pane 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Panel
 published: '2013-07-19'
 poc: Not yet public

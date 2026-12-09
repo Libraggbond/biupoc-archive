@@ -3,6 +3,7 @@ title: Sun StorEdge 6130 (SE6130) Controller Arrays上存在未知向量导致�
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: ''
 product: Sun StorEdge 6130
 published: '2010-01-29'
 poc: Not yet public

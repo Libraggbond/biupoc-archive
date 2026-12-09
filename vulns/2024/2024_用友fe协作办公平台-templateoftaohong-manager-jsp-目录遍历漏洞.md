@@ -3,6 +3,7 @@ title: 用友FE协作办公平台 templateOfTaohong_manager.jsp 目录遍历漏�
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: 用友
 product: 用友FE协作办公平台
 published: '2024-04-23'
 poc: Not yet public

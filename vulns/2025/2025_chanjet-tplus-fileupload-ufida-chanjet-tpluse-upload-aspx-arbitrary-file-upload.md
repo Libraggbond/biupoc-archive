@@ -3,6 +3,7 @@ title: 'chanjet-tplus-fileupload: UFIDA Chanjet TPluse Upload.aspx - Arbitrary F
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: UFIDA Chanjet TPluse
 published: '2025-08-01'
 poc: Public

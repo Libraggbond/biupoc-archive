@@ -3,6 +3,7 @@ title: 'netgear-router-exposure: NETGEAR Routers - Serial Number Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: netgear
 product: NETGEAR Routers
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 万户OA /check_onlyfield.jsp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2023-09-15'
 poc: Not yet public

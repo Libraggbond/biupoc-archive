@@ -3,6 +3,7 @@ title: 用友NC smartweb2.loadConst.d 任意文件读取漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: 用友
 product: 用友NC
 published: '2024-06-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 方正畅享全媒体采编系统 syn.do 敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 方正
 product: 方正畅享全媒体采编系统
 published: '2024-05-30'
 poc: Not yet public

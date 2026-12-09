@@ -3,6 +3,7 @@ title: Showdoc 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: star7th
 product: ShowDoc
 published: '2024-05-29'
 poc: Not yet public

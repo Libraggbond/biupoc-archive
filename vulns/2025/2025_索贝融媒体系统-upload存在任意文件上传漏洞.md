@@ -3,6 +3,7 @@ title: 索贝融媒体系统 upload存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 索贝
 product: 索贝融媒体系统
 published: '2025-07-14'
 poc: Not yet public

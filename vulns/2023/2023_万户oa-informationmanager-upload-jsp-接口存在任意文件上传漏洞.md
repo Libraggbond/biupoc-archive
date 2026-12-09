@@ -3,6 +3,7 @@ title: 万户OA /informationmanager_upload.jsp 接口存在任意文件上传漏
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 万户
 product: 万OA
 published: '2023-08-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: JieLink+智能终端操作平台 /mobile/Remote/GetParkController SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: JieLink智能终端操作平台
 published: '2024-10-18'
 poc: Not yet public

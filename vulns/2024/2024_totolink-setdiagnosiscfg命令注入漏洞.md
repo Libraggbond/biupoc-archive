@@ -3,6 +3,7 @@ title: TOTOLINK setDiagnosisCfg命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: totolink
 product: TOTOLINK
 published: '2024-02-22'
 poc: Not yet public

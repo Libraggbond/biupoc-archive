@@ -3,6 +3,7 @@ title: 'barco-clickshare-default-login: Barco ClickShare - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: barco
 product: Barco ClickShare
 published: '2025-08-01'
 poc: Public

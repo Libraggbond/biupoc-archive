@@ -3,6 +3,7 @@ title: 宏天BPM流程管理系统preview存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 宏天BPM流程管理系统
 published: '2024-07-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'powercreator-arbitrary-file-upload: Powercreator Arbitrary file upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Powercreator
 published: '2025-08-01'
 poc: Public

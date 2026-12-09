@@ -3,6 +3,7 @@ title: 云匣子 authService fastjson 序列化代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 云匣子
 published: '2023-05-12'
 poc: Not yet public

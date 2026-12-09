@@ -3,6 +3,7 @@ title: WebServer 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: WebServer
 published: '2025-04-25'
 poc: Not yet public

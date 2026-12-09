@@ -3,6 +3,7 @@ title: 'e-cology-v8-sqli: 泛微OA E-Cology getdata.jsp SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: E-Cology
 published: '2025-08-01'
 poc: Public

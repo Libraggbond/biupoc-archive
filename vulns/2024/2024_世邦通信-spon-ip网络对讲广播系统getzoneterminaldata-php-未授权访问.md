@@ -3,6 +3,7 @@ title: 世邦通信 SPON IP网络对讲广播系统getzoneterminaldata.php 未�
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 世邦通信SPON IP网络对讲广播系统
 published: '2024-02-27'
 poc: Not yet public

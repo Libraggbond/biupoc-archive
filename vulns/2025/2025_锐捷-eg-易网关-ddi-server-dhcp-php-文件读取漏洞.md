@@ -3,6 +3,7 @@ title: 锐捷 EG 易网关 /ddi/server/dhcp.php 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 锐捷
 product: 锐捷EG易网关
 published: '2025-05-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ilevia EVE X1 Server存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Ilevia EVE X1 Server
 published: '2025-08-06'
 poc: Not yet public

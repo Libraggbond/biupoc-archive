@@ -3,6 +3,7 @@ title: 力合科技-水质监测系统 /AutoData/Business/Report/WQDataCalculati
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 力合科技水质监测系统
 published: '2026-06-12'
 poc: Not yet public

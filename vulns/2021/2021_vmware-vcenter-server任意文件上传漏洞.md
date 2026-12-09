@@ -3,6 +3,7 @@ title: VMware vCenter Server任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: vmware
 product: VMware vCenter Server
 published: '2021-09-21'
 poc: Not yet public

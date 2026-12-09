@@ -3,6 +3,7 @@ title: 'hongfan-oa-ioassistance-rce: 红帆OA ioAssistance.asmx 注入RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: 红帆
 product: HongFan OA
 published: '2025-08-01'
 poc: Public

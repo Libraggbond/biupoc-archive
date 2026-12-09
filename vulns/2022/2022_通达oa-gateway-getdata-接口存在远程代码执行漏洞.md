@@ -3,6 +3,7 @@ title: 通达OA /gateway/getdata 接口存在远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: tongda2000
 product: Tongda OA
 published: '2022-11-17'
 poc: Not yet public

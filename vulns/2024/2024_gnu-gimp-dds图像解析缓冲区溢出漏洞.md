@@ -3,6 +3,7 @@ title: GNU GIMP DDS图像解析缓冲区溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: GNU GIMP
 published: '2024-05-23'
 poc: Not yet public

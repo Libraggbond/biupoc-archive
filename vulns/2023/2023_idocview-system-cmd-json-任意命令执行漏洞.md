@@ -3,6 +3,7 @@ title: IDocView /system/cmd.json 任意命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: IDocView
 published: '2023-12-07 19:03:32'
 poc: Not yet public

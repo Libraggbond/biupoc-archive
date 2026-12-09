@@ -3,6 +3,7 @@ title: 'sonarr-dashboard-unauth: Sonarr Dashboard - Unauthenticated'
 cve: ''
 severity: 中危
 type: ''
+vendor: sonarr
 product: Sonarr
 published: '2025-08-01'
 poc: Public

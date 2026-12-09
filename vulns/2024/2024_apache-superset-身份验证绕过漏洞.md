@@ -3,6 +3,7 @@ title: Apache Superset 身份验证绕过漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Superset
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'buildpath-file-disclosure: .buildpath - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: buildpath
 published: '2025-12-12'
 poc: Public

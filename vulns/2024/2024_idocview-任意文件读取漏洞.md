@@ -3,6 +3,7 @@ title: IDocView 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: IDocView
 published: '2024-03-07'
 poc: Not yet public

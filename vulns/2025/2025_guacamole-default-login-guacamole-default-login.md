@@ -3,6 +3,7 @@ title: 'guacamole-default-login: Guacamole Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Guacamole Default Login
 published: '2025-08-01'
 poc: Public

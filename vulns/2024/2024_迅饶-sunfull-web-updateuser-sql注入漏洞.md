@@ -3,6 +3,7 @@ title: 迅饶 Sunfull Web UpdateUser SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 迅饶Sunfull Web UpdateUser
 published: '2024-07-30'
 poc: Not yet public

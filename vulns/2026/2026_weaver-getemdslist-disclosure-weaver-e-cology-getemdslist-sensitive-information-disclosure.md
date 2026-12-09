@@ -3,6 +3,7 @@ title: 'weaver-getemdslist-disclosure: Weaver E-cology getEmDsList Sensitive Inf
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: Weaver E-cology
 published: '2026-07-09'
 poc: Public

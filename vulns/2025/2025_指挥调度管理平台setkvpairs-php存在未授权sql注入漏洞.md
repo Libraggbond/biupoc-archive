@@ -3,6 +3,7 @@ title: 指挥调度管理平台setkvpairs.php存在未授权SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2025-04-16'
 poc: Not yet public

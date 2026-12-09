@@ -3,6 +3,7 @@ title: Jeeplus 弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: jeeplus
 product: JeePlus
 published: '2024-02-26'
 poc: Not yet public

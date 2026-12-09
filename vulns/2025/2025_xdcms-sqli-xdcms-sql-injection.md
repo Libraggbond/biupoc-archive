@@ -3,6 +3,7 @@ title: 'xdcms-sqli: XdCMS - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: XdCMS
 published: '2025-08-01'
 poc: Public

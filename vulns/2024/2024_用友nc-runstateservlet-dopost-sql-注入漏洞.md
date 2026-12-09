@@ -3,6 +3,7 @@ title: 用友NC /runStateServlet/doPost SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-11-15'
 poc: Not yet public

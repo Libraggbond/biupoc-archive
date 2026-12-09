@@ -3,6 +3,7 @@ title: 智联云采 SRM2.0 /a/srm/inquiry/getSuppliers SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智联云采
 published: '2024-11-29'
 poc: Not yet public

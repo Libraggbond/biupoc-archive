@@ -3,6 +3,7 @@ title: 浪潮ClusterEngineV4.0 任意用户登录和远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 账户认证体系漏洞
+vendor: 浪潮
 product: Gin
 published: '2023-09-11 15:45:06'
 poc: Not yet public

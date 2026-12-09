@@ -3,6 +3,7 @@ title: HPE智能管理中心accessMgrServlet不安全反序列化漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: HPE智能管理中心
 published: '2024-06-28'
 poc: Not yet public

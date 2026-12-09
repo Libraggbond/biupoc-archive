@@ -3,6 +3,7 @@ title: 'gcloud-exclude-metadata-from-firewall-logging: Exclude Metadata from Fir
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

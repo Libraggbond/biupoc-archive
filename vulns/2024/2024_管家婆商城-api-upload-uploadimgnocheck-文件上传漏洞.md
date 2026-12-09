@@ -3,6 +3,7 @@ title: 管家婆商城 /api/Upload/UploadImgNoCheck 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 管家婆商城
 published: '2024-12-06'
 poc: Public

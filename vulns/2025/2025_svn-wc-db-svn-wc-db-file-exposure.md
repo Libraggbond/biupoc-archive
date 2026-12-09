@@ -3,6 +3,7 @@ title: 'svn-wc-db: SVN wc.db File Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: svn
 published: '2025-08-01'
 poc: Public

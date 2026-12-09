@@ -3,6 +3,7 @@ title: PaperCut NG FileUploadAuthenticationFilter 认证绕过漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: papercut
 product: PaperCut NG
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'mysql-detect: MySQL Dectect'
 cve: ''
 severity: 低危
 type: ''
+vendor: oracle
 product: mysql detect
 published: '2025-08-01'
 poc: Public

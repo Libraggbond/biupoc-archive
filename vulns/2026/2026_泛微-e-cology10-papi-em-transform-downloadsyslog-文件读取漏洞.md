@@ -3,6 +3,7 @@ title: 泛微 e-cology10 /papi/em/transform/downLoadSyslog 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 泛微
 product: 泛微e-cology10
 published: '2026-07-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'symantec-sepm-log4j-rce: Symantec SEPM - Remote Code Execution (Apache L
 cve: ''
 severity: 高危
 type: ''
+vendor: symantec
 product: Symantec SEPM
 published: '2025-08-01'
 poc: Public

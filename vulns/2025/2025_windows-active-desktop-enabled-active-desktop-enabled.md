@@ -3,6 +3,7 @@ title: 'windows-active-desktop-enabled: Active Desktop Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: windows
 published: '2025-08-01'
 poc: Public

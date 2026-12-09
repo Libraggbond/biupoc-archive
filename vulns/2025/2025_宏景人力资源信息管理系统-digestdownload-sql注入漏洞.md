@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 DigestDownLoad SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2025-06-17 18:18:50'
 poc: Not yet public

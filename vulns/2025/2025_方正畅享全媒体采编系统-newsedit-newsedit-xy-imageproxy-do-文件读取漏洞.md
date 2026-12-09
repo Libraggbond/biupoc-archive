@@ -3,6 +3,7 @@ title: 方正畅享全媒体采编系统 /newsedit/newsedit/xy/imageProxy.do 文
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 方正
 product: 方正畅享全媒体采编系统
 published: '2025-03-21'
 poc: Not yet public

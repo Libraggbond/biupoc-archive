@@ -3,6 +3,7 @@ title: 地大信息-基础信息平台 UploadFile 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 地大信息基础信息平台
 published: '2024-09-24'
 poc: Not yet public

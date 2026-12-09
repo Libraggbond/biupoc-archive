@@ -3,6 +3,7 @@ title: TCExam install.php-文件获得Shell
 cve: ''
 severity: 中危
 type: 远程命令执行
+vendor: tecnick
 product: TCExam
 published: '2021-01-19'
 poc: Not yet public

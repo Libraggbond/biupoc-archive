@@ -3,6 +3,7 @@ title: Kubernetes Image Builder 凭证管理不当漏洞
 cve: ''
 severity: 严重
 type: 其它
+vendor: ''
 product: Kubernetes Image Builder
 published: '2024-10-17'
 poc: Not yet public

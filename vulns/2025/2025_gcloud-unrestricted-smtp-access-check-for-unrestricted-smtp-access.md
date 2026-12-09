@@ -3,6 +3,7 @@ title: 'gcloud-unrestricted-smtp-access: Check for Unrestricted SMTP Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

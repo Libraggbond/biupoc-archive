@@ -3,6 +3,7 @@ title: 森鑫炬水务企业综合运营平台 /Data/File/Get 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: ''
 product: 森鑫炬水务企业综合运营平台
 published: '2025-07-07'
 poc: Not yet public

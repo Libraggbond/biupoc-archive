@@ -3,6 +3,7 @@ title: 魔方网表 mailupdate 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 魔方网表mailupdate
 published: '2024-08-06'
 poc: Not yet public

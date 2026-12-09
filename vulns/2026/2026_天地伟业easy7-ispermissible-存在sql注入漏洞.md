@@ -3,6 +3,7 @@ title: 天地伟业Easy7 IsPermissible 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2026-05-10'
 poc: Public

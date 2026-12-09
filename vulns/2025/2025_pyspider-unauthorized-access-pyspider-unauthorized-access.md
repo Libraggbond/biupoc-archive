@@ -3,6 +3,7 @@ title: 'pyspider-unauthorized-access: Pyspider Unauthorized Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: pyspider
 published: '2025-08-01'
 poc: Public

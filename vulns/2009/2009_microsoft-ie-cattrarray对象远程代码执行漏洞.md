@@ -3,6 +3,7 @@ title: Microsoft IE CAttrArray对象远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft IE
 published: '2009-12-10'
 poc: Not yet public

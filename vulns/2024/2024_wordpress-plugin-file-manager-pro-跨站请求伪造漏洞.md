@@ -3,6 +3,7 @@ title: WordPress Plugin File Manager Pro 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-07'
 poc: Not yet public

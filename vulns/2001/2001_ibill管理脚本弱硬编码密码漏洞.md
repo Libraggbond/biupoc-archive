@@ -3,6 +3,7 @@ title: iBill管理脚本弱硬编码密码漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: iBill管理脚本
 published: '2001-12-06'
 poc: Not yet public

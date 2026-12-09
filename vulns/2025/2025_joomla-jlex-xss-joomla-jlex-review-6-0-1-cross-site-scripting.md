@@ -3,6 +3,7 @@ title: 'joomla-jlex-xss: Joomla JLex Review 6.0.1 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: joomla
 product: Joomla JLex
 published: '2025-08-01'
 poc: Public

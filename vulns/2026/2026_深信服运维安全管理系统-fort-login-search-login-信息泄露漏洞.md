@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 /fort/login/search_login 信息泄露�
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2026-06-05'
 poc: Not yet public

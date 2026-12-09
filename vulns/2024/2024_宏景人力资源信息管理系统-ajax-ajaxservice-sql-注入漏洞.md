@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 /ajax/ajaxService SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2024-08-02'
 poc: Not yet public

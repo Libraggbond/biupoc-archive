@@ -3,6 +3,7 @@ title: 索贝内容管理系统 /sobey-mchEditor/mch/statistics 多个SQL 注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 索贝
 product: 索贝内容管理系统
 published: '2025-08-18'
 poc: Not yet public

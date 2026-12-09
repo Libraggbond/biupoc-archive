@@ -3,6 +3,7 @@ title: 'unauth-kubecost: KubeCost - Unauthenticated Dashboard Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: KubeCost
 published: '2025-08-01'
 poc: Public

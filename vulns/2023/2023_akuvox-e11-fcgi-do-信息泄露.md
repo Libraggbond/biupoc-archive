@@ -3,6 +3,7 @@ title: Akuvox E11 /fcgi/do 信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Akuvox E11
 published: '2023-08-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft Windows MSDT 代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: microsoft
 product: Windows
 published: '2024-03-21'
 poc: Not yet public

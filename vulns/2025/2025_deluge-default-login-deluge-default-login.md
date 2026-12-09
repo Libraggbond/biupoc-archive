@@ -3,6 +3,7 @@ title: 'deluge-default-login: Deluge - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Deluge
 published: '2025-08-01'
 poc: Public

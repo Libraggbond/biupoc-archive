@@ -3,6 +3,7 @@ title: 'gcloud-gke-secrets-encryption-disabled: GKE Clusters Without Application
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud gke
 published: '2025-08-01'
 poc: Public

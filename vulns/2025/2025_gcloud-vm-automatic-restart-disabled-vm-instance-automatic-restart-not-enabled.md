@@ -3,6 +3,7 @@ title: 'gcloud-vm-automatic-restart-disabled: VM Instance Automatic Restart Not 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: SoftEther VPN 数字错误漏洞
 cve: ''
 severity: 高危
 type: 整数溢出
+vendor: softether
 product: SoftEther VPN
 published: '2023-10-13'
 poc: Not yet public

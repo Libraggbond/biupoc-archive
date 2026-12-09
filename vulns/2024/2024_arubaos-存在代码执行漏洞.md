@@ -3,6 +3,7 @@ title: ArubaOS 存在代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: ArubaOS
 published: '2024-09-27'
 poc: Not yet public

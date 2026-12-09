@@ -3,6 +3,7 @@ title: Apache ActiveMQ PUT 方法任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: apache
 product: EMQ
 published: '2016-06-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'iot-vdme-simulator: IoT vDME Simulator Panel - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: iot-vdme-simulator
 published: '2025-08-01'
 poc: Public

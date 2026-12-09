@@ -3,6 +3,7 @@ title: 瑞格智慧心理服务平台 Sel_Admin_Teacher_All 敏感信息泄露�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 瑞格智慧心理服务平台
 published: '2024-12-02'
 poc: Not yet public

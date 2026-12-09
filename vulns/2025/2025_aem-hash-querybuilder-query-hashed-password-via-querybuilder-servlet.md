@@ -3,6 +3,7 @@ title: 'aem-hash-querybuilder: Query hashed password via QueryBuilder Servlet'
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: aem-hash-querybuilder
 published: '2025-08-01'
 poc: Public

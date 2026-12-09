@@ -3,6 +3,7 @@ title: WordPress plugin NEX-Forms SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: wordpress
 product: NEX-Forms
 published: '2024-12-27'
 poc: Not yet public

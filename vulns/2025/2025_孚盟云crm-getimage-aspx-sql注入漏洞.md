@@ -3,6 +3,7 @@ title: 孚盟云CRM GetImage.aspx SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云
 published: '2025-07-17'
 poc: Not yet public

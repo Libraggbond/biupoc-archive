@@ -3,6 +3,7 @@ title: 'wp-enable-media-replace-log: WordPress Plugin Enable Media Replace - Log
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Plugin Enable Media Replace
 published: '2026-01-08'
 poc: Public

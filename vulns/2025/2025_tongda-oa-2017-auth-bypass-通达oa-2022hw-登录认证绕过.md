@@ -3,6 +3,7 @@ title: 'tongda-oa-2017-auth-bypass: 通达OA 2022HW 登录认证绕过'
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA 2022HW
 published: '2025-08-01'
 poc: Public

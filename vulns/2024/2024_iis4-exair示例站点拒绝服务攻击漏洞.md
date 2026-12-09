@@ -3,6 +3,7 @@ title: IIS4 Exair示例站点拒绝服务攻击漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: IIS4 Exair
 published: '2024-07-18'
 poc: Not yet public

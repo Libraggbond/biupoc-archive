@@ -3,6 +3,7 @@ title: Go-fastafs /group1/upload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Go-fastafs
 published: '2023-04-03'
 poc: Not yet public

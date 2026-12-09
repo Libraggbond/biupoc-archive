@@ -3,6 +3,7 @@ title: 璐华企业OA多个SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 璗华企业OA
 published: '2024-07-18'
 poc: Not yet public

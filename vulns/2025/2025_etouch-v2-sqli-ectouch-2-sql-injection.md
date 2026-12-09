@@ -3,6 +3,7 @@ title: 'etouch-v2-sqli: ECTouch 2 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ECTouch 2
 published: '2025-08-01'
 poc: Public

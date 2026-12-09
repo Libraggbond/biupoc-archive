@@ -3,6 +3,7 @@ title: 万户DocumentHistory sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户DocumentHistory
 published: '2025-03-18'
 poc: Not yet public

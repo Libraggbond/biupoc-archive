@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 /servlet/sms/SmsAcceptGSTXServlet �
 cve: ''
 severity: 高危
 type: XXE
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2023-09-13'
 poc: Not yet public

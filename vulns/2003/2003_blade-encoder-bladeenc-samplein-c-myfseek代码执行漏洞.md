@@ -3,6 +3,7 @@ title: Blade encoder (BladeEnc) samplein.c myFseek代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Blade encoder
 published: '2003-02-19'
 poc: Not yet public

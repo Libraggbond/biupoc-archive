@@ -3,6 +3,7 @@ title: QNAP VioStor NVR 系统命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: QNAP VioStor NVR
 published: '2024-05-09'
 poc: Not yet public

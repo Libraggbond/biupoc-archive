@@ -3,6 +3,7 @@ title: HTTP/HTTPS PUT方法 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: HTTP HTTPS
 published: '2024-10-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: cuteflow /restart_circulation_values_write.php 路径存在任意文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: cuteflow
 published: '2023-03-21'
 poc: Not yet public

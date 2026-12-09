@@ -3,6 +3,7 @@ title: Academy Learning Management System 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: creativeitem
 product: Academy Learning Management System
 published: '2024-02-22'
 poc: Not yet public

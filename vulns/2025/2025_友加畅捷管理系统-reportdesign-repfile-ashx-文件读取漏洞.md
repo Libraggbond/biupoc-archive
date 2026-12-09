@@ -3,6 +3,7 @@ title: 友加畅捷管理系统 /ReportDesign/RepFile.ashx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 友加畅捷
 product: 友加畅捷管理系统
 published: '2025-11-14'
 poc: Not yet public

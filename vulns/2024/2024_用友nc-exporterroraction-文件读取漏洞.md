@@ -3,6 +3,7 @@ title: 用友NC ExportErrorAction 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,两高一弱
+vendor: 用友
 product: 用友NC
 published: '2024-09-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ldap-anonymous-login-detect: LDAP Anonymous Login - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ldap anonymous login detect
 published: '2025-08-01'
 poc: Public

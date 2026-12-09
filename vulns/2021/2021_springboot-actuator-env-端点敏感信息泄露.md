@@ -3,6 +3,7 @@ title: SpringBoot Actuator env 端点敏感信息泄露
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: SpringBoot Actuator
 published: '2021-03-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'mssql-audit-disabled: Microsoft SQLServer Database Instances - SQL Audit
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Microsoft SQL Server
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'clockwork-dashboard-exposure: Clockwork Dashboard Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Clockwork Dashboard
 published: '2025-08-01'
 poc: Public

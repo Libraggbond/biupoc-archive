@@ -3,6 +3,7 @@ title: django-sspanel 命令注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: djangoproject
 product: Django
 published: '2023-08-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'timekeeper-default-login: TimeKeeper - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: fsmlabs
 product: Time Keeper
 published: '2025-08-01'
 poc: Public

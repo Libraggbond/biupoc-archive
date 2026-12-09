@@ -3,6 +3,7 @@ title: 红帆Office findPass-profilelist SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: 红帆Office
 published: '2024-02-07'
 poc: Not yet public

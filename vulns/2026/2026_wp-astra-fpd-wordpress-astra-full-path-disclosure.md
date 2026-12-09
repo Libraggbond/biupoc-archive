@@ -3,6 +3,7 @@ title: 'wp-astra-fpd: WordPress Astra - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Astra
 published: '2026-01-08'
 poc: Public

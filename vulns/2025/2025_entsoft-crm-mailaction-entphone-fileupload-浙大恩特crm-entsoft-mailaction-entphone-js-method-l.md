@@ -3,6 +3,7 @@ title: 'entsoft-crm-mailaction-entphone-fileupload: 浙大恩特CRM/entsoft/Mail
 cve: ''
 severity: 高危
 type: ''
+vendor: 浙大恩特
 product: entsoft crm mailaction entphone fileupload
 published: '2025-08-01'
 poc: Public

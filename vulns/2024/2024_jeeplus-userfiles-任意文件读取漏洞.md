@@ -3,6 +3,7 @@ title: JeePlus /userfiles 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: jeeplus
 product: JeePlus
 published: '2024-02-20'
 poc: Not yet public

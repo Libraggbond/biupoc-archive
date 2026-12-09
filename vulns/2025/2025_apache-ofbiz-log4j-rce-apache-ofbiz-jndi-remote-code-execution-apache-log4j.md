@@ -3,6 +3,7 @@ title: 'apache-ofbiz-log4j-rce: Apache OFBiz - JNDI Remote Code Execution (Apach
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: apache-ofbiz-log4j
 published: '2025-08-01'
 poc: Public

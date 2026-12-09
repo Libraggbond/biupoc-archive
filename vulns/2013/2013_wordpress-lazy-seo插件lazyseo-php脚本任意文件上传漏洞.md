@@ -3,6 +3,7 @@ title: WordPress Lazy SEO插件lazyseo.php脚本任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: wordpress
 product: Lazy SEO
 published: '2013-10-01'
 poc: Not yet public

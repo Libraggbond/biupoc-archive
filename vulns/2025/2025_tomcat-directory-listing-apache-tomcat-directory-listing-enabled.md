@@ -3,6 +3,7 @@ title: 'tomcat-directory-listing: Apache Tomcat - Directory Listing Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Tomcat
 published: '2025-08-01'
 poc: Public

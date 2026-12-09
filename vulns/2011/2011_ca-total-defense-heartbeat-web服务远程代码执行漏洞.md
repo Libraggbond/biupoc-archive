@@ -3,6 +3,7 @@ title: CA Total Defense Heartbeat Web服务远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: CA Total Defense Heartbeat
 published: '2011-04-18'
 poc: Not yet public

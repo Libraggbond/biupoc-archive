@@ -3,6 +3,7 @@ title: FE协作办公平台 /common/uploadFile.jsp 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: FE协作办公平台
 published: '2024-06-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PEAR Archive Tar PHAR Protocol Handling 反序列化代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: PEAR Archive Tar
 published: '2024-07-04'
 poc: Not yet public

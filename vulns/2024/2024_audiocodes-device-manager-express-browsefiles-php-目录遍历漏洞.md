@@ -3,6 +3,7 @@ title: AudioCodes Device Manager Express BrowseFiles.php 目录遍历漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Express
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: ZZcms开源招商网CMS 8.3 dl_download页面前台-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: ZCMS
 published: '2021-01-19'
 poc: Not yet public

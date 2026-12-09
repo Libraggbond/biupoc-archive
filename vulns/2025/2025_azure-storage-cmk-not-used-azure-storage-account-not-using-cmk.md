@@ -3,6 +3,7 @@ title: 'azure-storage-cmk-not-used: Azure Storage Account Not Using CMK'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: azure storage
 published: '2025-08-01'
 poc: Public

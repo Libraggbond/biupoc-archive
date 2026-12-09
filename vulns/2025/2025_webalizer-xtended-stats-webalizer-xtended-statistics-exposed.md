@@ -3,6 +3,7 @@ title: 'webalizer-xtended-stats: Webalizer Xtended Statistics Exposed'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Webalizer
 published: '2025-08-01'
 poc: Public

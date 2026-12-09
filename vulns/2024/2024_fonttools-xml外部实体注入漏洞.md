@@ -3,6 +3,7 @@ title: FontTools XML外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: ''
 product: FontTools
 published: '2024-01-12'
 poc: Not yet public

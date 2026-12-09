@@ -3,6 +3,7 @@ title: 'wp-security-hidden-login-exposure: WordPress All-in-One Security <=4.4.1
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress All-in-One Security
 published: '2025-11-21'
 poc: Public

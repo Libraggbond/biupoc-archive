@@ -3,6 +3,7 @@ title: 智跃人力资源管理系统get_feature_permission_android.ashx SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智跃人力资源管理系统
 published: '2023-11-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友-U9-Cloud DynamaticExport.aspx 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友U9
 published: '2025-06-17 18:17:24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金蝶OA―server_file目录遍历漏洞
 cve: ''
 severity: 低危
 type: 路径泄露
+vendor: 金蝶
 product: 金蝶OA
 published: '2021-06-07'
 poc: Not yet public

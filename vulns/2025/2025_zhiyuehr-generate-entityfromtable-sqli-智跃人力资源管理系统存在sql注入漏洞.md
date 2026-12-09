@@ -3,6 +3,7 @@ title: 'zhiyuehr-generate-entityfromtable-sqli: 智跃人力资源管理系统�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 智跃人力资源管理系统
 published: '2025-08-01'
 poc: Public

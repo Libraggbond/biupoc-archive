@@ -3,6 +3,7 @@ title: 方正畅享全媒体新闻采编系统 /newsedit/newsplan/task/binary.do
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025,盲注
+vendor: 方正
 product: 方正畅享全媒体新闻采编系统
 published: '2025-08-08'
 poc: Not yet public

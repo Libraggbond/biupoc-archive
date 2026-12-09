@@ -3,6 +3,7 @@ title: 月子护理ERP管理平台 BasicInfo/ashx/UpLoadHandler.ashx 任意文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 月子护理ERP管理平台
 published: '2024-04-16'
 poc: Not yet public

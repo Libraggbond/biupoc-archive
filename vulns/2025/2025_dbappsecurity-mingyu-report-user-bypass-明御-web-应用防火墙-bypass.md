@@ -3,6 +3,7 @@ title: 'dbappsecurity-mingyu-report-user-bypass: 明御 WEB 应用防火墙 bypa
 cve: ''
 severity: 高危
 type: ''
+vendor: 安恒
 product: 明御WEB应用防火墙
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Honeywell ScanServer ActiveX控件释放后重用远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Honeywell ScanServer
 published: '2011-03-23'
 poc: Not yet public

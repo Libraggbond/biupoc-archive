@@ -3,6 +3,7 @@ title: Apple macOS Ventura 安全漏洞
 cve: ''
 severity: 高危
 type: 内存泄漏
+vendor: apple
 product: macos
 published: '2023-07-27'
 poc: Not yet public

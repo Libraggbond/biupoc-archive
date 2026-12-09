@@ -3,6 +3,7 @@ title: Apache Struts2 Log4j 远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: apache
 product: Apache Struts2 Log4j
 published: '2021-12-13'
 poc: Not yet public

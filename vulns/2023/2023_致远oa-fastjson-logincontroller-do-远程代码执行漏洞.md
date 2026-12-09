@@ -3,6 +3,7 @@ title: 致远OA Fastjson loginController.do 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 致远
 product: 致远OA
 published: '2023-06-12'
 poc: Not yet public

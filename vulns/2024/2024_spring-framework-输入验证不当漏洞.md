@@ -3,6 +3,7 @@ title: Spring Framework 输入验证不当漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: vmware
 product: Spring Framework
 published: '2024-10-18'
 poc: Not yet public

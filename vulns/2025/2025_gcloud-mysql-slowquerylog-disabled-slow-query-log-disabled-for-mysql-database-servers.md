@@ -3,6 +3,7 @@ title: 'gcloud-mysql-slowquerylog-disabled: Slow Query Log Disabled for MySQL Da
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: gcloud mysql slow query log disabled
 published: '2025-08-01'
 poc: Public

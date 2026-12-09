@@ -3,6 +3,7 @@ title: JeeWMS /rest/../cgFormBuildController.do SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: jeewms
 product: Jee WMS
 published: '2025-02-28'
 poc: Not yet public

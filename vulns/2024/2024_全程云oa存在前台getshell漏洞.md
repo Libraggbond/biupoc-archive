@@ -3,6 +3,7 @@ title: 全程云OA存在前台getshell漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 全程云OA
 published: '2024-08-13'
 poc: Not yet public

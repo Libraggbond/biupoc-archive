@@ -3,6 +3,7 @@ title: VMware vCenter Server DCERPC 身份验证指针偏移越界漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: vmware
 product: VMware vCenter Server
 published: '2024-04-11'
 poc: Not yet public

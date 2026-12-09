@@ -3,6 +3,7 @@ title: '3dprint-arbitrary-file-upload: WordPress 3DPrint Lite <1.9.1.5 - Arbitra
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: 3DPrint
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 downFileByconfirm.do 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-09-11'
 poc: Public

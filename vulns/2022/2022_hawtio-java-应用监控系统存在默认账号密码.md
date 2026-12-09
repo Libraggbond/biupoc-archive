@@ -3,6 +3,7 @@ title: HawtIO - Java 应用监控系统存在默认账号密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Hawt IO
 published: '2022-01-12'
 poc: Not yet public

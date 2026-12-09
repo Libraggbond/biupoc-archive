@@ -3,6 +3,7 @@ title: 'jndi-test: JNDI Test'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: jndi-test
 published: '2025-09-01'
 poc: Not yet public

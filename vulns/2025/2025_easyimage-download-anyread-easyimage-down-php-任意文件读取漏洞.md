@@ -3,6 +3,7 @@ title: 'easyimage-download-anyread: EasyImage down.php 任意文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EasyImage
 published: '2025-08-01'
 poc: Public

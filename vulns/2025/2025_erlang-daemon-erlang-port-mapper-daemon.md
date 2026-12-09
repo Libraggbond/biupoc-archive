@@ -3,6 +3,7 @@ title: 'erlang-daemon: Erlang Port Mapper Daemon'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: erlang-daemon
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Google Android Framework远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Google Android Framework
 published: '2022-02-08'
 poc: Not yet public

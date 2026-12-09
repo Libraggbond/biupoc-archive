@@ -3,6 +3,7 @@ title: 北京亿赛通科技发展有限责任公司电子文档安全管理系�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-09-02'
 poc: Not yet public

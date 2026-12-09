@@ -3,6 +3,7 @@ title: Adobe ColdFusion ODBC 服务器内存损坏漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: adobe
 product: Adobe ColdFusion
 published: '2024-02-22'
 poc: Not yet public

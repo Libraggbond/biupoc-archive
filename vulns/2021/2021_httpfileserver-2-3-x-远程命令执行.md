@@ -3,6 +3,7 @@ title: HttpFileServer 2.3.x-远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: HTTP
 published: '2021-01-19'
 poc: Not yet public

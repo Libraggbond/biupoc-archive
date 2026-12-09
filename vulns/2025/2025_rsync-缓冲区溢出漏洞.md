@@ -3,6 +3,7 @@ title: Rsync 缓冲区溢出漏洞
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: ''
 product: Rsync
 published: '2025-01-17'
 poc: Not yet public

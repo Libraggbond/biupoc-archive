@@ -3,6 +3,7 @@ title: 'franklin-fueling-default-login: Franklin Fueling System - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: franklinfueling
 product: Franklin Fueling System
 published: '2025-08-01'
 poc: Public

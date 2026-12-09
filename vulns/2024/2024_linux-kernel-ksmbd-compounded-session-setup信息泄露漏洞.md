@@ -3,6 +3,7 @@ title: Linux Kernel ksmbd Compounded Session Setup信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: Linux Kernel
 published: '2024-03-21'
 poc: Not yet public

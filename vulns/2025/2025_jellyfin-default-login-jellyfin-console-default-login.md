@@ -3,6 +3,7 @@ title: 'jellyfin-default-login: Jellyfin Console - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: jellyfin
 product: jellyfin
 published: '2025-08-01'
 poc: Public

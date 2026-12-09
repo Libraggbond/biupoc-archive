@@ -3,6 +3,7 @@ title: 碧海云盒shportal.php 存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 碧海云盒
 published: '2024-07-04'
 poc: Not yet public

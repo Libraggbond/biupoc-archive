@@ -3,6 +3,7 @@ title: 'blockchain-rpc-debug-exposure: Blockchain RPC Debug Trace Methods - Expo
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: blockchain rpc debug exposure
 published: '2026-04-09'
 poc: Public

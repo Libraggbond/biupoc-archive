@@ -3,6 +3,7 @@ title: 'wpml-xss: WordPress Plugin WPML Version < 4.6.1 Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Plugin WPML
 published: '2025-08-01'
 poc: Public

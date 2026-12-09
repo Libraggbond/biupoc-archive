@@ -3,6 +3,7 @@ title: Telesquare TLR-2005KSH路由器 /cgi-bin/admin.cgi 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: telesquare
 product: Telesquare TLR-2005KSH
 published: '2024-04-12'
 poc: Not yet public

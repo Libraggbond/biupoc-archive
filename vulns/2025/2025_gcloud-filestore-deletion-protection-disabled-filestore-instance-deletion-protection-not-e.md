@@ -3,6 +3,7 @@ title: 'gcloud-filestore-deletion-protection-disabled: Filestore Instance Deleti
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-filestore
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Feng Office 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: microsoft
 product: Feng Office
 published: '2023-05-27'
 poc: Not yet public

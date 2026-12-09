@@ -3,6 +3,7 @@ title: 'gcloud-backend-bucket-missing-storage: Backend Buckets Referencing Missi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-backend
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'thinkcmf-write-shell: Thinkcmf write shell'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: thinkcmf-write-shell
 published: '2025-09-01'
 poc: Not yet public

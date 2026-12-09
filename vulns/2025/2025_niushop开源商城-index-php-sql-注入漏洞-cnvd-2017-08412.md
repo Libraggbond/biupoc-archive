@@ -3,6 +3,7 @@ title: NiuShop开源商城 /index.php SQL 注入漏洞（CNVD-2017-08412）
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: ''
 product: NiuShop
 published: '2025-09-19'
 poc: Not yet public

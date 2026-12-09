@@ -3,6 +3,7 @@ title: 佰鼎OA NWorkToDoAdd.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 佰鼎OA
 published: '2021-01-19'
 poc: Public

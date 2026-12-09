@@ -3,6 +3,7 @@ title: 'couchdb-unauthorized: CouchDB Unauthorized'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: CouchDB
 published: '2025-09-01'
 poc: Not yet public

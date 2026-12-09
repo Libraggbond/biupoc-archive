@@ -3,6 +3,7 @@ title: 'nps-auth-bypass: NPS - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: nps
 published: '2025-08-01'
 poc: Public

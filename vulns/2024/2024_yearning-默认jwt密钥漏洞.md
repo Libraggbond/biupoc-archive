@@ -3,6 +3,7 @@ title: yearning 默认jwt密钥漏洞
 cve: ''
 severity: 高危
 type: 密码学问题
+vendor: yearning
 product: yearning
 published: '2024-08-26'
 poc: Not yet public

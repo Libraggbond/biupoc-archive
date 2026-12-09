@@ -3,6 +3,7 @@ title: 網韻資訊｜New Site Server - Use of Client-Side Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 網韻資訊New Site Server
 published: ''
 poc: Not yet public

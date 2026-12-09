@@ -3,6 +3,7 @@ title: ZyXEL 路由器 Export_Log 任意文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: zyxel
 product: ZyXEL路由器
 published: '2023-05-11'
 poc: Not yet public

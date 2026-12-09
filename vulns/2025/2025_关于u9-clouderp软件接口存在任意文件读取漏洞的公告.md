@@ -3,6 +3,7 @@ title: 关于U9 cloudERP软件接口存在任意文件读取漏洞的公告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2025-07-30'
 poc: Not yet public

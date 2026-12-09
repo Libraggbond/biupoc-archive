@@ -3,6 +3,7 @@ title: 'yccms-rce: YcCMS RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: yccms
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 在线录音管理系统download任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 在线录音管理系统
 published: '2024-06-13'
 poc: Not yet public

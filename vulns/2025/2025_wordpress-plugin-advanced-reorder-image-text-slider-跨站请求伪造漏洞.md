@@ -3,6 +3,7 @@ title: WordPress plugin Advanced Reorder Image Text Slider 跨站请求伪造漏
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: Advanced Reorder Image Text Slider
 published: '2025-05-05'
 poc: Not yet public

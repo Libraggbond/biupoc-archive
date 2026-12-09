@@ -3,6 +3,7 @@ title: Cacti Group Cacti sql_save SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: cacti
 product: Cacti
 published: '2024-03-14'
 poc: Not yet public

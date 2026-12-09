@@ -3,6 +3,7 @@ title: smanga漫画阅读系统SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: lkw199711
 product: Smanga
 published: '2023-09-19'
 poc: Not yet public

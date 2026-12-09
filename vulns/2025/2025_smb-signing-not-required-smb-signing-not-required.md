@@ -3,6 +3,7 @@ title: 'smb-signing-not-required: SMB Signing Not Required'
 cve: ''
 severity: 高危
 type: ''
+vendor: dionaea
 product: smb
 published: '2025-08-01'
 poc: Public

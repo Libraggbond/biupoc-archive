@@ -3,6 +3,7 @@ title: 用友致远A6 reloadData.jsp-敏感信息泄漏
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: 致远
 product: 用友致远A6
 published: '2021-01-19'
 poc: Not yet public

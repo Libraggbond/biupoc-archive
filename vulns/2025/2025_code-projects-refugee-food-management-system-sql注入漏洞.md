@@ -3,6 +3,7 @@ title: Code-Projects Refugee Food Management System SQL注入漏洞
 cve: ''
 severity: 高危
 type: 注入
+vendor: ''
 product: Code-Projects Refugee Food Management System
 published: '2025-12-30'
 poc: Not yet public

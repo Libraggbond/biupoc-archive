@@ -6850,7 +6850,7 @@
 | 2025-08-01 | CVE-2024-2961 | [CVE-2024-2961: PHP - LFR to Remote Code Execution](CVE-2024-2961_php-lfr-to-remote-code-execution.md) | 高危 | - | PHP | ✅ |
 | 2025-08-01 | CVE-2024-29824 | [CVE-2024-29824: Ivanti EPM - Remote Code Execution](CVE-2024-29824_ivanti-epm-remote-code-execution.md) | 高危 | - | Ivanti EPM | ✅ |
 | 2025-08-01 | CVE-2024-29868 | [CVE-2024-29868: Apache StreamPipes <= 0.93.0 - Use of Cryptographically Weak PRNG in Recovery Token Generation](CVE-2024-29868_apache-streampipes-0-93-0-use-of-cryptographically-weak-prng-in-recovery-token-generation.md) | 高危 | - | Apache StreamPipes | ✅ |
-| 2025-08-01 | CVE-2024-29882 | [CVE-2024-29882: HTTP API DOM - XSS on JSONP callback](CVE-2024-29882_http-api-dom-xss-on-jsonp-callback.md) | 高危 | - | - | ✅ |
+| 2025-08-01 | CVE-2024-29882 | [CVE-2024-29882: HTTP API DOM - XSS on JSONP callback](CVE-2024-29882_http-api-dom-xss-on-jsonp-callback.md) | 高危 | - | simple_realtime_server | ✅ |
 | 2025-08-01 | CVE-2024-29889 | [CVE-2024-29889: GLPI 10.0.10-10.0.14 - SQL Injection](CVE-2024-29889_glpi-10-0-10-10-0-14-sql-injection.md) | 高危 | - | GLPI | ✅ |
 | 2025-08-01 | CVE-2024-29895 | [CVE-2024-29895: Cacti cmd_realtime.php - Command Injection](CVE-2024-29895_cacti-cmd-realtime-php-command-injection.md) | 高危 | - | Cacti | ✅ |
 | 2025-08-01 | CVE-2024-29972 | [CVE-2024-29972: Zyxel NAS326 Firmware < V5.21(AAZF.17)C0 - NsaRescueAngel Backdoor Account](CVE-2024-29972_zyxel-nas326-firmware-v5-21-aazf-17-c0-nsarescueangel-backdoor-account.md) | 高危 | - | Zyxel NAS326 Firmware | ✅ |
@@ -7460,32 +7460,32 @@
 | 2026-08-16 | CVE-2024-56064 | [CVE-2024-56064: WP SuperBackup <= 2.3.3 - Unauthenticated Arbitrary File Upload to RCE](CVE-2024-56064_wp-superbackup-2-3-3-unauthenticated-arbitrary-file-upload-to-rce.md) | 高危 | - | WP SuperBackup | ✅ |
 | 2026-08-18 | CVE-2024-57726 | [CVE-2024-57726: SimpleHelp <= 5.5.7 - Privilege Escalation](CVE-2024-57726_simplehelp-5-5-7-privilege-escalation.md) | 高危 | - | SimpleHelp | ✅ |
 | 2026-08-25 | CVE-2024-1708 | [CVE-2024-1708: ConnectWise ScreenConnect <= 23.9.7 - Path Traversal](CVE-2024-1708_connectwise-screenconnect-23-9-7-path-traversal.md) | 高危 | - | ConnectWise ScreenConnect | ✅ |
-| 2026-09-28 | CVE-2024-57728 | [CVE-2024-57728: SimpleHelp <= 5.5.7 - Arbitrary File Upload](CVE-2024-57728_simplehelp-5-5-7-arbitrary-file-upload.md) | 高危 | - | - | ✅ |
+| 2026-09-28 | CVE-2024-57728 | [CVE-2024-57728: SimpleHelp <= 5.5.7 - Arbitrary File Upload](CVE-2024-57728_simplehelp-5-5-7-arbitrary-file-upload.md) | 高危 | - | simplehelp | ✅ |
 | 2026-10-26 | CVE-2024-6648 | [AP Page Builder /modules/appagebuilder/apajax.php 文件读取漏洞（CVE-2024-6648）](CVE-2024-6648_ap-page-builder-modules-appagebuilder-apajax-php-文件读取漏洞-cve-2024-6648.md) | 高危 | 文件读取 | - | — |
-| 2026-11-09 | CVE-2024-56829 | [CVE-2024-56829: Huang Yaoshi Pharmaceutical Management Software - Unrestricted File Upload](CVE-2024-56829_huang-yaoshi-pharmaceutical-management-software-unrestricted-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-11-12 | CVE-2024-6695 | [CVE-2024-6695: Profile Builder <= 3.11.8 - Unauthenticated Privilege Escalation](CVE-2024-6695_profile-builder-3-11-8-unauthenticated-privilege-escalation.md) | 高危 | - | - | ✅ |
+| 2026-11-09 | CVE-2024-56829 | [CVE-2024-56829: Huang Yaoshi Pharmaceutical Management Software - Unrestricted File Upload](CVE-2024-56829_huang-yaoshi-pharmaceutical-management-software-unrestricted-file-upload.md) | 高危 | - | huang_yaoshi | ✅ |
+| 2026-11-12 | CVE-2024-6695 | [CVE-2024-6695: Profile Builder <= 3.11.8 - Unauthenticated Privilege Escalation](CVE-2024-6695_profile-builder-3-11-8-unauthenticated-privilege-escalation.md) | 高危 | - | profile-builder | ✅ |
 | 2026-11-12 | CVE-2024-43144 | [WordPress Cost Calculator Builder 插件 /wp-admin/admin-ajax.php SQL 注入漏洞（CVE-2024-43144）](CVE-2024-43144_wordpress-cost-calculator-builder-插件-wp-admin-admin-ajax-php-sql-注入漏洞-cve-2024-43144.md) | 高危 | SQL注入,盲注 | - | — |
-| 2026-11-16 | CVE-2024-34444 | [CVE-2024-34444: Slider Revolution < 6.7.0 - Unauthenticated Broken Access Control](CVE-2024-34444_slider-revolution-6-7-0-unauthenticated-broken-access-control.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | CVE-2024-56337 | [CVE-2024-56337: Apache Tomcat - Write-Enabled Default Servlet (TOCTOU RCE Exposure)](CVE-2024-56337_apache-tomcat-write-enabled-default-servlet-toctou-rce-exposure.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | CVE-2024-6648 | [CVE-2024-6648: AP Page Builder < 4.0.0 - Unauthenticated Absolute Path Traversal](CVE-2024-6648_ap-page-builder-4-0-0-unauthenticated-absolute-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | CVE-2024-8275 | [CVE-2024-8275: The Events Calendar <= 6.6.4 - SQL Injection](CVE-2024-8275_the-events-calendar-6-6-4-sql-injection.md) | 高危 | - | - | ✅ |
+| 2026-11-16 | CVE-2024-34444 | [CVE-2024-34444: Slider Revolution < 6.7.0 - Unauthenticated Broken Access Control](CVE-2024-34444_slider-revolution-6-7-0-unauthenticated-broken-access-control.md) | 高危 | - | revslider | ✅ |
+| 2026-11-16 | CVE-2024-56337 | [CVE-2024-56337: Apache Tomcat - Write-Enabled Default Servlet (TOCTOU RCE Exposure)](CVE-2024-56337_apache-tomcat-write-enabled-default-servlet-toctou-rce-exposure.md) | 高危 | - | tomcat | ✅ |
+| 2026-11-16 | CVE-2024-6648 | [CVE-2024-6648: AP Page Builder < 4.0.0 - Unauthenticated Absolute Path Traversal](CVE-2024-6648_ap-page-builder-4-0-0-unauthenticated-absolute-path-traversal.md) | 高危 | - | ap_pagebuilder | ✅ |
+| 2026-11-16 | CVE-2024-8275 | [CVE-2024-8275: The Events Calendar <= 6.6.4 - SQL Injection](CVE-2024-8275_the-events-calendar-6-6-4-sql-injection.md) | 高危 | - | the-events-calendar | ✅ |
 | 2026-11-20 | CVE-2024-51378 | [CyberPanel /dns/getresetstatus 命令执行漏洞（CVE-2024-51378）](CVE-2024-51378_cyberpanel-dns-getresetstatus-命令执行漏洞-cve-2024-51378.md) | 高危 | 命令执行 | - | — |
-| 2026-11-29 | CVE-2024-20353 | [CVE-2024-20353: Cisco ASA & FTD - Denial of Service](CVE-2024-20353_cisco-asa-ftd-denial-of-service.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2024-21410 | [CVE-2024-21410: Microsoft Exchange Server - NTLM Relay Privilege Elevation](CVE-2024-21410_microsoft-exchange-server-ntlm-relay-privilege-elevation.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2024-34193 | [CVE-2024-34193: Smanga 3.2.7 - Arbitrary File Read](CVE-2024-34193_smanga-3-2-7-arbitrary-file-read.md) | 高危 | - | - | ✅ |
+| 2026-11-29 | CVE-2024-20353 | [CVE-2024-20353: Cisco ASA & FTD - Denial of Service](CVE-2024-20353_cisco-asa-ftd-denial-of-service.md) | 高危 | - | adaptive_security_appliance_software | ✅ |
+| 2026-11-29 | CVE-2024-21410 | [CVE-2024-21410: Microsoft Exchange Server - NTLM Relay Privilege Elevation](CVE-2024-21410_microsoft-exchange-server-ntlm-relay-privilege-elevation.md) | 高危 | - | exchange_server | ✅ |
+| 2026-11-29 | CVE-2024-34193 | [CVE-2024-34193: Smanga 3.2.7 - Arbitrary File Read](CVE-2024-34193_smanga-3-2-7-arbitrary-file-read.md) | 高危 | - | smanga | ✅ |
 | 2026-11-29 | CVE-2024-5806 | [CVE-2024-5806: Progress MOVEit Transfer - Authentication Bypass](CVE-2024-5806_progress-moveit-transfer-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-10781 | [CVE-2024-10781: Anti-Spam by CleanTalk <= 6.44 - Unauthenticated Arbitrary Plugin Installation](CVE-2024-10781_anti-spam-by-cleantalk-6-44-unauthenticated-arbitrary-plugin-installation.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-13744 | [CVE-2024-13744: Booster for WooCommerce <= 7.2.4 - Unauthenticated Arbitrary File Upload](CVE-2024-13744_booster-for-woocommerce-7-2-4-unauthenticated-arbitrary-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-2087 | [CVE-2024-2087: Brizy Page Builder <= 2.4.43 - Unauthenticated Stored Cross-Site Scripting](CVE-2024-2087_brizy-page-builder-2-4-43-unauthenticated-stored-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-2123 | [CVE-2024-2123: Ultimate Member <= 2.8.3 - Unauthenticated Stored Cross-Site Scripting](CVE-2024-2123_ultimate-member-2-8-3-unauthenticated-stored-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-30265 | [CVE-2024-30265: Collabora Online - File Inclusion](CVE-2024-30265_collabora-online-file-inclusion.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-37228 | [CVE-2024-37228: InstaWP Connect <= 0.1.0.38 - Unauthenticated Arbitrary File Upload](CVE-2024-37228_instawp-connect-0-1-0-38-unauthenticated-arbitrary-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-39205 | [CVE-2024-39205: pyLoad <= 0.5.0b3.dev85 - Remote Code Execution](CVE-2024-39205_pyload-0-5-0b3-dev85-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-42327 | [CVE-2024-42327: Zabbix 6.0.0-6.0.31, 6.4.0-6.4.16, 7.0.0 - Authenticated SQL Injection](CVE-2024-42327_zabbix-6-0-0-6-0-31-6-4-0-6-4-16-7-0-0-authenticated-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-47769 | [CVE-2024-47769: IDURAR ERP CRM < 2.1.0 - Path Traversal](CVE-2024-47769_idurar-erp-crm-2-1-0-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-53504 | [CVE-2024-53504: SiYuan 3.1.11 - SQL Injection via searchHistory](CVE-2024-53504_siyuan-3-1-11-sql-injection-via-searchhistory.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2024-6455 | [CVE-2024-6455: ElementsKit Elementor Addons <= 3.2.0 - Unauthenticated Information Exposure](CVE-2024-6455_elementskit-elementor-addons-3-2-0-unauthenticated-information-exposure.md) | 中危 | - | - | ✅ |
-| 2026-12-08 | CVE-2024-22415 | [CVE-2024-22415: jupyter-lsp - Broken Access Control](CVE-2024-22415_jupyter-lsp-broken-access-control.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2024-32005 | [CVE-2024-32005: NiceGUI < 1.4.21 - Local File Inclusion](CVE-2024-32005_nicegui-1-4-21-local-file-inclusion.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2024-32982 | [CVE-2024-32982: Litestar - Static Files Path Traversal](CVE-2024-32982_litestar-static-files-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2024-53507 | [CVE-2024-53507: SiYuan 3.1.11 - SQL Injection](CVE-2024-53507_siyuan-3-1-11-sql-injection.md) | 高危 | - | - | ✅ |
+| 2026-12-04 | CVE-2024-10781 | [CVE-2024-10781: Anti-Spam by CleanTalk <= 6.44 - Unauthenticated Arbitrary Plugin Installation](CVE-2024-10781_anti-spam-by-cleantalk-6-44-unauthenticated-arbitrary-plugin-installation.md) | 高危 | - | spam_protection\,_anti-spam\,_firewall | ✅ |
+| 2026-12-04 | CVE-2024-13744 | [CVE-2024-13744: Booster for WooCommerce <= 7.2.4 - Unauthenticated Arbitrary File Upload](CVE-2024-13744_booster-for-woocommerce-7-2-4-unauthenticated-arbitrary-file-upload.md) | 高危 | - | booster_for_woocommerce | ✅ |
+| 2026-12-04 | CVE-2024-2087 | [CVE-2024-2087: Brizy Page Builder <= 2.4.43 - Unauthenticated Stored Cross-Site Scripting](CVE-2024-2087_brizy-page-builder-2-4-43-unauthenticated-stored-cross-site-scripting.md) | 高危 | - | brizy | ✅ |
+| 2026-12-04 | CVE-2024-2123 | [CVE-2024-2123: Ultimate Member <= 2.8.3 - Unauthenticated Stored Cross-Site Scripting](CVE-2024-2123_ultimate-member-2-8-3-unauthenticated-stored-cross-site-scripting.md) | 高危 | - | ultimate_member | ✅ |
+| 2026-12-04 | CVE-2024-30265 | [CVE-2024-30265: Collabora Online - File Inclusion](CVE-2024-30265_collabora-online-file-inclusion.md) | 高危 | - | voila | ✅ |
+| 2026-12-04 | CVE-2024-37228 | [CVE-2024-37228: InstaWP Connect <= 0.1.0.38 - Unauthenticated Arbitrary File Upload](CVE-2024-37228_instawp-connect-0-1-0-38-unauthenticated-arbitrary-file-upload.md) | 高危 | - | instawp_connect | ✅ |
+| 2026-12-04 | CVE-2024-39205 | [CVE-2024-39205: pyLoad <= 0.5.0b3.dev85 - Remote Code Execution](CVE-2024-39205_pyload-0-5-0b3-dev85-remote-code-execution.md) | 高危 | - | pyload | ✅ |
+| 2026-12-04 | CVE-2024-42327 | [CVE-2024-42327: Zabbix 6.0.0-6.0.31, 6.4.0-6.4.16, 7.0.0 - Authenticated SQL Injection](CVE-2024-42327_zabbix-6-0-0-6-0-31-6-4-0-6-4-16-7-0-0-authenticated-sql-injection.md) | 高危 | - | zabbix | ✅ |
+| 2026-12-04 | CVE-2024-47769 | [CVE-2024-47769: IDURAR ERP CRM < 2.1.0 - Path Traversal](CVE-2024-47769_idurar-erp-crm-2-1-0-path-traversal.md) | 高危 | - | idurar | ✅ |
+| 2026-12-04 | CVE-2024-53504 | [CVE-2024-53504: SiYuan 3.1.11 - SQL Injection via searchHistory](CVE-2024-53504_siyuan-3-1-11-sql-injection-via-searchhistory.md) | 高危 | - | siyuan | ✅ |
+| 2026-12-04 | CVE-2024-6455 | [CVE-2024-6455: ElementsKit Elementor Addons <= 3.2.0 - Unauthenticated Information Exposure](CVE-2024-6455_elementskit-elementor-addons-3-2-0-unauthenticated-information-exposure.md) | 中危 | - | elementskit | ✅ |
+| 2026-12-08 | CVE-2024-22415 | [CVE-2024-22415: jupyter-lsp - Broken Access Control](CVE-2024-22415_jupyter-lsp-broken-access-control.md) | 高危 | - | language_server_protocol_integration | ✅ |
+| 2026-12-08 | CVE-2024-32005 | [CVE-2024-32005: NiceGUI < 1.4.21 - Local File Inclusion](CVE-2024-32005_nicegui-1-4-21-local-file-inclusion.md) | 高危 | - | nicegui | ✅ |
+| 2026-12-08 | CVE-2024-32982 | [CVE-2024-32982: Litestar - Static Files Path Traversal](CVE-2024-32982_litestar-static-files-path-traversal.md) | 高危 | - | litestar | ✅ |
+| 2026-12-08 | CVE-2024-53507 | [CVE-2024-53507: SiYuan 3.1.11 - SQL Injection](CVE-2024-53507_siyuan-3-1-11-sql-injection.md) | 高危 | - | siyuan | ✅ |

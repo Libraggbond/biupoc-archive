@@ -3,6 +3,7 @@ title: GNU Bash环境变量命令执行漏洞 - HTTP
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: GNU Bash
 published: '2024-03-14'
 poc: Not yet public

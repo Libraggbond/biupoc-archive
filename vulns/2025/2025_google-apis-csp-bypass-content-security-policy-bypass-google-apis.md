@@ -3,6 +3,7 @@ title: 'google-apis-csp-bypass: Content-Security-Policy Bypass - Google APIs'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: google-apis
 published: '2025-08-01'
 poc: Public

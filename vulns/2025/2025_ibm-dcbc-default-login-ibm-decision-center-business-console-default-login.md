@@ -3,6 +3,7 @@ title: 'ibm-dcbc-default-login: IBM Decision Center Business Console - Default L
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IBM Decision Center Business Console
 published: '2025-08-01'
 poc: Public

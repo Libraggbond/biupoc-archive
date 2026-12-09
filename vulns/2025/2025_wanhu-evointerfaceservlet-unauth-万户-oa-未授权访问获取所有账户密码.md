@@ -3,6 +3,7 @@ title: 'wanhu-evointerfaceservlet-unauth: 万户 OA 未授权访问获取所有�
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: 万户OA
 published: '2025-09-01'
 poc: Not yet public

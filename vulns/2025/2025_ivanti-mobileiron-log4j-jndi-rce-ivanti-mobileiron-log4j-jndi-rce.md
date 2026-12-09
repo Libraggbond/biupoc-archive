@@ -3,6 +3,7 @@ title: 'ivanti-mobileiron-log4j-jndi-rce: Ivanti MobileIron Log4J JNDI RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ivanti
 product: Ivanti MobileIron
 published: '2025-08-01'
 poc: Public

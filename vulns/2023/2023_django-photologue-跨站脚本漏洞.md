@@ -3,6 +3,7 @@ title: Django-photologue 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: djangoproject
 product: Django
 published: '2023-02-12'
 poc: Not yet public

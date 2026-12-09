@@ -3,6 +3,7 @@ title: 熊海cms content 模块sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 熊海cms
 published: '2023-07-05'
 poc: Not yet public

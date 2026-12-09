@@ -3,6 +3,7 @@ title: 'beward-ipcamera-disclosure: BEWARD N100 H.264 VGA IP Camera M2.1.6 - Arb
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: BEWARD N100 H.264 VGA IP Camera
 published: '2025-08-01'
 poc: Public

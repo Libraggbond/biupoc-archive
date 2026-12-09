@@ -3,6 +3,7 @@ title: QNAP Qsync Central SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: QNAP Qsync Central
 published: '2025-09-18 18:08:04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ftp-anonymous-login: FTP Anonymous Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ftp anonymous login
 published: '2025-08-01'
 poc: Public

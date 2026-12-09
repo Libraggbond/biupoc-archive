@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台 clusters接口 任意文件上传漏
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2024-08-02'
 poc: Not yet public

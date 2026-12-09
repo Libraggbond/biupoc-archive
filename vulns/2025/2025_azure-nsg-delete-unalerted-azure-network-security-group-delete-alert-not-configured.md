@@ -3,6 +3,7 @@ title: 'azure-nsg-delete-unalerted: Azure Network Security Group Delete Alert No
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Network Security Group
 published: '2025-08-01'
 poc: Public

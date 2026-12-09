@@ -3,6 +3,7 @@ title: Dell EMC Avamar and Integrated Data Protection Appliance Installation Man
 cve: ''
 severity: 高危
 type: 缺少授权
+vendor: ''
 product: Dell EMC Avamar and Integrated Data Protection Appliance Installation Manager
 published: '2018-04-09'
 poc: Not yet public

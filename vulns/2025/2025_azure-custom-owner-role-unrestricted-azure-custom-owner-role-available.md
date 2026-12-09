@@ -3,6 +3,7 @@ title: 'azure-custom-owner-role-unrestricted: Azure Custom Owner Role Available'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Custom
 published: '2025-08-01'
 poc: Public

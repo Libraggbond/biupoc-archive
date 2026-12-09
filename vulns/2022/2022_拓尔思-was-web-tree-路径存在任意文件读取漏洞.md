@@ -3,6 +3,7 @@ title: 拓尔思-WAS /web/tree 路径存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 拓尔思WAS
 published: '2022-08-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft Publisher越界数组索引远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: microsoft
 product: Microsoft Publisher
 published: '2011-12-14'
 poc: Not yet public

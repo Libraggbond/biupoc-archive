@@ -3,6 +3,7 @@ title: 飛騰雲端 HR Portal - Insufficient Session Expiration
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 飛騰雲端HR Portal
 published: ''
 poc: Not yet public

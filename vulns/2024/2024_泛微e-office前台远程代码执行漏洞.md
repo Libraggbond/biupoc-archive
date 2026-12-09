@@ -3,6 +3,7 @@ title: 泛微e-office前台远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 泛微
 product: 泛微eoffice
 published: '2024-09-25'
 poc: Not yet public

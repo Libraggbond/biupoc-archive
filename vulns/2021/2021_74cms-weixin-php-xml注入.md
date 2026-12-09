@@ -3,6 +3,7 @@ title: 74CMS-weixin.php-XML注入
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 74cms
 product: 74CMS
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: '3com-nj2000-default-login: 3COM NJ2000 - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 3COM NJ2000
 published: '2025-08-01'
 poc: Public

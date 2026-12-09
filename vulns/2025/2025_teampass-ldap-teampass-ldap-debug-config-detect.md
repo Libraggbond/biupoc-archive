@@ -3,6 +3,7 @@ title: 'teampass-ldap: Teampass LDAP Debug Config - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: teampass
 product: teampass ldap
 published: '2025-08-01'
 poc: Public

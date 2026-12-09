@@ -3,6 +3,7 @@ title: dzzoffice 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: dzzoffice
 product: dzzoffice
 published: '2021-01-19'
 poc: Not yet public

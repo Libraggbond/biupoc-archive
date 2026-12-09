@@ -3,6 +3,7 @@ title: 九思OA weixin_App 接口XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 九思
 product: 九思OA
 published: '2024-09-09 18:12:53'
 poc: Not yet public

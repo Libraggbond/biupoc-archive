@@ -3,6 +3,7 @@ title: AVTECH 监控产品-验证码绕过导致暴力破解A
 cve: ''
 severity: 低危
 type: 暴力破解
+vendor: ''
 product: AVTECH监控产品
 published: '2021-01-19'
 poc: Not yet public

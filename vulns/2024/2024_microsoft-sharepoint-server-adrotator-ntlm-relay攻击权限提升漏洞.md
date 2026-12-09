@@ -3,6 +3,7 @@ title: Microsoft SharePoint Server AdRotator NTLM Relay攻击权限提升漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Microsoft SharePoint
 published: '2024-02-07'
 poc: Not yet public

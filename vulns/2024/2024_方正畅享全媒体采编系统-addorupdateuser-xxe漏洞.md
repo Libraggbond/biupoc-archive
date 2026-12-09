@@ -3,6 +3,7 @@ title: 方正畅享全媒体采编系统 addOrUpdateUser XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 方正
 product: 方正畅享全媒体采编系统
 published: '2024-11-01 17:22:44'
 poc: Not yet public

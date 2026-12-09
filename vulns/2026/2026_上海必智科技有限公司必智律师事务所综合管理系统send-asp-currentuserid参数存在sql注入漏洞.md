@@ -3,6 +3,7 @@ title: 上海必智科技有限公司必智律师事务所综合管理系统send
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 必智律师事务所综合管理系统
 published: '2026-02-16'
 poc: Not yet public

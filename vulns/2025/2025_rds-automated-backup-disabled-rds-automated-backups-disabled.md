@@ -3,6 +3,7 @@ title: 'rds-automated-backup-disabled: RDS Automated Backups - Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RDS
 published: '2025-08-01'
 poc: Public

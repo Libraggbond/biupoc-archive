@@ -3,6 +3,7 @@ title: 用友网络 NC系统 saveImageServlet/saveXmlToFIleServlet 文件上传�
 cve: ''
 severity: 严重
 type: ''
+vendor: 用友
 product: 用友网络NC系统
 published: '2024-11-05'
 poc: Not yet public

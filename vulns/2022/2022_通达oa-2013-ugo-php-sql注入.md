@@ -3,6 +3,7 @@ title: 通达OA 2013 ugo.php sql注入
 cve: ''
 severity: 高危
 type: sql注入
+vendor: 通达
 product: 通达OA
 published: '2022-01-12'
 poc: Not yet public

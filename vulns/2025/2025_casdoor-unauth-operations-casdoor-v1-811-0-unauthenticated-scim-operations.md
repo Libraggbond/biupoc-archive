@@ -3,6 +3,7 @@ title: 'casdoor-unauth-operations: Casdoor <=v1.811.0 - Unauthenticated SCIM Ope
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: casdoor
 published: '2025-08-01'
 poc: Public

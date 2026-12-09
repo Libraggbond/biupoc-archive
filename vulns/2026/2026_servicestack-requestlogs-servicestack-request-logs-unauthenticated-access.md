@@ -3,6 +3,7 @@ title: 'servicestack-requestlogs: ServiceStack Request Logs - Unauthenticated Ac
 cve: ''
 severity: 高危
 type: ''
+vendor: servicestack
 product: ServiceStack Request Logs
 published: '2026-01-24'
 poc: Public

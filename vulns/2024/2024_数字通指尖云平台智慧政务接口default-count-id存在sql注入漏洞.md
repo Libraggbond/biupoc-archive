@@ -3,6 +3,7 @@ title: 数字通指尖云平台智慧政务接口default/count/id存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 数字通
 published: '2024-07-15'
 poc: Not yet public

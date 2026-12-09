@@ -3,6 +3,7 @@ title: 'pandora-fms-installer: Pandora FMS Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: pandorafms
 product: pandora-fms-installer
 published: '2025-08-01'
 poc: Public

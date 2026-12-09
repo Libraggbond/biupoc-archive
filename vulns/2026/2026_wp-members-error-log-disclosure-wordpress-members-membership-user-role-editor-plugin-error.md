@@ -3,6 +3,7 @@ title: 'wp-members-error-log-disclosure: WordPress Members / Membership & User R
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WordPress
 published: '2026-01-08'
 poc: Public

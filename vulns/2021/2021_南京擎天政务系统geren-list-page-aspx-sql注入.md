@@ -3,6 +3,7 @@ title: 南京擎天政务系统geren_list_page.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 南京擎天政务系统
 published: '2021-01-19'
 poc: Not yet public

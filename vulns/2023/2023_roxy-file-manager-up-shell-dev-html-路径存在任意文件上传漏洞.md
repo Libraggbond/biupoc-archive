@@ -3,6 +3,7 @@ title: Roxy File Manager Up Shell /dev.html 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Roxy File Manager
 published: '2023-03-13'
 poc: Not yet public

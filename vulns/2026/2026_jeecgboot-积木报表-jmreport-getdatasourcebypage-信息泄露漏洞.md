@@ -3,6 +3,7 @@ title: JeecgBoot 积木报表 /jmreport/getDataSourceByPage 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: jeecg
 product: JeecgBoot
 published: '2026-07-20'
 poc: Not yet public

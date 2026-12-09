@@ -3,6 +3,7 @@ title: 'azure-nsg-mssql-unrestricted: Unrestricted MS SQL Server Access in Azure
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Network Security Groups
 published: '2025-08-01'
 poc: Public

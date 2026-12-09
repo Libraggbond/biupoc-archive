@@ -3,6 +3,7 @@ title: 真内控国产化平台 getForm存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 真内控国产化平台
 published: '2025-09-05'
 poc: Not yet public

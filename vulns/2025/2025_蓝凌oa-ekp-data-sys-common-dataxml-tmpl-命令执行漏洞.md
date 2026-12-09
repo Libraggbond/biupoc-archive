@@ -3,6 +3,7 @@ title: 蓝凌OA /ekp/data/sys-common/dataxml.tmpl 命令执行漏洞
 cve: ''
 severity: 严重
 type: AI,HW-2025,命令执行
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2025-07-03'
 poc: Not yet public

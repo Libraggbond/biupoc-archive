@@ -3,6 +3,7 @@ title: Adobe Acrobat Reader DC 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: adobe
 product: Reader
 published: '2024-12-21'
 poc: Not yet public

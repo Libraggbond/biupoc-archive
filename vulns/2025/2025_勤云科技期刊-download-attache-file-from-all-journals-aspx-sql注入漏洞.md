@@ -3,6 +3,7 @@ title: 勤云科技期刊 download_attache_file_from_all_journals.aspx SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 勤云科技
 published: '2025-07-23 17:35:55'
 poc: Not yet public

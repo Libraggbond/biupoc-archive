@@ -3,6 +3,7 @@ title: Online Book Store任意文件上传导致RCE
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: Online Book Store
 published: '2021-10-22'
 poc: Not yet public

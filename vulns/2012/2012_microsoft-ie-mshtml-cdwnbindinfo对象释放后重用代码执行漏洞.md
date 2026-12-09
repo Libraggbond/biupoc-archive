@@ -3,6 +3,7 @@ title: Microsoft IE mshtml!CDwnBindInfo对象释放后重用代码执行漏洞
 cve: ''
 severity: 高危
 type: 资源管理不当
+vendor: microsoft
 product: windows_vista
 published: '2012-12-31'
 poc: Not yet public

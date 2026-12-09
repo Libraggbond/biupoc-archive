@@ -3,6 +3,7 @@ title: Node-Tar Node-Tar 未授权 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载/读取
+vendor: ''
 product: Node-Tar
 published: '2026-01-22'
 poc: Not yet public

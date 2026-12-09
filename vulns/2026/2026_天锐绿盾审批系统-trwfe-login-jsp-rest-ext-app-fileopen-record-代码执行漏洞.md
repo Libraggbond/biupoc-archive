@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 /trwfe/login.jsp/../rest/ext/app/fileopen/record
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2026-03-27'
 poc: Public

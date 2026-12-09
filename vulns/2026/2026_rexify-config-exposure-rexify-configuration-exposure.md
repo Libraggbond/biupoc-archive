@@ -3,6 +3,7 @@ title: 'rexify-config-exposure: Rexify Configuration - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Rexify
 published: '2026-01-08'
 poc: Public

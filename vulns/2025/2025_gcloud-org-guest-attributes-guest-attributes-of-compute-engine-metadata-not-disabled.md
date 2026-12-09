@@ -3,6 +3,7 @@ title: 'gcloud-org-guest-attributes: Guest Attributes of Compute Engine Metadata
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-org-guest-attributes
 published: '2025-08-01'
 poc: Public

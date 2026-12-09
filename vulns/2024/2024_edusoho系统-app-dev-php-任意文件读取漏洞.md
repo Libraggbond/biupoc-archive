@@ -3,6 +3,7 @@ title: EduSoho系统 app_dev.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: EduSoho
 published: '2024-03-31'
 poc: Not yet public

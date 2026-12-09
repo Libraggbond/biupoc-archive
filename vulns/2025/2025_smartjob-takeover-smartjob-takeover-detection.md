@@ -3,6 +3,7 @@ title: 'smartjob-takeover: Smartjob Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Smartjob
 published: '2025-08-01'
 poc: Public

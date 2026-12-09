@@ -3,6 +3,7 @@ title: 迪普DPTech-VPN任意文件读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 迪普DPTech VPN
 published: '2024-10-15'
 poc: Not yet public

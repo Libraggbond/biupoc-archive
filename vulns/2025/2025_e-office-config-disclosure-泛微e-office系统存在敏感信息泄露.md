@@ -3,6 +3,7 @@ title: 'e-office-config-disclosure: 泛微e-office系统存在敏感信息泄露
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: e office
 published: '2025-08-01'
 poc: Public

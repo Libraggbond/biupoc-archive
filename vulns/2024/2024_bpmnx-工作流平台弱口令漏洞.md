@@ -3,6 +3,7 @@ title: BPMNX-工作流平台弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: BPMNX
 published: '2024-12-13'
 poc: Not yet public

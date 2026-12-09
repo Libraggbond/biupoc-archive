@@ -3,6 +3,7 @@ title: 申瓯通信-在线录音管理系统 /main/download 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 申瓯通信
 published: '2024-06-21'
 poc: Not yet public

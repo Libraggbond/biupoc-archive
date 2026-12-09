@@ -3,6 +3,7 @@ title: 泛微 E-Cology ognl 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微E-Cology
 published: '2025-10-17'
 poc: Not yet public

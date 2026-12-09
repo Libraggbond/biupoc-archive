@@ -3,6 +3,7 @@ title: 'uvdesk-install: UVDesk Installation Wizard'
 cve: ''
 severity: 高危
 type: ''
+vendor: webkul
 product: uvdesk install
 published: '2025-08-01'
 poc: Public

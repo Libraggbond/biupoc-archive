@@ -3,6 +3,7 @@ title: 大华ICC智能物联综合管理平台 ars_list 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华ICC智能物联综合管理平台
 published: '2025-12-18'
 poc: Public

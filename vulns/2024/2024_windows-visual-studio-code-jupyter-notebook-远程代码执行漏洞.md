@@ -3,6 +3,7 @@ title: Windows Visual Studio Code Jupyter Notebook 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: jupyter
 product: Jupyter Notebook
 published: '2024-02-22'
 poc: Not yet public

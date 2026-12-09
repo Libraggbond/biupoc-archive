@@ -3,6 +3,7 @@ title: 74cmsSE index.php 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 74cms
 product: 74cmsSE
 published: '2024-07-18'
 poc: Not yet public

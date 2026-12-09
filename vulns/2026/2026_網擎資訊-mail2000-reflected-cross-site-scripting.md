@@ -3,6 +3,7 @@ title: 網擎資訊｜Mail2000 - Reflected Cross-site Scripting
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-11-27'
 poc: Not yet public

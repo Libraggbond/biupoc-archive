@@ -3,6 +3,7 @@ title: EsafeNet CDG 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: esafenet
 product: EsafeNet CDG
 published: '2025-03-06'
 poc: Not yet public

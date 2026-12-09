@@ -3,6 +3,7 @@ title: 'samsung-wea453e-rce: Samsung Wea453e RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: samsung-wea453e-rce
 published: '2025-09-01'
 poc: Not yet public

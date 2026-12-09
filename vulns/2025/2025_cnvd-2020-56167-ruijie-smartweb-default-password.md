@@ -3,6 +3,7 @@ title: 'CNVD-2020-56167: Ruijie Smartweb - Default Password'
 cve: ''
 severity: 低危
 type: ''
+vendor: 锐捷
 product: Ruijie Smartweb
 published: '2025-08-01'
 poc: Public

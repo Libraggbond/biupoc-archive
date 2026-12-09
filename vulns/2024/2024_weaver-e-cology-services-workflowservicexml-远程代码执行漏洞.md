@@ -3,6 +3,7 @@ title: Weaver e-cology /services/WorkflowServiceXml 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: weaver
 product: Weaver e-cology
 published: '2024-07-10'
 poc: Not yet public

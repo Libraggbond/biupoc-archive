@@ -3,6 +3,7 @@ title: Keras 编码解码不当漏洞 可导致任意文件读取
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Keras
 published: '2025-10-30'
 poc: Not yet public

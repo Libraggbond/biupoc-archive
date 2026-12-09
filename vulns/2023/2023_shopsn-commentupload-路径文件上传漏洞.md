@@ -3,6 +3,7 @@ title: ShopsN commentUpload 路径文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: ShopsN
 published: '2023-09-22'
 poc: Not yet public

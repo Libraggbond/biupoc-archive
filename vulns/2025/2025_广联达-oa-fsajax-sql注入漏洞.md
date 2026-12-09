@@ -3,6 +3,7 @@ title: 广联达-OA FsAjax SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 广联达
 product: 广联达OA
 published: '2025-02-10'
 poc: Not yet public

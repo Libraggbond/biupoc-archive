@@ -3,6 +3,7 @@ title: 用友-U8-Cloud esnserver 接口存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-10-15 14:24:17'
 poc: Not yet public

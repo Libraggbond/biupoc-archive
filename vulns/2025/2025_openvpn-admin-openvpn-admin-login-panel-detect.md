@@ -3,6 +3,7 @@ title: 'openvpn-admin: OpenVPN Admin Login Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: openvpn-admin
 published: '2025-08-01'
 poc: Public

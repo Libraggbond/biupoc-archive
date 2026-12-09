@@ -3,6 +3,7 @@ title: 'opensearch-dashboard-default-login: OpenSearch Dashboard - Default Login
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OpenSearch Dashboard
 published: '2025-08-01'
 poc: Public

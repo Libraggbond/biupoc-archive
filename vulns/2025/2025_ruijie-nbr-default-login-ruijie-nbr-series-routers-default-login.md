@@ -3,6 +3,7 @@ title: 'ruijie-nbr-default-login: Ruijie NBR Series Routers - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: ruijie-nbr
 published: '2025-08-01'
 poc: Public

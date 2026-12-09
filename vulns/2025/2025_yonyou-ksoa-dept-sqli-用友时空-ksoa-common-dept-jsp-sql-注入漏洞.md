@@ -3,6 +3,7 @@ title: 'yonyou-ksoa-dept-sqli: 用友时空 KSOA common/dept.jsp SQL 注入漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友时空KSOA
 published: '2025-08-01'
 poc: Public

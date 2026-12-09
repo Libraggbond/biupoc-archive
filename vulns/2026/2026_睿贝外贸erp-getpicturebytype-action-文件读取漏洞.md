@@ -3,6 +3,7 @@ title: 睿贝外贸ERP /getPictureByType.action 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: ''
 published: '2026-11-12'
 poc: Not yet public

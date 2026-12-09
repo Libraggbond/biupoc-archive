@@ -3,6 +3,7 @@ title: 'tomcat-stacktraces: Tomcat Stack Traces Enabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: tomcatstacktraces
 published: '2025-08-01'
 poc: Public

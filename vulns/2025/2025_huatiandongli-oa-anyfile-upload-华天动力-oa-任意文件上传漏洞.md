@@ -3,6 +3,7 @@ title: 'huatiandongli-oa-anyfile-upload: 华天动力 OA 任意文件上传漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 华天动力
 product: 华天动力OA
 published: '2025-08-01'
 poc: Public

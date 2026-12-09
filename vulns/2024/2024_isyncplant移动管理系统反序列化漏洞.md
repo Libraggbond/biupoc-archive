@@ -3,6 +3,7 @@ title: iSyncPlant移动管理系统反序列化漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: ''
 product: iSyncPlant
 published: '2024-07-17'
 poc: Not yet public

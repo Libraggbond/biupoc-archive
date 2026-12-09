@@ -3,6 +3,7 @@ title: 天问物业ERP系统UEditor编辑器存在前台任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 天问
 product: 天问物业ERP系统
 published: '2024-02-02'
 poc: Not yet public

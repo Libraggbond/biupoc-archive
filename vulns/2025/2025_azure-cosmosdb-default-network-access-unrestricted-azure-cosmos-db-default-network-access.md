@@ -3,6 +3,7 @@ title: 'azure-cosmosdb-default-network-access-unrestricted: Azure Cosmos DB Defa
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Cosmos DB
 published: '2025-08-01'
 poc: Public

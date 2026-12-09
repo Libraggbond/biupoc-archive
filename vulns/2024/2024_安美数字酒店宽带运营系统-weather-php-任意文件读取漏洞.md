@@ -3,6 +3,7 @@ title: 安美数字酒店宽带运营系统 weather.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 安美数字酒店宽带运营系统
 published: '2024-08-12'
 poc: Not yet public

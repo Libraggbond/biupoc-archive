@@ -3,6 +3,7 @@ title: 瑞友天翼应用虚拟化系统 appdel SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 瑞友天翼
 product: 瑞友天翼应用虚拟化系统
 published: '2024-06-06'
 poc: Not yet public

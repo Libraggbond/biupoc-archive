@@ -3,6 +3,7 @@ title: 'blogger-api-csp-bypass: Content-Security-Policy Bypass - Blogger API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: blogger-api
 published: '2025-08-01'
 poc: Public

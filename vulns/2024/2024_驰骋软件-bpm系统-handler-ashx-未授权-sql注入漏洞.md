@@ -3,6 +3,7 @@ title: 驰骋软件 BPM系统 Handler.ashx 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 驰骋软件BPM系统
 published: '2024-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 深信服上网优化管理系统 catjs.php 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 深信服
 product: 深信服上网优化管理系统
 published: '2024-06-21'
 poc: Not yet public

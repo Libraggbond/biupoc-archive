@@ -3,6 +3,7 @@ title: 'casbin-get-users-account-password-disclosure: Casbin get-users 账号密
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Casbin
 published: '2025-08-01'
 poc: Public

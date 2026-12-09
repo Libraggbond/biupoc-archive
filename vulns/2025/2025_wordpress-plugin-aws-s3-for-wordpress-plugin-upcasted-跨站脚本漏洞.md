@@ -3,6 +3,7 @@ title: WordPress plugin AWS S3 for WordPress Plugin – Upcasted 跨站脚本漏
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: AWS
 published: '2025-02-19'
 poc: Not yet public

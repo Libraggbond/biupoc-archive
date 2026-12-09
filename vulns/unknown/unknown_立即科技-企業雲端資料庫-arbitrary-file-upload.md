@@ -3,6 +3,7 @@ title: 立即科技｜企業雲端資料庫 - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 立即科技
 published: ''
 poc: Not yet public

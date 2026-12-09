@@ -3,6 +3,7 @@ title: D-Link DSL-2750B OS命令注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: dlink
 product: D-Link
 published: '2024-02-22'
 poc: Not yet public

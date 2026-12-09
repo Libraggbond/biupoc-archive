@@ -3,6 +3,7 @@ title: IBM TXSeries for Multiplatforms 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM TXSeries for Multiplatforms
 published: '2025-04-05'
 poc: Not yet public

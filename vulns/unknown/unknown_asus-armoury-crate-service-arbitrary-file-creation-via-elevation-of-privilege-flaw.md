@@ -5,6 +5,7 @@ title: 'ASUS Armoury Crate Service - Arbitrary File Creation via Elevation of Pr
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS Armoury Crate Service
 published: ''
 poc: Not yet public

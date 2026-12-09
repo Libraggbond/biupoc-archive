@@ -3,6 +3,7 @@ title: Visual Mining NetCharts Server 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: Visual Mining NetCharts Server
 published: '2020-01-04'
 poc: Not yet public

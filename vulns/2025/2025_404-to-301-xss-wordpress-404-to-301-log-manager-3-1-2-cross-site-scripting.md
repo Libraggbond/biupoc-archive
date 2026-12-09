@@ -3,6 +3,7 @@ title: '404-to-301-xss: WordPress 404 to 301 Log Manager <3.1.2 - Cross-Site Scr
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2025-08-01'
 poc: Public

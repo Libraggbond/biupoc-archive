@@ -3,6 +3,7 @@ title: 'seeyon-ajax-unauthorized-access: seeyon ajax 未经授权访问'
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: seeyon ajax
 published: '2025-08-01'
 poc: Public

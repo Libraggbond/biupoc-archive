@@ -3,6 +3,7 @@ title: Davinci存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Davinci
 published: '2023-12-14'
 poc: Not yet public

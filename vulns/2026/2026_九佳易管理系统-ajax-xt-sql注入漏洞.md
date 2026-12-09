@@ -3,6 +3,7 @@ title: 九佳易管理系统 Ajax_XT SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 九佳易管理系统Ajax XT
 published: '2026-02-28'
 poc: Not yet public

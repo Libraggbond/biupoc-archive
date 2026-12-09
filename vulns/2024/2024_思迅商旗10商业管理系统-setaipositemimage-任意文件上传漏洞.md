@@ -3,6 +3,7 @@ title: 思迅商旗10商业管理系统 SetAiPosItemImage 任意文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 思迅商旗10
 published: '2024-05-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ivanti Avalanche Web 文件服务器不安全反序列化漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2024-02-07'
 poc: Not yet public

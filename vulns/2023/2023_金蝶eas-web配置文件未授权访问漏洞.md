@@ -3,6 +3,7 @@ title: 金蝶EAS Web配置文件未授权访问漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 金蝶
 product: 金蝶EAS
 published: '2023-03-14'
 poc: Not yet public

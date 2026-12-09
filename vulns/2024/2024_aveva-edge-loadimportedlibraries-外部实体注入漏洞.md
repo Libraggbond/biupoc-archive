@@ -3,6 +3,7 @@ title: AVEVA Edge LoadImportedLibraries 外部实体注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: AVEVA Edge
 published: '2024-02-22'
 poc: Not yet public

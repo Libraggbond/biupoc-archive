@@ -3,6 +3,7 @@ title: WVP视频平台 push list 未授权访问漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: WVP视频平台
 published: '2024-07-29'
 poc: Not yet public

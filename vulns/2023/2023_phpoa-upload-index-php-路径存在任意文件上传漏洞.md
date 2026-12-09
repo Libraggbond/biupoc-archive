@@ -3,6 +3,7 @@ title: PHPOA upload/index.php 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: php
 product: PHP
 published: '2023-03-14'
 poc: Not yet public

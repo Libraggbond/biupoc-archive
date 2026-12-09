@@ -3,6 +3,7 @@ title: LiveBOS /feed/UploadFile.do;.js.jsp 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2024,两高一弱
+vendor: ''
 product: LiveBOS
 published: '2024-08-05'
 poc: Not yet public

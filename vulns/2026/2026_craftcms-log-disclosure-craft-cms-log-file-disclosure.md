@@ -3,6 +3,7 @@ title: 'craftcms-log-disclosure: Craft CMS - Log File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: craftcms
 product: Craft CMS
 published: '2026-01-27'
 poc: Public

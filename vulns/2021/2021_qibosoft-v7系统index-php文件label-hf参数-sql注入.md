@@ -3,6 +3,7 @@ title: qibosoft-v7系统index.php文件label_hf参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: qibosoft
 published: '2021-01-19'
 poc: Not yet public

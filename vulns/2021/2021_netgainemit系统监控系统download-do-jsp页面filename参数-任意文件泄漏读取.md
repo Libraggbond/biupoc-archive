@@ -3,6 +3,7 @@ title: NetGainEMIT系统监控系统download_do.jsp页面filename参数-任意�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: NetGainEMIT
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金蝶EAS /pdfViewLocal.jsp 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取,两高一弱
+vendor: 金蝶
 product: 金蝶EAS
 published: '2024-08-16'
 poc: Not yet public

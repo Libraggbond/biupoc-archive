@@ -3,6 +3,7 @@ title: 泛微 E-office10 schema_mysql 敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: oracle
 product: 泛微Eoffice10
 published: '2024-08-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'acti-video-read-file: ACTI 视频监控 images 任意文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ACTI视频监控images
 published: '2025-08-01'
 poc: Public

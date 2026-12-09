@@ -3,6 +3,7 @@ title: 'maccms-rce: Maccms RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: maccms
 product: Maccms
 published: '2025-08-01'
 poc: Public

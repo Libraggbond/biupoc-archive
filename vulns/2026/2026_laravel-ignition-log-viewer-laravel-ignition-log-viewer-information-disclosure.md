@@ -3,6 +3,7 @@ title: 'laravel-ignition-log-viewer: Laravel Ignition - Log Viewer Information D
 cve: ''
 severity: 中危
 type: ''
+vendor: laravel
 product: laravel-ignition-log-viewer
 published: '2026-06-17'
 poc: Public

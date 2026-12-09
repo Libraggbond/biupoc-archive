@@ -3,6 +3,7 @@ title: 'yonyou-u9-patchfile-upload: Yonyou U9 PatchFile.asmx - Unauthenticated A
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2025-12-02'
 poc: Public

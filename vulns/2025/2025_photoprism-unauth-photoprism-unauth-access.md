@@ -3,6 +3,7 @@ title: 'photoprism-unauth: PhotoPrism - Unauth Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: photoprism
 product: PhotoPrism
 published: '2025-08-01'
 poc: Public

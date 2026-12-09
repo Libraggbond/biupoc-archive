@@ -3,6 +3,7 @@ title: PlantUML 访问控制错误漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: ''
 product: plantuml
 published: '2023-06-27'
 poc: Not yet public

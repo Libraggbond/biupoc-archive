@@ -3,6 +3,7 @@ title: 建文工程项目管理软件 BusinessManger.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 建文工程项目管理软件BusinessManager
 published: '2024-03-14'
 poc: Not yet public

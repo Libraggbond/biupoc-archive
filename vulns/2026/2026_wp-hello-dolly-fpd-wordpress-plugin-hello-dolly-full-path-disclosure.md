@@ -3,6 +3,7 @@ title: 'wp-hello-dolly-fpd: WordPress Plugin Hello Dolly - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2026-01-08'
 poc: Public

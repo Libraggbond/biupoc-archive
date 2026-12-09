@@ -3,6 +3,7 @@ title: Microsoft SharePoint Workflow IsGoodWorkflowCore 不安全的反序列化
 cve: ''
 severity: 高危
 type: Other
+vendor: microsoft
 product: Microsoft SharePoint
 published: '2024-02-22'
 poc: Not yet public

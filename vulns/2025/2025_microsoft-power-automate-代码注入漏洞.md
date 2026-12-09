@@ -3,6 +3,7 @@ title: Microsoft Power Automate 代码注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft Power Automate
 published: '2025-01-16'
 poc: Not yet public

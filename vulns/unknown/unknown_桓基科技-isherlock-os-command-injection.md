@@ -3,6 +3,7 @@ title: 桓基科技 iSherlock - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 桓基科技iSherlock
 published: ''
 poc: Not yet public

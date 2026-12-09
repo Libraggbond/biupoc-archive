@@ -3,6 +3,7 @@ title: SAP Netweaver 未授权 反序列化漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: SAP Netweaver
 published: '2025-09-11'
 poc: Not yet public

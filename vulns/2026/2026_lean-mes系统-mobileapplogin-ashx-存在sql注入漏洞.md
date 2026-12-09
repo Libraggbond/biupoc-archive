@@ -3,6 +3,7 @@ title: LEAN MES系统 MobileAppLogin.ashx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: LEAN MES系统
 published: '2026-03-26'
 poc: Not yet public

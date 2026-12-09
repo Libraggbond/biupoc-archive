@@ -3,6 +3,7 @@ title: 安科瑞环保用电监管云平台 ReflashMap 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 安科瑞环保用电监管云平台
 published: '2025-08-25'
 poc: Not yet public

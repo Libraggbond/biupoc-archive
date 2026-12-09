@@ -3,6 +3,7 @@ title: 用友NC importExcelTemplate 任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 用友
 product: 用友NC
 published: '2025-08-15'
 poc: Public

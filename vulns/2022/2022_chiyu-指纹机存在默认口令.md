@@ -3,6 +3,7 @@ title: CHIYU 指纹机存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: CHIYU指纹机
 published: '2022-08-15'
 poc: Not yet public

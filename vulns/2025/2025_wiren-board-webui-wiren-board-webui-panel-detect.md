@@ -3,6 +3,7 @@ title: 'wiren-board-webui: Wiren Board WebUI Panel - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Wiren Board WebUI
 published: '2025-08-01'
 poc: Public

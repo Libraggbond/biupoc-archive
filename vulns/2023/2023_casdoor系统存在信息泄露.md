@@ -3,6 +3,7 @@ title: Casdoor系统存在信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: Casdoor
 published: '2023-11-03'
 poc: Not yet public

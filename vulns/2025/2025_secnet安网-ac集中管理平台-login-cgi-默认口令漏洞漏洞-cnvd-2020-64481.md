@@ -3,6 +3,7 @@ title: Secnet安网 AC集中管理平台 /login.cgi 默认口令漏洞漏洞（C
 cve: ''
 severity: 中危
 type: 默认口令,AI,两高一弱
+vendor: ''
 product: Secnet安网AC集中管理平台
 published: '2025-03-14'
 poc: Not yet public

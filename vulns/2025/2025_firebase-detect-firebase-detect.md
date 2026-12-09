@@ -3,6 +3,7 @@ title: 'firebase-detect: firebase detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: firebase-detect
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'wp-migrate-db-fpd: WordPress WP Migrate DB - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress WP Migrate DB
 published: '2026-01-08'
 poc: Public

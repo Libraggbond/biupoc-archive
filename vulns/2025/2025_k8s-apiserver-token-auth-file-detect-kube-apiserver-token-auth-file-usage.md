@@ -3,6 +3,7 @@ title: 'k8s-apiserver-token-auth-file: Detect kube-apiserver --token-auth-file u
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: k8s kube-apiserver
 published: '2025-08-01'
 poc: Public

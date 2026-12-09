@@ -3,6 +3,7 @@ title: WordPress Plugin WordPress Automatic 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: wordpress
 product: wordpress_automatic_plugin
 published: '2023-06-07'
 poc: Not yet public

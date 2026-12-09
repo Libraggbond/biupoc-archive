@@ -3,6 +3,7 @@ title: 'tongda-v11-session-disclosure-login-bypass: 通达OA v11.5 logincheck_co
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA
 published: '2025-08-01'
 poc: Public

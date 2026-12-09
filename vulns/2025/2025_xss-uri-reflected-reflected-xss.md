@@ -3,6 +3,7 @@ title: 'xss-uri-reflected: Reflected XSS'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: xss-uri-reflected
 published: '2025-11-07'
 poc: Public

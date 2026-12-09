@@ -3,6 +3,7 @@ title: Ruby on Rails远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Ruby
 published: '2013-02-13'
 poc: Not yet public

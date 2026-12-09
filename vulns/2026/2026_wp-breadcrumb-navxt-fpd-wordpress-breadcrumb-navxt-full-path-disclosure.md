@@ -3,6 +3,7 @@ title: 'wp-breadcrumb-navxt-fpd: WordPress Breadcrumb NavXT - Full Path Disclosu
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Breadcrumb NavXT
 published: '2026-01-24'
 poc: Public

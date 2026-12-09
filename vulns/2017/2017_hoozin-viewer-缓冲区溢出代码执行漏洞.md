@@ -3,6 +3,7 @@ title: hoozin_viewer 缓冲区溢出代码执行漏洞
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: ''
 product: hoozin_viewer
 published: '2017-04-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Netgear 路由器-口令读取
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: netgear
 product: Netgear
 published: '2021-01-19'
 poc: Not yet public

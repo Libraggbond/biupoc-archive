@@ -3,6 +3,7 @@ title: TOTOLINK Port 参数命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: totolink
 product: TOTOLINK
 published: '2024-04-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 多种路由器通用组件webproc-任意文件读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: webproc
 published: '2021-01-19'
 poc: Not yet public

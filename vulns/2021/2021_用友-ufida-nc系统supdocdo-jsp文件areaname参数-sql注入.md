@@ -3,6 +3,7 @@ title: 用友-UFIDA-NC系统SupdocDo.jsp文件areaname参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 用友
 product: 用友UFIDA NC
 published: '2021-01-19'
 poc: Not yet public

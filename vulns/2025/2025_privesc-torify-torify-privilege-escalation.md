@@ -3,6 +3,7 @@ title: 'privesc-torify: Torify - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Torify
 published: '2025-08-01'
 poc: Public

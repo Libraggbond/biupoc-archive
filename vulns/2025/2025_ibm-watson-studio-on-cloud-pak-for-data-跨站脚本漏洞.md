@@ -3,6 +3,7 @@ title: IBM Watson Studio on Cloud Pak for Data 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM Watson Studio on Cloud Pak for Data
 published: '2025-08-29 21:24:11'
 poc: Not yet public

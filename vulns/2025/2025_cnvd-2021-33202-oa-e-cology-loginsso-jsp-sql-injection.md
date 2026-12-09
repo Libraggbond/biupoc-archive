@@ -3,6 +3,7 @@ title: 'CNVD-2021-33202: OA E-Cology LoginSSO.jsp - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: OA E-Cology
 published: '2025-08-01'
 poc: Public

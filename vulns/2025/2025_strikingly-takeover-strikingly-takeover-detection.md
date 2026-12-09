@@ -3,6 +3,7 @@ title: 'strikingly-takeover: Strikingly Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Strikingly
 published: '2025-08-01'
 poc: Public

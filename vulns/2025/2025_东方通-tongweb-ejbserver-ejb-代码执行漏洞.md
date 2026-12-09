@@ -3,6 +3,7 @@ title: 东方通 TongWeb /ejbserver/ejb 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 东方通
 product: 东方通TongWeb
 published: '2025-11-26'
 poc: Not yet public

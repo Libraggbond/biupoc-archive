@@ -3,6 +3,7 @@ title: Simple Online Bidding System SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Simple Online Bidding System
 published: '2024-08-17'
 poc: Not yet public

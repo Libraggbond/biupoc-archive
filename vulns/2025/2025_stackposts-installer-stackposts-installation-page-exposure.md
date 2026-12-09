@@ -3,6 +3,7 @@ title: 'stackposts-installer: StackPosts Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: stackposts-installer
 published: '2025-08-01'
 poc: Public

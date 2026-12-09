@@ -3,6 +3,7 @@ title: EyouCms 存在后台代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: eyoucms
 product: EyouCms
 published: '2024-09-30'
 poc: Not yet public

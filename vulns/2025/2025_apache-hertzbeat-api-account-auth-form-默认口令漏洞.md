@@ -3,6 +3,7 @@ title: Apache HertzBeat /api/account/auth/form 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令,AI
+vendor: apache
 product: Apache HertzBeat
 published: '2025-03-21'
 poc: Not yet public

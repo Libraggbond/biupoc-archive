@@ -3,6 +3,7 @@ title: 'vugex-source-detect: Vugex Framework Source Code - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: vugex-source-detect
 published: '2025-08-01'
 poc: Public

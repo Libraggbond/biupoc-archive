@@ -3,6 +3,7 @@ title: 新三板业务综合管理系统 /weboffice/OfficeServer.jsp 任意文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 新三板业务综合管理系统
 published: '2024-05-08'
 poc: Not yet public

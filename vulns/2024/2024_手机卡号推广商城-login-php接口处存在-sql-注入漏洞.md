@@ -3,6 +3,7 @@ title: 手机卡号推广商城 login.php接口处存在 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 手机卡号推广商城
 published: '2024-04-23'
 poc: Not yet public

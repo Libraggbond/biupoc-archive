@@ -3,6 +3,7 @@ title: Bastian Allgeier Kirby 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Bastian Allgeier Kirby
 published: '2015-11-20'
 poc: Not yet public

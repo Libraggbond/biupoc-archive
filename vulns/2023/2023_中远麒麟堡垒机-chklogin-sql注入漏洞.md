@@ -3,6 +3,7 @@ title: 中远麒麟堡垒机 chklogin SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 中远麒麟堡垒机
 published: '2023-12-25'
 poc: Not yet public

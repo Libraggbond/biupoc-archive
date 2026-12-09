@@ -3,6 +3,7 @@ title: 'wordpress-db-repair: Wordpress DB Repair Exposed'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: wordress db repair
 published: '2025-08-01'
 poc: Public

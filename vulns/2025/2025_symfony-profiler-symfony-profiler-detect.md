@@ -3,6 +3,7 @@ title: 'symfony-profiler: Symfony Profiler - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: sensiolabs
 product: symfony profiler
 published: '2025-08-01'
 poc: Public

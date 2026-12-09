@@ -3,6 +3,7 @@ title: 金慧综合管理信息系统SystemName参数存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金慧综合管理信息系统
 published: '2026-01-13'
 poc: Not yet public

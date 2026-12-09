@@ -3,6 +3,7 @@ title: Nexus-Repository swagger.json 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Nexus-Repository
 published: '2025-05-22'
 poc: Not yet public

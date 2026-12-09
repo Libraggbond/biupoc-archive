@@ -3,6 +3,7 @@ title: Aquatronica Control System 存在密码泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: Aquatronica Control System
 published: '2025-01-22'
 poc: Not yet public

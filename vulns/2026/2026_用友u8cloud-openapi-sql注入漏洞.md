@@ -3,6 +3,7 @@ title: 用友U8Cloud openapi SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8cloud
 published: '2026-02-03'
 poc: Public

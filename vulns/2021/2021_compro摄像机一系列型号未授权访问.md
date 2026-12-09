@@ -3,6 +3,7 @@ title: Compro摄像机一系列型号未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Compro
 published: '2021-09-07'
 poc: Not yet public

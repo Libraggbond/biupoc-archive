@@ -3,6 +3,7 @@ title: JeecgBoot积木报表getDataSourceByPage接口存在敏感信息泄露漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: jeecg
 product: JeecgBoot积木报表
 published: '2026-01-09'
 poc: Not yet public

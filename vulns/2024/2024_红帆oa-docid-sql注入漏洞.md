@@ -3,6 +3,7 @@ title: 红帆OA docid SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 红帆
 product: 红帆OA
 published: '2024-03-07'
 poc: Not yet public

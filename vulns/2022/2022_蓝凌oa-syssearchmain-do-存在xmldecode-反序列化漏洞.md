@@ -3,6 +3,7 @@ title: 蓝凌OA sysSearchMain.do 存在XMLDecode 反序列化漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: landray
 product: 蓝凌EKP
 published: '2022-04-26'
 poc: Not yet public

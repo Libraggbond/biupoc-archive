@@ -3,6 +3,7 @@ title: 'avtech-auth-bypass: AVTECH Video Surveillance Product - Authentication B
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AVTECH Video Surveillance Product
 published: '2025-08-01'
 poc: Public

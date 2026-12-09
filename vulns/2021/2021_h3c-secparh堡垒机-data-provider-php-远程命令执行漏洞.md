@@ -3,6 +3,7 @@ title: H3C SecParh堡垒机 data_provider.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: H3C SecParh
 published: '2021-06-21'
 poc: Not yet public

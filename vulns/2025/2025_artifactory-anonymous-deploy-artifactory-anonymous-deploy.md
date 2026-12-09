@@ -3,6 +3,7 @@ title: 'artifactory-anonymous-deploy: Artifactory anonymous deploy'
 cve: ''
 severity: 高危
 type: ''
+vendor: jfrog
 product: artifactory
 published: '2025-08-01'
 poc: Public

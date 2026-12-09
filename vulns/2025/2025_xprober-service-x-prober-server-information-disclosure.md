@@ -3,6 +3,7 @@ title: 'xprober-service: X Prober Server - Information Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: xprober service
 published: '2025-08-01'
 poc: Public

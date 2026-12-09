@@ -3,6 +3,7 @@ title: 海康威视视频编码设备接入网关 /userInfoData.php 路径存在
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 海康威视
 product: 海康威视
 published: '2023-03-23'
 poc: Not yet public

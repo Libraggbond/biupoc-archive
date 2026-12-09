@@ -3,6 +3,7 @@ title: 正邦資訊 airPASS - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 正邦資訊airPASS
 published: ''
 poc: Not yet public

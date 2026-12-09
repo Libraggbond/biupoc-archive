@@ -3,6 +3,7 @@ title: Tenda CH22 安全漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: ''
 product: Tenda CH22
 published: '2025-12-30'
 poc: Not yet public

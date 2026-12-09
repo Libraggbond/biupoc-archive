@@ -3,6 +3,7 @@ title: 三汇SMG系统configfile.php未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: 三汇SMG系统
 published: '2024-01-10'
 poc: Not yet public

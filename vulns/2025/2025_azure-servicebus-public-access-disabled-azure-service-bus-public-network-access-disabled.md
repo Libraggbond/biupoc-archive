@@ -3,6 +3,7 @@ title: 'azure-servicebus-public-access-disabled: Azure Service Bus Public Networ
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Service Bus
 published: '2025-08-01'
 poc: Public

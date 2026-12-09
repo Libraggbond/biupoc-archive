@@ -3,6 +3,7 @@ title: Fortigate SSL VPN 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: fortinet
 product: fortios
 published: '2019-06-05'
 poc: Not yet public

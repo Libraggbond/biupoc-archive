@@ -3,6 +3,7 @@ title: hzmanyun Education and Training System 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Education and Training System
 published: '2025-03-07'
 poc: Not yet public

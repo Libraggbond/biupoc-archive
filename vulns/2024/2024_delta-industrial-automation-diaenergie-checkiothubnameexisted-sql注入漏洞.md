@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAEnergie CheckIoTHubNameExisted SQL注入�
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Delta Industrial Automation DIAEnergie
 published: '2024-02-22'
 poc: Not yet public

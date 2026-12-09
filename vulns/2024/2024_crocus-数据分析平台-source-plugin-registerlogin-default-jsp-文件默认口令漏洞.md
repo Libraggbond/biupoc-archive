@@ -3,6 +3,7 @@ title: Crocus 数据分析平台 source/Plugin/RegisterLogin/Default.jsp 文件�
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: ''
 product: Crocus数据分析平台
 published: '2024-07-26'
 poc: Not yet public

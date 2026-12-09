@@ -3,6 +3,7 @@ title: 'ampache-update-exposure: Ampache Update Page Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ampache
 product: Ampache
 published: '2025-08-01'
 poc: Public

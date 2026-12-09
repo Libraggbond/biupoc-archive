@@ -3,6 +3,7 @@ title: 点晴MIS管理信息系统 login_out.asp SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 点晴MIS管理信息系统
 published: '2025-12-12'
 poc: Not yet public

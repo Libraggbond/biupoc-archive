@@ -3,6 +3,7 @@ title: 誉龙视音频综合管理平台 /index.php?r=apiGps/accept SQL 注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-11-12'
 poc: Not yet public

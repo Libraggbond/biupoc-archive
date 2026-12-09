@@ -3,6 +3,7 @@ title: 用友GRP A++Cloud 政府财务云 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 用友
 product: 用友GRP A++Cloud政府财务云
 published: '2024-05-07'
 poc: Not yet public

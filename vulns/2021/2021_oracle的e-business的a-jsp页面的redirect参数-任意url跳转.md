@@ -3,6 +3,7 @@ title: Oracle的E-Business的a.jsp页面的redirect参数-任意url跳转
 cve: ''
 severity: 低危
 type: SSRF
+vendor: oracle
 product: Oracle
 published: '2021-01-19'
 poc: Not yet public

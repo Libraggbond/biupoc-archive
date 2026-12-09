@@ -3,6 +3,7 @@ title: 大华智能云网关注册管理平台 doLogin SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华智能云网关注册管理平台
 published: '2024-10-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友分析云 /druid 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: apache
 product: 用友分析云
 published: '2025-04-30'
 poc: Not yet public

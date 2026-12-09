@@ -3,6 +3,7 @@ title: Suprema BioStar search_month SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: supremainc
 product: Suprema BioStar
 published: '2024-03-29'
 poc: Not yet public

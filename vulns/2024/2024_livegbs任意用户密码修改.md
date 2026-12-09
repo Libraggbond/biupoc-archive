@@ -3,6 +3,7 @@ title: LiveGBS任意用户密码修改
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: LiveGBS
 published: '2024-08-20'
 poc: Not yet public

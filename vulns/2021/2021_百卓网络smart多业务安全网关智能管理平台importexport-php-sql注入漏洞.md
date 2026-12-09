@@ -3,6 +3,7 @@ title: 百卓网络Smart多业务安全网关智能管理平台importexport.php 
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 百卓网络Smart多业务安全网关智能管理平台
 published: '2021-09-09'
 poc: Not yet public

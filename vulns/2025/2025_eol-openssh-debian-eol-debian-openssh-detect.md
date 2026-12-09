@@ -3,6 +3,7 @@ title: 'eol-openssh-debian: EOL Debian OpenSSH - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: debian
 product: EOL Debian OpenSSH
 published: '2025-08-01'
 poc: Public

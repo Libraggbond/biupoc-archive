@@ -3,6 +3,7 @@ title: 'amap-wb-csp-bypass: Content-Security-Policy Bypass - AMap WB'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: amap
 published: '2025-08-01'
 poc: Public

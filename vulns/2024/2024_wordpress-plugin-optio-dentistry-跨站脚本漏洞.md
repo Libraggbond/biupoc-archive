@@ -3,6 +3,7 @@ title: WordPress plugin Optio Dentistry 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2024-12-26'
 poc: Not yet public

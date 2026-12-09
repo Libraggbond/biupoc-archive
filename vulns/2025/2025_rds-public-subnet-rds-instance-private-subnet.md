@@ -3,6 +3,7 @@ title: 'rds-public-subnet: RDS Instance Private Subnet'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rds-public-subnet
 published: '2025-08-01'
 poc: Public

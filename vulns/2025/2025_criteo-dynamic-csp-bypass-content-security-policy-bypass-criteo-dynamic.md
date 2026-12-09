@@ -3,6 +3,7 @@ title: 'criteo-dynamic-csp-bypass: Content-Security-Policy Bypass - Criteo Dynam
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: criteo dynamic
 published: '2025-08-01'
 poc: Public

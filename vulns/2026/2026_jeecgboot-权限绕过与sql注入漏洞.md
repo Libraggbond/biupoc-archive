@@ -3,6 +3,7 @@ title: JeecgBoot 权限绕过与SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeecg
 product: JeecgBoot
 published: '2026-08-18 17:28:19'
 poc: Not yet public

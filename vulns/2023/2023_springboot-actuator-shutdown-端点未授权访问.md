@@ -3,6 +3,7 @@ title: SpringBoot Actuator shutdown 端点未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: SpringBoot Actuator
 published: '2023-11-27'
 poc: Not yet public

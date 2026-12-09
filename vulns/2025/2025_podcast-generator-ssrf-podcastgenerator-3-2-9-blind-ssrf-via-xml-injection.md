@@ -3,6 +3,7 @@ title: 'podcast-generator-ssrf: PodcastGenerator 3.2.9 - Blind SSRF via XML Inje
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PodcastGenerator
 published: '2025-08-01'
 poc: Public

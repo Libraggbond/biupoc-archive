@@ -3,6 +3,7 @@ title: 'eks-logging-kubes-api-calls: Enable CloudTrail Logging for Kubernetes AP
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: eks logging kubes api calls
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: DSMall /index.php 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: DSMall
 published: '2026-04-30'
 poc: Not yet public

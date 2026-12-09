@@ -3,6 +3,7 @@ title: 深科特 LEAN MES系统 EquipmentTree.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 深科特
 product: lean-mes
 published: '2025-10-24'
 poc: Public

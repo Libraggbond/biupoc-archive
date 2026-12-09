@@ -3,6 +3,7 @@ title: 华天动力OA hrApplicationFormService未授权访问漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: 华天动力
 product: 华天动力OA
 published: '2024-02-03'
 poc: Not yet public

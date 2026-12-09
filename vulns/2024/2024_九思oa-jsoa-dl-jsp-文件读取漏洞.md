@@ -3,6 +3,7 @@ title: 九思OA /jsoa/dl.jsp 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 九思
 product: 九思OA
 published: '2024-11-29'
 poc: Public

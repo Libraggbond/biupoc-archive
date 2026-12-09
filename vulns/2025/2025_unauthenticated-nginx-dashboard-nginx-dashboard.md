@@ -3,6 +3,7 @@ title: 'unauthenticated-nginx-dashboard: Nginx Dashboard'
 cve: ''
 severity: 低危
 type: ''
+vendor: nginx
 product: Nginx Dashboard
 published: '2025-08-01'
 poc: Public

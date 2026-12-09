@@ -3,6 +3,7 @@ title: 万户 ezOFFICE /defaultroot/public/iWebOfficeSign/DocumentEdit_add.jsp;.
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 万户
 product: 万户ezOFFICE
 published: '2025-02-14'
 poc: Not yet public

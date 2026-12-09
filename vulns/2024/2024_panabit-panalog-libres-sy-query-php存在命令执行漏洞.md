@@ -3,6 +3,7 @@ title: Panabit Panalog libres_sy_query.php存在命令执行漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: Panabit
 published: '2024-07-08'
 poc: Not yet public

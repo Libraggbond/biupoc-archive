@@ -3,6 +3,7 @@ title: 宝塔主机管理面板 Windows 版本存在远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: microsoft
 product: 宝塔主机管理面板
 published: '2024-02-18 09:22:34'
 poc: Not yet public

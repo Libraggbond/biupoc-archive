@@ -3,6 +3,7 @@ title: Yii Framework CmsInput扩展跨站脚本漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: Yii
 published: '2022-02-08'
 poc: Not yet public

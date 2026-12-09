@@ -3,6 +3,7 @@ title: siteserver CMS 3.6.4 background_contentsGroup.aspx页面publishmentSystem
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SiteServer CMS
 published: '2021-01-19'
 poc: Not yet public

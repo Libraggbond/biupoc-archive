@@ -3,6 +3,7 @@ title: 'yonyou-nc-word-docx-fileread: 用友NC word.docx存在任意文件读取
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友NC word docx
 published: '2025-08-01'
 poc: Public

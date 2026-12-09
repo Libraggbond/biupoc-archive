@@ -3,6 +3,7 @@ title: 'apache-inlong-default-login: Apache InLong - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache InLong
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 融易網路｜GPM LIGHT - Sensitive Data Exposure
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-24'
 poc: Not yet public

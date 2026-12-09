@@ -3,6 +3,7 @@ title: 泛微 e-cology v10 appThirdLogin 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过,HW-2024
+vendor: 泛微
 product: 泛微e-cology v10
 published: '2024-08-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'monitorr-file-upload: Monitorr Services Configuration - Arbitrary File U
 cve: ''
 severity: 高危
 type: ''
+vendor: monitorr
 product: Monitorr
 published: '2026-08-18'
 poc: Public

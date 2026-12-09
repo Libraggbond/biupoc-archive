@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统 springboot 内存泄漏漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Interlib图书馆集群管理系统
 published: '2024-07-04'
 poc: Not yet public

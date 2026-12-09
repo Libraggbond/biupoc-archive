@@ -3,6 +3,7 @@ title: 脸爱云一脸通智慧平台 /View/Operators/addOperators.aspx 信息�
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 脸爱云一脸通智慧平台
 published: '2024-11-29'
 poc: Not yet public

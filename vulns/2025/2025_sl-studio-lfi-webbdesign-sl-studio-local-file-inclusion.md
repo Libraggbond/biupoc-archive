@@ -3,6 +3,7 @@ title: 'sl-studio-lfi: Webbdesign SL-Studio - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Webbdesign SL Studio
 published: '2025-08-01'
 poc: Public

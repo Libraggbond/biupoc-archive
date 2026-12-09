@@ -3,6 +3,7 @@ title: 'redis-exporter-metrics: Redis Exporter Metrics - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: redis
 product: Redis Exporter Metrics
 published: '2026-05-09'
 poc: Public

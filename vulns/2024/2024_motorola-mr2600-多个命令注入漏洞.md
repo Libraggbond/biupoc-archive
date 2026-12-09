@@ -3,6 +3,7 @@ title: Motorola MR2600 多个命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Motorola MR2600
 published: '2024-05-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 明源地产ERP /BUAdjust/DataRule/DataRule_XMLHTTP.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: AI,HW-2025,SQL注入
+vendor: 明源云
 product: 明源地产ERP
 published: '2025-07-22'
 poc: Not yet public

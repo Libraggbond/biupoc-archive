@@ -3,6 +3,7 @@ title: 'terraform-tfstate-exposure: Terraform State - File Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-08'
 poc: Public

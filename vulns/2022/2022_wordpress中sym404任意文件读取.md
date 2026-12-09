@@ -3,6 +3,7 @@ title: wordpress中sym404任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: wordpress
 product: WordPress
 published: '2022-08-02'
 poc: Not yet public

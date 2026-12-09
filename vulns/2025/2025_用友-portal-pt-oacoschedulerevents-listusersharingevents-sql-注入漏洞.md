@@ -3,6 +3,7 @@ title: 用友 /portal/pt/oacoSchedulerEvents/listUserSharingEvents SQL 注入漏
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友
 published: '2025-04-30'
 poc: Not yet public

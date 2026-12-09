@@ -3,6 +3,7 @@ title: PrivateGPT 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: ''
 product: PrivateGPT
 published: '2024-06-29'
 poc: Not yet public

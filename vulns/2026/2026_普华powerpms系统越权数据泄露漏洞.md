@@ -3,6 +3,7 @@ title: 普华PowerPMS系统越权数据泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: ''
 published: '2026-08-06'
 poc: Not yet public

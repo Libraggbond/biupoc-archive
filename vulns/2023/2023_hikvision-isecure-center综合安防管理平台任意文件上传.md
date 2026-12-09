@@ -3,6 +3,7 @@ title: HIKVISION iSecure Center综合安防管理平台任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 海康威视
 product: HIKVISION iSecure Center
 published: '2023-06-26'
 poc: Not yet public

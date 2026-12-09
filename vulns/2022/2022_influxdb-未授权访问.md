@@ -3,6 +3,7 @@ title: influxDB 未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: influxdata
 product: InfluxDB
 published: '2022-06-27'
 poc: Not yet public

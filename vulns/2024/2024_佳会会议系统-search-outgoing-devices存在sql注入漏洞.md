@@ -3,6 +3,7 @@ title: 佳会会议系统 search_outgoing_devices存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 佳会会议系统
 published: '2024-04-09'
 poc: Not yet public

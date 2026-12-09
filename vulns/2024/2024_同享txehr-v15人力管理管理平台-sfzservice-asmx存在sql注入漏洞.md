@@ -3,6 +3,7 @@ title: 同享TXEHR V15人力管理管理平台 SFZService.asmx存在SQL注入漏
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 同享TXEHR V15人力管理管理平台
 published: '2024-08-19'
 poc: Not yet public

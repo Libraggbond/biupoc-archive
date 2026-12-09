@@ -3,6 +3,7 @@ title: Fortinet FortiSIEM 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: fortinet
 product: Fortinet FortiSIEM
 published: '2024-06-06'
 poc: Not yet public

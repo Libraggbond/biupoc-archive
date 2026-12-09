@@ -3,6 +3,7 @@ title: Apache ShenYu 后台存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Apache ShenYu
 published: '2021-11-19'
 poc: Not yet public

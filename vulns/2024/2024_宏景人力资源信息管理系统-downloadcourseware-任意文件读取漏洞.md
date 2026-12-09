@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 DownLoadCourseware 任意文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2024-04-16'
 poc: Not yet public

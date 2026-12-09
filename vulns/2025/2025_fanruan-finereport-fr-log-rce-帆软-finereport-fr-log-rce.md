@@ -3,6 +3,7 @@ title: 'fanruan-finereport-fr-log-rce: 帆软 FineReport Fr Log Rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2025-08-01'
 poc: Public

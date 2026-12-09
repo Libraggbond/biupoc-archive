@@ -3,6 +3,7 @@ title: 'yapi-sql-inject: YApi 接口管理平台 up SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: YApi接口管理平台
 published: '2025-08-01'
 poc: Public

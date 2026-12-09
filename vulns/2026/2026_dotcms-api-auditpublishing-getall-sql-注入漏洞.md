@@ -3,6 +3,7 @@ title: dotCMS /api/auditPublishing/getAll SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: dotcms
 product: dotCMS
 published: '2026-06-15'
 poc: Not yet public

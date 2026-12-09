@@ -3,6 +3,7 @@ title: 红海云eHR系统 StWasAssessDept.mob 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 红海云
 product: 红海云eHR
 published: '2025-11-13'
 poc: Not yet public

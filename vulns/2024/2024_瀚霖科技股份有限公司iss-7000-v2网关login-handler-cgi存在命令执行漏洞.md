@@ -3,6 +3,7 @@ title: 瀚霖科技股份有限公司ISS-7000 v2网关login_handler.cgi存在命
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 瀚霖科技股份有限公司ISS-7000 v2网关
 published: '2024-11-07'
 poc: Not yet public

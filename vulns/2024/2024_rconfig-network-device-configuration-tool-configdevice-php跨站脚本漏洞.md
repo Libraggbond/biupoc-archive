@@ -3,6 +3,7 @@ title: rConfig Network Device Configuration Tool configDevice.php跨站脚本漏
 cve: ''
 severity: 中危
 type: ''
+vendor: rconfig
 product: rConfig
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'clamav-unauth: ClamAV Server - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: clamav
 published: '2025-08-01'
 poc: Public

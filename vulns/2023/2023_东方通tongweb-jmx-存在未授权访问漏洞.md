@@ -3,6 +3,7 @@ title: 东方通TongWeb JMX 存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 东方通
 product: 东方通TongWeb
 published: '2023-08-16'
 poc: Not yet public

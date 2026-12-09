@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 uploadLogo 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2024-11-07'
 poc: Not yet public

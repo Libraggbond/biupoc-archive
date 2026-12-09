@@ -3,6 +3,7 @@ title: 多个产品 (ClusterControl等) 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: ClusterControl
 published: '2024-08-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'yearning-front-fileread: Yearning front 任意文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Yearning front
 published: '2025-08-01'
 poc: Public

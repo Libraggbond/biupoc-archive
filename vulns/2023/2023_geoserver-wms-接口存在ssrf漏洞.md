@@ -3,6 +3,7 @@ title: GeoServer wms 接口存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: geoserver
 product: GeoServer
 published: '2023-10-26'
 poc: Not yet public

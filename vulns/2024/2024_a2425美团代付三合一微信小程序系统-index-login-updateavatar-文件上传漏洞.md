@@ -3,6 +3,7 @@ title: A2425美团代付三合一微信小程序系统 /index.login/updateAvatar
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 美团代付三合一微信小程序系统
 published: '2024-11-21'
 poc: Not yet public

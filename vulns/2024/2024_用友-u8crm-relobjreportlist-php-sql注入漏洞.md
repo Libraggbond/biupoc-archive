@@ -3,6 +3,7 @@ title: 用友-U8CRM relobjreportlist.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: U8CRM
 published: '2024-09-14'
 poc: Not yet public

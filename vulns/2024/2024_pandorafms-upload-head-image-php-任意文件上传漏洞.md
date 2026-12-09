@@ -3,6 +3,7 @@ title: PandoraFMS upload_head_image.php 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: PandoraFMS
 published: '2024-05-31'
 poc: Not yet public

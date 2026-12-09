@@ -3,6 +3,7 @@ title: HP OpenView Network Node Manager未明远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: HP OpenView Network Node Manager
 published: '2010-05-14'
 poc: Not yet public

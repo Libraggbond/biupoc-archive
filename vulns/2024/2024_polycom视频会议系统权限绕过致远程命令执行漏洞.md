@@ -3,6 +3,7 @@ title: Polycom视频会议系统权限绕过致远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: OM视频会议系统
 published: '2024-12-09 17:57:01'
 poc: Not yet public

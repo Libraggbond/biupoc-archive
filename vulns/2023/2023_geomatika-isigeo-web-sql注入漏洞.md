@@ -3,6 +3,7 @@ title: Geomatika IsiGeo Web SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Geomatika IsiGeo Web
 published: '2023-08-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 红海云eHR /RedseaPlatform/BossIndex.mob SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: 红海云
 product: 红海云eHR
 published: '2025-12-05'
 poc: Public

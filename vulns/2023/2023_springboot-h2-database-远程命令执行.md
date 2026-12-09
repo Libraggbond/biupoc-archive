@@ -3,6 +3,7 @@ title: SpringBoot h2 database 远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: SpringBoot
 published: '2023-12-21 10:43:24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 易宝OA BasicService 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 易宝
 product: 易宝OA
 published: '2024-04-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ivanti Avalanche SmartDeviceServer decodeToMap XML外部实体注入漏�
 cve: ''
 severity: 高危
 type: Injection
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2024-03-14'
 poc: Not yet public

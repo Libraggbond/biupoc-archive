@@ -3,6 +3,7 @@ title: 关于NC Cloud及YonBIP高级版系统财资管理sql注入的安全通�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-11-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Tenda W18E 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Tenda W18E
 published: '2025-02-14'
 poc: Not yet public

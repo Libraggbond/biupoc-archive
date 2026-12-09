@@ -3,6 +3,7 @@ title: Telegram Desktop 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Telegram Desktop
 published: '2024-04-12'
 poc: Not yet public

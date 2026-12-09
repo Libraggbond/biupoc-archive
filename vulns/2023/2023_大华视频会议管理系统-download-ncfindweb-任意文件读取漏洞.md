@@ -3,6 +3,7 @@ title: 大华视频会议管理系统 /download/NCFindWeb 任意文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 大华
 product: 大华视频会议管理系统
 published: '2023-09-06'
 poc: Not yet public

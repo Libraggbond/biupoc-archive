@@ -3,6 +3,7 @@ title: 'gcloud-org-load-balancer-types: Load Balancer Creation Not Restricted by
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud org
 published: '2025-08-01'
 poc: Public

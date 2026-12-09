@@ -3,6 +3,7 @@ title: 技嘉｜Performance Library - Insecure Deserialization
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 技嘉Performance Library
 published: '2026-03-30'
 poc: Not yet public

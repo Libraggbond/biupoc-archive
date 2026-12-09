@@ -3,6 +3,7 @@ title: Jenkins CI Server build-metrics 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: jenkins
 product: Jenkins
 published: '2024-03-07'
 poc: Not yet public

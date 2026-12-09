@@ -3,6 +3,7 @@ title: aoyanfei/redis-admin redis客户端默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: redis
 product: Redis
 published: '2024-02-29'
 poc: Not yet public

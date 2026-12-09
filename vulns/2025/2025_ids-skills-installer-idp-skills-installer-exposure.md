@@ -3,6 +3,7 @@ title: 'ids-skills-installer: IDP Skills Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IDP Skills Installer
 published: '2025-08-01'
 poc: Public

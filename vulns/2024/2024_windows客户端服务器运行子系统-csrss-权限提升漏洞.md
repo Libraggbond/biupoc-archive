@@ -3,6 +3,7 @@ title: Windows客户端服务器运行子系统(CSRSS)权限提升漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: microsoft
 product: Windows
 published: '2024-02-22'
 poc: Not yet public

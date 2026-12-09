@@ -3,6 +3,7 @@ title: 'azure-policy-assignment-delete-unalerted: Azure Policy Assignment Delete
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: azure policy assignment
 published: '2025-08-01'
 poc: Public

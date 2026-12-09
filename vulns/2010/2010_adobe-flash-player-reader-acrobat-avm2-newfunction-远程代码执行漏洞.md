@@ -3,6 +3,7 @@ title: Adobe Flash Player/Reader/Acrobat AVM2 'newfunction()'远程代码执行�
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: adobe
 product: Adobe Flash Player
 published: '2010-06-09'
 poc: Not yet public

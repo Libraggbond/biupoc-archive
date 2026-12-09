@@ -3,6 +3,7 @@ title: 四川中瑞佳星智能技术有限公司 OnlineUser.aspx 办公系统�
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Online User
 published: '2023-04-21'
 poc: Not yet public

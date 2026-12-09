@@ -3,6 +3,7 @@ title: 美特CRM sendsms.jsp 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 美特
 product: 美特CRM
 published: '2025-07-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 /trwfe/login.jsp/.%2e/config/findAuditors.do 信
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2026-03-13'
 poc: Not yet public

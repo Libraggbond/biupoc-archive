@@ -3,6 +3,7 @@ title: 'deployment-ini: FTP Deployment Config File - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: dg
 product: deployment ini
 published: '2025-08-01'
 poc: Public

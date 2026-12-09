@@ -3,6 +3,7 @@ title: 蓝网科技临床浏览系统cloudInterface.php存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 蓝网科技临床浏览系统
 published: '2024-06-17'
 poc: Not yet public

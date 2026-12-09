@@ -3,6 +3,7 @@ title: 'zencart-installer: Zen Cart Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: zen-cart
 product: Zen Cart Installer
 published: '2025-08-01'
 poc: Public

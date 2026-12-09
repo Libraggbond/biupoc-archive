@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统-purchaseaction-entphone-sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2024-02-22'
 poc: Not yet public

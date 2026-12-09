@@ -3,6 +3,7 @@ title: 'python-code-injection: Python Code Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: python code injection
 published: '2025-08-01'
 poc: Public

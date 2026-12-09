@@ -3,6 +3,7 @@ title: Thinkphp Shop 前台 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SHOP++
 published: '2021-03-15'
 poc: Not yet public

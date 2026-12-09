@@ -3,6 +3,7 @@ title: SECCN G20 VPN防火墙后台命令注入
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: SECCN G20 VPN防火墙
 published: '2023-07-05'
 poc: Not yet public

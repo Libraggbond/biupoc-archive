@@ -3,6 +3,7 @@ title: 宏景OA DigestDownLoad sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景OA
 published: '2025-06-12'
 poc: Not yet public

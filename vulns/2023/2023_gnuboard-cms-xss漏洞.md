@@ -3,6 +3,7 @@ title: Gnuboard CMS XSS漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: gnuboard
 product: Gnuboard CMS
 published: '2023-12-29'
 poc: Not yet public

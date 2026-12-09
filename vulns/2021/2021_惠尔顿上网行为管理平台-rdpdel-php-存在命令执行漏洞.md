@@ -3,6 +3,7 @@ title: 惠尔顿上网行为管理平台 rdpdel.php 存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 惠尔顿上网行为管理平台
 published: '2021-11-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Watchguard 防火墙缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: watchguard
 product: WatchGuard
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FFmpeg ‘av_reallocp_array’函数内存泄露漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: FFmpeg
 published: '2013-11-24'
 poc: Not yet public

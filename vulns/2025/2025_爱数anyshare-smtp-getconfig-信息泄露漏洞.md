@@ -3,6 +3,7 @@ title: 爱数AnyShare SMTP_GetConfig 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 爱数AnyShare
 published: '2025-01-06'
 poc: Public

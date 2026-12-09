@@ -3,6 +3,7 @@ title: OpenPrinting CUPS-libppd 输入验证不当漏洞 可导致远程代码�
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: OpenPrinting CUPS libppd
 published: '2024-09-27'
 poc: Not yet public

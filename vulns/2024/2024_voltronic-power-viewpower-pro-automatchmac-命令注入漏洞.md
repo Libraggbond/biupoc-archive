@@ -3,6 +3,7 @@ title: Voltronic Power ViewPower Pro autoMatchMac 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Voltronic Power ViewPower Pro
 published: '2024-04-11'
 poc: Not yet public

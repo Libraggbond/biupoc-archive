@@ -3,6 +3,7 @@ title: 'rustdesk-webclient-default-login: RustDesk Web Client - Default login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RustDesk Web Client
 published: '2026-02-04'
 poc: Public

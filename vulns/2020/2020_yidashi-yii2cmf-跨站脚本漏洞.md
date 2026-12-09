@@ -3,6 +3,7 @@ title: yidashi yii2cmf 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Yii
 published: '2020-03-13'
 poc: Not yet public

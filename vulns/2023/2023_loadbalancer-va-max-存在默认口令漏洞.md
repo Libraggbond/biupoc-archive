@@ -3,6 +3,7 @@ title: loadbalancer VA MAX 存在默认口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: loadbalancer VA MAX
 published: '2023-07-07'
 poc: Not yet public

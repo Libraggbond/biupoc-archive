@@ -3,6 +3,7 @@ title: Centreon Web /centreon/api/latest/authentication/providers/configurations
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: Centreon
 published: '2025-11-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Alerton Webtalk-ini文件泄漏导致数据库下载
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: Alerton Webtalk
 published: '2021-01-19'
 poc: Not yet public

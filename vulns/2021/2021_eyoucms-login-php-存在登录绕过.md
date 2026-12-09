@@ -3,6 +3,7 @@ title: EyouCms login.php 存在登录绕过
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: eyoucms
 product: EyouCms
 published: '2021-11-23'
 poc: Not yet public

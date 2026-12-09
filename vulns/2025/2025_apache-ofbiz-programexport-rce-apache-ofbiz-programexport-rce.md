@@ -3,6 +3,7 @@ title: 'apache-ofbiz-programexport-rce: Apache ofbiz programexport RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Ofbiz
 published: '2025-08-01'
 poc: Public

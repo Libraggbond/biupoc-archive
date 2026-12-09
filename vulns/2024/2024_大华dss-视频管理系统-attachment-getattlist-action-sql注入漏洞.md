@@ -3,6 +3,7 @@ title: 大华DSS 视频管理系统 attachment_getAttList.action SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华DSS视频管理系统
 published: '2024-02-06'
 poc: Not yet public

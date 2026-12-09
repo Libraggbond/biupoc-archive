@@ -3,6 +3,7 @@ title: 'unpkg-angular-csp-bypass: Content-Security-Policy Bypass - Unpkg Angular
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: unpkanggalercspp bypass
 published: '2025-08-01'
 poc: Public

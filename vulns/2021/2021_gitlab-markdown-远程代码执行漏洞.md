@@ -3,6 +3,7 @@ title: Gitlab markdown 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: gitlab
 product: GitLab
 published: '2021-03-25'
 poc: Not yet public

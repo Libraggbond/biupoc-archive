@@ -3,6 +3,7 @@ title: Oem 产品 webui 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: Oemwebui
 published: '2024-02-22'
 poc: Not yet public

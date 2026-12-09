@@ -3,6 +3,7 @@ title: GitLab Community and Enterprise Edition GitHub Import 远程代码执行�
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: gitlab
 product: GitLab
 published: '2024-02-22'
 poc: Not yet public

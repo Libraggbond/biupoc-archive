@@ -3,6 +3,7 @@ title: 'iceflow-vpn-disclosure: ICEFlow VPN Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ICEFlow VPN
 published: '2025-08-01'
 poc: Public

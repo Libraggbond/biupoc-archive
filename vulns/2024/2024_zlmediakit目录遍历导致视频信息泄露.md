@@ -3,6 +3,7 @@ title: ZLMediaKit目录遍历导致视频信息泄露
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: ZLMediaKit
 published: '2024-05-14'
 poc: Not yet public

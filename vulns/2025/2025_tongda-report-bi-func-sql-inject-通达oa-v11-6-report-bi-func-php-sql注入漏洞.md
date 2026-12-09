@@ -3,6 +3,7 @@ title: 'tongda-report-bi-func-sql-inject: 通达OA v11.6 report_bi.func.php SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA
 published: '2025-08-01'
 poc: Public

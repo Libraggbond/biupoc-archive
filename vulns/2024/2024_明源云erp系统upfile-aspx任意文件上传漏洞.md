@@ -3,6 +3,7 @@ title: 明源云ERP系统UpFile.aspx任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 明源云
 product: 明源云ERP
 published: '2024-04-11'
 poc: Not yet public

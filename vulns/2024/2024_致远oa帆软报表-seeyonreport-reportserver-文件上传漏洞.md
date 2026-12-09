@@ -3,6 +3,7 @@ title: 致远OA帆软报表 /seeyonreport/ReportServer 文件上传漏洞
 cve: ''
 severity: 严重
 type: HW-2023,文件上传
+vendor: 致远
 product: 致远OA帆软报表
 published: '2024-07-10'
 poc: Not yet public

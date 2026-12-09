@@ -3,6 +3,7 @@ title: 'dlink-dsl2600u-rom0-disclosure: D-Link DSL2600U - Unauthenticated rom-0 
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: D-Link DSL2600U
 published: '2026-06-24'
 poc: Public

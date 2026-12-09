@@ -3,6 +3,7 @@ title: 'lucee-stack-trace: Lucee Stack Trace Error'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Lucee
 published: '2025-08-01'
 poc: Public

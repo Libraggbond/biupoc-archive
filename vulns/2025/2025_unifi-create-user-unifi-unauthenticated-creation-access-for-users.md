@@ -3,6 +3,7 @@ title: 'unifi-create-user: UniFi - Unauthenticated Creation Access For Users'
 cve: ''
 severity: 高危
 type: ''
+vendor: ubiquiti
 product: UniFi
 published: '2025-11-07'
 poc: Public

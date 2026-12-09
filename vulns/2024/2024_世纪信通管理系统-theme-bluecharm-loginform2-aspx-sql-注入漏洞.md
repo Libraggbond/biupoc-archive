@@ -3,6 +3,7 @@ title: 世纪信通管理系统 /theme/BlueCharm/LoginForm2.aspx SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 世纪信通管理系统
 published: '2024-12-20'
 poc: Not yet public

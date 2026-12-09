@@ -3,6 +3,7 @@ title: 广联达UserFiles任意文件上传漏洞(获取KEY)
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 广联达
 product: 广联达
 published: '2024-07-25'
 poc: Not yet public

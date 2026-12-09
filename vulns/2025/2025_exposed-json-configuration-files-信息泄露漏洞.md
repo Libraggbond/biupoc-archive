@@ -3,6 +3,7 @@ title: Exposed JSON Configuration Files 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: Exposed JSON Configuration Files
 published: '2025-07-29'
 poc: Not yet public

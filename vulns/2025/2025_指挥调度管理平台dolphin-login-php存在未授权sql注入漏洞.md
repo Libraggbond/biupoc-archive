@@ -3,6 +3,7 @@ title: 指挥调度管理平台dolphin_login.php存在未授权SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 指挥调度管理平台
 published: '2025-04-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 华天动力-TemplateService-任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 华天动力
 product: 华天动力TemplateService
 published: '2024-01-03'
 poc: Not yet public

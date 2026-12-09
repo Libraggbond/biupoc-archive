@@ -3,6 +3,7 @@ title: 'yonyou-u8-cloud-fileupload: 用友U8 Cloud upload任意文件上传'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U8 Cloud
 published: '2025-08-01'
 poc: Public

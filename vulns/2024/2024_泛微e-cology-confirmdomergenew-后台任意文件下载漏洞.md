@@ -3,6 +3,7 @@ title: 泛微e-cology confirmDoMergeNew 后台任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 泛微
 product: 泛微e-cology
 published: '2024-09-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 朗新天霁eHR GetFunc_code.asmx 存在SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 朗新天霁eHR
 published: '2024-07-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 上海必智科技有限公司律师E通userID和officeID参数存在SQL�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 上海必智科技有限公司律师E通
 published: '2026-05-19'
 poc: Not yet public

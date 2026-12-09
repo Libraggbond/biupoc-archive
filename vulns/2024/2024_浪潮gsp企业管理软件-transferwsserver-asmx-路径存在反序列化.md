@@ -3,6 +3,7 @@ title: 浪潮GSP企业管理软件 /transferwsserver.asmx 路径存在反序列�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 浪潮
 product: 浪潮GSP企业管理软件
 published: '2024-04-18'
 poc: Not yet public

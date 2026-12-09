@@ -3,6 +3,7 @@ title: 'esafenet-cdgserver3-createdocservice1-rce: 亿赛通电子文档系统 C
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亿赛通电子文档系统
 published: '2025-09-01'
 poc: Not yet public

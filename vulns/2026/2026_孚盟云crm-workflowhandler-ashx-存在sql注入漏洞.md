@@ -3,6 +3,7 @@ title: 孚盟云CRM WorkFlowHandler.ashx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-04-09'
 poc: Not yet public

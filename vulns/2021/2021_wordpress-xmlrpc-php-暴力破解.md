@@ -3,6 +3,7 @@ title: wordpress xmlrpc.php-暴力破解
 cve: ''
 severity: 低危
 type: 暴力破解
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

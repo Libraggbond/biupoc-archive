@@ -3,6 +3,7 @@ title: 'memcached-stats: Memcached stats disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: memcached
 published: '2025-08-01'
 poc: Public

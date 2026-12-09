@@ -3,6 +3,7 @@ title: Gradio /component_server 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: gradio
 product: Gradio
 published: '2024-04-17'
 poc: Not yet public

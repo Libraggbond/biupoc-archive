@@ -3,6 +3,7 @@ title: SAML-Toolkits ruby-saml 签名验证不当漏洞
 cve: ''
 severity: 严重
 type: 其它
+vendor: ''
 product: Ruby
 published: '2024-09-19'
 poc: Not yet public

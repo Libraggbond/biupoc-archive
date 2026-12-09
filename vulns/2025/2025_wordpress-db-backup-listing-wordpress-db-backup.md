@@ -3,6 +3,7 @@ title: 'wordpress-db-backup-listing: WordPress DB Backup'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress DB Backup
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: '3d-print-lite-xss: 3D Print Lite < 1.9.1.6 - Reflected Cross-Site Script
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: 3D Print Lite
 published: '2025-08-01'
 poc: Public

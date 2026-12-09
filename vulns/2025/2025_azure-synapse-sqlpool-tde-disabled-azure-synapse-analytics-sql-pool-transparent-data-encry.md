@@ -3,6 +3,7 @@ title: 'azure-synapse-sqlpool-tde-disabled: Azure Synapse Analytics SQL Pool Tra
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Synapse SQL Pool
 published: '2025-08-01'
 poc: Public

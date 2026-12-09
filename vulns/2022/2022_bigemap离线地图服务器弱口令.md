@@ -3,6 +3,7 @@ title: BIGEMAP离线地图服务器弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: BIGEMAP
 published: '2022-06-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FOG Project FOG 权限管理不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: FOG Project FOG
 published: '2025-09-09'
 poc: Not yet public

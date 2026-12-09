@@ -3,6 +3,7 @@ title: 'azure-storage-account-delete-unalerted: Azure Storage Account Delete Ale
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Storage Account
 published: '2025-08-01'
 poc: Public

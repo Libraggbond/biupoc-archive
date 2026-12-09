@@ -3,6 +3,7 @@ title: 'generic-linux-lfi: Generic Linux - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Generic Linux
 published: '2025-08-01'
 poc: Public

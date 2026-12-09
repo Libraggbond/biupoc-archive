@@ -3,6 +3,7 @@ title: appex-lotapp应用交付系统static_arp_list_action.php sysArpEth参数-
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: appex lotapp
 published: '2021-01-19'
 poc: Not yet public

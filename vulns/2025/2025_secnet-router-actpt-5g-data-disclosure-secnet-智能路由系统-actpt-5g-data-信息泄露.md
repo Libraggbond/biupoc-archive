@@ -3,6 +3,7 @@ title: 'secnet-router-actpt-5g-data-disclosure: Secnet 智能路由系统 actpt_
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: secnet router
 published: '2025-08-01'
 poc: Public

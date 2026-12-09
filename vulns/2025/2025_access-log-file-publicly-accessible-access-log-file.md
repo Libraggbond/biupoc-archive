@@ -3,6 +3,7 @@ title: 'access-log-file: Publicly accessible access-log file'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: access-log-file
 published: '2025-08-01'
 poc: Public

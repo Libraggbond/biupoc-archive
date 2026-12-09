@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 /CDGServer3/downloadfromfile 文�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-05-24'
 poc: Not yet public

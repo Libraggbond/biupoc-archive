@@ -3,6 +3,7 @@ title: 'alibaba-canal-info-leak: Alibaba Canal Information Leak'
 cve: ''
 severity: 高危
 type: ''
+vendor: 阿里云
 product: Alibaba Canal
 published: '2025-08-01'
 poc: Public

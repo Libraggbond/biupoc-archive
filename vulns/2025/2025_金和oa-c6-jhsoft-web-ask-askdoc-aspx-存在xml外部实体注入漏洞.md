@@ -3,6 +3,7 @@ title: 金和OA /c6/Jhsoft.Web.Ask/AskDoc.aspx 存在XML外部实体注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2025-11-27'
 poc: Not yet public

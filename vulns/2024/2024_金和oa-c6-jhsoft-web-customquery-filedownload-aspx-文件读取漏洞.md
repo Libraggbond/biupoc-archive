@@ -3,6 +3,7 @@ title: 金和OA /c6/JHSoft.Web.CustomQuery/FileDownLoad.aspx 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 金和
 product: 金和OA
 published: '2024-05-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 畅捷通T+ GetisInitBCRetail /tplus/ajaxpro/Ufida.T.SM.UIP.Tool.AccountC
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025
+vendor: 用友
 product: 畅捷通T+
 published: '2025-07-04'
 poc: Public

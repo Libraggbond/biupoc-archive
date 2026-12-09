@@ -3,6 +3,7 @@ title: LG LED Assistant updateFile 目录遍历漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: ''
 product: LG LED Assistant
 published: '2024-03-21'
 poc: Not yet public

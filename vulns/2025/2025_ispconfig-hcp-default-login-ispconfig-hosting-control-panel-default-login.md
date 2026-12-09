@@ -3,6 +3,7 @@ title: 'ispconfig-hcp-default-login: ISPConfig Hosting Control Panel - Default L
 cve: ''
 severity: 高危
 type: ''
+vendor: ispconfig
 product: ISPConfig Hosting Control Panel
 published: '2025-08-01'
 poc: Public

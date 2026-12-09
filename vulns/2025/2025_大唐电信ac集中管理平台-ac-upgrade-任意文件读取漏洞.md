@@ -3,6 +3,7 @@ title: 大唐电信AC集中管理平台 ac_upgrade 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 大唐电信AC集中管理平台
 published: '2025-05-26'
 poc: Not yet public

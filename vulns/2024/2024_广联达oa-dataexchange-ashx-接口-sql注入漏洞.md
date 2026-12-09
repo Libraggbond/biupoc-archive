@@ -3,6 +3,7 @@ title: 广联达OA DataExchange.ashx 接口 sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 广联达
 product: 广联达OA
 published: '2024-06-05'
 poc: Not yet public

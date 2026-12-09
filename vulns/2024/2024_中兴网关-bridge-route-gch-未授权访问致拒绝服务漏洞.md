@@ -3,6 +3,7 @@ title: 中兴网关 bridge_route.gch 未授权访问致拒绝服务漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: 中兴
 product: 中兴网关
 published: '2024-11-08'
 poc: Not yet public

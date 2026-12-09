@@ -3,6 +3,7 @@ title: 'kinsta-takeover: kinsta takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: kinsta
 published: '2025-08-01'
 poc: Public

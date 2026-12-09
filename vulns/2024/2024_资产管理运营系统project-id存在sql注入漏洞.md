@@ -3,6 +3,7 @@ title: 资产管理运营系统project_id存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 资产管理运营系统
 published: '2024-09-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 天融信负载均衡TopApp-LB系统登录绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 天融信
 product: TopApp-LB
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友U8 Cloud ArchiveVerify SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-07-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 红海云 eHR /RedseaPlatform/goApp/pc.mob 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 红海云
 product: 红海云eHR
 published: '2024-08-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'weaver-ecology-getsqldata-sqli: Weaver E-Cology `getsqldata` - SQL Injec
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: Weaver E-Cology
 published: '2025-08-01'
 poc: Public

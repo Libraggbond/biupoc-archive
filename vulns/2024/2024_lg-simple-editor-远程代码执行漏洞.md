@@ -3,6 +3,7 @@ title: LG Simple Editor 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: lg
 product: LG Simple Editor
 published: '2024-05-23'
 poc: Not yet public

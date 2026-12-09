@@ -3,6 +3,7 @@ title: 金蝶云星空 DynamicForm 存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行,反序列化漏洞
+vendor: 金蝶
 product: 金蝶云星空
 published: '2024-06-24'
 poc: Not yet public

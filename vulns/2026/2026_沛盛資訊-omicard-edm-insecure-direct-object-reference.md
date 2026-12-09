@@ -3,6 +3,7 @@ title: 沛盛資訊｜OMICARD EDM - Insecure Direct Object Reference
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 沛盛資訊OMICARD EDM
 published: '2026-06-02'
 poc: Not yet public

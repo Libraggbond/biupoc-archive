@@ -3,6 +3,7 @@ title: 百绰智能S20管理平台 sysmanageajax.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: 百智能S20 管理平台
 published: '2024-08-15'
 poc: Not yet public

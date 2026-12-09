@@ -3,6 +3,7 @@ title: 天堰科技股份有限公司 UploadAttach.ashx 文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 天堰科技股份有限公司
 published: '2022-08-17'
 poc: Not yet public

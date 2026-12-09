@@ -3,6 +3,7 @@ title: 'bytedance-sso-csp-bypass: Content-Security-Policy Bypass - ByteDance SSO
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ByteDance SSO
 published: '2025-08-01'
 poc: Public

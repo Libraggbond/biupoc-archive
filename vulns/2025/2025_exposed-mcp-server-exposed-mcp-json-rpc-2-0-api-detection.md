@@ -3,6 +3,7 @@ title: 'exposed-mcp-server: Exposed MCP JSON-RPC 2.0 API Detection'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: exposed mcp server
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 启明星辰 天玥网络安全审计系统bottomframe.cgi-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 启明星辰
 product: 启明星辰 天玥网络安全审计系统
 published: '2021-01-19'
 poc: Not yet public

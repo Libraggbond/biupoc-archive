@@ -3,6 +3,7 @@ title: 用友GPR-U8 slbmbygr SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 用友
 product: 用友GPR-U8
 published: '2024-07-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 北京清大新洋图书管理系统 index.jsp-任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 北京清大新洋图书管理系统
 published: '2021-01-19'
 poc: Not yet public

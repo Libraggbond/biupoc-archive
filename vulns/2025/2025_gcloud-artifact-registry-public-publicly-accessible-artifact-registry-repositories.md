@@ -3,6 +3,7 @@ title: 'gcloud-artifact-registry-public: Publicly Accessible Artifact Registry R
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud artifact registry public
 published: '2025-08-01'
 poc: Public

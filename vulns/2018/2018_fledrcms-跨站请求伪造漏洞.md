@@ -3,6 +3,7 @@ title: fledrCMS 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: ''
 product: fledrCMS
 published: '2018-08-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'linux-world-writable-file: Linux World-Writable File Permission'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Linux
 published: '2025-08-01'
 poc: Public

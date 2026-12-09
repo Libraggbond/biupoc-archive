@@ -3,6 +3,7 @@ title: 关于NC、NC Cloud及YonBIP高级版系统的ActionInvokeService任意�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC、NC Cloud及YonBIP高级版系统
 published: '2026-02-06'
 poc: Not yet public

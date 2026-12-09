@@ -3,6 +3,7 @@ title: 中煤科工-煤矿安全生产风险监测预警系统 page 接口SQL注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 中煤科工 煛矿安全生产风险监测预警系统
 published: '2022-06-14'
 poc: Not yet public

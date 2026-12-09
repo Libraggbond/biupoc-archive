@@ -3,6 +3,7 @@ title: 和达科技智慧水务综合管理系统UCCGSrv.asmx存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 和达科技智慧水务综合管理系统
 published: '2023-09-08'
 poc: Not yet public

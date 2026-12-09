@@ -3,6 +3,7 @@ title: 方天云智慧平台系统 /GetCompanyItem SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,HW-2024
+vendor: ''
 product: 方天云智慧平台系统
 published: '2024-08-02'
 poc: Not yet public

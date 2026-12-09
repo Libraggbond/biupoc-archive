@@ -3,6 +3,7 @@ title: 广联达 Linkworks ArchiveWebService 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取,HW-2024
+vendor: 广联达
 product: 广联达Linkworks ArchiveWebService
 published: '2024-07-25'
 poc: Public

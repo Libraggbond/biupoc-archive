@@ -3,6 +3,7 @@ title: 联达动力OA /FileManage/UpLoadFile.aspx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 联达动力OA
 published: '2024-04-03'
 poc: Not yet public

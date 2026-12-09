@@ -3,6 +3,7 @@ title: 'nsfocus-sas-localuser-login-anyuser: 绿盟 SAS堡垒机 local_user.php 
 cve: ''
 severity: 高危
 type: ''
+vendor: 绿盟
 product: 绿盟SAS堡垒机
 published: '2025-08-01'
 poc: Public

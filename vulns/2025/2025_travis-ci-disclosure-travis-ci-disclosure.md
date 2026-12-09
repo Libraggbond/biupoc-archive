@@ -3,6 +3,7 @@ title: 'travis-ci-disclosure: Travis CI Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: travis-ci-disclosure
 published: '2025-08-01'
 poc: Public

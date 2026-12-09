@@ -3,6 +3,7 @@ title: Microsoft Windows 'Quartz.dll'媒体解压缩远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Windows
 published: '2010-06-09'
 poc: Not yet public

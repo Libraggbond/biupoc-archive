@@ -3,6 +3,7 @@ title: 深信服SSL VPN存在命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: 深信服
 product: ssl
 published: '2022-09-08 00:00:00'
 poc: Not yet public

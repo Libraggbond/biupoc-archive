@@ -3,6 +3,7 @@ title: 'yongyou-nc-changeevent-sqli: 用友NC changeEvent SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友NC
 published: '2025-08-01'
 poc: Public

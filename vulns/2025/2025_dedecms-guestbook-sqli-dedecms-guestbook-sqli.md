@@ -3,6 +3,7 @@ title: 'dedecms-guestbook-sqli: DEDECMS Guestbook sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: dedecms
 product: DEDECMS Guestbook
 published: '2025-08-01'
 poc: Public

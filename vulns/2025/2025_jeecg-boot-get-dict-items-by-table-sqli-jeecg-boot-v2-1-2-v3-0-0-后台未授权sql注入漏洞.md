@@ -3,6 +3,7 @@ title: 'jeecg-boot-get-dict-items-by-table-sqli: Jeecg-boot v2.1.2-v3.0.0 后台
 cve: ''
 severity: 高危
 type: ''
+vendor: jeecg
 product: Jeecg-boot
 published: '2025-08-01'
 poc: Public

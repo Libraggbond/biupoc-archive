@@ -3,6 +3,7 @@ title: E-Sic Software livre CMS-认证绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: E-Sic Software livre CMS
 published: '2021-01-19'
 poc: Not yet public

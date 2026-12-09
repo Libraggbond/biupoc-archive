@@ -3,6 +3,7 @@ title: Fortinet FortiSIEM 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: fortinet
 product: Fortinet FortiSIEM
 published: '2024-02-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wisegiga-nas-lfi: WiseGiga NAS - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WiseGiga NAS
 published: '2025-08-01'
 poc: Public

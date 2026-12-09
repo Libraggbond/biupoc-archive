@@ -3,6 +3,7 @@ title: 'coremail-manager-password-disclosure: Coremail 邮件系统未授权访�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Coremail邮件系统
 published: '2025-09-01'
 poc: Not yet public

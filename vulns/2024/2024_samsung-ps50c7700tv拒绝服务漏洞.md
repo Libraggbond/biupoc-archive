@@ -3,6 +3,7 @@ title: Samsung PS50C7700TV拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: Samsung PS50C7700TV
 published: '2024-04-26'
 poc: Not yet public

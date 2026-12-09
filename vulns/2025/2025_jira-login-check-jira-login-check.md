@@ -3,6 +3,7 @@ title: 'jira-login-check: Jira Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: Jira Login Check
 published: '2025-08-01'
 poc: Public

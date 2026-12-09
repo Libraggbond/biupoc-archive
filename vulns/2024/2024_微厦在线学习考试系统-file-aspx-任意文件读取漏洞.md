@@ -3,6 +3,7 @@ title: 微厦在线学习考试系统 file.aspx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 微厦在线学习考试系统
 published: '2024-05-15'
 poc: Not yet public

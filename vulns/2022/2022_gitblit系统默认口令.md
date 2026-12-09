@@ -3,6 +3,7 @@ title: GitBlit系统默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: gitblit
 product: Gitblit
 published: '2022-04-08'
 poc: Not yet public

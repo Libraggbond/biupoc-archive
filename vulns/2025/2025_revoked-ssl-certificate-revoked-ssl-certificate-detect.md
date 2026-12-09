@@ -3,6 +3,7 @@ title: 'revoked-ssl-certificate: Revoked SSL Certificate - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Revoked SSL Certificate
 published: '2025-08-01'
 poc: Public

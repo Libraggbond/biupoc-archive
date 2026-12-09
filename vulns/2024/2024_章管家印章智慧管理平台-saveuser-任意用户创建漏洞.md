@@ -3,6 +3,7 @@ title: 章管家印章智慧管理平台 saveUser 任意用户创建漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 章管家印章智慧管理平台
 published: '2024-08-05'
 poc: Not yet public

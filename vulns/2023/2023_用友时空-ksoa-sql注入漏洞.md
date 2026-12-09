@@ -3,6 +3,7 @@ title: 用友时空 KSOA SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: KSOA
 published: '2023-08-11'
 poc: Not yet public

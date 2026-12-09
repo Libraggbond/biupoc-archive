@@ -3,6 +3,7 @@ title: 森鑫炬水务企业综合运营平台 /Reports/Source/GetSql 文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: ''
 published: '2026-10-26'
 poc: Not yet public

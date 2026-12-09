@@ -3,6 +3,7 @@ title: 泛微eoffice_priv_xml.php 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微
 published: '2021-01-19'
 poc: Not yet public

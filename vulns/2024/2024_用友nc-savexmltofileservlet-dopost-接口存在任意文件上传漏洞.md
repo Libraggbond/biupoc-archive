@@ -3,6 +3,7 @@ title: 用友NC /saveXmlToFileServlet/doPost 接口存在任意文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友NC
 published: '2024-04-10'
 poc: Not yet public

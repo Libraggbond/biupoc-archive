@@ -3,6 +3,7 @@ title: 'gcloud-unrestricted-oracle-db-access: Check for Unrestricted Oracle Data
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: gcloud-unrestricted-oracle-db-access
 published: '2025-08-01'
 poc: Public

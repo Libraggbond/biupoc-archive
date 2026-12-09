@@ -3,6 +3,7 @@ title: 74cms /upload/admin/admin_templates.php 任意文件写入漏洞
 cve: ''
 severity: 严重
 type: 文件写入
+vendor: 74cms
 product: 74cms
 published: '2024-01-04'
 poc: Not yet public

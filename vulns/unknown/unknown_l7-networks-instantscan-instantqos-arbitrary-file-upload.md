@@ -3,6 +3,7 @@ title: L7 Networks InstantScan & InstantQoS - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: L7 Networks InstantScan & InstantQoS
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: CREATIVE cms V1.2-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: CREATIVE cms
 published: '2021-01-19'
 poc: Not yet public

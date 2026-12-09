@@ -3,6 +3,7 @@ title: H3C 路由器 DelL2tpLNSList 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H3C
 published: '2024-02-22'
 poc: Not yet public

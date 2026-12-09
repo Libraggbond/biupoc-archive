@@ -3,6 +3,7 @@ title: 'apache-jspwiki-ip-userenum: Apache JSPWiki - User IP Enumeration'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache JSPWiki
 published: '2025-08-01'
 poc: Public

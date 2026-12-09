@@ -3,6 +3,7 @@ title: 'jinpan-doupload-fileupload: 金盘移动图书馆系统存在任意文�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 金盘移动图书馆系统
 published: '2025-08-01'
 poc: Public

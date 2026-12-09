@@ -3,6 +3,7 @@ title: 天擎终端安全管理系统clientinfobymid方法存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 天擎终端安全管理系统
 published: '2025-09-02'
 poc: Public

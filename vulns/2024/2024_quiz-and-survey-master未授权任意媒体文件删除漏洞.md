@@ -3,6 +3,7 @@ title: Quiz And Survey Master未授权任意媒体文件删除漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Quiz And Survey Master
 published: '2024-02-07'
 poc: Not yet public

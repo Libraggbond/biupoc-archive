@@ -3,6 +3,7 @@ title: Pimcore标题字段存储型跨站脚本漏洞
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: Pimcore
 published: '2024-02-22'
 poc: Not yet public

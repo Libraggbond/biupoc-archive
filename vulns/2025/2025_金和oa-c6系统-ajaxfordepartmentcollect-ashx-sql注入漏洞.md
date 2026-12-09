@@ -3,6 +3,7 @@ title: 金和OA C6系统 AjaxForDepartmentCollect.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA C6系统
 published: '2025-12-19'
 poc: Public

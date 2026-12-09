@@ -3,6 +3,7 @@ title: 'wordpress-ext-mailpress-rce: Wordpress Ext Mailpress RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: wordpress ext mailpress
 published: '2025-09-01'
 poc: Not yet public

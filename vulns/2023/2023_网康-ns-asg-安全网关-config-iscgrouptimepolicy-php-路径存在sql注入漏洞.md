@@ -3,6 +3,7 @@ title: 网康 NS-ASG 安全网关 /config_ISCGroupTimePolicy.php 路径存在SQL
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 网康
 product: 网康NS-ASG
 published: '2023-03-14'
 poc: Not yet public

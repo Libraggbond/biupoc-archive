@@ -3,6 +3,7 @@ title: OpenPrinting CUPS-browsed 未授权 输入验证不当漏洞 可导致远
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: OpenPrinting
 published: '2024-09-27'
 poc: Not yet public

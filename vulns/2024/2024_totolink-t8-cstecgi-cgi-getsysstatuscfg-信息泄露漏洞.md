@@ -3,6 +3,7 @@ title: Totolink T8 cstecgi.cgi getSysStatusCfg 信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: totolink
 product: Totolink T8
 published: '2024-08-17'
 poc: Not yet public

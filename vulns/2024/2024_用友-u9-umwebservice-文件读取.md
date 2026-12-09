@@ -3,6 +3,7 @@ title: 用友-U9-UMWebService-文件读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 用友
 product: 用友U9
 published: '2024-02-29'
 poc: Not yet public

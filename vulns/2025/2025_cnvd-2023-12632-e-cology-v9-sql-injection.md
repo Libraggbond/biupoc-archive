@@ -3,6 +3,7 @@ title: 'CNVD-2023-12632: E-Cology V9 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: E-Cology V9
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 银达汇智智慧校园(安校易)管理系统 FileUpAd.aspx 任意文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 银达汇智智慧校园 管理系统
 published: '2024-08-15'
 poc: Public

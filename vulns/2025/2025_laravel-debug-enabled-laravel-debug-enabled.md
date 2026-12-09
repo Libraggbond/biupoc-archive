@@ -3,6 +3,7 @@ title: 'laravel-debug-enabled: Laravel Debug Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: laravel
 product: Laravel
 published: '2025-08-01'
 poc: Public

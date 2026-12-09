@@ -3,6 +3,7 @@ title: 'yishaadmin-lfi: yishaadmin - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: yishaadmin
 published: '2025-08-01'
 poc: Public

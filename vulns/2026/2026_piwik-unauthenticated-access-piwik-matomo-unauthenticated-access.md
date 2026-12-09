@@ -3,6 +3,7 @@ title: 'piwik-unauthenticated-access: Piwik/Matomo - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: matomo
 product: piwik
 published: '2026-04-09'
 poc: Public

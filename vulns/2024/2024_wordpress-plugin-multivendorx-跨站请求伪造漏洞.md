@@ -3,6 +3,7 @@ title: WordPress plugin MultiVendorX 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: WordPress
 published: '2024-10-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 堡塔云WAF clear_cache 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: WAF
 published: '2024-02-17 13:52:18'
 poc: Not yet public

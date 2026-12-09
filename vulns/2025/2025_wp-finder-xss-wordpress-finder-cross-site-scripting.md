@@ -3,6 +3,7 @@ title: 'wp-finder-xss: WordPress Finder - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: wp finder
 published: '2025-08-01'
 poc: Public

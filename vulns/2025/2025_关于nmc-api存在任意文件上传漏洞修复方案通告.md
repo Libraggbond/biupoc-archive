@@ -3,6 +3,7 @@ title: 关于NMC API存在任意文件上传漏洞修复方案通告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NMC API
 published: '2025-06-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Advanced HRM1.6-系统重装漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Advanced HRM
 published: '2021-01-19'
 poc: Not yet public

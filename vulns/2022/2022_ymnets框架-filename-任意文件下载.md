@@ -3,6 +3,7 @@ title: Ymnets框架 FileName 任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: Ymnets
 published: '2022-07-31'
 poc: Not yet public

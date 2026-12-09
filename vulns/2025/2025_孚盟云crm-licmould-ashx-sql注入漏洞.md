@@ -3,6 +3,7 @@ title: 孚盟云CRM /LicMould.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟CRM
 published: '2025-07-07 18:23:30'
 poc: Not yet public

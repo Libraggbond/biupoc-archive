@@ -3,6 +3,7 @@ title: Realtek RTL8111FP-CG - Missing Authorization
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Realtek RTL8111FP-CG
 published: ''
 poc: Not yet public

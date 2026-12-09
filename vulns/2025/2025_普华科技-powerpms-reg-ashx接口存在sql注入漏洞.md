@@ -3,6 +3,7 @@ title: 普华科技-PowerPMS Reg.ashx接口存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 普华科技PowerPMS Reg
 published: '2025-10-19'
 poc: Public

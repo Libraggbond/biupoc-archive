@@ -3,6 +3,7 @@ title: 'mobiproxy-dashboard: MobiProxy Dashboard - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: mobiproxy dashboard
 published: '2025-08-01'
 poc: Public

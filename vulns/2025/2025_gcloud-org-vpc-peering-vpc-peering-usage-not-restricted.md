@@ -3,6 +3,7 @@ title: 'gcloud-org-vpc-peering: VPC Peering Usage Not Restricted'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-org-vpc-peering
 published: '2025-08-01'
 poc: Public

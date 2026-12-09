@@ -3,6 +3,7 @@ title: Squid 未授权 异常处理不当漏洞 可导致敏感信息泄露
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Squid
 published: '2025-11-26'
 poc: Not yet public

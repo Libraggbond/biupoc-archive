@@ -3,6 +3,7 @@ title: 技嘉｜Gigabyte Control Center - Arbitrary File Write
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Gigabyte Control Center
 published: '2026-03-30'
 poc: Not yet public

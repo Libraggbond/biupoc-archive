@@ -3,6 +3,7 @@ title: 锐捷RAP /cgi-bin/luci/api/auth merge接口 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷RAP
 published: '2024-03-11 20:19:44'
 poc: Not yet public

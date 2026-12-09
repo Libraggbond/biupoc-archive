@@ -3,6 +3,7 @@ title: 同享人力系统hdlUploadFile接口存在任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 同享人力系统
 published: '2024-08-04'
 poc: Not yet public

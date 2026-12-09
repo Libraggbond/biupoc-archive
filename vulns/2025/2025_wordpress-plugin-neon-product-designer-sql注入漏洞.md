@@ -3,6 +3,7 @@ title: WordPress plugin Neon Product Designer SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: wordpress
 product: Neon Product Designer
 published: '2025-01-17'
 poc: Not yet public

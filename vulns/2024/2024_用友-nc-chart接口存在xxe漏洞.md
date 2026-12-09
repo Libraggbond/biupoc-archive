@@ -3,6 +3,7 @@ title: 用友 NC chart接口存在xxe漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 用友
 product: 用友NC
 published: '2024-03-21'
 poc: Not yet public

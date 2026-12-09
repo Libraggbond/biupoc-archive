@@ -3,6 +3,7 @@ title: 青岛积成SCADA实时监控系统命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 青岛积成SCADA实时监控系统
 published: '2021-10-25'
 poc: Not yet public

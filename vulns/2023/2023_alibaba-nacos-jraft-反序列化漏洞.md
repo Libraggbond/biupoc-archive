@@ -3,6 +3,7 @@ title: Alibaba Nacos Jraft 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: alibaba
 product: Alibaba Nacos
 published: '2023-06-05'
 poc: Not yet public

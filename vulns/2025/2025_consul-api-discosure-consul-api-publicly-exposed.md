@@ -3,6 +3,7 @@ title: 'consul-api-discosure: Consul API publicly exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Consul API
 published: '2025-08-01'
 poc: Public

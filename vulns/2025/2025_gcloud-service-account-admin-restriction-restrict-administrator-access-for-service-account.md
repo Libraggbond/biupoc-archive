@@ -3,6 +3,7 @@ title: 'gcloud-service-account-admin-restriction: Restrict Administrator Access 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-service-account-admin-restriction
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Andrey Sidorov MySQL2 代码注入
 cve: ''
 severity: 中危
 type: 代码执行
+vendor: oracle
 product: MySQL
 published: '2024-04-26'
 poc: Not yet public

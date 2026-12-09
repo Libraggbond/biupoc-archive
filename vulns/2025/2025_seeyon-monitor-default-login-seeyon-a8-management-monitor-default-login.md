@@ -3,6 +3,7 @@ title: 'seeyon-monitor-default-login: Seeyon A8 Management Monitor - Default Log
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: Seeyon A8 Management Monitor
 published: '2025-08-01'
 poc: Public

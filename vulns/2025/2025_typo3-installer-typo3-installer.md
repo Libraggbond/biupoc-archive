@@ -3,6 +3,7 @@ title: 'typo3-installer: TYPO3 Installer'
 cve: ''
 severity: 中危
 type: ''
+vendor: typo3
 product: typo3installer
 published: '2025-08-01'
 poc: Public

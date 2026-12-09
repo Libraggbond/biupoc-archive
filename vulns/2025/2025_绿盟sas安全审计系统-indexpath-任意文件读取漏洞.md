@@ -3,6 +3,7 @@ title: 绿盟SAS安全审计系统 indexpath 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 绿盟
 product: 绿盟SAS安全审计系统
 published: '2025-01-22'
 poc: Not yet public

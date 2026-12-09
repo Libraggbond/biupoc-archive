@@ -3,6 +3,7 @@ title: 'jinher-oa-default-login: Jinher oa C6 Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: jinher
 product: Jinher oa
 published: '2025-08-01'
 poc: Public

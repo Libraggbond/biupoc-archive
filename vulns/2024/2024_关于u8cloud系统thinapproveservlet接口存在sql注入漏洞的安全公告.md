@@ -3,6 +3,7 @@ title: 关于U8cloud系统ThinApproveServlet接口存在SQL注入漏洞的安全
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2024-08-23'
 poc: Not yet public

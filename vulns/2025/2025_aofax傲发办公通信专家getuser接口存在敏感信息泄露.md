@@ -3,6 +3,7 @@ title: AOFAX傲发办公通信专家getuser接口存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: AOFAX傲发办公通信专家
 published: '2025-03-31'
 poc: Not yet public

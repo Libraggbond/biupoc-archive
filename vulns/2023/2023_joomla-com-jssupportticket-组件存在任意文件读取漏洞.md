@@ -3,6 +3,7 @@ title: Joomla com_jssupportticket 组件存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: joomla
 product: Joomla
 published: '2023-03-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jsapi-ticket-json: JsAPI Ticket Json'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: jsapi-ticket-json
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 方德桌面操作系统openvswitch内核本地提权漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: 方德桌面操作系统
 published: '2024-04-22'
 poc: Not yet public

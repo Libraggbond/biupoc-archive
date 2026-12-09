@@ -3,6 +3,7 @@ title: Album Photo Sans Nom 'getimg.php'目录遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: Album Photo Sans Nom
 published: '2006-10-18'
 poc: Not yet public

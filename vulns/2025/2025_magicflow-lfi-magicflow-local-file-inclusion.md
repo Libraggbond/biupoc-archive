@@ -3,6 +3,7 @@ title: 'magicflow-lfi: MagicFlow - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: magicflow
 published: '2025-08-01'
 poc: Public

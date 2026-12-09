@@ -3,6 +3,7 @@ title: 'sonicwall-sslvpn-shellshock: Sonicwall SSLVPN - Remote Code Execution (S
 cve: ''
 severity: 高危
 type: ''
+vendor: sonicwall
 product: Sonicwall SSLVPN
 published: '2025-08-01'
 poc: Public

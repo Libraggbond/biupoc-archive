@@ -3,6 +3,7 @@ title: 'magento-downloader-fpd: Magento Downloader - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: magento downloader fpd
 published: '2026-01-08'
 poc: Public

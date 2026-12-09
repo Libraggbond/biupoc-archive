@@ -3,6 +3,7 @@ title: 'dify-ssrf-remote-upload: Dify < 1.13.0 - Unauthenticated SSRF via Remote
 cve: ''
 severity: 高危
 type: ''
+vendor: langgenius
 product: Dify
 published: '2026-06-24'
 poc: Public

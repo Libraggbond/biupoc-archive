@@ -3,6 +3,7 @@ title: 时空智友workflow.sqlResult SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 时空智友
 product: 时空智友
 published: '2022-09-27'
 poc: Not yet public

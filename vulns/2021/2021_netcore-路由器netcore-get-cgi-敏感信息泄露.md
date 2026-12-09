@@ -3,6 +3,7 @@ title: netcore 路由器netcore_get.cgi-敏感信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: netcore
 published: '2021-01-19'
 poc: Not yet public

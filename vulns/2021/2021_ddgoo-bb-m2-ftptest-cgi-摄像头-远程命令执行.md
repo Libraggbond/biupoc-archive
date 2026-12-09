@@ -3,6 +3,7 @@ title: ddgoo_BB_M2 ftptest.cgi 摄像头-远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: ddgoo
 published: '2021-01-19'
 poc: Not yet public

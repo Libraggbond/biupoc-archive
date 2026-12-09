@@ -3,6 +3,7 @@ title: 泛微 E-Office 10 welink-move 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 泛微
 product: 泛微E-Office
 published: '2024-07-01'
 poc: Not yet public

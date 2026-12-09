@@ -3,6 +3,7 @@ title: 山石网科 Web 应用防火墙（WAF）/captcha 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: 山石网科Web应用防火墙（WAF）
 published: '2024-09-06'
 poc: Not yet public

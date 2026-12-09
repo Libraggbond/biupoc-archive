@@ -3,6 +3,7 @@ title: 关于NC系统流程任务查询task的sql注入漏洞漏洞的安全通�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2024-11-27'
 poc: Not yet public

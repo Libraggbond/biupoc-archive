@@ -3,6 +3,7 @@ title: 网动统一通信平台(Active UC)-远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 网动统一通信平台
 published: '2021-07-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'dolphinscheduler-default-login: Apache DolphinScheduler Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache DolphinScheduler
 published: '2025-08-01'
 poc: Public

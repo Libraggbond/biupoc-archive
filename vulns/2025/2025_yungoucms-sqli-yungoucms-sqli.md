@@ -3,6 +3,7 @@ title: 'yungoucms-sqli: YungouCMS sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: YungouCMS
 published: '2025-09-01'
 poc: Not yet public

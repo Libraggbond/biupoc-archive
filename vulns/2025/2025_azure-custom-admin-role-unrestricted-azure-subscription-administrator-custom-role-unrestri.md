@@ -3,6 +3,7 @@ title: 'azure-custom-admin-role-unrestricted: Azure Subscription Administrator C
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Custom Admin Role Unrestricted
 published: '2025-08-01'
 poc: Public

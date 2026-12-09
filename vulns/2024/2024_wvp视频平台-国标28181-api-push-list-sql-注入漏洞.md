@@ -3,6 +3,7 @@ title: WVP视频平台(国标28181) /api/push/list SQL 注入漏洞
 cve: ''
 severity: 高危
 type: HW-2024,SQL注入
+vendor: ''
 product: WVP视频平台
 published: '2024-07-31'
 poc: Not yet public

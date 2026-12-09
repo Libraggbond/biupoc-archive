@@ -3,6 +3,7 @@ title: 安达通SJW74VPN与IAM网关系统-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 安达通SJW74VPN
 published: '2021-01-19'
 poc: Not yet public

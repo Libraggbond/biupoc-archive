@@ -3,6 +3,7 @@ title: 泛微E-Message 管理界面存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 泛微
 product: 泛微E-Message
 published: '2024-04-23'
 poc: Not yet public

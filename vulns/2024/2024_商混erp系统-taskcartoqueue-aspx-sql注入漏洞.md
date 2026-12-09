@@ -3,6 +3,7 @@ title: 商混ERP系统 TaskCarToQueue.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 商混ERP系统
 published: '2024-09-18'
 poc: Not yet public

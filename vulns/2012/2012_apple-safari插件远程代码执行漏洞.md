@@ -3,6 +3,7 @@ title: Apple Safari插件远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: apple
 product: Apple Safari
 published: '2012-03-08'
 poc: Not yet public

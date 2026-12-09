@@ -3,6 +3,7 @@ title: 'firewall-password-leak: 防火墙硬编码漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: firewall-password-leak
 published: '2025-09-01'
 poc: Not yet public

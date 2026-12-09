@@ -3,6 +3,7 @@ title: 'ibm-hmc-default-login: IBM Power HMC - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IBM Power HMC
 published: '2025-08-01'
 poc: Public

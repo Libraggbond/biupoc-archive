@@ -3,6 +3,7 @@ title: 'CNVD-2023-12632: 泛微 OA e-cology v9 sql 注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA e-cology
 published: '2025-08-01'
 poc: Public

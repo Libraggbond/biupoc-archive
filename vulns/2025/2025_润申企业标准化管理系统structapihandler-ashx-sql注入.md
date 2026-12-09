@@ -3,6 +3,7 @@ title: 润申企业标准化管理系统StructAPIHandler.ashx SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 润申企业标准化管理系统
 published: '2025-11-19'
 poc: Public

@@ -3,6 +3,7 @@ title: 网御防火墙系统命令注入漏洞pcm_ddos_select_del
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 网御防火墙系统
 published: '2021-10-08'
 poc: Not yet public

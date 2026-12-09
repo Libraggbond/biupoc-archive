@@ -3,6 +3,7 @@ title: TOPSEC TOS (NGFW4000) maincgi.cgi-远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 天融信
 product: TOPSEC TOS
 published: '2021-01-19'
 poc: Not yet public

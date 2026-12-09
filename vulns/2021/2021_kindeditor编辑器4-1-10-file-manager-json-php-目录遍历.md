@@ -3,6 +3,7 @@ title: kindeditor编辑器4.1.10 file_manager_json.php-目录遍历
 cve: ''
 severity: 低危
 type: 目录遍历
+vendor: ''
 product: kindeditor编辑器4.1.10
 published: '2021-01-19'
 poc: Not yet public

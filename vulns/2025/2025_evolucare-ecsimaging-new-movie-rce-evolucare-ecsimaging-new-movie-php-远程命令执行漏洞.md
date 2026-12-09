@@ -3,6 +3,7 @@ title: 'evolucare-ecsimaging-new-movie-rce: Evolucare Ecsimaging new_movie.php �
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Evolucare Ecsimaging
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 友数聚 findArchiveReportByDah 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 友数聚
 published: '2025-09-23'
 poc: Public

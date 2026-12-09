@@ -3,6 +3,7 @@ title: Samba 'Perl-Based DCE/RPC IDL'编译器远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 整数溢出
+vendor: ''
 product: Samba
 published: '2012-04-11'
 poc: Not yet public

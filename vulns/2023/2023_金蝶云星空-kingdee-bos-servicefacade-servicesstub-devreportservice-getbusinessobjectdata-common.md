@@ -3,6 +3,7 @@ title: 金蝶云星空 Kingdee.BOS.ServiceFacade.ServicesStub.DevReportService.G
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 金蝶
 product: 金蝶云星空Kingdee
 published: '2023-06-30'
 poc: Not yet public

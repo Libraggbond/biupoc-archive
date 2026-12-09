@@ -3,6 +3,7 @@ title: 'gcloud-func-pubsub-dlt-missing: Configure Dead Lettering for Pub/Sub-Tri
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'gcloud-unrestricted-postgresql-access: Check for Unrestricted PostgreSQL
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: gcloud unrestricted postgresql access
 published: '2025-08-01'
 poc: Public

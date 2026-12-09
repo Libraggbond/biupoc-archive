@@ -3,6 +3,7 @@ title: 大华DSS平安城市 /itc/attachment_downloadAtt.action 任意文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 大华
 product: 大华DSS
 published: '2024-04-10'
 poc: Not yet public

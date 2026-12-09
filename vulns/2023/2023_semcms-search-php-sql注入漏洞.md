@@ -3,6 +3,7 @@ title: SEMCMS search.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: mingsoft
 product: MCMS
 published: '2023-09-26'
 poc: Not yet public

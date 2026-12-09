@@ -3,6 +3,7 @@ title: 'linux-rhosts-hostsequiv-misconfig: Rhosts and Hosts.equiv Misconfigurati
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Linux Rhosts Hosts Equiv Misconfig
 published: '2025-08-01'
 poc: Public

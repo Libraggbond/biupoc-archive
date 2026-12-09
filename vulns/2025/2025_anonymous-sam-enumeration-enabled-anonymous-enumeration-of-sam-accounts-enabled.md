@@ -3,6 +3,7 @@ title: 'anonymous-sam-enumeration-enabled: Anonymous Enumeration of SAM Accounts
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Anonymous SAM Enumeration Enabled
 published: '2025-08-01'
 poc: Public

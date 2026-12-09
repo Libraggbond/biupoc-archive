@@ -3,6 +3,7 @@ title: 管家婆订货易在线商城 VshopProcess.ashx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 管家婆订货易
 published: '2024-03-07'
 poc: Public

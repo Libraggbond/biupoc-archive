@@ -3,6 +3,7 @@ title: 时光动态网站平台 Cicro 3e WS /servlet/DownLoad 路径存在任意
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Cicro 3e WS
 published: '2023-03-21'
 poc: Not yet public

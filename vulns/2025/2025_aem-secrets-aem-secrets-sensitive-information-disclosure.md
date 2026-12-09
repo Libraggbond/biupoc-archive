@@ -3,6 +3,7 @@ title: 'aem-secrets: AEM Secrets - Sensitive Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AEM Secrets
 published: '2025-08-01'
 poc: Public

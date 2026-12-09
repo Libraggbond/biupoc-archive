@@ -3,6 +3,7 @@ title: 'phpbb-installer: phpBB Installation File Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpbb
 product: phpBB
 published: '2025-08-01'
 poc: Public

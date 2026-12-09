@@ -3,6 +3,7 @@ title: OwnCloud webdav 权限绕过致代码执行漏洞
 cve: ''
 severity: 严重
 type: 鉴权绕过
+vendor: ''
 product: OwnCloud webdav
 published: '2023-11-23'
 poc: Not yet public

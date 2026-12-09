@@ -3,6 +3,7 @@ title: 'newcapec-detect: 掌上校园服务管理平台'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: 掌上校园服务管理平台
 published: '2025-08-01'
 poc: Public

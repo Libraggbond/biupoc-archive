@@ -3,6 +3,7 @@ title: 夏普Sharp多功能打印机 installed_emanual_list.html 未授权访问
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 夏普Sharp多功能打印机
 published: '2024-07-31'
 poc: Not yet public

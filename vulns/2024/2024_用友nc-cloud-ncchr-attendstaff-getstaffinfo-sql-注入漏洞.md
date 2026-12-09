@@ -3,6 +3,7 @@ title: 用友NC-Cloud /ncchr/attendstaff/getStaffInfo SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱
+vendor: 用友
 product: 用友NC-Cloud
 published: '2024-12-20'
 poc: Not yet public

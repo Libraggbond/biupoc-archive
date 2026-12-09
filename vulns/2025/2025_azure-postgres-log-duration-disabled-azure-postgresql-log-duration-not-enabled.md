@@ -3,6 +3,7 @@ title: 'azure-postgres-log-duration-disabled: Azure PostgreSQL Log Duration Not 
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: azure postgres
 published: '2025-08-01'
 poc: Public

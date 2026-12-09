@@ -3,6 +3,7 @@ title: 'jira-service-desk-signup: Jira Service Desk Signup'
 cve: ''
 severity: 中危
 type: ''
+vendor: atlassian
 product: jira service desk signup
 published: '2025-08-01'
 poc: Public

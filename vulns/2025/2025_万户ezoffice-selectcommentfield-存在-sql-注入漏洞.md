@@ -3,6 +3,7 @@ title: 万户ezOFFICE selectCommentField 存在 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户ezOFFICE
 published: '2025-03-10'
 poc: Not yet public

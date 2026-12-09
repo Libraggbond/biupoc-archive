@@ -3,6 +3,7 @@ title: EKing-管理易存在任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: EKing管理易
 published: '2023-11-03'
 poc: Not yet public

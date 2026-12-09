@@ -3,6 +3,7 @@ title: 'sendmail-forward-exposure: Sendmail .forward File - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Sendmail
 published: '2026-01-24'
 poc: Public

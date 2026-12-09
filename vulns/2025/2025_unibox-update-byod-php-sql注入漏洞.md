@@ -3,6 +3,7 @@ title: Unibox update_byod.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Unibox
 published: '2025-07-04 10:32:36'
 poc: Not yet public

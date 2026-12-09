@@ -3,6 +3,7 @@ title: uclibc-ng和uclibc 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: uclibc-ng
 published: '2017-01-28'
 poc: Not yet public

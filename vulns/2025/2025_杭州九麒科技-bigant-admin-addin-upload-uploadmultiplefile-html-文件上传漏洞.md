@@ -3,6 +3,7 @@ title: 杭州九麒科技 BigAnt-Admin /Addin/Upload/uploadMultipleFile.html 文
 cve: ''
 severity: 高危
 type: 文件上传,HW-2025
+vendor: ''
 product: 杭州九麒科技BigAnt Admin
 published: '2025-07-22'
 poc: Not yet public

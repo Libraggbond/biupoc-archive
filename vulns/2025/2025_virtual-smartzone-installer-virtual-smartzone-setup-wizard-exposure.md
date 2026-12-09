@@ -3,6 +3,7 @@ title: 'virtual-smartzone-installer: Virtual SmartZone Setup Wizard - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: virtual-smartzone-installer
 published: '2025-08-01'
 poc: Public

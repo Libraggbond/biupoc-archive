@@ -3,6 +3,7 @@ title: Joplin Server /login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: Joplin Server
 published: '2026-02-28'
 poc: Not yet public

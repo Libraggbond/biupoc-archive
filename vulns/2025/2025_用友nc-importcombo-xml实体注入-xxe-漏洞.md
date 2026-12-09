@@ -3,6 +3,7 @@ title: 用友NC importCombo XML实体注入（XXE）漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 用友
 product: 用友NC
 published: '2025-08-12'
 poc: Not yet public

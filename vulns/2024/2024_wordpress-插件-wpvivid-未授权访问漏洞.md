@@ -3,6 +3,7 @@ title: WordPress 插件 WPvivid 未授权访问漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: wordpress
 product: WPvivid
 published: '2024-06-06'
 poc: Not yet public

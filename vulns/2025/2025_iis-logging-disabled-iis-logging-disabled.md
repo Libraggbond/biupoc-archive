@@ -3,6 +3,7 @@ title: 'iis-logging-disabled: IIS Logging Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: IIS
 published: '2025-08-01'
 poc: Public

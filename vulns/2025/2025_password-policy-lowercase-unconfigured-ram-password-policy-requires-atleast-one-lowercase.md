@@ -3,6 +3,7 @@ title: 'password-policy-lowercase-unconfigured: RAM Password Policy requires atl
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RAM
 published: '2025-08-01'
 poc: Public

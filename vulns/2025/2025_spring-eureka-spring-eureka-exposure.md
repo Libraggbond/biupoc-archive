@@ -3,6 +3,7 @@ title: 'spring-eureka: Spring Eureka Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: spring
 product: springeureka
 published: '2025-08-01'
 poc: Public

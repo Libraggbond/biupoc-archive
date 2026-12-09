@@ -3,6 +3,7 @@ title: 'enjoycrm-cwsuploadpicture-fileread: EnjoyRMIS CRM cwsuploadpicture.asmx 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EnjoyCRM RMIS CRM
 published: '2025-08-01'
 poc: Public

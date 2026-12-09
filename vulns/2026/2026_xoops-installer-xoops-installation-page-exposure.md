@@ -3,6 +3,7 @@ title: 'xoops-installer: XOOPS Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: xoops
 product: xoops-installer
 published: '2026-07-09'
 poc: Public

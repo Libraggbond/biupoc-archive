@@ -3,6 +3,7 @@ title: 赛蓝企业管理平台System_FocusList接口存在任意文件上传0da
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 赛蓝
 product: 赛蓝企业管理平台
 published: '2024-08-10'
 poc: Not yet public

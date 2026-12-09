@@ -3,6 +3,7 @@ title: Honeywell智能家居系统-弱口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: Honeywell智能家居系统
 published: '2021-01-19'
 poc: Not yet public

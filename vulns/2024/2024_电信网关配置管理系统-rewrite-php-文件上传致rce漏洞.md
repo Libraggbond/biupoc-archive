@@ -3,6 +3,7 @@ title: 电信网关配置管理系统 rewrite.php 文件上传致RCE漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 电信网关配置管理系统
 published: '2024-06-14'
 poc: Not yet public

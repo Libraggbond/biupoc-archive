@@ -3,6 +3,7 @@ title: 'yonyou-crm-import-php-fileupload: 用友CRM客户关系管理系统任�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: Yonyou CRM Import PHP Fileupload
 published: '2025-08-01'
 poc: Public

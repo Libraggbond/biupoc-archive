@@ -3,6 +3,7 @@ title: 和欣控制Webtalk系统命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 和欣控制Webtalk系统
 published: '2022-09-15'
 poc: Not yet public

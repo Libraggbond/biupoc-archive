@@ -3,6 +3,7 @@ title: FLIR AX8 摄像头 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: FLIR AX8
 published: '2023-07-26'
 poc: Not yet public

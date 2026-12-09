@@ -3,6 +3,7 @@ title: 'httpbin-xss: HTTPBin - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HTTPBin
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Sophos Firewall User Portal and Webadmin 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Sophos Firewall User Portal
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: IEI 威強電工業電腦｜iVEC-IEI Virtualization Edge Computer - 存�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: iVEC-IEI Virtualization Edge Computer
 published: '2026-06-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 通达OA get_datas.php SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 通达
 product: 通达OA
 published: '2024-05-23'
 poc: Not yet public

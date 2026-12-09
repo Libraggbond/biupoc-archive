@@ -3,6 +3,7 @@ title: django-s3file 路径遍历漏洞
 cve: ''
 severity: 严重
 type: 路径遍历
+vendor: djangoproject
 product: Django
 published: '2022-06-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'huawei-router-auth-bypass: Huawei Router - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: 华为
 product: Huawei Router
 published: '2025-08-01'
 poc: Public

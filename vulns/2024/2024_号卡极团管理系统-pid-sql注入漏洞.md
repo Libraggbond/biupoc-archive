@@ -3,6 +3,7 @@ title: 号卡极团管理系统 pid SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 号卡极团管理系统
 published: '2024-04-03'
 poc: Not yet public

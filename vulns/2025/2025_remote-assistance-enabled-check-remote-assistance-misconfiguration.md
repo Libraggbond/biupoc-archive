@@ -3,6 +3,7 @@ title: 'remote-assistance-enabled: Check Remote Assistance Misconfiguration'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: remote-assistance-enabled
 published: '2025-08-01'
 poc: Public

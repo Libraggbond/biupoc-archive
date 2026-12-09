@@ -3,6 +3,7 @@ title: WordPress SuperStoreFinder-wp 插件 import.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: wordpress
 product: WordPress SuperStoreFinder-wp插件
 published: '2023-06-30'
 poc: Not yet public

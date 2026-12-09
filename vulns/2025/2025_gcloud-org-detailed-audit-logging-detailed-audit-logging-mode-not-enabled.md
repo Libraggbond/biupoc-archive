@@ -3,6 +3,7 @@ title: 'gcloud-org-detailed-audit-logging: Detailed Audit Logging Mode Not Enabl
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-org-detailed-audit-logging
 published: '2025-08-01'
 poc: Public

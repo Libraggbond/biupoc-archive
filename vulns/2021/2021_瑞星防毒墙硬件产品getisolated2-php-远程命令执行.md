@@ -3,6 +3,7 @@ title: 瑞星防毒墙硬件产品getisolated2.php-远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 瑞星防毒墙
 published: '2021-01-19'
 poc: Not yet public

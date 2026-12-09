@@ -3,6 +3,7 @@ title: 'smtp-open-relay: Linux SMTP Open Relay Misconfigured'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Linux
 published: '2025-08-01'
 poc: Public

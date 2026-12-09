@@ -3,6 +3,7 @@ title: 'gcloud-org-auto-iam-grants: Automatic IAM Role Grants for Default Servic
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud org auto iam grants
 published: '2025-08-01'
 poc: Public

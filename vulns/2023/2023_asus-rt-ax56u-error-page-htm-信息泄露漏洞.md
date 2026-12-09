@@ -3,6 +3,7 @@ title: ASUS RT-AX56U /error_page.htm 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: ASUS RT-AX56U
 published: '2023-09-30'
 poc: Not yet public

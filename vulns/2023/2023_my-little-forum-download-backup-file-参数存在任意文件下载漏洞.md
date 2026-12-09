@@ -3,6 +3,7 @@ title: My Little Forum download_backup_file 参数存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: My Little Forum
 published: '2023-03-14'
 poc: Not yet public

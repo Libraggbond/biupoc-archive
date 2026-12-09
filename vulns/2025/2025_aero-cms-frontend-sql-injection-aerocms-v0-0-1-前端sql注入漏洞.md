@@ -3,6 +3,7 @@ title: 'aero-cms-frontend-sql-injection: AeroCMS v0.0.1 前端sql注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: aerocms_project
 product: AeroCMS
 published: '2025-08-01'
 poc: Public

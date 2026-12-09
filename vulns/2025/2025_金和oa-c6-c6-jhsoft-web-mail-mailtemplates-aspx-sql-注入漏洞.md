@@ -3,6 +3,7 @@ title: 金和OA C6 /C6/Jhsoft.Web.Mail/MailTemplates.aspx/ SQL 注入漏洞
 cve: ''
 severity: 严重
 type: AI,两高一弱2025,SQL注入
+vendor: 金和
 product: 金和OA
 published: '2025-07-18'
 poc: Not yet public

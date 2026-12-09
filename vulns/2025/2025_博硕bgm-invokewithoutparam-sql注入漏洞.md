@@ -3,6 +3,7 @@ title: 博硕BGM InvokeWithOutParam SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 博硕BGM
 published: '2025-10-29'
 poc: Public

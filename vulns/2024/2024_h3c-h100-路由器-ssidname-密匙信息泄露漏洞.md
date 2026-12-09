@@ -3,6 +3,7 @@ title: H3C-H100 路由器 ssidName 密匙信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: H3C H100
 published: '2024-05-09'
 poc: Not yet public

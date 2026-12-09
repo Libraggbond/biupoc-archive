@@ -3,6 +3,7 @@ title: 'azure-vm-byok-disk-volumes-not-enabled: Azure VM Disk Volumes BYOK Encry
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure VM
 published: '2025-08-01'
 poc: Public

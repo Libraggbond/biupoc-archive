@@ -3,6 +3,7 @@ title: 'ctcms-detect: 赤兔CMS'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ctcms赤兔CMS
 published: '2025-08-01'
 poc: Public

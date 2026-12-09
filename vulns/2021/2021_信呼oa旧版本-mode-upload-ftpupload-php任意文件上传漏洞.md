@@ -3,6 +3,7 @@ title: 信呼OA旧版本/mode/upload/ftpupload.php任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 信呼OA
 published: '2021-01-19'
 poc: Not yet public

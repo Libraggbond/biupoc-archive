@@ -3,6 +3,7 @@ title: 'hikvision-center-fastjson-rce: 海康威视综合安防-运行管理中�
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: Hikvision Center Fastjson
 published: '2025-09-01'
 poc: Not yet public

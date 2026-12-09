@@ -3,6 +3,7 @@ title: Symantec Ghost Solutions Suite和Symantec Deployment Solution 远程代�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Ghost
 published: '2015-09-21'
 poc: Not yet public

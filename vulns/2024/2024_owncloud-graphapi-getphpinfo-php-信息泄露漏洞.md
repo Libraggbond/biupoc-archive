@@ -3,6 +3,7 @@ title: OwnCloud Graphapi GetPhpInfo.php 信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: owncloud
 product: OwnCloud
 published: '2024-05-31'
 poc: Not yet public

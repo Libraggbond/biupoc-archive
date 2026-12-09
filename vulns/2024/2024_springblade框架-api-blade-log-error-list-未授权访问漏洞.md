@@ -3,6 +3,7 @@ title: SpringBlade框架 /api/blade-log/error/list 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: spring
 product: SpringBlade
 published: '2024-03-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-vertexai-root-access: Root Access Not Disabled for Vertex AI Note
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud vertex ai root access
 published: '2025-08-01'
 poc: Public

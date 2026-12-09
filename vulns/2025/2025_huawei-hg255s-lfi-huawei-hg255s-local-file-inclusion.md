@@ -3,6 +3,7 @@ title: 'huawei-hg255s-lfi: Huawei HG255s - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: huawei
 product: Huawei HG255s
 published: '2025-08-01'
 poc: Public

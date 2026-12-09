@@ -3,6 +3,7 @@ title: WordPress plugin LSD Google Maps Embedder 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: Google Maps Embedder
 published: '2025-01-18'
 poc: Not yet public

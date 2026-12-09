@@ -3,6 +3,7 @@ title: 用友政务系统 /ma/emp/api/seletMaEmpListForPrsCalc 未授权访问�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: 用友
 product: 用友政务系统
 published: '2026-05-09'
 poc: Public

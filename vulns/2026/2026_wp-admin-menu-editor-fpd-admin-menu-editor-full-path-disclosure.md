@@ -3,6 +3,7 @@ title: 'wp-admin-menu-editor-fpd: Admin Menu Editor - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: wp-admin-menu-editor-fpd
 published: '2026-01-08'
 poc: Public

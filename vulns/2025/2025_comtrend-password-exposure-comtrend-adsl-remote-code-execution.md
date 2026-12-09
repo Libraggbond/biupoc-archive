@@ -3,6 +3,7 @@ title: 'comtrend-password-exposure: Comtrend ADSL - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Comtrend ADSL
 published: '2025-08-01'
 poc: Public

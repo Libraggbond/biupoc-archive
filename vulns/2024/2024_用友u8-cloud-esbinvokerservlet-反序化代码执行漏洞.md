@@ -3,6 +3,7 @@ title: 用友U8 Cloud /ESBInvokerServlet 反序化代码执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,代码执行,HW-2024
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-08-07'
 poc: Not yet public

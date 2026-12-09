@@ -3,6 +3,7 @@ title: Livetecs Timelive 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Livetecs Timelive
 published: '2014-04-28'
 poc: Not yet public

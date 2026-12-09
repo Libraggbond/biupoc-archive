@@ -3,6 +3,7 @@ title: 商之器科技｜Uniweb/SoliPACS WebServer - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Uniweb SoliPACS WebServer
 published: ''
 poc: Not yet public

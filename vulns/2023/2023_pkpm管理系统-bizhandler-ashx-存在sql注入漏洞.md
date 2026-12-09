@@ -3,6 +3,7 @@ title: pkpm管理系统 BizHandler.ashx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: pkpm系统
 published: '2023-11-24'
 poc: Not yet public

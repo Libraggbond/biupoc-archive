@@ -3,6 +3,7 @@ title: Apache Struts ‘includeParams’安全绕过漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: apache
 product: Apache Struts
 published: '2013-07-11'
 poc: Not yet public

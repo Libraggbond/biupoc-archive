@@ -3,6 +3,7 @@ title: 'squadcast-takeover: Squadcast Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: squadcast
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Zkteco百傲瑞达安防管理系统平台 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 百傲瑞达安防管理系统平台
 published: '2024-04-18'
 poc: Not yet public

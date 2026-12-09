@@ -3,6 +3,7 @@ title: 'e-cology-springframework-directory-traversal: 泛微OA e-cology springfr
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: e-cology springframework
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'advanced-access-manager-lfi: WordPress Advanced Access Manager < 5.9.9 -
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Advanced Access Manager
 published: '2025-08-01'
 poc: Public

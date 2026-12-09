@@ -3,6 +3,7 @@ title: IBM Cognos Analytics 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM Cognos Analytics
 published: '2024-12-20'
 poc: Not yet public

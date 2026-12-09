@@ -3,6 +3,7 @@ title: Ceph /api/auth 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令,AI,两高一弱2025
+vendor: ''
 product: Ceph
 published: '2025-12-05'
 poc: Not yet public

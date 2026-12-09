@@ -3,6 +3,7 @@ title: 'cpanel-mailman-xss: cPanel Mailman - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: cpanel-mailman
 published: '2026-06-17'
 poc: Public

@@ -3,6 +3,7 @@ title: 畅捷通 T+ FileUploadHandler.ashx 存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 畅捷通T+
 published: '2024-03-14'
 poc: Not yet public

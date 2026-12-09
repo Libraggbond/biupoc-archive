@@ -3,6 +3,7 @@ title: 关于U8cloud3.0-5.1sp版本EinvoiceUploadAction存在任意文件上传�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: U8cloud3.0
 published: '2026-04-02'
 poc: Not yet public

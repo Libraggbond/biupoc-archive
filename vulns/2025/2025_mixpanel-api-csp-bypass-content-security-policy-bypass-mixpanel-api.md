@@ -3,6 +3,7 @@ title: 'mixpanel-api-csp-bypass: Content-Security-Policy Bypass - Mixpanel API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: mixpanel api csp bypass
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: CampCodes Supplier Management System SQL注入漏洞
 cve: ''
 severity: 高危
 type: 注入
+vendor: ''
 product: CampCodes Supplier Management System
 published: '2025-12-30'
 poc: Not yet public

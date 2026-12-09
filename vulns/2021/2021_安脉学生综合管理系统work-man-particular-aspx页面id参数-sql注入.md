@@ -3,6 +3,7 @@ title: 安脉学生综合管理系统Work_Man_Particular.aspx页面id参数-SQL�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 安脉学生综合管理系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: HPE Edgeline Infrastructure Manager 认证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: hp
 product: HPE Edgeline Infrastructure Manager
 published: '2024-05-31'
 poc: Not yet public

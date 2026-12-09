@@ -3,6 +3,7 @@ title: 通天星主动安全监控云平台 FileUploadAction_upload 任意文件
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 通天星主动安全监控云平台
 published: '2024-07-27'
 poc: Not yet public

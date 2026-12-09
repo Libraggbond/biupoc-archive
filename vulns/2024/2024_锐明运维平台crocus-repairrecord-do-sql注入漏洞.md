@@ -3,6 +3,7 @@ title: 锐明运维平台Crocus RepairRecord.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 锐明运维平台
 published: '2024-08-28'
 poc: Not yet public

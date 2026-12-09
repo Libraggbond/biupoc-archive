@@ -3,6 +3,7 @@ title: IBM Security Verify Access 代码注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: IBM Security Verify Access
 published: '2025-02-23'
 poc: Not yet public

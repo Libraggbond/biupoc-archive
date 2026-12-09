@@ -3,6 +3,7 @@ title: 金叶物联网大数据管理平台 /data/file/download 文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 金叶物联网大数据管理平台
 published: '2026-06-12'
 poc: Not yet public

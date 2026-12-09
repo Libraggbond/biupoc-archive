@@ -3,6 +3,7 @@ title: 'samsung-printer-default-login: Samsung Printer - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: samsung
 product: Samsung Printer
 published: '2025-08-01'
 poc: Public

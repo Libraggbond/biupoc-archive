@@ -3,6 +3,7 @@ title: 'microstrategy-ssrf: MicroStrategy tinyurl - Server-Side Request Forgery 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MicroStrategy
 published: '2025-08-01'
 poc: Public

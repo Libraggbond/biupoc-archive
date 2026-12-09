@@ -3,6 +3,7 @@ title: 'springboot-x-application-context: Spring Boot `X-Application-Context` He
 cve: ''
 severity: 低危
 type: ''
+vendor: spring
 product: springboot x application context
 published: '2026-01-24'
 poc: Public

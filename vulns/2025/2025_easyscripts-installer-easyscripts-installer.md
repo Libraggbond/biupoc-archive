@@ -3,6 +3,7 @@ title: 'easyscripts-installer: Easyscripts Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: easyscriptsinstaller
 published: '2025-08-01'
 poc: Public

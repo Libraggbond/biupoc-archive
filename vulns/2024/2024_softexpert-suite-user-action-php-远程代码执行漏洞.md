@@ -3,6 +3,7 @@ title: SoftExpert Suite user_action.php 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SoftExpert Suite
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'forismatic-api-csp-bypass: Content-Security-Policy Bypass - Forismatic A
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: forismatic-api-csp-bypass
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'gcloud-gke-public-endpoint-enabled: GKE Clusters with Public Control Pla
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke
 published: '2025-08-01'
 poc: Public

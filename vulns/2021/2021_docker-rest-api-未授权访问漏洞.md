@@ -3,6 +3,7 @@ title: Docker REST API 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: docker
 published: '2021-03-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微OA Ecology9 uploaderOperate.jsp 前台任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 泛微
 product: 泛微Ecology
 published: '2021-07-07'
 poc: Not yet public

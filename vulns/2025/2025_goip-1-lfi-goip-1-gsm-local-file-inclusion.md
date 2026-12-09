@@ -3,6 +3,7 @@ title: 'goip-1-lfi: GoIP-1 GSM - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: GoIP-1 GSM
 published: '2025-08-01'
 poc: Public

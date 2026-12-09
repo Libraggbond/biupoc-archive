@@ -3,6 +3,7 @@ title: 黄药师药业管理软件 xsdservice 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 黄药师药业管理软件
 published: '2024-12-30'
 poc: Public

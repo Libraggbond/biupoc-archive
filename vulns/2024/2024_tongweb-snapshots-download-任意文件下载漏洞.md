@@ -3,6 +3,7 @@ title: TongWeb /snapshots/download 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 东方通
 product: TongWeb
 published: '2024-10-25'
 poc: Not yet public

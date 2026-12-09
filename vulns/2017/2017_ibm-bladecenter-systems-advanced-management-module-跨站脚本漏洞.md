@@ -3,6 +3,7 @@ title: IBM BladeCenter Systems Advanced Management Module 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM BladeCenter Systems Advanced Management Module
 published: '2017-03-02'
 poc: Not yet public

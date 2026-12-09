@@ -3,6 +3,7 @@ title: 大华ICC智能物联管理平台 /evo-apigw/evo-cascade/mas/upper-domain
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 大华
 product: 大华ICC智能物联管理平台
 published: '2026-06-05'
 poc: Not yet public

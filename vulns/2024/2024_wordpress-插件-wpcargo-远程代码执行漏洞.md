@@ -3,6 +3,7 @@ title: WordPress 插件 WPCargo 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WPCargo
 published: '2024-02-22'
 poc: Not yet public

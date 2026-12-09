@@ -3,6 +3,7 @@ title: WordPress plugin Forms for Mailchimp by Optin Cat 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Forms for Mailchimp
 published: '2024-10-28'
 poc: Not yet public

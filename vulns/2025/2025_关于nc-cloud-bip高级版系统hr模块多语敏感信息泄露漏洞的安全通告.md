@@ -3,6 +3,7 @@ title: 关于NC Cloud、BIP高级版系统HR模块多语敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC Cloud, BIP高级版系统
 published: '2025-11-11'
 poc: Not yet public

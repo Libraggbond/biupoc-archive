@@ -3,6 +3,7 @@ title: 蓝凌OA /sys/webservice/elecPsealUseWebService 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2025-04-01'
 poc: Not yet public

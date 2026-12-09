@@ -3,6 +3,7 @@ title: Nextcloud Server和ownCloud Server 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Nextcloud
 published: '2017-03-28'
 poc: Not yet public

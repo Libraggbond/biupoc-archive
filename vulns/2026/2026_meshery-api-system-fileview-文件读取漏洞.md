@@ -3,6 +3,7 @@ title: Meshery /api/system/fileView 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: meshery
 product: Meshery
 published: '2026-04-10'
 poc: Not yet public

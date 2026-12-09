@@ -3,6 +3,7 @@ title: BEESCMS企业建站系统v4.0-后台绕过登录
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: BEESCMS
 published: '2021-01-19'
 poc: Not yet public

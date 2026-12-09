@@ -3,6 +3,7 @@ title: 瑞斯康达智能网关 vpn_template_style.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 瑞斯康达智能网关
 published: '2025-01-17'
 poc: Not yet public

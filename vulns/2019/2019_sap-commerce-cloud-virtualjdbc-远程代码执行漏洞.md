@@ -3,6 +3,7 @@ title: SAP Commerce Cloud virtualjdbc 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: SAP Commerce Cloud
 published: '2019-08-14'
 poc: Not yet public

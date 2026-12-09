@@ -3,6 +3,7 @@ title: 'apache-struts-showcase: Apache Struts - ShowCase Application Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache Struts
 published: '2025-08-01'
 poc: Public

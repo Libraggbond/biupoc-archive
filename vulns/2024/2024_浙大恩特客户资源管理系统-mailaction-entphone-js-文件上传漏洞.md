@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 /MailAction.entphone;.js 文件上�
 cve: ''
 severity: 严重
 type: 文件上传,两高一弱
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2024-09-27'
 poc: Not yet public

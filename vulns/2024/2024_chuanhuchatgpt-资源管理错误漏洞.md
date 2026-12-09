@@ -3,6 +3,7 @@ title: ChuanhuChatGPT 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: ChuanhuChatGPT
 published: '2024-07-13'
 poc: Not yet public

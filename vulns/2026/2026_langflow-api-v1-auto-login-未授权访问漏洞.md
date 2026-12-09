@@ -3,6 +3,7 @@ title: Langflow /api/v1/auto_login 未授权访问漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: langflow
 product: Langflow
 published: '2026-04-17'
 poc: Public

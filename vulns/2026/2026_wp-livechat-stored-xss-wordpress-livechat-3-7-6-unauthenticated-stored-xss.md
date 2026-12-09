@@ -3,6 +3,7 @@ title: 'wp-livechat-stored-xss: WordPress LiveChat < 3.7.6 - Unauthenticated Sto
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress LiveChat
 published: '2026-05-19'
 poc: Public

@@ -3,6 +3,7 @@ title: 致远OA /seeyon/officeservlet 数据库账号密码读取漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 致远
 product: 致远OA
 published: '2024-04-22'
 poc: Not yet public

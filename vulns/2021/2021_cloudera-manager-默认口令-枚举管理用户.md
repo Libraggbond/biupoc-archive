@@ -3,6 +3,7 @@ title: Cloudera Manager-默认口令/枚举管理用户
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Cloudera Manager
 published: '2021-01-19'
 poc: Not yet public

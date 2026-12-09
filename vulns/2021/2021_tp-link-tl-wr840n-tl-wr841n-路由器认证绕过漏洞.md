@@ -3,6 +3,7 @@ title: TP-Link TL-WR840N/TL-WR841N 路由器认证绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: tp-link
 product: TP-Link TL-WR840N
 published: '2021-12-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 润申信息企业标准化管理系统 /UpdataLogHandler.ashx SQL 注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 润申信息企业标准化管理系统
 published: '2024-11-08'
 poc: Not yet public

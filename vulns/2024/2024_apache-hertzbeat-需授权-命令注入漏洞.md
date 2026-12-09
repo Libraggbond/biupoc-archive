@@ -3,6 +3,7 @@ title: Apache HertzBeat 需授权 命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache HertzBeat
 published: '2024-11-26'
 poc: Not yet public

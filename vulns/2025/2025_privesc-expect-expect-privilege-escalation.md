@@ -3,6 +3,7 @@ title: 'privesc-expect: expect - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: expect
 published: '2025-08-01'
 poc: Public

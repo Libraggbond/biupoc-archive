@@ -3,6 +3,7 @@ title: 'elgg-sqli: Elgg 5.1.4 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: elgg
 product: Elgg 5.1.4
 published: '2025-08-01'
 poc: Public

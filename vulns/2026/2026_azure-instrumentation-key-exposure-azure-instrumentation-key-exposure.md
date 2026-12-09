@@ -3,6 +3,7 @@ title: 'azure-instrumentation-key-exposure: Azure Instrumentation Key - Exposure
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure
 published: '2026-01-16'
 poc: Public

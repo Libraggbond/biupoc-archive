@@ -3,6 +3,7 @@ title: 金和OA C6 ApproveRemindSetExec.aspx XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 金和
 product: 金和OA
 published: '2024-10-28 18:03:13'
 poc: Not yet public

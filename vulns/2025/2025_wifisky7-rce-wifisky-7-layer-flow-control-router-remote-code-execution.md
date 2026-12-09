@@ -3,6 +3,7 @@ title: 'wifisky7-rce: WIFISKY-7 Layer Flow Control Router - Remote Code Executio
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wifisky7
 published: '2025-08-01'
 poc: Public

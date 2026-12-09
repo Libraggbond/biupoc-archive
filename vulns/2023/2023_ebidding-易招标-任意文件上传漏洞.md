@@ -3,6 +3,7 @@ title: ebidding-易招标 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: ebidding易招标
 published: '2023-08-17'
 poc: Not yet public

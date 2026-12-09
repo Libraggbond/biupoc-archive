@@ -3,6 +3,7 @@ title: workyi人才招聘系统urgent.aspx页面key参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: workyi人才招聘系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'rockmongo-default-login: Rockmongo Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rockmongo default login
 published: '2025-08-01'
 poc: Public

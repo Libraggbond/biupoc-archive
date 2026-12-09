@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统 GetImportDetailJson SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-08-14'
 poc: Not yet public

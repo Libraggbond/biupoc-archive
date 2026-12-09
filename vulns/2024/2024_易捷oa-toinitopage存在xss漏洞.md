@@ -3,6 +3,7 @@ title: 易捷OA toInitoPage存在xss漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: 易捷OA
 published: '2024-08-04'
 poc: Not yet public

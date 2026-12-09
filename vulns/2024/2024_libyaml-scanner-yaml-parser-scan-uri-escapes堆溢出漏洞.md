@@ -3,6 +3,7 @@ title: LibYAML Scanner yaml_parser_scan_uri_escapes堆溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: LibYAML
 published: '2024-05-31'
 poc: Not yet public

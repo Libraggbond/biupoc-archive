@@ -3,6 +3,7 @@ title: Western Digital MyCloud /web/backups/usb_backup.php 路径存在远程命
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Western Digital MyCloud
 published: '2023-03-27 17:41:00'
 poc: Not yet public

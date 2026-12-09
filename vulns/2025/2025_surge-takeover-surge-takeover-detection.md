@@ -3,6 +3,7 @@ title: 'surge-takeover: surge takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: surge takeover
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: AnythingLLM Ollama /api/setup-complete 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露,AI
+vendor: ''
 product: AnythingLLM
 published: '2025-05-30'
 poc: Not yet public

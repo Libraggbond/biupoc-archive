@@ -3,6 +3,7 @@ title: Realtek USB FE/1GbE/2.5GbE/5GbE NIC Family - Buffer Overflow
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Realtek USB FE 1GbE 2.5GbE 5GbE NIC Family
 published: ''
 poc: Not yet public

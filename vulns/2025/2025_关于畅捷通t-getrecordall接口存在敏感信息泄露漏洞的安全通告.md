@@ -3,6 +3,7 @@ title: 关于畅捷通T+GetRecordAll接口存在敏感信息泄露漏洞的安�
 cve: ''
 severity: 中危
 type: ''
+vendor: 用友
 product: 畅捷通T+
 published: '2025-07-11'
 poc: Not yet public

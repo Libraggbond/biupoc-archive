@@ -3,6 +3,7 @@ title: Apache Tomcat Form Authentication Example XSS 漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: apache
 product: Apache Tomcat
 published: '2024-02-22'
 poc: Not yet public

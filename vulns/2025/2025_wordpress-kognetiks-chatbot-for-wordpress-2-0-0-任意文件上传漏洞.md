@@ -3,6 +3,7 @@ title: WordPress Kognetiks Chatbot for WordPress <= 2.0.0 任意文件上传漏�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: wordpress
 product: WordPress
 published: '2025-11-18'
 poc: Not yet public

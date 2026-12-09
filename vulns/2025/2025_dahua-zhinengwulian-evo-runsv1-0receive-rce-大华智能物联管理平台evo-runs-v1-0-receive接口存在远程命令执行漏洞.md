@@ -3,6 +3,7 @@ title: 'dahua-zhinengwulian-evo-runsv1-0receive-rce: 大华智能物联管理平
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: dahua-zhinengwulian-evo-runs
 published: '2025-08-01'
 poc: Public

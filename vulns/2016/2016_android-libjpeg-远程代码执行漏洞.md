@@ -3,6 +3,7 @@ title: Android libjpeg 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Android libjpeg
 published: '2016-11-26'
 poc: Not yet public

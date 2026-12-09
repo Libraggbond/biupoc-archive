@@ -3,7 +3,8 @@ title: 'go2rtc-unauth: go2rtc - Unauthenticated API Access'
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: alexxit
+product: go2rtc
 published: '2026-12-04'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：go2rtc
 - **收录日期**：2026-12-04
 - **PoC 状态**：Public
 

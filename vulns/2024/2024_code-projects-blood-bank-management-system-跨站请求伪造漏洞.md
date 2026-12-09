@@ -3,6 +3,7 @@ title: Code-Projects Blood Bank Management System 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: ''
 product: Code-Projects Blood Bank Management System
 published: '2024-11-02'
 poc: Not yet public

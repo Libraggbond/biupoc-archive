@@ -3,6 +3,7 @@ title: Microsoft IIS Cachuri TREE_HASH_TABLE 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Microsoft IIS
 published: '2024-02-22'
 poc: Not yet public

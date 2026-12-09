@@ -3,6 +3,7 @@ title: Pydio Cells网盘 4.1.2 版本 XSS漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Pydio
 published: '2024-02-07'
 poc: Not yet public

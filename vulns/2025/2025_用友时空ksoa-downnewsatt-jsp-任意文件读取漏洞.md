@@ -3,6 +3,7 @@ title: 用友时空KSOA downnewsatt.jsp 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: 用友
 product: 用友时空KSOA
 published: '2025-12-12'
 poc: Not yet public

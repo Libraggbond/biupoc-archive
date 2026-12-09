@@ -3,6 +3,7 @@ title: DocCMS search index.php存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: DocCms
 published: '2023-08-12'
 poc: Not yet public

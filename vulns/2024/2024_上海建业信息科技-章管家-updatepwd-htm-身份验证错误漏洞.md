@@ -3,6 +3,7 @@ title: 上海建业信息科技 章管家 updatePwd.htm 身份验证错误漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 章管家
 published: '2024-08-15'
 poc: Not yet public

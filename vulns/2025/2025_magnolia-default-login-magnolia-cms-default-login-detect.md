@@ -3,6 +3,7 @@ title: 'magnolia-default-login: Magnolia CMS Default Login - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: magnolia-cms
 product: Magnolia CMS
 published: '2025-08-01'
 poc: Public

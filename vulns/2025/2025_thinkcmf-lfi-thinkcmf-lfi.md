@@ -3,6 +3,7 @@ title: 'thinkcmf-lfi: Thinkcmf lfi'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: thinkcmf
 published: '2025-09-01'
 poc: Not yet public

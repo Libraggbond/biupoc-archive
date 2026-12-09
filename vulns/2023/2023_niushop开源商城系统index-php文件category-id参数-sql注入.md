@@ -3,6 +3,7 @@ title: Niushop开源商城系统index.php文件category_id参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SHOP++
 published: '2023-03-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'battlenet-eu-csp-bypass: Content-Security-Policy Bypass - Battle.net EU'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: battlenet
 published: '2025-08-01'
 poc: Public

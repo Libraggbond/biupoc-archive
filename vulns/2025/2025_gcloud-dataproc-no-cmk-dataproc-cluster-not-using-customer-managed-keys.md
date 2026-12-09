@@ -3,6 +3,7 @@ title: 'gcloud-dataproc-no-cmk: Dataproc Cluster Not Using Customer-Managed Keys
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud dataproc no cmk
 published: '2025-08-01'
 poc: Public

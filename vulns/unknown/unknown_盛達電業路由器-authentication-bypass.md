@@ -3,6 +3,7 @@ title: 盛達電業路由器- Authentication Bypass
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 盛達電業路由器
 published: ''
 poc: Not yet public

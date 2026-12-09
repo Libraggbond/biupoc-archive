@@ -3,6 +3,7 @@ title: 普华科技 PowerPMS /PowerPlat/FormXml/DocFile/OfficeService.aspx 文�
 cve: ''
 severity: 高危
 type: 文件读取,服务器端请求伪造,HW-2023
+vendor: ''
 product: 普华科技PowerPMS
 published: '2025-10-15'
 poc: Public

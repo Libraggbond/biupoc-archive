@@ -3,6 +3,7 @@ title: 'jolokia-acceslogvalve-rce: Jolokia write to RCE valve'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: jolokia
 published: '2025-08-01'
 poc: Public

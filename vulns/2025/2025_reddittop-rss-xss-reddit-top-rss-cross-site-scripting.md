@@ -3,6 +3,7 @@ title: 'reddittop-rss-xss: Reddit Top RSS - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Reddit Top RSS
 published: '2025-08-01'
 poc: Public

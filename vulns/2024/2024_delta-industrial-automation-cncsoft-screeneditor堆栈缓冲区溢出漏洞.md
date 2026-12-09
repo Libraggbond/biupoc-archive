@@ -3,6 +3,7 @@ title: Delta Industrial Automation CNCSoft ScreenEditor堆栈缓冲区溢出漏�
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Delta Industrial Automation CNCSoft ScreenEditor
 published: '2024-02-22'
 poc: Not yet public

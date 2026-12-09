@@ -3,6 +3,7 @@ title: 'nextjs-redirect: Next.js <1.2.3 - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: zeit
 product: nextjs-redirect
 published: '2025-08-01'
 poc: Public

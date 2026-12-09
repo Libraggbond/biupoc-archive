@@ -3,6 +3,7 @@ title: 'alibaba-anyproxy-lfi: Alibaba Anyproxy fetchBody File - Path Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: 阿里云
 product: Alibaba Anyproxy
 published: '2025-08-01'
 poc: Public

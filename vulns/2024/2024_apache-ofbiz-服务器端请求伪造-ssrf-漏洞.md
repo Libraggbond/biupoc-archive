@@ -3,6 +3,7 @@ title: Apache OFBiz 服务器端请求伪造(SSRF)漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache OFBiz
 published: '2024-11-18'
 poc: Not yet public

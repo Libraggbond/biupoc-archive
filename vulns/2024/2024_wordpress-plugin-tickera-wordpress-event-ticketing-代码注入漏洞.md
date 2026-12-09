@@ -3,6 +3,7 @@ title: WordPress plugin Tickera – WordPress Event Ticketing 代码注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: wordpress
 product: WordPress
 published: '2024-11-07'
 poc: Not yet public

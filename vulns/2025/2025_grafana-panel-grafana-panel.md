@@ -3,6 +3,7 @@ title: 'grafana-panel: Grafana Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: grafana
 product: Grafana Panel
 published: '2025-08-01'
 poc: Public

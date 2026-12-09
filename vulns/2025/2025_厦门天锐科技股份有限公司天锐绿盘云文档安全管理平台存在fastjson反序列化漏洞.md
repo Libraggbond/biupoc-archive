@@ -3,6 +3,7 @@ title: 厦门天锐科技股份有限公司天锐绿盘云文档安全管理平�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 天锐绿盾
 product: 天锐绿盘云文档安全管理平台
 published: '2025-08-01'
 poc: Public

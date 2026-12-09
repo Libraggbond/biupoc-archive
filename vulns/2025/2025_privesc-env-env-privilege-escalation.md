@@ -3,6 +3,7 @@ title: 'privesc-env: env - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: env
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Ilevia EVE X1 Server /80-history/eve-server.log 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: Ilevia EVE X1 Server
 published: '2025-08-29'
 poc: Not yet public

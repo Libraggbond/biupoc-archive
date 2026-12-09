@@ -3,6 +3,7 @@ title: Black Box KVM Firmware 目录遍历漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: Black Box KVM
 published: '2024-07-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Edimax 网络摄像头存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: Edimax网络摄像头
 published: '2022-07-22'
 poc: Not yet public

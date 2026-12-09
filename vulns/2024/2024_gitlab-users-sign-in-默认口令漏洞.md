@@ -3,6 +3,7 @@ title: GitLab /users/sign_in 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令,两高一弱
+vendor: gitlab
 product: GitLab
 published: '2024-10-25'
 poc: Not yet public

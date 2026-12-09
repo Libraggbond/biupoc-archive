@@ -3,6 +3,7 @@ title: lanproxy 存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: lanproxy
 published: '2021-09-09'
 poc: Not yet public

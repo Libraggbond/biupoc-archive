@@ -3,6 +3,7 @@ title: Atlassian Jira SMTP 模版注入远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: atlassian
 product: Atlassian Jira
 published: '2019-08-10'
 poc: Not yet public

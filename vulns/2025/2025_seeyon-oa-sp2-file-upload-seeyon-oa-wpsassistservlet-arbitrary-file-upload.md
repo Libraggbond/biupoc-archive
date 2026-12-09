@@ -3,6 +3,7 @@ title: 'seeyon-oa-sp2-file-upload: Seeyon OA wpsAssistServlet - Arbitrary File U
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Seeyon OA
 published: '2025-08-01'
 poc: Public

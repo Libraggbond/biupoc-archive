@@ -3,6 +3,7 @@ title: 'gcloud-https-lb-logging-disabled: Logging Disabled on HTTP(S) Load Balan
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud https lb
 published: '2025-08-01'
 poc: Public

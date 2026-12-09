@@ -3,6 +3,7 @@ title: KONE 通力电梯管理系统 app_show_log_lines.php 存在任意文件�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: KONE通力电梯管理系统
 published: '2021-10-12'
 poc: Not yet public

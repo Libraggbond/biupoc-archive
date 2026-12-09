@@ -3,6 +3,7 @@ title: 'k8s-svc-acct-issuer-set: Checks if service-account-issuer is correctly c
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s svc acct issuer set
 published: '2025-08-01'
 poc: Public

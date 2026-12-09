@@ -3,6 +3,7 @@ title: VISAM VBASE Automation Base ProjektInfo File Parsing 外部实体注入�
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: VISAM VBASE Automation Base
 published: '2024-04-03'
 poc: Not yet public

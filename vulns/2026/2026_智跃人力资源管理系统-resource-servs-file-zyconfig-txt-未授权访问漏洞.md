@@ -3,6 +3,7 @@ title: 智跃人力资源管理系统 /resource/servs/file/zyconfig.txt 未授�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 智跃人力资源管理系统
 published: '2026-03-09'
 poc: Not yet public

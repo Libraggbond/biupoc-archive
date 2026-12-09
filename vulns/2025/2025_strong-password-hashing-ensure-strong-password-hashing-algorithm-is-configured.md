@@ -3,6 +3,7 @@ title: 'strong-password-hashing: Ensure Strong Password Hashing Algorithm is Con
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: strong password hashing
 published: '2025-08-01'
 poc: Public

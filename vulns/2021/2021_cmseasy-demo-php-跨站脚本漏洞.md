@@ -3,6 +3,7 @@ title: CmsEasy demo.php-跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: ''
 product: CmsEasy
 published: '2021-01-19'
 poc: Not yet public

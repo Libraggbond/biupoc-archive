@@ -3,6 +3,7 @@ title: 'marimo-unauth: motionEye Partial - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: marimo-team
 product: marimo
 published: '2026-07-09'
 poc: Public

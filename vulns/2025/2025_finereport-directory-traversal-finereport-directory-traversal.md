@@ -3,6 +3,7 @@ title: 'finereport-directory-traversal: Finereport Directory Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: 帆软
 product: Finereport
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 蓝凌EIS智慧协助平台 /mobileapp/address/mobileposition.aspx SQL注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2024-04-29'
 poc: Public

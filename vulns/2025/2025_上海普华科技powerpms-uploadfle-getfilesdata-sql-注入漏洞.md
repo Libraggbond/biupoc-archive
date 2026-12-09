@@ -3,6 +3,7 @@ title: 上海普华科技PowerPMS /UploadFle/GetFilesData SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注,HW-2025
+vendor: ''
 product: 上海普华科技PowerPMS
 published: '2025-12-12'
 poc: Not yet public

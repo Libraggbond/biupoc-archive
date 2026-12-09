@@ -3,6 +3,7 @@ title: 国威 IP 数字语音系统 /jsrpc/ajax_server.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,HW-2025,AI
+vendor: ''
 product: 国威IP数字语音系统
 published: '2025-07-07'
 poc: Not yet public

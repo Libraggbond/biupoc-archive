@@ -3,6 +3,7 @@ title: 金和OA jc6 portalwb-data-source!getTemplateOpt.action SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2025-05-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 三星路由器WLAN AP WEA453e登录口存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 三星路由器WLAN AP WEA453e
 published: '2023-08-28'
 poc: Not yet public

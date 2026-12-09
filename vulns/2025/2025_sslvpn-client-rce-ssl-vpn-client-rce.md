@@ -3,6 +3,7 @@ title: 'sslvpn-client-rce: SSL VPN Client RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sslvpn-client
 published: '2025-08-01'
 poc: Public

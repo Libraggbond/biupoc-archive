@@ -3,6 +3,7 @@ title: JEPaaS 低代码平台 j_spring_security_check SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: spring
 product: JEPaaS
 published: '2024-06-13'
 poc: Not yet public

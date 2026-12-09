@@ -3,6 +3,7 @@ title: WordPress的Secure Copy Content Protection and Content Locking插件存�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2024-06-05'
 poc: Not yet public

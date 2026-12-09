@@ -3,6 +3,7 @@ title: 'pbootcms-search-sql-injection: PbootCMS search SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: pbootcms
 product: PbootCMS
 published: '2025-08-01'
 poc: Public

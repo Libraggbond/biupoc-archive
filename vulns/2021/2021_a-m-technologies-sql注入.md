@@ -3,6 +3,7 @@ title: A M Technologies-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: A M Technologies
 published: '2021-01-19'
 poc: Not yet public

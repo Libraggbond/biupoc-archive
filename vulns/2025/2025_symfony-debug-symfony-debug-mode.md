@@ -3,6 +3,7 @@ title: 'symfony-debug: Symfony Debug Mode'
 cve: ''
 severity: 高危
 type: ''
+vendor: sensiolabs
 product: symfony-debug
 published: '2025-08-01'
 poc: Public

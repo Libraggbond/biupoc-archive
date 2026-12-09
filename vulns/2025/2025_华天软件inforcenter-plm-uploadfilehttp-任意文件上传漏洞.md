@@ -3,6 +3,7 @@ title: 华天软件InforCenter PLM uploadFileHttp 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: ''
 product: 华天软件InforCenter-PLM
 published: '2025-09-10'
 poc: Not yet public

@@ -3,7 +3,8 @@ title: 'http-etcd-unauthenticated-raft: etcd RAFT Unauthenticated API'
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: etcd
+product: etcd
 published: '2026-09-21'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：etcd
 - **收录日期**：2026-09-21
 - **PoC 状态**：Public
 

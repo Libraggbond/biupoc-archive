@@ -3,6 +3,7 @@ title: 'ecology-ofslogin-aul: 泛微 e-cology 任意用户登录漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微ecology
 published: '2025-08-01'
 poc: Public

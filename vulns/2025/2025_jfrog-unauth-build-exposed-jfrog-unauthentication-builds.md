@@ -3,6 +3,7 @@ title: 'jfrog-unauth-build-exposed: JFrog Unauthentication Builds'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: JFrog
 published: '2025-08-01'
 poc: Public

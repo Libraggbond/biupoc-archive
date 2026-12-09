@@ -3,6 +3,7 @@ title: 'azure-policy-not-allowed-types-unassigned: Azure Policy - Not Allowed Re
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Policy
 published: '2025-08-01'
 poc: Public

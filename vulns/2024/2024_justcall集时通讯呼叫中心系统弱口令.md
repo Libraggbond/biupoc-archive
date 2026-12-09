@@ -3,6 +3,7 @@ title: Justcall集时通讯呼叫中心系统弱口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: Justcall集时通讯呼叫中心系统
 published: '2024-08-21'
 poc: Not yet public

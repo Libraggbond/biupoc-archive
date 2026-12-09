@@ -3,6 +3,7 @@ title: 'moosocial-installer: mooSocial Installation - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: moosocial
 product: moosocial installer
 published: '2025-08-01'
 poc: Public

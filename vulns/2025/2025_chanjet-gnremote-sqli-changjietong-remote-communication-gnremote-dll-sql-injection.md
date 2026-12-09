@@ -3,6 +3,7 @@ title: 'chanjet-gnremote-sqli: Changjietong Remote Communication GNRemote.dll - 
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: Changjietong Remote Communication GNRemote
 published: '2025-08-01'
 poc: Public

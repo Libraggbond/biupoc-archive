@@ -3,6 +3,7 @@ title: 'thinkphp-5022-5129-rce: ThinkPHP 5.0.22 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ThinkPHP
 published: '2025-08-01'
 poc: Public

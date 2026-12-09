@@ -3,6 +3,7 @@ title: SCADAS "BAS920 & ISC2000" get_sid_js.aspx-信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: SCADAS
 published: '2021-01-19'
 poc: Not yet public

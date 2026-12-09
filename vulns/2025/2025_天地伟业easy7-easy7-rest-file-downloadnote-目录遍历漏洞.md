@@ -3,6 +3,7 @@ title: 天地伟业Easy7 /Easy7/rest/file/downloadNote 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: 天地伟业
 product: 天地伟业
 published: '2025-11-14'
 poc: Not yet public

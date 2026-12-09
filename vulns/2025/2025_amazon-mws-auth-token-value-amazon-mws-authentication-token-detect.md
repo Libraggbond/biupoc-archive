@@ -3,6 +3,7 @@ title: 'amazon-mws-auth-token-value: Amazon MWS Authentication Token - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: amazon mws
 published: '2025-08-01'
 poc: Public

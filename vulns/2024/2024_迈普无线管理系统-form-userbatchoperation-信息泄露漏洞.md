@@ -3,6 +3,7 @@ title: 迈普无线管理系统 /form/userBatchOperation 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: 迈普无线管理系统
 published: '2024-11-01'
 poc: Not yet public

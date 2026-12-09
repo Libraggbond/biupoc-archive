@@ -3,6 +3,7 @@ title: Zoom Workplace 数字错误漏洞
 cve: ''
 severity: 中危
 type: 整数溢出
+vendor: ''
 product: Zoom Workplace
 published: '2025-02-28'
 poc: Not yet public

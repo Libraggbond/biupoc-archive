@@ -3,6 +3,7 @@ title: Google SketchUp \'.SKP\'文件无效Edge Geometry远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Google SketchUp
 published: '2012-04-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azon-dominator-sqli: Azon Dominator - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Azon Dominator
 published: '2025-08-01'
 poc: Public

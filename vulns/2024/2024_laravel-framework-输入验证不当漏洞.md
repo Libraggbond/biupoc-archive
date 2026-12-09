@@ -3,6 +3,7 @@ title: Laravel Framework 输入验证不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: Laravel
 published: '2024-11-13'
 poc: Not yet public

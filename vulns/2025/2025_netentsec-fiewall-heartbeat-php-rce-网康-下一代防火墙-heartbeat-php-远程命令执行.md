@@ -3,6 +3,7 @@ title: 'netentsec-fiewall-heartbeat-php-rce: 网康 下一代防火墙 HeartBeat
 cve: ''
 severity: 高危
 type: ''
+vendor: 网康
 product: 网康 下一代防火墙
 published: '2025-08-01'
 poc: Public

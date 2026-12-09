@@ -3,6 +3,7 @@ title: Aapche .htaccess 文件信息泄漏漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: Aapche
 published: '2023-12-22'
 poc: Not yet public

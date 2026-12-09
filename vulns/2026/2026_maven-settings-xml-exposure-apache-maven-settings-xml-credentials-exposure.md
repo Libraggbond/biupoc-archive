@@ -3,6 +3,7 @@ title: 'maven-settings-xml-exposure: Apache Maven settings.xml Credentials - Exp
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: ''
 published: '2026-09-01'
 poc: Public

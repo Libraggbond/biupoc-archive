@@ -3,6 +3,7 @@ title: MetInfo V5.3.1_news.php sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: metinfo
 product: MetInfo
 published: '2021-01-19'
 poc: Not yet public

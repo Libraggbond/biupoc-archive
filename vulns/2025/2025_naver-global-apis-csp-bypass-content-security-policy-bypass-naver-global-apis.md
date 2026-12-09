@@ -3,6 +3,7 @@ title: 'naver-global-apis-csp-bypass: Content-Security-Policy Bypass - Naver Glo
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: naver-global-apis
 published: '2025-08-01'
 poc: Public

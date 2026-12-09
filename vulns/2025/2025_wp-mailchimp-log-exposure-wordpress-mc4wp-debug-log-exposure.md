@@ -3,6 +3,7 @@ title: 'wp-mailchimp-log-exposure: WordPress MC4WP - Debug Log Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Mailchimp
 published: '2025-08-01'
 poc: Public

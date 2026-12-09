@@ -3,6 +3,7 @@ title: WordPress Movies 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: movies_project
 product: movies
 published: '2019-12-28'
 poc: Not yet public

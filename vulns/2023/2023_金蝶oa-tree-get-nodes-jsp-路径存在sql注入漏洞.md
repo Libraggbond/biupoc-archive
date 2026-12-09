@@ -3,6 +3,7 @@ title: 金蝶OA /tree/get_nodes.jsp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金蝶
 product: 金蝶OA
 published: '2023-03-14'
 poc: Not yet public

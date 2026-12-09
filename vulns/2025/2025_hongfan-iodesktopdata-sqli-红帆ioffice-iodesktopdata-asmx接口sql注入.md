@@ -3,6 +3,7 @@ title: 'hongfan-iodesktopdata-sqli: 红帆iOffice ioDesktopData.asmx接口SQL注
 cve: ''
 severity: 高危
 type: ''
+vendor: 红帆
 product: 红帆iOffice ioDesktopData
 published: '2025-08-01'
 poc: Public

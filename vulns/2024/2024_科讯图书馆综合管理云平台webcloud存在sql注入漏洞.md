@@ -3,6 +3,7 @@ title: 科讯图书馆综合管理云平台WebCloud存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 科讯图书馆综合管理云平台WebCloud
 published: '2024-05-30'
 poc: Not yet public

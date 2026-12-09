@@ -3,6 +3,7 @@ title: EasyCVR视频管理平台任意用户添加漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: EasyCVR
 published: '2024-11-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sap-getinstanceproperties-disclosure: SAPControl Webmethods - Disclosure
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SAPControl Webmethods
 published: '2026-02-24'
 poc: Public

@@ -3,6 +3,7 @@ title: 'linux-account-lockout-threshold: Linux Account Lockout Threshold Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Linux
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'seeyon-a8-management-monitor: A8 Management Monitor'
 cve: ''
 severity: 低危
 type: ''
+vendor: 致远
 product: seeyon a8 management monitor
 published: '2025-08-01'
 poc: Public

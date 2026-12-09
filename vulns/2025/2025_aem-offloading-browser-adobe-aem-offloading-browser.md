@@ -3,6 +3,7 @@ title: 'aem-offloading-browser: Adobe AEM Offloading Browser'
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: Adobe AEM Offloading Browser
 published: '2025-08-01'
 poc: Public

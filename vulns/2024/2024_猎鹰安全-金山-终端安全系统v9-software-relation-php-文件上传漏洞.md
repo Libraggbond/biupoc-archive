@@ -3,6 +3,7 @@ title: 猎鹰安全(金山)终端安全系统V9 software_relation.php 文件上�
 cve: ''
 severity: 严重
 type: 文件上传,HW-2024
+vendor: ''
 product: 猎鹰安全(金山)终端安全系统V9
 published: '2024-08-12'
 poc: Not yet public

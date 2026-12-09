@@ -3,6 +3,7 @@ title: 星网锐捷DMB-BS taskexport 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 锐捷
 product: 星网锐捷DMB-BS
 published: '2025-05-29'
 poc: Not yet public

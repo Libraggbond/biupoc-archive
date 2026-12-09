@@ -3,6 +3,7 @@ title: Codezips Free Exam Hall Seating Management System SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Codezips Free Exam Hall Seating Management System
 published: '2024-11-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'zms-auth-bypass: Zoo Management System 1.0 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Zoo Management System 1.0
 published: '2025-08-01'
 poc: Public

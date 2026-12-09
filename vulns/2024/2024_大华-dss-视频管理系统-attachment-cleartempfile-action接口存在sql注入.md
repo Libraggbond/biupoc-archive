@@ -3,6 +3,7 @@ title: 大华 DSS 视频管理系统 attachment_clearTempFile.action接口存在
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 大华
 product: 大华DSS视频管理系统
 published: '2024-02-05'
 poc: Not yet public

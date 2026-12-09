@@ -3,6 +3,7 @@ title: 方天云智慧平台系统 setImg.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 方天云智慧平台系统
 published: '2024-08-14'
 poc: Not yet public

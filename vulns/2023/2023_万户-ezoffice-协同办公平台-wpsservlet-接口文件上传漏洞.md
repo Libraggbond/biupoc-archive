@@ -3,6 +3,7 @@ title: 万户 ezOFFICE 协同办公平台 wpsservlet 接口文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 万户
 product: 万户ezOFFICE协同办公平台
 published: '2023-08-23'
 poc: Not yet public

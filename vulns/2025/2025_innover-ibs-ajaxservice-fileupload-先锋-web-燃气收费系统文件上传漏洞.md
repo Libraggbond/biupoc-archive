@@ -3,6 +3,7 @@ title: 'innover-ibs-ajaxservice-fileupload: 先锋 WEB 燃气收费系统文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 先锋WEB燃气收费系统
 published: '2025-08-01'
 poc: Public

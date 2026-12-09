@@ -3,6 +3,7 @@ title: 'envoy-admin-exposure: Envoy Admin Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: envoyproxy
 product: envoy admin exposure
 published: '2025-08-01'
 poc: Public

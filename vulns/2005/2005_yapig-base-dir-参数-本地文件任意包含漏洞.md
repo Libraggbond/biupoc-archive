@@ -3,6 +3,7 @@ title: YaPiG 'BASE_DIR'参数 本地文件任意包含漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: YaPiG
 published: '2005-06-09'
 poc: Not yet public

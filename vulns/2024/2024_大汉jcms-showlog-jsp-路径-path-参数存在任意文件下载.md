@@ -3,6 +3,7 @@ title: 大汉JCMS /showlog.jsp 路径 path 参数存在任意文件下载
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 大汉JCMS
 published: '2024-03-11'
 poc: Not yet public

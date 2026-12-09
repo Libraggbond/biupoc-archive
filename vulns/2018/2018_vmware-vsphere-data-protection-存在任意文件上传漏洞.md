@@ -3,6 +3,7 @@ title: VMware vSphere Data Protection 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: vmware
 product: VMware vSphere Data Protection
 published: '2018-01-06'
 poc: Not yet public

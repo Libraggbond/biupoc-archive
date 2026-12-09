@@ -3,6 +3,7 @@ title: 浪潮ClusterEngine jobCurrent 前台RCE漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 浪潮
 product: Gin
 published: '2021-09-26'
 poc: Not yet public

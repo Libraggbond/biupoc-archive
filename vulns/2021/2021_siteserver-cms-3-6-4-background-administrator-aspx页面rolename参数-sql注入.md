@@ -3,6 +3,7 @@ title: Siteserver CMS 3.6.4 background_administrator.aspx页面RoleName参数-SQ
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SiteServer CMS
 published: '2021-01-19'
 poc: Not yet public

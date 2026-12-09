@@ -3,6 +3,7 @@ title: Puppet 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Puppet
 published: '2013-08-20'
 poc: Not yet public

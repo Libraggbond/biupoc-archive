@@ -3,6 +3,7 @@ title: 普华科技PowerPms File.ashx文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: PowerPMS
 published: '2024-07-01'
 poc: Not yet public

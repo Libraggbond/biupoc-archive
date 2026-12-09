@@ -3,6 +3,7 @@ title: 来客PHP在线客服系统 /admin/users/upavatar.html 任意文件上传
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: php
 product: PHP
 published: '2024-07-31'
 poc: Not yet public

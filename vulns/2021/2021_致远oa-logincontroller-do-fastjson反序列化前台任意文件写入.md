@@ -3,6 +3,7 @@ title: 致远OA loginController.do fastjson反序列化前台任意文件写入
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 致远
 product: 致远OA
 published: '2021-10-08'
 poc: Not yet public

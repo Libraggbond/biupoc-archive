@@ -3,6 +3,7 @@ title: 'kubernetes-version: Kubernetes Version Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: kubernetes-version
 published: '2025-08-01'
 poc: Public

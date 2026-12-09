@@ -3,6 +3,7 @@ title: Apache Solr 权限管理不当漏洞
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: apache
 product: Apache Solr
 published: '2026-01-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 灵当CRM /crm/modules/XlsImportNew/documentEntry/XlsFileUpload.php 文�
 cve: ''
 severity: 严重
 type: 文件上传,HW-2025
+vendor: 灵当
 product: 灵当CRM
 published: '2025-07-10'
 poc: Not yet public

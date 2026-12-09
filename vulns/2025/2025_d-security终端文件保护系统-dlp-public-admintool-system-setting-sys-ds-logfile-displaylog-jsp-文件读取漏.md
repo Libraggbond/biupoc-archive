@@ -3,6 +3,7 @@ title: D-Security终端文件保护系统 /DLP/public/admintool/system_setting/s
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: D-Security
 published: '2025-01-10'
 poc: Not yet public

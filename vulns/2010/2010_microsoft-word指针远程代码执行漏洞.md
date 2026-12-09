@@ -3,6 +3,7 @@ title: Microsoft Word指针远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft Word
 published: '2010-10-14'
 poc: Not yet public

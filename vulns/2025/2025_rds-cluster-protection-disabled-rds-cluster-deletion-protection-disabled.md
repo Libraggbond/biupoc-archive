@@ -3,6 +3,7 @@ title: 'rds-cluster-protection-disabled: RDS Cluster Deletion Protection - Disab
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RDS Cluster
 published: '2025-08-01'
 poc: Public

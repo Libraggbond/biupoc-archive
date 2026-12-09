@@ -3,6 +3,7 @@ title: 用友U8 Cloud lfw.chart 接口 XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-02-21 17:12:27'
 poc: Not yet public

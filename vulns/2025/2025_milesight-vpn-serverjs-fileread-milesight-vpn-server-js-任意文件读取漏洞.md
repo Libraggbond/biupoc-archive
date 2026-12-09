@@ -3,6 +3,7 @@ title: 'milesight-vpn-serverjs-fileread: Milesight VPN server.js 任意文件读
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Milesight VPN server.js
 published: '2025-08-01'
 poc: Public

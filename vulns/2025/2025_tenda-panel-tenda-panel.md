@@ -3,6 +3,7 @@ title: 'tenda-panel: Tenda Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: tendapanel
 published: '2025-08-01'
 poc: Public

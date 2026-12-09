@@ -3,6 +3,7 @@ title: CTM-ONE工业LTE蜂窝无线网关SSH命令执行
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: CTM-ONE
 published: '2021-11-16'
 poc: Not yet public

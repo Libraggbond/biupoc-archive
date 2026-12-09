@@ -3,6 +3,7 @@ title: 'windows-system-restore-not-configured: System Restore Not Configured'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Windows系统还原
 published: '2025-08-01'
 poc: Public

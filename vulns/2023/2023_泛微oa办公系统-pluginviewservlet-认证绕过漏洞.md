@@ -3,6 +3,7 @@ title: 泛微OA办公系统 PluginViewServlet 认证绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: 泛微
 product: 泛微OA办公系统PluginViewServlet
 published: '2023-06-15'
 poc: Not yet public

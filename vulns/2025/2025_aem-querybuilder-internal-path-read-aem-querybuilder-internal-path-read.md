@@ -3,6 +3,7 @@ title: 'aem-querybuilder-internal-path-read: AEM QueryBuilder Internal Path Read
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: aem
 published: '2025-08-01'
 poc: Public

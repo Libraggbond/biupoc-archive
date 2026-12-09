@@ -3,6 +3,7 @@ title: 'itunes-csp-bypass: Content-Security-Policy Bypass - iTunes'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: iTunes
 published: '2025-08-01'
 poc: Public

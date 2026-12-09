@@ -3,6 +3,7 @@ title: WordPress OptimizePress主题‘media-upload.php’任意文件上传漏�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: wordpress
 product: WordPress
 published: '2013-12-24'
 poc: Not yet public

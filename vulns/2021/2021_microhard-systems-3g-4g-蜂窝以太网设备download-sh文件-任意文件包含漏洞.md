@@ -3,6 +3,7 @@ title: Microhard Systems 3G/4G 蜂窝以太网设备download.sh文件-任意文�
 cve: ''
 severity: 中危
 type: 本地文件包含
+vendor: ''
 product: Microhard Systems 3G4G蜂窝以太网设备
 published: '2021-01-19'
 poc: Not yet public

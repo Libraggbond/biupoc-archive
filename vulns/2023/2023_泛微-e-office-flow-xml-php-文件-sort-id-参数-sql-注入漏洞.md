@@ -3,6 +3,7 @@ title: 泛微 E-office flow_xml.php 文件 SORT_ID 参数 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微E-office
 published: '2023-09-22'
 poc: Not yet public

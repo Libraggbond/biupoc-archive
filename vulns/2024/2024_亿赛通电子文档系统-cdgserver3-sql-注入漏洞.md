@@ -3,6 +3,7 @@ title: 亿赛通电子文档系统 CDGServer3 SQL 注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 亿赛通电子文档系统CDGServer3
 published: '2024-08-08'
 poc: Not yet public

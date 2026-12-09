@@ -3,6 +3,7 @@ title: Windows OLE 远程执行代码漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: windows_11_22h2
 published: '2024-03-12'
 poc: Not yet public

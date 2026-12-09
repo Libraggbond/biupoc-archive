@@ -3,6 +3,7 @@ title: 用友PDM Professional权限许可和访问控制漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: 用友
 product: PDM Professional
 published: '2022-02-08'
 poc: Not yet public

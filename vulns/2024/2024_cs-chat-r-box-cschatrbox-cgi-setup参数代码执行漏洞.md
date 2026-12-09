@@ -3,6 +3,7 @@ title: CS Chat-r-box csChatRBox.cgi setup参数代码执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CS Chat r box
 published: '2024-02-22'
 poc: Not yet public

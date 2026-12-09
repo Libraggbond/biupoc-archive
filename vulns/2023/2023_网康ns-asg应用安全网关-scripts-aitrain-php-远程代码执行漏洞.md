@@ -3,6 +3,7 @@ title: 网康NS-ASG应用安全网关 /scripts/aitrain.php 远程代码执行漏
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 网康
 product: 网康NS-ASG
 published: '2023-07-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友U8-OA系统getSessionList.jsp文件cmd参数-泄漏敏感信息
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 用友
 product: 用友U8+
 published: '2021-01-19'
 poc: Not yet public

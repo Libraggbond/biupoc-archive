@@ -3,6 +3,7 @@ title: 泛微E-cology 8存在ProcessOverRequestByXml-文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 泛微
 product: 泛微E-cology
 published: '2024-04-11'
 poc: Not yet public

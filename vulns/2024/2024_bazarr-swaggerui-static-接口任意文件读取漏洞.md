@@ -3,6 +3,7 @@ title: Bazarr swaggerui static 接口任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: morpheus65535
 product: Bazarr
 published: '2024-07-30'
 poc: Not yet public

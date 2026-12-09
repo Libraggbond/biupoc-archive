@@ -3,6 +3,7 @@ title: 'insecure-powershell-execution-policy: Insecure PowerShell Execution Poli
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: insecure powershell execution policy
 published: '2025-08-01'
 poc: Public

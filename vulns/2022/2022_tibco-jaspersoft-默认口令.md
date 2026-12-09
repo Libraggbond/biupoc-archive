@@ -3,6 +3,7 @@ title: TIBCO Jaspersoft 默认口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: Tibco JasperSoft
 published: '2022-06-21'
 poc: Not yet public

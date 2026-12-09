@@ -3,6 +3,7 @@ title: SonarQube 默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: sonarsource
 product: SonarQube
 published: '2021-08-19'
 poc: Not yet public

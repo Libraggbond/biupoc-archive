@@ -3,6 +3,7 @@ title: APACHE APISIX 存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Apache APISIX
 published: '2021-11-24'
 poc: Not yet public

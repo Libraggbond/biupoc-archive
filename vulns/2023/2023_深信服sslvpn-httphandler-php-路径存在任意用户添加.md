@@ -3,6 +3,7 @@ title: 深信服SSLVPN /HttpHandler.php 路径存在任意用户添加
 cve: ''
 severity: 严重
 type: 账户认证体系漏洞
+vendor: 深信服
 product: 深信服
 published: '2023-07-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 九思OA getWFOnlineUser SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 九思
 product: 九思OA
 published: '2024-11-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 申瓯通信 SOC1000-UC PBX设备 /admin/modules/socnetwork/views/socnetw
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: 申瓯通信SOC1000-UC PBX设备
 published: '2025-08-08'
 poc: Public

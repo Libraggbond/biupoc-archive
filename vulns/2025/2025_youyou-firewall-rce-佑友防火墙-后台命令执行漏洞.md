@@ -3,6 +3,7 @@ title: 'youyou-firewall-rce: 佑友防火墙 后台命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: youyou firewall
 published: '2025-08-01'
 poc: Public

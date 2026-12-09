@@ -3,6 +3,7 @@ title: D-Link DIR-878 - Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: D-Link DIR-878
 published: ''
 poc: Not yet public

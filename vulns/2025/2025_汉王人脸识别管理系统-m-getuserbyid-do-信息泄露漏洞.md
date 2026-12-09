@@ -3,6 +3,7 @@ title: 汉王人脸识别管理系统 /m/getUserById.do 信息泄露漏洞
 cve: ''
 severity: 高危
 type: HW-2023,信息泄露,HW-2025
+vendor: 汉王
 product: 汉王
 published: '2025-07-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 海康威视运行管理中心 /center/api/meta 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 海康威视
 product: 海康威视
 published: '2024-04-01'
 poc: Not yet public

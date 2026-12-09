@@ -3,6 +3,7 @@ title: 'sato-default-login: Sato - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sato
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'ecology-mysql-config: Fanwei OA E-Office - Information Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: 泛微
 product: Fanwei OA E-Office
 published: '2025-08-01'
 poc: Public

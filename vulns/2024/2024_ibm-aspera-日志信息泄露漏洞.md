@@ -3,6 +3,7 @@ title: IBM Aspera 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: IBM Aspera
 published: '2024-04-21'
 poc: Not yet public

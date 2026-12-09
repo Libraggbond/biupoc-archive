@@ -3,6 +3,7 @@ title: 海康威视任/Security/users 查看用户列表
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 海康威视
 product: 海康威视
 published: '2022-08-01'
 poc: Not yet public

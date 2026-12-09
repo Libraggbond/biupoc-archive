@@ -3,6 +3,7 @@ title: 金諄資訊｜總體統計資料庫系統 - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 金諄資訊總體統計資料庫系統
 published: ''
 poc: Not yet public

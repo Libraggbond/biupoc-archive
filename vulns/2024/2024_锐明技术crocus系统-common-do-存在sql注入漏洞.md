@@ -3,6 +3,7 @@ title: 锐明技术Crocus系统 Common.do 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 锐明技术Crocus系统
 published: '2024-08-23'
 poc: Not yet public

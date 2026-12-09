@@ -3,6 +3,7 @@ title: 瑞斯康达多业务智能网关list_base_config.php远程命令执行�
 cve: ''
 severity: 严重
 type: 命令执行,HW-2024
+vendor: ''
 product: 瑞斯康达多业务智能网关
 published: '2024-07-30'
 poc: Not yet public

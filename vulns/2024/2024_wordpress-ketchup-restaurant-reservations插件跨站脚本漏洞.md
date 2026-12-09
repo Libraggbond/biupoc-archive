@@ -3,6 +3,7 @@ title: WordPress Ketchup Restaurant Reservations插件跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-22'
 poc: Not yet public

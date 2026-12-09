@@ -3,6 +3,7 @@ title: 华天动力OA TemplateService 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 华天动力
 product: 华天动力OA
 published: '2024-05-31'
 poc: Not yet public

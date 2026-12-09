@@ -3,6 +3,7 @@ title: MobileIron <= v10.6 LogService 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: MobileIron
 published: '2020-07-07'
 poc: Not yet public

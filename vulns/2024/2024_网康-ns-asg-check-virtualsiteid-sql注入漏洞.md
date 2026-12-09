@@ -3,6 +3,7 @@ title: 网康 NS-ASG check_VirtualSiteId SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 网康
 product: 网康NS-ASG
 published: '2024-07-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Coremail 邮件系统存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: Coremail
 published: '2024-04-23'
 poc: Not yet public

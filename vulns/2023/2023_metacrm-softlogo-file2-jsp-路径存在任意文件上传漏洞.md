@@ -3,6 +3,7 @@ title: MetaCRM /softlogo/file2.jsp 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: MetaCRM
 published: '2023-03-14'
 poc: Public

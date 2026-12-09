@@ -3,6 +3,7 @@ title: 网神SecFox运维安全管理与审计系统 FastJson反序列化RCE漏�
 cve: ''
 severity: 严重
 type: 远程命令执行,反序列化漏洞
+vendor: ''
 product: 网神SecFox
 published: '2024-12-26'
 poc: Not yet public

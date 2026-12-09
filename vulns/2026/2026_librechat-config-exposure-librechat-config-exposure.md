@@ -3,6 +3,7 @@ title: 'librechat-config-exposure: librechat - Config Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: librechat
 product: librechat-config-exposure
 published: '2026-06-17'
 poc: Public

@@ -3,6 +3,7 @@ title: Datart 反序列化远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: datart
 product: Datart
 published: '2025-04-07'
 poc: Not yet public

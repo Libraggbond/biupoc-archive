@@ -3,6 +3,7 @@ title: CRMEB /api/remote_register 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: crmeb
 product: ''
 published: '2026-09-29'
 poc: Public

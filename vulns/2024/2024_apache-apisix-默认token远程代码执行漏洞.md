@@ -3,6 +3,7 @@ title: Apache APISIX 默认token远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: apache
 product: Apache APISIX
 published: '2024-05-09'
 poc: Not yet public

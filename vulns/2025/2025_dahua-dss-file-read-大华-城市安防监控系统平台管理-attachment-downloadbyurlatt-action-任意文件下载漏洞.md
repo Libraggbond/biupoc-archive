@@ -3,6 +3,7 @@ title: 'dahua-dss-file-read: 大华 城市安防监控系统平台管理 attachm
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: 大华城市安防监控系统平台管理
 published: '2025-08-01'
 poc: Public

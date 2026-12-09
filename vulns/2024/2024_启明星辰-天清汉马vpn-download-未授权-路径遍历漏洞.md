@@ -3,6 +3,7 @@ title: 启明星辰 天清汉马VPN download 未授权 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载/读取
+vendor: 启明星辰
 product: 天清汉马VPN
 published: '2024-08-05'
 poc: Not yet public

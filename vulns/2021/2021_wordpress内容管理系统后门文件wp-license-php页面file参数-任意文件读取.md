@@ -3,6 +3,7 @@ title: wordpress内容管理系统后门文件wp-license.php页面file参数-任
 cve: ''
 severity: 低危
 type: 任意文件读取
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

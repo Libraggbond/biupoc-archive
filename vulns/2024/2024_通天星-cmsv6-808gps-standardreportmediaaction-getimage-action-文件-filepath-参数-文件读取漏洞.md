@@ -3,6 +3,7 @@ title: 通天星 CMSV6 /808gps/StandardReportMediaAction_getImage.action 文件 
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: 通天星CMSV6
 published: '2024-05-24'
 poc: Not yet public

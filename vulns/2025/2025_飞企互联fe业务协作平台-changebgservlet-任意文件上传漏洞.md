@@ -3,6 +3,7 @@ title: 飞企互联FE业务协作平台 ChangeBGServlet 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: 飞企互联
 product: FE业务协作平台
 published: '2025-09-29'
 poc: Not yet public

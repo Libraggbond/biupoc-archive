@@ -3,6 +3,7 @@ title: WordPress Automatic Plugin <3.92.1任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: wordpress
 product: WordPress
 published: '2024-03-23'
 poc: Not yet public

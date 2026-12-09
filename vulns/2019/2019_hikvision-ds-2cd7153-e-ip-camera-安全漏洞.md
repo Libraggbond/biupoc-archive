@@ -3,6 +3,7 @@ title: Hikvision DS-2CD7153-E IP Camera 安全漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: 海康威视
 product: Hikvision DS-2CD7153-E IP Camera
 published: '2019-12-28'
 poc: Not yet public

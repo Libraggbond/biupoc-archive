@@ -3,6 +3,7 @@ title: 群杰印章物联网 updateRestUser 密码重置漏洞
 cve: ''
 severity: ''
 type: Info-Disclosure
+vendor: ''
 product: 群杰印章物联网
 published: '2024-08-02'
 poc: Not yet public

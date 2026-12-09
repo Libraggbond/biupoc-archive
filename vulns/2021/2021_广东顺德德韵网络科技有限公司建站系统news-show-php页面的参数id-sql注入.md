@@ -3,6 +3,7 @@ title: 广东顺德德韵网络科技有限公司建站系统news_show.php页面
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 广东顺德德韵网络科技有限公司建站系统
 published: '2021-01-19'
 poc: Not yet public

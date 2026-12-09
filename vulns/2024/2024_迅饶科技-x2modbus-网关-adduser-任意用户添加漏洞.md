@@ -3,6 +3,7 @@ title: 迅饶科技 X2Modbus 网关 AddUser 任意用户添加漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 迅饶科技X2Modbus网关
 published: '2024-05-17'
 poc: Not yet public

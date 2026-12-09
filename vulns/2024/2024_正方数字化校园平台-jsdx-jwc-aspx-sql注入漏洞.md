@@ -3,6 +3,7 @@ title: 正方数字化校园平台 /jsdx_jwc.aspx SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 正方数字化校园平台
 published: '2024-06-06'
 poc: Not yet public

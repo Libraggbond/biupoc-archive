@@ -3,6 +3,7 @@ title: Geutebruck_5.02024 G-Cam/EFD-2250-远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Geutebruck5.02024
 published: '2021-01-19'
 poc: Not yet public

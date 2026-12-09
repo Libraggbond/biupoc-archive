@@ -3,6 +3,7 @@ title: 'gcloud-gke-labels-missing: GKE Clusters Missing Resource Labels'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud-gke
 published: '2025-08-01'
 poc: Public

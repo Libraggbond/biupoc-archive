@@ -3,6 +3,7 @@ title: 票友ERP管理系统 /Parmset/mail.aspx 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 票友ERP管理系统
 published: '2025-09-05'
 poc: Not yet public

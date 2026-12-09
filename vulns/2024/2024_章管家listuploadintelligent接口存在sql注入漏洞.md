@@ -3,6 +3,7 @@ title: 章管家listUploadIntelligent接口存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 章管家
 published: '2024-08-13'
 poc: Public

@@ -3,6 +3,7 @@ title: 思福迪堡垒机 repeat_get_usb_status SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 思福迪堡垒机
 published: '2023-12-28'
 poc: Not yet public

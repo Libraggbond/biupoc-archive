@@ -3,6 +3,7 @@ title: 云时空社会化商业ERP系统 online 接口存在身份认证绕过�
 cve: ''
 severity: 高危
 type: 认证绕过/未认证,信息泄漏
+vendor: ''
 product: 云时空ERP系统
 published: '2024-08-06'
 poc: Not yet public

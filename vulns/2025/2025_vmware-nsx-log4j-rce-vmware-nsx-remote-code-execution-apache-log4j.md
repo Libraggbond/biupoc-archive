@@ -3,6 +3,7 @@ title: 'vmware-nsx-log4j-rce: VMware NSX - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: VMware NSX
 published: '2025-08-01'
 poc: Public

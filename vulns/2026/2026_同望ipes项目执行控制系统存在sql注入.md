@@ -3,6 +3,7 @@ title: 同望iPES项目执行控制系统存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 同望iPES项目执行控制系统
 published: '2026-05-18'
 poc: Not yet public

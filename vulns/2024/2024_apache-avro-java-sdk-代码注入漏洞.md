@@ -3,6 +3,7 @@ title: Apache Avro Java SDK 代码注入漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: apache
 product: Java
 published: '2024-10-08'
 poc: Not yet public

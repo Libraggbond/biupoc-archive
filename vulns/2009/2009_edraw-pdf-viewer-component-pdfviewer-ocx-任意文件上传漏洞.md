@@ -3,6 +3,7 @@ title: Edraw PDF Viewer Component "pdfviewer.ocx" 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Edraw PDF Viewer
 published: '2009-06-23'
 poc: Not yet public

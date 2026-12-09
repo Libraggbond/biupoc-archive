@@ -3,6 +3,7 @@ title: 'tamronos-user-creation: TamronOS IPTV - Arbitrary User Creation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: TamronOS IPTV
 published: '2025-08-01'
 poc: Public

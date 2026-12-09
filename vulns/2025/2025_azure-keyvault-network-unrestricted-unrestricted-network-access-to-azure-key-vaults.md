@@ -3,6 +3,7 @@ title: 'azure-keyvault-network-unrestricted: Unrestricted Network Access to Azur
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Key Vault
 published: '2025-08-01'
 poc: Public

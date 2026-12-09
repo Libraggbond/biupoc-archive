@@ -3,6 +3,7 @@ title: CRMEB开源商城系统 /api/admin/payment/callback/wechat XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: crmeb
 product: CRMEB
 published: '2024-03-27 21:31:09'
 poc: Not yet public

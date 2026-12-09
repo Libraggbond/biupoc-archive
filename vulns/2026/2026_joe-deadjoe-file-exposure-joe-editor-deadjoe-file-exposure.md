@@ -3,6 +3,7 @@ title: 'joe-deadjoe-file-exposure: Joe Editor DEADJOE File - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Joe Editor
 published: '2026-01-16'
 poc: Public

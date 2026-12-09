@@ -3,6 +3,7 @@ title: 'cisco-finger-detect: Cisco Finger Daemon Detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: cisco
 product: Cisco Finger Daemon
 published: '2025-08-01'
 poc: Public

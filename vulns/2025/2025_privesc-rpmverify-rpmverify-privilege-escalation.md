@@ -3,6 +3,7 @@ title: 'privesc-rpmverify: rpmverify - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rpmverify
 published: '2025-08-01'
 poc: Public

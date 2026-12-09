@@ -3,6 +3,7 @@ title: OpenSNS 开源社交系统 ChinaCityController.class.php 存在SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: OpenSNS
 published: '2025-02-14'
 poc: Not yet public

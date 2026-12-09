@@ -3,6 +3,7 @@ title: Apusic应用服务器 deployApp 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 信创,文件上传
+vendor: 金蝶
 product: Apusic应用服务器
 published: '2023-07-13'
 poc: Not yet public

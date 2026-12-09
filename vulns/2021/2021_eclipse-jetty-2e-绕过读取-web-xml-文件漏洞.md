@@ -3,6 +3,7 @@ title: Eclipse Jetty %2e 绕过读取 web.xml 文件漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: eclipse
 product: Jetty
 published: '2021-04-01'
 poc: Not yet public

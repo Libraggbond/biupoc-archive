@@ -3,6 +3,7 @@ title: Cisco Catalyst Center 存在凭证管理不当漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: cisco
 product: Cisco Catalyst Center
 published: '2024-09-27'
 poc: Not yet public

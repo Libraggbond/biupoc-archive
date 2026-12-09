@@ -3,6 +3,7 @@ title: 金蝶EAS /easportal/tools/appUtil.jsp 路径存在任意文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 金蝶
 product: 金蝶EAS
 published: '2023-07-18'
 poc: Not yet public

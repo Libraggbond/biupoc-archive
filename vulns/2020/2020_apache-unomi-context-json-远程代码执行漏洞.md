@@ -3,6 +3,7 @@ title: Apache Unomi context.json 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: apache
 product: Apache Unomi
 published: '2020-11-25'
 poc: Not yet public

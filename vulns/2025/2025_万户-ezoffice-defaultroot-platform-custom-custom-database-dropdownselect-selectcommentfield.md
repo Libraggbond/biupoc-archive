@@ -3,6 +3,7 @@ title: 万户 ezOFFICE /defaultroot/platform/custom/custom_database/dropdownsele
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: 万户
 product: 万户ezOFFICE
 published: '2025-03-07'
 poc: Not yet public

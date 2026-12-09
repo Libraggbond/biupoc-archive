@@ -3,6 +3,7 @@ title: 契约锁电子签章系统 createbyfile 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: 契约锁电子签章系统
 published: '2026-07-22 18:22:42'
 poc: Not yet public

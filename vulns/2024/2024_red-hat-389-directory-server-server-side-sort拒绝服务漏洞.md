@@ -3,6 +3,7 @@ title: Red Hat 389 Directory Server Server-Side-Sort拒绝服务漏洞
 cve: ''
 severity: 中危
 type: Dos
+vendor: ''
 product: Red Hat
 published: '2024-06-21'
 poc: Not yet public

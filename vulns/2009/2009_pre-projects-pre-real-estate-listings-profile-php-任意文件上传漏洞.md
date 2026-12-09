@@ -3,6 +3,7 @@ title: Pre Projects Pre Real Estate Listings 'profile.php' 任意文件上传漏
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Pre Projects Pre Real Estate Listings
 published: '2009-08-24'
 poc: Not yet public

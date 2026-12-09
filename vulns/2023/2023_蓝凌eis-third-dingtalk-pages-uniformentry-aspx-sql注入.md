@@ -3,6 +3,7 @@ title: 蓝凌eis /third/DingTalk/Pages/UniformEntry.aspx sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2023-11-03'
 poc: Not yet public

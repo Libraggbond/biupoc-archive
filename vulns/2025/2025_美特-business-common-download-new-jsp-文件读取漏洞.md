@@ -3,6 +3,7 @@ title: 美特 /business/common/download-new.jsp 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 美特
 product: 美特
 published: '2025-07-14'
 poc: Not yet public

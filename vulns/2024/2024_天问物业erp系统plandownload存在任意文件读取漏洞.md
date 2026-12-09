@@ -3,6 +3,7 @@ title: 天问物业ERP系统PlanDownLoad存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 天问
 product: 天问物业ERP系统
 published: '2024-07-26'
 poc: Not yet public

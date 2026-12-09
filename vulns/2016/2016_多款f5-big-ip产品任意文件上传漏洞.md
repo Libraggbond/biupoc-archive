@@ -3,6 +3,7 @@ title: 多款F5 BIG-IP产品任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: f5
 product: F5 BIG-IP
 published: '2016-04-12'
 poc: Not yet public

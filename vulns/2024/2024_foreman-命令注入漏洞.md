@@ -3,6 +3,7 @@ title: Foreman 命令注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Foreman
 published: '2024-08-14'
 poc: Not yet public

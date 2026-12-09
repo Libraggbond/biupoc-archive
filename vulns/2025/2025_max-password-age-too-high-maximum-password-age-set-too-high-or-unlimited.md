@@ -3,6 +3,7 @@ title: 'max-password-age-too-high: Maximum Password Age Set Too High or Unlimite
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Max Password Age
 published: '2025-08-01'
 poc: Public

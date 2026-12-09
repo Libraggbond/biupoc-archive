@@ -3,6 +3,7 @@ title: 'wp-better-wp-security-fpd: WordPress Plugin iThemes Security - Full Path
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Plugin iThemes Security
 published: '2026-01-08'
 poc: Public

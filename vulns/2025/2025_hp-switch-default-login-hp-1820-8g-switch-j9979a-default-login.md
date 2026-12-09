@@ -3,6 +3,7 @@ title: 'hp-switch-default-login: HP 1820-8G Switch J9979A Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HP 1820-8G Switch J9979A
 published: '2025-08-01'
 poc: Public

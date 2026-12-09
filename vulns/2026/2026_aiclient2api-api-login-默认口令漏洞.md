@@ -3,6 +3,7 @@ title: AIClient2API /api/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: AIClient2API
 published: '2026-05-29'
 poc: Not yet public

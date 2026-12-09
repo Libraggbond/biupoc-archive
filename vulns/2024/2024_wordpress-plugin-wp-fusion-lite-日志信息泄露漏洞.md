@@ -3,6 +3,7 @@ title: WordPress plugin WP Fusion Lite 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: wordpress
 product: WP Fusion Lite
 published: '2024-04-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-vm-accelerated-networking-not-enabled: Azure VM Accelerated Networ
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure VM Accelerated Networking
 published: '2025-08-01'
 poc: Public

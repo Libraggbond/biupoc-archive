@@ -3,6 +3,7 @@ title: 绿盟运维安全管理系统 getDBType SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 绿盟
 product: 绿盟运维安全管理系统
 published: '2025-11-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft Office Excel DBQueryExt记录ADO对象解析远程代码执行�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft Office Excel
 published: '2010-06-09'
 poc: Not yet public

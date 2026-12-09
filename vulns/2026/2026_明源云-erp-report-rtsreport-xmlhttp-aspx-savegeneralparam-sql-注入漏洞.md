@@ -3,6 +3,7 @@ title: 明源云-ERP /Report/RtsReport_XmlHttp.aspx SaveGeneralParam SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 明源云
 product: 明源云ERP
 published: '2026-02-25'
 poc: Public

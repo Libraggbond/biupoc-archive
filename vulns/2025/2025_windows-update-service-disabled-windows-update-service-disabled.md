@@ -3,6 +3,7 @@ title: 'windows-update-service-disabled: Windows Update Service Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Windows Update
 published: '2025-08-01'
 poc: Public

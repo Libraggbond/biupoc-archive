@@ -3,6 +3,7 @@ title: 'gcloud-pg-log-planner-stats-enabled: Log Planner Stats Enabled in Postgr
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: gcloud pg log planner stats enabled
 published: '2025-08-01'
 poc: Public

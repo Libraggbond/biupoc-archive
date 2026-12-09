@@ -3,6 +3,7 @@ title: iSharer and upRedSun File Sharing Wizard 缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: iSharer upRedSun File Sharing Wizard
 published: '2024-04-18'
 poc: Not yet public

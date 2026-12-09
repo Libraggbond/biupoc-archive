@@ -3,6 +3,7 @@ title: JeecgBoot /save 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: jeecg
 product: JeecgBoot
 published: '2024-10-12'
 poc: Not yet public

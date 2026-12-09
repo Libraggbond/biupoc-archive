@@ -3,6 +3,7 @@ title: 'yibao-oa-executesqlforsingle-sqli: 易宝OA系统ExecuteSqlForSingle接�
 cve: ''
 severity: 高危
 type: ''
+vendor: 易宝
 product: 易宝OA系统
 published: '2025-08-01'
 poc: Public

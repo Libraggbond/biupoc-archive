@@ -3,6 +3,7 @@ title: 'gcloud-gke-auto-repair-disabled: GKE Node Pools Without Auto-Repair Enab
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke auto repair disabled
 published: '2025-08-01'
 poc: Public

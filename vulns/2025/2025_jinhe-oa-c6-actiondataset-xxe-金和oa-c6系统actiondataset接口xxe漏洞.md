@@ -3,6 +3,7 @@ title: 'jinhe-oa-c6-actiondataset-xxe: 金和OA-C6系统ActionDataSet接口XXE�
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: jinhe-oa-c6
 published: '2025-08-01'
 poc: Public

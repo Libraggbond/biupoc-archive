@@ -3,6 +3,7 @@ title: Microsoft Hyper-V 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: microsoft
 product: Microsoft Hyper-V
 published: '2025-04-11'
 poc: Not yet public

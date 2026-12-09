@@ -3,6 +3,7 @@ title: 'mida-eframework-xss: Mida eFramework - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: midasolutions
 product: Mida eFramework
 published: '2025-08-01'
 poc: Public

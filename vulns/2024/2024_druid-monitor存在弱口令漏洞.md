@@ -3,6 +3,7 @@ title: Druid Monitor存在弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: apache
 product: Druid Monitor
 published: '2024-10-22'
 poc: Not yet public

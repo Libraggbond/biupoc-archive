@@ -3,6 +3,7 @@ title: 中国电信天翼宽带政企网关 login.sh-弱口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: 中国电信天翼宽带政企网关
 published: '2021-01-19'
 poc: Not yet public

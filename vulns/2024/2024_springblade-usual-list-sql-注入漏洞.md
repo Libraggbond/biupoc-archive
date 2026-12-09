@@ -3,6 +3,7 @@ title: SpringBlade usual/list SQL 注入漏洞
 cve: ''
 severity: 高危
 type: HW-2024,SQL注入
+vendor: spring
 product: SpringBlade
 published: '2024-08-07'
 poc: Not yet public

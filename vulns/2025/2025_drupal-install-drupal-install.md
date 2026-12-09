@@ -3,6 +3,7 @@ title: 'drupal-install: Drupal Install'
 cve: ''
 severity: 高危
 type: ''
+vendor: drupal
 product: drupal install
 published: '2025-08-01'
 poc: Public

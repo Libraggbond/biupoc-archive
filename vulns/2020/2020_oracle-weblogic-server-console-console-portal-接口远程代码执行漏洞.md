@@ -3,6 +3,7 @@ title: Oracle WebLogic Server /console/console.portal 接口远程代码执行�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: oracle
 product: Oracle
 published: '2020-10-21'
 poc: Not yet public

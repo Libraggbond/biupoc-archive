@@ -3,6 +3,7 @@ title: Xen PV Backend Driver 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Xen PV Backend Driver
 published: '2016-04-14'
 poc: Not yet public

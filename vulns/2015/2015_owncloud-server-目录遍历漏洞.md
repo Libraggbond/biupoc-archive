@@ -3,6 +3,7 @@ title: OwnCloud Server 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: ownCloud Server
 published: '2015-10-26'
 poc: Not yet public

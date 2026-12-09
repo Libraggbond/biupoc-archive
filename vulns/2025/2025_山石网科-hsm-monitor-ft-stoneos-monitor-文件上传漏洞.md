@@ -3,6 +3,7 @@ title: 山石网科 HSM-monitor /ft//stoneos/monitor 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 山石网科HSM Monitor
 published: '2025-08-29'
 poc: Not yet public

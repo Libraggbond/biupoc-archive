@@ -3,6 +3,7 @@ title: 安恒明御网关 /webui 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: 安恒
 product: 安恒明御网关
 published: '2025-04-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 和达科技智慧水务综合管理系统RequestProxy.asmx存在任意�
 cve: ''
 severity: 中危
 type: 任意用户注册
+vendor: ''
 product: 和达科技智慧水务综合管理系统
 published: '2023-09-25'
 poc: Not yet public

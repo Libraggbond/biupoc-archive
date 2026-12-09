@@ -3,6 +3,7 @@ title: 亿信华辰报表 bbhexport.do 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 亿信华辰报表
 published: '2024-05-08'
 poc: Not yet public

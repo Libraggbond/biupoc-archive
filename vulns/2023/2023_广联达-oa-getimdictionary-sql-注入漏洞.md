@@ -3,6 +3,7 @@ title: 广联达 OA GetIMDictionary SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 广联达
 product: 广联达OA
 published: '2023-08-12'
 poc: Not yet public

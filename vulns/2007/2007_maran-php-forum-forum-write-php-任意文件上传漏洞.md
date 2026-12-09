@@ -3,6 +3,7 @@ title: Maran PHP Forum Forum_write.PHP 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2007-04-25'
 poc: Not yet public

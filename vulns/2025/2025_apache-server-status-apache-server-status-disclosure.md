@@ -3,6 +3,7 @@ title: 'apache-server-status: Apache Server Status Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: apache-server-status
 published: '2025-08-01'
 poc: Public

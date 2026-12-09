@@ -3,6 +3,7 @@ title: 用友NCCloud /runScript 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-03-20'
 poc: Not yet public

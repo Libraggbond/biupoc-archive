@@ -3,6 +3,7 @@ title: 泛微e-office atuh-file 远程代码执行漏洞 (文件上传)
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微eoffice
 published: '2024-02-07'
 poc: Not yet public

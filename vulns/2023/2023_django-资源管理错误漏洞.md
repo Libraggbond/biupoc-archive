@@ -3,6 +3,7 @@ title: Django 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: djangoproject
 product: Django
 published: '2023-02-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: EasyCVR智能边缘网关默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: EasyCVR智能边缘网关
 published: '2023-06-30'
 poc: Not yet public

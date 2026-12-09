@@ -3,6 +3,7 @@ title: 'go-dev-csp-bypass: Content-Security-Policy Bypass - Go Dev'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: go-dev
 published: '2025-08-01'
 poc: Public

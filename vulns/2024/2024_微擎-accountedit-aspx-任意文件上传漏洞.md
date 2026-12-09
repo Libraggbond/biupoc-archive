@@ -3,6 +3,7 @@ title: 微擎 AccountEdit.aspx 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 微擎
 published: '2024-05-23'
 poc: Not yet public

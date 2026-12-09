@@ -3,6 +3,7 @@ title: 'openmetadata-default-login: OpenMetadata - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: open-metadata
 product: openmetadata-default-login
 published: '2025-08-01'
 poc: Public

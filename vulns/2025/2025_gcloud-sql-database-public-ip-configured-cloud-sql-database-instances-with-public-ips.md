@@ -3,6 +3,7 @@ title: 'gcloud-sql-database-public-ip-configured: Cloud SQL Database Instances w
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud sql database
 published: '2025-08-01'
 poc: Public

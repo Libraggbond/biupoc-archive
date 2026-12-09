@@ -3,6 +3,7 @@ title: 'privesc-sash: sash - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sash
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 新华三Magic系列路由登录绕过漏洞
 cve: ''
 severity: 严重
 type: 认证绕过/未认证
+vendor: ''
 product: 新华三Magic系列路由
 published: '2024-08-23'
 poc: Not yet public

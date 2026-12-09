@@ -3,6 +3,7 @@ title: DockerUI 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: DockerUI
 published: '2024-12-13'
 poc: Not yet public

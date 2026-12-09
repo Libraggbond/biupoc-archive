@@ -3,6 +3,7 @@ title: 'opencpu-rce: OpenCPU - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OpenCPU
 published: '2025-08-01'
 poc: Public

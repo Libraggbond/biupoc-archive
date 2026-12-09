@@ -3,6 +3,7 @@ title: 飞企互联FE协作平台 ProxyServletUti SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 飞企互联
 product: 飞企互联FE协作平台
 published: '2024-11-28'
 poc: Not yet public

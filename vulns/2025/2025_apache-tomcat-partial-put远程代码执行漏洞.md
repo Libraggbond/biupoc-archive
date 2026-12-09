@@ -3,6 +3,7 @@ title: Apache Tomcat Partial PUT远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: apache
 product: Apache Tomcat
 published: '2025-03-11'
 poc: Not yet public

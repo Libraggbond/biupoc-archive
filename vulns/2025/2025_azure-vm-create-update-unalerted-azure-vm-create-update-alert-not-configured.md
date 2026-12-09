@@ -3,6 +3,7 @@ title: 'azure-vm-create-update-unalerted: Azure VM Create/Update Alert Not Confi
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure VM
 published: '2025-08-01'
 poc: Public

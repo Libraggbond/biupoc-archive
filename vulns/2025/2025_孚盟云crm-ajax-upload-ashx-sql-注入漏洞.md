@@ -3,6 +3,7 @@ title: 孚盟云CRM Ajax/upload.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2025-11-28'
 poc: Not yet public

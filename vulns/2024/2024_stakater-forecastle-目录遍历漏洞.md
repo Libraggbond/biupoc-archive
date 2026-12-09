@@ -3,6 +3,7 @@ title: Stakater Forecastle 目录遍历漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: Stakater Foreastle
 published: '2024-05-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WebUI 1.5b6 RCE
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: WebUI 1.5b6
 published: '2022-01-05'
 poc: Not yet public

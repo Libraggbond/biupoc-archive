@@ -3,6 +3,7 @@ title: 'wp-autosuggest-sql-injection: WP AutoSuggest 0.24 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WP AutoSuggest
 published: '2025-08-01'
 poc: Public

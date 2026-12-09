@@ -3,6 +3,7 @@ title: 'ssh-diffie-hellman-logjam: SSH Diffie-Hellman Modulus <= 1024 Bits'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: SSH Diffie-Hellman
 published: '2025-08-01'
 poc: Public

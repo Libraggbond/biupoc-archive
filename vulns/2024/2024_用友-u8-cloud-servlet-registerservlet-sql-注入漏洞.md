@@ -3,6 +3,7 @@ title: 用友 U8 Cloud /servlet/RegisterServlet SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-08-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微 E-cology WorkflowServiceXml getHendledWorkflowRequestList SQL注�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 泛微
 product: 泛微E-cology
 published: '2024-04-16'
 poc: Not yet public

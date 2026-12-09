@@ -3,6 +3,7 @@ title: SmarterMail /api/v1/auth/force-reset-password 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过,热点
+vendor: ''
 product: SmarterMail
 published: '2026-01-22'
 poc: Public

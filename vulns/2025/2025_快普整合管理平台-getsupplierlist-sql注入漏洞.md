@@ -3,6 +3,7 @@ title: 快普整合管理平台 GetSupplierList SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 快普整合管理平台
 published: '2025-08-06 11:12:35'
 poc: Not yet public

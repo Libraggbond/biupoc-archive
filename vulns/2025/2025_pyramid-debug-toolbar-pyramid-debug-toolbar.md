@@ -3,6 +3,7 @@ title: 'pyramid-debug-toolbar: Pyramid Debug Toolbar'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: pyramid debug toolbar
 published: '2025-08-01'
 poc: Public

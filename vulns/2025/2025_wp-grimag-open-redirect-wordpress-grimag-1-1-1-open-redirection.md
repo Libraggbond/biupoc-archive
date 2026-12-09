@@ -3,6 +3,7 @@ title: 'wp-grimag-open-redirect: WordPress Grimag <1.1.1 - Open Redirection'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Grimag
 published: '2025-08-01'
 poc: Public

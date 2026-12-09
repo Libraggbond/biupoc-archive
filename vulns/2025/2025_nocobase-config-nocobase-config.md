@@ -3,6 +3,7 @@ title: 'nocobase-config: Nocobase - Config'
 cve: ''
 severity: 中危
 type: ''
+vendor: nocobase
 product: nocobase
 published: '2025-08-01'
 poc: Public

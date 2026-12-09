@@ -3,6 +3,7 @@ title: 网神-SecGate-3600-防火墙 app_av 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: SecGate
 published: '2024-10-22'
 poc: Not yet public

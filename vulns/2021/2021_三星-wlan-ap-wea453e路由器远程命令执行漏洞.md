@@ -3,6 +3,7 @@ title: 三星 WLAN AP WEA453e路由器远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: WLAN AP WEA453e
 published: '2021-04-28'
 poc: Not yet public

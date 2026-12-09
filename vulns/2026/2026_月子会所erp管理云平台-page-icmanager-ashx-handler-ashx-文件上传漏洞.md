@@ -3,6 +3,7 @@ title: 月子会所ERP管理云平台 /Page/ICManager/ashx/Handler.ashx 文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: ERP管理云平台
 published: '2026-04-03'
 poc: Not yet public

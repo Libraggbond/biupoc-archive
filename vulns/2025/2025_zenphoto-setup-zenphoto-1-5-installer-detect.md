@@ -3,6 +3,7 @@ title: 'zenphoto-setup: Zenphoto <1.5 Installer - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: zenphoto
 product: Zenphoto
 published: '2025-08-01'
 poc: Public

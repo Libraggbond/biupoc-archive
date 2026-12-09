@@ -3,6 +3,7 @@ title: 'zzzcms-parser-search-rce: ZZZCMS parserSearch 远程命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: zzzcms-parser-search-rce
 published: '2025-08-01'
 poc: Public

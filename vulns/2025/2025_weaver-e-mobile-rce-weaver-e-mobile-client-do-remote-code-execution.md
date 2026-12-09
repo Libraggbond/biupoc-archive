@@ -3,6 +3,7 @@ title: 'weaver-e-mobile-rce: Weaver E-mobile client.do - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: E-mobile client.do
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统 /AuthToken/Index 权限绕过漏洞
 cve: ''
 severity: 高危
 type: HW-2024,权限绕过
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-08-01'
 poc: Not yet public

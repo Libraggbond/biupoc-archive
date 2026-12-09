@@ -3,6 +3,7 @@ title: 堡塔云 WAF get_site_status 路径 server_name 参数 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 堡塔云WAF
 published: '2024-04-02'
 poc: Not yet public

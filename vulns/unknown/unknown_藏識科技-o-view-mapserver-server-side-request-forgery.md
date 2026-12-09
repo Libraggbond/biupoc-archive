@@ -3,6 +3,7 @@ title: 藏識科技｜O'View MapServer - Server-Side Request Forgery
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 藏識科技O'View MapServer
 published: ''
 poc: Not yet public

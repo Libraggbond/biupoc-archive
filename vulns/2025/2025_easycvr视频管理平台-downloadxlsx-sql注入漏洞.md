@@ -3,6 +3,7 @@ title: EasyCVR视频管理平台 downloadxlsx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: EasyCVR
 published: '2025-10-31'
 poc: Not yet public

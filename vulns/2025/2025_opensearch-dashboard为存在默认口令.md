@@ -3,6 +3,7 @@ title: OpenSearch Dashboard为存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: OpenSearch Dashboard
 published: '2025-08-25'
 poc: Not yet public

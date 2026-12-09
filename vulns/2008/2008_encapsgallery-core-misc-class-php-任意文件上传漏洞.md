@@ -3,6 +3,7 @@ title: EncapsGallery core/misc.class.php 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: EncapsGallery
 published: '2008-04-28'
 poc: Not yet public

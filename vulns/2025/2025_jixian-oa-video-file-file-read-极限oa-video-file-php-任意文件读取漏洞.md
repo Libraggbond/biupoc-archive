@@ -3,6 +3,7 @@ title: 'jixian-oa-video-file-file-read: 极限OA video_file.php 任意文件读�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 极限OA
 published: '2025-08-01'
 poc: Public

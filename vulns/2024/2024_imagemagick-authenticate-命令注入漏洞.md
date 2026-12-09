@@ -3,6 +3,7 @@ title: ImageMagick Authenticate 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: ImageMagick
 published: '2024-03-29'
 poc: Not yet public

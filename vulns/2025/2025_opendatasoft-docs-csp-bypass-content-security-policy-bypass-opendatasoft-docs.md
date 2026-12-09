@@ -3,6 +3,7 @@ title: 'opendatasoft-docs-csp-bypass: Content-Security-Policy Bypass - Opendatas
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: opendatasoft docs
 published: '2025-08-01'
 poc: Public

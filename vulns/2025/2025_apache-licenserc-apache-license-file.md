@@ -3,6 +3,7 @@ title: 'apache-licenserc: Apache License File'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache
 published: '2025-08-01'
 poc: Public

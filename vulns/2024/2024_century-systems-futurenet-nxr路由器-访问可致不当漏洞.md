@@ -3,6 +3,7 @@ title: Century Systems FutureNet NXR路由器 访问可致不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: FutureNet NXR
 published: '2024-11-06'
 poc: Not yet public

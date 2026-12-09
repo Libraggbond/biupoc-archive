@@ -3,6 +3,7 @@ title: 南北天地ERP StandardApiAction_vehicleTTS.action SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: 南天地ERP
 published: '2024-05-31'
 poc: Not yet public

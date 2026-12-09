@@ -3,6 +3,7 @@ title: 龙腾码支付service存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 龙腾码支付
 published: '2025-03-04'
 poc: Not yet public

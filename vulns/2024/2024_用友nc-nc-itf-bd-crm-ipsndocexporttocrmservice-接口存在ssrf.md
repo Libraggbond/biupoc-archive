@@ -3,6 +3,7 @@ title: 用友NC nc.itf.bd.crm.IPsndocExportToCrmService 接口存在SSRF
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 用友
 product: 用友NC
 published: '2024-04-03'
 poc: Not yet public

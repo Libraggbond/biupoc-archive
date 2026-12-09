@@ -3,6 +3,7 @@ title: 宏景系统 /templates/attestation/../../servlet/performance/fileDownLoa
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 宏景
 product: 宏景系统
 published: '2026-02-25'
 poc: Public

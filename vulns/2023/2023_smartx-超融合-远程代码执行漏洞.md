@@ -3,6 +3,7 @@ title: SmartX-超融合 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: SmartX超融合
 published: '2023-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Prizm Content Connect 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Prizm Content Connect
 published: '2020-01-22'
 poc: Not yet public

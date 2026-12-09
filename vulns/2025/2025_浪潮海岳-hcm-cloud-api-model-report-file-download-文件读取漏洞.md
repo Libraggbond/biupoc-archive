@@ -3,6 +3,7 @@ title: 浪潮海岳 HCM Cloud /api/model_report/file/download 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 浪潮
 product: 浪潮海岳HCM Cloud
 published: '2025-01-10'
 poc: Not yet public

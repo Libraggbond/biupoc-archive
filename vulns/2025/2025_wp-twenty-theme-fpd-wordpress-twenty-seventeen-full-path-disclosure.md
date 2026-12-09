@@ -3,6 +3,7 @@ title: 'wp-twenty-theme-fpd: WordPress Twenty Seventeen - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Twenty Seventeen
 published: '2025-12-02'
 poc: Public

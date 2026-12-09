@@ -3,6 +3,7 @@ title: WordPress plugin Quiz Maker Business, Developer, and Agency 跨站脚本�
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Quiz Maker Business
 published: '2025-01-28'
 poc: Not yet public

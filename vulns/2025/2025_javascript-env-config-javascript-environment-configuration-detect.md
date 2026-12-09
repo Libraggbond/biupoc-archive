@@ -3,6 +3,7 @@ title: 'javascript-env-config: JavaScript Environment Configuration - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: javascript env config
 published: '2025-08-01'
 poc: Public

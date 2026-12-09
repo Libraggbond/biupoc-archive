@@ -3,6 +3,7 @@ title: 'sonicwall-sslvpn-panel: SonicWall Virtual Office SSLVPN Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: sonicwall
 product: SonicWall Virtual Office SSLVPN Panel
 published: '2025-08-01'
 poc: Public

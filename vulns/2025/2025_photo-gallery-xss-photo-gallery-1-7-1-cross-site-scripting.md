@@ -3,6 +3,7 @@ title: 'photo-gallery-xss: Photo Gallery < 1.7.1 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: 10web
 product: Photo Gallery
 published: '2025-08-01'
 poc: Public

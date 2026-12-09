@@ -3,6 +3,7 @@ title: 'get-stored-credentials-cmdkey: Get Stored Credentials - cmdkey'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cmdkey
 published: '2025-08-01'
 poc: Public

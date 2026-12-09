@@ -3,6 +3,7 @@ title: 'openvpn-as-config-exposure: OpenVPN Access Server - Configuration Exposu
 cve: ''
 severity: 高危
 type: ''
+vendor: openvpn
 product: OpenVPN Access Server
 published: '2026-01-27'
 poc: Public

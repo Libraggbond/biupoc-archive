@@ -3,6 +3,7 @@ title: 'smartsense-default-login: HortonWorks SmartSense Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HortonWorks SmartSense
 published: '2025-08-01'
 poc: Public

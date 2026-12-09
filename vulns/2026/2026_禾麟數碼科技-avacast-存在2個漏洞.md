@@ -3,6 +3,7 @@ title: 禾麟數碼科技｜AVACAST - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 禾麟數碼科技AVACAST
 published: '2026-04-28'
 poc: Not yet public

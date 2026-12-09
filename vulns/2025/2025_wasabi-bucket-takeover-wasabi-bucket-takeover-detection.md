@@ -3,6 +3,7 @@ title: 'wasabi-bucket-takeover: wasabi Bucket Takeover - Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wasabi
 published: '2025-08-01'
 poc: Public

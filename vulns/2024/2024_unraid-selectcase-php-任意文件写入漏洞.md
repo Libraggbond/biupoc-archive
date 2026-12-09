@@ -3,6 +3,7 @@ title: Unraid SelectCase.php 任意文件写入漏洞
 cve: ''
 severity: 严重
 type: 文件写入
+vendor: unraid
 product: Unraid
 published: '2024-04-12'
 poc: Not yet public

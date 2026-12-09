@@ -3,6 +3,7 @@ title: Mozilla Firefox/Thunderbird/SeaMonkey \'Array.reduceRight()\'整数溢出
 cve: ''
 severity: 严重
 type: 整数溢出
+vendor: ''
 product: Mozilla Firefox Thunderbird SeaMonkey
 published: '2011-07-01'
 poc: Not yet public

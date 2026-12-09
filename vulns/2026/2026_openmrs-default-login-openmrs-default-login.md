@@ -3,7 +3,8 @@ title: 'openmrs-default-login: OpenMRS - Default Login'
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: openmrs
+product: openmrs
 published: '2026-12-04'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：openmrs
 - **收录日期**：2026-12-04
 - **PoC 状态**：Public
 

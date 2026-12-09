@@ -3,6 +3,7 @@ title: Weaver e-cology ofsLogin.jsp 用户登陆绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: weaver
 product: Weaver e-cology
 published: '2023-05-16'
 poc: Not yet public

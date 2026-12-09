@@ -3,6 +3,7 @@ title: 瑞友天翼应用虚拟化系统 /Admin/title SQL注入致远程代码�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 瑞友天翼
 product: 瑞友天翼
 published: '2024-05-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: phpok5.3 project_control.php 存在 sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2024-02-22'
 poc: Not yet public

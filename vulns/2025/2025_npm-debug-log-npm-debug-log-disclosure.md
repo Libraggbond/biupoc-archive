@@ -3,6 +3,7 @@ title: 'npm-debug-log: NPM Debug Log Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: npmjs
 product: npm debug log
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Hishop易分销系统 /wapshop/productlist.aspx 路径存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SHOP++
 published: '2023-03-23'
 poc: Not yet public

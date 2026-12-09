@@ -3,6 +3,7 @@ title: 'stack-policy-not-inuse: CloudFormation Stack Policy - Not In Use'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CloudFormation
 published: '2025-08-01'
 poc: Public

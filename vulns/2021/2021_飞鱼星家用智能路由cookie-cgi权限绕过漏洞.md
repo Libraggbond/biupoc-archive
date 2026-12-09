@@ -3,6 +3,7 @@ title: 飞鱼星家用智能路由cookie.cgi权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 飞鱼星
 published: '2021-07-16'
 poc: Not yet public

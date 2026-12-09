@@ -3,6 +3,7 @@ title: cailsoft企业管理系统 DownloadBuilder 存在任意文件下载漏洞
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: cailsoft企业管理系统
 published: '2024-06-06'
 poc: Not yet public

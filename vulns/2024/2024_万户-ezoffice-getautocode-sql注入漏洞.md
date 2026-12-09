@@ -3,6 +3,7 @@ title: 万户 ezOFFICE getAutoCode SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 万户
 product: 万uezOFFICE
 published: '2024-08-01'
 poc: Not yet public

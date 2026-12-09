@@ -3,6 +3,7 @@ title: FTP/HTTP File Server 2.1.2-远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: FTP
 published: '2021-01-19'
 poc: Not yet public

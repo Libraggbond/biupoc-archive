@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统 未授权漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Interlib
 published: '2024-08-16'
 poc: Not yet public

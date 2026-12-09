@@ -3,6 +3,7 @@ title: Alibaba Sentinel-Dashboard默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: hashicorp
 product: Alibaba Sentinel
 published: '2021-11-22'
 poc: Not yet public

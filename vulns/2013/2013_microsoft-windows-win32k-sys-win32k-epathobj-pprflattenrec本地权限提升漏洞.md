@@ -3,6 +3,7 @@ title: Microsoft Windows win32k.sys win32k!EPATHOBJ::pprFlattenRec本地权限�
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: microsoft
 product: windows_vista
 published: '2013-05-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: KEADCOM 数字系统接入网关任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: KEADCOM数字系统接入网关
 published: '2021-05-25'
 poc: Not yet public

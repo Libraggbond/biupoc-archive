@@ -3,6 +3,7 @@ title: 汉王智慧园区平台 queryMeetingFile 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 汉王
 product: 汉王智慧园区平台
 published: '2025-07-01'
 poc: Not yet public

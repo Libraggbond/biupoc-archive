@@ -3,6 +3,7 @@ title: Silicon Graphics LibTIFF 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Silicon Graphics LibTIFF
 published: '2016-10-29'
 poc: Not yet public

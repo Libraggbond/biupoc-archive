@@ -3,6 +3,7 @@ title: GeoServer SSRF 漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: geoserver
 product: GeoServer
 published: '2025-06-12 18:53:26'
 poc: Not yet public

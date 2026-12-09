@@ -3,6 +3,7 @@ title: XWiki.org XWiki deleteAttachment存储型XSS漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: xwiki
 product: XWiki
 published: '2024-02-22'
 poc: Not yet public

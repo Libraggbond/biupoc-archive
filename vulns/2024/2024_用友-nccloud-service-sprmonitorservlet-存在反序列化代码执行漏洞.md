@@ -3,6 +3,7 @@ title: 用友 NCCloud /service/sprmonitorservlet 存在反序列化代码执行�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 用友
 product: 用友NC
 published: '2024-07-24'
 poc: Not yet public

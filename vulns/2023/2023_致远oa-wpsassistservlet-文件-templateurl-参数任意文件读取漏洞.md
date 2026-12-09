@@ -3,6 +3,7 @@ title: 致远OA wpsAssistServlet 文件 templateUrl 参数任意文件读取漏�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 致远
 product: 致远OA
 published: '2023-08-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: E-message 越权访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: E message
 published: '2021-09-01'
 poc: Not yet public

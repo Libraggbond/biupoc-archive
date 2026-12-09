@@ -3,6 +3,7 @@ title: 'wp-beaver-builder-lite-version-fpd: Beaver Builder Page Builder - Full P
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Beaver Builder Page Builder
 published: '2026-01-08'
 poc: Public

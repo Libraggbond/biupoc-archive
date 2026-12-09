@@ -3,6 +3,7 @@ title: 'concrete5-installer: Concrete5 - Installer Page Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: concrete5
 product: concrete5-installer
 published: '2026-07-09'
 poc: Public

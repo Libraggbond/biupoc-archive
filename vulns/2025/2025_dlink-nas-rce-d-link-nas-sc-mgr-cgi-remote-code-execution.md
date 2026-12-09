@@ -3,6 +3,7 @@ title: 'dlink-nas-rce: D-Link NAS `sc_mgr.cgi` - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: D-LinkNAS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'error-logs: Common Error Log Files'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: error-logs
 published: '2025-08-01'
 poc: Public

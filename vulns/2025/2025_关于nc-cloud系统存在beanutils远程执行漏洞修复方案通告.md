@@ -3,6 +3,7 @@ title: 关于NC Cloud系统存在Beanutils远程执行漏洞修复方案通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NCCloud系统
 published: '2025-06-19'
 poc: Not yet public

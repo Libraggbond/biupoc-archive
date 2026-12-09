@@ -3,6 +3,7 @@ title: 'cloudlog-system-sqli: Cloudlog System - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Cloudlog System
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Mozilla Firefox WebGL无效写入远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Mozilla Firefox
 published: '2011-07-01'
 poc: Not yet public

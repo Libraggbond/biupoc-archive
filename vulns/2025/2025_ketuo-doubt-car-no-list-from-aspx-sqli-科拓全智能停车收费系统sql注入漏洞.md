@@ -3,6 +3,7 @@ title: 'ketuo-doubt-car-no-list-from-aspx-sqli: 科拓全智能停车收费系�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 科拓全智能停车收费系统
 published: '2025-08-01'
 poc: Public

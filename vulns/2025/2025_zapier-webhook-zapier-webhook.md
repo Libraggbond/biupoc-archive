@@ -3,6 +3,7 @@ title: 'zapier-webhook: Zapier Webhook'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: zapier-webhook
 published: '2025-08-01'
 poc: Public

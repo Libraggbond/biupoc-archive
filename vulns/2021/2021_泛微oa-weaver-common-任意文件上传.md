@@ -3,6 +3,7 @@ title: 泛微OA weaver.common 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 泛微
 product: 泛微OA
 published: '2021-05-17'
 poc: Not yet public

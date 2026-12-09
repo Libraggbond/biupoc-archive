@@ -3,6 +3,7 @@ title: 'google-services-json: Google Service Json'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: google services json
 published: '2025-08-01'
 poc: Public

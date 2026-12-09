@@ -3,6 +3,7 @@ title: 'chuangke-shangchuan-fileupload: 创客13星零售商城系统前台任�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 创客13星零售商城系统
 published: '2025-08-01'
 poc: Public

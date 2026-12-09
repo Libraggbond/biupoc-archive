@@ -3,6 +3,7 @@ title: Grafana 存在任意文件读取
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: grafana
 product: Grafana
 published: '2021-12-08'
 poc: Not yet public

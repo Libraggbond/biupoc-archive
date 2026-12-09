@@ -3,6 +3,7 @@ title: 锐捷网络NBR部分路由器-cookie欺骗权限绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 锐捷
 product: 锐捷网络NBR部分 路由器
 published: '2021-01-19'
 poc: Not yet public

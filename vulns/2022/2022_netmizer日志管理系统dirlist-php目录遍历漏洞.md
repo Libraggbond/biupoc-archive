@@ -3,6 +3,7 @@ title: NetMizer日志管理系统dirlist.php目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: NetMizer
 published: '2022-02-28'
 poc: Not yet public

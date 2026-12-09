@@ -3,6 +3,7 @@ title: 'weaver-office-server-file-upload: OA E-Office OfficeServer.php Arbitrary
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: weaver office server file upload
 published: '2025-08-01'
 poc: Public

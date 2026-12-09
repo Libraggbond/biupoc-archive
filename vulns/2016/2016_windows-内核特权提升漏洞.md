@@ -3,6 +3,7 @@ title: Windows 内核特权提升漏洞
 cve: ''
 severity: 高危
 type: 不正确的访问控制
+vendor: microsoft
 product: windows_rt_8.1
 published: '2016-08-09'
 poc: Not yet public

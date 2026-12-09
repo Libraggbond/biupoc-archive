@@ -3,6 +3,7 @@ title: 'citrix-xenapp-log4j-rce: Citrix XenApp - Remote Code Execution (Apache L
 cve: ''
 severity: 高危
 type: ''
+vendor: citrix
 product: Citrix XenApp
 published: '2025-08-01'
 poc: Public

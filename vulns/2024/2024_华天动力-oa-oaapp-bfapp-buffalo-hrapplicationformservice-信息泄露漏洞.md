@@ -3,6 +3,7 @@ title: 华天动力-OA /OAapp/bfapp/buffalo/hrApplicationFormService 信息泄�
 cve: ''
 severity: 中危
 type: 信息泄露,两高一弱
+vendor: 华天动力
 product: 华天动力
 published: '2024-12-20'
 poc: Not yet public

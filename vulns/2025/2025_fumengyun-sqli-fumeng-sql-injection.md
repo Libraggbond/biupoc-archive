@@ -3,6 +3,7 @@ title: 'fumengyun-sqli: Fumeng - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: fumengyun
 published: '2025-08-01'
 poc: Public

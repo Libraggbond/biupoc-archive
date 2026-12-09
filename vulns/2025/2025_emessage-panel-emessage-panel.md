@@ -3,6 +3,7 @@ title: 'emessage-panel: Emessage Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: emessage panel
 published: '2025-08-01'
 poc: Public

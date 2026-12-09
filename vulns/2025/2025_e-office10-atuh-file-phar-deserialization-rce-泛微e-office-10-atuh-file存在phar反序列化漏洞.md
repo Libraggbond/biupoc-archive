@@ -3,6 +3,7 @@ title: 'e-office10-atuh-file-phar-deserialization-rce: 泛微E-office 10 atuh-fi
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微E-Office
 published: '2025-08-01'
 poc: Public

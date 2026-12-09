@@ -3,6 +3,7 @@ title: 深信服 运维安全管理系统 portal_login 未授权 命令执行漏
 cve: ''
 severity: 严重
 type: ''
+vendor: 深信服
 product: 深信服 运维安全管理系统
 published: '2025-11-18'
 poc: Not yet public

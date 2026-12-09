@@ -3,6 +3,7 @@ title: Apache Axis getService 方法存在远程命令执行
 cve: ''
 severity: 中危
 type: 远程命令执行
+vendor: apache
 product: Apache Axis
 published: '2023-09-06 23:13:39'
 poc: Not yet public

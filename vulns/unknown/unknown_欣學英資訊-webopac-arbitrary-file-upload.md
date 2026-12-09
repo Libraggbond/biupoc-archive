@@ -3,6 +3,7 @@ title: 欣學英資訊 Webopac - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 欣學英資訊Webopac
 published: ''
 poc: Not yet public

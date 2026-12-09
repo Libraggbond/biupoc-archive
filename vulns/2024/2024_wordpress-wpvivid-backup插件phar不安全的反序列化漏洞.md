@@ -3,6 +3,7 @@ title: WordPress WPvivid Backup插件PHAR不安全的反序列化漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: wordpress
 product: WordPress
 published: '2024-08-07'
 poc: Not yet public

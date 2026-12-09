@@ -3,6 +3,7 @@ title: 飞企互联 OA FEwork /remoteServlet 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,两高一弱2025
+vendor: 飞企互联
 product: 飞企互联OA FEwork
 published: '2025-08-21'
 poc: Not yet public

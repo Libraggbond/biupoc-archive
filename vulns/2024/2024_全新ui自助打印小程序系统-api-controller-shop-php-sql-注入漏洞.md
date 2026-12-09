@@ -3,6 +3,7 @@ title: 全新UI自助打印小程序系统 /api/controller/Shop.php SQL 注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 全新UI自助打印小程序系统
 published: '2024-11-21'
 poc: Not yet public

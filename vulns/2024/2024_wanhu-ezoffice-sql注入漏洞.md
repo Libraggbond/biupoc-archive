@@ -3,6 +3,7 @@ title: Wanhu ezOFFICE SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 万户
 product: Wanhu ezOFFICE
 published: '2024-02-01'
 poc: Not yet public

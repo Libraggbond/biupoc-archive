@@ -3,6 +3,7 @@ title: 北京九思协同办公软件 wap.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 九思
 product: 九思OA
 published: '2021-09-10'
 poc: Not yet public

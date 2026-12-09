@@ -3,6 +3,7 @@ title: 'cdn-cache-poisoning: Misconfigured CDN Cache Poisoning via X-Amz-Server-
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: cdn
 published: '2025-08-01'
 poc: Public

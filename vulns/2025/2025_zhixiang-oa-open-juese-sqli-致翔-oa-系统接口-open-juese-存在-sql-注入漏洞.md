@@ -3,6 +3,7 @@ title: 'zhixiang-oa-open-juese-sqli: 致翔 OA 系统接口 open_juese 存在 SQ
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 致翔OA
 published: '2025-08-01'
 poc: Public

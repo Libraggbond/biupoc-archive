@@ -3,6 +3,7 @@ title: 'camaleon-default-login: Camaleon CMS - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: tuzitio
 product: Camaleon CMS
 published: '2025-08-01'
 poc: Public

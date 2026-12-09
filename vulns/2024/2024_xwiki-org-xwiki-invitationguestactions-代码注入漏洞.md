@@ -3,6 +3,7 @@ title: XWiki.org XWiki InvitationGuestActions 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: xwiki
 product: XWiki
 published: '2024-02-07'
 poc: Not yet public

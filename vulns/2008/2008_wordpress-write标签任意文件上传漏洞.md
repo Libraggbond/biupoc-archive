@@ -3,6 +3,7 @@ title: WordPress Write标签任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: wordpress
 product: WordPress
 published: '2008-05-21'
 poc: Not yet public

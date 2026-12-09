@@ -3,6 +3,7 @@ title: Real Networks RealPlayer 'OpenURLInDefaultBrowser()'函数远程代码执
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Real Networks RealPlayer
 published: '2011-04-19'
 poc: Not yet public

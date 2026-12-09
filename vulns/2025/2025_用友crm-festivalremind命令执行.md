@@ -3,6 +3,7 @@ title: 用友CRM-festivalremind命令执行
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: 用友
 product: 用友CRM
 published: '2025-04-15'
 poc: Not yet public

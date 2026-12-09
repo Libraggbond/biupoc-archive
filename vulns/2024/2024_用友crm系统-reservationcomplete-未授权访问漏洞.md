@@ -3,6 +3,7 @@ title: 用友CRM系统 reservationcomplete 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 用友
 product: 用友CRM系统
 published: '2024-04-01'
 poc: Not yet public

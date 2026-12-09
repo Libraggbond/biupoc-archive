@@ -3,6 +3,7 @@ title: Hadoop Yarn RPC 未授权RCE PoC
 cve: ''
 severity: 低危
 type: 远程命令执行
+vendor: ''
 product: Hadoop Yarn
 published: '2021-11-29'
 poc: Not yet public

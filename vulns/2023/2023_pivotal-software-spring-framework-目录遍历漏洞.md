@@ -3,6 +3,7 @@ title: Pivotal Software Spring Framework 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: spring
 product: Pivotal Software Spring Framework
 published: '2023-12-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 孚盟云CRM AjaxOthers.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-01-24'
 poc: Not yet public

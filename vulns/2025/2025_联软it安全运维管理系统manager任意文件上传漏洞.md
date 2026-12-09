@@ -3,6 +3,7 @@ title: 联软IT安全运维管理系统manager任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 联软IT安全运维管理系统
 published: '2025-01-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'claude-code-agents: Claude Code Subagent Configuration - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Claude Code
 published: '2026-08-16'
 poc: Public

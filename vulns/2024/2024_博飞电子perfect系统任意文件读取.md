@@ -3,6 +3,7 @@ title: 博飞电子Perfect系统任意文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 博飞电子Perfect系统
 published: '2024-04-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Smartertools Smartermail 未授权 文件上传限制不当漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Smartertools Smartermail
 published: '2026-01-12'
 poc: Not yet public

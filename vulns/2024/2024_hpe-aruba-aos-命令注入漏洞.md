@@ -3,6 +3,7 @@ title: HPE Aruba AOS 命令注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: HPE Aruba AOS
 published: '2024-11-07'
 poc: Not yet public

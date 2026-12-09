@@ -3,6 +3,7 @@ title: Adobe - U3D CLODProgressiveMeshDeclaration Array Overrun (Metasploit) (1)
 cve: ''
 severity: 严重
 type: 整数溢出
+vendor: adobe
 product: Adobe
 published: '2009-10-20'
 poc: Not yet public

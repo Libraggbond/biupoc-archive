@@ -3,6 +3,7 @@ title: 大商创多用户商城系统ajax_dialog存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 大商创多用户商城系统
 published: '2024-03-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-prostore-open-redirect: WordPress ProStore <1.1.3 - Open Redirect'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress ProStore
 published: '2025-08-01'
 poc: Public

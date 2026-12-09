@@ -3,6 +3,7 @@ title: 'exposed-glances-api: Exposed Glances API'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Glances API
 published: '2025-08-01'
 poc: Public

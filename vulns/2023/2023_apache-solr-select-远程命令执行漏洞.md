@@ -3,6 +3,7 @@ title: Apache Solr /select 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: Apache Solr
 published: '2023-09-13 16:50:07'
 poc: Not yet public

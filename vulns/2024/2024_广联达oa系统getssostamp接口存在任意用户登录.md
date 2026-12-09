@@ -3,6 +3,7 @@ title: 广联达OA系统GetSSOStamp接口存在任意用户登录
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: 广联达
 product: 广联达OA系统
 published: '2024-08-02'
 poc: Public

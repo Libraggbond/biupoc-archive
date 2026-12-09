@@ -3,6 +3,7 @@ title: Adobe ColdFusion WDDX JGroups 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: adobe
 product: Adobe ColdFusion
 published: '2024-03-14'
 poc: Not yet public

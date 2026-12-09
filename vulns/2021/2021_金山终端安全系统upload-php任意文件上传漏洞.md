@@ -3,6 +3,7 @@ title: 金山终端安全系统upload.php任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 金山终端安全系统
 published: '2021-07-28'
 poc: Not yet public

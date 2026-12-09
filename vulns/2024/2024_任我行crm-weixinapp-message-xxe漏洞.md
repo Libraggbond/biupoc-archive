@@ -3,6 +3,7 @@ title: 任我行CRM WeiXinApp_Message XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: ''
 product: 任我行CRM
 published: '2024-12-16 18:29:46'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft Windows SMB操作解析远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Windows
 published: '2011-04-14'
 poc: Not yet public

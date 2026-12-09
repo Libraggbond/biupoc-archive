@@ -3,6 +3,7 @@ title: 用友政务A++政府财务云getClassifyTree未授权访问
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: 用友
 product: 用友政务
 published: '2024-01-29'
 poc: Not yet public

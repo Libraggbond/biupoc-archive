@@ -3,6 +3,7 @@ title: 全程云OA UploadFile 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 全程云OA
 published: '2024-08-28'
 poc: Not yet public

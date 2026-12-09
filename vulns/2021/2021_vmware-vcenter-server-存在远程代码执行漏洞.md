@@ -3,6 +3,7 @@ title: VMware vCenter Server 存在远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: vmware
 product: VMware vCenter Server
 published: '2021-09-23'
 poc: Not yet public

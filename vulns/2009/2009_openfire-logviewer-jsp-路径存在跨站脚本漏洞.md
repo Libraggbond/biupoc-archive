@@ -3,6 +3,7 @@ title: Openfire /logviewer.jsp 路径存在跨站脚本漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: igniterealtime
 product: Openfire
 published: '2009-02-10'
 poc: Not yet public

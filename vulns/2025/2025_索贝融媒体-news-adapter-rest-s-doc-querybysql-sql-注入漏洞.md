@@ -3,6 +3,7 @@ title: 索贝融媒体 /news-adapter/rest/s/doc/queryBySQL SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 索贝
 product: 索贝融媒体
 published: '2025-08-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 /itc/attachment_downloadByUrlAtt.action 路�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 大华
 product: 大华DSS
 published: '2022-07-28'
 poc: Not yet public

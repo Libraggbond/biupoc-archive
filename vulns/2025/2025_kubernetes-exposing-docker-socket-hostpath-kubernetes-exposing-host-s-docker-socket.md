@@ -3,6 +3,7 @@ title: 'kubernetes-exposing-docker-socket-hostpath: Kubernetes Exposing Host''s 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: kubernetes
 published: '2025-08-01'
 poc: Public

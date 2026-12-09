@@ -3,6 +3,7 @@ title: 'azure-appservice-backup-not-enabled: Azure App Service Automated Backup 
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure App Service
 published: '2025-08-01'
 poc: Public

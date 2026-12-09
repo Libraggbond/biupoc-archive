@@ -3,6 +3,7 @@ title: 'jmx-default-login: JBoss JMX Console Weak Credential Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: redhat
 product: JBoss JMX Console
 published: '2025-08-01'
 poc: Public

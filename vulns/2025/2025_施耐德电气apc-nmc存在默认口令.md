@@ -3,6 +3,7 @@ title: 施耐德电气APC NMC存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 施耐德电气APC NMC
 published: '2025-08-27'
 poc: Not yet public

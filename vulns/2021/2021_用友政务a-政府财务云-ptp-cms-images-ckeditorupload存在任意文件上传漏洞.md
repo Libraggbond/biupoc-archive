@@ -3,6 +3,7 @@ title: 用友政务A++政府财务云/ptp-cms/images/ckeditorUpload存在任意�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 用友
 product: 用友政务A++政府财务云
 published: '2021-09-24'
 poc: Not yet public

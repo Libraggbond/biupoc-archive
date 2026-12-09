@@ -3,6 +3,7 @@ title: 金航网上阅卷系统 yjLogin SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Gin
 published: '2021-08-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: CatfishCMS（鲶鱼）系统 Request.php 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: Catfish CMS
 published: '2024-07-10'
 poc: Not yet public

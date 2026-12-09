@@ -3,6 +3,7 @@ title: Netgear WNR612v3 /cgi-bin/webproc-远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: netgear
 product: Netgear WNR612v3
 published: '2021-01-19'
 poc: Not yet public

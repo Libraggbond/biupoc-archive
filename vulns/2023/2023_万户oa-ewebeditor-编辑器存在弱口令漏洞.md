@@ -3,6 +3,7 @@ title: 万户OA ewebeditor 编辑器存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 万户
 product: 万户OAewebeditor
 published: '2023-08-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: '3Com-wireless-default-login: 3Com Wireless 8760 Dual Radio - Default Log
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 3Com Wireless 8760 Dual Radio
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Microsoft ICMP远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: microsoft
 product: Microsoft
 published: '2023-03-14'
 poc: Not yet public

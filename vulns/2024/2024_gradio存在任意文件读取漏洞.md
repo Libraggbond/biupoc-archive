@@ -3,6 +3,7 @@ title: Gradio存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 本地文件包含
+vendor: gradio
 product: Gradio
 published: '2024-10-20'
 poc: Not yet public

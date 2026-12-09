@@ -3,6 +3,7 @@ title: Polycom视频会议系统 importDBFromMaster 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: OM视频会议系统
 published: '2024-12-09 16:41:00'
 poc: Not yet public

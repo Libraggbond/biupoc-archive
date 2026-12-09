@@ -3,6 +3,7 @@ title: PagerMaid-Pyro 存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: PagerMaid-Pyro
 published: '2025-05-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 九思OA user_list_3g.jsp 文件 SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 九思
 product: 九思OA
 published: '2024-04-03'
 poc: Not yet public

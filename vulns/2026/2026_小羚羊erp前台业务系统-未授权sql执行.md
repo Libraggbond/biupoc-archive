@@ -3,6 +3,7 @@ title: 小羚羊ERP前台业务系统+未授权SQL执行
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-10-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ascensio System ONLYOFFICE 资源管理错误漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: ONLYOFFICE
 published: '2023-08-18'
 poc: Not yet public

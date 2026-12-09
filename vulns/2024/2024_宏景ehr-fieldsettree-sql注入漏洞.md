@@ -3,6 +3,7 @@ title: 宏景eHR fieldsettree SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 宏景
 product: 宏景eHR
 published: '2024-02-07'
 poc: Not yet public

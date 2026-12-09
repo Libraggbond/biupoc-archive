@@ -3,6 +3,7 @@ title: HP LaserJet多型号未授权访问漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: HP LaserJet
 published: '2022-05-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: jeecg SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: jeecg
 product: Jeecg
 published: '2023-09-10'
 poc: Not yet public

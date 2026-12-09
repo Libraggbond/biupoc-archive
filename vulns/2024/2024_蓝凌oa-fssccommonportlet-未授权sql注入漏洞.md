@@ -3,6 +3,7 @@ title: 蓝凌OA fsscCommonPortlet 未授权SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: landray
 product: 蓝凌EKP
 published: '2024-11-07'
 poc: Public

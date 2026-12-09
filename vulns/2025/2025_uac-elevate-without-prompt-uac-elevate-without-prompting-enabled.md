@@ -3,6 +3,7 @@ title: 'uac-elevate-without-prompt: UAC Elevate Without Prompting Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: UAC Elevate Without Prompting Enabled
 published: '2025-08-01'
 poc: Public

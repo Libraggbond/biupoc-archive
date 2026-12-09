@@ -3,6 +3,7 @@ title: 'intelbras-dvr-unauth: Intelbras DVR - Unrestricted Access'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Intelbras DVR
 published: '2025-08-01'
 poc: Public

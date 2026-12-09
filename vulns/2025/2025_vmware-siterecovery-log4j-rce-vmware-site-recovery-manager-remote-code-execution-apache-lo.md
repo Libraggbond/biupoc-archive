@@ -3,6 +3,7 @@ title: 'vmware-siterecovery-log4j-rce: VMware Site Recovery Manager - Remote Cod
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: vmware-siterecovery
 published: '2025-08-01'
 poc: Public

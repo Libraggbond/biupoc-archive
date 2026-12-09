@@ -3,6 +3,7 @@ title: Apache HTTP Server mod_proxy_ajp拒绝服务漏洞
 cve: ''
 severity: 中危
 type: 拒绝服务
+vendor: apache
 product: HTTP
 published: '2011-09-20'
 poc: Not yet public

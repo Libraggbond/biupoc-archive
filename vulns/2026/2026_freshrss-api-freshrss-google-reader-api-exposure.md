@@ -3,6 +3,7 @@ title: 'freshrss-api: FreshRSS Google Reader API Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: freshrss
 product: FreshRSS
 published: '2026-01-24'
 poc: Public

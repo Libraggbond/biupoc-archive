@@ -3,6 +3,7 @@ title: Microsoft Windows Network Virtualization 资源管理错误漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: microsoft
 product: Windows
 published: '2024-08-17'
 poc: Not yet public

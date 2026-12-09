@@ -3,6 +3,7 @@ title: 关于NC及NC Cloud系统的IMetaWebService4BqCloud XXE的SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC NC Cloud
 published: '2024-09-19'
 poc: Public

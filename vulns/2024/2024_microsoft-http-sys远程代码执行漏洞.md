@@ -3,6 +3,7 @@ title: Microsoft HTTP.sys远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: microsoft
 product: HTTP
 published: '2024-07-18'
 poc: Not yet public

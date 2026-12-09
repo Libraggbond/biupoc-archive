@@ -3,6 +3,7 @@ title: 'hanwang-ediantong-sqli: 汉王e脸通综合管理平台SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-08-01'
 poc: Public

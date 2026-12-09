@@ -3,6 +3,7 @@ title: e-Learning /downloadFile.jsp 路径存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: e-Learning
 published: '2023-03-21'
 poc: Not yet public

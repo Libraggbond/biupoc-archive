@@ -3,6 +3,7 @@ title: 'anteon-dashboard-unauth: Anteon Dashboard - Unauthenticated'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Anteon Dashboard
 published: '2025-08-01'
 poc: Public

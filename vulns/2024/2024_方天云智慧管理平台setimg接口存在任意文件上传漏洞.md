@@ -3,6 +3,7 @@ title: 方天云智慧管理平台setImg接口存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 方天云智慧管理平台
 published: '2024-08-10'
 poc: Not yet public

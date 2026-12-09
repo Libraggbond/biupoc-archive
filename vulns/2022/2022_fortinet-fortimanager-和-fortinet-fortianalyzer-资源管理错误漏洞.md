@@ -3,6 +3,7 @@ title: Fortinet FortiManager 和 Fortinet FortiAnalyzer 资源管理错误漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: fortinet
 product: Fortinet FortiManager
 published: '2022-02-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 智互联科技 SRM智联云采系统 download 未授权 任意文件读�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SRM智联云采系统
 published: '2024-08-21'
 poc: Not yet public

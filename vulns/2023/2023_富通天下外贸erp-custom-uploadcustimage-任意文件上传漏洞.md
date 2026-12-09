@@ -3,6 +3,7 @@ title: 富通天下外贸ERP /Custom/UploadCustImage 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 富通天下 外贸ERP
 published: '2023-11-15'
 poc: Not yet public

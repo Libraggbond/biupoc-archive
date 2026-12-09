@@ -3,6 +3,7 @@ title: 科汛新职教网校系统 checkPayStatus 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 科汛新职教网校系统
 published: '2025-07-20'
 poc: Public

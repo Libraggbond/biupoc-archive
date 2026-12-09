@@ -3,6 +3,7 @@ title: 'wordpress-joinchat-fpd: WordPress Joinchat - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Joinchat
 published: '2026-02-03'
 poc: Public

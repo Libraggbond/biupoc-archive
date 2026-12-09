@@ -3,6 +3,7 @@ title: 重庆猫扑网络科技有限公司 FileDown.aspx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: FileDown
 published: '2023-12-05'
 poc: Not yet public

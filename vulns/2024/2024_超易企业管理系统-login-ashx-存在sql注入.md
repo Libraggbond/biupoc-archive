@@ -3,6 +3,7 @@ title: 超易企业管理系统 Login.ashx 存在SQL注入
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 超易企业管理系统
 published: '2024-08-21'
 poc: Not yet public

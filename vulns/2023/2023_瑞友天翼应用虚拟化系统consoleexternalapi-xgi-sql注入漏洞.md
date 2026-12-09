@@ -3,6 +3,7 @@ title: 瑞友天翼应用虚拟化系统ConsoleExternalApi.XGI SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 瑞友天翼
 product: 瑞友天翼应用虚拟化系统
 published: '2023-06-28'
 poc: Not yet public

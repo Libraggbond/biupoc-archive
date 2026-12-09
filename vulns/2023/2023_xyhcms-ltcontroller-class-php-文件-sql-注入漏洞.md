@@ -3,6 +3,7 @@ title: xyhcms LtController.class.php 文件 sql 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: xyhcms
 published: '2023-10-23'
 poc: Not yet public

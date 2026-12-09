@@ -3,6 +3,7 @@ title: WordPress plugin TablePress 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress plugin TablePress
 published: '2025-09-02 00:04:46'
 poc: Not yet public

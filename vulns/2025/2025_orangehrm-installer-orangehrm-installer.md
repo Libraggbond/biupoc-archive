@@ -3,6 +3,7 @@ title: 'orangehrm-installer: OrangeHrm Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: orangehrm
 product: OrangeHrm Installer
 published: '2025-08-01'
 poc: Public

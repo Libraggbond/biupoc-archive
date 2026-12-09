@@ -3,6 +3,7 @@ title: ECOA楼宇自动化系统默认口令humexembed
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: ECOA
 published: '2021-12-07'
 poc: Not yet public

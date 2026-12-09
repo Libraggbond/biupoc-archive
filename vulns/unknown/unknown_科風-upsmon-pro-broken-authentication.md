@@ -3,6 +3,7 @@ title: 科風 UPSMON PRO - Broken Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 科風UPSMON PRO
 published: ''
 poc: Not yet public

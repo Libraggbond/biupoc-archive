@@ -3,6 +3,7 @@ title: Cloudreve网盘 /api/v3/share/search 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Cloudreve
 published: '2026-07-03'
 poc: Not yet public

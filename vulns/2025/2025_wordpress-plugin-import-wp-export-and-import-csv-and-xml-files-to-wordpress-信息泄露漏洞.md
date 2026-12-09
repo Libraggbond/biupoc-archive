@@ -3,6 +3,7 @@ title: WordPress plugin Import WP – Export and Import CSV and XML files to Wor
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: wordpress
 product: WordPress
 published: '2025-01-27'
 poc: Not yet public

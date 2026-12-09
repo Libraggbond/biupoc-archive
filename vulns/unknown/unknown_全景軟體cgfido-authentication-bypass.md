@@ -3,6 +3,7 @@ title: 全景軟體CGFIDO - Authentication Bypass
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全景軟體CGFIDO
 published: ''
 poc: Not yet public

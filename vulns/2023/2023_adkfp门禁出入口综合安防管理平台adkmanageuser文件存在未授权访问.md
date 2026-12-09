@@ -3,6 +3,7 @@ title: ADKFP门禁出入口综合安防管理平台aDKManageUser文件存在未�
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: ADKFP门禁出入口综合安防管理平台
 published: '2023-07-17'
 poc: Not yet public

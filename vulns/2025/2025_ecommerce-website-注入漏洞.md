@@ -3,6 +3,7 @@ title: Ecommerce-Website 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Ecommerce-Website
 published: '2025-03-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和OA CostReimbursementHandler.ashx 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2025-12-23'
 poc: Not yet public

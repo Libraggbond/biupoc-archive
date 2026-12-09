@@ -3,6 +3,7 @@ title: 'unauthenticated-lansweeper: Unauthenticated Lansweeper Instance'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: unauthenticated lansweeper
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: D-Link ADSL ROUTER DSL-2750E-远程文件泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: dlink
 product: D-Link
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Gerapy 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Gerapy
 published: '2021-11-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 通达OA /interface/ugo.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 通达
 product: 通达OA
 published: '2024-08-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'intermapper-exposure: InterMapper - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: intermapper
 published: '2026-01-16'
 poc: Public

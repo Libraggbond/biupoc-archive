@@ -3,6 +3,7 @@ title: Apache Pinot / 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apache
 product: Apache Pinot
 published: '2025-04-25'
 poc: Not yet public

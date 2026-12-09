@@ -3,6 +3,7 @@ title: 数据泄露防护平台pushSetup存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 数据泄露防护平台
 published: '2024-12-26'
 poc: Not yet public

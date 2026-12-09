@@ -3,6 +3,7 @@ title: 金山 VGM防毒墙 downFile.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 金山VGM防毒墙
 published: '2023-03-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sap-getenvironment-disclosure: SAPControl GetEnvironment - Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SAPControl GetEnvironment
 published: '2026-02-24'
 poc: Public

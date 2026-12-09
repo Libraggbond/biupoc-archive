@@ -3,6 +3,7 @@ title: 'facebook-graph-csp-bypass: Content-Security-Policy Bypass - Facebook Gra
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Facebook Graph
 published: '2025-08-01'
 poc: Public

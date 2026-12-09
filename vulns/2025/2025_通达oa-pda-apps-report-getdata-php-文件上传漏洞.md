@@ -3,6 +3,7 @@ title: 通达OA /pda/apps/report/getdata.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,两高一弱2025
+vendor: 通达
 product: 通达OA
 published: '2025-09-05'
 poc: Not yet public

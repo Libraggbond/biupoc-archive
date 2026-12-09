@@ -3,6 +3,7 @@ title: 'bdimg-apps-csp-bypass: Content-Security-Policy Bypass - BDImg Apps'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: BDImg Apps
 published: '2025-08-01'
 poc: Public

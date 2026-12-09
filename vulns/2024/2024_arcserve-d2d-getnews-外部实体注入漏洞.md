@@ -3,6 +3,7 @@ title: Arcserve D2D getNews 外部实体注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Arcserve D2D
 published: '2024-02-07'
 poc: Not yet public

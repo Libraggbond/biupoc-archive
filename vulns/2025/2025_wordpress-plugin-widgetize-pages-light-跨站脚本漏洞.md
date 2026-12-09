@@ -3,6 +3,7 @@ title: WordPress plugin Widgetize Pages Light 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: wordpress
 product: Widgetize Pages Light
 published: '2025-04-11'
 poc: Not yet public

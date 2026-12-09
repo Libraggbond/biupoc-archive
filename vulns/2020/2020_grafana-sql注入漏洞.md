@@ -3,6 +3,7 @@ title: Grafana SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: grafana
 product: Grafana
 published: '2020-08-28'
 poc: Not yet public

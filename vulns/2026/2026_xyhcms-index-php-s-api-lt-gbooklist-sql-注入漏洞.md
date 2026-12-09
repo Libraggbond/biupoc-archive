@@ -3,6 +3,7 @@ title: XYHCMS /index.php?s=Api/lt/gbooklist SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: XYHCMS
 published: '2026-06-05'
 poc: Not yet public

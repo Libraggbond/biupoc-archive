@@ -3,6 +3,7 @@ title: apple多个产品越界写入漏洞
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: apple
 product: ipados
 published: '2022-05-26'
 poc: Not yet public

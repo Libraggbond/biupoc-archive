@@ -3,6 +3,7 @@ title: Misstar Tools 小米路由器 未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 小米
 product: 小米路由器
 published: '2021-07-26'
 poc: Not yet public

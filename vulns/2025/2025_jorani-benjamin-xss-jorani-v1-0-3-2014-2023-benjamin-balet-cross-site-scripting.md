@@ -3,6 +3,7 @@ title: 'jorani-benjamin-xss: Jorani v1.0.3-2014-2023 Benjamin BALET - Cross-Site
 cve: ''
 severity: 中危
 type: ''
+vendor: jorani
 product: Jorani
 published: '2025-08-01'
 poc: Public

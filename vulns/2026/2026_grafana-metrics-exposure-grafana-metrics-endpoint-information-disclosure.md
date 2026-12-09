@@ -3,6 +3,7 @@ title: 'grafana-metrics-exposure: Grafana Metrics Endpoint - Information Disclos
 cve: ''
 severity: 低危
 type: ''
+vendor: grafana
 product: Grafana Metrics Exposure
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 同享人力资源管理系统 EmployeeInfoService.asmx strCode SQL注入
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 同享人力资源管理系统
 published: '2024-08-05'
 poc: Not yet public

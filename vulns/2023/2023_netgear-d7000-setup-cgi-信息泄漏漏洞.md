@@ -3,6 +3,7 @@ title: NETGEAR-D7000 setup.cgi 信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: netgear
 product: NETGEAR-D7000
 published: '2023-07-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 方向标邮件网关 /common/cgi/get_audit.cgi 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: 方向标邮件网关
 published: '2026-07-20'
 poc: Not yet public

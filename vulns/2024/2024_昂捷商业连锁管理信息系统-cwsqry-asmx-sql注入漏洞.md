@@ -3,6 +3,7 @@ title: 昂捷商业连锁管理信息系统 cwsqry.asmx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 昂捷商业连锁管理信息系统
 published: '2024-03-18'
 poc: Not yet public

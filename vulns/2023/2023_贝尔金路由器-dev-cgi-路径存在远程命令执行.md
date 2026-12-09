@@ -3,6 +3,7 @@ title: 贝尔金路由器 /dev.cgi 路径存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 贝尔金路由器
 published: '2023-03-08'
 poc: Not yet public

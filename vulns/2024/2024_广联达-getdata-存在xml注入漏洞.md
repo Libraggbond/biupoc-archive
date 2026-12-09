@@ -3,6 +3,7 @@ title: 广联达 GetData 存在XML注入漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 广联达
 product: 广联达GetData
 published: '2024-07-15'
 poc: Not yet public

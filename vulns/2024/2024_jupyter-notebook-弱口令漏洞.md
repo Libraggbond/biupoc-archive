@@ -3,6 +3,7 @@ title: Jupyter Notebook 弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: jupyter
 product: Jupyter Notebook
 published: '2024-04-07'
 poc: Not yet public

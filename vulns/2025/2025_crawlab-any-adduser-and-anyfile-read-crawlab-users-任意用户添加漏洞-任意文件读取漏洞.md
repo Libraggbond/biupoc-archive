@@ -3,6 +3,7 @@ title: 'crawlab-any-adduser-and-anyfile-read: Crawlab users 任意用户添加�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CrawLab
 published: '2025-08-01'
 poc: Public

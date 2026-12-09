@@ -3,6 +3,7 @@ title: 锐捷/ddi/server/fileupload.php前台文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 锐捷
 product: 锐捷ddi server
 published: '2021-09-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友nc ECFileManageServlet反序列化命令执行
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 用友NC
 published: '2023-10-19'
 poc: Not yet public

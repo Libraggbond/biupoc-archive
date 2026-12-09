@@ -3,6 +3,7 @@ title: 赛蓝软件 企业管理系统 /BaseModule/ExcelImport/GetImportDetailJs
 cve: ''
 severity: 高危
 type: ''
+vendor: 赛蓝
 product: 赛蓝软件
 published: '2024-08-15'
 poc: Not yet public

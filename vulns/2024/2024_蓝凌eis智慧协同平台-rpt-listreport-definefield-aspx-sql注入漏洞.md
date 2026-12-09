@@ -3,6 +3,7 @@ title: 蓝凌EIS智慧协同平台 rpt_listreport_definefield.aspx SQL注入漏�
 cve: ''
 severity: 中危
 type: Injection
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2024-07-13'
 poc: Not yet public

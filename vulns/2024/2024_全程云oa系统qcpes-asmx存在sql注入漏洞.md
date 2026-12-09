@@ -3,6 +3,7 @@ title: 全程云OA系统QCPES.asmx存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 全程云OA系统
 published: '2024-11-11'
 poc: Public

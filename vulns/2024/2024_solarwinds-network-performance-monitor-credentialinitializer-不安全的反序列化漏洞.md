@@ -3,6 +3,7 @@ title: SolarWinds Network Performance Monitor CredentialInitializer 不安全的
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SolarWinds Network Performance Monitor
 published: '2024-02-07'
 poc: Not yet public

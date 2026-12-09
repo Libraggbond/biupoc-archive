@@ -3,6 +3,7 @@ title: 'pmb-sqli: PMB <= 7.4.6 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: sigb
 product: PMB
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Goldenkey-key自助建站系统未授权访问文件管理
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Goldenkey-key自助建站系统
 published: '2021-02-02'
 poc: Not yet public

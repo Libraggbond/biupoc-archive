@@ -3,6 +3,7 @@ title: Online MCQ EXAM SQL注入漏洞
 cve: ''
 severity: 高危
 type: 注入
+vendor: ''
 product: Online MCQ EXAM
 published: '2025-12-28'
 poc: Not yet public

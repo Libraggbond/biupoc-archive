@@ -3,6 +3,7 @@ title: 'jboss-xml-console-unauthorized: JBoss JMX Console Weak Credential Discov
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: JBoss XML Console
 published: '2025-08-01'
 poc: Public

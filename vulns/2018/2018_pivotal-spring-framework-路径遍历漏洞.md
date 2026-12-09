@@ -3,6 +3,7 @@ title: Pivotal Spring Framework 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: spring
 product: Pivotal Spring Framework
 published: '2018-04-06'
 poc: Not yet public

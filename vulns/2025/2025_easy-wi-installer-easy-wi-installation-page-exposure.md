@@ -3,6 +3,7 @@ title: 'easy-wi-installer: Easy-WI Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: easy-wi-installer
 published: '2025-08-01'
 poc: Public

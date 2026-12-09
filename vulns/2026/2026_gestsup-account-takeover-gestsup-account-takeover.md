@@ -3,6 +3,7 @@ title: 'gestsup-account-takeover: GestSup - Account Takeover'
 cve: ''
 severity: 高危
 type: ''
+vendor: gestsup
 product: GestSup
 published: '2026-08-18'
 poc: Public

@@ -3,6 +3,7 @@ title: 泛微OA ReceiveTodoRequestByXml XML实体注入漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 泛微
 product: 泛微OA
 published: '2025-01-10'
 poc: Public

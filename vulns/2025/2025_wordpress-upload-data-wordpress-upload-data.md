@@ -3,6 +3,7 @@ title: 'wordpress-upload-data: wordpress-upload-data'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: wordpress-upload-data
 published: '2025-08-01'
 poc: Public

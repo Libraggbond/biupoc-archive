@@ -3,6 +3,7 @@ title: flybox路由器/en/content.asp-登录绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: flybox路由器
 published: '2021-01-19'
 poc: Not yet public

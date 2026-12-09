@@ -3,6 +3,7 @@ title: WordPress Plugin Ads by datafeedr.com 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Ads by datafeedr.com
 published: '2023-12-15'
 poc: Not yet public

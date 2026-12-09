@@ -3,6 +3,7 @@ title: 微信公众号小说漫画系统Upload存在任意文件写入漏洞
 cve: ''
 severity: 高危
 type: 任意文件写入
+vendor: ''
 product: 微信公众号小说漫画系统
 published: '2025-02-19'
 poc: Not yet public

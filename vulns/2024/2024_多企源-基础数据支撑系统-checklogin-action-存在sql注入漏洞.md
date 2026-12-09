@@ -3,6 +3,7 @@ title: 多企源 基础数据支撑系统 checkLogin.action 存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 多企源基础数据支撑系统
 published: '2024-08-30'
 poc: Not yet public

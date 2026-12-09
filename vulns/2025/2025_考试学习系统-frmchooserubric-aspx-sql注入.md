@@ -3,6 +3,7 @@ title: 考试学习系统 FrmChooseRubric.aspx SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 考试学习系统
 published: '2025-08-20'
 poc: Public

@@ -3,6 +3,7 @@ title: 'avtech-password-disclosure: AVTECH 视频监控设备认证绕过'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Avtech
 published: '2025-08-01'
 poc: Public

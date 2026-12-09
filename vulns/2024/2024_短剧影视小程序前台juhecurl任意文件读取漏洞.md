@@ -3,6 +3,7 @@ title: 短剧影视小程序前台juhecurl任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 短剧影视小程序前台
 published: '2024-09-02'
 poc: Public

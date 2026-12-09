@@ -3,6 +3,7 @@ title: 哪吒监控面板 /api/v1/login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: 哪吒监控面板
 published: '2026-05-29'
 poc: Not yet public

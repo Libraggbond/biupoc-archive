@@ -3,6 +3,7 @@ title: Selea Targa IP OCR-ANPR 相机远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Selea Targa
 published: '2021-11-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 全景軟體 MOTP 行動動態密碼系統 - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全景軟體MOTP行動動態密碼系統
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 盖雅工场 GAIA HR 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 盖雅工场GAIAHR
 published: '2024-10-15'
 poc: Not yet public

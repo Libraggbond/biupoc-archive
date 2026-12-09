@@ -3,6 +3,7 @@ title: 'pma-server-import: PhpMyAdmin Server Import Page - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpmyadmin
 product: phpmyadmin
 published: '2025-08-01'
 poc: Public

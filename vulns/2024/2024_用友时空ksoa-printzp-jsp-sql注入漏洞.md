@@ -3,6 +3,7 @@ title: 用友时空KSOA PrintZP.jsp SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 用友
 product: 用友时空
 published: '2024-08-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Huawei Honor Cube WS860S 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: 华为
 product: Huawei Honor Cube WS860S
 published: '2014-12-04'
 poc: Not yet public

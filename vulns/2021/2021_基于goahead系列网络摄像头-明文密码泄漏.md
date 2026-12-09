@@ -3,6 +3,7 @@ title: 基于GoAhead系列网络摄像头-明文密码泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: Go Ahead
 published: '2021-01-19'
 poc: Not yet public

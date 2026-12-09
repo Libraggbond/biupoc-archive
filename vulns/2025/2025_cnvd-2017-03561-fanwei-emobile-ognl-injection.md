@@ -3,6 +3,7 @@ title: 'CNVD-2017-03561: Fanwei eMobile - OGNL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Fanwei eMobile
 published: '2025-08-01'
 poc: Public

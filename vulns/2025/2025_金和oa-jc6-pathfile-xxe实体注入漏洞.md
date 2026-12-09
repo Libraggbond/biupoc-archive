@@ -3,6 +3,7 @@ title: 金和OA jc6 PathFile XXE实体注入漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 金和
 product: 金和OA
 published: '2025-06-17 18:18:07'
 poc: Not yet public

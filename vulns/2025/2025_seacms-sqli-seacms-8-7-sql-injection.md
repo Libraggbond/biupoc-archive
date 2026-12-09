@@ -3,6 +3,7 @@ title: 'seacms-sqli: SeaCMS 8.7 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: seacms
 published: '2025-08-01'
 poc: Public

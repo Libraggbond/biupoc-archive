@@ -3,6 +3,7 @@ title: 'gcloud-pg-log-min-error-statement-flag-not-configured: Log Min Error Sta
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: gcloud
 published: '2025-08-01'
 poc: Public

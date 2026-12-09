@@ -3,6 +3,7 @@ title: IIS-PUT-GETSHELL任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: microsoft
 product: IIS
 published: '2022-10-26'
 poc: Not yet public

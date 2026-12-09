@@ -3,6 +3,7 @@ title: kkFileView zipslip 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: keking
 product: kkFileView
 published: '2024-04-16'
 poc: Not yet public

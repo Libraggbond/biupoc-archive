@@ -3,6 +3,7 @@ title: 'ec2-imdsv2: Enforce IMDSv2 on EC2 Instances'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: EC2 Instance Metadata Service v2
 published: '2025-08-01'
 poc: Public

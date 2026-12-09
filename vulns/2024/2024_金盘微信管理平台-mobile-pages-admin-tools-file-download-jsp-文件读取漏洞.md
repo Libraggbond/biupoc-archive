@@ -3,6 +3,7 @@ title: 金盘微信管理平台 /mobile/pages/admin/tools/file/download.jsp 文�
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: 腾讯
 product: 金盘微信管理平台
 published: '2024-11-21'
 poc: Not yet public

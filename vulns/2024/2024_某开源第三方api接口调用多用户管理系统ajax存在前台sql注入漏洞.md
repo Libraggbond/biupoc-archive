@@ -3,6 +3,7 @@ title: 某开源第三方API接口调用多用户管理系统Ajax存在前台SQL
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 多用户管理系统Ajax
 published: '2024-11-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'nuxt-js-xss: Nuxt.js Error Page - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: nuxt-js
 published: '2025-08-01'
 poc: Public

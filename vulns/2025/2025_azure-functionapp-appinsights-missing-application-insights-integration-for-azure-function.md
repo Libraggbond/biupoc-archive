@@ -3,6 +3,7 @@ title: 'azure-functionapp-appinsights-missing: Application Insights Integration 
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Function App - App Insights
 published: '2025-08-01'
 poc: Public

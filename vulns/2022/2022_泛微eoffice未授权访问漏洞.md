@@ -3,6 +3,7 @@ title: 泛微eoffice未授权访问漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: 泛微
 product: 泛微eoffice
 published: '2022-10-26'
 poc: Not yet public

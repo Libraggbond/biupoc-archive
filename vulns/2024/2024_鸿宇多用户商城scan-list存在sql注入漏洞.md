@@ -3,6 +3,7 @@ title: 鸿宇多用户商城scan_list存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 鸿宇多用户商城
 published: '2024-03-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'CNVD-2021-49104: 泛微OA E-Office UploadFile.php 任意文件上传漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA E-Office
 published: '2025-08-01'
 poc: Public

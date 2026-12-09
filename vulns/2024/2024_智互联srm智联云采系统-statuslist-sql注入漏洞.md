@@ -3,6 +3,7 @@ title: 智互联SRM智联云采系统 statusList SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智互联SRM智联云采系统
 published: '2024-11-20'
 poc: Public

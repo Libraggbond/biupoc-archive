@@ -3,6 +3,7 @@ title: 统信UOS deepin-debug-config 存在命令注入漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 统信UOS
 published: '2025-07-21 17:31:57'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: tianti /tianti-module-admin/ueditor/controller.jsp 服务器端请求伪�
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: ''
 product: tianti
 published: '2026-04-03'
 poc: Not yet public

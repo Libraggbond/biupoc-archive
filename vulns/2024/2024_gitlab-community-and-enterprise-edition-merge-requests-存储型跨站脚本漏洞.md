@@ -3,6 +3,7 @@ title: GitLab Community and Enterprise Edition Merge Requests 存储型跨站脚
 cve: ''
 severity: 中危
 type: ''
+vendor: gitlab
 product: GitLab
 published: '2024-02-07'
 poc: Not yet public

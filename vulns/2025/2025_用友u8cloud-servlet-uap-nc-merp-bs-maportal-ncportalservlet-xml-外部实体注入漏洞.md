@@ -3,6 +3,7 @@ title: 用友U8Cloud /servlet/~uap/nc.merp.bs.maportal.NCPortalServlet XML 外�
 cve: ''
 severity: 高危
 type: XML外部实体注入,两高一弱2025
+vendor: 用友
 product: 用友U8Cloud
 published: '2025-08-29'
 poc: Not yet public

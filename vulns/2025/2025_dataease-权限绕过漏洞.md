@@ -3,6 +3,7 @@ title: DataEase 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: dataease
 product: DataEase
 published: '2025-06-05'
 poc: Not yet public

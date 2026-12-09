@@ -3,6 +3,7 @@ title: 南大通用 gbase8s 存在弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: 南大通用gbase8s
 published: '2026-02-03'
 poc: Not yet public

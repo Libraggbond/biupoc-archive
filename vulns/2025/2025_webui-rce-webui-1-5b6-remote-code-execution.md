@@ -3,6 +3,7 @@ title: 'webui-rce: WebUI 1.5b6 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WebUI
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 红帆ioffice mrClearPwd.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 红帆
 product: iOffice
 published: '2025-09-28'
 poc: Not yet public

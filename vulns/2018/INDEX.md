@@ -454,8 +454,8 @@
 | 2026-07-20 | CVE-2018-18264 | [Kubernetes Dashboard /api/v1/namespaces/kube-system/secrets/kubernetes-dashboard-certs 权限绕过漏洞（CVE-2018-18264）](CVE-2018-18264_kubernetes-dashboard-api-v1-namespaces-kube-system-secrets-kubernetes-dashboard-certs-权限绕过.md) | 中危 | 权限绕过 | Kubernetes Dashboard | — |
 | 2026-10-30 | CVE-2018-16763 | [FUEL CMS /fuel/pages/select/ 代码执行漏洞（CVE-2018-16763）](CVE-2018-16763_fuel-cms-fuel-pages-select-代码执行漏洞-cve-2018-16763.md) | 严重 | 代码执行 | - | — |
 | 2026-11-20 | CVE-2018-9206 | [Blueimp jQuery-File-Upload /server/php/ 文件上传漏洞（CVE-2018-9206）](CVE-2018-9206_blueimp-jquery-file-upload-server-php-文件上传漏洞-cve-2018-9206.md) | 高危 | 文件上传 | - | — |
-| 2026-11-29 | CVE-2018-18084 | [CVE-2018-18084: DuomiCMS 3.0 - SQL Injection](CVE-2018-18084_duomicms-3-0-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2018-8581 | [CVE-2018-8581: Microsoft Exchange Server - SSRF Privilege Escalation](CVE-2018-8581_microsoft-exchange-server-ssrf-privilege-escalation.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2018-14667 | [CVE-2018-14667: RichFaces 3.1.0-3.3.4 - Expression Language Injection (Remote Code Execution)](CVE-2018-14667_richfaces-3-1-0-3-3-4-expression-language-injection-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2018-25270 | [CVE-2018-25270: ThinkPHP 5.0.x < 5.0.23 - Remote Code Execution](CVE-2018-25270_thinkphp-5-0-x-5-0-23-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2018-5430 | [CVE-2018-5430: TIBCO JasperReports Server <= 6.4.2 - Authenticated Local File Inclusion](CVE-2018-5430_tibco-jasperreports-server-6-4-2-authenticated-local-file-inclusion.md) | 高危 | - | - | ✅ |
+| 2026-11-29 | CVE-2018-18084 | [CVE-2018-18084: DuomiCMS 3.0 - SQL Injection](CVE-2018-18084_duomicms-3-0-sql-injection.md) | 高危 | - | duomicms | ✅ |
+| 2026-11-29 | CVE-2018-8581 | [CVE-2018-8581: Microsoft Exchange Server - SSRF Privilege Escalation](CVE-2018-8581_microsoft-exchange-server-ssrf-privilege-escalation.md) | 高危 | - | exchange_server | ✅ |
+| 2026-12-04 | CVE-2018-14667 | [CVE-2018-14667: RichFaces 3.1.0-3.3.4 - Expression Language Injection (Remote Code Execution)](CVE-2018-14667_richfaces-3-1-0-3-3-4-expression-language-injection-remote-code-execution.md) | 高危 | - | richfaces | ✅ |
+| 2026-12-04 | CVE-2018-25270 | [CVE-2018-25270: ThinkPHP 5.0.x < 5.0.23 - Remote Code Execution](CVE-2018-25270_thinkphp-5-0-x-5-0-23-remote-code-execution.md) | 高危 | - | thinkphp | ✅ |
+| 2026-12-04 | CVE-2018-5430 | [CVE-2018-5430: TIBCO JasperReports Server <= 6.4.2 - Authenticated Local File Inclusion](CVE-2018-5430_tibco-jasperreports-server-6-4-2-authenticated-local-file-inclusion.md) | 高危 | - | jasperreports_server | ✅ |

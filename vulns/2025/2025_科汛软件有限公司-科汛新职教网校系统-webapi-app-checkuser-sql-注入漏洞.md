@@ -3,6 +3,7 @@ title: 科汛软件有限公司 科汛新职教网校系统 /Webapi/App/CheckUse
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 科汛新职教网校系统
 published: '2025-10-17'
 poc: Public

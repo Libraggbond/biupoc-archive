@@ -3,6 +3,7 @@ title: 龙崎云摄像机 /merlin/Login.cgi 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: 龙崎云摄像机
 published: '2025-04-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress插件Memphis Document Library 3.1.5- 任意文件下载
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

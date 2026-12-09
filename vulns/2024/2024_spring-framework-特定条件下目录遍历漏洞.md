@@ -3,6 +3,7 @@ title: Spring Framework 特定条件下目录遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: vmware
 product: Spring Framework
 published: '2024-12-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 江苏泰之特测控技术股份有限公司TZTIOT智能在线监测系�
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: ''
 published: '2026-09-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和OA C6系统 AssTypeSendXML.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OAC6系统
 published: '2025-11-27'
 poc: Not yet public

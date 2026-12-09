@@ -3,6 +3,7 @@ title: 'jitsi-meet-log4j-rce: Jitsi Meet - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Jitsi Meet
 published: '2025-08-01'
 poc: Public

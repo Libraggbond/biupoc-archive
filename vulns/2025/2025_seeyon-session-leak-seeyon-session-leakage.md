@@ -3,6 +3,7 @@ title: 'seeyon-session-leak: Seeyon session leakage'
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: Seeyon
 published: '2025-08-01'
 poc: Public

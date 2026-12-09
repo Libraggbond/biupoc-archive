@@ -3,6 +3,7 @@ title: 'afterpay-help-csp-bypass: Content-Security-Policy Bypass - Afterpay Help
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Afterpay Help
 published: '2025-08-01'
 poc: Public

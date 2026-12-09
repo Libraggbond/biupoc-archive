@@ -3,6 +3,7 @@ title: 'autologon-control: Autologon Function Control Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: autologon control
 published: '2025-08-01'
 poc: Public

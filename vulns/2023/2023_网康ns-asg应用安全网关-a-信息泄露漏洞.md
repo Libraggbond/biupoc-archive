@@ -3,6 +3,7 @@ title: 网康NS-ASG应用安全网关 /a 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 网康
 product: 网康NS-ASG
 published: '2023-09-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 桓基科技｜OAKlouds - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-18'
 poc: Not yet public

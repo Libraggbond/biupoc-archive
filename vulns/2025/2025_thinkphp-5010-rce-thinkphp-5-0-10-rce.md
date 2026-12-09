@@ -3,6 +3,7 @@ title: 'thinkphp-5010-rce: ThinkPHP 5.0.10 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ThinkPHP 5.0.10
 published: '2025-08-01'
 poc: Public

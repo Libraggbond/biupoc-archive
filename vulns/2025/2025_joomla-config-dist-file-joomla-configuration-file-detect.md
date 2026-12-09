@@ -3,6 +3,7 @@ title: 'joomla-config-dist-file: Joomla! Configuration File - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: joomla
 product: joomla-config-dist-file
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: F5 BIG-IP iControl 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: f5
 product: F5 BIG-IP iControl
 published: '2024-02-22'
 poc: Not yet public

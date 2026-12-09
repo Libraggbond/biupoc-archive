@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 findRolePage.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-10-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 浪潮 Inspur ClusterEngine 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 浪潮
 product: Gin
 published: '2022-09-09'
 poc: Not yet public

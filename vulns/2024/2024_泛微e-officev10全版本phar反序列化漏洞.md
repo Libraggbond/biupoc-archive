@@ -3,6 +3,7 @@ title: 泛微E-OFFICEV10全版本phar反序列化漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 泛微
 product: 泛微E-OFFICEV10
 published: '2024-07-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ncast-lfi: Ncast HD Intelligent Recording - Arbitrary File Reading'
 cve: ''
 severity: 高危
 type: ''
+vendor: ncast_project
 product: Ncast HD Intelligent Recording
 published: '2025-08-01'
 poc: Public

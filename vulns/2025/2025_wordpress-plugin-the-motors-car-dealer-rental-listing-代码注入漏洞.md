@@ -3,6 +3,7 @@ title: WordPress plugin The Motors - Car Dealer, Rental & Listing 代码注入�
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: wordpress
 product: The Motors
 published: '2025-05-05'
 poc: Not yet public

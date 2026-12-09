@@ -3,6 +3,7 @@ title: 耀威光電｜智能路燈管理系統 - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-11-20'
 poc: Not yet public

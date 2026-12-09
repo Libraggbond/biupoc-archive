@@ -3,6 +3,7 @@ title: 'argo-workflows-unauth: Argo Workflows - Unauthenticated Dashboard'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Argo Workflows
 published: '2026-04-09'
 poc: Public

@@ -3,6 +3,7 @@ title: Django 调试信息泄露漏洞
 cve: ''
 severity: 中危
 type: 不安全的配置
+vendor: djangoproject
 product: Django
 published: '2021-03-11'
 poc: Not yet public

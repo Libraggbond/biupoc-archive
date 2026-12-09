@@ -3,6 +3,7 @@ title: 电子文档安全管理系统 V6.0 resources/backup存在任意文件下
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: 电子文档安全管理系统V6.0
 published: '2025-02-18'
 poc: Not yet public

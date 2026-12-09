@@ -3,6 +3,7 @@ title: 'shiro-key-detect: Shiro Key Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: shiro
 published: '2025-09-01'
 poc: Not yet public

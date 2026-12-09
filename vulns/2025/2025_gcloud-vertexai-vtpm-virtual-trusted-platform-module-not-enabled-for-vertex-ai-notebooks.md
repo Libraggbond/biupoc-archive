@@ -3,6 +3,7 @@ title: 'gcloud-vertexai-vtpm: Virtual Trusted Platform Module Not Enabled for Ve
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud vertexai vtpm
 published: '2025-08-01'
 poc: Public

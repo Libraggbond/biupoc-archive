@@ -3,6 +3,7 @@ title: Windows USB 打印驱动程序特权提升漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: microsoft
 product: windows_server_2022
 published: '2024-03-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 英飞达医学影像存档与通信系统 /webservices/WebJobUpload.asmx
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 英飞达
 published: '2024-06-07'
 poc: Not yet public

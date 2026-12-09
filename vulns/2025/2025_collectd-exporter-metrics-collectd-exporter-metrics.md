@@ -3,6 +3,7 @@ title: 'collectd-exporter-metrics: Collectd Exporter Metrics'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: collectd-exporter-metrics
 published: '2025-08-01'
 poc: Public

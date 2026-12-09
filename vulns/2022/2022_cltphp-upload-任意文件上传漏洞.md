@@ -3,6 +3,7 @@ title: CLTPHP upload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: php
 product: PHP
 published: '2022-11-25'
 poc: Not yet public

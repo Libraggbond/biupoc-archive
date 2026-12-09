@@ -3,6 +3,7 @@ title: 云课网校系统 uploadImage 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 云课网校系统
 published: '2024-07-25'
 poc: Not yet public

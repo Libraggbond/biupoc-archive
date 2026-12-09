@@ -3,6 +3,7 @@ title: PKPMBS 建设工程质量监督系统 Ajax_operaFile.aspx 任意文件读
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: sigb
 product: PMB
 published: '2024-05-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'smartbi-changepassword-bypass: Smartbi修改用户密码'
 cve: ''
 severity: 高危
 type: ''
+vendor: smartbi
 product: Smartbi
 published: '2025-08-01'
 poc: Public

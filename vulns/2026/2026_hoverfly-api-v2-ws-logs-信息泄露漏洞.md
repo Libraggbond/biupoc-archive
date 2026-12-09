@@ -3,6 +3,7 @@ title: Hoverfly /api/v2/ws/logs 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: Hoverfly
 published: '2026-06-25'
 poc: Not yet public

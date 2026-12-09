@@ -3,6 +3,7 @@ title: 致远OA /seeyon/rest/m3/common/system/properties 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: 致远
 product: 致远OA
 published: '2024-05-16'
 poc: Not yet public

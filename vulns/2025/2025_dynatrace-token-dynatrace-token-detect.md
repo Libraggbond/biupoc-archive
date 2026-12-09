@@ -3,6 +3,7 @@ title: 'dynatrace-token: Dynatrace Token - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Dynatrace Token
 published: '2025-08-01'
 poc: Public

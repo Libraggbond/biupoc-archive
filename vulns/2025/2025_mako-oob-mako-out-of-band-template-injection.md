@@ -3,6 +3,7 @@ title: 'mako-oob: Mako - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: mako-oob
 published: '2025-08-01'
 poc: Public

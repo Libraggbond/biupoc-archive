@@ -3,6 +3,7 @@ title: 'CNVD-2023-72138: LiveGBS user/save - Logical Flaw'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Live GBS
 published: '2025-08-01'
 poc: Public

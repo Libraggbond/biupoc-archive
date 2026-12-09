@@ -3,6 +3,7 @@ title: 銘祥科技實業｜多合一室內空氣品質監測器（IAQS）與觸
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 銘祥科技實業 多合一室內空氣品質監測器（IAQS）與觸控型7吋IoT預警控制系統（I6）
 published: ''
 poc: Not yet public

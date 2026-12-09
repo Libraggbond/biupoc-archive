@@ -3,6 +3,7 @@ title: 东方通TongWeb 管理控制台存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 东方通
 product: 东方通TongWeb
 published: '2024-04-23'
 poc: Not yet public

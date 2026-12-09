@@ -3,6 +3,7 @@ title: 'redis-detect: Redis Service - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: redis
 product: Redis Detect
 published: '2025-08-01'
 poc: Public

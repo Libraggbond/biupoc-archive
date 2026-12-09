@@ -3,6 +3,7 @@ title: IBM Sterling B2B Integrator和Sterling File Gateway 任意文件上传漏
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: IBM Sterling B2B Integrator
 published: '2013-07-03'
 poc: Not yet public

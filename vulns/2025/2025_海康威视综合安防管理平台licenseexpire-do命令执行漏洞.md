@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台licenseExpire.do命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2025-09-02'
 poc: Not yet public

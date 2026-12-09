@@ -3,6 +3,7 @@ title: 西软云 getresponseasync 存在 XML 实体注入漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: ''
 product: 西软云getresponseasync
 published: '2024-04-17'
 poc: Not yet public

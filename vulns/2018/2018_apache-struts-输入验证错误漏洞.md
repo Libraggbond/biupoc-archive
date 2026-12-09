@@ -3,6 +3,7 @@ title: Apache Struts 输入验证错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: apache
 product: Apache Struts
 published: '2018-08-22'
 poc: Not yet public

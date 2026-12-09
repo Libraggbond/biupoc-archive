@@ -3,6 +3,7 @@ title: 'ray-dashboard: Ray Dashboard Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ray_project
 product: ray dashboard
 published: '2025-08-01'
 poc: Public

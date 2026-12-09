@@ -3,6 +3,7 @@ title: Cisco Any Router and Switch 默认口令漏洞
 cve: ''
 severity: 中危
 type: 两高一弱2025,默认口令
+vendor: cisco
 product: Cisco Any Router and Switch
 published: '2026-01-09'
 poc: Not yet public

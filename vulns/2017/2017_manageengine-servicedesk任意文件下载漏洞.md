@@ -3,6 +3,7 @@ title: ManageEngine ServiceDesk任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: servicedesk
 published: '2017-11-09'
 poc: Not yet public

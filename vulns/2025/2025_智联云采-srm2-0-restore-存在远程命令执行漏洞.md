@@ -3,6 +3,7 @@ title: 智联云采 SRM2.0 restore 存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: ''
 product: 智联云采SRM2.0
 published: '2025-10-23'
 poc: Not yet public

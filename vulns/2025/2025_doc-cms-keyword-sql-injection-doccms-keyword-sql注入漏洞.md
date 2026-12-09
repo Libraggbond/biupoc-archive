@@ -3,6 +3,7 @@ title: 'doc-cms-keyword-sql-injection: DocCMS keyword SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Doc CMS
 published: '2025-08-01'
 poc: Public

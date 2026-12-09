@@ -3,6 +3,7 @@ title: 金蝶云星空 BusinessDataService.BatchLoad.common.kdsvc 远程代码�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 金蝶
 product: 金蝶云星空
 published: '2025-07-15 12:00:29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Mtab书签导航程序 LinkStore/getIcon SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Mtab
 published: '2024-08-08'
 poc: Not yet public

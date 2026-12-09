@@ -3,6 +3,7 @@ title: 'reversible-encryption-passwords-enabled: Store Passwords Using Reversibl
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: reversible-encryption-passwords-enabled
 published: '2025-08-01'
 poc: Public

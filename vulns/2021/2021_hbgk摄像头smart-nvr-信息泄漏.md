@@ -3,6 +3,7 @@ title: HBGK摄像头Smart NVR-信息泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: HBGK摄像头Smart NVR
 published: '2021-01-19'
 poc: Not yet public

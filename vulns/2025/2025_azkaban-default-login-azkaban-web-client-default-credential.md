@@ -3,6 +3,7 @@ title: 'azkaban-default-login: Azkaban Web Client Default Credential'
 cve: ''
 severity: 高危
 type: ''
+vendor: azkaban_project
 product: Azkaban
 published: '2025-08-01'
 poc: Public

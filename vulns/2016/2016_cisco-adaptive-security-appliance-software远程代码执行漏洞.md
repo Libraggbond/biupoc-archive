@@ -3,6 +3,7 @@ title: Cisco Adaptive Security Appliance Software远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: cisco
 product: asa_1000v_cloud_firewall_software
 published: '2016-08-19'
 poc: Not yet public

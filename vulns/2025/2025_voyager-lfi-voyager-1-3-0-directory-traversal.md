@@ -3,6 +3,7 @@ title: 'voyager-lfi: Voyager 1.3.0 - Directory Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: voyager_project
 product: Voyager
 published: '2025-08-01'
 poc: Public

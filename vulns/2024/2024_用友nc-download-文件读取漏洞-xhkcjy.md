@@ -3,6 +3,7 @@ title: 用友NC download 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2024
+vendor: 用友
 product: 用友NC
 published: '2024-08-15'
 poc: Not yet public

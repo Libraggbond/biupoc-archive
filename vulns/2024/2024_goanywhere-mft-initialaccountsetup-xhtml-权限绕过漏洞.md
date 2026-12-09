@@ -3,6 +3,7 @@ title: GoAnywhere MFT InitialAccountSetup.xhtml 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 鉴权绕过
+vendor: ''
 product: GoAnywhere MFT
 published: '2024-01-24'
 poc: Not yet public

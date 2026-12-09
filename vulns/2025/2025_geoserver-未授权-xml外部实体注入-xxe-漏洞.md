@@ -3,6 +3,7 @@ title: GeoServer 未授权 XML外部实体注入(XXE)漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: geoserver
 product: GeoServer
 published: '2025-11-26'
 poc: Not yet public

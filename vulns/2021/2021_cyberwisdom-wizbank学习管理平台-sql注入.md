@@ -3,6 +3,7 @@ title: Cyberwisdom wizBank学习管理平台-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Cyberwisdom wizBank
 published: '2021-01-19'
 poc: Not yet public

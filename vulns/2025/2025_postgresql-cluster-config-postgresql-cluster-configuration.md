@@ -3,6 +3,7 @@ title: 'postgresql-cluster-config: PostgreSQL Cluster - Configuration'
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: postgresql-cluster-config
 published: '2025-12-02'
 poc: Public

@@ -3,6 +3,7 @@ title: 宇视科技 Uniview /Interface/DevManage/VM.php 命令注入漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Uniview
 published: '2024-10-25'
 poc: Not yet public

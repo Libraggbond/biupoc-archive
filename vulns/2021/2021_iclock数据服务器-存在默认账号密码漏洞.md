@@ -3,6 +3,7 @@ title: iClock数据服务器 存在默认账号密码漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: iClock
 published: '2021-08-23'
 poc: Not yet public

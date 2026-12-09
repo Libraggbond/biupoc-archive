@@ -3,6 +3,7 @@ title: 網擎資訊 MailGates 與 MailAudit - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 網擎資訊MailGates與MailAudit
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 微程式資訊 停車場管理系統 - Exposure of Sensitive Information
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 微程式資訊 停車場管理系統
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 孚盟云CRM /m/Dingding/Ajax/AjaxReadMail.ashx downLoadAttachFiles 目�
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-03-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 高校人力资源管理系统 /ReportServer 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: 高校人力资源管理系统
 published: '2024-10-25'
 poc: Not yet public

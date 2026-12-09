@@ -3,6 +3,7 @@ title: 'cgi-printenv: Test CGI Script - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: cgi-printenv
 published: '2025-08-01'
 poc: Public

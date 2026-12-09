@@ -3,6 +3,7 @@ title: Ruvar OA pm_gatt_inc.aspx-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: RuvarOA
 published: '2021-01-19'
 poc: Not yet public

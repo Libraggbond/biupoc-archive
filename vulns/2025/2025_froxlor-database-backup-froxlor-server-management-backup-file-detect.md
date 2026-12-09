@@ -3,6 +3,7 @@ title: 'froxlor-database-backup: Froxlor Server Management Backup File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: froxlor
 product: Froxlor
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: SmartBI前台任意命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: smartbi
 product: Smartbi
 published: '2024-07-17'
 poc: Not yet public

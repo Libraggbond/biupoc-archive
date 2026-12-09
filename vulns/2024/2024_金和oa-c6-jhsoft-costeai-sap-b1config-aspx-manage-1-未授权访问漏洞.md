@@ -3,6 +3,7 @@ title: 金和OA /C6/JHsoft.CostEAI/SAP_B1Config.aspx/?manage=1 未授权访问�
 cve: ''
 severity: 中危
 type: 未授权访问,HW-2024
+vendor: 金和
 product: 金和OA
 published: '2024-10-18'
 poc: Not yet public

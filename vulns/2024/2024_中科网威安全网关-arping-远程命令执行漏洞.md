@@ -3,6 +3,7 @@ title: 中科网威安全网关 arping 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 中科网威安全网关
 published: '2024-12-17 18:38:40'
 poc: Not yet public

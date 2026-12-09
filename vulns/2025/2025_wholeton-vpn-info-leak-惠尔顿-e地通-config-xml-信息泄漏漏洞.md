@@ -3,6 +3,7 @@ title: 'wholeton-vpn-info-leak: 惠尔顿 e地通 config.xml 信息泄漏漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wholeton vpn
 published: '2025-08-01'
 poc: Public

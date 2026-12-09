@@ -3,6 +3,7 @@ title: 华天动力协同办公系统 /OAapp/htpages/app/module/trace/component/
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 华天动力
 product: 华天动力协同办公系统
 published: '2022-08-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微-EMessage 远程代码执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 泛微
 product: 泛微EMessage
 published: '2024-04-18'
 poc: Not yet public

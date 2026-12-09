@@ -3,6 +3,7 @@ title: iDirect Web iSite 存在弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: iDirect Web iSite
 published: '2025-04-02'
 poc: Not yet public

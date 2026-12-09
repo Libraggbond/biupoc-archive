@@ -3,6 +3,7 @@ title: Siemens Teamcenter Visualization and JT2Go空指针解引用漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: ''
 product: teamcenter_visualization
 published: '2023-06-13'
 poc: Not yet public

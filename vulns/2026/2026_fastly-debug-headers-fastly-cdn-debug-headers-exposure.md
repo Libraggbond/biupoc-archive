@@ -3,6 +3,7 @@ title: 'fastly-debug-headers: Fastly CDN Debug Headers Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Fastly CDN
 published: '2026-08-18'
 poc: Public

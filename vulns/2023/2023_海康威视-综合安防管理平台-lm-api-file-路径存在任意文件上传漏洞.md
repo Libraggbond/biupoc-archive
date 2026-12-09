@@ -3,6 +3,7 @@ title: 海康威视-综合安防管理平台 /lm/api/file 路径存在任意文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2023-11-17'
 poc: Not yet public

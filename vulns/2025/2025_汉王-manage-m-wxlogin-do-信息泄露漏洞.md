@@ -3,6 +3,7 @@ title: 汉王 /manage/m/wxLogin.do 信息泄露漏洞
 cve: ''
 severity: 中危
 type: AI,HW-2025,信息泄露
+vendor: 汉王
 product: 汉王
 published: '2025-07-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'unauthenticated-tensorboard: Tensorflow Tensorboard - Unauthenticated Ac
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Tensorflow Tensorboard
 published: '2025-08-01'
 poc: Public

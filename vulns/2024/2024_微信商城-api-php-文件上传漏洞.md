@@ -3,6 +3,7 @@ title: 微信商城 api.php 文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 微信商城
 published: '2024-08-20'
 poc: Not yet public

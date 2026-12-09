@@ -3,6 +3,7 @@ title: 'acm-wildcard-cert: Wildcard ACM Certificate Usage'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: acm-wildwild-cert
 published: '2025-08-01'
 poc: Public

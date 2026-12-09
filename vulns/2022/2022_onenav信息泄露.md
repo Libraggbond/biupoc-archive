@@ -3,6 +3,7 @@ title: onenav信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: OneNav
 published: '2022-04-01'
 poc: Not yet public

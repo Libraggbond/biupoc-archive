@@ -3,6 +3,7 @@ title: 'wanhuoa-downloadservlet-lfi: Wanhu OA DownloadServlet - Remote File Disc
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: Wanhu OA DownloadServlet
 published: '2025-08-01'
 poc: Public

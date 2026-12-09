@@ -3,6 +3,7 @@ title: 'android-debug-enabled: Android Debug Enabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: android debug enabled
 published: '2025-08-01'
 poc: Public

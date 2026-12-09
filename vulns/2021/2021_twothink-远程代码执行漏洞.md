@@ -3,6 +3,7 @@ title: Twothink 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: Twothink
 published: '2021-07-27'
 poc: Not yet public

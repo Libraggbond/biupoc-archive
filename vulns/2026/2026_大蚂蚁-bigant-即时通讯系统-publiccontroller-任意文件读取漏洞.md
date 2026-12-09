@@ -3,6 +3,7 @@ title: 大蚂蚁 (BigAnt) 即时通讯系统 PublicController 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取,信息泄漏
+vendor: ''
 product: 大蚂蚁BigAnt
 published: '2026-02-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 慶捷星 CWS 協同開發平台 - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 慶捷星CWS協同開發平台
 published: ''
 poc: Not yet public

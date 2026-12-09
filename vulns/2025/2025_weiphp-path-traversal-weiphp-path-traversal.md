@@ -3,6 +3,7 @@ title: 'weiphp-path-traversal: Weiphp Path Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: weiphp
 product: weiphp
 published: '2025-09-01'
 poc: Not yet public

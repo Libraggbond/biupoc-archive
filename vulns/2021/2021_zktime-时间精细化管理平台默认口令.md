@@ -3,6 +3,7 @@ title: ZKTime 时间精细化管理平台默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: ZKTime
 published: '2021-10-18'
 poc: Not yet public

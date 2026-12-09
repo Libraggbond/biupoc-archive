@@ -3,6 +3,7 @@ title: Microsoft Office 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: microsoft
 product: Microsoft Office
 published: '2025-02-14'
 poc: Not yet public

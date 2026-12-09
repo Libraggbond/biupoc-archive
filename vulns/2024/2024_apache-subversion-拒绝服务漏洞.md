@@ -3,6 +3,7 @@ title: Apache Subversion 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: Dos
+vendor: apache
 product: Apache Subversion
 published: '2024-04-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: wordpress 4.7.0-4.7.1 Json API-未授权内容注入
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

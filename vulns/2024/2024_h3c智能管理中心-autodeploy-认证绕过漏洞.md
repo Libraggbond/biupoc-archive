@@ -3,6 +3,7 @@ title: H3C智能管理中心 AutoDeploy 认证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: H3C智能 管理 中心
 published: '2024-08-20'
 poc: Not yet public

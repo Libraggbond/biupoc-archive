@@ -3,6 +3,7 @@ title: 华天动力OA8000 /OAapp/jsp/trace/downloadfortrace.jsp 文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 华天动力
 product: 华天动力OA8000
 published: '2025-07-03'
 poc: Public

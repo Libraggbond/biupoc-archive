@@ -3,6 +3,7 @@ title: 孚盟云 CRM /m/Dingding/Product/BusinessPriceReport.aspx SQL 注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-05-15'
 poc: Not yet public

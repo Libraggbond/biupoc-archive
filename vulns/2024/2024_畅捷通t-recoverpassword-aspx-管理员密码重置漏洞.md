@@ -3,6 +3,7 @@ title: 畅捷通T+ RecoverPassword.aspx 管理员密码重置漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: 用友
 product: 畅捷通T+
 published: '2024-01-18'
 poc: Not yet public

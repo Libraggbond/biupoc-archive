@@ -3,6 +3,7 @@ title: 'kyocera-m2035dn-lfi: Kyocera Command Center RX ECOSYS M2035dn - Local Fi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: kyocera-m2035dn-lfi
 published: '2025-08-01'
 poc: Public

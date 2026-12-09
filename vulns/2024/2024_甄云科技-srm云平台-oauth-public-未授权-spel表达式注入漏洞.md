@@ -3,6 +3,7 @@ title: 甄云科技 SRM云平台 /oauth/public/ 未授权 SPEL表达式注入漏
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: 甄云科技SRM云平台
 published: '2024-11-01'
 poc: Not yet public

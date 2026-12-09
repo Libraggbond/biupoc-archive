@@ -3,6 +3,7 @@ title: 'gcloud-log-retention-period-insufficient: Insufficient Log Data Retentio
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud log retention period
 published: '2025-08-01'
 poc: Public

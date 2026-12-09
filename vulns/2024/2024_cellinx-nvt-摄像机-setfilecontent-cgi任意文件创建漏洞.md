@@ -3,6 +3,7 @@ title: Cellinx NVT 摄像机 SetFileContent.cgi任意文件创建漏洞
 cve: ''
 severity: 高危
 type: 任意文件写入
+vendor: ''
 product: Cellinx NVT
 published: '2024-01-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PHP zerodium后门漏洞
 cve: ''
 severity: 严重
 type: 后门
+vendor: php
 product: PHP
 published: '2021-04-28'
 poc: Not yet public

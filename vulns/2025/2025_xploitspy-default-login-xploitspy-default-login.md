@@ -3,6 +3,7 @@ title: 'xploitspy-default-login: XploitSPY - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: XploitSPY
 published: '2025-08-01'
 poc: Public

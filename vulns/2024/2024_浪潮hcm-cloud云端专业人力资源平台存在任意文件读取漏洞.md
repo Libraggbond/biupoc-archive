@@ -3,6 +3,7 @@ title: 浪潮HCM-Cloud云端专业人力资源平台存在任意文件读取漏�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 浪潮
 product: 浪潮HCM-Cloud
 published: '2024-10-23'
 poc: Not yet public

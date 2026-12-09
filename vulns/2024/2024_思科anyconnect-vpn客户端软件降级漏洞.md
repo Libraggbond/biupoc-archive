@@ -3,6 +3,7 @@ title: 思科AnyConnect VPN客户端软件降级漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 思科AnyConnect VPN客户端软件
 published: '2024-06-13'
 poc: Not yet public

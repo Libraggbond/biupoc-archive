@@ -3,6 +3,7 @@ title: 'crisp-client-csp-bypass: Content-Security-Policy Bypass - Crisp Client'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Crisp Client
 published: '2025-08-01'
 poc: Public

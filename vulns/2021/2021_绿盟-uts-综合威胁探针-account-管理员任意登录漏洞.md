@@ -3,6 +3,7 @@ title: 绿盟 UTS 综合威胁探针 /account 管理员任意登录漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 绿盟
 product: 绿盟UTS
 published: '2021-03-11'
 poc: Not yet public

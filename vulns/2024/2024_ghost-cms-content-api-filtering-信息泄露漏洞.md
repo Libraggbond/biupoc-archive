@@ -3,6 +3,7 @@ title: Ghost CMS Content API Filtering 信息泄露漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Ghost
 published: '2024-02-07'
 poc: Not yet public

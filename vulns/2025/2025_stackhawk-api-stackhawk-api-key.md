@@ -3,6 +3,7 @@ title: 'stackhawk-api: StackHawk API Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: stackhawk-api
 published: '2025-08-01'
 poc: Public

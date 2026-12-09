@@ -3,6 +3,7 @@ title: wordpress 插件wp-file-manage存在信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: wordpress
 product: wp-file-manage
 published: '2023-06-10'
 poc: Not yet public

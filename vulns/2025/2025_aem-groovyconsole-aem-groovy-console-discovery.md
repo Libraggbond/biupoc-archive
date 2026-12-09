@@ -3,6 +3,7 @@ title: 'aem-groovyconsole: AEM Groovy Console Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: adobe
 product: AEM Groovy Console
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 方正畅享全媒体新闻采编系统 /newsedit/newsplan/screen.do SQL 
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 方正
 product: 方正畅享全媒体新闻采编系统
 published: '2024-12-27'
 poc: Not yet public

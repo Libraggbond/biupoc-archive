@@ -3,6 +3,7 @@ title: 'yarn-manager-exposure: Apache YARN ResourceManager Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache YARN ResourceManager Panel
 published: '2025-08-01'
 poc: Public

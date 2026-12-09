@@ -3,6 +3,7 @@ title: 'tongda-action-uploadfile: Tongda OA v2017 action_upload - Arbitrary File
 cve: ''
 severity: 高危
 type: ''
+vendor: tongda2000
 product: Tongda OA v2017
 published: '2025-08-01'
 poc: Public

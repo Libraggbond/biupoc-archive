@@ -3,6 +3,7 @@ title: Microsoft Edge Chakra脚本引擎内存损坏漏洞（CNVD-2019-07384）
 cve: ''
 severity: 高危
 type: 越界写入
+vendor: microsoft
 product: Microsoft Edge
 published: '2018-12-12'
 poc: Not yet public

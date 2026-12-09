@@ -3,6 +3,7 @@ title: 'sqs-queue-exposed: SQS Queue Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SQS
 published: '2025-08-01'
 poc: Public

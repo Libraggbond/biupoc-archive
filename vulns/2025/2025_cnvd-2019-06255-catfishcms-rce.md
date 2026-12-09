@@ -3,6 +3,7 @@ title: 'CNVD-2019-06255: CatfishCMS RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CatfishCMS
 published: '2025-08-01'
 poc: Public

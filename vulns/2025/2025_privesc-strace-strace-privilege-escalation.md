@@ -3,6 +3,7 @@ title: 'privesc-strace: strace - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: strace
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 瑞格心理健康教育平台 NPreenSMSList SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 瑞格心理健康教育平台
 published: '2024-09-13'
 poc: Not yet public

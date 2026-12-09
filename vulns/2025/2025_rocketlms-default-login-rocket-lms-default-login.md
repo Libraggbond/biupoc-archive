@@ -3,6 +3,7 @@ title: 'rocketlms-default-login: Rocket LMS - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: rocketsoft
 product: Rocket LMS
 published: '2025-08-01'
 poc: Public

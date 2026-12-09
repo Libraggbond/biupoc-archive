@@ -3,6 +3,7 @@ title: 'vironeer-installer: Vironeer Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: vironeer-installer
 published: '2025-08-01'
 poc: Public

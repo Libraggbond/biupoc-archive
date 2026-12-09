@@ -3,6 +3,7 @@ title: Cloudlog /index.php/oqrs/get_qsos_grouped SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: magicbug
 product: Cloudlog
 published: '2025-04-01'
 poc: Not yet public

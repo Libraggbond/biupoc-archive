@@ -3,6 +3,7 @@ title: 'nacos-secret-default-key-unauth: Alibaba Nacos secret.key默认密钥 �
 cve: ''
 severity: 高危
 type: ''
+vendor: alibaba
 product: Alibaba Nacos
 published: '2025-08-01'
 poc: Public

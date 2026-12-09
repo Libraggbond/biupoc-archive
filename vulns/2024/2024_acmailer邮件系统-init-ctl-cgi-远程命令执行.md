@@ -3,6 +3,7 @@ title: Acmailer邮件系统 init_ctl.cgi 远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: acmailer
 product: acmailer
 published: '2024-02-28'
 poc: Not yet public

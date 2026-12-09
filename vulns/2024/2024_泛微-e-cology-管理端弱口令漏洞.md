@@ -3,6 +3,7 @@ title: 泛微 E-Cology 管理端弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 泛微
 product: 泛微E-Cology
 published: '2024-06-18'
 poc: Not yet public

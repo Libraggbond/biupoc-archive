@@ -3,6 +3,7 @@ title: VMware vCenter Server 存在跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: vmware
 product: VMware vCenter Server
 published: '2021-09-23'
 poc: Not yet public

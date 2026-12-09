@@ -3,6 +3,7 @@ title: ZK考勤系统 Web Server数据库文件泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: ZK
 published: '2023-01-06'
 poc: Not yet public

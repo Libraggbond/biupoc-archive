@@ -3,6 +3,7 @@ title: Goanywhere MFT 存在身份认证绕过漏洞
 cve: ''
 severity: 严重
 type: 越权访问
+vendor: ''
 product: GoAnywhere MFT
 published: '2024-01-25'
 poc: Not yet public

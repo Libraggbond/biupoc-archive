@@ -3,6 +3,7 @@ title: 华磊科技物流管理系统 modifyInsurance.htm SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 华磊科技物流管理系统
 published: '2024-08-02'
 poc: Not yet public

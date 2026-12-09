@@ -3,6 +3,7 @@ title: o2oa /x_program_center/jaxrs/mpweixin/check XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: zoneland
 product: o2oa
 published: '2026-01-23'
 poc: Public

@@ -3,6 +3,7 @@ title: 'domcfg-page: Lotus Domino Configuration Page'
 cve: ''
 severity: 低危
 type: ''
+vendor: ibm
 product: Lotus Domino
 published: '2025-08-01'
 poc: Public

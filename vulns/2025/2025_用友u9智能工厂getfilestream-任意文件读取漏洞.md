@@ -3,6 +3,7 @@ title: 用友U9智能工厂getFileStream 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友U9
 published: '2025-07-25 17:09:59'
 poc: Not yet public

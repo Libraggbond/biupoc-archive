@@ -3,6 +3,7 @@ title: 天地伟业Easy7 /Easy7/apps/WebService/UploadOwnerImage.jsp 文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2026-04-24'
 poc: Public

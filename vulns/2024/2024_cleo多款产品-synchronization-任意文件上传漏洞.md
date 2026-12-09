@@ -3,6 +3,7 @@ title: Cleo多款产品 /Synchronization 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: Cleo
 published: '2024-10-30'
 poc: Not yet public

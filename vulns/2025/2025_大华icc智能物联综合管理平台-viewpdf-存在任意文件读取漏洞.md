@@ -3,6 +3,7 @@ title: 大华ICC智能物联综合管理平台 viewPDF 存在任意文件读取�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 大华
 product: 大华ICC智能物联综合管理平台
 published: '2025-11-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Dotclear ‘swfupload.swf’远程任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Dotclear
 published: '2012-03-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 深信服应用交付报表系统 download.php pdf 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 深信服
 product: 深信服应用交付报表系统
 published: '2024-08-02'
 poc: Not yet public

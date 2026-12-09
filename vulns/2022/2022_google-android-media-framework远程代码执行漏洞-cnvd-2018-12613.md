@@ -3,6 +3,7 @@ title: Google Android Media framework远程代码执行漏洞（CNVD-2018-12613�
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Google Android Media framework
 published: '2022-02-08'
 poc: Not yet public

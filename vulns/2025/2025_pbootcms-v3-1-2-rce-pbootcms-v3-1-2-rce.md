@@ -3,6 +3,7 @@ title: 'pbootcms-v3.1.2-rce: Pbootcms V3.1.2 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: pbootcms
 product: Pbootcms
 published: '2025-08-01'
 poc: Public

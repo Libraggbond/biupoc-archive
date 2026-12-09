@@ -3,6 +3,7 @@ title: 'gitlab-personal-token: GitLab Personal Access Token'
 cve: ''
 severity: 高危
 type: ''
+vendor: gitlab
 product: GitLab
 published: '2025-08-01'
 poc: Public

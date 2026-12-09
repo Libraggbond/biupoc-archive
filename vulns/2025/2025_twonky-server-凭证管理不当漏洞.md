@@ -3,6 +3,7 @@ title: Twonky Server 凭证管理不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Twonky Server
 published: '2025-11-27'
 poc: Not yet public

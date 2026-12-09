@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAEnergie DIAE_pgHandler.ashx GETOBJECT SQL 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Delta Industrial Automation DIAEnergie
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Apple Safari Webkit匿名Frame远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: apple
 product: Safari
 published: '2022-02-08'
 poc: Not yet public

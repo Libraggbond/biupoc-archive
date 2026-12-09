@@ -3,6 +3,7 @@ title: 畅捷通T+系统 AccountExtendRuleController接口处存在反序列化�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 畅捷通T+系统
 published: '2026-08-20 18:34:04'
 poc: Not yet public

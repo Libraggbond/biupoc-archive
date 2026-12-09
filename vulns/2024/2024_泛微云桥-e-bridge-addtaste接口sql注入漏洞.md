@@ -3,6 +3,7 @@ title: 泛微云桥 e-Bridge addTaste接口SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微云桥
 published: '2024-01-15'
 poc: Public

@@ -3,6 +3,7 @@ title: Dale Mooney Moon Gallery Upload.PHP 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Dale Mooney Moon Gallery
 published: '2007-08-31'
 poc: Not yet public

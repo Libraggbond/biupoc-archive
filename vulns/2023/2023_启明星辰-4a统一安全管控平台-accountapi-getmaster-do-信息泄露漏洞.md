@@ -3,6 +3,7 @@ title: 启明星辰-4A统一安全管控平台 /accountApi/getMaster.do 信息�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 启明星辰
 product: 启明星辰
 published: '2023-08-14'
 poc: Not yet public

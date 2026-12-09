@@ -3,6 +3,7 @@ title: 'unnecessary-service-check: Unnecessary Service Removal Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: unnecessary-service-check
 published: '2025-08-01'
 poc: Public

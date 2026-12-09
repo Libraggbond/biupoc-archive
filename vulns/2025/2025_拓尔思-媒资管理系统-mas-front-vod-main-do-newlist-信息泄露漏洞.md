@@ -3,6 +3,7 @@ title: 拓尔思 媒资管理系统 /mas/front/vod/main.do newList 信息泄露�
 cve: ''
 severity: 高危
 type: 信息泄露,两高一弱2025
+vendor: ''
 product: 拓尔思媒资管理系统
 published: '2025-08-22'
 poc: Not yet public

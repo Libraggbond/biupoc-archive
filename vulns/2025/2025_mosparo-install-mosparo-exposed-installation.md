@@ -3,6 +3,7 @@ title: 'mosparo-install: mosparo Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: mosparo
 product: mosparo
 published: '2025-08-01'
 poc: Public

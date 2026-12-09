@@ -3,6 +3,7 @@ title: Microsoft Windows Ancillary Function Driver for WinSock 资源管理错�
 cve: ''
 severity: 高危
 type: 其他
+vendor: microsoft
 product: Windows
 published: '2024-08-17'
 poc: Not yet public

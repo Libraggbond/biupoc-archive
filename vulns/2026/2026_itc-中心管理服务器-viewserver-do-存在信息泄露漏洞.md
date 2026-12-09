@@ -3,6 +3,7 @@ title: itC 中心管理服务器 viewServer.do 存在信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: itC
 published: '2026-03-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 亿赛通 LogDownLoadService SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 亿赛通LogDownLoadService
 published: '2024-06-13'
 poc: Not yet public

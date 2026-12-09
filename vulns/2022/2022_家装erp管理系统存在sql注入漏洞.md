@@ -3,6 +3,7 @@ title: 家装ERP管理系统存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 家装ERP管理系统
 published: '2022-03-14'
 poc: Not yet public

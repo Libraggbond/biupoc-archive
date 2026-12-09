@@ -3,6 +3,7 @@ title: Array Networks AG/vxAG 命令注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Array Networks AG vxAG
 published: '2022-10-13'
 poc: Not yet public

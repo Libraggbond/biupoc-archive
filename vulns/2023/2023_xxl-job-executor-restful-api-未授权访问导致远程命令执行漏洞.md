@@ -3,6 +3,7 @@ title: XXL-JOB Executor Restful API 未授权访问导致远程命令执行漏�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: xuxueli
 product: XXL-JOB
 published: '2023-06-12 16:58:19'
 poc: Not yet public

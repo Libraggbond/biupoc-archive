@@ -3,6 +3,7 @@ title: 九思OA OfficeServer 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 九思
 product: 九思OA
 published: '2024-09-09'
 poc: Public

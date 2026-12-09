@@ -3,6 +3,7 @@ title: 安科瑞企业微电网能效管理平台 /SubstationWEBV2/user/login �
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: 安科瑞企业微电网能效管理平台
 published: '2026-02-28'
 poc: Public

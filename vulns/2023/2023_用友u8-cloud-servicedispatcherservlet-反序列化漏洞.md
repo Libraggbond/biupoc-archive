@@ -3,6 +3,7 @@ title: 用友U8 Cloud /ServiceDispatcherServlet 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 用友U8 Cloud
 published: '2023-09-18'
 poc: Not yet public

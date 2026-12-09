@@ -3,6 +3,7 @@ title: Cherry Studio 未授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Cherry Studio
 published: '2025-10-13'
 poc: Not yet public

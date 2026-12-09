@@ -3,6 +3,7 @@ title: H3Cloud cas 任意用户创建
 cve: ''
 severity: 高危
 type: 任意用户注册
+vendor: ''
 product: H3Cloud cas
 published: '2021-09-27'
 poc: Not yet public

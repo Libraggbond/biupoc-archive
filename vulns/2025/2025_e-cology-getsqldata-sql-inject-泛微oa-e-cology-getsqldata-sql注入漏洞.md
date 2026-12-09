@@ -3,6 +3,7 @@ title: 'e-cology-getsqldata-sql-inject: 泛微OA E-Cology getSqlData SQL注入�
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA E-Cology
 published: '2025-08-01'
 poc: Public

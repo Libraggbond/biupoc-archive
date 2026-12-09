@@ -3,6 +3,7 @@ title: 企企通 SRM ureport 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 企企通SRM
 published: '2024-07-02'
 poc: Not yet public

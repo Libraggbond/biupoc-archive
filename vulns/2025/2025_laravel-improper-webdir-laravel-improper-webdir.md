@@ -3,6 +3,7 @@ title: 'laravel-improper-webdir: Laravel Improper Webdir'
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: laravel-improper-webdir
 published: '2025-08-01'
 poc: Public

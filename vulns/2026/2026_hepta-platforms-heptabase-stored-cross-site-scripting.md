@@ -3,6 +3,7 @@ title: Hepta Platforms｜Heptabase - Stored Cross-Site Scripting
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hepta Platforms
 published: '2026-08-24'
 poc: Not yet public

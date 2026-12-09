@@ -3,6 +3,7 @@ title: iBall ADSL2+ Home Router-越权漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: iBall ADSL2+ Home Router
 published: '2021-01-19'
 poc: Not yet public

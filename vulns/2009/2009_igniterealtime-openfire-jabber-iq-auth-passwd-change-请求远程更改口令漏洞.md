@@ -3,6 +3,7 @@ title: Igniterealtime Openfire jabber:iq:auth "passwd_change"请求远程更改�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: igniterealtime
 product: Openfire
 published: '2009-05-11'
 poc: Not yet public

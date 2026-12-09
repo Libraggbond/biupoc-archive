@@ -3,6 +3,7 @@ title: 泛微 e-cology /weaver/weaver.formmode.servelt.QRcodeBuildAction/login/L
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微e-cology
 published: '2024-11-05'
 poc: Not yet public

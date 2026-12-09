@@ -3,6 +3,7 @@ title: 海康威视 iVMS /msp/home/upload.action 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 海康威视
 product: 海康威视iVMS
 published: '2023-12-08'
 poc: Not yet public

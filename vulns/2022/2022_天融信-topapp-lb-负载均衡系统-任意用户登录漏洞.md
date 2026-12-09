@@ -3,6 +3,7 @@ title: 天融信 TopApp-LB 负载均衡系统 任意用户登录漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 天融信
 product: TopApp-LB
 published: '2022-09-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SpringBoot Devtool 默认key 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: spring
 product: Spring Boot Devtool
 published: '2023-06-13'
 poc: Not yet public

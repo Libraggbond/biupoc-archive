@@ -3,6 +3,7 @@ title: 中興保全Dr.ID 門禁考勤系統 - Hard-coded Credentials
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中興保全Dr.ID門禁考勤系統
 published: ''
 poc: Not yet public

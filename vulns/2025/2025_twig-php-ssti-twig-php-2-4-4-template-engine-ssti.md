@@ -3,6 +3,7 @@ title: 'twig-php-ssti: Twig PHP <2.4.4 template engine - SSTI'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Twig PHP
 published: '2025-08-01'
 poc: Public

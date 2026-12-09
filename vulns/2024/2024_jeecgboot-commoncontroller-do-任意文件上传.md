@@ -3,6 +3,7 @@ title: JeecgBoot /commonController.do 任意文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: jeecg
 product: Jeecg
 published: '2024-04-08'
 poc: Public

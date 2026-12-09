@@ -3,6 +3,7 @@ title: 'confluence-installer: Confluence Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: Confluence Installer
 published: '2025-08-01'
 poc: Public

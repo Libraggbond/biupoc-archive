@@ -3,6 +3,7 @@ title: 联软网络准入控制系统 commondRetSt 接口存在远程命令执�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 联软网络准入控制系统
 published: '2023-06-12 18:02:23'
 poc: Not yet public

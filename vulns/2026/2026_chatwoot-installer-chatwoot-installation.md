@@ -3,6 +3,7 @@ title: 'chatwoot-installer: Chatwoot - Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: chatwoot
 product: chatwoot-installer
 published: '2026-05-09'
 poc: Public

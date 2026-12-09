@@ -3,6 +3,7 @@ title: Handlink ISS-7000v2 /login_handler.cgi 存在命令注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Handlink ISS-7000v2
 published: '2024-11-08'
 poc: Not yet public

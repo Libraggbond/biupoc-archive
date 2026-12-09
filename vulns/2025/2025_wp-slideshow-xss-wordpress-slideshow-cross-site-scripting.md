@@ -3,6 +3,7 @@ title: 'wp-slideshow-xss: WordPress Slideshow - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Slideshow
 published: '2025-08-01'
 poc: Public

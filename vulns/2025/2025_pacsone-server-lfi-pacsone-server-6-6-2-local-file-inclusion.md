@@ -3,6 +3,7 @@ title: 'pacsone-server-lfi: PACSOne Server 6.6.2 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PACSOne Server 6.6.2
 published: '2025-08-01'
 poc: Public

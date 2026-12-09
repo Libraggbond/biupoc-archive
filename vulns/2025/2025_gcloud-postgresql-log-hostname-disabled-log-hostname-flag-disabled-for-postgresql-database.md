@@ -3,6 +3,7 @@ title: 'gcloud-postgresql-log-hostname-disabled: Log Hostname Flag Disabled for 
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: gcloud postgresql log hostname disabled
 published: '2025-08-01'
 poc: Public

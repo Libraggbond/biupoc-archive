@@ -3,6 +3,7 @@ title: SANGFOR终端检测响应平台RCE漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 深信服
 product: SANGFOR终端检测响应平台
 published: '2021-01-19'
 poc: Not yet public

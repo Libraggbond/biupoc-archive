@@ -3,6 +3,7 @@ title: 'wordpress-super-forms: WordPress super-forms Plugin Directory Listing'
 cve: ''
 severity: 低危
 type: ''
+vendor: developer-developer
 product: wordpress super forms
 published: '2025-08-01'
 poc: Public

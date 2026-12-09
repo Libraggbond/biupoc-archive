@@ -3,6 +3,7 @@ title: 'node-exporter-metrics: Detect Node Exporter Metrics'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: node exporter metrics
 published: '2025-08-01'
 poc: Public

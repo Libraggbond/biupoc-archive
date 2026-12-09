@@ -3,6 +3,7 @@ title: 'apache-druid-log4j-rce: Apache Druid - Remote Code Execution (Apache Log
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Druid
 published: '2025-08-01'
 poc: Public

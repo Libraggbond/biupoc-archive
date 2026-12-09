@@ -3,6 +3,7 @@ title: 'netalertx-dashboard: NetAlert X Admin Dashboard - Exposed'
 cve: ''
 severity: 中危
 type: ''
+vendor: jokob-sk
 product: NetAlert X Admin Dashboard
 published: '2025-08-01'
 poc: Public

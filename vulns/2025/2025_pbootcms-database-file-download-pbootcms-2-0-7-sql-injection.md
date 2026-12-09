@@ -3,6 +3,7 @@ title: 'pbootcms-database-file-download: PbootCMS 2.0.7 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: pbootcms
 product: PbootCMS 2.0.7
 published: '2025-08-01'
 poc: Public

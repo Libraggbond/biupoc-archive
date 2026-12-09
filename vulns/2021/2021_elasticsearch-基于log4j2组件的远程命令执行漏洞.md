@@ -3,6 +3,7 @@ title: ElasticSearch 基于Log4j2组件的远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: elasticsearch
 product: Elasticsearch
 published: '2021-12-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'tamronos-iptv-createuser: TamronOS Iptv 无权限创建用户'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: TamronOS Iptv
 published: '2025-08-01'
 poc: Public

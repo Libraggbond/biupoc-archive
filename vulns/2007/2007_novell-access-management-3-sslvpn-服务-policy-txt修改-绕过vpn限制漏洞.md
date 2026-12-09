@@ -3,6 +3,7 @@ title: Novell Access Management 3 SSLVPN 服务 policy.txt修改 绕过VPN限制
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Novell Access Management 3
 published: '2007-03-07'
 poc: Not yet public

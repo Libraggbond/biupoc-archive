@@ -3,6 +3,7 @@ title: 'aurora-delete-protect: Aurora Cluster Deletion Protection'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Aurora Cluster
 published: '2025-08-01'
 poc: Public

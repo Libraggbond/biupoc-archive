@@ -3,6 +3,7 @@ title: 'hadoop-yarn-rpc-rce: Hadoop Yarn RPC RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hadoop Yarn
 published: '2025-09-01'
 poc: Not yet public

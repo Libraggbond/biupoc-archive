@@ -3,6 +3,7 @@ title: TurboMail 用户名枚举
 cve: ''
 severity: 低危
 type: 用户枚举漏洞
+vendor: ''
 product: TurboMail
 published: '2022-01-04'
 poc: Not yet public

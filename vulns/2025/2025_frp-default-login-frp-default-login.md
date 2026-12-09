@@ -3,6 +3,7 @@ title: 'frp-default-login: FRP Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: FRP
 published: '2025-08-01'
 poc: Public

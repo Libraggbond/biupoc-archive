@@ -3,6 +3,7 @@ title: SteVe /steve/manager/signin 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: steve-community
 product: SteVe
 published: '2026-06-18'
 poc: Not yet public

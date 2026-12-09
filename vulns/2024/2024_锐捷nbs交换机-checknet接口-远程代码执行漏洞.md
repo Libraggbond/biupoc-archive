@@ -3,6 +3,7 @@ title: 锐捷NBS交换机 checkNet接口 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷新BS交换机
 published: '2024-03-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 短视频矩阵营销系统 /static/admin/upload_file/php/upload.php 文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 短视频矩阵营销系统
 published: '2025-02-08'
 poc: Not yet public

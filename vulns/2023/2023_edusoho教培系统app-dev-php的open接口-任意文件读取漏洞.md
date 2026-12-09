@@ -3,6 +3,7 @@ title: EduSoho教培系统app_dev.php的open接口 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: EduSoho
 published: '2023-10-07'
 poc: Not yet public

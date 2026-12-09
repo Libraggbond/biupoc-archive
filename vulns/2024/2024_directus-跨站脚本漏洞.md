@@ -3,6 +3,7 @@ title: Directus 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: monospace
 product: Directus
 published: '2024-08-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 南京烽火星空移动应用平台 getPicServlet 任意文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 南京烽火星空移动应用平台
 published: '2024-12-25'
 poc: Not yet public

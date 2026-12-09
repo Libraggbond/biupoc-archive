@@ -3,6 +3,7 @@ title: Maccms8.x 命令执行漏洞分析
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Maccms8
 published: '2021-01-19'
 poc: Not yet public

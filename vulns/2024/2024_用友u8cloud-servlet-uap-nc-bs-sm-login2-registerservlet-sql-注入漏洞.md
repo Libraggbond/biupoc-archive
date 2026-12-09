@@ -3,6 +3,7 @@ title: 用友U8Cloud /servlet/~uap/nc.bs.sm.login2.RegisterServlet SQL 注入漏
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友U8Cloud
 published: '2024-12-06'
 poc: Not yet public

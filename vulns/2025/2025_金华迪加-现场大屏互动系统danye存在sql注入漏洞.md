@@ -3,6 +3,7 @@ title: 金华迪加 现场大屏互动系统danye存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: danye
 published: '2025-07-28'
 poc: Not yet public

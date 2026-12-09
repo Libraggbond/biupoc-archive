@@ -3,6 +3,7 @@ title: TurboMail 敏感信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: TurboMail
 published: '2022-01-04'
 poc: Not yet public

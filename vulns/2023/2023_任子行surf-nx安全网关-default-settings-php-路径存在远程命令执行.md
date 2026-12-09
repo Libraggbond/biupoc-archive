@@ -3,6 +3,7 @@ title: 任子行SURF-NX安全网关 /default/settings.php 路径存在远程命�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 任子行SURF-NX
 published: '2023-03-22'
 poc: Not yet public

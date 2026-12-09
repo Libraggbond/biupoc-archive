@@ -3,6 +3,7 @@ title: 同享eHR人力资源管理系统 GetActivexConnector 信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 同享eHR人力资源管理系统
 published: '2024-10-18'
 poc: Not yet public

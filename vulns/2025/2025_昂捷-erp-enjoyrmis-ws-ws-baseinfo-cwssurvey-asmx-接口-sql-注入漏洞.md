@@ -3,6 +3,7 @@ title: 昂捷-ERP /enjoyRMIS_WS/WS/BaseInfo/cwssurvey.asmx 接口 SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 昂捷ERP
 published: '2025-11-21'
 poc: Not yet public

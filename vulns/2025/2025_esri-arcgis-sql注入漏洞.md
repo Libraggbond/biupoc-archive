@@ -3,6 +3,7 @@ title: Esri ArcGIS SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Esri ArcGIS
 published: '2025-03-01'
 poc: Not yet public

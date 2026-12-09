@@ -3,6 +3,7 @@ title: 金同方月子会所ERP UpLoadHandler.ashx文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 金同方月子会所ERP
 published: '2021-09-23'
 poc: Not yet public

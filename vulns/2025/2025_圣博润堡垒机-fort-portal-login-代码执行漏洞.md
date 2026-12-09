@@ -3,6 +3,7 @@ title: 圣博润堡垒机 /fort/portal_login 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,HW-2025
+vendor: ''
 product: 圣博润堡垒机
 published: '2025-07-04'
 poc: Not yet public

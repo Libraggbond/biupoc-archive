@@ -3,6 +3,7 @@ title: 大华 DSS 数字监控系统 /portal/attachment_getAttList.action SQL �
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华DSS数字监控系统
 published: '2024-11-29'
 poc: Not yet public

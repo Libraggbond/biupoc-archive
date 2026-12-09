@@ -3,6 +3,7 @@ title: WordPres Bricks Builder 前台RCE漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: WordPres Bricks Builder
 published: '2024-02-23'
 poc: Not yet public

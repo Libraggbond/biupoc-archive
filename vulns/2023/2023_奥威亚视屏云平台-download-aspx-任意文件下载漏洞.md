@@ -3,6 +3,7 @@ title: 奥威亚视屏云平台 download.aspx 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 奥威亚视屏云平台
 published: '2023-12-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'age-gate-xss: WordPress Age Gate <2.20.4 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Age Gate
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Google Chrome PerformPromiseAll and PerformPromiseAny内存损坏漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: Google Chrome
 published: '2024-04-11'
 poc: Not yet public

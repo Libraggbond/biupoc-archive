@@ -3,6 +3,7 @@ title: 用友NC BshServlet 接口存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 用友
 product: 用友NC
 published: '2021-06-03'
 poc: Not yet public

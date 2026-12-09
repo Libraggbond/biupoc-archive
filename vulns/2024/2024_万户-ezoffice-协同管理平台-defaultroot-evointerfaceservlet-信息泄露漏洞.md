@@ -3,6 +3,7 @@ title: 万户 ezOFFICE 协同管理平台 /defaultroot/evoInterfaceServlet 信�
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 万户
 product: 万户ezOFFICE
 published: '2024-06-14'
 poc: Not yet public

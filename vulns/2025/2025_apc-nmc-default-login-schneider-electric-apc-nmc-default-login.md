@@ -3,6 +3,7 @@ title: 'apc-nmc-default-login: Schneider Electric APC NMC - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: schneider-electric
 product: Schneider Electric APC NMC
 published: '2025-08-01'
 poc: Public

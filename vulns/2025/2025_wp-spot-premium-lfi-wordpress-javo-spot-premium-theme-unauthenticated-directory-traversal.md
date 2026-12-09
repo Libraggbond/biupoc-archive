@@ -3,6 +3,7 @@ title: 'wp-spot-premium-lfi: WordPress Javo Spot Premium Theme - Unauthenticated
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Javo Spot Premium Theme
 published: '2025-08-01'
 poc: Public

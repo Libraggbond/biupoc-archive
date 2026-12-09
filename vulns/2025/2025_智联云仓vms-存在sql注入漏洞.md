@@ -3,6 +3,7 @@ title: 智联云仓VMS 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智联云仓VMS
 published: '2025-10-14'
 poc: Not yet public

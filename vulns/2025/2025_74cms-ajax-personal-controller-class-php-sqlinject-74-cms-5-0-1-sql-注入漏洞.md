@@ -3,6 +3,7 @@ title: '74cms-ajax-personal-controller-class-php-sqlinject: 74 CMS 5.0.1 SQL 注
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 74 cms
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'azure-openai-managed-identity-not-used: Azure OpenAI Service Instance Ma
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure OpenAI Service Instance
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 全景軟體｜時戳伺服器(TSA) - Missing Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全景軟體時戳伺服器TSA
 published: ''
 poc: Not yet public

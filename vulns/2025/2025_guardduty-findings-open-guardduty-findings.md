@@ -3,6 +3,7 @@ title: 'guardduty-findings: Open GuardDuty Findings'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: guardduty
 published: '2025-08-01'
 poc: Public

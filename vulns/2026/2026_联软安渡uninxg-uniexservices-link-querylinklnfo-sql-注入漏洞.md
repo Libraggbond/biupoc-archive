@@ -3,6 +3,7 @@ title: 联软安渡UniNXG /UniExServices/link/queryLinklnfo SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: 联软安渡UniNXG
 published: '2026-04-14'
 poc: Not yet public

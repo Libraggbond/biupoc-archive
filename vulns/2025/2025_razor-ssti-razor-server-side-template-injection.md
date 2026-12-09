@@ -3,6 +3,7 @@ title: 'razor-ssti: Razor - Server Side Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Razor
 published: '2025-08-01'
 poc: Public

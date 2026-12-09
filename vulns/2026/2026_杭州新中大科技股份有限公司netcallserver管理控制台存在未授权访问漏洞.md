@@ -3,6 +3,7 @@ title: 杭州新中大科技股份有限公司netcallServer管理控制台存在
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: 杭州新中大科技股份有限公司netcallServer
 published: '2026-02-04'
 poc: Not yet public

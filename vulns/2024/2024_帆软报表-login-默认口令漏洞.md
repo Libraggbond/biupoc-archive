@@ -3,6 +3,7 @@ title: 帆软报表 /login 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令,两高一弱
+vendor: 帆软
 product: 帆软报表
 published: '2024-09-30'
 poc: Not yet public

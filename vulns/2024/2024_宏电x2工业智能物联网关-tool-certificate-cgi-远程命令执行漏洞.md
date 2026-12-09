@@ -3,6 +3,7 @@ title: 宏电X2工业智能物联网关 tool_certificate.cgi 远程命令执行�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 宏电X2工业智能物联网关
 published: '2024-12-03 14:44:17'
 poc: Not yet public

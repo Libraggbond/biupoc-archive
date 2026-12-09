@@ -3,6 +3,7 @@ title: 锐捷网络 RG-EW1200G ping 接口命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 锐捷
 product: 锐捷网络RG-EW1200G
 published: '2023-10-19'
 poc: Not yet public

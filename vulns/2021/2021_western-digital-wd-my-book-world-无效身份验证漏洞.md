@@ -3,6 +3,7 @@ title: Western Digital WD My Book World 无效身份验证漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: Western Digital WD My Book World
 published: '2021-01-19'
 poc: Not yet public

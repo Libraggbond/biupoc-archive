@@ -3,6 +3,7 @@ title: F5 BIG-IP fileRead.jsp任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: f5
 product: F5 BIG-IP
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'dbappsecurity-mingyu-aaa-portal-auth-local-submit-rce: 安恒 明御安�
 cve: ''
 severity: 高危
 type: ''
+vendor: 安恒
 product: 安恒 明御安全网关aaa portal auth local submit
 published: '2025-08-01'
 poc: Public

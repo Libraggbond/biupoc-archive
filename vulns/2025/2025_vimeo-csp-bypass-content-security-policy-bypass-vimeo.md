@@ -3,6 +3,7 @@ title: 'vimeo-csp-bypass: Content-Security-Policy Bypass - Vimeo'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: vimeo
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: RG-UAC锐捷统一上网行为管理与审计系统命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: RG-UAC
 published: '2024-03-01'
 poc: Not yet public

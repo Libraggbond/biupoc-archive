@@ -3,6 +3,7 @@ title: GitLab CE/EE 任意用户密码重置漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: gitlab
 product: GitLab
 published: '2024-03-14'
 poc: Not yet public

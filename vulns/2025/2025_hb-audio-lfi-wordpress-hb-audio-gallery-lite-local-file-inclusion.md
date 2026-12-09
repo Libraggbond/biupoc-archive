@@ -3,6 +3,7 @@ title: 'hb-audio-lfi: Wordpress HB Audio Gallery Lite - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: Wordpress HB Audio Gallery Lite
 published: '2025-08-01'
 poc: Public

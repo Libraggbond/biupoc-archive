@@ -3,6 +3,7 @@ title: 泛微 E-Cology9 getLabelByModule SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 泛微
 product: 泛微E-Cology9
 published: '2024-07-10'
 poc: Not yet public

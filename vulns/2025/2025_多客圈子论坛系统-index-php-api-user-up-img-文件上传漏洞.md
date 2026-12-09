@@ -3,6 +3,7 @@ title: 多客圈子论坛系统 /index.php/api/User/up_img 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 多客圈子论坛系统
 published: '2025-11-21'
 poc: Not yet public

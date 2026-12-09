@@ -3,6 +3,7 @@ title: 'nginxwebui-runcmd-rce: nginxWebUI ≤ 3.5.0 runCmd - Remote Command Exec
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: nginxwebui
 published: '2025-08-01'
 poc: Public

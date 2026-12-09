@@ -3,6 +3,7 @@ title: Benner ModernaNet 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Benner ModernaNet
 published: '2025-02-28'
 poc: Not yet public

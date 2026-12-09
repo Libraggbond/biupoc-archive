@@ -3,6 +3,7 @@ title: 'circutor-default-login: Circutor Line-TCPRS1 - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: circutor
 product: circutor-default-login
 published: '2026-03-25'
 poc: Public

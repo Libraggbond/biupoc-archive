@@ -3,6 +3,7 @@ title: Laravel Livewire 文件上传限制不当漏洞 可致远程代码执行
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: laravel
 product: Laravel
 published: '2024-10-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: KONE 通力电梯管理系统 downloads 存在目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: KONE通力电梯管理系统
 published: '2021-10-12'
 poc: Not yet public

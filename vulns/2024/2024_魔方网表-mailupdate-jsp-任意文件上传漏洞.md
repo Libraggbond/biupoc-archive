@@ -3,6 +3,7 @@ title: 魔方网表 mailupdate.jsp 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 魔方网表
 published: '2024-04-28'
 poc: Not yet public

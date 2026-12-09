@@ -3,6 +3,7 @@ title: 科荣 AIO moffice_endTime 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 科荣AIO moffice_endTime
 published: '2024-08-19'
 poc: Not yet public

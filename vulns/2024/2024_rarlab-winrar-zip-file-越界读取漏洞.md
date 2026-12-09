@@ -3,6 +3,7 @@ title: RARLAB WinRAR ZIP File 越界读取漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: WinRAR
 published: '2024-02-07'
 poc: Not yet public

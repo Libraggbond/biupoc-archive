@@ -3,6 +3,7 @@ title: 华磊物流系统 modifyInsurance.htm SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 华磊物流系统
 published: '2024-07-25'
 poc: Not yet public

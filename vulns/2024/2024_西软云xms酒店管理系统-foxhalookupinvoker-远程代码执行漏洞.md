@@ -3,6 +3,7 @@ title: 西软云XMS酒店管理系统 FoxHALookupInvoker 远程代码执行漏�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 西软云XMS酒店管理系统
 published: '2024-05-09'
 poc: Not yet public

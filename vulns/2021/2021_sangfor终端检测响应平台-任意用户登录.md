@@ -3,6 +3,7 @@ title: SANGFOR终端检测响应平台-任意用户登录
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 深信服
 product: SANGFOR终端检测响应平台
 published: '2021-01-19'
 poc: Not yet public

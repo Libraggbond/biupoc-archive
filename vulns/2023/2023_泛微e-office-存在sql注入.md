@@ -3,6 +3,7 @@ title: 泛微e-office 存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微e office
 published: '2023-10-17'
 poc: Not yet public

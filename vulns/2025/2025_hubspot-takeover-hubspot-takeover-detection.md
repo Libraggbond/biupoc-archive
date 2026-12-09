@@ -3,6 +3,7 @@ title: 'hubspot-takeover: hubspot takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: hubspot
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'ruijie-rg-eg-web-mis-rce: 锐捷RG-EG易网关WEB管理系统存在RCE�
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: 锐捷RG-EG易网关WEB管理系统
 published: '2025-08-01'
 poc: Public

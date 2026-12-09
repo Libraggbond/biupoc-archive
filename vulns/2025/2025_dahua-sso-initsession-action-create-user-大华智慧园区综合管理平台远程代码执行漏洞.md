@@ -3,6 +3,7 @@ title: 'dahua-sso-initsession-action-create-user: 大华智慧园区综合管理
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2025-09-01'
 poc: Not yet public

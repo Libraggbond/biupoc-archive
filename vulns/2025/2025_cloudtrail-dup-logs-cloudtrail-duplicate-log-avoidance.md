@@ -3,6 +3,7 @@ title: 'cloudtrail-dup-logs: CloudTrail Duplicate Log Avoidance'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CloudTrail
 published: '2025-08-01'
 poc: Public

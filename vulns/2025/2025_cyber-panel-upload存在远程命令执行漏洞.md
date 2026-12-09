@@ -3,6 +3,7 @@ title: Cyber Panel upload存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Panel
 published: '2025-02-24'
 poc: Not yet public

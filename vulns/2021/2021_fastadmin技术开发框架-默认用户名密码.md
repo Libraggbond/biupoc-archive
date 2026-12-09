@@ -3,6 +3,7 @@ title: FastAdmin技术开发框架-默认用户名密码
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: fastadmin
 product: FastAdmin
 published: '2021-01-19'
 poc: Not yet public

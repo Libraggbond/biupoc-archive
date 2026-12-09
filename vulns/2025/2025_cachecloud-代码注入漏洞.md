@@ -3,6 +3,7 @@ title: CacheCloud 代码注入漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: CacheCloud
 published: '2025-12-29'
 poc: Not yet public

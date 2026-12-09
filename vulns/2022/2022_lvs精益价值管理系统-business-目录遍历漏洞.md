@@ -3,6 +3,7 @@ title: LVS精益价值管理系统 Business 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: LVS精益价值管理系统
 published: '2022-04-06'
 poc: Not yet public

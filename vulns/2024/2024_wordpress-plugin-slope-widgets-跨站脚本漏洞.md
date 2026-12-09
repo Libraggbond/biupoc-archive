@@ -3,6 +3,7 @@ title: WordPress plugin Slope Widgets 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Slope Widgets
 published: '2024-12-19'
 poc: Not yet public

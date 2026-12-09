@@ -3,6 +3,7 @@ title: 'brother-unauthorized-access: Brother Printer'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Brother Printer
 published: '2025-08-01'
 poc: Public

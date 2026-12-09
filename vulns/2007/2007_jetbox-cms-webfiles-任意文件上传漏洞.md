@@ -3,6 +3,7 @@ title: Jetbox CMS 'webfiles/'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Jetbox CMS
 published: '2007-05-17'
 poc: Not yet public

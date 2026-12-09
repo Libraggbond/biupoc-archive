@@ -3,6 +3,7 @@ title: 'fusionauth-admin-setup: FusionAuth Exposed Admin Setup'
 cve: ''
 severity: 高危
 type: ''
+vendor: fusionauth
 product: fusionauth admin setup
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'azure-vm-tags-schema-noncompliant: Azure VM Tags Schema Non-compliant'
 cve: ''
 severity: 低危
 type: ''
+vendor: microsoft
 product: azure vm tags schema noncompliant
 published: '2025-08-01'
 poc: Public

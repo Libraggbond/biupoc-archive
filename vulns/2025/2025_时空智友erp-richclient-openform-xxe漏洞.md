@@ -3,6 +3,7 @@ title: 时空智友ERP richclient.openForm XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 时空智友
 product: 时空智友ERP
 published: '2025-07-25 18:21:58'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sangfor-edr-rce: Sangfor EDR 3.2.17R1/3.2.21 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: Sangfor EDR
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 分布式任务调度平台XXL-JOB远程代码执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: xuxueli
 product: XXL-JOB
 published: '2024-01-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-org-sql-default-encryption: Default Google-Managed Encryption for
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google Cloud SQL
 published: '2025-08-01'
 poc: Public

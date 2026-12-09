@@ -3,6 +3,7 @@ title: MallBuilder多用户商城管理系统cpmod id参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: MallBuilder
 published: '2021-01-19'
 poc: Not yet public

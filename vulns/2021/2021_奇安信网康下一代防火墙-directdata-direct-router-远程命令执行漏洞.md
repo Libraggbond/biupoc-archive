@@ -3,6 +3,7 @@ title: 奇安信网康下一代防火墙 /directdata/direct/router 远程命令�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 奇安信
 product: 奇安信网康
 published: '2021-12-02'
 poc: Not yet public

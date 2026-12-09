@@ -3,6 +3,7 @@ title: 'unifi-nfc-credentials: UniFi - NFC Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: ubiquiti
 product: UniFi
 published: '2025-11-07'
 poc: Public

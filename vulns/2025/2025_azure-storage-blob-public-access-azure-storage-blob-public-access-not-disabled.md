@@ -3,6 +3,7 @@ title: 'azure-storage-blob-public-access: Azure Storage Blob Public Access Not D
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Storage Blob Public Access
 published: '2025-08-01'
 poc: Public

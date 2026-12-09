@@ -3,6 +3,7 @@ title: 商混ERP系统 Affiche.aspx 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 商混ERP系统
 published: '2023-09-26'
 poc: Not yet public

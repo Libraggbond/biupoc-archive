@@ -3,6 +3,7 @@ title: eZoneScripts Living Local php script 'editimage.php'远程任意文件上
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: eZoneScripts
 published: '2009-03-27'
 poc: Not yet public

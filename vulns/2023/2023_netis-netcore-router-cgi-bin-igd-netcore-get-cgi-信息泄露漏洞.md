@@ -3,6 +3,7 @@ title: Netis Netcore Router /cgi-bin-igd/netcore_get.cgi 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Netis Netcore Router
 published: '2023-08-04'
 poc: Not yet public

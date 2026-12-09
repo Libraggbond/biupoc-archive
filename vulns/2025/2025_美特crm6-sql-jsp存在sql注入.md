@@ -3,6 +3,7 @@ title: 美特CRM6 sql.jsp存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 美特
 product: 美特CRM6
 published: '2025-12-16'
 poc: Not yet public

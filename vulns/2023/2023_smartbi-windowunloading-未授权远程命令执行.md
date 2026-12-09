@@ -3,6 +3,7 @@ title: Smartbi windowUnloading 未授权远程命令执行
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: smartbi
 product: Smartbi
 published: '2023-07-03 14:52:50'
 poc: Not yet public

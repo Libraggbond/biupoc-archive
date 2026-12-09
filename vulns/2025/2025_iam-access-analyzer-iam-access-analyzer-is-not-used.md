@@ -3,6 +3,7 @@ title: 'iam-access-analyzer: IAM Access Analyzer is not Used'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: iam-access-analyzer
 published: '2025-08-01'
 poc: Public

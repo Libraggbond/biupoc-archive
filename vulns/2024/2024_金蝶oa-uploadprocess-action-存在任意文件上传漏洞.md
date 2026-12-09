@@ -3,6 +3,7 @@ title: 金蝶OA /uploadProcess.action 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 金蝶
 product: 金蝶OA
 published: '2024-04-23'
 poc: Not yet public

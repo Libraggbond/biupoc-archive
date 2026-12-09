@@ -3,6 +3,7 @@ title: 'azure-key-vault-delete-unalerted: Azure Key Vault Delete Alert Not Confi
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Key Vault
 published: '2025-08-01'
 poc: Public

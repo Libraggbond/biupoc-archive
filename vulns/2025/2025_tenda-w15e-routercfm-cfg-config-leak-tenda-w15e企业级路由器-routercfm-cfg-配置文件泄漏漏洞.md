@@ -3,6 +3,7 @@ title: 'tenda-w15e-routercfm-cfg-config-leak: Tenda W15E企业级路由器 Route
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Tenda W15E企业级路由器
 published: '2025-08-01'
 poc: Public

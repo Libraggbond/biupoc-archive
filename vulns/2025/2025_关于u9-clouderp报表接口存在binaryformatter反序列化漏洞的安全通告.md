@@ -3,6 +3,7 @@ title: 关于U9 cloudERP报表接口存在BinaryFormatter反序列化漏洞的�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2025-12-09'
 poc: Not yet public

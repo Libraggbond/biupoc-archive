@@ -3,6 +3,7 @@ title: 'unrestricted-admin-ports: Unrestricted Admin Port Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: unrestricted-admin-ports
 published: '2025-08-01'
 poc: Public

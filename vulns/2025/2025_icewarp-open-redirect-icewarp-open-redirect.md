@@ -3,6 +3,7 @@ title: 'icewarp-open-redirect: IceWarp - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: icewarp
 product: IceWarp
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: FineCMS v5.4.0_bulid20180620前台-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: finecms
 product: FineCMS
 published: '2021-01-19'
 poc: Not yet public

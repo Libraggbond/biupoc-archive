@@ -3,6 +3,7 @@ title: 'rw-hosts-file: /etc/hosts File Read/Write Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rw-hosts-file
 published: '2025-08-01'
 poc: Public

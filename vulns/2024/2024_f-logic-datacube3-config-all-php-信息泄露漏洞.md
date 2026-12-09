@@ -3,6 +3,7 @@ title: F-logic DataCube3 /config_all.php 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: F-logic DataCube3
 published: '2024-10-18'
 poc: Not yet public

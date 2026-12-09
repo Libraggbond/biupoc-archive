@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 /CDGServer3/NetSecConfigAjax;Serv
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2025-12-19'
 poc: Not yet public

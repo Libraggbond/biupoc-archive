@@ -3,6 +3,7 @@ title: 'iam-key-rotation-90days: IAM Access Key Rotation - 90-Day Policy'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: iam-key-rotation-90days
 published: '2025-08-01'
 poc: Public

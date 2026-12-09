@@ -3,6 +3,7 @@ title: 'chanjet-crm-get-usedspace-sql-injection: 畅捷CRM SQL注入+后台文�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: chanjet-crm
 published: '2025-08-01'
 poc: Public

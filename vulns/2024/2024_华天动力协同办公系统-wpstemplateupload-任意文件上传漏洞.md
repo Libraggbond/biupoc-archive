@@ -3,6 +3,7 @@ title: 华天动力协同办公系统 wpsTemplateUpload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 华天动力
 product: 华天动力协同办公系统
 published: '2024-04-23'
 poc: Not yet public

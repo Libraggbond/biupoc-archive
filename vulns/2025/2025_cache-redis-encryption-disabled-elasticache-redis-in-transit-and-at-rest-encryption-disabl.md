@@ -3,6 +3,7 @@ title: 'cache-redis-encryption-disabled: ElastiCache Redis In-Transit and At-Res
 cve: ''
 severity: 高危
 type: ''
+vendor: redis
 product: ElastiCache Redis
 published: '2025-08-01'
 poc: Public

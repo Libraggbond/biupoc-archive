@@ -3,6 +3,7 @@ title: Node-RED存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Node-RED
 published: '2021-08-02'
 poc: Not yet public

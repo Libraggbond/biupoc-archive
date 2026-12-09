@@ -3,6 +3,7 @@ title: 东方通TongWeb console/rest/startupconfig/save 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 东方通
 product: 东方通TongWeb
 published: '2024-07-11 18:04:49'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jboss-jbpm-default-login: JBoss jBPM Administration Console Default Logi
 cve: ''
 severity: 高危
 type: ''
+vendor: redhat
 product: jboss jbpm
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 光阴科技社区矫正综合平台3.0login.php文件action参数-身份
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: 光阴科技社区矫正综合平台3.0
 published: '2021-01-19'
 poc: Not yet public

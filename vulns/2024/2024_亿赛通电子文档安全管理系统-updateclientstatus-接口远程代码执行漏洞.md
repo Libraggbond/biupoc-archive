@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 UpdateClientStatus 接口远程�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-02-04'
 poc: Not yet public

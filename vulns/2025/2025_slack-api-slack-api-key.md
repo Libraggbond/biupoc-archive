@@ -3,6 +3,7 @@ title: 'slack-api: Slack API Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: slack api
 published: '2025-08-01'
 poc: Public

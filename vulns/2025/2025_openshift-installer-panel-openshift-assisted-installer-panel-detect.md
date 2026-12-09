@@ -3,6 +3,7 @@ title: 'openshift-installer-panel: OpenShift Assisted Installer Panel - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: redhat
 product: openshift-installer-panel
 published: '2025-08-01'
 poc: Public

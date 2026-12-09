@@ -3,6 +3,7 @@ title: 深科特 LEAN MES系统 UploadHander.ashx 存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 深科特
 product: 深科特LEAN MES系统
 published: '2026-03-31'
 poc: Not yet public

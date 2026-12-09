@@ -3,6 +3,7 @@ title: 飞企互联FE企业运营管理平台 publicData.jsp 存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 飞企互联
 product: 飞企互联FE企业运营管理平台
 published: '2025-07-14 17:04:36'
 poc: Not yet public

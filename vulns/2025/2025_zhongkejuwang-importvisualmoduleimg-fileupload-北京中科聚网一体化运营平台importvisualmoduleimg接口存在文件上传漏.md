@@ -3,6 +3,7 @@ title: 'zhongkejuwang-importvisualmoduleimg-fileupload: 北京中科聚网一体
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 北京中科聚网一体化运营平台
 published: '2025-08-01'
 poc: Public

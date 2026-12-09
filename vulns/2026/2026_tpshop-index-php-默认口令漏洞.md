@@ -3,6 +3,7 @@ title: TPshop /index.php 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: TPshop
 published: '2026-06-05'
 poc: Not yet public

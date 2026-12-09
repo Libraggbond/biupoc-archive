@@ -3,6 +3,7 @@ title: Microsoft Exchange PowerShell Remoting GsmWriter不安全的反序列化�
 cve: ''
 severity: 高危
 type: Dos
+vendor: microsoft
 product: Microsoft Exchange PowerShell Remoting GsmWriter
 published: '2024-03-21'
 poc: Not yet public

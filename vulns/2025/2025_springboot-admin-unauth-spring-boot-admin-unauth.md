@@ -3,6 +3,7 @@ title: 'springboot-admin-unauth: Spring boot Admin unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: spring
 product: Spring Boot Admin
 published: '2025-08-01'
 poc: Public

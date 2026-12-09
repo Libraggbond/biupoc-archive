@@ -3,6 +3,7 @@ title: 'tongda-v11-getdata-rce: 通达OA v11.9 getdata 任意命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA
 published: '2025-09-01'
 poc: Not yet public

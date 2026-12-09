@@ -3,6 +3,7 @@ title: WyreStorm Apollo VX20信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: wyrestorm
 product: WyreStorm Apollo VX20
 published: '2024-02-20'
 poc: Not yet public

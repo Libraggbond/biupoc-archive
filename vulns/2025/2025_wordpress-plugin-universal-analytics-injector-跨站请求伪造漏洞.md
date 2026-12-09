@@ -3,6 +3,7 @@ title: WordPress plugin Universal Analytics Injector 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: Universal Analytics Injector
 published: '2025-01-18'
 poc: Not yet public

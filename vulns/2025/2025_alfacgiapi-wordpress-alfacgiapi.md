@@ -3,6 +3,7 @@ title: 'alfacgiapi-wordpress: alfacgiapi'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: alfacgiapi wordpress
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 一体化平台 UploadImageHandler 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 一体化平台UploadImageHandler
 published: '2024-08-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SpringBlade框架 JWT认证缺陷漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: spring
 product: SpringBlade框架
 published: '2023-07-17'
 poc: Not yet public

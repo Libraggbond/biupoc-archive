@@ -3,6 +3,7 @@ title: Hicos自然人憑證客戶端元件版本 - Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hicos
 published: ''
 poc: Not yet public

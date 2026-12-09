@@ -3,6 +3,7 @@ title: jumpserver 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: fit2cloud
 product: jumpserver
 published: '2021-01-20'
 poc: Not yet public

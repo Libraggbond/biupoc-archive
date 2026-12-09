@@ -3,6 +3,7 @@ title: 驰骋低代码开发平台 RunSQL_Init 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 驰骋低代码开发平台
 published: '2024-08-08'
 poc: Not yet public

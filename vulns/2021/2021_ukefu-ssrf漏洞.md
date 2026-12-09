@@ -3,6 +3,7 @@ title: ukefu SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: ''
 product: ukefu
 published: '2021-03-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Juniper SRX防火墙PHP环境变量操作漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: JuniperSRX防火墙
 published: '2023-10-07'
 poc: Not yet public

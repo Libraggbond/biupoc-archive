@@ -3,6 +3,7 @@ title: 云安宝-云匣子 ssoToolReport 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 云安宝 云匣子
 published: '2024-06-14'
 poc: Not yet public

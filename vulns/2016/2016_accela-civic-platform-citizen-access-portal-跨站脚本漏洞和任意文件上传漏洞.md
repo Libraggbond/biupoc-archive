@@ -3,6 +3,7 @@ title: Accela Civic Platform Citizen Access portal 跨站脚本漏洞和任意�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: accela
 product: Accela Civic Platform
 published: '2016-07-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 东胜物流 /MvcShipping/MsCodeAll/GetLanesList SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 东胜
 product: 东胜物流
 published: '2025-11-28'
 poc: Not yet public

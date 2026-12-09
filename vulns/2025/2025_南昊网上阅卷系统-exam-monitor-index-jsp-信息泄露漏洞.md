@@ -3,6 +3,7 @@ title: 南昊网上阅卷系统 /exam/monitor/index.jsp 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露,HW-2025
+vendor: ''
 product: 南昊网上阅卷系统
 published: '2025-07-15'
 poc: Not yet public

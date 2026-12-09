@@ -3,6 +3,7 @@ title: Xerox(R) B310 Printer存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: Xerox B310 Printer
 published: '2025-07-14'
 poc: Not yet public

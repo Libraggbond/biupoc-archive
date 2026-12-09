@@ -3,6 +3,7 @@ title: MyClouds轻量级微服务devops-默认用户密码
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: MyClouds
 published: '2021-01-19'
 poc: Not yet public

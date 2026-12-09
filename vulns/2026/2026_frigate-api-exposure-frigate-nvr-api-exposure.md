@@ -3,6 +3,7 @@ title: 'frigate-api-exposure: Frigate NVR - API Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Frigate NVR
 published: '2026-01-16'
 poc: Public

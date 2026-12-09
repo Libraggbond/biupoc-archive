@@ -3,6 +3,7 @@ title: 'arcgis-rest-service-directory-traversal: Arcgis REST 服务目录浏览'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ArcGIS REST
 published: '2025-08-01'
 poc: Public

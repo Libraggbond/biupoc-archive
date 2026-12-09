@@ -3,6 +3,7 @@ title: 锐捷EG易网关/guest_auth/guestqrcode.php XSS漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: 锐捷
 product: 锐捷EG易网关
 published: '2021-09-15'
 poc: Not yet public

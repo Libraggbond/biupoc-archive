@@ -3,6 +3,7 @@ title: 'wordpress-total-upkeep-backup-download: WordPress Total Upkeep Database 
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: wordpress-total-upkeep-backup-download
 published: '2025-08-01'
 poc: Public

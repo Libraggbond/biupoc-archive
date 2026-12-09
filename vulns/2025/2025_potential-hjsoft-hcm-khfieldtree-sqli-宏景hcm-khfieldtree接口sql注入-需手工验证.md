@@ -3,6 +3,7 @@ title: 'potential-hjsoft-hcm-khfieldtree-sqli: 宏景HCM KhFieldtree接口SQL注
 cve: ''
 severity: 高危
 type: ''
+vendor: 宏景
 product: 宏景HCM
 published: '2025-08-01'
 poc: Public

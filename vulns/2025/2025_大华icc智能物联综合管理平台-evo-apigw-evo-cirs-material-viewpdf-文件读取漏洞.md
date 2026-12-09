@@ -3,6 +3,7 @@ title: 大华ICC智能物联综合管理平台 /evo-apigw/evo-cirs/material/view
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 大华
 product: 大华ICC智能物联综合管理平台
 published: '2025-11-28'
 poc: Not yet public

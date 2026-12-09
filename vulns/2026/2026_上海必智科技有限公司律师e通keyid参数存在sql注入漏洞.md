@@ -3,6 +3,7 @@ title: 上海必智科技有限公司律师E通keyID参数存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 上海必智科技有限公司律师E通
 published: '2026-04-06'
 poc: Not yet public

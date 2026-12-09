@@ -3,6 +3,7 @@ title: 'devtron-env-config-js: Devtron JavaScript Environment Configuration - Ex
 cve: ''
 severity: 低危
 type: ''
+vendor: devtron-labs
 product: devtron-env-config-js
 published: '2026-04-16'
 poc: Public

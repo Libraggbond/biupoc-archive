@@ -3,6 +3,7 @@ title: Active Directory Federation Services权限提升漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Active Directory Federation Services
 published: '2024-02-22'
 poc: Not yet public

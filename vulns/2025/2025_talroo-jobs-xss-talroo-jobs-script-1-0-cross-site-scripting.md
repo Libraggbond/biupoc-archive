@@ -3,6 +3,7 @@ title: 'talroo-jobs-xss: Talroo Jobs Script 1.0 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Talroo Jobs Script 1.0
 published: '2025-08-01'
 poc: Public

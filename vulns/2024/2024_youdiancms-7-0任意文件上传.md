@@ -3,6 +3,7 @@ title: YoudianCMS 7.0任意文件上传
 cve: ''
 severity: 中危
 type: 任意文件上传
+vendor: ''
 product: YoudianCMS
 published: '2024-02-22'
 poc: Not yet public

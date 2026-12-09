@@ -3,6 +3,7 @@ title: 孚盟云 DeletePrdTemplate SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云
 published: '2025-09-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jackett-unauth: Jackett UI - Unauthenticated'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Jackett UI
 published: '2025-08-01'
 poc: Public

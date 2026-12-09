@@ -3,6 +3,7 @@ title: 'ssh-weak-mac-algo: SSH Weak MAC Algorithms Enabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: SSH
 published: '2025-08-01'
 poc: Public

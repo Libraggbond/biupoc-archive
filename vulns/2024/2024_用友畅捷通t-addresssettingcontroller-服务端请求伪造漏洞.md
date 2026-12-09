@@ -3,6 +3,7 @@ title: 用友畅捷通T+ AddressSettingController 服务端请求伪造漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: 用友
 product: 畅捷通T+
 published: '2024-08-02'
 poc: Public

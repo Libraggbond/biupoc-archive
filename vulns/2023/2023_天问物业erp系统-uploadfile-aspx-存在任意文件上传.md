@@ -3,6 +3,7 @@ title: 天问物业ERP系统 uploadfile.aspx 存在任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 天问
 product: 天问物业ERP系统
 published: '2023-05-04'
 poc: Not yet public

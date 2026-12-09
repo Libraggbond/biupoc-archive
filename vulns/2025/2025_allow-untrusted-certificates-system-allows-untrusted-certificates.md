@@ -3,6 +3,7 @@ title: 'allow-untrusted-certificates: System Allows Untrusted Certificates'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: allow untrusted certificates
 published: '2025-08-01'
 poc: Public

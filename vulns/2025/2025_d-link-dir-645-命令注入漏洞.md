@@ -3,6 +3,7 @@ title: D-Link DIR-645 命令注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: d-link
 product: D-Link DIR-645
 published: '2025-09-22 00:22:31'
 poc: Not yet public

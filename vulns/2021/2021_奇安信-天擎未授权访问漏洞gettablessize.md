@@ -3,6 +3,7 @@ title: 奇安信-天擎未授权访问漏洞gettablessize
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 奇安信
 product: 奇安信天擎
 published: '2021-04-30'
 poc: Public

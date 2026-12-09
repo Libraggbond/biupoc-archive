@@ -3,6 +3,7 @@ title: 通天星CMSV6车载视频监控平台 UserSessionAction_saveUserSession.
 cve: ''
 severity: 高危
 type: HW-2024,权限绕过
+vendor: ''
 product: 通天星CMSV6
 published: '2024-08-06'
 poc: Not yet public

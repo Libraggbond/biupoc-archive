@@ -3,6 +3,7 @@ title: phpMyAdmin 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: php
 product: PHP
 published: '2023-07-11'
 poc: Not yet public

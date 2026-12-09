@@ -3,6 +3,7 @@ title: 天地伟业Easy7 loadAllUserBeans 敏感信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2026-03-02'
 poc: Not yet public

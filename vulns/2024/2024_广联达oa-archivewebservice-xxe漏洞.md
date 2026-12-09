@@ -3,6 +3,7 @@ title: 广联达OA ArchiveWebService XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 广联达
 product: 广联达OA
 published: '2024-07-22 14:07:06'
 poc: Public

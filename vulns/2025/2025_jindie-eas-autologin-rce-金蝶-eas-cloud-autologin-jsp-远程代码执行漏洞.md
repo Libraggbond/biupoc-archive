@@ -3,6 +3,7 @@ title: 'jindie-eas-autologin-rce: 金蝶 EAS Cloud autoLogin.jsp 远程代码执
 cve: ''
 severity: 高危
 type: ''
+vendor: 金蝶
 product: 金蝶EAS Cloud
 published: '2025-08-01'
 poc: Public

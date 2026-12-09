@@ -3,6 +3,7 @@ title: 关于U8cloud系统5.0sp-5.1sp存在FileManageServlet接口任意文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2025-04-02'
 poc: Not yet public

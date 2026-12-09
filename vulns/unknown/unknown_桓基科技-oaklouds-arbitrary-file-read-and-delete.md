@@ -3,6 +3,7 @@ title: 桓基科技 OAKlouds - Arbitrary File Read And Delete
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 桓基科技OAKlouds
 published: ''
 poc: Not yet public

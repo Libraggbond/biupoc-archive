@@ -3,6 +3,7 @@ title: 'E-Mobile-installOperate.do-SSRF: 泛微E-Mobile installOperate.do SSRF�
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: E-Mobile
 published: '2025-08-01'
 poc: Public

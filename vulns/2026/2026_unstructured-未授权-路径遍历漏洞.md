@@ -3,6 +3,7 @@ title: Unstructured 未授权 路径遍历漏洞
 cve: ''
 severity: 严重
 type: 任意文件下载/读取
+vendor: ''
 product: Unstructured
 published: '2026-02-25'
 poc: Not yet public

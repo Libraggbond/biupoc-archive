@@ -3,6 +3,7 @@ title: 'hongjing-ehr-digestdownLoad-sqli: 宏景人力资源管理系统DigestDo
 cve: ''
 severity: 高危
 type: ''
+vendor: 宏景
 product: hongjing-ehr-digestdownLoad
 published: '2025-08-01'
 poc: Public

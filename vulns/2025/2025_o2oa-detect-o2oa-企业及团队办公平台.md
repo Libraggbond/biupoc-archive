@@ -3,6 +3,7 @@ title: 'o2oa-detect: O2OA 企业及团队办公平台'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: O2OA企业及团队办公平台
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'CNVD-2019-19299: 致远OA A8 htmlofficeservlet Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: 致远OA A8
 published: '2025-08-01'
 poc: Public

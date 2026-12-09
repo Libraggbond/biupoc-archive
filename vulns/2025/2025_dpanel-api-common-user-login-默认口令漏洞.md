@@ -3,6 +3,7 @@ title: dpanel /api/common/user/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: dpanel
 published: '2025-11-21'
 poc: Not yet public

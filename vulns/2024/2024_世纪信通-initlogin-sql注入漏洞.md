@@ -3,6 +3,7 @@ title: 世纪信通-initLogin-sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Gin
 published: '2024-05-07'
 poc: Not yet public

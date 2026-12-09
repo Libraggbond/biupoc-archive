@@ -3,6 +3,7 @@ title: 'invoice-ninja-installer: Invoice Ninja Setup Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Invoice Ninja
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 锐捷-EG易网关nat_port.htm-授权绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 锐捷
 product: 锐捷EG易网关
 published: '2021-01-19'
 poc: Not yet public

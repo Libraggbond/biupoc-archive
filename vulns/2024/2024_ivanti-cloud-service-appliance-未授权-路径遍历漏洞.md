@@ -3,6 +3,7 @@ title: Ivanti Cloud Service Appliance 未授权 路径遍历漏洞
 cve: ''
 severity: 严重
 type: 任意文件下载/读取
+vendor: ''
 product: Ivanti Cloud Service Appliance
 published: '2024-09-23'
 poc: Not yet public

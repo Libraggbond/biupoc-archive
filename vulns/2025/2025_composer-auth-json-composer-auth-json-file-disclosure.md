@@ -3,6 +3,7 @@ title: 'composer-auth-json: Composer-auth Json File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: getcomposer
 product: Composer Auth Json
 published: '2025-08-01'
 poc: Public

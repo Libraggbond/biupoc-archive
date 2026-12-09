@@ -3,6 +3,7 @@ title: 华磊科技 modifyInsurance.htm存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 华磊科技
 published: '2022-10-09'
 poc: Not yet public

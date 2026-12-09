@@ -3,6 +3,7 @@ title: 易思智能物流无人值守系统 /DownFile 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 易思智能物流无人值守系统
 published: '2024-11-08'
 poc: Not yet public

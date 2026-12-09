@@ -3,6 +3,7 @@ title: 宏景人力资源管理系统 HrpServices SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: HrpServices
 published: '2025-06-09'
 poc: Not yet public

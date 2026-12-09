@@ -3,6 +3,7 @@ title: 万户 ezOFFICE /defaultroot/iWebOfficeSign/OfficeServer.jsp/../../platfo
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 万户
 product: 万户ezOFFICE
 published: '2026-04-10'
 poc: Not yet public

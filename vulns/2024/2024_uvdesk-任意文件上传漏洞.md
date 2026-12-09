@@ -3,6 +3,7 @@ title: Uvdesk 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Uvdesk
 published: '2024-02-07'
 poc: Not yet public

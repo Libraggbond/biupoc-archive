@@ -3,6 +3,7 @@ title: 'readymade-unilevel-sqli: Readymade Unilevel Ecommerce MLM - SQL Injectio
 cve: ''
 severity: 高危
 type: ''
+vendor: i-netsolution
 product: Readymade Unilevel Ecommerce MLM
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'panalog-libres-syn-delete-rce: Panalog大数据日志审计系统libres_
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Panalog
 published: '2025-08-01'
 poc: Public

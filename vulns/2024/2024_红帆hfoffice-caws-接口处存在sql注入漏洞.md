@@ -3,6 +3,7 @@ title: 红帆HFOffice CAWS 接口处存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 红帆
 product: AWS
 published: '2024-03-06'
 poc: Not yet public

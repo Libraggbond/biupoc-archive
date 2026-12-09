@@ -3,6 +3,7 @@ title: 江南科友HAC运维系统 /audit/download.php 路径存在任意文件�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 江南科友HAC运维系统
 published: '2023-03-23'
 poc: Not yet public

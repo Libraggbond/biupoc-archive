@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本IUFO报表UserCache类存在敏感信息泄露�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2026-01-28'
 poc: Not yet public

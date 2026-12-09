@@ -3,6 +3,7 @@ title: MCPHub Dashboard JWT硬编码身份认证绕过漏洞
 cve: ''
 severity: 高危
 type: 密码硬编码,认证绕过/未认证
+vendor: ''
 product: MCPHub Dashboard
 published: '2025-09-09'
 poc: Not yet public

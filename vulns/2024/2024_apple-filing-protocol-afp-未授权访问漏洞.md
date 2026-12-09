@@ -3,6 +3,7 @@ title: Apple Filing Protocol(AFP) 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apple
 product: Apple Filing Protocol
 published: '2024-09-26'
 poc: Not yet public

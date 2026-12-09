@@ -3,6 +3,7 @@ title: 'usb-storage-not-restricted: USB Storage Devices Not Restricted'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: usb-storage
 published: '2025-08-01'
 poc: Public

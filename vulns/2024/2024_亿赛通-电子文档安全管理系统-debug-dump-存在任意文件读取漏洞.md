@@ -3,6 +3,7 @@ title: 亿赛通 电子文档安全管理系统 /debug/dump 存在任意文件�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 亿赛通 电子文档安全管理系统
 published: '2024-01-04'
 poc: Not yet public

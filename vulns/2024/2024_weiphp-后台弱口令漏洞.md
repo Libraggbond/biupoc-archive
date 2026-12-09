@@ -3,6 +3,7 @@ title: WeiPHP 后台弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: php
 product: PHP
 published: '2024-06-12'
 poc: Not yet public

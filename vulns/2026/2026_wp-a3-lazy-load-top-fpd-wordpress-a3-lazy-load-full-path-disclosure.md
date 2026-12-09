@@ -3,6 +3,7 @@ title: 'wp-a3-lazy-load-top-fpd: WordPress a3 Lazy Load - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress a3 Lazy Load
 published: '2026-01-24'
 poc: Public

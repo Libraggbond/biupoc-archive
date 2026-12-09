@@ -3,6 +3,7 @@ title: 'shell-history: Shell History'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: shell history
 published: '2025-08-01'
 poc: Public

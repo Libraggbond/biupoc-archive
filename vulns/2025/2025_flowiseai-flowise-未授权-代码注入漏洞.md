@@ -3,6 +3,7 @@ title: FlowiseAI Flowise 未授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: flowiseai
 product: FlowiseAI Flowise
 published: '2025-09-17'
 poc: Not yet public

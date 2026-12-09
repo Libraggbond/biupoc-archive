@@ -3,6 +3,7 @@ title: Apple Safari WebKit loadInSameDocument释放后重用漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apple
 product: Apple Safari WebKit
 published: '2024-02-22'
 poc: Not yet public

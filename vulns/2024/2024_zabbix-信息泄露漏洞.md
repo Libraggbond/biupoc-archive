@@ -3,6 +3,7 @@ title: Zabbix 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: zabbix
 product: Zabbix
 published: '2024-03-26'
 poc: Not yet public

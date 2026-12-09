@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 /trwfe/login.jsp/.%2e/rest/ext/mergeQuery 命令
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2026-01-30'
 poc: Public

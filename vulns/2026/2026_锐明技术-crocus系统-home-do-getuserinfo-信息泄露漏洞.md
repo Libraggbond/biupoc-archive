@@ -3,6 +3,7 @@ title: 锐明技术 Crocus系统 /Home.do GetUserInfo 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 锐明技术Crocus系统
 published: '2026-05-29'
 poc: Not yet public

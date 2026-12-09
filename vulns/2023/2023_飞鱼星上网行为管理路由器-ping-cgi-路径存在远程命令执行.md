@@ -3,6 +3,7 @@ title: 飞鱼星上网行为管理路由器 /ping.cgi 路径存在远程命令�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 飞鱼星
 published: '2023-03-23'
 poc: Not yet public

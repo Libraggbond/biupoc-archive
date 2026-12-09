@@ -3,6 +3,7 @@ title: 友加畅捷管理系统 DataHandler.ashx 存在XML实体注入漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 友加畅捷
 product: 友加畅捷管理系统
 published: '2025-12-04'
 poc: Not yet public

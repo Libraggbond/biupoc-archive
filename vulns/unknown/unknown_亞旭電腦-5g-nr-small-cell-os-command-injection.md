@@ -3,6 +3,7 @@ title: 亞旭電腦 5G NR Small Cell - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亞旭電腦5G NR Small Cell
 published: ''
 poc: Not yet public

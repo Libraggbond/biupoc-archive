@@ -3,6 +3,7 @@ title: 'ruijie-rg-eg-web-mis-rce: Ruijie RG-EG - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: ruijie rg eg web mis
 published: '2025-08-01'
 poc: Public

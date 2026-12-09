@@ -3,6 +3,7 @@ title: Blitzjs Superjson 原型链污染远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: JSON
 published: '2022-02-21'
 poc: Not yet public

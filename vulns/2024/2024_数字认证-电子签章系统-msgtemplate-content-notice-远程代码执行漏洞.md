@@ -3,6 +3,7 @@ title: 数字认证-电子签章系统 /msgTemplate/content/notice 远程代码�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 数字认证电子签章系统
 published: '2024-07-30'
 poc: Not yet public

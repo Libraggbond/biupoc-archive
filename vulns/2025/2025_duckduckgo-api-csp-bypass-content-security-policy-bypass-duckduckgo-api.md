@@ -3,6 +3,7 @@ title: 'duckduckgo-api-csp-bypass: Content-Security-Policy Bypass - DuckDuckGo A
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: DuckDuckGo API
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'rails-secret-token-disclosure: Ruby on Rails Secret Token Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Ruby on Rails
 published: '2025-08-01'
 poc: Public

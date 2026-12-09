@@ -3,6 +3,7 @@ title: 安恒数据大脑 API 网关 common-permission/public/users/forgetPasswo
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 安恒
 product: 安恒数据大脑
 published: '2023-07-18'
 poc: Not yet public

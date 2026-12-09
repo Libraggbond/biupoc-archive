@@ -3,6 +3,7 @@ title: Ruvar-OA get_find_condiction.aspx文件PageID参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Ruvar-OA
 published: '2021-01-19'
 poc: Not yet public

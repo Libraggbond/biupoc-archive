@@ -3,6 +3,7 @@ title: 'jenkins-login: Jenkins Login Detected'
 cve: ''
 severity: 低危
 type: ''
+vendor: jenkins
 product: jenkins login
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 飞鱼星上网行为管理系统企业版 send_order 远程命令执行�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 飞鱼星上网行为管理系统企业版
 published: '2024-03-20 20:11:16'
 poc: Not yet public

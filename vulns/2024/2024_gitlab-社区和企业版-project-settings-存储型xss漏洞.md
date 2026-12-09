@@ -3,6 +3,7 @@ title: GitLab 社区和企业版 Project Settings 存储型XSS漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: gitlab
 product: GitLab
 published: '2024-02-22'
 poc: Not yet public

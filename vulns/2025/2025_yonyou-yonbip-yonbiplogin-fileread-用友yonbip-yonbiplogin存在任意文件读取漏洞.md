@@ -3,6 +3,7 @@ title: 'yonyou-yonbip-yonbiplogin-fileread: 用友YonBIP_yonbiplogin存在任意
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友YonBIP yonbiplogin
 published: '2025-08-01'
 poc: Public

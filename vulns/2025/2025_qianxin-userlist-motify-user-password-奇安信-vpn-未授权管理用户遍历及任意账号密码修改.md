@@ -3,6 +3,7 @@ title: 'qianxin-userlist-motify-user-password: 奇安信 VPN 未授权管理用�
 cve: ''
 severity: 高危
 type: ''
+vendor: 奇安信
 product: 奇安信VPN
 published: '2025-08-01'
 poc: Public

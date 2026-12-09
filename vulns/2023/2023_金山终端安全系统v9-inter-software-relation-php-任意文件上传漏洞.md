@@ -3,6 +3,7 @@ title: 金山终端安全系统V9 /inter/software_relation.php 任意文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 金山终端安全系统
 published: '2023-08-14'
 poc: Not yet public

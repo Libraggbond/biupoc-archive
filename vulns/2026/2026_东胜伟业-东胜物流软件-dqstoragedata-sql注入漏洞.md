@@ -3,6 +3,7 @@ title: 东胜伟业 东胜物流软件 DQStorageData SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件DQStorageData
 published: '2026-02-26'
 poc: Not yet public

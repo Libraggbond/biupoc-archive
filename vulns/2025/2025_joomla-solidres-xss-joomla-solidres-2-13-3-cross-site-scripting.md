@@ -3,6 +3,7 @@ title: 'joomla-solidres-xss: Joomla Solidres 2.13.3 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: joomla
 product: Joomla Solidres
 published: '2025-08-01'
 poc: Public

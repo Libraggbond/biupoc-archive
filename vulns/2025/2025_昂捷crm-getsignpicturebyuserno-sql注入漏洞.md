@@ -3,6 +3,7 @@ title: 昂捷CRM GetSignPictureByUserNo SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: enjoyrmis
 published: '2025-09-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'admin-group-minimal: Minimum Administrator Group Membership Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: admin-group-minimal
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 索贝内容管理系统 /sobey-mchEditor/mch/statistics/wxarticleList SQ
 cve: ''
 severity: 高危
 type: SQL注入,HW-2025
+vendor: 索贝
 product: 索贝内容管理系统
 published: '2025-07-26'
 poc: Public

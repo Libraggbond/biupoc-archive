@@ -3,6 +3,7 @@ title: 'sonarqube-projects-disclosure: SonarQube - Information Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: sonarsource
 product: SonarQube
 published: '2025-08-01'
 poc: Public

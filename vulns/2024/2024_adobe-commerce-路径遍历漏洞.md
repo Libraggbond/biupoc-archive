@@ -3,6 +3,7 @@ title: Adobe Commerce 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: adobe
 product: Adobe Commerce
 published: '2024-08-17'
 poc: Not yet public

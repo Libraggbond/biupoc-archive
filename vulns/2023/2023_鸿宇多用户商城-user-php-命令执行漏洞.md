@@ -3,6 +3,7 @@ title: 鸿宇多用户商城 user.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 鸿宇多用户商城
 published: '2023-10-11 16:57:50'
 poc: Not yet public

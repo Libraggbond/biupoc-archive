@@ -3,6 +3,7 @@ title: 泛微OA mobilemode/public.jsp 任意用户登录漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA
 published: '2025-07-04 15:38:35'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sonicwall-ssl-vpn-rce: SonicWall SSL-VPN 远程命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: sonicwall
 product: SonicWall SSL-VPN
 published: '2025-08-01'
 poc: Public

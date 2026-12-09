@@ -3,6 +3,7 @@ title: 蓝凌 OA treexml 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2024-08-14'
 poc: Not yet public

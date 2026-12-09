@@ -3,6 +3,7 @@ title: 'sapido-router-rce: Sapido 多款路由器 远程命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Sapido多款路由器
 published: '2025-08-01'
 poc: Public

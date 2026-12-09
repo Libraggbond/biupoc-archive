@@ -3,6 +3,7 @@ title: Apple macOS Big Sur信息泄露漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: apple
 product: mac_os_x
 published: '2020-12-09'
 poc: Not yet public

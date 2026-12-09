@@ -3,6 +3,7 @@ title: 達煬科技｜WinMatrix - Missing Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 達煬科技WinMatrix
 published: '2026-04-16'
 poc: Not yet public

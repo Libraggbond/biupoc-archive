@@ -3,6 +3,7 @@ title: 大蚂蚁 (BigAnt) 即时通讯系统权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 大蚂蚁BigAnt即时通讯系统
 published: '2026-02-09'
 poc: Not yet public

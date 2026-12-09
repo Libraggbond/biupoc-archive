@@ -3,6 +3,7 @@ title: Ilevia EVE X1 Server /ajax/php/auto_build_db.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Ilevia EVE X1 Server
 published: '2026-03-09'
 poc: Not yet public

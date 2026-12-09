@@ -3,6 +3,7 @@ title: W2B phpAdBoard 'index.php'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2009-08-11'
 poc: Not yet public

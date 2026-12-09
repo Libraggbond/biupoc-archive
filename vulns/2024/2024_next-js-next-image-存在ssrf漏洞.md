@@ -3,6 +3,7 @@ title: Next.js /_next/image 存在SSRF漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: ''
 product: Next.js
 published: '2024-05-15'
 poc: Not yet public

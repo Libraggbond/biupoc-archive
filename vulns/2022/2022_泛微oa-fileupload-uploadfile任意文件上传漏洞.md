@@ -3,6 +3,7 @@ title: 泛微OA fileupload/uploadfile任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 泛微
 product: 泛微OA
 published: '2022-09-15'
 poc: Not yet public

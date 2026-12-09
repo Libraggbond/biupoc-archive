@@ -3,6 +3,7 @@ title: 'kingdee-cloud-user-deserialization-rce: 金蝶云星空 UserService 反�
 cve: ''
 severity: 高危
 type: ''
+vendor: 金蝶
 product: 金蝶云星空
 published: '2025-08-01'
 poc: Public

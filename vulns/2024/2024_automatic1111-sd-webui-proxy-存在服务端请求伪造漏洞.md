@@ -3,6 +3,7 @@ title: AUTOMATIC1111 SD-WebUI /proxy 存在服务端请求伪造漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AUTOMATIC1111 SD-WebUI
 published: '2024-12-06'
 poc: Not yet public

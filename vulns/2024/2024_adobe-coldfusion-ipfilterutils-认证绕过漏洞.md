@@ -3,6 +3,7 @@ title: Adobe ColdFusion IPFilterUtils 认证绕过漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: adobe
 product: Adobe ColdFusion
 published: '2024-03-21'
 poc: Not yet public

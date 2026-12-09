@@ -3,6 +3,7 @@ title: 短剧影视小程序前台 /api/Index.php 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: 短剧影视小程序前台
 published: '2024-10-25'
 poc: Not yet public

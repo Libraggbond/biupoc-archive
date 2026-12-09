@@ -3,6 +3,7 @@ title: '3cx-config: 3CX Config - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: 3CX Config
 published: '2025-08-01'
 poc: Public

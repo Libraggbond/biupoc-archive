@@ -3,6 +3,7 @@ title: Microsoft PowerPoint无效'PersistDirectoryEntry'记录远程代码执行
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: microsoft
 product: Microsoft PowerPoint
 published: '2011-04-14'
 poc: Not yet public

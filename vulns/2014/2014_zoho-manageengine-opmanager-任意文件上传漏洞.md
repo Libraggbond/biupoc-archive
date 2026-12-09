@@ -3,6 +3,7 @@ title: ZOHO ManageEngine OpManager 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: Gin
 published: '2014-12-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hikvision-files-upload: Hikvision Files Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: Hikvision Files Upload
 published: '2025-09-01'
 poc: Not yet public

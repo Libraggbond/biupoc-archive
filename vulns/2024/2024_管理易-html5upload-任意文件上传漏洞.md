@@ -3,6 +3,7 @@ title: 管理易 Html5Upload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Html5Upload
 published: '2024-09-29'
 poc: Not yet public

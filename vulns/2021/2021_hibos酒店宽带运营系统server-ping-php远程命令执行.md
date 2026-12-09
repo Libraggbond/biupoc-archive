@@ -3,6 +3,7 @@ title: HIBOS酒店宽带运营系统server_ping.php远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: HIBOS酒店宽带运营系统
 published: '2021-07-15'
 poc: Not yet public

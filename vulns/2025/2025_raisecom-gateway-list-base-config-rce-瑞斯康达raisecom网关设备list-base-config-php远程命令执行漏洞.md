@@ -3,6 +3,7 @@ title: 'raisecom-gateway-list-base-config-rce: 瑞斯康达RAISECOM网关设备l
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RAISECOM
 published: '2025-08-01'
 poc: Public

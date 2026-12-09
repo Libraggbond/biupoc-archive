@@ -3,6 +3,7 @@ title: 东胜物流软件 UpdateCustomMainfast XXE漏洞
 cve: ''
 severity: 高危
 type: XML 外部实体注入
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2025-09-26'
 poc: Not yet public

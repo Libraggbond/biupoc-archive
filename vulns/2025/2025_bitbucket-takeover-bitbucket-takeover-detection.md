@@ -3,6 +3,7 @@ title: 'bitbucket-takeover: Bitbucket Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: Bitbucket
 published: '2025-08-01'
 poc: Public

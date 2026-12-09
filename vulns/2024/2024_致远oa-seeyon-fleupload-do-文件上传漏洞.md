@@ -3,6 +3,7 @@ title: 致远OA /seeyon/fleUpload.do 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 致远
 product: 致远OA
 published: '2024-12-06'
 poc: Not yet public

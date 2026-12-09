@@ -3,6 +3,7 @@ title: 上海小羚羊软件股份有限公司小羚羊ERP系统downloadView存�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: ''
 published: '2026-09-03'
 poc: Not yet public

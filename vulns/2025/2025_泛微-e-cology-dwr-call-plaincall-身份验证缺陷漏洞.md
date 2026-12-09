@@ -3,6 +3,7 @@ title: 泛微 E-Cology /dwr/call/plaincall/ 身份验证缺陷漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微E-Cology
 published: '2025-10-11'
 poc: Not yet public

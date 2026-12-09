@@ -3,6 +3,7 @@ title: 禅道 zahost-create.html 存在命令执行漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证,SQL注入
+vendor: 禅道
 product: 禅道zahost
 published: '2025-09-01'
 poc: Not yet public

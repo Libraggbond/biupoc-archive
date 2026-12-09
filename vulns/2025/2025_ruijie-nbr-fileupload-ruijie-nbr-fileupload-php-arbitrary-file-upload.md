@@ -3,6 +3,7 @@ title: 'ruijie-nbr-fileupload: Ruijie NBR fileupload.php - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: Ruijie NBR
 published: '2025-08-01'
 poc: Public

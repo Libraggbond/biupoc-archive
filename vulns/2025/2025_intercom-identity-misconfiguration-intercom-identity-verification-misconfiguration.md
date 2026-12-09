@@ -3,6 +3,7 @@ title: 'intercom-identity-misconfiguration: Intercom Identity Verification Misco
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Intercom Identity
 published: '2025-08-01'
 poc: Public

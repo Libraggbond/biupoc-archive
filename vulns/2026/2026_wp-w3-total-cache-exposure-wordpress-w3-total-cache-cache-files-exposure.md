@@ -3,6 +3,7 @@ title: 'wp-w3-total-cache-exposure: WordPress W3 Total Cache - Cache Files Expos
 cve: ''
 severity: 高危
 type: ''
+vendor: boldgrid
 product: WordPress W3 Total Cache
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 九佳易 /Service/Ajax_XT.ashx PicSord SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 九佳易
 published: '2026-03-09'
 poc: Not yet public

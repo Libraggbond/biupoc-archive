@@ -3,6 +3,7 @@ title: Ueditor编辑器 DOTNET版本 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: baidu
 product: UEditor
 published: '2021-03-11'
 poc: Not yet public

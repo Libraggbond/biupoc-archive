@@ -3,6 +3,7 @@ title: ASUS Download Master - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS Download Master
 published: ''
 poc: Not yet public

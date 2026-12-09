@@ -3,6 +3,7 @@ title: Openfire 多个路径存在跨站脚本漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: igniterealtime
 product: Openfire
 published: '2020-01-09'
 poc: Not yet public

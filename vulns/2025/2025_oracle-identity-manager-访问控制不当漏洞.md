@@ -3,6 +3,7 @@ title: Oracle Identity Manager 访问控制不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: oracle
 product: Oracle Identity Manager
 published: '2025-11-24'
 poc: Not yet public

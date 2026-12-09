@@ -3,6 +3,7 @@ title: LotWan广域网优化系统enable_tool_debug-代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: LotWan广域网优化系统
 published: '2022-01-18'
 poc: Not yet public

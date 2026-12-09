@@ -3,6 +3,7 @@ title: NodeBB 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 路径遍历
+vendor: nodebb
 product: NodeBB
 published: '2023-07-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友TurboCRM /ajax/getemaildata.php 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友TurboCRM
 published: '2023-08-13'
 poc: Not yet public

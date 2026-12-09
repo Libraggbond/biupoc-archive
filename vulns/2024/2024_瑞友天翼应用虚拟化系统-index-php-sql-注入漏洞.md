@@ -3,6 +3,7 @@ title: 瑞友天翼应用虚拟化系统 /index.php SQL 注入漏洞
 cve: ''
 severity: 严重
 type: 文件上传,SQL注入
+vendor: 瑞友天翼
 product: 瑞友天翼应用虚拟化系统
 published: '2024-07-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 万户OA /wf_printnum.jsp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2024-04-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: MasterIPCAM01摄像头默认账户密码
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: MasterIPCAM01
 published: '2021-01-19'
 poc: Not yet public

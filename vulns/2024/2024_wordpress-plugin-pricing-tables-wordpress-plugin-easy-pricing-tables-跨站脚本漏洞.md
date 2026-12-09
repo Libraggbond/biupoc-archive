@@ -3,6 +3,7 @@ title: WordPress plugin Pricing Tables WordPress Plugin – Easy Pricing Tables 
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2024-11-01'
 poc: Not yet public

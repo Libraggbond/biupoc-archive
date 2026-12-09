@@ -3,6 +3,7 @@ title: SourceCodester Web-based Pharmacy Product Management System 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: SourceCodester Web-based Pharmacy Product Management System
 published: '2025-04-10'
 poc: Not yet public

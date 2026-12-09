@@ -3,6 +3,7 @@ title: 'gcloud-logs-router-cmek-not-enabled: Logs Router Encryption with Custome
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud logs router cmek not enabled
 published: '2025-08-01'
 poc: Public

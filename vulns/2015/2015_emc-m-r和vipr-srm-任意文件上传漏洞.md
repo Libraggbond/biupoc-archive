@@ -3,6 +3,7 @@ title: EMC M&R和ViPR SRM 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: EMC ViPR SRM
 published: '2015-01-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Sharp多功能打印机 installed_emanual_down.html 任意文件读取漏
 cve: ''
 severity: 高危
 type: 文件读取,HW-2024
+vendor: ''
 product: Sharp多功能打印机
 published: '2024-08-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 畅捷通 T+ TestConnnect 服务端请求伪造漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: 用友
 product: 畅捷通T+
 published: '2024-07-29'
 poc: Not yet public

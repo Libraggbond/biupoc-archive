@@ -3,6 +3,7 @@ title: 'limesurvey-default-login: LimeSurvey - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: limesurvey
 product: LimeSurvey
 published: '2026-04-09'
 poc: Public

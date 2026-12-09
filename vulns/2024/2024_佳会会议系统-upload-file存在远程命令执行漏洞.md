@@ -3,6 +3,7 @@ title: 佳会会议系统 upload_file存在远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 佳会会议系统
 published: '2024-04-09'
 poc: Not yet public

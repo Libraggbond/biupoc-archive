@@ -3,6 +3,7 @@ title: Ivanti Endpoint Manager 权限管理不当漏洞
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: ivanti
 product: Ivanti Endpoint Manager
 published: '2026-02-25'
 poc: Not yet public

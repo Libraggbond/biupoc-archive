@@ -3,6 +3,7 @@ title: 'eqccd-oa-mod-ajax-sqli: 全程云OA SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全程云OA
 published: '2025-08-01'
 poc: Public

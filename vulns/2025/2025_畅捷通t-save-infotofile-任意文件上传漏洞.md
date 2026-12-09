@@ -3,6 +3,7 @@ title: 畅捷通T+ Save*InfoToFile 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 畅捷通T+
 published: '2025-07-02 11:18:30'
 poc: Not yet public

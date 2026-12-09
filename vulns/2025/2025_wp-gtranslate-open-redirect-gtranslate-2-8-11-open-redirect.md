@@ -3,6 +3,7 @@ title: 'wp-gtranslate-open-redirect: GTranslate < 2.8.11 - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: gtranslate
 product: GTranslate
 published: '2025-08-01'
 poc: Public

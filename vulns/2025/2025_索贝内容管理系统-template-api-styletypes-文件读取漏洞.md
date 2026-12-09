@@ -3,6 +3,7 @@ title: 索贝内容管理系统 /template/api/styleTypes 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 索贝
 product: 索贝内容管理系统
 published: '2025-07-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Nginx ngx_http_range_filter_module整数溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: nginx
 product: Gin
 published: '2024-06-21'
 poc: Not yet public

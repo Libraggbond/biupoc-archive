@@ -3,6 +3,7 @@ title: POS Codekop v2.0 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: codekop
 product: POS Codekop v2.0
 published: '2024-03-14'
 poc: Not yet public

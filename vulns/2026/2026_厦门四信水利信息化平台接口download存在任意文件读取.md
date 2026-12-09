@@ -3,6 +3,7 @@ title: 厦门四信水利信息化平台接口download存在任意文件读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 厦门四信水利信息化平台
 published: '2026-05-29'
 poc: Not yet public

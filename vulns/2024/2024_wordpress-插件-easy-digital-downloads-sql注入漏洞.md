@@ -3,6 +3,7 @@ title: WordPress 插件 Easy Digital Downloads SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: awesomemotive
 product: Easy Digital Downloads
 published: '2024-02-07'
 poc: Not yet public

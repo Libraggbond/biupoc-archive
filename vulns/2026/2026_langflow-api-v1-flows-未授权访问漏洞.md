@@ -3,6 +3,7 @@ title: Langflow /api/v1/flows/ 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: langflow
 product: ''
 published: '2026-09-29'
 poc: Public

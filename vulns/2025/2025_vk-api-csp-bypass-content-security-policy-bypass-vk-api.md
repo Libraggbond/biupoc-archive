@@ -3,6 +3,7 @@ title: 'vk-api-csp-bypass: Content-Security-Policy Bypass - VK API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: VK API
 published: '2025-08-01'
 poc: Public

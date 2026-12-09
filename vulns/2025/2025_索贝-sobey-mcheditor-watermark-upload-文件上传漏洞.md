@@ -3,6 +3,7 @@ title: 索贝 /sobey-mchEditor/watermark/upload 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,AI,HW-2025
+vendor: 索贝
 product: 索贝
 published: '2025-07-08'
 poc: Not yet public

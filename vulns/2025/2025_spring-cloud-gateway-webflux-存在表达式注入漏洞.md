@@ -3,6 +3,7 @@ title: Spring Cloud Gateway WebFlux 存在表达式注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: spring
 product: Spring Cloud Gateway WebFlux
 published: '2025-09-22'
 poc: Not yet public

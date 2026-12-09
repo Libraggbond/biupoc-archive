@@ -3,6 +3,7 @@ title: WordPress ‘Kish Guest Posting’ 插件 ‘uploadify.php’ 任意文�
 cve: ''
 severity: 中危
 type: 其他
+vendor: wordpress
 product: WordPress
 published: '2012-10-09'
 poc: Not yet public

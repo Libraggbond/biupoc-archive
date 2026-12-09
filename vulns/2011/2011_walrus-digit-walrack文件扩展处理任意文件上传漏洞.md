@@ -3,6 +3,7 @@ title: Walrus_Digit WalRack文件扩展处理任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: WalrusDigit WalRack
 published: '2011-06-01'
 poc: Not yet public

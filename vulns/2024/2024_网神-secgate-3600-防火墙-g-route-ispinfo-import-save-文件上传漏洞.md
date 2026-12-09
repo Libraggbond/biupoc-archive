@@ -3,6 +3,7 @@ title: 网神 SecGate 3600 防火墙 /?g=route_ispinfo_import_save 文件上传�
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 网神SecGate 3600
 published: '2024-12-06'
 poc: Not yet public

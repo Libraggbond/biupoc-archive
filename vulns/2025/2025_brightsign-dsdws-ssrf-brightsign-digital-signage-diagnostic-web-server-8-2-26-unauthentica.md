@@ -3,6 +3,7 @@ title: 'brightsign-dsdws-ssrf: BrightSign Digital Signage Diagnostic Web Server 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: BrightSign Digital Signage Diagnostic Web Server 8.2.26
 published: '2025-08-01'
 poc: Public

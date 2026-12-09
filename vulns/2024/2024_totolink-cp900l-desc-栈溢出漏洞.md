@@ -3,6 +3,7 @@ title: TOTOLINK CP900L desc 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: totolink
 product: TOTOLINK CP900L
 published: '2024-07-04'
 poc: Not yet public

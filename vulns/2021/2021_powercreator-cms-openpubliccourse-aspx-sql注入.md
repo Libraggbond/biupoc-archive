@@ -3,6 +3,7 @@ title: PowerCreator CMS OpenPublicCourse.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: PowerCreator CMS
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: VMware Horizon 存在 Log4j 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: vmware
 product: VMware Horizon
 published: '2024-02-26 18:21:10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 旭聊科技 Sunnet eHRD 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: Sunnet eHRD
 published: '2021-12-01'
 poc: Not yet public

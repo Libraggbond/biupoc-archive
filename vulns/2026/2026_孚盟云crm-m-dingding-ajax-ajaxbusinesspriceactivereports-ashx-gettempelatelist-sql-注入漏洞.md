@@ -3,6 +3,7 @@ title: 孚盟云CRM /m/Dingding/Ajax/AjaxBusinessPriceActiveReports.ashx GetTemp
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-03-09'
 poc: Public

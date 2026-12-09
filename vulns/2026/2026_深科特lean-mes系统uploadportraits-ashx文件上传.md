@@ -3,6 +3,7 @@ title: 深科特LEAN MES系统UploadPortraits.ashx文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 深科特
 product: 深科特LEAN MES系统
 published: '2026-03-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'mingyu-xmlrpc-sock-adduser: Mingyu Operation xmlrpc.sock - User Addition
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: mingyu
 published: '2025-08-01'
 poc: Public

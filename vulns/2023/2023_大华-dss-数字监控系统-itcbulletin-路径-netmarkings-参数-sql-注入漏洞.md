@@ -3,6 +3,7 @@ title: 大华 DSS 数字监控系统 itcBulletin 路径 netMarkings 参数 SQL �
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华DSS数字监控系统
 published: '2023-09-28'
 poc: Not yet public

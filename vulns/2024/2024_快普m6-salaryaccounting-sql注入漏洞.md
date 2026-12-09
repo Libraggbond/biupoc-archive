@@ -3,6 +3,7 @@ title: 快普M6 SalaryAccounting SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: 快普M6
 published: '2024-07-25'
 poc: Not yet public

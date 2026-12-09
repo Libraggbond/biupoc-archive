@@ -3,6 +3,7 @@ title: Splunk Enterprise 需授权 路径遍历漏洞 可导致远程代码执�
 cve: ''
 severity: 高危
 type: 任意文件下载/读取
+vendor: splunk
 product: Splunk
 published: '2024-10-15'
 poc: Not yet public

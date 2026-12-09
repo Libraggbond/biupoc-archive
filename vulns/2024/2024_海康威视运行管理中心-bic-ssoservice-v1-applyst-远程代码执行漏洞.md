@@ -3,6 +3,7 @@ title: 海康威视运行管理中心 /bic/ssoService/v1/applyST 远程代码执
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 海康威视
 product: 海康威视
 published: '2024-12-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 亿赛通电子文档管理系统 downloadfromfile 任意文件下载漏�
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: 亿赛通电子文档管理downloadfromfile系统
 published: '2024-05-09'
 poc: Not yet public

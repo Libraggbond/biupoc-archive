@@ -3,6 +3,7 @@ title: 'npm-log-file: Publicly accessible NPM Log file'
 cve: ''
 severity: 低危
 type: ''
+vendor: npmjs
 product: npm log file
 published: '2025-08-01'
 poc: Public

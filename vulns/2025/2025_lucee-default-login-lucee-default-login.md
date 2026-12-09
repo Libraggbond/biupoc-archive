@@ -3,6 +3,7 @@ title: 'lucee-default-login: Lucee - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Lucee
 published: '2025-08-01'
 poc: Public

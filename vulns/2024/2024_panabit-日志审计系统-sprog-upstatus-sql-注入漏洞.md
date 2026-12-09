@@ -3,6 +3,7 @@ title: Panabit 日志审计系统 sprog_upstatus SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,HW-2024
+vendor: ''
 product: Panabit
 published: '2024-07-31'
 poc: Not yet public

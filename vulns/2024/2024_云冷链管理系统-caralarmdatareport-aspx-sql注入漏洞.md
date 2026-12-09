@@ -3,6 +3,7 @@ title: 云冷链管理系统 CarAlarmDataReport.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 云冷链管理系统
 published: '2024-10-22'
 poc: Not yet public

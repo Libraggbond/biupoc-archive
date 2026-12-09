@@ -3,6 +3,7 @@ title: 通达OA td_listview.php 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: 通达
 product: 通达OA
 published: '2024-02-29'
 poc: Not yet public

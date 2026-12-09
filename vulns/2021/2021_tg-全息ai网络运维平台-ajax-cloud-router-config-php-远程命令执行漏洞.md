@@ -3,6 +3,7 @@ title: TG 全息AI网络运维平台 ajax_cloud_router_config.php 远程命令�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 全息AI网络运维平台
 published: '2021-09-13'
 poc: Not yet public

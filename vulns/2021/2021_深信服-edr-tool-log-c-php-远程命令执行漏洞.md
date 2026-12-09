@@ -3,6 +3,7 @@ title: 深信服-EDR /tool/log/c.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 深信服
 product: 深信服EDR
 published: '2021-07-07'
 poc: Not yet public

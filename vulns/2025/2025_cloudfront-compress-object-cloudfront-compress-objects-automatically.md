@@ -3,6 +3,7 @@ title: 'cloudfront-compress-object: CloudFront Compress Objects Automatically'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: CloudFront
 published: '2025-08-01'
 poc: Public

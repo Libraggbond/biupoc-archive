@@ -3,6 +3,7 @@ title: Flowise /api/v1/openai-assistants-file/download 存在路径遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: flowiseai
 product: Flowise
 published: '2025-09-16'
 poc: Not yet public

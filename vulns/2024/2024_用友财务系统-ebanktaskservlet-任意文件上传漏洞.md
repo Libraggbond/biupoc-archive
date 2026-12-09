@@ -3,6 +3,7 @@ title: 用友财务系统 EBankTaskServlet 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 用友
 product: 用友财务系统
 published: '2024-07-18'
 poc: Not yet public

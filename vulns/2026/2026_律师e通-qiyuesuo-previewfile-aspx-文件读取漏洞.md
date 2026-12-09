@@ -3,6 +3,7 @@ title: 律师e通 /qiyuesuo/PreviewFile.aspx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 律师e通
 published: '2026-04-30'
 poc: Public

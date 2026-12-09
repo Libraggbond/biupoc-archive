@@ -3,6 +3,7 @@ title: 上讯信息运维管理审计系统 /api/imo.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行,HW-2025
+vendor: ''
 product: 上讯信息运维管理审计系统
 published: '2025-07-23'
 poc: Public

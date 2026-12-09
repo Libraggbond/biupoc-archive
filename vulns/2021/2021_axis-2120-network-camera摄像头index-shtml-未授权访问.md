@@ -3,6 +3,7 @@ title: AXIS 2120 Network Camera摄像头index.shtml-未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: AXIS 2120 Network Camera
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'CNVD-C-2023-76801: UFIDA NC uapjs - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: UFIDA NC uapjs
 published: '2025-08-01'
 poc: Public

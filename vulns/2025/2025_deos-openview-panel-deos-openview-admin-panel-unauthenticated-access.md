@@ -3,6 +3,7 @@ title: 'deos-openview-panel: DEOS OPENview Admin Panel Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: deos-openview-panel
 published: '2025-08-01'
 poc: Public

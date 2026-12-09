@@ -3,6 +3,7 @@ title: WordPress博客平台get_album_item.php文件size参数-文件包含漏�
 cve: ''
 severity: 中危
 type: 本地文件包含
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

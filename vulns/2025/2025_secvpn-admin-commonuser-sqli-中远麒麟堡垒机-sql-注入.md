@@ -3,6 +3,7 @@ title: 'secvpn-admin-commonuser-sqli: 中远麒麟堡垒机 SQL 注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: secvpn admin commonuser中远麒麟堡垒机
 published: '2025-08-01'
 poc: Public

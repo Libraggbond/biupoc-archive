@@ -3,6 +3,7 @@ title: 'druid-default-login: Alibaba Druid Monitor Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: 阿里云
 product: Alibaba Druid Monitor
 published: '2025-08-01'
 poc: Public

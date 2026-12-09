@@ -3,6 +3,7 @@ title: 'laravel-terminal-exposure: Laravel Terminal - Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: Laravel Terminal
 published: '2026-01-24'
 poc: Public

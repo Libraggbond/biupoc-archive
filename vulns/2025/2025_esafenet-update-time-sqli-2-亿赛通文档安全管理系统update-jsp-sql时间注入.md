@@ -3,6 +3,7 @@ title: 'esafenet-update-time-sqli-2: 亿赛通文档安全管理系统update.jsp
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亿赛通文档安全管理系统
 published: '2025-08-01'
 poc: Public

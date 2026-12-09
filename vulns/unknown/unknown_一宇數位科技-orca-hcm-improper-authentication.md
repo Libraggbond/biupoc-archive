@@ -3,6 +3,7 @@ title: 一宇數位科技 Orca HCM - Improper Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 一宇數位科技Orca HCM
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'zendesk-takeover: Zendesk Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Zendesk
 published: '2025-08-01'
 poc: Public

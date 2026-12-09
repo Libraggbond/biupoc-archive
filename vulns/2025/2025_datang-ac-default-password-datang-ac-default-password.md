@@ -3,6 +3,7 @@ title: 'datang-ac-default-password: Datang AC Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: datang
 published: '2025-08-01'
 poc: Public

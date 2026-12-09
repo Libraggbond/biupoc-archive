@@ -3,6 +3,7 @@ title: 'symfony-rce: Symfony _fragment - Default Key RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: sensiolabs
 product: symfony
 published: '2025-08-01'
 poc: Public

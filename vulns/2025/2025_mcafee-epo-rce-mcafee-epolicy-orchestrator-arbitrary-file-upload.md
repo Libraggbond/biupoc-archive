@@ -3,6 +3,7 @@ title: 'mcafee-epo-rce: McAfee ePolicy Orchestrator - Arbitrary File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: mcafee
 product: McAfee ePolicy Orchestrator
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Hadoop集群管理平台Ambari-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Hadoop集群管理平台Ambari
 published: '2021-01-19'
 poc: Not yet public

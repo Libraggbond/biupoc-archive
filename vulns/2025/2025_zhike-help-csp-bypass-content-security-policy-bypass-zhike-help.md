@@ -3,6 +3,7 @@ title: 'zhike-help-csp-bypass: Content-Security-Policy Bypass - Zhike Help'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Zhike Help
 published: '2025-08-01'
 poc: Public

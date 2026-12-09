@@ -3,6 +3,7 @@ title: 西部数据 NAS modUserName存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令注入,鉴权绕过
+vendor: ''
 product: Western Data NAS
 published: '2025-05-20'
 poc: Not yet public

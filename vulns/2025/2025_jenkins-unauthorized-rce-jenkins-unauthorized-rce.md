@@ -3,6 +3,7 @@ title: 'jenkins-unauthorized-rce: Jenkins unauthorized rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: jenkins
 product: Jenkins
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 誉龙数字执法记录仪管理平台 /index.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: 誉龙数字执法记录仪管理平台
 published: '2024-10-12'
 poc: Not yet public

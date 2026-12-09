@@ -3,6 +3,7 @@ title: 'k8s-etcd-cafile-set: Ensure etcd-cafile argument set'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s etcd
 published: '2025-08-01'
 poc: Public

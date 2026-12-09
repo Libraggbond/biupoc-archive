@@ -3,6 +3,7 @@ title: 用友U9cloud /CS/Office/AutoUpdates/back/PatchFile.asmx 文件写入
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: microsoft
 product: 用友U9
 published: '2023-10-23'
 poc: Not yet public

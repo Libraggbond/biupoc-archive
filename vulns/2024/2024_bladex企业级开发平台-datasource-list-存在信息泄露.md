@@ -3,6 +3,7 @@ title: BladeX企业级开发平台 datasource/list 存在信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: BladeX企业级开发平台
 published: '2024-09-06'
 poc: Not yet public

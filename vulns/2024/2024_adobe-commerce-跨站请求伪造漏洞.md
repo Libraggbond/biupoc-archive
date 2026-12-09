@@ -3,6 +3,7 @@ title: Adobe Commerce 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: adobe
 product: Adobe Commerce
 published: '2024-08-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'aspcms-commentlist-sql-injection: AspCMS commentList.asp SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AspCMS
 published: '2025-08-01'
 poc: Public

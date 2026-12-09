@@ -3,6 +3,7 @@ title: 'jira-https-mode-open-redirect: JIRA in HTTPS mode - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: atlassian
 product: JIRA
 published: '2026-01-08'
 poc: Public

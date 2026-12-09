@@ -3,6 +3,7 @@ title: Selea Targa IP OCR-ANPR 摄像头远程存储 XSS
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: Selea Targa
 published: '2021-09-24'
 poc: Not yet public

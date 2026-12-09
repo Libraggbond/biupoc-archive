@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 /trwfe/login.jsp/..;/thirdSystemConfig/findSingC
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 天锐绿盾
 product: 天锐绿盾
 published: '2026-07-24'
 poc: Not yet public

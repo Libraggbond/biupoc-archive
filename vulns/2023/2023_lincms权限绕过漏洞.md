@@ -3,6 +3,7 @@ title: LinCMS权限绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: LinCMS
 published: '2023-05-29'
 poc: Not yet public

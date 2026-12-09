@@ -3,6 +3,7 @@ title: OpenWrt Attended SysUpgrade 命令注入漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: OpenWrt
 published: '2024-12-10'
 poc: Not yet public

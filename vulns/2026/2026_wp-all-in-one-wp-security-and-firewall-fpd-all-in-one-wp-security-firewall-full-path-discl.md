@@ -3,6 +3,7 @@ title: 'wp-all-in-one-wp-security-and-firewall-fpd: All In One WP Security & Fir
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: All In One WP Security & Firewall
 published: '2026-01-08'
 poc: Public

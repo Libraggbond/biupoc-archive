@@ -3,6 +3,7 @@ title: phpMyAdmin远程代码执行漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: php
 product: PHP
 published: '2011-08-02'
 poc: Not yet public

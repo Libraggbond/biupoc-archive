@@ -3,6 +3,7 @@ title: 东方通TongWeb 存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 东方通
 product: 东方通TongWeb
 published: '2024-04-23 16:42:36'
 poc: Not yet public

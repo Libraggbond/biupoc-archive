@@ -3,6 +3,7 @@ title: 关于NC系统psnImage的sql注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: psnImage
 published: '2024-08-08'
 poc: Not yet public

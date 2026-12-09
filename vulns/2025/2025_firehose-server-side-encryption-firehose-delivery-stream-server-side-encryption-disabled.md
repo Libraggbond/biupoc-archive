@@ -3,6 +3,7 @@ title: 'firehose-server-side-encryption: Firehose Delivery Stream Server-Side En
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: firehose-server-side-encryption
 published: '2025-08-01'
 poc: Public

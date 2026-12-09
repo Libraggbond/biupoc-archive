@@ -3,6 +3,7 @@ title: 'shutdown-without-logon: Shutdown Without Logon Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Shutdown Without Logon
 published: '2025-08-01'
 poc: Public

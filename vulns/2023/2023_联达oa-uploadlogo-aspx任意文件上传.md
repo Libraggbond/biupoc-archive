@@ -3,6 +3,7 @@ title: 联达OA uploadLogo.aspx任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 联达OA
 published: '2023-11-07'
 poc: Public

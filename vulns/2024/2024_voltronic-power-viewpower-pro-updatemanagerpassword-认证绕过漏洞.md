@@ -3,6 +3,7 @@ title: Voltronic Power ViewPower Pro updateManagerPassword 认证绕过漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: Voltronic Power ViewPower Pro
 published: '2024-04-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 东方通TongWeb应用服务器 运维用户默认口令&后台任意文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 东方通
 product: 东方通TongWeb应用服务器
 published: '2024-04-08'
 poc: Not yet public

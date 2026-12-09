@@ -3,6 +3,7 @@ title: 'tplink-wR940n-default-login: TP-Link Wireless N Router WR940N - Default-
 cve: ''
 severity: 高危
 type: ''
+vendor: tp-link
 product: tplink-wR940n-default-login
 published: '2025-08-01'
 poc: Public

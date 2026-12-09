@@ -3,6 +3,7 @@ title: Joomla CCNewsLetter 组件sbid参数存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: joomla
 product: Joomla
 published: '2023-03-14'
 poc: Not yet public

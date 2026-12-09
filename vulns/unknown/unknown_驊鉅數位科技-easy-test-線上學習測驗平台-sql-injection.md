@@ -3,6 +3,7 @@ title: 驊鉅數位科技 Easy test 線上學習測驗平台 - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 驊鉅數位科技Easy test線上學習測驗平台
 published: ''
 poc: Not yet public

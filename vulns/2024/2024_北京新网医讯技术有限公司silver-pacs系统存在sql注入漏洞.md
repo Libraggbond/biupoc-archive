@@ -3,6 +3,7 @@ title: 北京新网医讯技术有限公司Silver PACS系统存在SQL注入漏�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Silver PACS
 published: '2024-03-16'
 poc: Not yet public

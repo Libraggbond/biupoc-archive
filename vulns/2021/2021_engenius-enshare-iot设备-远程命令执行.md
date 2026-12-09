@@ -3,6 +3,7 @@ title: EnGenius EnShare IoT设备-远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: EnGenius EnShare
 published: '2021-12-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'telecom-gateway-default-login: Telecom Gateway - Default Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Telecom Gateway
 published: '2025-08-01'
 poc: Public

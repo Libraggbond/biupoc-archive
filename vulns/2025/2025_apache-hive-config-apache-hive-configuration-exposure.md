@@ -3,6 +3,7 @@ title: 'apache-hive-config: Apache Hive Configuration - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Hive Config
 published: '2025-12-02'
 poc: Public

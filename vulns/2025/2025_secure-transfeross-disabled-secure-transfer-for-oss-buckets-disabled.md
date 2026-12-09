@@ -3,6 +3,7 @@ title: 'secure-transfeross-disabled: Secure Transfer for OSS Buckets - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Secure Transfer for OSS Buckets
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'pgsql-extensions-rce: PostgreSQL 8.1 Extensions - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: PostgreSQL 8.1
 published: '2025-08-01'
 poc: Public

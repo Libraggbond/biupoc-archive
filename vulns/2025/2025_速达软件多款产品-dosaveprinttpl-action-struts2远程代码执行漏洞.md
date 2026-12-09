@@ -3,6 +3,7 @@ title: 速达软件多款产品 doSavePrintTpl.action Struts2远程代码执行�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 速达软件
 published: '2025-05-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 叙简ICOOPER 管理系统存在信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 叙简ICOOPER管理系统
 published: '2025-01-06'
 poc: Not yet public

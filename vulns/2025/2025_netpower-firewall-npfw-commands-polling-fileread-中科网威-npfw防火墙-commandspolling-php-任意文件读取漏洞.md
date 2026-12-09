@@ -3,6 +3,7 @@ title: 'netpower-firewall-npfw-commands-polling-fileread: 中科网威 NPFW防�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: netpower firewall npfw
 published: '2025-08-01'
 poc: Public

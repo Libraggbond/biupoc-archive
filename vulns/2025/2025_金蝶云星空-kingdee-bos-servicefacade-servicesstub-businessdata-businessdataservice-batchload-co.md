@@ -3,6 +3,7 @@ title: 金蝶云星空 /kingdee.BOS.ServiceFacade.ServicesStub.BusinessData.Busi
 cve: ''
 severity: 严重
 type: 代码执行,HW-2025
+vendor: 金蝶
 product: 金蝶云星空
 published: '2025-07-14'
 poc: Not yet public

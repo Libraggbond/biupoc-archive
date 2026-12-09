@@ -3,6 +3,7 @@ title: 'nagios-status-page: Nagios Current Status Page - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: nagios
 product: Nagios
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'sendgrid-env: SendGrid Env File Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: sendgrid
 product: sendgrid-env
 published: '2025-08-01'
 poc: Public

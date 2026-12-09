@@ -3,6 +3,7 @@ title: 关于NC Portal端MtAppTimeLineAction接口存在SQL注入漏洞修复通
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NC Portal
 published: '2025-07-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FFmpeg RealMedia文件解析堆内存破坏远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: FFmpeg RealMedia
 published: '2011-05-21'
 poc: Not yet public

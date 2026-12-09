@@ -3,6 +3,7 @@ title: 飞鱼星上网行为管理系统send_order.cgi远程命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 飞鱼星上网行为管理系统
 published: '2024-05-31'
 poc: Not yet public

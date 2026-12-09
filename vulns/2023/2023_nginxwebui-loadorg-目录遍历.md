@@ -3,6 +3,7 @@ title: nginxWebUI loadOrg 目录遍历
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: Gin
 published: '2023-11-08'
 poc: Not yet public

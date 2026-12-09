@@ -3,6 +3,7 @@ title: 用友KSOA PreviewKPQT sql注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 用友
 product: 用友KSOAPreview
 published: '2024-07-26'
 poc: Not yet public

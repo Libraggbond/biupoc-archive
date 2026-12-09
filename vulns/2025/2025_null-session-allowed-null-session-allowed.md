@@ -3,6 +3,7 @@ title: 'null-session-allowed: Null Session Allowed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Null Session Allowed
 published: '2025-08-01'
 poc: Public

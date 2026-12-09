@@ -3,6 +3,7 @@ title: 'fuji-xerox-default-login: Fuji Xerox ApeosPort - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: fujixerox
 product: Fuji Xerox ApeosPort
 published: '2025-08-01'
 poc: Public

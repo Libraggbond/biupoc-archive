@@ -3,6 +3,7 @@ title: 'custom-ram-policy-admin-priv: Custom RAM Policies With Full Administrati
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Custom RAM Policies
 published: '2025-08-01'
 poc: Public

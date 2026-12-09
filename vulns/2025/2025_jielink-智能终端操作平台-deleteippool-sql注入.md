@@ -3,6 +3,7 @@ title: JieLink+智能终端操作平台 DeleteIpPool SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: JieLink+智能终端操作平台
 published: '2025-07-14'
 poc: Not yet public

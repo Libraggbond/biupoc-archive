@@ -3,6 +3,7 @@ title: 锐捷_/ddi/server/fileuoload.php任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 锐捷
 product: 锐捷
 published: '2021-01-19'
 poc: Not yet public

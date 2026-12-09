@@ -3,6 +3,7 @@ title: 'aem-felix-console: Adobe Experience Manager Felix Console - Default Logi
 cve: ''
 severity: 高危
 type: ''
+vendor: adobe
 product: AEM Felix Console
 published: '2025-08-01'
 poc: Public

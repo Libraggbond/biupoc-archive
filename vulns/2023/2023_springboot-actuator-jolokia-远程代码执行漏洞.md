@@ -3,6 +3,7 @@ title: SpringBoot Actuator Jolokia 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: spring-boot-actuator-logview_project
 product: Spring Boot Actuator
 published: '2023-08-01'
 poc: Not yet public

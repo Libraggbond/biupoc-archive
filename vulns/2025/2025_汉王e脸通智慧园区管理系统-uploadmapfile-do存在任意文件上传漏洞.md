@@ -3,6 +3,7 @@ title: 汉王e脸通智慧园区管理系统 uploadMapFile.do存在任意文件�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 汉王
 product: 汉王e脸通智慧园区管理系统
 published: '2025-05-14'
 poc: Not yet public

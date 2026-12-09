@@ -3,6 +3,7 @@ title: 致远OA 帆软组件 ReportServer 路径存在目录遍历
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2022-08-18'
 poc: Not yet public

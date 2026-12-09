@@ -3,6 +3,7 @@ title: 'wp-phpfreechat-xss: WordPress PHPFreeChat 0.2.8 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress PHPFreeChat
 published: '2025-08-01'
 poc: Public

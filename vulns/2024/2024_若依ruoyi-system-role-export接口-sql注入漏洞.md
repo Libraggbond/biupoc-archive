@@ -3,6 +3,7 @@ title: 若依RuoYi /system/role/export接口 SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ruoyi
 product: 若依RuoYi
 published: '2024-05-07'
 poc: Not yet public

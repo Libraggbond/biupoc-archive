@@ -3,6 +3,7 @@ title: Apabi数字资源平台系统netlinkhandler.asp-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Apabi数字资源平台系统
 published: '2021-01-19'
 poc: Not yet public

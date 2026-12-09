@@ -3,6 +3,7 @@ title: Tenda W15E SetPortMapping 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda W15E
 published: '2024-07-04'
 poc: Not yet public

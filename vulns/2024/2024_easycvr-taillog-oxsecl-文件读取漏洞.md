@@ -3,6 +3,7 @@ title: EasyCVR /taillog/oxsecl/ 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: EasyCVR
 published: '2024-12-13'
 poc: Not yet public

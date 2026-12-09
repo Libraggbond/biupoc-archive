@@ -3,6 +3,7 @@ title: 通达OA api.ali.php 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 通达
 product: 通达OA
 published: '2024-04-25'
 poc: Not yet public

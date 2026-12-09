@@ -3,6 +3,7 @@ title: 'codemeter-webadmin: CodeMeter Webadmin Dashboard'
 cve: ''
 severity: 低危
 type: ''
+vendor: wibu
 product: codemeter-webadmin
 published: '2025-08-01'
 poc: Public

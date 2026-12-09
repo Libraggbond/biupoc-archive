@@ -3,6 +3,7 @@ title: 数字通/mobile/document/updateparase存在sql注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 数字通
 published: '2024-08-02'
 poc: Not yet public

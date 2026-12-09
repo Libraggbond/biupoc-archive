@@ -3,6 +3,7 @@ title: 'bohuawanglong-users-xml-password-leak: 博华网龙防火墙 users.xml �
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 博华网龙防火墙
 published: '2025-08-01'
 poc: Public

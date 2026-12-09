@@ -3,6 +3,7 @@ title: Kalptaru_Infotech Star Articles 'user.modify.profile.php' 任意文件上
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Kalptaru Infotech
 published: '2009-08-25'
 poc: Not yet public

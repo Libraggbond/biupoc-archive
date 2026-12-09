@@ -3,6 +3,7 @@ title: 'ws-ftp-ini: WS FTP File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ipswitch
 product: ws-ftp-ini
 published: '2025-08-01'
 poc: Public

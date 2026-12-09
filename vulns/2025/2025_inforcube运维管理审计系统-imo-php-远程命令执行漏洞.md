@@ -3,6 +3,7 @@ title: InforCube运维管理审计系统 imo.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: InforCube运维管理审计系统
 published: '2025-05-27 14:34:06'
 poc: Public

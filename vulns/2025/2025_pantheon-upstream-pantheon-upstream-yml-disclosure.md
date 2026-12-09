@@ -3,6 +3,7 @@ title: 'pantheon-upstream: Pantheon upstream.yml Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: pantheon-upstream
 published: '2025-08-01'
 poc: Public

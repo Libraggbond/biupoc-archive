@@ -3,6 +3,7 @@ title: NocoDB /download/ 文件读取漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: nocodb
 product: NocoDB
 published: '2024-04-30'
 poc: Not yet public

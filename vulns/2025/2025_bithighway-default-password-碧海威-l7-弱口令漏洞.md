@@ -3,6 +3,7 @@ title: 'bithighway-default-password: 碧海威 L7 弱口令漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 碧海威L7
 published: '2025-08-01'
 poc: Public

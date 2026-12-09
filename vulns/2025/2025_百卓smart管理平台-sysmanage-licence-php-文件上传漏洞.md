@@ -3,6 +3,7 @@ title: 百卓Smart管理平台 /sysmanage/licence.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,AI
+vendor: ''
 product: 百卓Smart管理平台
 published: '2025-06-20'
 poc: Not yet public

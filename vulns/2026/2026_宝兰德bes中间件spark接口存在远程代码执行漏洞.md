@@ -3,6 +3,7 @@ title: 宝兰德BES中间件spark接口存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码注入
+vendor: ''
 product: 宝兰德BES
 published: '2026-04-09'
 poc: Not yet public

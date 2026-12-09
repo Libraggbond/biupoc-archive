@@ -3,6 +3,7 @@ title: IBM TRIRIGA Application Platform 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: IBM TRIRIGA Application Platform
 published: '2014-10-19'
 poc: Not yet public

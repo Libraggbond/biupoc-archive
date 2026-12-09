@@ -3,6 +3,7 @@ title: 鼎游票务系统 /system/ImageViewServlet 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 鼎游票务系统
 published: '2026-06-05'
 poc: Not yet public

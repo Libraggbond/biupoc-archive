@@ -3,6 +3,7 @@ title: 四信水利信息化平台 list.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 四信水利信息化平台
 published: '2024-10-17'
 poc: Public

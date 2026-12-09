@@ -3,6 +3,7 @@ title: 'kettle-default-login: Kettle - Default Login'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Kettle
 published: '2025-08-01'
 poc: Public

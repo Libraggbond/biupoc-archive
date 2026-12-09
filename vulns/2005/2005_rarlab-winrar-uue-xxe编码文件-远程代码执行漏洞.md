@@ -3,6 +3,7 @@ title: RARLAB WinRAR UUE/XXE编码文件 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: RARLAB WinRAR
 published: '2005-10-20 18:02:00'
 poc: Not yet public

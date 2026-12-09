@@ -3,6 +3,7 @@ title: C-BOARD Moyuku 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: C-BOARD
 published: '2015-04-06'
 poc: Not yet public

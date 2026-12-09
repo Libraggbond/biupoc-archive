@@ -3,6 +3,7 @@ title: Atlassian Confluence setup-restore 认证绕过漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: atlassian
 product: Atlassian Confluence
 published: '2024-07-25'
 poc: Not yet public

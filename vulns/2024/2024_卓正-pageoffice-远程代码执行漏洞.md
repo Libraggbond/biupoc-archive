@@ -3,6 +3,7 @@ title: 卓正-PageOffice 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 卓正PageOffice
 published: '2024-12-06'
 poc: Not yet public

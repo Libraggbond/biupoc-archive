@@ -3,6 +3,7 @@ title: 'jumpserver-unauth-rce: Jumpserver Unauth RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: fit2cloud
 product: Jumpserver
 published: '2025-08-01'
 poc: Public

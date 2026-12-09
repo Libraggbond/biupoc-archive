@@ -3,6 +3,7 @@ title: TamronOS IPTV 系统 backup 任意文件下载漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: TamronOS IPTV系统
 published: '2023-05-19'
 poc: Not yet public

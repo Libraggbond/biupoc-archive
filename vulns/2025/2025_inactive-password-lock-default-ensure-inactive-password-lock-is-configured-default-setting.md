@@ -3,6 +3,7 @@ title: 'inactive-password-lock-default: Ensure Inactive Password Lock is Configu
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: inactive password lock
 published: '2025-08-01'
 poc: Public

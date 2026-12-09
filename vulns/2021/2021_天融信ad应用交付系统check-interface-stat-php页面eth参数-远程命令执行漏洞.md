@@ -3,6 +3,7 @@ title: 天融信AD应用交付系统check_interface_stat.php页面eth参数-远�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 天融信
 product: 天融信AD应用交付系统
 published: '2021-01-19'
 poc: Not yet public

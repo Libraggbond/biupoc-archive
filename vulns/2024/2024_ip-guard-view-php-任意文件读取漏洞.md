@@ -3,6 +3,7 @@ title: IP-guard view.php 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: IP-guard
 published: '2024-04-11'
 poc: Not yet public

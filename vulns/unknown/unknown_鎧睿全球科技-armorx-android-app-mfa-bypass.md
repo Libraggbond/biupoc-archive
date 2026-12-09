@@ -3,6 +3,7 @@ title: 鎧睿全球科技 ArmorX Android APP - MFA Bypass
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鎧睿全球科技ArmorX Android APP
 published: ''
 poc: Not yet public

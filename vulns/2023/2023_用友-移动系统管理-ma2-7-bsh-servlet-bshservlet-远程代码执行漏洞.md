@@ -3,6 +3,7 @@ title: 用友-移动系统管理 MA2.7 bsh.servlet.BshServlet 远程代码执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 用友
 product: 用友移动系统管理
 published: '2023-12-26'
 poc: Not yet public

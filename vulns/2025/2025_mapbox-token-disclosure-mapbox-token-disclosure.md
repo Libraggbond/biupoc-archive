@@ -3,6 +3,7 @@ title: 'mapbox-token-disclosure: Mapbox Token Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: mapbox_project
 product: Mapbox
 published: '2025-08-01'
 poc: Public

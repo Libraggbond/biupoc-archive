@@ -3,6 +3,7 @@ title: 'jamf-pro-log4j-rce: JamF Pro - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: jamf-pro
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'wordpress-menu-image-fpd: WordPress Menu Image - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2026-01-09'
 poc: Public

@@ -3,6 +3,7 @@ title: 'tp-link-wr840n-auth-bypass: TP-LINK WR840N v6 up to 0.9.1 4.16 - Imprope
 cve: ''
 severity: 高危
 type: ''
+vendor: tp-link
 product: tp-link-wr840n
 published: '2026-08-18'
 poc: Public

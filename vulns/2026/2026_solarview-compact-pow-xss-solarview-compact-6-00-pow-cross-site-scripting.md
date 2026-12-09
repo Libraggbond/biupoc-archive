@@ -3,6 +3,7 @@ title: 'solarview-compact-pow-xss: SolarView Compact 6.00 - ''pow'' Cross-Site S
 cve: ''
 severity: 高危
 type: ''
+vendor: contec
 product: SolarView Compact
 published: '2026-08-18'
 poc: Public

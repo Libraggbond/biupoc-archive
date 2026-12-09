@@ -3,6 +3,7 @@ title: Flowise /api/v1/openai-assistants-file/download 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: flowiseai
 product: Flowise
 published: '2025-09-19'
 poc: Not yet public

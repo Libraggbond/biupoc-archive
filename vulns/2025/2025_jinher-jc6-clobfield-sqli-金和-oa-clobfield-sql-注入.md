@@ -3,6 +3,7 @@ title: 'jinher-jc6-clobfield-sqli: 金和 OA clobfield SQL 注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: jinher-jc6
 published: '2025-08-01'
 poc: Public

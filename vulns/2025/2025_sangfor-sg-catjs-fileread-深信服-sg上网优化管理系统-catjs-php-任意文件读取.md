@@ -3,6 +3,7 @@ title: 'sangfor-sg-catjs-fileread: 深信服 SG上网优化管理系统 catjs.ph
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: 深信服SG
 published: '2025-08-01'
 poc: Public

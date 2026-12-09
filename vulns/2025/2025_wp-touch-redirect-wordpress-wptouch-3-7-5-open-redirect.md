@@ -3,6 +3,7 @@ title: 'wp-touch-redirect: WordPress WPtouch 3.7.5 - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: bravenewcode
 product: WordPress WPtouch
 published: '2025-08-01'
 poc: Public

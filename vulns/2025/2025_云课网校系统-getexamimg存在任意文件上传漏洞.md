@@ -3,6 +3,7 @@ title: 云课网校系统 getExamImg存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 云课网校系统
 published: '2025-06-18'
 poc: Public

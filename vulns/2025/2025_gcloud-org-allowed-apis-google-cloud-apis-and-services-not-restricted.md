@@ -3,6 +3,7 @@ title: 'gcloud-org-allowed-apis: Google Cloud APIs and Services Not Restricted'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google Cloud
 published: '2025-08-01'
 poc: Public

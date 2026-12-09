@@ -3,6 +3,7 @@ title: 京湛視訊科技｜NVR - Sensitive Data Exposure
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 京湛視訊科技NVR
 published: ''
 poc: Not yet public

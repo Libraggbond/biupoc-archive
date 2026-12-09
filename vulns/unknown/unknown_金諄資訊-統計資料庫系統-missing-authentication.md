@@ -3,6 +3,7 @@ title: 金諄資訊｜統計資料庫系統 - Missing Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 金諄資訊統計資料庫系統
 published: ''
 poc: Not yet public

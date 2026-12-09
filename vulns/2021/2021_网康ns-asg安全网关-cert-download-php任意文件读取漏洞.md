@@ -3,6 +3,7 @@ title: 网康NS-ASG安全网关 cert_download.php任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 网康
 product: 网康NS-ASG
 published: '2021-05-20'
 poc: Not yet public

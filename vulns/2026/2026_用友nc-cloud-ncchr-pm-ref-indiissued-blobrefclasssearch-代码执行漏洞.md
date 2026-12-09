@@ -3,6 +3,7 @@ title: 用友NC Cloud /ncchr/pm/ref/indiIssued/blobRefClassSearch 代码执行�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 用友
 product: 用友NC Cloud
 published: '2026-04-14'
 poc: Not yet public

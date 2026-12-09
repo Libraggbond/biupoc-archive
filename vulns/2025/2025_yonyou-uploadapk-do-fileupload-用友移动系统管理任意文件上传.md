@@ -3,6 +3,7 @@ title: 'yonyou-uploadapk-do-fileupload: 用友移动系统管理任意文件上�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友移动系统管理
 published: '2025-08-01'
 poc: Public

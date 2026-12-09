@@ -3,6 +3,7 @@ title: Cisco Smart Install 客户端-协议滥用
 cve: ''
 severity: 低危
 type: 鉴权绕过
+vendor: cisco
 product: Cisco Smart Install客户端
 published: '2021-01-19'
 poc: Not yet public

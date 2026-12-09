@@ -3,6 +3,7 @@ title: 瑞斯康达多业务智能网关vpn_template_style.php存在未授权命
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 瑞斯康达多业务智能网关
 published: '2024-10-10'
 poc: Not yet public

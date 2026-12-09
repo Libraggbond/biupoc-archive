@@ -3,6 +3,7 @@ title: 'netpower-download-php-file-read: 中科网威 下一代防火墙控制�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中科网威 下一代防火墙控制系统
 published: '2025-08-01'
 poc: Public

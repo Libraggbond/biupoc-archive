@@ -3,6 +3,7 @@ title: 'prowlarr-dashboard-unauth: Prowlarr Dashboard - Unauthenticated'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Prowlarr
 published: '2025-08-01'
 poc: Public

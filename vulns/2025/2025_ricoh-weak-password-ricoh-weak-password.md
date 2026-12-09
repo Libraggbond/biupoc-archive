@@ -3,6 +3,7 @@ title: 'ricoh-weak-password: Ricoh Weak Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ricoh
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'laravel-log-file: Laravel log file publicly accessible'
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: Laravel
 published: '2025-08-01'
 poc: Public

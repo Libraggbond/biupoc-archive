@@ -3,6 +3,7 @@ title: 广联达OA /EmailAccountOrgUserService.asmx 路径 usercode 参数存在
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 广联达
 product: 广联达OA
 published: '2023-08-04'
 poc: Not yet public

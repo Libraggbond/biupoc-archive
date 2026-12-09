@@ -3,6 +3,7 @@ title: 东胜物流软件 /Areas/Mobile/Views/Login/UserInfo.aspx SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: 东胜
 product: 东胜物流软件
 published: '2025-11-03'
 poc: Not yet public

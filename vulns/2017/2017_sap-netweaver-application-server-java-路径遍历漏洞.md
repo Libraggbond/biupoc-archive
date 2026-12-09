@@ -3,6 +3,7 @@ title: SAP NetWeaver Application Server Java 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: Java
 published: '2017-08-08'
 poc: Not yet public

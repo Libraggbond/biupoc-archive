@@ -3,6 +3,7 @@ title: Ivanti EPM 需授权 SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: Ivanti EPM
 published: '2024-09-14'
 poc: Not yet public

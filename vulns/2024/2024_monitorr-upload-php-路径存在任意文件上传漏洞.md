@@ -3,6 +3,7 @@ title: Monitorr /upload.php 路径存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: monitorr
 product: Monitorr
 published: '2024-01-23'
 poc: Not yet public

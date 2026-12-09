@@ -3,6 +3,7 @@ title: 'accent-microcomputers-lfi: Accent Microcomputers LFI'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Accent Microcomputers
 published: '2025-08-01'
 poc: Public

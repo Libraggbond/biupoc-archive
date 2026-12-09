@@ -3,6 +3,7 @@ title: MajorDoMo存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: MajorDoMo
 published: '2026-05-06'
 poc: Not yet public

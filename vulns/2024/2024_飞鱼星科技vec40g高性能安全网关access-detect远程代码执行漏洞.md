@@ -3,6 +3,7 @@ title: 飞鱼星科技VEC40G高性能安全网关access_detect远程代码执行
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 飞鱼星科技VEC40G高性能安全网关
 published: '2024-03-14'
 poc: Not yet public

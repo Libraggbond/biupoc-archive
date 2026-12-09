@@ -3,6 +3,7 @@ title: 'sangfor-ngaf-fileread: 深信服 NGAF 任意文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: 深信服NGAF
 published: '2025-08-01'
 poc: Public

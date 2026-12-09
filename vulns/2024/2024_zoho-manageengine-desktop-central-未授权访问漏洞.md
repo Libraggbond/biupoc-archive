@@ -3,6 +3,7 @@ title: Zoho ManageEngine Desktop Central 未授权访问漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Gin
 published: '2024-02-22'
 poc: Not yet public

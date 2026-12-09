@@ -3,6 +3,7 @@ title: 'kingsoft-v8-default-login: Kingsoft 8 - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Kingsoft v8
 published: '2025-08-01'
 poc: Public

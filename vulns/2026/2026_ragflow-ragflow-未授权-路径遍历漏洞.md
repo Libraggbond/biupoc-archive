@@ -3,6 +3,7 @@ title: RAGFlow RAGFlow 未授权 路径遍历漏洞
 cve: ''
 severity: 严重
 type: 任意文件下载/读取
+vendor: ''
 product: RAGFlow
 published: '2026-01-30'
 poc: Not yet public

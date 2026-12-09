@@ -3,6 +3,7 @@ title: 'vscode-sftp: VSCode SFTP File Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: VS Code SFTP
 published: '2025-08-01'
 poc: Public

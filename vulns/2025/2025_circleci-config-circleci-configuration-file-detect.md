@@ -3,6 +3,7 @@ title: 'circleci-config: CircleCI Configuration File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CircleCI
 published: '2025-08-01'
 poc: Public

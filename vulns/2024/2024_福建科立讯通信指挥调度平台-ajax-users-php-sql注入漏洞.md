@@ -3,6 +3,7 @@ title: 福建科立讯通信指挥调度平台 ajax_users.php sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 福建科立讯通信指挥调度平台
 published: '2024-05-08'
 poc: Not yet public

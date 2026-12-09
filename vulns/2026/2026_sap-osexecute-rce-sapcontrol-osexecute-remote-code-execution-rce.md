@@ -3,6 +3,7 @@ title: 'sap-osexecute-rce: SAPControl OSExecute - Remote Code Execution (RCE)'
 cve: ''
 severity: 高危
 type: ''
+vendor: sap
 product: sap
 published: '2026-02-24'
 poc: Public

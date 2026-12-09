@@ -3,6 +3,7 @@ title: Spring Framework 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载/读取
+vendor: vmware
 product: Spring Framework
 published: '2024-09-13'
 poc: Not yet public

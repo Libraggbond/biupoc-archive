@@ -3,6 +3,7 @@ title: 'phpgedview-installer: PhpGedView Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpgedview
 product: Php Ged View
 published: '2025-08-01'
 poc: Public

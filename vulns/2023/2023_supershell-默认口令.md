@@ -3,6 +3,7 @@ title: SuperShell 默认口令
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: SuperShell
 published: '2023-08-09'
 poc: Not yet public

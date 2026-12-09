@@ -3,6 +3,7 @@ title: 数字通OA-智慧政务接口payslip存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 数字通OA
 published: '2024-07-12'
 poc: Public

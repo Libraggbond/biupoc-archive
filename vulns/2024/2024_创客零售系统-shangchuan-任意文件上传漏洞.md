@@ -3,6 +3,7 @@ title: 创客零售系统 shangchuan 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 创客零售系统shangchuan
 published: '2024-07-26'
 poc: Not yet public

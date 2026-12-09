@@ -3,6 +3,7 @@ title: Ray API 文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: Ray
 published: '2023-12-08'
 poc: Not yet public

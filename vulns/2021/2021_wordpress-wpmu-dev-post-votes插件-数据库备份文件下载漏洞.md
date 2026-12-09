@@ -3,6 +3,7 @@ title: WordPress wpmu-dev-post-votes插件-数据库备份文件下载漏洞
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

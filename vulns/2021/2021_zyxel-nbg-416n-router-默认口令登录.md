@@ -3,6 +3,7 @@ title: ZyXEL-NBG-416N-Router-默认口令登录
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: zyxel
 product: Zyxel
 published: '2021-01-19'
 poc: Not yet public

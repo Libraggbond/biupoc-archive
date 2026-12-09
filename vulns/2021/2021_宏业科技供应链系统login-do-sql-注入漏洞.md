@@ -3,6 +3,7 @@ title: 宏业科技供应链系统login.do sql 注入漏洞
 cve: ''
 severity: 高危
 type: sql注入
+vendor: ''
 product: 宏业科技供应链系统
 published: '2021-11-01'
 poc: Not yet public

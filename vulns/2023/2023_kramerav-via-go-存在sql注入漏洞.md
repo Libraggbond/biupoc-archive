@@ -3,6 +3,7 @@ title: KramerAV VIA GO²存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: KramerAV VIA GO²
 published: '2023-06-10'
 poc: Not yet public

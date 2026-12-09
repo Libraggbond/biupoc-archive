@@ -3,6 +3,7 @@ title: Microsoft Windows OpenSSH 访问控制不当漏洞 可导致远程代码�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: microsoft
 product: Windows
 published: '2024-10-09'
 poc: Not yet public

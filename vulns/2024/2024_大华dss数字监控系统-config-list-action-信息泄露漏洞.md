@@ -3,6 +3,7 @@ title: 大华DSS数字监控系统 config_list.action 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 大华
 product: 大华DSS数字监控系统
 published: '2024-06-13'
 poc: Not yet public

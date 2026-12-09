@@ -3,6 +3,7 @@ title: 用友 U9 Cloud PDFDirectPrint.aspx 命令执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 用友U9
 published: '2025-07-14 10:10:35'
 poc: Not yet public

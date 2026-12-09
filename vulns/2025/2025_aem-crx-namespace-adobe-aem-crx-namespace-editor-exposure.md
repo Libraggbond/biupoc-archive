@@ -3,6 +3,7 @@ title: 'aem-crx-namespace: Adobe AEM CRX Namespace Editor Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: adobe
 product: Adobe AEM CRX Namespace
 published: '2025-08-01'
 poc: Public

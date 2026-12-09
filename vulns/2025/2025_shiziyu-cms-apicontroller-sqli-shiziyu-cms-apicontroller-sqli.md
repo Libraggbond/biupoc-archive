@@ -3,6 +3,7 @@ title: 'shiziyu-cms-apicontroller-sqli: shiziyu cms apicontroller sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: shiziyu cms
 published: '2025-09-01'
 poc: Not yet public

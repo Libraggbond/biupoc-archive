@@ -3,6 +3,7 @@ title: 宏景eHR /servlet/OutputCode 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 宏景
 product: 宏景eHR
 published: '2024-11-08'
 poc: Not yet public

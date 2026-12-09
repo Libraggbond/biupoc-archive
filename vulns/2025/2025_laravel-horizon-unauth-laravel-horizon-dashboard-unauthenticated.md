@@ -3,6 +3,7 @@ title: 'laravel-horizon-unauth: Laravel Horizon Dashboard - Unauthenticated'
 cve: ''
 severity: 中危
 type: ''
+vendor: laravel
 product: Laravel Horizon
 published: '2025-08-01'
 poc: Public

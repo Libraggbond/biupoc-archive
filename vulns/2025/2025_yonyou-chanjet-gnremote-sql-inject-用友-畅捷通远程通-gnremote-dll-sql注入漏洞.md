@@ -3,6 +3,7 @@ title: 'yonyou-chanjet-gnremote-sql-inject: 用友 畅捷通远程通 GNRemote.d
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友 畅捷通远程通GNRemote
 published: '2025-08-01'
 poc: Public

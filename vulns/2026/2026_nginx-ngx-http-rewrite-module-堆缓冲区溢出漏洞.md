@@ -3,6 +3,7 @@ title: NGINX ngx_http_rewrite_module 堆缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: f5
 product: NGINX
 published: '2026-05-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: EasyCVR-视频管理平台 mediaserverlogs 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: EasyCVR
 published: '2024-12-06'
 poc: Public

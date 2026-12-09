@@ -3,6 +3,7 @@ title: 天地伟业 Easy7 /Easy7/rest/preSetTemplate/getRecByTemplateId SQL 注�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2026-04-17'
 poc: Not yet public

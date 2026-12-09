@@ -3,6 +3,7 @@ title: 科汛新职教网校系统 /Webapi/Common/checkPayStatus 命令执行漏
 cve: ''
 severity: 严重
 type: AI,HW-2025,命令执行
+vendor: ''
 product: 科汛新职教网校系统
 published: '2025-07-19'
 poc: Not yet public

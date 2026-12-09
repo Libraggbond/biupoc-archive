@@ -3,6 +3,7 @@ title: 多个厂商OEM下一代防火墙 log_fw_ips_scan_jsondata SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 下一代防火墙
 published: '2024-11-20'
 poc: Public

@@ -3,6 +3,7 @@ title: Wangshen SecGate 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: Wangshen SecGate
 published: '2025-05-02'
 poc: Not yet public

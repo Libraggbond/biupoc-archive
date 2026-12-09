@@ -3,6 +3,7 @@ title: MagicFlow 防火墙网关 main.xp 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: MagicFlow
 published: '2022-04-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: VBulletin ‘announcementid’ 参数SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: vbulletin
 product: vBulletin
 published: '2012-08-29'
 poc: Not yet public

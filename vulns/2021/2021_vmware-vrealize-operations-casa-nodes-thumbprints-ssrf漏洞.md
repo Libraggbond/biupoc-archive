@@ -3,6 +3,7 @@ title: VMware vRealize Operations /casa/nodes/thumbprints SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: vmware
 product: VMware vRealize Operations
 published: '2021-04-01'
 poc: Not yet public

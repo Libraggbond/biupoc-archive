@@ -3,6 +3,7 @@ title: 1Panel loadfile 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: Panel
 published: '2024-06-21'
 poc: Not yet public

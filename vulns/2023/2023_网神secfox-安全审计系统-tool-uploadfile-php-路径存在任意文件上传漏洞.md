@@ -3,6 +3,7 @@ title: 网神SecFox 安全审计系统 /Tool/uploadfile.php 路径存在任意�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: SecFox
 published: '2023-03-14'
 poc: Public

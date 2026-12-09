@@ -3,6 +3,7 @@ title: 'jolokia-mbean-search: Jolokia - Searching MBeans'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Jolokia
 published: '2025-08-01'
 poc: Public

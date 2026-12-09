@@ -3,6 +3,7 @@ title: 'sftp-deployment-config: Atom SFTP Configuration File - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Atom
 published: '2025-08-01'
 poc: Public

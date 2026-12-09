@@ -3,6 +3,7 @@ title: The Next Generation Of Genealogy Sitebuilding-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Genealogy Sitebuilding
 published: '2021-01-19'
 poc: Not yet public

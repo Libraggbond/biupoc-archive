@@ -3,6 +3,7 @@ title: App托管服务分发平台 /source/pack/upload/2upload/index-uplog.php �
 cve: ''
 severity: 严重
 type: 文件上传,后门
+vendor: ''
 product: App托管服务分发平台
 published: '2024-06-28'
 poc: Not yet public

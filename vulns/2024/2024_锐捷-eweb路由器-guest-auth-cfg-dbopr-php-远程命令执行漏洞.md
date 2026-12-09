@@ -3,6 +3,7 @@ title: 锐捷 EWEB路由器 /guest_auth/cfg/dbopr.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷EWB
 published: '2024-05-14 18:11:26'
 poc: Not yet public

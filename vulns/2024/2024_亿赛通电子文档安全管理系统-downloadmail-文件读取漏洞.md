@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 /DownLoadMail 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,两高一弱
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-11-08'
 poc: Not yet public

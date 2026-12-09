@@ -3,6 +3,7 @@ title: 群晖科技NAS服务器 Audio Station 套件 audiotransfer.cgi 缓冲区
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: 群晖科技NAS服务器Audio Station
 published: '2024-06-21'
 poc: Not yet public

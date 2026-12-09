@@ -3,6 +3,7 @@ title: NetSurveillance WEB监控-任意文件下载/目录遍历
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: NetSurveillance
 published: '2021-01-19'
 poc: Not yet public

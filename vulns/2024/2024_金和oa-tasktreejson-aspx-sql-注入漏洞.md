@@ -3,6 +3,7 @@ title: 金和OA /TaskTreeJSON.aspx SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2024-10-18'
 poc: Public

@@ -3,6 +3,7 @@ title: HIKVISION 流媒体管理服务器-任意文件读取
 cve: ''
 severity: 低危
 type: XSS
+vendor: 海康威视
 product: HIKVISION流媒体管理服务器
 published: '2021-09-26'
 poc: Not yet public

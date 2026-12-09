@@ -3,6 +3,7 @@ title: 关于用友GRP-U8Cloud产品(api/xx/xxx)存在前台sql注入导致命�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8Cloud
 published: '2026-07-07'
 poc: Not yet public

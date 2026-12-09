@@ -3,6 +3,7 @@ title: Grafana 混合查询拒绝服务
 cve: ''
 severity: 中危
 type: 拒绝服务
+vendor: grafana
 product: Grafana
 published: '2023-06-07'
 poc: Not yet public

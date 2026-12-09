@@ -3,6 +3,7 @@ title: WordPress plugin Rename Author Slug 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: Rename Author Slug
 published: '2025-01-18'
 poc: Not yet public

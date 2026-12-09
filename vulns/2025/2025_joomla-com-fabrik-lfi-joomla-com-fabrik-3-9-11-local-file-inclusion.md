@@ -3,6 +3,7 @@ title: 'joomla-com-fabrik-lfi: Joomla! com_fabrik 3.9.11 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: joomla
 product: Joomla! com_fabrik
 published: '2025-08-01'
 poc: Public

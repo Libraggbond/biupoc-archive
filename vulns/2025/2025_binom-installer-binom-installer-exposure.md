@@ -3,6 +3,7 @@ title: 'binom-installer: Binom Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Binom Installer
 published: '2025-08-01'
 poc: Public

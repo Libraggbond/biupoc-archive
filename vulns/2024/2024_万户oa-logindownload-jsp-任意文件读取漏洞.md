@@ -3,6 +3,7 @@ title: 万户OA logindownload.jsp 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 万户
 product: 万户OA
 published: '2024-07-18'
 poc: Not yet public

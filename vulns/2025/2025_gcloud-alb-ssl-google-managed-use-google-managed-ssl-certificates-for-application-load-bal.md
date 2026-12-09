@@ -3,6 +3,7 @@ title: 'gcloud-alb-ssl-google-managed: Use Google-Managed SSL Certificates for A
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-alb-ssl-google-managed
 published: '2025-08-01'
 poc: Public

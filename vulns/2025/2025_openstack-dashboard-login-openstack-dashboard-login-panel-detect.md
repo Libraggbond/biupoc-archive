@@ -3,6 +3,7 @@ title: 'openstack-dashboard-login: OpenStack Dashboard Login Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: openstack dashboard login
 published: '2025-08-01'
 poc: Public

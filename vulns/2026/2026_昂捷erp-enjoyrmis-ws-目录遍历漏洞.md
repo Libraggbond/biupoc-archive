@@ -3,6 +3,7 @@ title: 昂捷ERP /EnjoyRMIS_WS/ 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: 昂捷ERP
 published: '2026-05-29'
 poc: Not yet public

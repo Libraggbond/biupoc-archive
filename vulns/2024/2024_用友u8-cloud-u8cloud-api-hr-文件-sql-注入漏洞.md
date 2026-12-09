@@ -3,6 +3,7 @@ title: 用友U8 Cloud /u8cloud/api/hr 文件 SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-04-30'
 poc: Not yet public

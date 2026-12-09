@@ -3,6 +3,7 @@ title: Zoom Workplace 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Zoom Workplace
 published: '2025-02-28'
 poc: Not yet public

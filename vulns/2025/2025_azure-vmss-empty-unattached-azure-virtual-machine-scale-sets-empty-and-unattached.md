@@ -3,6 +3,7 @@ title: 'azure-vmss-empty-unattached: Azure Virtual Machine Scale Sets Empty and 
 cve: ''
 severity: 低危
 type: ''
+vendor: microsoft
 product: Azure Virtual Machine Scale Sets
 published: '2025-08-01'
 poc: Public

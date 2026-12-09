@@ -3,6 +3,7 @@ title: 'zmanda-default-login: Zmanda Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Zmanda
 published: '2025-08-01'
 poc: Public

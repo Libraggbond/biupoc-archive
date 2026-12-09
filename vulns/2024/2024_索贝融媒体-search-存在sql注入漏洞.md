@@ -3,6 +3,7 @@ title: 索贝融媒体 search 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 索贝
 product: 索贝融媒体
 published: '2024-11-19'
 poc: Not yet public

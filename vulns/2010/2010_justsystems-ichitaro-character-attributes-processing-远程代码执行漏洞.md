@@ -3,6 +3,7 @@ title: JustSystems Ichitaro Character Attributes Processing 远程代码执行�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: JustSystems Ichitaro
 published: '2010-06-04'
 poc: Not yet public

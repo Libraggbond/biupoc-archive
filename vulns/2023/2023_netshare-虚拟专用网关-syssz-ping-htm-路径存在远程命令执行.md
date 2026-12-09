@@ -3,6 +3,7 @@ title: Netshare 虚拟专用网关 /syssz_ping.htm 路径存在远程命令执�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Netshare
 published: '2023-03-14'
 poc: Not yet public

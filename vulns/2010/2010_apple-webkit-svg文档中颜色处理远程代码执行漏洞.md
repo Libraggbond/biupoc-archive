@@ -3,6 +3,7 @@ title: Apple WebKit SVG文档中颜色处理远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: apple
 product: Apple WebKit
 published: '2010-11-22'
 poc: Not yet public

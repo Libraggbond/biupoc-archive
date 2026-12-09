@@ -3,6 +3,7 @@ title: IBM UrbanCode Deploy 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: IBM UrbanCode Deploy
 published: '2024-04-14'
 poc: Not yet public

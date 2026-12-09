@@ -3,6 +3,7 @@ title: Welotec和Inhand路由器-后台命令执行
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Welotec和Inhand路由器
 published: '2021-01-19'
 poc: Not yet public

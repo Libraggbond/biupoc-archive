@@ -3,6 +3,7 @@ title: Rockwell Automation ThinManager ThinServer URI 堆溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Rockwell Automation ThinManager ThinServer
 published: '2024-02-22'
 poc: Not yet public

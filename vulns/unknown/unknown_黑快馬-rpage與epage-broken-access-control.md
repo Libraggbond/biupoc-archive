@@ -3,6 +3,7 @@ title: 黑快馬 Rpage與EPage - Broken Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 黑快馬Rpage與EPage
 published: ''
 poc: Not yet public

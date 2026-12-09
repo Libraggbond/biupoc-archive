@@ -3,6 +3,7 @@ title: 用友政务A++ getclassifytree 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 用友
 product: 用友政务A++
 published: '2024-03-07'
 poc: Not yet public

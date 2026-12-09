@@ -3,6 +3,7 @@ title: Shop7Z lipinadd.asp-越权访问
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: ''
 product: SHOP++
 published: '2021-01-19'
 poc: Not yet public

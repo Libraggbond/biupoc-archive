@@ -3,6 +3,7 @@ title: X.Org libXvMC ‘XvMCGetDRInfo()’函数远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: X.Org libXvMC
 published: '2013-06-16'
 poc: Not yet public

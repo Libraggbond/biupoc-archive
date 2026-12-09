@@ -3,6 +3,7 @@ title: 天翼云EMR存在默认JWT密钥
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: 天翼云
 published: '2024-04-16'
 poc: Not yet public

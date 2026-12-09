@@ -3,6 +3,7 @@ title: 'datagerry-default-login: Datagerry - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: becon
 product: datagerry
 published: '2025-08-01'
 poc: Public

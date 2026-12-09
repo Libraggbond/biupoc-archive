@@ -3,6 +3,7 @@ title: 'linux-anonymous-ftp-enabled: Linux Anonymous FTP Access Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Linux
 published: '2025-08-01'
 poc: Public

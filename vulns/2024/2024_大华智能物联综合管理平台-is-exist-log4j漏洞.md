@@ -3,6 +3,7 @@ title: 大华智能物联综合管理平台 is-exist log4j漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: apache
 product: 大华智能物联综合管理平台
 published: '2024-04-22'
 poc: Not yet public

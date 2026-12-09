@@ -3,6 +3,7 @@ title: ZTE webGUI IX350 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 中兴
 product: ZTE webGUI IX350
 published: '2024-10-15'
 poc: Not yet public

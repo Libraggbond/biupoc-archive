@@ -3,6 +3,7 @@ title: 'nacos-unauthorized-config-download: Nacos 未授权下载配置信息'
 cve: ''
 severity: 高危
 type: ''
+vendor: alibaba
 product: nacos
 published: '2025-09-01'
 poc: Not yet public

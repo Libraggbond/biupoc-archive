@@ -3,6 +3,7 @@ title: Apache Ofbiz /webtools/control/getJSONuiLabelArray/ 存在任意文件读
 cve: ''
 severity: 高危
 type: 任意文件下载/读取
+vendor: apache
 product: Apache OFBiz
 published: '2023-12-28'
 poc: Not yet public

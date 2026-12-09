@@ -3,6 +3,7 @@ title: Tomcat-弱口令爆破
 cve: ''
 severity: 低危
 type: 弱口令
+vendor: apache
 product: Tomcat
 published: '2021-01-19'
 poc: Not yet public

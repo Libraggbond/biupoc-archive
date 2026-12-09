@@ -3,6 +3,7 @@ title: 元岡科技｜ThinPLUS - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 元岡科技ThinPLUS
 published: ''
 poc: Not yet public

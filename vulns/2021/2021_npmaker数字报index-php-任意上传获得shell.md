@@ -3,6 +3,7 @@ title: npmaker数字报index.php-任意上传获得Shell
 cve: ''
 severity: 中危
 type: 任意文件上传
+vendor: ''
 product: npmaker
 published: '2021-01-19'
 poc: Not yet public

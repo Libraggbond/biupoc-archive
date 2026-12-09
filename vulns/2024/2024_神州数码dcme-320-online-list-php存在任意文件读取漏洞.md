@@ -3,6 +3,7 @@ title: 神州数码DCME-320 online_list.php存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 神州数码
 product: 神州数码DCME-320
 published: '2024-12-17'
 poc: Not yet public

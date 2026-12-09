@@ -3,6 +3,7 @@ title: 'dotjs-oob: DotJS - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: DotJS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'e-mobile-client-filedownload: 泛微 E-mobile-client接口任意文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微E-mobileclient
 published: '2025-08-01'
 poc: Public

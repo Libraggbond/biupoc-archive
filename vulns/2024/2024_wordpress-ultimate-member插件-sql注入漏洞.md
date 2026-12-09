@@ -3,6 +3,7 @@ title: WordPress Ultimate Member插件 SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: wordpress
 product: WordPress
 published: '2024-05-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-sql-external-scripts-enabled: External Scripts Enabled in SQL Ser
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Google Cloud SQL
 published: '2025-08-01'
 poc: Public

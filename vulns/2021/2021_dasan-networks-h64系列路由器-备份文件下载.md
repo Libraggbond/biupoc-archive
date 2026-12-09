@@ -3,6 +3,7 @@ title: Dasan Networks H64系列路由器-备份文件下载
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: Dasan Networks H64系列路由器
 published: '2021-01-19'
 poc: Not yet public

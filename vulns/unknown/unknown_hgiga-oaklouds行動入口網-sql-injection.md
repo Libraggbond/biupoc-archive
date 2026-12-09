@@ -3,6 +3,7 @@ title: HGiga OAKlouds行動入口網 - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HGiga OAKlouds行動入口網
 published: ''
 poc: Not yet public

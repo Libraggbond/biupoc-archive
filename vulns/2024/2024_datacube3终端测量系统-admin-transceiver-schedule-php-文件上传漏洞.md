@@ -3,6 +3,7 @@ title: DataCube3终端测量系统 /admin/transceiver_schedule.php 文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: DataCube3
 published: '2024-12-20'
 poc: Not yet public

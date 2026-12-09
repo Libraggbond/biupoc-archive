@@ -3,6 +3,7 @@ title: 英飞达影像存档与通讯(PACS)系统INFINITT PACS Upload存在任�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: INFINITT PACS
 published: '2024-06-11'
 poc: Not yet public

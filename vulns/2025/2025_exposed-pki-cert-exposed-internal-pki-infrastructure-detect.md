@@ -3,6 +3,7 @@ title: 'exposed-pki-cert: Exposed Internal PKI Infrastructure - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Exposed Internal PKI Infrastructure
 published: '2025-08-01'
 poc: Public

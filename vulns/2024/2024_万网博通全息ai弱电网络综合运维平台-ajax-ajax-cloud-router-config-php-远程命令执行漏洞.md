@@ -3,6 +3,7 @@ title: 万网博通全息AI弱电网络综合运维平台 /Ajax/ajax_cloud_route
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 全息AI弱电网络综合运维平台
 published: '2024-07-29 17:25:36'
 poc: Not yet public

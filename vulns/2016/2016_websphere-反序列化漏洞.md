@@ -3,6 +3,7 @@ title: WebSphere 反序列化漏洞
 cve: ''
 severity: 高危
 type: 不安全的反序列化
+vendor: ''
 product: sterling_b2b_integrator
 published: '2016-01-03'
 poc: Not yet public

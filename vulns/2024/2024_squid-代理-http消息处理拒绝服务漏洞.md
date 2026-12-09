@@ -3,6 +3,7 @@ title: Squid 代理 HTTP消息处理拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: Squid
 published: '2024-03-29'
 poc: Not yet public

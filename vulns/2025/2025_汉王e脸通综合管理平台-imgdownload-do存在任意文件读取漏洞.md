@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 imgDownload.do存在任意文件读取漏
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-06-04'
 poc: Not yet public

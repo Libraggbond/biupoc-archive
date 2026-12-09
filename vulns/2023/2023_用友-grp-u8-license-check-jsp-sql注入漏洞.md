@@ -3,6 +3,7 @@ title: 用友 GRP-U8 license_check.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友GRP-U8
 published: '2023-10-10'
 poc: Not yet public

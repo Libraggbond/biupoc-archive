@@ -3,6 +3,7 @@ title: Linear eMerge E3 forgot_password 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: nortekcontrol
 product: Linear eMerge E3
 published: '2025-09-12'
 poc: Not yet public

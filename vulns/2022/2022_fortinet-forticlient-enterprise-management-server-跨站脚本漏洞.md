@@ -3,6 +3,7 @@ title: Fortinet FortiClient Enterprise Management Server 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: fortinet
 product: Fortinet FortiClient Enterprise Management Server
 published: '2022-02-08'
 poc: Not yet public

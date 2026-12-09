@@ -3,6 +3,7 @@ title: 'metacrm-download-new-fileread: MetaCRM美特crm系统download-new.jsp接
 cve: ''
 severity: 高危
 type: ''
+vendor: 美特
 product: MetaCRM
 published: '2025-08-01'
 poc: Public

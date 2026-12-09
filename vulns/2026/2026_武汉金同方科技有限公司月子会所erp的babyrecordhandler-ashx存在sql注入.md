@@ -3,6 +3,7 @@ title: 武汉金同方科技有限公司月子会所ERP的BabyRecordHandler.ashx
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 武汉金同方科技有限公司月子会所ERP
 published: '2026-03-06'
 poc: Not yet public

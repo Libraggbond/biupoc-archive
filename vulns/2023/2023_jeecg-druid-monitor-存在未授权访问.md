@@ -3,6 +3,7 @@ title: Jeecg Druid Monitor 存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apache
 product: Jeecg
 published: '2023-03-13'
 poc: Not yet public

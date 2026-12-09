@@ -3,6 +3,7 @@ title: Flamingo XL存在默认账号密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Flamingo XL
 published: '2023-06-26'
 poc: Not yet public

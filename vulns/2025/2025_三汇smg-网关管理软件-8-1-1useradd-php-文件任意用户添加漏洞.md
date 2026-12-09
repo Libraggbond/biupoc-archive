@@ -3,6 +3,7 @@ title: 三汇SMG 网关管理软件 8-1-1userAdd.php 文件任意用户添加漏
 cve: ''
 severity: 高危
 type: 任意用户注册
+vendor: ''
 product: 三汇SMG网关管理软件
 published: '2025-06-09'
 poc: Not yet public

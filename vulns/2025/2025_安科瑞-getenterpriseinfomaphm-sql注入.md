@@ -3,6 +3,7 @@ title: 安科瑞-GetEnterpriseInfoMapHM-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 安科瑞
 published: '2025-08-25'
 poc: Not yet public

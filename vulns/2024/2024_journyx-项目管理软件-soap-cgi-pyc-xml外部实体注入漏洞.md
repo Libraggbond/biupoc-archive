@@ -3,6 +3,7 @@ title: Journyx 项目管理软件 soap_cgi.pyc XML外部实体注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: journyx
 product: Journyx
 published: '2024-08-14'
 poc: Not yet public

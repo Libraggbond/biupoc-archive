@@ -3,6 +3,7 @@ title: Richmail 邮件系统未授权访问获取管理员密码
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Richmail
 published: '2023-08-18'
 poc: Not yet public

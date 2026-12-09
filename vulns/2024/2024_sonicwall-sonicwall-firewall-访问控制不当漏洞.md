@@ -3,6 +3,7 @@ title: SonicWall SonicWall Firewall 访问控制不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: sonicwall
 product: SonicWall Firewall
 published: '2024-09-11'
 poc: Not yet public

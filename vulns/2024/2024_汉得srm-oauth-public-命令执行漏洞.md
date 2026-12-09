@@ -3,6 +3,7 @@ title: 汉得SRM /oauth/public 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,HW-2024
+vendor: ''
 product: 汉得SRM
 published: '2024-11-08'
 poc: Not yet public

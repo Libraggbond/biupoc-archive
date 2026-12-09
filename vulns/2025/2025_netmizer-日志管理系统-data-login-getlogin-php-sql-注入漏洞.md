@@ -3,6 +3,7 @@ title: NetMizer 日志管理系统 /data/login/getlogin.php SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: NetMizer
 published: '2025-05-09'
 poc: Not yet public

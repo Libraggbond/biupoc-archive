@@ -3,6 +3,7 @@ title: 威德網頁設計 FANTSY - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 威德網頁設計FANTSY
 published: ''
 poc: Not yet public

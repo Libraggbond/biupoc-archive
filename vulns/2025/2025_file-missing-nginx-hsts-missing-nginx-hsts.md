@@ -3,6 +3,7 @@ title: 'file-missing-nginx-hsts: Missing Nginx HSTS'
 cve: ''
 severity: 高危
 type: ''
+vendor: f5
 product: nginx
 published: '2025-08-01'
 poc: Public

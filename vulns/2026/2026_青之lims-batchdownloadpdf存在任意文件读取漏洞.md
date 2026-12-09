@@ -3,6 +3,7 @@ title: 青之LIMS BatchDownloadPdf存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 青之LIMS
 published: '2026-04-21'
 poc: Public

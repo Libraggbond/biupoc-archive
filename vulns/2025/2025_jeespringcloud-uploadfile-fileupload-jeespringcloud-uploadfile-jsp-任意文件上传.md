@@ -3,6 +3,7 @@ title: 'jeespringcloud-uploadfile-fileupload: JeeSpringCloud uploadFile.jsp 任�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: JeeSpringCloud uploadFile.jsp
 published: '2025-08-01'
 poc: Public

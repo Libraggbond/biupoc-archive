@@ -3,6 +3,7 @@ title: Smartbi extensions 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: smartbi
 product: Smartbi
 published: '2025-03-10'
 poc: Not yet public

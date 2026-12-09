@@ -3,6 +3,7 @@ title: siteproxy 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: siteproxy
 published: '2023-04-07'
 poc: Not yet public

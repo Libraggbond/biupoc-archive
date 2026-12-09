@@ -3,6 +3,7 @@ title: Harbor存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: linuxfoundation
 product: Harbor
 published: '2026-03-24'
 poc: Not yet public

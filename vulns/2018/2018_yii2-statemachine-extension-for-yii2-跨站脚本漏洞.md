@@ -3,6 +3,7 @@ title: Yii2-StateMachine extension for Yii2 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Yii
 published: '2018-06-13'
 poc: Not yet public

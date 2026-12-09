@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统 /Utility/GetCssFile 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2024
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-08-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 帆软报表 design_save_svg 存在任意文件覆盖漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2022-08-18'
 poc: Public

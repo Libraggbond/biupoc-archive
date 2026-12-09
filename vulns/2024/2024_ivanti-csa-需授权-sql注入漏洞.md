@@ -3,6 +3,7 @@ title: Ivanti CSA 需授权 SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Ivanti CSA
 published: '2024-10-09'
 poc: Not yet public

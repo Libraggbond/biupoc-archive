@@ -3,6 +3,7 @@ title: 'here-api-csp-bypass: Content-Security-Policy Bypass - HERE API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: here-api
 published: '2025-08-01'
 poc: Public

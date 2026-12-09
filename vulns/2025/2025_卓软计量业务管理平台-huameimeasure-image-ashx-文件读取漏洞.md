@@ -3,6 +3,7 @@ title: 卓软计量业务管理平台 /HuameiMeasure/image.ashx 文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 卓软计量业务管理平台
 published: '2025-04-01'
 poc: Not yet public

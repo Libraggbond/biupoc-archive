@@ -3,6 +3,7 @@ title: 亿赛通 电子文档安全管理系统 CDGAuthoriseTempletSemice1 存�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 亿赛通CDGAuthoriseTempletSemice1
 published: '2024-08-07'
 poc: Not yet public

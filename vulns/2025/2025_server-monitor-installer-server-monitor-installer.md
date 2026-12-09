@@ -3,6 +3,7 @@ title: 'server-monitor-installer: Server Monitor Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: poweradmin
 product: servermonitorinstaller
 published: '2025-08-01'
 poc: Public

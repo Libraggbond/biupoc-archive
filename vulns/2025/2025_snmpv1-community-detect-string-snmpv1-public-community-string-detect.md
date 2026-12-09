@@ -3,6 +3,7 @@ title: 'snmpv1-community-detect-string: SNMPv1 Public Community String - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SNMPv1
 published: '2025-08-01'
 poc: Public

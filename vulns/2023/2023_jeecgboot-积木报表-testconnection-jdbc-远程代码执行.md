@@ -3,6 +3,7 @@ title: JeecgBoot 积木报表 testConnection JDBC 远程代码执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: jeecg
 product: Jeecg
 published: '2023-08-17'
 poc: Not yet public

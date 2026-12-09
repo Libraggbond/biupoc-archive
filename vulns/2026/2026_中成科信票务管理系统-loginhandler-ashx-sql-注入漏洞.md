@@ -3,6 +3,7 @@ title: 中成科信票务管理系统 /LoginHandler.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 中成科信票务管理系统
 published: '2026-03-27'
 poc: Public

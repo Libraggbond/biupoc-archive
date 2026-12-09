@@ -3,6 +3,7 @@ title: kubernetes-metrics信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: kubernetes-metrics
 published: '2026-06-01'
 poc: Not yet public

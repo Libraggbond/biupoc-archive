@@ -3,6 +3,7 @@ title: 全景軟體｜CGServiSign - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-23'
 poc: Not yet public

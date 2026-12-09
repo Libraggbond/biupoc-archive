@@ -3,6 +3,7 @@ title: 'gcloud-service-account-user-keys: User-Managed Service Account Keys Foun
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-service-account-user-keys
 published: '2025-08-01'
 poc: Public

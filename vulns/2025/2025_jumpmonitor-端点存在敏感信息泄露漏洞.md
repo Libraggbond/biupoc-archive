@@ -3,6 +3,7 @@ title: JumpMonitor 端点存在敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: JumpMonitor
 published: '2025-04-16'
 poc: Not yet public

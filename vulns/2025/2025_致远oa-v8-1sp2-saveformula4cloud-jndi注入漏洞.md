@@ -3,6 +3,7 @@ title: 致远OA V8.1SP2 saveFormula4Cloud JNDI注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 致远
 product: 致远OA
 published: '2025-07-14 16:29:03'
 poc: Not yet public

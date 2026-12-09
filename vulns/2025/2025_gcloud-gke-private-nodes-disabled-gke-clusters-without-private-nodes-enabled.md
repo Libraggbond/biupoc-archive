@@ -3,6 +3,7 @@ title: 'gcloud-gke-private-nodes-disabled: GKE Clusters Without Private Nodes En
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke private nodes disabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 朗速ERP UEditorAjaxApi存在SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: ''
 product: 朗速ERP
 published: '2024-12-30'
 poc: Not yet public

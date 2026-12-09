@@ -3,6 +3,7 @@ title: V2Board admin.php 越权访问漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: ''
 product: V2Board
 published: '2023-05-11'
 poc: Not yet public

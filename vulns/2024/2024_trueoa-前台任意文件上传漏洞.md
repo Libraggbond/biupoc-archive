@@ -3,6 +3,7 @@ title: TrueOA 前台任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: TrueOA
 published: '2024-03-01'
 poc: Not yet public

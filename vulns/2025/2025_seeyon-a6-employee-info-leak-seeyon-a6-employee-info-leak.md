@@ -3,6 +3,7 @@ title: 'seeyon-a6-employee-info-leak: seeyon a6 employee info leak'
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: seeyon a6
 published: '2025-08-01'
 poc: Public

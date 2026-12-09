@@ -3,6 +3,7 @@ title: KubePi LoginLogsSearch 未授权访问漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: fit2cloud
 product: KubePi
 published: '2024-02-07'
 poc: Not yet public

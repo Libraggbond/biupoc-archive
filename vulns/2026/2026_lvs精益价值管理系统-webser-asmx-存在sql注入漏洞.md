@@ -3,6 +3,7 @@ title: LVS精益价值管理系统 /WebSer.asmx 存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: LVS精益价值管理系统
 published: '2026-06-01'
 poc: Not yet public

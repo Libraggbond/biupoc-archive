@@ -3,6 +3,7 @@ title: GitLab Community and Enterprise Edition Web IDE 存储型XSS漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: gitlab
 product: GitLab
 published: '2024-05-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FLUX-WMS-富勒仓储管理系统 getExportTemplateFileAction 任意文�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: FLUX WMS富勒 仓储 管理系统
 published: '2025-06-26 15:46:46'
 poc: Public

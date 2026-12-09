@@ -3,6 +3,7 @@ title: 'icewarp-webclient-basic-rce: IceWarp WebClient basic 远程命令执行�
 cve: ''
 severity: 高危
 type: ''
+vendor: icewarp
 product: IceWarp WebClient
 published: '2025-08-01'
 poc: Public

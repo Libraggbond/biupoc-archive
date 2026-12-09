@@ -3,6 +3,7 @@ title: WordPress plugin Bold pagos en linea 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: wordpress
 product: Bold
 published: '2025-01-17'
 poc: Not yet public

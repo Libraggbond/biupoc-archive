@@ -3,6 +3,7 @@ title: HIKVISION iVMS-8700 综合安防管理平台 download 文件读取漏洞
 cve: ''
 severity: 严重
 type: 目录遍历,文件读取
+vendor: 海康威视
 product: HIKVISION iVMS-8700
 published: '2023-08-15'
 poc: Not yet public

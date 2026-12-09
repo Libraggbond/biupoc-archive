@@ -3,6 +3,7 @@ title: 九思OA 未授权XXE漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 九思
 product: 九思OA
 published: '2024-04-10'
 poc: Not yet public

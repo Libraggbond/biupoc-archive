@@ -3,6 +3,7 @@ title: 友点CMS image_upload.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 友点CMS
 published: '2024-03-07'
 poc: Not yet public

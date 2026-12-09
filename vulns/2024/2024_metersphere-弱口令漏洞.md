@@ -3,6 +3,7 @@ title: MeterSphere 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: metersphere
 product: MeterSphere
 published: '2024-05-27'
 poc: Not yet public

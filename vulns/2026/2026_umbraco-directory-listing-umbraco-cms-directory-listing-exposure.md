@@ -3,6 +3,7 @@ title: 'umbraco-directory-listing: Umbraco CMS - Directory Listing Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Umbraco CMS
 published: '2026-01-24'
 poc: Public

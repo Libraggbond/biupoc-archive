@@ -3,6 +3,7 @@ title: LemonLDAP::NG 操作系统命令注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: LemonLDAP::NG
 published: '2025-09-20 00:03:21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Weaver e-cology RequestInfoByXml XML外部实体注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: Weaver e-cology
 published: '2024-02-07'
 poc: Not yet public

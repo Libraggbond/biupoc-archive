@@ -3,6 +3,7 @@ title: 'bytevalue-webread-rce: 百为智能流控路由器命令执行'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: bytevalue-webread-rce
 published: '2025-08-01'
 poc: Public

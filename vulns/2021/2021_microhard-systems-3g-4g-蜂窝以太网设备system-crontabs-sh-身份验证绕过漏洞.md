@@ -3,6 +3,7 @@ title: Microhard Systems 3G/4G 蜂窝以太网设备system-crontabs.sh-身份验
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: MicrohardSystems3G4G蜂窝以太网设备
 published: '2021-01-19'
 poc: Not yet public

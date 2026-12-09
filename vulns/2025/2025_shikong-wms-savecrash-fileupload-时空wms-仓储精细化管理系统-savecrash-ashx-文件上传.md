@@ -3,6 +3,7 @@ title: 'shikong-wms-savecrash-fileupload: 时空WMS-仓储精细化管理系统 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 时空WMS
 published: '2025-08-01'
 poc: Public

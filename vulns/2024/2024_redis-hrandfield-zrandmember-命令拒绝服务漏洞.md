@@ -3,6 +3,7 @@ title: Redis HRANDFIELD ZRANDMEMBER 命令拒绝服务漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: redis
 product: Redis
 published: '2024-02-07'
 poc: Not yet public

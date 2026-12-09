@@ -3,6 +3,7 @@ title: Igenus邮件系统 /login.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: iGENUS邮件系统
 published: '2021-08-10'
 poc: Not yet public

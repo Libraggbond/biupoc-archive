@@ -3,6 +3,7 @@ title: Jenkins CI Server XStream不安全的反序列化漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: jenkins
 product: Jenkins
 published: '2024-06-21'
 poc: Not yet public

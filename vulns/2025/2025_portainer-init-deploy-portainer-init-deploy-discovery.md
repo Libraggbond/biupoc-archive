@@ -3,6 +3,7 @@ title: 'portainer-init-deploy: Portainer - Init Deploy Discovery'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: portainer
 published: '2025-08-01'
 poc: Public

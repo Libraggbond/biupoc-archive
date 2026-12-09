@@ -3,6 +3,7 @@ title: 'file-disable-server-signature: Disable Apache Server Signature'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache
 published: '2025-08-01'
 poc: Public

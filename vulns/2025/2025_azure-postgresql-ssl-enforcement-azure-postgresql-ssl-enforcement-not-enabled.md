@@ -3,6 +3,7 @@ title: 'azure-postgresql-ssl-enforcement: Azure PostgreSQL SSL Enforcement Not E
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: Azure PostgreSQL SSL Enforcement
 published: '2025-08-01'
 poc: Public

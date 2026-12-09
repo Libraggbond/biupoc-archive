@@ -3,6 +3,7 @@ title: 'rails6-xss: Ruby on Rails - CRLF Injection and Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Ruby on Rails
 published: '2025-08-01'
 poc: Public

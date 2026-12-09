@@ -3,6 +3,7 @@ title: Schneider Electric IGSS IGSSdataServer.exe Opcode 2 越界写入漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Schneider Electric IGSS IGSSdataServer.exe
 published: '2024-02-22'
 poc: Not yet public

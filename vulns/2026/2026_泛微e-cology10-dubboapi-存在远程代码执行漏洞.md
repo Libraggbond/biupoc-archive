@@ -3,6 +3,7 @@ title: 泛微E-cology10 dubboApi 存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 泛微
 product: 泛微e-cology10
 published: '2026-03-20'
 poc: Not yet public

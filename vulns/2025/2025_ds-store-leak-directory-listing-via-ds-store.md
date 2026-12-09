@@ -3,6 +3,7 @@ title: 'ds-store-leak: Directory Listing via DS_Store'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ds-store-leak
 published: '2025-08-01'
 poc: Public

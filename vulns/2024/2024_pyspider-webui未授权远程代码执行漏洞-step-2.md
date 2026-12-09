@@ -3,6 +3,7 @@ title: Pyspider_WebUI未授权远程代码执行漏洞 - Step 2
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: pyspider
 published: '2024-08-01'
 poc: Not yet public

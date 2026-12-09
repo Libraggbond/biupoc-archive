@@ -3,6 +3,7 @@ title: 宏景HCM OfficeServer.jsp 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 宏景
 product: 宏景HCM
 published: '2021-09-28'
 poc: Not yet public

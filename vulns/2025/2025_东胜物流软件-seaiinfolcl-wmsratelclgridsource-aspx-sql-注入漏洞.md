@@ -3,6 +3,7 @@ title: 东胜物流软件 /SeaiInfoLCL/WmsRateLCLGridSource.aspx SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2025-11-21'
 poc: Public

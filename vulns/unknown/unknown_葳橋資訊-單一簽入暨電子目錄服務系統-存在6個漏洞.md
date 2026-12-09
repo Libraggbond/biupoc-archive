@@ -3,6 +3,7 @@ title: 葳橋資訊｜單一簽入暨電子目錄服務系統 - 存在6個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 葳橋資訊單一簽入暨電子目錄服務系統
 published: ''
 poc: Not yet public

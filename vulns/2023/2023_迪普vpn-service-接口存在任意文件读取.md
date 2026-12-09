@@ -3,6 +3,7 @@ title: 迪普VPN Service 接口存在任意文件读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 迪普VPN
 published: '2023-11-16'
 poc: Not yet public

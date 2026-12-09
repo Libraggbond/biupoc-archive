@@ -3,6 +3,7 @@ title: MinIO 更新升级功能中存在远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: minio
 product: MinIO
 published: '2024-02-26 18:23:38'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sap-listconfigfiles-disclosure: SAPControl ListConfigFiles - Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SAPControl ListConfigFiles
 published: '2026-02-24'
 poc: Public

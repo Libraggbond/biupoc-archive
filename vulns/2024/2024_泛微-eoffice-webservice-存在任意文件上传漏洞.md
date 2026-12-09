@@ -3,6 +3,7 @@ title: 泛微 eoffice webservice 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 泛微
 product: eoffice
 published: '2024-06-14'
 poc: Not yet public

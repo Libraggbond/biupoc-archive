@@ -3,6 +3,7 @@ title: 'adminer-panel: Adminer Login Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: adminer
 product: Adminer
 published: '2025-08-01'
 poc: Public

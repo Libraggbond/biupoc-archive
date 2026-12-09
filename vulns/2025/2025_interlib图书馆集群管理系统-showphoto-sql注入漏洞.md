@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统 showPhoto SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Interlib
 published: '2025-04-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'thinkphp-detect: ThinkPHP detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: thinkphp
 published: '2025-08-01'
 poc: Public

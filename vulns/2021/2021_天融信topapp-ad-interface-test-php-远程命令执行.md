@@ -3,6 +3,7 @@ title: 天融信TopApp-AD interface/test.php-远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 天融信
 product: 天融信TopApp
 published: '2021-01-19'
 poc: Not yet public

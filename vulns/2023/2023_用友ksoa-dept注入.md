@@ -3,6 +3,7 @@ title: 用友KSOA dept注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友KSOA
 published: '2023-09-15'
 poc: Not yet public

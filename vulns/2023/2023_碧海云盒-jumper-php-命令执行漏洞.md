@@ -3,6 +3,7 @@ title: 碧海云盒 jumper.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 碧海云盒
 published: '2023-10-10 18:21:36'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-sql-fw-rule-unalerted: Azure SQL Server Firewall Rule Create/Updat
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure SQL Server
 published: '2025-08-01'
 poc: Public

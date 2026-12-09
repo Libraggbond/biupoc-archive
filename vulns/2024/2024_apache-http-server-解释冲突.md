@@ -3,6 +3,7 @@ title: Apache HTTP Server 解释冲突
 cve: ''
 severity: 高危
 type: 其它
+vendor: apache
 product: HTTP
 published: '2024-07-06'
 poc: Not yet public

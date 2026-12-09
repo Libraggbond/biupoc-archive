@@ -3,6 +3,7 @@ title: 'fanruan-oa-v9-designsavevg-upload-file: 帆软报表 V9 design_save_svg 
 cve: ''
 severity: 高危
 type: ''
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2025-08-01'
 poc: Public

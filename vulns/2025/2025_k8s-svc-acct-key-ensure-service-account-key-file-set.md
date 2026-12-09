@@ -3,6 +3,7 @@ title: 'k8s-svc-acct-key: Ensure service-account-key-file set'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s svc acct key
 published: '2025-08-01'
 poc: Public

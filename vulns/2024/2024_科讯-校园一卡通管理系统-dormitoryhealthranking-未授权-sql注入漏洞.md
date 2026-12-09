@@ -3,6 +3,7 @@ title: 科讯 校园一卡通管理系统 dormitoryHealthRanking 未授权 SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 科讯校园一卡通管理系统
 published: '2024-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-vm-delete-unalerted: Azure Virtual Machine Delete Alert Not Config
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Virtual Machine
 published: '2025-08-01'
 poc: Public

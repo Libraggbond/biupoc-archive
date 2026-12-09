@@ -3,6 +3,7 @@ title: Artica Pandora FMS upload_head_image.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: Artica Pandora FMS
 published: '2021-06-26'
 poc: Not yet public

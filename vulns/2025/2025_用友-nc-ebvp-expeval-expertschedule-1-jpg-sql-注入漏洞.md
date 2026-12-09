@@ -3,6 +3,7 @@ title: 用友 NC /ebvp/expeval/expertschedule;1.jpg SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: 用友
 product: 用友NC
 published: '2025-04-01'
 poc: Not yet public

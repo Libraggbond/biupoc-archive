@@ -3,6 +3,7 @@ title: 'pdi-device-page: PDI Intellifuel - Device Page'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: PDI Intellifuel
 published: '2025-08-01'
 poc: Public

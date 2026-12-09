@@ -3,6 +3,7 @@ title: 'dataiku-default-login: Dataiku - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: dataiku
 product: Dataiku
 published: '2025-08-01'
 poc: Public

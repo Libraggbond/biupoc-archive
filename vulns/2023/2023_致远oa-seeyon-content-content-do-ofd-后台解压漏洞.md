@@ -3,6 +3,7 @@ title: 致远OA /seeyon/content/content.do ofd 后台解压漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 致远
 product: 致远OA
 published: '2023-06-01'
 poc: Not yet public

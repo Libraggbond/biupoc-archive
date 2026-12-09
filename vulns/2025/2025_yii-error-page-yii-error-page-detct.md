@@ -3,6 +3,7 @@ title: 'yii-error-page: Yii Error Page - Detct'
 cve: ''
 severity: ''
 type: ''
+vendor: yii_software
 product: yii-error-page
 published: '2025-08-01'
 poc: Public

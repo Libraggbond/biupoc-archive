@@ -3,6 +3,7 @@ title: 'deos-open500ems-panel: DEOS OPEN 500EMS Controller - Admin Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: deos-open500ems-panel
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'yonyou-fe-templateoftaohong-manager-path-traversal: 用友 FE协作办�
 cve: ''
 severity: 中危
 type: ''
+vendor: 用友
 product: yonyou fe template of taohong manager
 published: '2025-08-01'
 poc: Public

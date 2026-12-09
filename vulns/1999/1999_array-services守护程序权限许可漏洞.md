@@ -3,6 +3,7 @@ title: Array Services守护程序权限许可漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: Array Services
 published: '1999-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微E-cology敏感信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 泛微
 product: 泛微E-cology
 published: '2023-07-13'
 poc: Not yet public

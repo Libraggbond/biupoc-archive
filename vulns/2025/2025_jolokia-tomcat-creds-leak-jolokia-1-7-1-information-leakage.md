@@ -3,6 +3,7 @@ title: 'jolokia-tomcat-creds-leak: Jolokia <= 1.7.1 Information Leakage'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Jolokia
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: TRENDnet路由器TEW-751DR getcfg.php-敏感信息泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: TRENDnet TEW-751DR
 published: '2021-01-19'
 poc: Not yet public

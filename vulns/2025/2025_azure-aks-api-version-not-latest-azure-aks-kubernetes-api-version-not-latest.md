@@ -3,6 +3,7 @@ title: 'azure-aks-api-version-not-latest: Azure AKS Kubernetes API Version Not L
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure AKS
 published: '2025-08-01'
 poc: Public

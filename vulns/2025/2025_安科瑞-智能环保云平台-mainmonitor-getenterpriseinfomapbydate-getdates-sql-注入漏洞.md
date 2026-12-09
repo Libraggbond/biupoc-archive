@@ -3,6 +3,7 @@ title: 安科瑞-智能环保云平台 /MainMonitor/GetEnterpriseInfoMapByDate/G
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 安科瑞 智能环保云平台
 published: '2025-12-05'
 poc: Public

@@ -3,6 +3,7 @@ title: 万户ezEIP企业管理系统 /member/success.aspx 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 万户
 product: 万户ezEIP企业管理系统
 published: '2024-05-31'
 poc: Not yet public

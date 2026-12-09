@@ -3,6 +3,7 @@ title: 满客宝-后台管理系统 downloadProviderFile 任意文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 满客宝 后台管理系统
 published: '2024-08-16'
 poc: Not yet public

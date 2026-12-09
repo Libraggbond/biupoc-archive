@@ -3,6 +3,7 @@ title: GeoVision 已停止維護之設備 - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: GeoVision
 published: ''
 poc: Not yet public

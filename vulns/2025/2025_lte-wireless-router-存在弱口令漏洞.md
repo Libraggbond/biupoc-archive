@@ -3,6 +3,7 @@ title: LTE Wireless Router 存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: LTE Wireless Router
 published: '2025-06-13'
 poc: Not yet public

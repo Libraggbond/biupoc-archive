@@ -3,6 +3,7 @@ title: Tenda企业级路由器默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Tenda企业级路由器
 published: '2021-12-22'
 poc: Not yet public

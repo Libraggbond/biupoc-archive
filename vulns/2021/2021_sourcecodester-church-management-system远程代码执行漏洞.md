@@ -3,6 +3,7 @@ title: Sourcecodester Church Management System远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: Sourcecodester Church Management System
 published: '2021-10-30'
 poc: Not yet public

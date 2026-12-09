@@ -3,6 +3,7 @@ title: 'exposed-mcp-sse-server: MCP SSE API Exposed - Detect'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: exposed mcp sse server
 published: '2025-08-01'
 poc: Public

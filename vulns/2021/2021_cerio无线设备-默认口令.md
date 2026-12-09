@@ -3,6 +3,7 @@ title: Cerio无线设备-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Cerio无线设备
 published: '2021-01-19'
 poc: Not yet public

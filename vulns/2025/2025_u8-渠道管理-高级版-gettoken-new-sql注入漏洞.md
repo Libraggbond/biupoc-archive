@@ -3,6 +3,7 @@ title: U8+渠道管理(高级版) gettoken_new SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: U8+渠道管理(高级版)
 published: '2025-08-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 锐捷 flwo.control.php 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: php
 product: PHP
 published: '2024-07-22'
 poc: Not yet public

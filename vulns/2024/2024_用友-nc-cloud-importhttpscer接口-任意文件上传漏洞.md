@@ -3,6 +3,7 @@ title: 用友 NC Cloud importhttpscer接口 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友NC
 published: '2024-05-06'
 poc: Not yet public

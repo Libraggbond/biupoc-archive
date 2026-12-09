@@ -3,6 +3,7 @@ title: 'admin-account-rename: Administrator Account Rename Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Administrator Account
 published: '2025-08-01'
 poc: Public

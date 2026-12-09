@@ -3,6 +3,7 @@ title: 科立讯通信指挥调度平台 vmonitor.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱
+vendor: ''
 product: 科立讯通信指挥调度平台
 published: '2024-08-16'
 poc: Not yet public

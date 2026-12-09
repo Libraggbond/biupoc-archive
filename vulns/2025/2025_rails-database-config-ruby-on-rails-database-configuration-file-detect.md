@@ -3,6 +3,7 @@ title: 'rails-database-config: Ruby on Rails Database Configuration File - Detec
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ruby on Rails
 published: '2025-08-01'
 poc: Public

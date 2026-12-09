@@ -3,6 +3,7 @@ title: Apache OFBiz 存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 目录穿越
+vendor: apache
 product: Apache OFBiz
 published: '2024-06-05'
 poc: Not yet public

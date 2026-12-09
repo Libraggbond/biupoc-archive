@@ -3,6 +3,7 @@ title: 'azure-nsg-restricted-port-range: Restricted Port Range in Azure NSGs'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure NSG
 published: '2025-08-01'
 poc: Public

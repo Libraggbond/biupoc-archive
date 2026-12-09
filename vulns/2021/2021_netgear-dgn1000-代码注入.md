@@ -3,6 +3,7 @@ title: Netgear DGN1000-代码注入
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: netgear
 product: NETGEAR DGN1000
 published: '2021-06-10'
 poc: Not yet public

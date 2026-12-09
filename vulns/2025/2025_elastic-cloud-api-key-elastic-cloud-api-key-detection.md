@@ -3,6 +3,7 @@ title: 'elastic-cloud-api-key: Elastic Cloud API Key Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: elastic cloud api key
 published: '2025-08-01'
 poc: Public

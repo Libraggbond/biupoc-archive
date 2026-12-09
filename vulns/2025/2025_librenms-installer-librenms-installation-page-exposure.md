@@ -3,6 +3,7 @@ title: 'librenms-installer: LibreNMS Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: librenms
 product: librenms-installer
 published: '2025-08-01'
 poc: Public

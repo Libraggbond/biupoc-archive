@@ -3,6 +3,7 @@ title: 极致CMS Cdn-Src-Ip SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 极致CMS
 published: '2024-02-27'
 poc: Not yet public

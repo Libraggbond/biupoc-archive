@@ -3,6 +3,7 @@ title: Confluence Data Center and Server 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: atlassian
 product: Confluence Data Center and Server
 published: '2023-12-08'
 poc: Not yet public

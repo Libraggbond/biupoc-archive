@@ -3,6 +3,7 @@ title: 锐捷EG易网关 wifi.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷EG易网关
 published: '2024-05-07 14:55:38'
 poc: Not yet public

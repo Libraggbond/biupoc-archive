@@ -3,6 +3,7 @@ title: Ivanti Connect Secure存在XXE注入漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: ivanti
 product: Ivanti Connect Secure
 published: '2024-02-27'
 poc: Not yet public

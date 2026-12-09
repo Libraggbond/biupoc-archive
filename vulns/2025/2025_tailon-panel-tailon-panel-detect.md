@@ -3,6 +3,7 @@ title: 'tailon-panel: Tailon Panel - Detect'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: Tailon Panel
 published: '2025-08-01'
 poc: Public

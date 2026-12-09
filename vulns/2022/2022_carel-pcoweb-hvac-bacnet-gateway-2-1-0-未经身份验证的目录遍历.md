@@ -3,6 +3,7 @@ title: Carel pCOWeb HVAC BACnet Gateway 2.1.0 未经身份验证的目录遍历
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: Carel pCOWeb HVAC BACnet Gateway 2.1.0
 published: '2022-07-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: BusyBox udhcpc远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: BusyBox udhcpc
 published: '2012-07-04'
 poc: Not yet public

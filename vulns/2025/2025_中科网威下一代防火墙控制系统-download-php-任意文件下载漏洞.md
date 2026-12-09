@@ -3,6 +3,7 @@ title: 中科网威下一代防火墙控制系统 download.php 任意文件下�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 下一代防火墙
 published: '2025-01-15'
 poc: Not yet public

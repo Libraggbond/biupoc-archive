@@ -3,6 +3,7 @@ title: 'kube-state-metrics: Kube State Metrics Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: kubernetes
 product: kube-state-metrics
 published: '2025-08-01'
 poc: Public

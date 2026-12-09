@@ -3,6 +3,7 @@ title: 关于NC系统BapAnaRepDefService的sql注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统BapAnaRepDefService
 published: '2026-07-06'
 poc: Not yet public

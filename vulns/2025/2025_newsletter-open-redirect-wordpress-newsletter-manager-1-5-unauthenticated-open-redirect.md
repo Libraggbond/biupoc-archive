@@ -3,6 +3,7 @@ title: 'newsletter-open-redirect: WordPress Newsletter Manager < 1.5 - Unauthent
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Newsletter Manager
 published: '2025-08-01'
 poc: Public

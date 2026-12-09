@@ -3,6 +3,7 @@ title: CacheCloud redis云平台 redis未授权管理员添加
 cve: ''
 severity: 低危
 type: 认证绕过/未认证
+vendor: redis
 product: CacheCloud
 published: '2021-12-30'
 poc: Not yet public

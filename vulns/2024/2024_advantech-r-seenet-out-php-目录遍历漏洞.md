@@ -3,6 +3,7 @@ title: Advantech R-SeeNet out.php 目录遍历漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: advantech
 product: Advantech R-SeeNet
 published: '2024-02-22'
 poc: Not yet public

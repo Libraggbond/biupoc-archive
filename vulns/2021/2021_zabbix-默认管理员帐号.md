@@ -3,6 +3,7 @@ title: Zabbix-默认管理员帐号
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: zabbix
 product: Zabbix
 published: '2021-01-19'
 poc: Not yet public

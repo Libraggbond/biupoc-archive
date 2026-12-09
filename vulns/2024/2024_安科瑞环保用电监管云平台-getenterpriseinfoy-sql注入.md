@@ -3,6 +3,7 @@ title: 安科瑞环保用电监管云平台 GetEnterpriseInfoY SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 安科瑞环保用电监管云平台
 published: '2024-12-25'
 poc: Not yet public

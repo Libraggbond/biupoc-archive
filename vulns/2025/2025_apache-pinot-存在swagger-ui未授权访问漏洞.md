@@ -3,6 +3,7 @@ title: Apache Pinot 存在swagger-ui未授权访问漏洞
 cve: ''
 severity: 低危
 type: 认证绕过/未认证
+vendor: apache
 product: Apache Pinot
 published: '2025-06-26'
 poc: Not yet public

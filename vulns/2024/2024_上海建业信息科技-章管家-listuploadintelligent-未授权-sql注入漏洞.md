@@ -3,6 +3,7 @@ title: 上海建业信息科技 章管家 listUploadIntelligent 未授权 SQL注
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 章管家
 published: '2024-08-15'
 poc: Public

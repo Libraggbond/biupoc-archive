@@ -3,6 +3,7 @@ title: 通达OA /mobile/auth_mobi.php 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 通达
 product: 通达OA
 published: '2023-03-22'
 poc: Not yet public

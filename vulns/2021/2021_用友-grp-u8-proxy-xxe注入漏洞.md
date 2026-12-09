@@ -3,6 +3,7 @@ title: 用友 GRP-U8 /Proxy XXE注入漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友GRP-U8
 published: '2021-03-16 11:28:55'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友-GRP-U8系统cm_info_list.jsp文件itype参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友GRP-U8
 published: '2021-01-19'
 poc: Not yet public

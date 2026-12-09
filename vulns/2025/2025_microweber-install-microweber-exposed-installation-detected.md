@@ -3,6 +3,7 @@ title: 'microweber-install: Microweber Exposed Installation - Detected'
 cve: ''
 severity: 高危
 type: ''
+vendor: microweber
 product: Microweber
 published: '2025-08-01'
 poc: Public

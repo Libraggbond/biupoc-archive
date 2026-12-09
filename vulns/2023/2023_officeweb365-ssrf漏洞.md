@@ -3,6 +3,7 @@ title: OfficeWeb365 SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: ''
 product: OfficeWeb365
 published: '2023-11-20'
 poc: Not yet public

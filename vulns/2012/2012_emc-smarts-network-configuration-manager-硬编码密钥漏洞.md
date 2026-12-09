@@ -3,6 +3,7 @@ title: EMC Smarts Network Configuration Manager 硬编码密钥漏洞
 cve: ''
 severity: 中危
 type: 密码学问题
+vendor: ''
 product: EMC Smarts Network Configuration Manager
 published: '2012-11-28'
 poc: Not yet public

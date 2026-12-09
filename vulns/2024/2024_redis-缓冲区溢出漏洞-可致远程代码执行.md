@@ -3,6 +3,7 @@ title: Redis 缓冲区溢出漏洞 可致远程代码执行
 cve: ''
 severity: 高危
 type: 其它
+vendor: redis
 product: Redis
 published: '2024-10-08'
 poc: Not yet public

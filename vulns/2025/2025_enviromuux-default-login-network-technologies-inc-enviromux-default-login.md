@@ -3,6 +3,7 @@ title: 'enviromuux-default-login: Network Technologies Inc ENVIROMUX - Default L
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ENVIROMUX
 published: '2025-08-01'
 poc: Public

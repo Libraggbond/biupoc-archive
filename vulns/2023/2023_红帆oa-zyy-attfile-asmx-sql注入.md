@@ -3,6 +3,7 @@ title: 红帆oa zyy_attfile.asmx sql注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 红帆
 product: 红帆OA
 published: '2023-07-12'
 poc: Public

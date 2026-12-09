@@ -3,6 +3,7 @@ title: 'jetty-directory-listing: Eclipse Jetty - Directory Listing Enabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Eclipse Jetty
 published: '2026-01-08'
 poc: Public

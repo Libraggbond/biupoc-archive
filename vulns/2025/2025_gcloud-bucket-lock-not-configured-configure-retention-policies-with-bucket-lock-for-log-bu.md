@@ -3,6 +3,7 @@ title: 'gcloud-bucket-lock-not-configured: Configure Retention Policies with Buc
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google Cloud Storage
 published: '2025-08-01'
 poc: Public

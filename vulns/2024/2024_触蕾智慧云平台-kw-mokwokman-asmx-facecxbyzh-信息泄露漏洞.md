@@ -3,6 +3,7 @@ title: 触蕾智慧云平台 /kw_mokwokman.asmx/facecxbyzh 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 触蕾智慧云平台
 published: '2024-12-17'
 poc: Not yet public

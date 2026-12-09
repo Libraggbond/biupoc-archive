@@ -3,6 +3,7 @@ title: 'onetrust-geolocation-csp-bypass: Content-Security-Policy Bypass - OneTru
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: OneTrust Geolocation
 published: '2025-08-01'
 poc: Public

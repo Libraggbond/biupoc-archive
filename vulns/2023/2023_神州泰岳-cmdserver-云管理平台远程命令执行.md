@@ -3,6 +3,7 @@ title: 神州泰岳 cmdserver 云管理平台远程命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 神州泰岳cmdserver
 published: '2023-06-12 16:22:16'
 poc: Not yet public

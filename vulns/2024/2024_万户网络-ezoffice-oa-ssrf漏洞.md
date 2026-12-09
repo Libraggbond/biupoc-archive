@@ -3,6 +3,7 @@ title: 万户网络 ezOffice OA SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 万户
 product: ezOfficeOA
 published: '2024-01-16'
 poc: Not yet public

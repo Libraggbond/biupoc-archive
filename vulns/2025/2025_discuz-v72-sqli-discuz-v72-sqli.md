@@ -3,6 +3,7 @@ title: 'discuz-v72-sqli: Discuz V72 sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Discuz V72
 published: '2025-08-01'
 poc: Public

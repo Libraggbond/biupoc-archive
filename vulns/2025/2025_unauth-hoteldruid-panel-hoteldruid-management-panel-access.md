@@ -3,6 +3,7 @@ title: 'unauth-hoteldruid-panel: Hoteldruid Management Panel Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: digitaldruid
 product: Hoteldruid
 published: '2025-08-01'
 poc: Public

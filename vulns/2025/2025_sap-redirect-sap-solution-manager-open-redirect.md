@@ -3,6 +3,7 @@ title: 'sap-redirect: SAP Solution Manager - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: sap
 product: SAP Solution Manager
 published: '2025-08-01'
 poc: Public

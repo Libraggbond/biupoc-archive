@@ -3,6 +3,7 @@ title: Cisco Industrial Ethernet 3000系列交换机硬编码SNMP团体名漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: cisco
 product: Cisco Industrial Ethernet 3000交换机
 published: '2010-07-09'
 poc: Not yet public

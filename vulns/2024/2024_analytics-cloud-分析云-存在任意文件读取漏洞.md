@@ -3,6 +3,7 @@ title: Analytics Cloud 分析云 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Analytics Cloud
 published: '2024-07-19'
 poc: Not yet public

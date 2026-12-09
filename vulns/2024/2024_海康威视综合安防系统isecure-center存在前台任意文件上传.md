@@ -3,6 +3,7 @@ title: 海康威视综合安防系统ISecure Center存在前台任意文件上�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 海康威视
 product: 海康威视综合安防系统ISecure Center
 published: '2024-07-17'
 poc: Not yet public

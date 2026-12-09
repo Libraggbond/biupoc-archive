@@ -3,6 +3,7 @@ title: Chat2DB Mysql JDBC 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: oracle
 product: Chat2DB
 published: '2024-04-22'
 poc: Not yet public

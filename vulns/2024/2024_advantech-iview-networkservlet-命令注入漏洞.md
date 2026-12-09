@@ -3,6 +3,7 @@ title: Advantech iView NetworkServlet 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Advantech iView NetworkServlet
 published: '2024-02-22'
 poc: Not yet public

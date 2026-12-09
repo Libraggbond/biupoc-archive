@@ -3,6 +3,7 @@ title: 科讯一卡通管理系统getRechargeToICCard存在信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 科讯一卡通管理系统
 published: '2024-07-24'
 poc: Not yet public

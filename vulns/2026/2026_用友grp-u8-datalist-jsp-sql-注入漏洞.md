@@ -3,6 +3,7 @@ title: 用友GRP-U8 /datalist.jsp SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友GRP U8
 published: '2026-04-24'
 poc: Not yet public

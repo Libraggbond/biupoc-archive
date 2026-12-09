@@ -3,6 +3,7 @@ title: WordPress plugin NinjaTeam Chat for Telegram 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: NinjaTeam Chat for Telegram
 published: '2024-12-26'
 poc: Not yet public

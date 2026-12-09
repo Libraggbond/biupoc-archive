@@ -3,6 +3,7 @@ title: 'ssh-gssapiauthentication-disabled: sshd GSSAPIAuthentication - Disabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: sshd
 published: '2025-08-01'
 poc: Public

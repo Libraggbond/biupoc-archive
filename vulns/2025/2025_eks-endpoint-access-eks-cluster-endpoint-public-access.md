@@ -3,6 +3,7 @@ title: 'eks-endpoint-access: EKS Cluster Endpoint Public Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: eks endpoint access
 published: '2025-08-01'
 poc: Public

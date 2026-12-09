@@ -3,6 +3,7 @@ title: LibreHealthIO LH-EHR SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: LibreHealthIO LH-EHR
 published: '2018-08-21'
 poc: Not yet public

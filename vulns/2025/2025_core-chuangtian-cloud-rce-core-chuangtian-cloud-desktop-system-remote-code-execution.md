@@ -3,6 +3,7 @@ title: 'core-chuangtian-cloud-rce: Core Chuangtian Cloud Desktop System - Remote
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Core Chuangtian Cloud Desktop System
 published: '2025-08-01'
 poc: Public

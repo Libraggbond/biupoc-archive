@@ -3,6 +3,7 @@ title: UcSTAR擎旗统一通讯平台 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: UcSTAR
 published: '2024-04-18'
 poc: Not yet public

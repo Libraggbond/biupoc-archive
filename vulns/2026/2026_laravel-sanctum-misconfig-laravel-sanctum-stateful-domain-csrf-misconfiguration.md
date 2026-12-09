@@ -3,6 +3,7 @@ title: 'laravel-sanctum-misconfig: Laravel Sanctum - Stateful Domain CSRF Miscon
 cve: ''
 severity: 中危
 type: ''
+vendor: laravel
 product: Laravel Sanctum
 published: '2026-06-17'
 poc: Public

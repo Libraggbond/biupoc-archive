@@ -3,6 +3,7 @@ title: 1039家校通 TeacherLogin.ashx 存在SQL注入导致任意登录
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 家校通
 published: '2025-02-07'
 poc: Not yet public

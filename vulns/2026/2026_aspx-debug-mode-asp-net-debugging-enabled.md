@@ -3,6 +3,7 @@ title: 'aspx-debug-mode: ASP.NET Debugging Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ASP.NET
 published: '2026-08-18'
 poc: Public

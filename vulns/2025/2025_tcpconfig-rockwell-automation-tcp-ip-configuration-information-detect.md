@@ -3,6 +3,7 @@ title: 'tcpconfig: Rockwell Automation TCP/IP Configuration Information - Detect
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: tcpconfig
 published: '2025-08-01'
 poc: Public

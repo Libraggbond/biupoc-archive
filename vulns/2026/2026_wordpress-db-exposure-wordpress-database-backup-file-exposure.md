@@ -3,6 +3,7 @@ title: 'wordpress-db-exposure: WordPress Database Backup File - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: wordpress
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 'mapgis-cloud-manager-default-password: MapGis Cloud Manager Default Pass
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MapGis Cloud Manager
 published: '2025-08-01'
 poc: Public

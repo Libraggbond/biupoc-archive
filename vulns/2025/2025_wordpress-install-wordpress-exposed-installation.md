@@ -3,6 +3,7 @@ title: 'wordpress-install: WordPress Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2025-09-01'
 poc: Not yet public

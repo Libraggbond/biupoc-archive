@@ -3,6 +3,7 @@ title: '74cms-weixin-sqli: 74CMS weixin.php - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 74cms
 product: 74cms weixin
 published: '2025-08-01'
 poc: Public

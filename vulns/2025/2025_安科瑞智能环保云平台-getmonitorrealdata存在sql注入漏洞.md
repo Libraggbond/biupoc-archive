@@ -3,6 +3,7 @@ title: 安科瑞智能环保云平台 getmonitorrealdata存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 安科瑞智能环保云平台
 published: '2025-07-03'
 poc: Not yet public

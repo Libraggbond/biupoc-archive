@@ -3,6 +3,7 @@ title: 亿玛智慧能源管理平台recharge存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 亿玛智慧能源管理平台
 published: '2026-05-19'
 poc: Not yet public

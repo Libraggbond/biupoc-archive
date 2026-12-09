@@ -3,6 +3,7 @@ title: 黑快馬 Rpage – Reflected XSS
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 黑快馬Rpage
 published: ''
 poc: Not yet public

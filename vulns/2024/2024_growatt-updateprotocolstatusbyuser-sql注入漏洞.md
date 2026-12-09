@@ -3,6 +3,7 @@ title: Growatt updateProtocolStatusByUser SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Growatt
 published: '2024-11-25'
 poc: Not yet public

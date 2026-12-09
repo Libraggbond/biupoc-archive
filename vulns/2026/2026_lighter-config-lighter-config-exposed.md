@@ -3,7 +3,8 @@ title: 'lighter-config: Lighter - Config Exposed'
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: exacaster
+product: lighter
 published: '2026-11-09'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：lighter
 - **收录日期**：2026-11-09
 - **PoC 状态**：Public
 

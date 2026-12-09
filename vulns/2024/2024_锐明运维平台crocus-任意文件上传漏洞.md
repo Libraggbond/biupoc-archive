@@ -3,6 +3,7 @@ title: 锐明运维平台Crocus 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 锐明运维平台
 published: '2024-02-23'
 poc: Not yet public

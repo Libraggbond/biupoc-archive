@@ -3,6 +3,7 @@ title: 'digital-ocean-ssrf: Digital Ocean - Server-side request forgery (SSRF)'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Digital Ocean
 published: '2025-08-01'
 poc: Public

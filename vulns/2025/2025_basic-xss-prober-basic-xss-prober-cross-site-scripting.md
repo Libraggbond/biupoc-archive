@@ -3,6 +3,7 @@ title: 'basic-xss-prober: Basic XSS Prober - Cross-Site Scripting'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Basic XSS Prober
 published: '2025-08-01'
 poc: Public

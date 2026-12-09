@@ -3,6 +3,7 @@ title: 'digital-watchdog-default-login: Digital Watchdog - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Digital Watchdog
 published: '2025-08-01'
 poc: Public

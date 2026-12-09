@@ -3,6 +3,7 @@ title: phpMyAdmin setup 目录信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: php
 product: PHP
 published: '2021-03-11'
 poc: Not yet public

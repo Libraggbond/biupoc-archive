@@ -3,6 +3,7 @@ title: 'seeyon-oa-log4j-rce: Seeyon OA (Log4j) - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Seeyon OA
 published: '2025-08-01'
 poc: Public

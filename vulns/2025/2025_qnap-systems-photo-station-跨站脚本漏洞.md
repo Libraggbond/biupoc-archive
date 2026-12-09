@@ -3,6 +3,7 @@ title: QNAP Systems Photo Station 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: QNAP Systems Photo Station
 published: '2025-09-18 18:08:03'
 poc: Not yet public

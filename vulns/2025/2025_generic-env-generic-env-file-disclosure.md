@@ -3,6 +3,7 @@ title: 'generic-env: Generic Env File Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: generic-env
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'h3c-mselfservice-dynamiccontent-properties-rce: H3C 用户自助服务�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 用户自助服务平台
 published: '2025-09-01'
 poc: Not yet public

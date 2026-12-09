@@ -3,6 +3,7 @@ title: Cisco Unified Industrial Wireless Software 命令注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: cisco
 product: Cisco Unified Industrial Wireless Software
 published: '2024-11-08'
 poc: Not yet public

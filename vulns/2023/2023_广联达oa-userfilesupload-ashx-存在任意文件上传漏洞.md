@@ -3,6 +3,7 @@ title: 广联达OA /UserFilesUpload.ashx 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 鉴权绕过
+vendor: 广联达
 product: 广联达OA
 published: '2023-08-19'
 poc: Not yet public

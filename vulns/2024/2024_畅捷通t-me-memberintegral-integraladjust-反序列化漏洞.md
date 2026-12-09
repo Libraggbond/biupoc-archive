@@ -3,6 +3,7 @@ title: 畅捷通T+ ME_MemberIntegral_IntegralAdjust 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 畅捷通T+
 published: '2024-03-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-publicly-accessible-storage-buckets: Check for Publicly Accessibl
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

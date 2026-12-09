@@ -3,6 +3,7 @@ title: PowerJob 存在信息泄露漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: ''
 published: '2026-12-08'
 poc: Not yet public

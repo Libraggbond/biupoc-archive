@@ -3,6 +3,7 @@ title: 汉王e脸通 imgDownload.do 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 汉王
 product: 汉王e脸通
 published: '2025-06-05'
 poc: Not yet public

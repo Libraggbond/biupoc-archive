@@ -3,6 +3,7 @@ title: 'grafana-default-password: Grafana Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: grafana
 product: grafana default password
 published: '2025-08-01'
 poc: Public

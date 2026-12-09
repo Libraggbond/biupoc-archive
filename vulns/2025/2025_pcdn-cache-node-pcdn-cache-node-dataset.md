@@ -3,6 +3,7 @@ title: 'pcdn-cache-node: PCDN Cache Node Dataset'
 cve: ''
 severity: 低危
 type: ''
+vendor: cache-base_project
 product: pcdn-cache-node
 published: '2025-08-01'
 poc: Public

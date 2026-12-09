@@ -3,6 +3,7 @@ title: Horde‘_formvars’表单远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: debian
 product: Horde
 published: '2014-04-01'
 poc: Not yet public

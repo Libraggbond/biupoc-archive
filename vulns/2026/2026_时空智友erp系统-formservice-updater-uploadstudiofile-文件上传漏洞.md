@@ -3,6 +3,7 @@ title: 时空智友ERP系统 /formservice updater.uploadStudioFile 文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 时空智友
 product: 时空智友ERP系统
 published: '2026-06-25'
 poc: Not yet public

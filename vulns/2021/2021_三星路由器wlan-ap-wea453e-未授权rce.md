@@ -3,6 +3,7 @@ title: 三星路由器WLAN AP WEA453e 未授权RCE
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: WLAN AP WEA453e
 published: '2021-01-19'
 poc: Not yet public

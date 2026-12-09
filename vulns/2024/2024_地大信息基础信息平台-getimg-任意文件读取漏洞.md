@@ -3,6 +3,7 @@ title: 地大信息基础信息平台 GetImg 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 地大信息基础信息平台
 published: '2024-09-24'
 poc: Not yet public

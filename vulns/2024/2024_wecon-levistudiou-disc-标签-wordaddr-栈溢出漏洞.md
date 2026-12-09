@@ -3,6 +3,7 @@ title: WECON LeviStudioU Disc 标签 WordAddr 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: LeviStudioU
 published: '2024-03-14'
 poc: Not yet public

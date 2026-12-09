@@ -3,6 +3,7 @@ title: Oracle MySQL Cluster Data Node GSN_SYNC_PATH_REQ Parsing 整数下溢漏�
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: Oracle
 published: '2024-02-22'
 poc: Not yet public

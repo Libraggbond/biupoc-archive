@@ -3,6 +3,7 @@ title: Windows Win32k 特权提升漏洞
 cve: ''
 severity: 高危
 type: 权限管理不当
+vendor: microsoft
 product: windows_server_2019
 published: '2021-02-09'
 poc: Not yet public

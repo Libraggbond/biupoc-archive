@@ -3,6 +3,7 @@ title: Sybase M-Business Anywhere agd.exe username参数远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Sybase M-Business Anywhere
 published: '2022-02-08'
 poc: Not yet public

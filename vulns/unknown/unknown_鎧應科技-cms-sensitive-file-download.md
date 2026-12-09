@@ -3,6 +3,7 @@ title: 鎧應科技 CMS - Sensitive File Download
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鎧應科技CMS
 published: ''
 poc: Not yet public

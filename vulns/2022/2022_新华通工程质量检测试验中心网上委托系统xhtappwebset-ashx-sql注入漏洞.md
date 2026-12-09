@@ -3,6 +3,7 @@ title: 新华通工程质量检测试验中心网上委托系统XhtAppWebSet.ash
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 新华通工程质量检测试验中心网上委托系统XhtAppWebSet.ashx
 published: '2022-03-21'
 poc: Not yet public

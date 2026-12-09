@@ -3,6 +3,7 @@ title: 'netbox-default-login: NetBox - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: netbox-community
 product: NetBox
 published: '2026-04-09'
 poc: Public

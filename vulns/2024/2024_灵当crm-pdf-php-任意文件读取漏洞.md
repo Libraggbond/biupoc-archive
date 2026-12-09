@@ -3,6 +3,7 @@ title: 灵当CRM pdf.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 灵当
 product: 灵当CRM
 published: '2024-10-15'
 poc: Not yet public

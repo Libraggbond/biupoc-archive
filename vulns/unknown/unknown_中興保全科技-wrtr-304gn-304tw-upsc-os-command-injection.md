@@ -3,6 +3,7 @@ title: 中興保全科技 WRTR-304GN-304TW-UPSC - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中興保全科技WRTR-304GN-304TW-UPSC
 published: ''
 poc: Not yet public

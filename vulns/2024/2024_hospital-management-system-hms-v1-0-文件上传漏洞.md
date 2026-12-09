@@ -3,6 +3,7 @@ title: Hospital Management System (HMS) v1.0 文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: hospital_management_system_project
 product: Hospital Management System
 published: '2024-02-22'
 poc: Not yet public

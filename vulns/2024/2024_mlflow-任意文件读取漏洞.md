@@ -3,6 +3,7 @@ title: MLFlow 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: mlflow
 product: MLflow
 published: '2024-02-07'
 poc: Not yet public

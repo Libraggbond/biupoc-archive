@@ -3,6 +3,7 @@ title: 'azure-apim-http2-not-enabled: Azure API Management HTTP/2 Support Not En
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure API Management
 published: '2025-08-01'
 poc: Public

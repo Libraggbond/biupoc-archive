@@ -3,6 +3,7 @@ title: 孚盟云CRM管理系统 /Common/GetIcon.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025
+vendor: 孚盟云
 product: 孚盟云CRM管理系统
 published: '2025-07-14'
 poc: Not yet public

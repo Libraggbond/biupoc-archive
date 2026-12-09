@@ -3,6 +3,7 @@ title: 樂衍 樂晴牙醫管理系統 - Hard-coded Credentials
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 樂衍 樂晴牙醫管理系統
 published: ''
 poc: Not yet public

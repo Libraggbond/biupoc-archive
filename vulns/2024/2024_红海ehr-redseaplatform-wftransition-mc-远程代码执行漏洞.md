@@ -3,6 +3,7 @@ title: 红海eHR /RedseaPlatform/WfTransition.mc 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: 红海云
 product: 红海云eHR
 published: '2024-07-29'
 poc: Not yet public

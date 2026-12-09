@@ -3,6 +3,7 @@ title: 'exist-db-dashboard-access: eXist-DB Dashboard Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: exist db dashboard access
 published: '2026-01-16'
 poc: Public

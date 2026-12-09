@@ -3,6 +3,7 @@ title: 多款Symantec产品远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Symantec
 published: '2015-01-21'
 poc: Not yet public

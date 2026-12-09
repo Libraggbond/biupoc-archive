@@ -3,6 +3,7 @@ title: 同享人力管理管理平台 UploadHandler.ashx 任意文件上传漏�
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 同享人力管理管理平台
 published: '2024-08-09'
 poc: Not yet public

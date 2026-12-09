@@ -3,6 +3,7 @@ title: 亿赛通电子文档管理系统 SaveCDGPermissionFromGFOA SQL注入漏�
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 亿赛通电子文档管理系统
 published: '2024-02-29'
 poc: Not yet public

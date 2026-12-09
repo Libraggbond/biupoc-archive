@@ -3,6 +3,7 @@ title: 'yunlian-pos-erp-zksrservice-sqli: Yunlian POS-ERP ZksrService SQL Inject
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Yunlian POS ERP ZksrService
 published: '2025-08-01'
 poc: Public

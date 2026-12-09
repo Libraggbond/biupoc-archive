@@ -3,6 +3,7 @@ title: 网神SecGate 3600 防火墙sys_export_conf_local_save接口存在任意�
 cve: ''
 severity: 高危
 type: 文件包含
+vendor: ''
 product: 网神SecGate
 published: '2023-10-07'
 poc: Not yet public

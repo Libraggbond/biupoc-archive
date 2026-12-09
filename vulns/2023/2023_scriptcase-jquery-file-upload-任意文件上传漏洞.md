@@ -3,6 +3,7 @@ title: ScriptCase jQuery-File-Upload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: ScriptCase jQuery File Upload
 published: '2023-09-04'
 poc: Not yet public

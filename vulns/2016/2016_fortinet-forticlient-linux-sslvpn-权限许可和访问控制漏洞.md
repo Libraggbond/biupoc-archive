@@ -3,6 +3,7 @@ title: Fortinet FortiClient Linux SSLVPN 权限许可和访问控制漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: fortinet
 product: Fortinet FortiClient
 published: '2016-01-09'
 poc: Not yet public

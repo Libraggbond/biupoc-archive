@@ -3,6 +3,7 @@ title: 宏景 ehr /services/HrpService impInfoByNotice impInfoByNotice XML 外�
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 宏景
 product: 宏景ehr
 published: '2026-02-25'
 poc: Not yet public

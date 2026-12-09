@@ -3,6 +3,7 @@ title: 'CNVD-2021-39012: Wifisky Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Wifisky
 published: '2025-08-01'
 poc: Public

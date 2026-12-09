@@ -3,6 +3,7 @@ title: 'joomla-easyshop-lfi: Joomla! Component Easy Shop 1.2.3 - Local File Incl
 cve: ''
 severity: 高危
 type: ''
+vendor: joomla
 product: Joomla! Component Easy Shop
 published: '2025-08-01'
 poc: Public

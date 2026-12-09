@@ -3,6 +3,7 @@ title: 用友 KSOA UploadImage 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友KSOA
 published: '2024-01-25'
 poc: Not yet public

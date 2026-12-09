@@ -3,6 +3,7 @@ title: Chaos Mesh 访问控制不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Chaos Mesh
 published: '2025-09-17'
 poc: Not yet public

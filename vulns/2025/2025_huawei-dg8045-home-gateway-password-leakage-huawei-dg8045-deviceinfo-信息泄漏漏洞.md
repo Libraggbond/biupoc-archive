@@ -3,6 +3,7 @@ title: 'huawei-dg8045-home-gateway-password-leakage: Huawei DG8045 deviceinfo �
 cve: ''
 severity: 高危
 type: ''
+vendor: 华为
 product: Huawei DG8045
 published: '2025-08-01'
 poc: Public

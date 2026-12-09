@@ -3,6 +3,7 @@ title: 'gcloud-vm-disk-csek-disabled: VM Disk Encryption with Customer-Supplied 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

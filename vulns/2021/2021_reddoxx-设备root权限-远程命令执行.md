@@ -3,6 +3,7 @@ title: REDDOXX 设备root权限-远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: REDDOXX
 published: '2021-01-19'
 poc: Not yet public

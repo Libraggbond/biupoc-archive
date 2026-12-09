@@ -3,6 +3,7 @@ title: 'nextcloud-install: Nextcloud Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: nextcloud install
 published: '2025-08-01'
 poc: Public

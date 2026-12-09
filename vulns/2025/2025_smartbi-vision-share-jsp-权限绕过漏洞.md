@@ -3,6 +3,7 @@ title: Smartbi /vision/share.jsp 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过,命令执行,热点
+vendor: smartbi
 product: Smartbi
 published: '2025-08-22'
 poc: Not yet public

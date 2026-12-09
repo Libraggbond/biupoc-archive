@@ -3,6 +3,7 @@ title: 'apache-filename-enum: Apache Filename Enumeration'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache
 published: '2025-08-01'
 poc: Public

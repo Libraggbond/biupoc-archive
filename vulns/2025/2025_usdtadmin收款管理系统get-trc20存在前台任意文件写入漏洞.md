@@ -3,6 +3,7 @@ title: usdtAdmin收款管理系统get_trc20存在前台任意文件写入漏洞
 cve: ''
 severity: 严重
 type: 任意文件写入
+vendor: ''
 product: usdtAdmin收款管理系统
 published: '2025-03-20'
 poc: Not yet public

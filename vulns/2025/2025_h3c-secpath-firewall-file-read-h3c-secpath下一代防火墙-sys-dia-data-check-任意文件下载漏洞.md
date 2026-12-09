@@ -3,6 +3,7 @@ title: 'h3c-secpath-firewall-file-read: H3C SecPath下一代防火墙 sys_dia_da
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H3C SecPath下一代防火墙
 published: '2025-08-01'
 poc: Public

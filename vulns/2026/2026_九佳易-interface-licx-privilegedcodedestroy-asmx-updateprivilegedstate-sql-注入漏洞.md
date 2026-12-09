@@ -3,6 +3,7 @@ title: 九佳易 Interface/licx/PrivilegedCodeDestroy.asmx/UpdatePrivilegedState
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: ''
 product: 九佳易Interface
 published: '2026-01-23'
 poc: Not yet public

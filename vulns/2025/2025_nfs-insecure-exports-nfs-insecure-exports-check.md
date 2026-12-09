@@ -3,6 +3,7 @@ title: 'nfs-insecure-exports: NFS Insecure Exports Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: nfs-insecure-exports
 published: '2025-08-01'
 poc: Public

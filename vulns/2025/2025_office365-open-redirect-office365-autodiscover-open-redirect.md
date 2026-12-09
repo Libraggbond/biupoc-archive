@@ -3,6 +3,7 @@ title: 'office365-open-redirect: Office365 Autodiscover - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: office365-open-redirect
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'ecology-mobile-plugin-checkserver-sqli: 泛微 Ecology OA SQL 注入漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: ecology mobile plugin checkserver sqli
 published: '2025-08-01'
 poc: Public

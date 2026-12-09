@@ -3,6 +3,7 @@ title: NetInfo办公系统 /downloadFile.down 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: NetInfo
 published: '2024-05-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 網擎資訊 Mail2000 - HttpOnly flag bypass
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 網擎資訊Mail2000
 published: ''
 poc: Not yet public

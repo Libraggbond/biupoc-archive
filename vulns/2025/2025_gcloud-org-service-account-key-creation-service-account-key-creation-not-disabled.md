@@ -3,6 +3,7 @@ title: 'gcloud-org-service-account-key-creation: Service Account Key Creation No
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-org-service-account-key-creation
 published: '2025-08-01'
 poc: Public

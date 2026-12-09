@@ -3,6 +3,7 @@ title: 关于NC importTemplate 接口存在XML实体注入漏洞的修复通告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NC
 published: '2025-03-15'
 poc: Not yet public

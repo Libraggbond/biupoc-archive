@@ -3,6 +3,7 @@ title: 'gcloud-vertexai-secure-boot: Secure Boot Not Enabled for Vertex AI Noteb
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-vertexai-secure-boot
 published: '2025-08-01'
 poc: Public

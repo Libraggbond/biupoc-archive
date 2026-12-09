@@ -3,6 +3,7 @@ title: Mozilla Firefox/Firefox ESR远程内存破坏及缓冲区溢出安全漏�
 cve: ''
 severity: 高危
 type: 类型混乱
+vendor: ''
 product: firefox
 published: '2019-04-27'
 poc: Not yet public

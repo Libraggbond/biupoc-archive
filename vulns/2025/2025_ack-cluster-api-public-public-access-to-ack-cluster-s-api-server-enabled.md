@@ -3,6 +3,7 @@ title: 'ack-cluster-api-public: Public Access to ACK Cluster''s API Server - Ena
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ack-cluster-api-public
 published: '2025-08-01'
 poc: Public

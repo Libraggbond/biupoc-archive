@@ -3,6 +3,7 @@ title: 'mirth-connect-default-login: Mirth Connect - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: nextgen
 product: Mirth Connect
 published: '2026-04-09'
 poc: Public

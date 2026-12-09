@@ -3,6 +3,7 @@ title: Docker Desktop Engine API 未授权访问漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Docker Desktop Engine API
 published: '2025-08-22 11:20:19'
 poc: Not yet public

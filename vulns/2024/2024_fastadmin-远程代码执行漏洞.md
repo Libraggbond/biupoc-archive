@@ -3,6 +3,7 @@ title: FastAdmin 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: fastadmin
 product: FastAdmin
 published: '2024-12-13'
 poc: Not yet public

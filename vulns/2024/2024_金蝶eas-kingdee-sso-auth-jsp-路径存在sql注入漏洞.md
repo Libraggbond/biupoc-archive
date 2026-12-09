@@ -3,6 +3,7 @@ title: 金蝶EAS /kingdee_sso_auth.jsp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金蝶
 product: 金蝶EAS
 published: '2024-04-23'
 poc: Not yet public

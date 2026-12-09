@@ -3,6 +3,7 @@ title: 会捷通云视讯fileDownload任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 会捷通云视讯
 published: '2021-05-20'
 poc: Not yet public

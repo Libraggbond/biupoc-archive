@@ -3,6 +3,7 @@ title: Kentico-CMS 7.0.75 PublicMessageUserSelector.aspx-信息泄漏
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: kentico
 product: Kentico CMS
 published: '2021-01-19'
 poc: Not yet public

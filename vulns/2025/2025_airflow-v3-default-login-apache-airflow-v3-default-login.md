@@ -3,6 +3,7 @@ title: 'airflow-v3-default-login: Apache Airflow v3 Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Airflow
 published: '2025-08-01'
 poc: Public

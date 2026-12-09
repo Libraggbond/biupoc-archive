@@ -3,6 +3,7 @@ title: 用友 U8Cloud MultiRepChooseAction SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8+
 published: '2024-09-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'CNVD-2020-49710: 极致CMS alipay_return_pay SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 极致CMS alipay return pay
 published: '2025-08-01'
 poc: Public

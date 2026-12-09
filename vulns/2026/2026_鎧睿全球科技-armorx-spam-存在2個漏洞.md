@@ -3,6 +3,7 @@ title: 鎧睿全球科技｜ArmorX Spam - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-20'
 poc: Not yet public

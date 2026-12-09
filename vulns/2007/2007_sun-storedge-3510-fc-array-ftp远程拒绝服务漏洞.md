@@ -3,6 +3,7 @@ title: Sun StorEdge 3510 FC Array FTP远程拒绝服务漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: ''
 product: Sun StorEdge 3510 FC Array
 published: '2007-10-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本ESBInvokerServlet存在反序列化的安全公�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2024-07-25'
 poc: Not yet public

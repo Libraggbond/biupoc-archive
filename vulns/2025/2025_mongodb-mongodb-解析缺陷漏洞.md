@@ -3,6 +3,7 @@ title: MongoDB MongoDB 解析缺陷漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: MongoDB
 published: '2025-12-25'
 poc: Not yet public

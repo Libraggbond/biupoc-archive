@@ -3,6 +3,7 @@ title: 'tave-takeover: tave takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: tave takeover
 published: '2025-08-01'
 poc: Public

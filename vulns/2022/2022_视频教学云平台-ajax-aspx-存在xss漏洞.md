@@ -3,6 +3,7 @@ title: 视频教学云平台 Ajax.aspx 存在XSS漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: 视频教学云平台
 published: '2022-04-06'
 poc: Not yet public

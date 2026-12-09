@@ -3,6 +3,7 @@ title: 指挥调度管理平台 broadcast_filelist.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 指挥调度管理平台
 published: '2024-11-01'
 poc: Not yet public

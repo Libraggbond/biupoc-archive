@@ -3,6 +3,7 @@ title: Nacos Jraft 服务文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: nacos
 product: Nacos Jraft
 published: '2024-08-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: EKing-管理易 FileUpload.ihtm 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: EKing管理易
 published: '2024-08-02'
 poc: Not yet public

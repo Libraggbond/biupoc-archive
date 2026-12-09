@@ -3,6 +3,7 @@ title: 'venustech-reportguide-sqli: 启明天钥安全网关前台 sql 注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 启明星辰
 product: venustech-reportguide
 published: '2025-08-01'
 poc: Public

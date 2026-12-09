@@ -3,6 +3,7 @@ title: 'k8s-svc-acct-lookup-set: Ensure service-account-lookup set'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s svc acct lookup set
 published: '2025-08-01'
 poc: Public

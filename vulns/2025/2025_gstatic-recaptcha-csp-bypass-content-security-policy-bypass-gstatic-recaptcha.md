@@ -3,6 +3,7 @@ title: 'gstatic-recaptcha-csp-bypass: Content-Security-Policy Bypass - GStatic r
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: GStatic reCAPTCHA
 published: '2025-08-01'
 poc: Public

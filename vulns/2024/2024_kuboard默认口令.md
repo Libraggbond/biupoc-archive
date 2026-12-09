@@ -3,6 +3,7 @@ title: Kuboard默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: kuboard
 product: Kuboard
 published: '2024-02-28'
 poc: Public

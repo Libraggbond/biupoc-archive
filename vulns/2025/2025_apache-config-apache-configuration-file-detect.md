@@ -3,6 +3,7 @@ title: 'apache-config: Apache Configuration File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: apache-config
 published: '2025-08-01'
 poc: Public

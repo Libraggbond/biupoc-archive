@@ -3,6 +3,7 @@ title: 禅道项目管理系统 misc-captcha-user.html 权限绕过&远程命令
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 禅道
 product: 禅道项目管理系统
 published: '2023-01-14'
 poc: Not yet public

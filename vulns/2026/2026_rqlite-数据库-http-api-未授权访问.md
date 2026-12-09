@@ -3,6 +3,7 @@ title: rqlite 数据库 HTTP API 未授权访问
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-10-29'
 poc: Not yet public

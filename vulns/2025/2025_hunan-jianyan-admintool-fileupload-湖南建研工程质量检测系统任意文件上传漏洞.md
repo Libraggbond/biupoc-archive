@@ -3,6 +3,7 @@ title: 'hunan-jianyan-admintool-fileupload: 湖南建研工程质量检测系统
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 湖南建研工程质量检测系统
 published: '2025-08-01'
 poc: Public

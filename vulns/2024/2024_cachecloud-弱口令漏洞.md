@@ -3,6 +3,7 @@ title: CacheCloud 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: CacheCloud
 published: '2024-06-03'
 poc: Not yet public

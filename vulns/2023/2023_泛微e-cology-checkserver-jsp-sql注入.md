@@ -3,6 +3,7 @@ title: 泛微E-COLOGY CheckServer.jsp SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微ECOLOGY
 published: '2023-05-16'
 poc: Not yet public

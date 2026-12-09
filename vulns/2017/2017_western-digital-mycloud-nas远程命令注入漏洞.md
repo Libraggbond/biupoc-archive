@@ -3,6 +3,7 @@ title: Western Digital MyCloud NAS远程命令注入漏洞
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: ''
 product: mycloud_nas
 published: '2017-01-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Array Networks APV 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行,代码注入
+vendor: ''
 product: Array Networks APV
 published: '2024-09-03'
 poc: Not yet public

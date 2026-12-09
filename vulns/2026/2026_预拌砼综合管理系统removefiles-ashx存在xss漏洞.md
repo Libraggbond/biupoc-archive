@@ -3,6 +3,7 @@ title: 预拌砼综合管理系统RemoveFiles.ashx存在XSS漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: 预拌砼综合管理系统
 published: '2026-03-08'
 poc: Not yet public

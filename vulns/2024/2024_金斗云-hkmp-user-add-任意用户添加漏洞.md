@@ -3,6 +3,7 @@ title: 金斗云 HKMP user/add 任意用户添加漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 金斗云HKMP
 published: '2024-08-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 通天星CMSV6 /point_manage/merge SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,文件上传
+vendor: ''
 product: 通天星CMSV6
 published: '2024-05-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Attachmate Reflection FTP Client ActiveX控件远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: FTP
 published: '2022-02-08'
 poc: Not yet public

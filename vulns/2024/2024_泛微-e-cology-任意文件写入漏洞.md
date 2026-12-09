@@ -3,6 +3,7 @@ title: 泛微 E-Cology 任意文件写入漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 泛微
 product: 泛微E-Cology
 published: '2024-07-22'
 poc: Not yet public

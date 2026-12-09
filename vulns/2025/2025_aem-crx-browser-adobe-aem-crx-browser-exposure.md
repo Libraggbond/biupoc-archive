@@ -3,6 +3,7 @@ title: 'aem-crx-browser: Adobe AEM CRX Browser Exposure'
 cve: ''
 severity: ''
 type: ''
+vendor: adobe
 product: Adobe AEM CRX Browser
 published: '2025-08-01'
 poc: Public

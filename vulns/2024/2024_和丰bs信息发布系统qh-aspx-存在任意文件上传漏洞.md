@@ -3,6 +3,7 @@ title: 和丰BS信息发布系统QH.aspx 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 和丰BS信息发布系统
 published: '2024-04-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ruijie-excu-shell: Ruijie Switch Web Management System EXCU_SHELL - Info
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: Ruijie Switch Web Management System
 published: '2025-08-01'
 poc: Public

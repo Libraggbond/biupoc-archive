@@ -3,6 +3,7 @@ title: 蓝凌OA /sys/webservice/sysSynchroGetOrgWebService 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2024-12-27'
 poc: Not yet public

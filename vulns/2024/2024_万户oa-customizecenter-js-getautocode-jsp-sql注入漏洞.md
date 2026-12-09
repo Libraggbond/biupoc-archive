@@ -3,6 +3,7 @@ title: 万户OA customizecenter/js/getAutoCode.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2024-07-30'
 poc: Not yet public

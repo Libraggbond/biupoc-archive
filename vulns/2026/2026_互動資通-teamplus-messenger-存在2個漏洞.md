@@ -3,6 +3,7 @@ title: 互動資通｜TeamPlus Messenger - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-14'
 poc: Not yet public

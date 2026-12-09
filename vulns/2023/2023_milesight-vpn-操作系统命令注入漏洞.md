@@ -3,6 +3,7 @@ title: Milesight VPN 操作系统命令注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Milesight VPN
 published: '2023-07-06'
 poc: Not yet public

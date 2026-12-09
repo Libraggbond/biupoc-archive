@@ -3,6 +3,7 @@ title: MIT Kerberos 5 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: MIT Kerberos 5
 published: '2015-02-19'
 poc: Not yet public

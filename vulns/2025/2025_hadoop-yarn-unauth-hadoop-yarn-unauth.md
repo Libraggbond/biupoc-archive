@@ -3,6 +3,7 @@ title: 'hadoop-yarn-unauth: Hadoop Yarn Unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hadoop Yarn
 published: '2025-08-01'
 poc: Public

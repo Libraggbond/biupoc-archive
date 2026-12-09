@@ -3,6 +3,7 @@ title: WordPress 插件 Royal Elementor Addons and Templates 任意文件上传�
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: Royal Elementor Addons and Templates
 published: '2024-02-07'
 poc: Not yet public

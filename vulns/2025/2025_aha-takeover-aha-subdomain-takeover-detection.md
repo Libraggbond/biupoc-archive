@@ -3,6 +3,7 @@ title: 'aha-takeover: Aha - Subdomain Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Aha
 published: '2025-08-01'
 poc: Public

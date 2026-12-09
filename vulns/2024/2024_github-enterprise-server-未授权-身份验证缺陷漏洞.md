@@ -3,6 +3,7 @@ title: GitHub Enterprise Server 未授权 身份验证缺陷漏洞
 cve: ''
 severity: 严重
 type: 安全模式绕过
+vendor: github
 product: GitHub Enterprise
 published: '2024-05-23'
 poc: Not yet public

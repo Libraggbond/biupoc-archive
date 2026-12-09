@@ -3,6 +3,7 @@ title: Artifex Ghostscript无限递归调用远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Ghost
 published: '2010-05-20'
 poc: Not yet public

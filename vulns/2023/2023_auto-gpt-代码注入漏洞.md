@@ -3,6 +3,7 @@ title: Auto-GPT 代码注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Auto-GPT
 published: '2023-07-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Foxit Studio Photo PSD文件处理越界写漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: Foxit Studio
 published: '2024-04-11'
 poc: Not yet public

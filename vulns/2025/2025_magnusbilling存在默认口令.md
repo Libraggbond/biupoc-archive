@@ -3,6 +3,7 @@ title: MagnusBilling存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: magnussolution
 product: MagnusBilling
 published: '2025-08-28'
 poc: Not yet public

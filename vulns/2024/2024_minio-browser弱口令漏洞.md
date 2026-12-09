@@ -3,6 +3,7 @@ title: MinIO Browser弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: minio
 product: MinIO
 published: '2024-05-24'
 poc: Not yet public

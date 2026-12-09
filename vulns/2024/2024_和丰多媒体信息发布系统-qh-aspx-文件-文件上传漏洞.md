@@ -3,6 +3,7 @@ title: 和丰多媒体信息发布系统 /QH.aspx 文件 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 和丰多媒体信息发布系统
 published: '2024-05-17'
 poc: Not yet public

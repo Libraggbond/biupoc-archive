@@ -3,6 +3,7 @@ title: 'angjie-crm-rptviewer-ssrf: 昂捷CRM-RptViewer.aspx存在SSRF漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 昂捷CRM-RptViewer
 published: '2025-08-01'
 poc: Public

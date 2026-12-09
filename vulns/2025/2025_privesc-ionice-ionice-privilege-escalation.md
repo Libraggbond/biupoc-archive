@@ -3,6 +3,7 @@ title: 'privesc-ionice: ionice - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ionice
 published: '2025-08-01'
 poc: Public

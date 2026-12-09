@@ -3,6 +3,7 @@ title: 东胜物流软件 TCodeVoynoAdapter.aspx 文件 strVESSEL 参数 SQL注�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2023-09-01'
 poc: Not yet public

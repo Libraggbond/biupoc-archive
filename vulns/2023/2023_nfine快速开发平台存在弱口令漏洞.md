@@ -3,6 +3,7 @@ title: NFine快速开发平台存在弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: NFine
 published: '2023-04-21'
 poc: Not yet public

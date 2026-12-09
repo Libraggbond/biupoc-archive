@@ -3,6 +3,7 @@ title: 'trassir-default-login: Trassir WebView Default Login - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Trassir
 published: '2025-08-01'
 poc: Public

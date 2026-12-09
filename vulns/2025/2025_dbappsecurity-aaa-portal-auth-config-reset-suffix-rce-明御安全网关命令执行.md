@@ -3,6 +3,7 @@ title: 'dbappsecurity-aaa-portal-auth-config-reset-suffix-rce: 明御安全网�
 cve: ''
 severity: 高危
 type: ''
+vendor: 安恒
 product: dbappsecurity
 published: '2025-08-01'
 poc: Public

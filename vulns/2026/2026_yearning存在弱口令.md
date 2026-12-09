@@ -3,6 +3,7 @@ title: Yearning存在弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: yearning
 product: Yearning
 published: '2026-02-04'
 poc: Not yet public

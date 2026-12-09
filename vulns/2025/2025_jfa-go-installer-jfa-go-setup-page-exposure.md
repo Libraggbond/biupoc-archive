@@ -3,6 +3,7 @@ title: 'jfa-go-installer: jfa-go Setup Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: jfa go installer
 published: '2025-08-01'
 poc: Public

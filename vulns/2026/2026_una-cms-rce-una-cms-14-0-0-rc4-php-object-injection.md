@@ -3,6 +3,7 @@ title: 'una-cms-rce: UNA CMS <= 14.0.0-RC4 - PHP Object Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: UNA CMS
 published: '2026-08-18'
 poc: Public

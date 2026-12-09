@@ -3,6 +3,7 @@ title: WordPress plugin Extra Product Options Builder for WooCommerce 跨站脚�
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2024-10-28'
 poc: Not yet public

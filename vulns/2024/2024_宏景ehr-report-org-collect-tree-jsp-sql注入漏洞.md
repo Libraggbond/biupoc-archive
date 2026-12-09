@@ -3,6 +3,7 @@ title: 宏景eHR report_org_collect_tree.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景eHR
 published: '2024-03-13'
 poc: Not yet public

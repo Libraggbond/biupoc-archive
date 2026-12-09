@@ -3,7 +3,8 @@ title: 'caldera-default-login: MITRE Caldera - Default Login'
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: mitre
+product: caldera
 published: '2026-10-15'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：caldera
 - **收录日期**：2026-10-15
 - **PoC 状态**：Public
 

@@ -3,6 +3,7 @@ title: 广联达-Linkworks /org/WebHttpHandle 未授权访问漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: 广联达
 product: 广联达Linkworks
 published: '2024-11-01'
 poc: Not yet public

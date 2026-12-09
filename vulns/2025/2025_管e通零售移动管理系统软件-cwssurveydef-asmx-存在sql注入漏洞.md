@@ -3,6 +3,7 @@ title: 管e通零售移动管理系统软件 CWSSurveyDef.asmx 存在SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 管e通零售移动管理系统软件
 published: '2025-11-24'
 poc: Not yet public

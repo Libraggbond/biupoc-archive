@@ -3,6 +3,7 @@ title: 'batflat-default-login: Batflat CMS - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: batflat
 product: Batflat CMS
 published: '2025-08-01'
 poc: Public

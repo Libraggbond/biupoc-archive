@@ -3,6 +3,7 @@ title: 关于U8cloud2.6-5.1sp版本extsystem.dst接口存在SQL注入漏洞的�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-07-24'
 poc: Not yet public

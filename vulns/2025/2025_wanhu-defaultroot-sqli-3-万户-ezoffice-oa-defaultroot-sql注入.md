@@ -3,6 +3,7 @@ title: 'wanhu-defaultroot-sqli-3: 万户 Ezoffice OA defaultroot SQL注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: 万户Ezoffice OA
 published: '2025-08-01'
 poc: Public

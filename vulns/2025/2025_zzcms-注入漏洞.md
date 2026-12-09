@@ -3,6 +3,7 @@ title: ZZCMS 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: ZCMS
 published: '2025-01-21'
 poc: Not yet public

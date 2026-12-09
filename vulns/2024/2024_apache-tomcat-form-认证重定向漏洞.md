@@ -3,6 +3,7 @@ title: Apache Tomcat FORM 认证重定向漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: apache
 product: Apache Tomcat
 published: '2024-07-18'
 poc: Not yet public

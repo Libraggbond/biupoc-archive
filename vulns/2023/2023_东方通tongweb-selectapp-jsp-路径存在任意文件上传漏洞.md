@@ -3,6 +3,7 @@ title: 东方通TongWeb /selectApp.jsp 路径存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 东方通
 product: 东方通TongWeb
 published: '2023-10-24'
 poc: Not yet public

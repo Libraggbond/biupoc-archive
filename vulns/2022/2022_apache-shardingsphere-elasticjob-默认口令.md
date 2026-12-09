@@ -3,6 +3,7 @@ title: Apache ShardingSphere ElasticJob 默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Apache ShardingSphere ElasticJob
 published: '2022-02-10'
 poc: Not yet public

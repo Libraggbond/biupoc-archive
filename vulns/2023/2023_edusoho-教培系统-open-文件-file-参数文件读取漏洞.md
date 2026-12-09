@@ -3,6 +3,7 @@ title: EduSoho 教培系统 open 文件 file 参数文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: EduSoho教培系统
 published: '2023-09-28'
 poc: Not yet public

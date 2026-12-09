@@ -3,6 +3,7 @@ title: 'vmware-detect: Vmware Vcenter - Build Version'
 cve: ''
 severity: 低危
 type: ''
+vendor: vmware
 product: Vmware Vcenter
 published: '2025-08-01'
 poc: Public

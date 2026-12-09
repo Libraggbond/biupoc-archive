@@ -3,6 +3,7 @@ title: Md-To-Pdf 未授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Md-To-Pdf
 published: '2025-11-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: DynamoDB Admin 控制台未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: DynamoDB
 published: '2021-12-21'
 poc: Not yet public

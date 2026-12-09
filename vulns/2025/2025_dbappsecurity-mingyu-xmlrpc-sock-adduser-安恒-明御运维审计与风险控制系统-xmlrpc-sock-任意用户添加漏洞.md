@@ -3,6 +3,7 @@ title: 'dbappsecurity-mingyu-xmlrpc-sock-adduser: 安恒 明御运维审计与�
 cve: ''
 severity: 高危
 type: ''
+vendor: 安恒
 product: 安恒 明御运维审计与风险控制系统
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Geovision IP 摄像头PictureCatch.cgi 文件存在命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Geovision IPCamera
 published: '2023-06-01'
 poc: Not yet public

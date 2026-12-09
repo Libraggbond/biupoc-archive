@@ -3,6 +3,7 @@ title: 'webview-universal-access: Android WebView Universal Access - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: webview universal access
 published: '2025-08-01'
 poc: Public

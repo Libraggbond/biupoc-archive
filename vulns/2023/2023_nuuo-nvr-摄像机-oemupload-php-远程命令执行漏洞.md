@@ -3,6 +3,7 @@ title: NUUO NVR 摄像机 /oemupload.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: NUUO NVR
 published: '2023-09-05 14:56:47'
 poc: Not yet public

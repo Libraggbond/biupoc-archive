@@ -3,6 +3,7 @@ title: 'moodle-installer: Moodle Installation Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: moodle
 product: moodle installer
 published: '2025-08-01'
 poc: Public

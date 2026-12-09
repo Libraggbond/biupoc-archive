@@ -3,6 +3,7 @@ title: 'bsphp-nauthorized-access: BSPHP index.php 未授权访问信息泄露漏
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: BSPHP
 published: '2025-08-01'
 poc: Public

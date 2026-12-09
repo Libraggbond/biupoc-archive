@@ -3,6 +3,7 @@ title: 泛微E-Mobile installOperator.do 服务端请求伪造漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2024-07-25'
 poc: Not yet public

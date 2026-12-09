@@ -3,6 +3,7 @@ title: 玉帛软件仓库管理系统Board_CKSH_XM存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-08-14'
 poc: Not yet public

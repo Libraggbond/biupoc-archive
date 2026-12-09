@@ -3,6 +3,7 @@ title: Kyan 网络监控设备 license.php远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Kyan
 published: '2021-09-16'
 poc: Not yet public

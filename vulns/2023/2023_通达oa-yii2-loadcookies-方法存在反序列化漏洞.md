@@ -3,6 +3,7 @@ title: 通达OA YII2 loadCookies 方法存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 通达
 product: 通达OA
 published: '2023-08-07'
 poc: Not yet public

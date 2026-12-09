@@ -3,6 +3,7 @@ title: 'flix-ax8-command-injection: FLIR-AX8 res.php'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: flix-ax8
 published: '2025-08-01'
 poc: Public

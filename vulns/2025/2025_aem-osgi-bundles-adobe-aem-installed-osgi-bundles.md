@@ -3,6 +3,7 @@ title: 'aem-osgi-bundles: Adobe AEM Installed OSGI Bundles'
 cve: ''
 severity: 低危
 type: ''
+vendor: adobe
 product: AEM OSGI Bundles
 published: '2025-08-01'
 poc: Public

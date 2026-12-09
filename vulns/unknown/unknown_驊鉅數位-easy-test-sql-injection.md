@@ -3,6 +3,7 @@ title: 驊鉅數位 Easy Test - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 驊鉅數位Easy Test
 published: ''
 poc: Not yet public

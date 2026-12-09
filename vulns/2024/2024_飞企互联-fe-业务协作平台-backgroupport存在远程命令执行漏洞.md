@@ -3,6 +3,7 @@ title: 飞企互联 FE 业务协作平台 backgroupport存在远程命令执行�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 飞企互联
 product: 飞企互联FE业务协作平台
 published: '2024-04-07'
 poc: Not yet public

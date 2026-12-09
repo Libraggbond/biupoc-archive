@@ -3,6 +3,7 @@ title: 润乾报表平台 InputServlet 接口存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 润乾报表
 published: '2024-04-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 汇智ERP系统 Upload.aspx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 汇智ERP系统
 published: '2024-11-20'
 poc: Not yet public

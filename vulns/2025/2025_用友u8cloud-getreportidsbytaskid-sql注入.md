@@ -3,6 +3,7 @@ title: 用友U8Cloud getReportIdsByTaskId sql注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2025-05-16'
 poc: Not yet public

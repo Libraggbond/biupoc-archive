@@ -3,6 +3,7 @@ title: Apache Axis2 Version 'xsd'参数-目录遍历
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: apache
 product: Axis2
 published: '2021-01-19'
 poc: Not yet public

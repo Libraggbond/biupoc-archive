@@ -3,6 +3,7 @@ title: Naviwebs Navigate CMS 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: Naviwebs Navigate CMS
 published: '2024-02-29'
 poc: Not yet public

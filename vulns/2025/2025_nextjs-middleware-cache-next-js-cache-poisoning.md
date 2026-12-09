@@ -3,6 +3,7 @@ title: 'nextjs-middleware-cache: Next.js - Cache Poisoning'
 cve: ''
 severity: 高危
 type: ''
+vendor: vercel
 product: nextjs-middleware-cache
 published: '2025-08-01'
 poc: Public

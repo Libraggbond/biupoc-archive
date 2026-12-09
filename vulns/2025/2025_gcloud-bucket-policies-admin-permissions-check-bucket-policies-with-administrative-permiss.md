@@ -3,6 +3,7 @@ title: 'gcloud-bucket-policies-admin-permissions: Check Bucket Policies with Adm
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud bucket policies admin permissions
 published: '2025-08-01'
 poc: Public

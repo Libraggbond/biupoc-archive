@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台 /center/api/session 反序列化漏�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2024-03-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 禅道项目管理系统 /api-getModel-api-sql-sql 路径存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 禅道
 product: 禅道项目管理系统
 published: '2022-12-30'
 poc: Not yet public

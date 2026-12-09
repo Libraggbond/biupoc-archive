@@ -3,6 +3,7 @@ title: 泛微OA /api/workflow/regform/remarkOperate 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 泛微
 product: 泛微OA
 published: '2025-07-07 15:56:57'
 poc: Not yet public

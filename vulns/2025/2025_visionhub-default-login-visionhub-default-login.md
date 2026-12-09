@@ -3,6 +3,7 @@ title: 'visionhub-default-login: VisionHub Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: VisionHub
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 璐华RuvarHRM人力资源管理系统存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: RuvarHRM
 published: '2024-07-17'
 poc: Not yet public

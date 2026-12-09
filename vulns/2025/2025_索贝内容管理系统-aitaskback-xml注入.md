@@ -3,6 +3,7 @@ title: 索贝内容管理系统 AITaskBack xml注入
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 索贝
 product: 索贝内容管理系统
 published: '2025-08-19'
 poc: Public

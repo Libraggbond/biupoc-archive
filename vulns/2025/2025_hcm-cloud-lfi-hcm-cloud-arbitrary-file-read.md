@@ -3,6 +3,7 @@ title: 'hcm-cloud-lfi: HCM Cloud - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HCM Cloud
 published: '2025-08-01'
 poc: Public

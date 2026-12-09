@@ -3,6 +3,7 @@ title: 用友 NC Cloud queryPsnInfo接口 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: NC Cloud
 published: '2024-07-05'
 poc: Not yet public

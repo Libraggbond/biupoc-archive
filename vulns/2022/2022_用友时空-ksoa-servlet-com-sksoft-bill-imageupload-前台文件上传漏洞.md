@@ -3,6 +3,7 @@ title: 用友时空 KSOA /servlet/com.sksoft.bill.ImageUpload 前台文件上传
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 用友
 product: 用友时空KSOA
 published: '2022-08-01'
 poc: Not yet public

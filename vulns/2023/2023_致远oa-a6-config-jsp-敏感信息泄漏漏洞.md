@@ -3,6 +3,7 @@ title: 致远OA A6 config.jsp 敏感信息泄漏漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 致远
 product: 致远OA
 published: '2023-07-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 浪潮财务云 dataaccessenginewebservice 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 浪潮
 product: 浪潮财务云
 published: '2024-08-19'
 poc: Not yet public

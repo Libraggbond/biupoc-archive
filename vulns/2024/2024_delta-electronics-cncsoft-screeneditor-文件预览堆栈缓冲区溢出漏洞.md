@@ -3,6 +3,7 @@ title: Delta Electronics CNCSoft ScreenEditor 文件预览堆栈缓冲区溢出�
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: CNCSoft ScreenEditor
 published: '2024-03-14'
 poc: Not yet public

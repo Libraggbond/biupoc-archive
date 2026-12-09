@@ -3,6 +3,7 @@ title: 朗坤智慧科技智能企业管理系统 MobileFileUploadServlet 任意
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 朗坤智慧科技智能企业管理系统
 published: '2024-06-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'codeception-config: Codeception YAML Configuration File - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: codeception
 product: Codeception
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 宝兰德-BESAppServer 管理控制台存在XML实体注入漏洞
 cve: ''
 severity: 低危
 type: XXE
+vendor: ''
 product: 宝兰德BESAppServer
 published: '2022-07-17'
 poc: Not yet public

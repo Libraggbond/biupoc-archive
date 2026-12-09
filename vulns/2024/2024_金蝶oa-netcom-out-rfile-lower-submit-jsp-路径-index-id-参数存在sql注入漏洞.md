@@ -3,6 +3,7 @@ title: 金蝶OA /netcom_out_rfile_lower_submit.jsp 路径 index_id 参数存在S
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金蝶
 product: 金蝶OA
 published: '2024-04-23'
 poc: Not yet public

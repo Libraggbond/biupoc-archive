@@ -3,6 +3,7 @@ title: Delta Electronics InfraSuite Device Master Device-DataCollect 反序列�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Delta Electronics InfraSuite Device Master Device-DataCollect
 published: '2024-02-22'
 poc: Not yet public

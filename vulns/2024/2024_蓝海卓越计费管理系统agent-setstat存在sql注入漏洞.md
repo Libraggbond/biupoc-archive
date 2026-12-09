@@ -3,6 +3,7 @@ title: 蓝海卓越计费管理系统agent_setstat存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 蓝海卓越计费管理系统
 published: '2024-05-23'
 poc: Not yet public

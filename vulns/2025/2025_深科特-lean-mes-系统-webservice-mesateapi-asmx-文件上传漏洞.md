@@ -3,6 +3,7 @@ title: 深科特 LEAN MES 系统 WebService/MesATEApi.asmx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 深科特
 product: 深科特LEAN MES系统
 published: '2025-12-12'
 poc: Not yet public

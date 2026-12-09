@@ -3,6 +3,7 @@ title: Campuswit系统存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: Campuswit
 published: '2024-03-25'
 poc: Not yet public

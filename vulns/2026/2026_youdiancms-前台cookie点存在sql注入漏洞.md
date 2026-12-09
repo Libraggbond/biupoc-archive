@@ -3,6 +3,7 @@ title: YouDianCMS-前台Cookie点存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-10-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: D-Link 無線路由器 - Hidden Functionality
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: D-Link無線路由器
 published: ''
 poc: Not yet public

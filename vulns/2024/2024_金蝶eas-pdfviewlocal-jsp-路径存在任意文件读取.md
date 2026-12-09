@@ -3,6 +3,7 @@ title: 金蝶EAS /pdfViewLocal.jsp 路径存在任意文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 金蝶
 product: 金蝶EAS
 published: '2024-02-20'
 poc: Not yet public

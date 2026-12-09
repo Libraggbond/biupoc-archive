@@ -3,6 +3,7 @@ title: 'tplink-r470t-default-login: TP-LINK Router R470T - Default-Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: tp-link
 product: TPLINK Router R470T
 published: '2025-08-01'
 poc: Public

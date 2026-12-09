@@ -3,6 +3,7 @@ title: 皓峰防火墙 login.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 皓峰防火墙
 published: '2024-05-31'
 poc: Not yet public

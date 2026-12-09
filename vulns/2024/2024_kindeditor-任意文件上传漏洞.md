@@ -3,6 +3,7 @@ title: Kindeditor 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: kindsoft
 product: Kindeditor
 published: '2024-01-18'
 poc: Not yet public

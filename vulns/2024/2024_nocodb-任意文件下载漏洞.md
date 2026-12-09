@@ -3,6 +3,7 @@ title: NocoDB 任意文件下载漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: nocodb
 product: NocoDB
 published: '2024-02-07'
 poc: Not yet public

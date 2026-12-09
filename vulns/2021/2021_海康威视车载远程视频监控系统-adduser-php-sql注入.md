@@ -3,6 +3,7 @@ title: 海康威视车载远程视频监控系统 AddUser.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 海康威视
 product: 海康威视车载远程视频监控系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 飞企互联 FE 业务协作平台 magePath 参数文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 飞企互联
 product: 飞企互联FE业务协作平台
 published: '2023-08-11'
 poc: Not yet public

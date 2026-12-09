@@ -3,6 +3,7 @@ title: Datart存在前台权限绕过
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: ''
 product: ''
 published: '2026-11-04'
 poc: Not yet public

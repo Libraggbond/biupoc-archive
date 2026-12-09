@@ -3,6 +3,7 @@ title: MindsDB /api/handlers/byom/xxxx 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: mindsdb
 product: MindsDB
 published: '2026-02-06'
 poc: Public

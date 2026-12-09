@@ -3,6 +3,7 @@ title: 'gcloud-iam-primitive-roles: Minimize the Use of Primitive Roles'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-iam-primitive-roles
 published: '2025-08-01'
 poc: Public

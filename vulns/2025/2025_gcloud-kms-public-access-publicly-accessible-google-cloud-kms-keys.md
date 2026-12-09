@@ -3,6 +3,7 @@ title: 'gcloud-kms-public-access: Publicly Accessible Google Cloud KMS Keys'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-kms-public-access
 published: '2025-08-01'
 poc: Public

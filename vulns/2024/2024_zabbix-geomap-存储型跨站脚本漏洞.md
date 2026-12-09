@@ -3,6 +3,7 @@ title: Zabbix Geomap 存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: zabbix
 product: Zabbix
 published: '2024-02-07'
 poc: Not yet public

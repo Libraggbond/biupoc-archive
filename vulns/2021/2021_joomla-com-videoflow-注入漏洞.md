@@ -3,6 +3,7 @@ title: Joomla com_videoflow-注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: joomla
 product: Joomla
 published: '2021-01-19'
 poc: Not yet public

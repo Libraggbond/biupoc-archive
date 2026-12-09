@@ -3,6 +3,7 @@ title: 金和JC6协同管理平台oaplusrangedownloadfile存在文件下载漏�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 金和
 product: 金和JC6协同管理平台
 published: '2024-12-15'
 poc: Public

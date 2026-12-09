@@ -3,6 +3,7 @@ title: 英赛特互联网客户服务平台 cczp.asp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 英赛特互联网客户服务平台
 published: '2026-01-20'
 poc: Not yet public

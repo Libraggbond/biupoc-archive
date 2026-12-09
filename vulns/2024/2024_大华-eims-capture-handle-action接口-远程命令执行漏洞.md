@@ -3,6 +3,7 @@ title: 大华 EIMS capture_handle.action接口 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 大华
 product: 大华EIMS
 published: '2024-05-31 16:42:35'
 poc: Not yet public

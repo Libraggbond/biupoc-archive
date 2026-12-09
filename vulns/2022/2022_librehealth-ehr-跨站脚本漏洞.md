@@ -3,6 +3,7 @@ title: LibreHealth EHR 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: LibreHealth EHR
 published: '2022-06-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友NC /portal/pt/PaWfm/open 路径 proDefPk 参数存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-04-23'
 poc: Public

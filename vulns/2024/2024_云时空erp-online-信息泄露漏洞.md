@@ -3,6 +3,7 @@ title: 云时空ERP online 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 云时空ERP
 published: '2024-08-14'
 poc: Not yet public

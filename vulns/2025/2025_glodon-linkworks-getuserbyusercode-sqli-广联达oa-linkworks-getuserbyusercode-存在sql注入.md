@@ -3,6 +3,7 @@ title: 'glodon-linkworks-Getuserbyusercode-sqli: 广联达oa Linkworks Getuserby
 cve: ''
 severity: 高危
 type: ''
+vendor: 广联达
 product: 广联达oa Linkworks
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 通天星CMSV6 inspectfileupload 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 通天星CMS
 published: '2024-03-26'
 poc: Not yet public

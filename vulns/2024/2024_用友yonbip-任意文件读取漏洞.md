@@ -3,6 +3,7 @@ title: 用友YonBIP 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友YonBIP
 published: '2024-11-13'
 poc: Not yet public

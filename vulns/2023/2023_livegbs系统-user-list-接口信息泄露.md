@@ -3,6 +3,7 @@ title: LiveGBS系统 user-list 接口信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: LiveGBS
 published: '2023-04-21'
 poc: Not yet public

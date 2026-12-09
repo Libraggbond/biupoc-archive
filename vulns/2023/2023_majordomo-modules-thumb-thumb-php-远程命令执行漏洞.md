@@ -3,6 +3,7 @@ title: MajorDoMo /modules/thumb/thumb.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: MajorDoMo
 published: '2023-12-17 23:13:43'
 poc: Not yet public

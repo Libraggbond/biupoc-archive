@@ -3,6 +3,7 @@ title: 致远互联FE协作办公平台 SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 致远
 product: 致远互联FE协作办公平台
 published: '2024-05-31'
 poc: Not yet public

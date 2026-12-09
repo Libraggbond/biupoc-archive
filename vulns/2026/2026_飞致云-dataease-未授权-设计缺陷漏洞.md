@@ -3,6 +3,7 @@ title: 飞致云 Dataease 未授权 设计缺陷漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: dataease
 product: 飞致云Dataease
 published: '2026-01-22'
 poc: Not yet public

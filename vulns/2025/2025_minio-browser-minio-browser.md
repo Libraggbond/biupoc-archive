@@ -3,6 +3,7 @@ title: 'minio-browser: MinIO Browser'
 cve: ''
 severity: 低危
 type: ''
+vendor: minio
 product: minio browser
 published: '2025-08-01'
 poc: Public

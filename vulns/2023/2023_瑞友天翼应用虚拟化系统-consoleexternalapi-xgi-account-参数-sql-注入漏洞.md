@@ -3,6 +3,7 @@ title: 瑞友天翼应用虚拟化系统 ConsoleExternalApi.XGI account 参数 S
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 瑞友天翼
 product: 瑞友天翼应用虚拟化系统
 published: '2023-05-12'
 poc: Not yet public

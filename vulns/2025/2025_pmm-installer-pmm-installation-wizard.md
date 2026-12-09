@@ -3,6 +3,7 @@ title: 'pmm-installer: PMM Installation Wizard'
 cve: ''
 severity: 高危
 type: ''
+vendor: percona
 product: pmm-installer
 published: '2025-08-01'
 poc: Public

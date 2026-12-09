@@ -3,6 +3,7 @@ title: 'f-secure-policymanager-log4j-rce: F-Secure Policy Manager - Remote Code 
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: F-Secure Policy Manager
 published: '2025-08-01'
 poc: Public

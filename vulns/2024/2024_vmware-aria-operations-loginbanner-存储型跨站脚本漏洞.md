@@ -3,6 +3,7 @@ title: VMware Aria Operations LoginBanner 存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: vmware
 product: VMware Aria Operations
 published: '2024-08-14'
 poc: Not yet public

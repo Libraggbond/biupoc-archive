@@ -3,6 +3,7 @@ title: 'yonyou-mobsm-detect: 用友移动系统管理'
 cve: ''
 severity: 低危
 type: ''
+vendor: 用友
 product: yonyou mobsm
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: ownCloud 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: owncloud
 product: ownCloud
 published: '2019-12-18'
 poc: Not yet public

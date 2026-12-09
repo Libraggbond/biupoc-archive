@@ -3,6 +3,7 @@ title: 'wooyun-2010-080723: Discuz Command Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Discuz
 published: '2025-09-01'
 poc: Not yet public

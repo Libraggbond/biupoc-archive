@@ -3,6 +3,7 @@ title: 'cisco-vmanage-log4j-rce: Cisco vManage (Log4j) - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Cisco vManage
 published: '2025-08-01'
 poc: Public

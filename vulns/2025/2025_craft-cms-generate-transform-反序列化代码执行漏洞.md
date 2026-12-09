@@ -3,6 +3,7 @@ title: Craft CMS generate-transform 反序列化代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: craftcms
 product: Craft CMS
 published: '2025-04-28'
 poc: Not yet public

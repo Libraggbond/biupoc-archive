@@ -3,6 +3,7 @@ title: 发票抽奖平台 /Invoice/plugins/uploadify/uploadFile.jsp 任意文件
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 发票抽奖平台
 published: '2023-08-20'
 poc: Not yet public

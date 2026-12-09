@@ -3,6 +3,7 @@ title: 大华智能物联网综合管理平台 /evo-runs/v1.0/push 命令执行�
 cve: ''
 severity: 高危
 type: 命令执行,HW-2025
+vendor: 大华
 product: 大华智能物联网综合管理平台
 published: '2025-07-14'
 poc: Not yet public

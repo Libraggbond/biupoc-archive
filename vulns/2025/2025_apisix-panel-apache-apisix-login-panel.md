@@ -3,6 +3,7 @@ title: 'apisix-panel: Apache APISIX Login Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: apisixpanel
 published: '2025-08-01'
 poc: Public

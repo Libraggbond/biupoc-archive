@@ -3,6 +3,7 @@ title: seagate网络存储设备folderViewAllFiles.psp文件dirid参数-SQL注�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: seagate
 published: '2021-01-19'
 poc: Not yet public

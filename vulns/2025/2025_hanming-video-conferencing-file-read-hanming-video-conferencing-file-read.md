@@ -3,6 +3,7 @@ title: 'hanming-video-conferencing-file-read: Hanming Video Conferencing File Re
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hanming Video Conferencing
 published: '2025-08-01'
 poc: Public

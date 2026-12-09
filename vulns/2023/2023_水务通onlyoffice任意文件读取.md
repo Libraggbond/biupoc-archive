@@ -3,6 +3,7 @@ title: 水务通onlyOffice任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: ONLYOFFICE
 published: '2023-12-05'
 poc: Not yet public

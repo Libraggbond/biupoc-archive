@@ -3,6 +3,7 @@ title: Microsoft MSHTML 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: microsoft
 product: Microsoft MSHTML
 published: '2021-09-15'
 poc: Not yet public

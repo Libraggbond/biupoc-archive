@@ -3,6 +3,7 @@ title: 'azure-defender-auto-provisioning-disabled: Azure Defender for Cloud Auto
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure defender auto provisioning disabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Dogtag PKI XML实体注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Dogtag PKI
 published: '2024-02-22'
 poc: Not yet public

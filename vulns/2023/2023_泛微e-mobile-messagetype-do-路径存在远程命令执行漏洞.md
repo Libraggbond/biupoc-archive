@@ -3,6 +3,7 @@ title: 泛微E-Mobile /messageType.do 路径存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 泛微
 product: 泛微
 published: '2023-08-01 18:34:30'
 poc: Not yet public

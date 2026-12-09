@@ -3,6 +3,7 @@ title: 'nacos-derby-rce: Nacos Derby 远程代码执行 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: nacos
 product: nacos derby
 published: '2025-09-01'
 poc: Not yet public

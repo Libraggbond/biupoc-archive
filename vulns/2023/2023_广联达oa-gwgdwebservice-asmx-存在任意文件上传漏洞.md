@@ -3,6 +3,7 @@ title: 广联达OA /GWGDWebService.asmx 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 广联达
 product: 广联达
 published: '2023-10-23'
 poc: Not yet public

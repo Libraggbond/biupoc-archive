@@ -3,6 +3,7 @@ title: Brother 打印机弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Brother
 published: '2024-10-25'
 poc: Not yet public

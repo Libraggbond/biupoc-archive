@@ -3,6 +3,7 @@ title: Microsoft Winlogon 权限管理不当漏洞 可导致权限提升
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: microsoft
 product: Microsoft Winlogon
 published: '2024-10-09'
 poc: Not yet public

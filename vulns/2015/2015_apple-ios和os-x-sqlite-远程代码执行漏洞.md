@@ -3,6 +3,7 @@ title: Apple iOS和OS X SQLite 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: apple
 product: Apple iOSOSXSQLite
 published: '2015-11-22'
 poc: Not yet public

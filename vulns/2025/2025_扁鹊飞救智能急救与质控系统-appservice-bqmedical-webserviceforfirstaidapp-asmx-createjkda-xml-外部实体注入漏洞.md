@@ -3,6 +3,7 @@ title: 扁鹊飞救智能急救与质控系统 /AppService/BQMedical/WebServiceF
 cve: ''
 severity: 高危
 type: XML外部实体注入,HW-2025
+vendor: ''
 product: 扁鹊飞救
 published: '2025-07-09'
 poc: Public

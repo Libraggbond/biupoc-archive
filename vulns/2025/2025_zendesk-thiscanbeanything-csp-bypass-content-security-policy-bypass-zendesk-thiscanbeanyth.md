@@ -3,6 +3,7 @@ title: 'zendesk-thiscanbeanything-csp-bypass: Content-Security-Policy Bypass - Z
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: zendesk
 published: '2025-08-01'
 poc: Public

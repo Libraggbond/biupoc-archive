@@ -3,6 +3,7 @@ title: JeecgBoot httptrace 接口认证信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: jeecg
 product: Jeecg
 published: '2023-02-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Kyan 网络监控设备 /module.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Kyan网络监控设备
 published: '2026-05-22'
 poc: Not yet public

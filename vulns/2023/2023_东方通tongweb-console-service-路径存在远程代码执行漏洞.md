@@ -3,6 +3,7 @@ title: 东方通TongWeb /console/service 路径存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 东方通
 product: 东方通TongWeb
 published: '2023-08-16'
 poc: Not yet public

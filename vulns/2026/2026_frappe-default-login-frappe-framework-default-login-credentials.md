@@ -3,6 +3,7 @@ title: 'frappe-default-login: Frappe Framework - Default Login Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: frappe
 product: Frappe Framework
 published: '2026-06-17'
 poc: Public

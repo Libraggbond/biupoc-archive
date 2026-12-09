@@ -3,6 +3,7 @@ title: Zoho ManageEngine 多个产品 ImageUploadServlet 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Gin
 published: '2024-02-07'
 poc: Not yet public

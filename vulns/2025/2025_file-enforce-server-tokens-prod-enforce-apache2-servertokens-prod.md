@@ -3,6 +3,7 @@ title: 'file-enforce-server-tokens-prod: Enforce Apache2 ServerTokens Prod'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: file enforce server tokens prod
 published: '2025-08-01'
 poc: Public

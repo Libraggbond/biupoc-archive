@@ -3,6 +3,7 @@ title: 网康NS-ASG_show_logfile.php-任意文件读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 网康
 product: 网康
 published: '2021-01-19'
 poc: Not yet public

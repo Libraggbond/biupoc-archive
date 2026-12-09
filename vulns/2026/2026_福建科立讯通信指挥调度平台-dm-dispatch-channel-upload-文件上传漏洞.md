@@ -3,6 +3,7 @@ title: 福建科立讯通信指挥调度平台 /dm/dispatch/channel/upload 文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 福建科立讯通信指挥调度平台
 published: '2026-03-13'
 poc: Public

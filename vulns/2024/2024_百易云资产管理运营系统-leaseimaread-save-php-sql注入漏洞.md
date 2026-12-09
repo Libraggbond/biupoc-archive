@@ -3,6 +3,7 @@ title: 百易云资产管理运营系统 leaseImaRead.save.php SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 百易
 product: 百易云资产管理运营系统
 published: '2024-12-02'
 poc: Not yet public

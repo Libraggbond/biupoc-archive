@@ -3,6 +3,7 @@ title: Discuz 7.x/6.x 全局变量防御绕过导致代码执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Discuz
 published: '2022-07-05'
 poc: Not yet public

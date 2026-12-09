@@ -3,6 +3,7 @@ title: 锐捷NBR6135-E 后台check.php存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 锐捷
 product: 锐捷NBR6135-E
 published: '2023-12-25'
 poc: Not yet public

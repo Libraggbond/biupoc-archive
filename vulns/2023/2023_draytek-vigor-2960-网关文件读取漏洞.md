@@ -3,6 +3,7 @@ title: Draytek Vigor 2960 网关文件读取漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: Draytek Vigor 2960
 published: '2023-08-10'
 poc: Not yet public

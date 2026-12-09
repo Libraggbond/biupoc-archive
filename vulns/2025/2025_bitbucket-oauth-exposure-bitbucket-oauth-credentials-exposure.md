@@ -3,6 +3,7 @@ title: 'bitbucket-oauth-exposure: Bitbucket OAuth Credentials Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: Bitbucket OAuth
 published: '2025-08-01'
 poc: Public

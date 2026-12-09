@@ -3,6 +3,7 @@ title: Microsoft Windows Contacts fnSummaryProc远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: microsoft
 product: Windows
 published: '2024-02-22'
 poc: Not yet public

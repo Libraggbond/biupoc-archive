@@ -3,6 +3,7 @@ title: 'bocai-anyfile-upload: 某菠菜 任意文件上传漏洞（0day）'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 某菠菜
 published: '2025-08-01'
 poc: Public

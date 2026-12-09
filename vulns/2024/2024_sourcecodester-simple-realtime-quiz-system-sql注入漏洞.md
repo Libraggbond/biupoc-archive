@@ -3,6 +3,7 @@ title: SourceCodester Simple Realtime Quiz System SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SourceCodester Simple Realtime Quiz System
 published: '2024-08-04'
 poc: Not yet public

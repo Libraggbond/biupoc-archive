@@ -3,6 +3,7 @@ title: 'sharepoint-layouts-disclosure: Microsoft SharePoint - Layouts Disclosure
 cve: ''
 severity: 低危
 type: ''
+vendor: microsoft
 product: Microsoft SharePoint
 published: '2025-12-02'
 poc: Public

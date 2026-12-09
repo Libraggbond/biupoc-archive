@@ -3,6 +3,7 @@ title: 百卓 Smart S45F /importexport.php sql参数 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: Smart S45F
 published: '2023-09-11 23:13:37'
 poc: Not yet public

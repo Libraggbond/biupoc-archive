@@ -3,6 +3,7 @@ title: 'phpwiki-lfi: phpwiki 1.5.4 - Cross-Site Scripting/Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: phpwiki
 published: '2025-08-01'
 poc: Public

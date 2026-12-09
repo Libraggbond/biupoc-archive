@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 sysadmin 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统sysadmin
 published: '2025-07-29'
 poc: Not yet public

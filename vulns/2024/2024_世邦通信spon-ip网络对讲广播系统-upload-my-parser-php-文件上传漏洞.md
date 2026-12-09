@@ -3,6 +3,7 @@ title: 世邦通信SPON-IP网络对讲广播系统 /upload/my_parser.php 文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 世邦通信SPON-IP
 published: '2024-10-12'
 poc: Not yet public

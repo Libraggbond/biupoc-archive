@@ -3,6 +3,7 @@ title: 'godaddy-parked-domain: GoDaddy Parked Domain - Subdomain Takeover'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: GoDaddy
 published: '2026-07-09'
 poc: Public

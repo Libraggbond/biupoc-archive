@@ -3,6 +3,7 @@ title: 'avcon6-execl-lfi: AVCON6 org_execl_download.action - Arbitrary File Down
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AVCON6 execl
 published: '2025-08-01'
 poc: Public

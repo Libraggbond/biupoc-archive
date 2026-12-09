@@ -3,6 +3,7 @@ title: Dscmall存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Dscmall
 published: '2024-03-28'
 poc: Not yet public

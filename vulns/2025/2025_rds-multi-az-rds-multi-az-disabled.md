@@ -3,6 +3,7 @@ title: 'rds-multi-az: RDS Multi-AZ - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RDS Multi-AZ
 published: '2025-08-01'
 poc: Public

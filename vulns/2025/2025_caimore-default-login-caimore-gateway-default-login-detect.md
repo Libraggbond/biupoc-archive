@@ -3,6 +3,7 @@ title: 'caimore-default-login: CAIMORE Gateway Default Login - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CAIMORE Gateway
 published: '2025-08-01'
 poc: Public

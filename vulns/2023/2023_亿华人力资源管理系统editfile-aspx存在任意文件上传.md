@@ -3,6 +3,7 @@ title: 亿华人力资源管理系统EditFile.aspx存在任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 亿华人力资源管理系统
 published: '2023-12-13'
 poc: Not yet public

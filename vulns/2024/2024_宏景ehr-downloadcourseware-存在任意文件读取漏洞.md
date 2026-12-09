@@ -3,6 +3,7 @@ title: 宏景eHR DownLoadCourseware 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 宏景
 product: 宏景eHR
 published: '2024-07-04'
 poc: Not yet public

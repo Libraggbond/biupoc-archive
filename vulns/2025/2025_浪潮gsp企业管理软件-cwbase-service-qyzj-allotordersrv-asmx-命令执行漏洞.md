@@ -3,6 +3,7 @@ title: 浪潮GSP企业管理软件 /cwbase/service/qyzj/AllotOrderSrv.asmx 命�
 cve: ''
 severity: 高危
 type: 命令执行,HW-2025
+vendor: 浪潮
 product: 浪潮GSP企业管理软件
 published: '2025-11-28'
 poc: Not yet public

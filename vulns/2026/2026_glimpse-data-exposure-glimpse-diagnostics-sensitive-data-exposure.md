@@ -3,6 +3,7 @@ title: 'glimpse-data-exposure: Glimpse Diagnostics - Sensitive Data Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Glimpse Diagnostics
 published: '2026-01-08'
 poc: Public

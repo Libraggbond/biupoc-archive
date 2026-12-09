@@ -3,6 +3,7 @@ title: 金和OA C6 UploadFileEditorSave.aspx 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: 金和
 product: 金和OA
 published: '2024-08-03'
 poc: Not yet public

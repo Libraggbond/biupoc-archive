@@ -3,6 +3,7 @@ title: 龙采商城系统 /coupon/auditing存在SQL注入漏洞
 cve: ''
 severity: 低危
 type: SQL注入
+vendor: ''
 product: 龙采商城系统
 published: '2025-04-15'
 poc: Not yet public

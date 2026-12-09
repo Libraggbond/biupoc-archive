@@ -3,6 +3,7 @@ title: 'eks-managed-policy-ecr-access: Use AWS-managed policy to access Amazon E
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: eks managed policy ecr access
 published: '2025-08-01'
 poc: Public

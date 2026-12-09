@@ -3,6 +3,7 @@ title: 亿赛通-电子文档安全系统 HookService SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 亿赛通电子文档安全系统HookService
 published: '2024-11-03'
 poc: Not yet public

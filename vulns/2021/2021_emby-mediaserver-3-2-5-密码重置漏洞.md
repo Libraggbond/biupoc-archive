@@ -3,6 +3,7 @@ title: Emby MediaServer 3.2.5-密码重置漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: Emby MediaServer
 published: '2021-01-19'
 poc: Not yet public

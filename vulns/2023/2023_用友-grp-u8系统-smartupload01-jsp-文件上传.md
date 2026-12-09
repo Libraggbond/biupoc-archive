@@ -3,6 +3,7 @@ title: 用友-GRP-U8系统 SmartUpload01.jsp-文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 用友
 product: 用友GRP-U8
 published: '2023-11-09'
 poc: Not yet public

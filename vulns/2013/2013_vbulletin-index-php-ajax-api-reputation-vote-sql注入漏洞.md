@@ -3,6 +3,7 @@ title: vBulletin index.php/ajax/api/reputation/vote SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: vbulletin
 product: vBulletin
 published: '2013-05-11'
 poc: Not yet public

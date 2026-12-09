@@ -3,6 +3,7 @@ title: Geovision IP 摄像头存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Geovision摄像头
 published: '2023-08-01'
 poc: Not yet public

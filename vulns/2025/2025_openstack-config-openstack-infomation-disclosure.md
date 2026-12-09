@@ -3,6 +3,7 @@ title: 'openstack-config: Openstack - Infomation Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: openstack
 product: Openstack
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'lucee-unset-credentials: Lucee - Unset Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Lucee
 published: '2025-08-01'
 poc: Public

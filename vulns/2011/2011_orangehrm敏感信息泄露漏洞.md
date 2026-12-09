@@ -3,6 +3,7 @@ title: OrangeHRM敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: OrangeHRM
 published: '2011-09-24'
 poc: Not yet public

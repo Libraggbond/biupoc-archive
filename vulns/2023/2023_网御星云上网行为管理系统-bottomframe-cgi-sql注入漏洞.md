@@ -3,6 +3,7 @@ title: 网御星云上网行为管理系统 bottomframe.cgi SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 网御星云上网行为管理系统
 published: '2023-08-13'
 poc: Not yet public

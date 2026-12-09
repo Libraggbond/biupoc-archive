@@ -3,6 +3,7 @@ title: 泛微-EMobile 移动管理平台 /admin/license/get 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 泛微
 product: 泛微EMobile
 published: '2024-12-05'
 poc: Not yet public

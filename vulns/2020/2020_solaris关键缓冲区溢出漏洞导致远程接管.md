@@ -3,6 +3,7 @@ title: Solaris关键缓冲区溢出漏洞导致远程接管
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: oracle
 product: Solaris
 published: '2020-10-21'
 poc: Not yet public

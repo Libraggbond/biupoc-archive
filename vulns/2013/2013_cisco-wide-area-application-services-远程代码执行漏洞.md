@@ -3,6 +3,7 @@ title: Cisco Wide Area Application Services 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: cisco
 product: Cisco Wide Area Application Services
 published: '2013-08-01'
 poc: Not yet public

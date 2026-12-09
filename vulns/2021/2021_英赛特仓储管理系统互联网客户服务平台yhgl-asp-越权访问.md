@@ -3,6 +3,7 @@ title: 英赛特仓储管理系统互联网客户服务平台yhgl.asp-越权访�
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: ''
 product: 英赛特仓储管理系统互联网客户服务平台
 published: '2021-01-19'
 poc: Not yet public

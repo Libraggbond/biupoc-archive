@@ -3,6 +3,7 @@ title: 7-Zip SquashFS 文件 UidTable 解析缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: 7-Zip
 published: '2024-05-17'
 poc: Not yet public

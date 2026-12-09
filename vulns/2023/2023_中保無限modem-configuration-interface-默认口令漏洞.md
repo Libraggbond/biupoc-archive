@@ -3,6 +3,7 @@ title: 中保無限Modem Configuration Interface 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: ''
 product: 中保無限Modem Configuration Interface
 published: '2023-05-25'
 poc: Not yet public

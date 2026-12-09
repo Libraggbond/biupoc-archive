@@ -3,6 +3,7 @@ title: 'graylog-default-login: Graylog - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: graylog
 product: Graylog
 published: '2026-04-09'
 poc: Public

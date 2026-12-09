@@ -3,6 +3,7 @@ title: 乐光(LEGUANG)路由设备管理系统存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 乐光路由设备管理系统
 published: '2024-05-23'
 poc: Not yet public

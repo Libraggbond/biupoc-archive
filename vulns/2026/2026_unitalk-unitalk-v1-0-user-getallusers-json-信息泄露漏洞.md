@@ -3,6 +3,7 @@ title: Unitalk /unitalk/v1.0/user/getallusers.json 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: Unitalk
 published: '2026-06-05'
 poc: Not yet public

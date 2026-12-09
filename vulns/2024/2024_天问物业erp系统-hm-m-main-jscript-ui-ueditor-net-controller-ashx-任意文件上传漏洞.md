@@ -3,6 +3,7 @@ title: 天问物业ERP系统 /HM/M_main/Jscript-Ui/UEditor/net/controller.ashx �
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 天问
 product: 天问
 published: '2024-05-07'
 poc: Not yet public

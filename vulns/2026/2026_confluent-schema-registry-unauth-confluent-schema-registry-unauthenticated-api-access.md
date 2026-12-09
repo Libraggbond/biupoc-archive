@@ -3,7 +3,8 @@ title: 'confluent-schema-registry-unauth: Confluent Schema Registry - Unauthenti
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: confluent
+product: schema_registry
 published: '2026-12-04'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：schema_registry
 - **收录日期**：2026-12-04
 - **PoC 状态**：Public
 

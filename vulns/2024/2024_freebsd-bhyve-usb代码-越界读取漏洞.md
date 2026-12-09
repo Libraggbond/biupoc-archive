@@ -3,6 +3,7 @@ title: FreeBSD bhyve USB代码 越界读取漏洞
 cve: ''
 severity: 严重
 type: 其它
+vendor: ''
 product: FreeBSD bhyve
 published: '2024-09-23'
 poc: Not yet public

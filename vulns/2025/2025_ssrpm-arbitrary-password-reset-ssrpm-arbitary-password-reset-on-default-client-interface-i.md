@@ -3,6 +3,7 @@ title: 'ssrpm-arbitrary-password-reset: SSRPM - Arbitary Password Reset on Defau
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ssrpm
 published: '2025-08-01'
 poc: Public

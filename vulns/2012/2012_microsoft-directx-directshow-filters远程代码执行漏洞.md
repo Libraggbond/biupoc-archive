@@ -3,6 +3,7 @@ title: Microsoft DirectX DirectShow Filters远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: microsoft
 product: Microsoft DirectX DirectShow Filters
 published: '2012-01-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: BYTEVALUE智能流控路由器存在弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: BYTEVALUE智能流控路由器
 published: '2021-12-06'
 poc: Not yet public

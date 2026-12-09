@@ -3,6 +3,7 @@ title: Yonyou YonBIP MA 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: 用友
 product: Yonyou YonBIP
 published: '2025-04-17'
 poc: Not yet public

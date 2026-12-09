@@ -3,6 +3,7 @@ title: 'selea-targa-camera-read-file: Selea OCR-ANPR摄像机 get_file.php 任�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Selea OCR ANPR摄像机
 published: '2025-08-01'
 poc: Public

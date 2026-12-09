@@ -3,6 +3,7 @@ title: 关于NC Cloud、YonBIP高级版接收或拒绝offer接口存在SQL注入
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC Cloud YonBIP
 published: '2025-04-24'
 poc: Not yet public

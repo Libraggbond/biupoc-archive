@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 /manage/meetingPersonal/queryMeetingEmplo
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025
+vendor: 汉王
 product: 汉王e脸通
 published: '2025-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 明源云ERP接口管家 /myunke/ApiUpdateTool/ApiUpdate.ashx 任意文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 明源云
 product: 明源云ERP
 published: '2023-05-22'
 poc: Not yet public

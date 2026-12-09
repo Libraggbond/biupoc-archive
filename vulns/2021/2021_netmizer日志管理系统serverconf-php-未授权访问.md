@@ -3,6 +3,7 @@ title: netmizer日志管理系统serverconf.php-未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: netmizer
 published: '2021-01-19'
 poc: Not yet public

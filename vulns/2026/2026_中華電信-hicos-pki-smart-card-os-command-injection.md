@@ -3,6 +3,7 @@ title: 中華電信｜HiCOS PKI Smart Card - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-12-09'
 poc: Not yet public

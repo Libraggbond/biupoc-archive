@@ -3,6 +3,7 @@ title: Ubiquiti EdgeRouter X 2.0.9-hotfix.6 命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ubiquiti EdgeRouter X
 published: '2024-02-07'
 poc: Not yet public

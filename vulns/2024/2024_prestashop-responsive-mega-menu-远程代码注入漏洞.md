@@ -3,6 +3,7 @@ title: PrestaShop Responsive Mega Menu 远程代码注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: SHOP++
 published: '2024-05-31'
 poc: Not yet public

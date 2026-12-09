@@ -3,6 +3,7 @@ title: 'comai-ras-cookie-bypass: Comai RAS System Cookie - Authentication Overri
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Comai RAS System
 published: '2025-08-01'
 poc: Public

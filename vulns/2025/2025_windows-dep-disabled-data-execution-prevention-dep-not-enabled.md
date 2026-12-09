@@ -3,6 +3,7 @@ title: 'windows-dep-disabled: Data Execution Prevention (DEP) Not Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: windows
 published: '2025-08-01'
 poc: Public

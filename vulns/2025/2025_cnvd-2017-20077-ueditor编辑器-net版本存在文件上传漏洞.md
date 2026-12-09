@@ -3,6 +3,7 @@ title: 'CNVD-2017-20077: Ueditor编辑器.net版本存在文件上传漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: baidu
 product: Ueditor
 published: '2025-08-01'
 poc: Public

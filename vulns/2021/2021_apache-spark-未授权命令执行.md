@@ -3,6 +3,7 @@ title: Apache Spark-未授权命令执行
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: apache
 product: Apache Spark
 published: '2021-01-19'
 poc: Not yet public

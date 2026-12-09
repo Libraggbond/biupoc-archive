@@ -3,6 +3,7 @@ title: 'mongodb-ops-manager: MongoDB Ops Manager'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: MongoDB Ops Manager
 published: '2025-08-01'
 poc: Public

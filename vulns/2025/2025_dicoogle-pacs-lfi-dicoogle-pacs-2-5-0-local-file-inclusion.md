@@ -3,6 +3,7 @@ title: 'dicoogle-pacs-lfi: Dicoogle PACS 2.5.0 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Dicoogle PACS
 published: '2025-08-01'
 poc: Public

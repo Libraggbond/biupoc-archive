@@ -3,6 +3,7 @@ title: 华天-OA /OAapp/jsp/trace/ntkouploadsign.jsp 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 华天
 published: '2025-02-11'
 poc: Not yet public

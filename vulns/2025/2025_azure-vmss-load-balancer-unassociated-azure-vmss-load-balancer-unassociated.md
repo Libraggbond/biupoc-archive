@@ -3,6 +3,7 @@ title: 'azure-vmss-load-balancer-unassociated: Azure VMSS Load Balancer Unassoci
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure VMSS Load Balancer
 published: '2025-08-01'
 poc: Public

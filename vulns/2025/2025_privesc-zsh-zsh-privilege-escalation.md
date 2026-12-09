@@ -3,6 +3,7 @@ title: 'privesc-zsh: Zsh - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Zsh
 published: '2025-08-01'
 poc: Public

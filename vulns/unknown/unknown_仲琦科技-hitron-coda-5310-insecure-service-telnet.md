@@ -3,6 +3,7 @@ title: 仲琦科技 Hitron CODA-5310 - Insecure service Telnet
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 仲琦科技Hitron CODA-5310
 published: ''
 poc: Not yet public

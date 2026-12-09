@@ -3,6 +3,7 @@ title: Kuboard /api/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令,两高一弱2025
+vendor: kuboard
 product: Kuboard
 published: '2025-11-21'
 poc: Not yet public

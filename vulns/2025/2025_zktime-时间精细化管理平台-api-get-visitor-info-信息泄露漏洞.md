@@ -3,6 +3,7 @@ title: ZKTime 时间精细化管理平台 /api/get_visitor_info 信息泄露漏�
 cve: ''
 severity: 中危
 type: 信息泄露,HW-2023,HW-2025
+vendor: ''
 product: ZKTime
 published: '2025-07-24'
 poc: Public

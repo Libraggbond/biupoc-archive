@@ -3,6 +3,7 @@ title: 'disqus-links-csp-bypass: Content-Security-Policy Bypass - Disqus Links'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: disqus-links-csp-bypass
 published: '2025-08-01'
 poc: Public

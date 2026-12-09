@@ -3,6 +3,7 @@ title: 'msvod-sqli: msvod sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: msvod
 published: '2025-08-01'
 poc: Public

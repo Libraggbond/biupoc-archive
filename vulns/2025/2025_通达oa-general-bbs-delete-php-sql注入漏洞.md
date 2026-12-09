@@ -3,6 +3,7 @@ title: 通达OA /general/bbs/delete.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2025-02-12'
 poc: Not yet public

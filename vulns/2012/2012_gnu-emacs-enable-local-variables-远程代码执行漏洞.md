@@ -3,6 +3,7 @@ title: GNU Emacs “enable-local-variables” 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: GNU Emacs
 published: '2012-08-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WVP-GB28181 /api/user/login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: WVP-GB28181
 published: '2025-04-30'
 poc: Not yet public

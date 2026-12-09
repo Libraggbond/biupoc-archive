@@ -3,6 +3,7 @@ title: 科达科技多媒体录播系统 vrswebinterpreter 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 科达科技多媒体录播系统
 published: '2024-08-07'
 poc: Not yet public

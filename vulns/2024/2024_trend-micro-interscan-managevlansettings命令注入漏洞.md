@@ -3,6 +3,7 @@ title: Trend Micro InterScan ManageVLANSettings命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Trend Micro
 published: '2024-01-18'
 poc: Not yet public

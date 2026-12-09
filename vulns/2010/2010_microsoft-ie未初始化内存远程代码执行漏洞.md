@@ -3,6 +3,7 @@ title: Microsoft IE未初始化内存远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft IE
 published: '2010-06-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 新点OA ExcelExport 敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 新点OA
 published: '2023-12-23'
 poc: Not yet public

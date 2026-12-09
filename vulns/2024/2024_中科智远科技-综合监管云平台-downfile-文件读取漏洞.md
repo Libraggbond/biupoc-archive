@@ -3,6 +3,7 @@ title: 中科智远科技-综合监管云平台 DownFile 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2024
+vendor: ''
 product: 中科智远科技综合监管云平台
 published: '2024-08-22'
 poc: Not yet public

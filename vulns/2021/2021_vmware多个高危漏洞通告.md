@@ -3,6 +3,7 @@ title: VMware多个高危漏洞通告
 cve: ''
 severity: 高危
 type: 代码问题
+vendor: vmware
 product: VMware
 published: '2021-02-24'
 poc: Not yet public

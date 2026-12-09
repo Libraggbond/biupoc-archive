@@ -3,6 +3,7 @@ title: 'codepen-oob: Codepen - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Codepen
 published: '2025-08-01'
 poc: Public

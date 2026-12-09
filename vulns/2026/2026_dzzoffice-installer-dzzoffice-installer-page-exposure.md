@@ -3,6 +3,7 @@ title: 'dzzoffice-installer: DzzOffice - Installer Page Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: dzzoffice
 product: DzzOffice
 published: '2026-07-09'
 poc: Public

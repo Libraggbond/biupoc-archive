@@ -3,6 +3,7 @@ title: 'yonyou-u8-crm-getemaildata-fileread: 用友 U8 CRM客户关系管理系�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U8CRM客户关系管理系统
 published: '2025-08-01'
 poc: Public

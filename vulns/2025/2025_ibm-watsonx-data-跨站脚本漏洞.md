@@ -3,6 +3,7 @@ title: IBM Watsonx.data 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM Watsonx data
 published: '2025-09-22 00:22:32'
 poc: Not yet public

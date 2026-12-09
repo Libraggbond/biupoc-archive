@@ -3,6 +3,7 @@ title: 'ozeki-10-sms-gateway: Ozeki 10 SMS Gateway 10.3.208 - Arbitrary File Rea
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ozeki 10 SMS Gateway
 published: '2025-08-01'
 poc: Public

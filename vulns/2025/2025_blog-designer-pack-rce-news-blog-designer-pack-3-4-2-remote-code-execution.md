@@ -3,6 +3,7 @@ title: 'blog-designer-pack-rce: News & Blog Designer Pack < 3.4.2 - Remote Code 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: News & Blog Designer Pack
 published: '2025-08-01'
 poc: Public

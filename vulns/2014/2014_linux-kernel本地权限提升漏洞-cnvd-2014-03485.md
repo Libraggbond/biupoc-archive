@@ -3,6 +3,7 @@ title: Linux Kernel本地权限提升漏洞（CNVD-2014-03485）
 cve: ''
 severity: 高危
 type: 权限管理不当
+vendor: ''
 product: linux_enterprise_high_availability_extension
 published: '2014-06-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: OpenCATS /index.php 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: opencats
 product: OpenCATS
 published: '2026-06-18'
 poc: Not yet public

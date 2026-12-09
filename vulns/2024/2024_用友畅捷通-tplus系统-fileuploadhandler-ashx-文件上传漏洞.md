@@ -3,6 +3,7 @@ title: 用友畅捷通-TPlus系统 /FileUploadHandler.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 畅捷通TPlus
 published: '2024-10-12'
 poc: Public

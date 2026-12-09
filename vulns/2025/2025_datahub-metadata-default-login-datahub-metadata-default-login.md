@@ -3,6 +3,7 @@ title: 'datahub-metadata-default-login: DataHub Metadata - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: datahub_project
 product: DataHub Metadata
 published: '2025-08-01'
 poc: Public

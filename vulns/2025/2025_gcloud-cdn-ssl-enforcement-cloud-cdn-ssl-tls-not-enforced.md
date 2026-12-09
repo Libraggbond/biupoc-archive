@@ -3,6 +3,7 @@ title: 'gcloud-cdn-ssl-enforcement: Cloud CDN SSL/TLS Not Enforced'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud cdn
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Milesight VPN server.js 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Milesight VPN
 published: '2023-08-14'
 poc: Not yet public

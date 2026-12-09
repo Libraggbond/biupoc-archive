@@ -3,6 +3,7 @@ title: 4MOSAn GCB Doctor - Unrestricted Upload of File
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 4MOSAn GCB Doctor
 published: ''
 poc: Not yet public

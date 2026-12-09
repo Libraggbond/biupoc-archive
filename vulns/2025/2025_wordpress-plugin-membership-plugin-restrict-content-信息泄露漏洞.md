@@ -3,6 +3,7 @@ title: WordPress plugin Membership Plugin – Restrict Content 信息泄露漏�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: wordpress
 product: Gin
 published: '2025-01-28'
 poc: Not yet public

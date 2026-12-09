@@ -3,6 +3,7 @@ title: Ivanti MobileIron Sentry MICS管理门户RCE
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Sentry
 published: '2023-11-07'
 poc: Not yet public

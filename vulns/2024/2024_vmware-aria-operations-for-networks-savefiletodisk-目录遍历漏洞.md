@@ -3,6 +3,7 @@ title: VMware Aria Operations for Networks saveFileToDisk 目录遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: VMware Aria Operations for Networks
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Sun StorEdge 6130 Array未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Sun StorEdge 6130 Array
 published: '2005-05-16'
 poc: Not yet public

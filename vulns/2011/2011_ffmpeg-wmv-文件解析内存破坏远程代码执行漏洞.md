@@ -3,6 +3,7 @@ title: FFmpeg '.wmv'文件解析内存破坏远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: FFmpeg
 published: '2011-05-21'
 poc: Not yet public

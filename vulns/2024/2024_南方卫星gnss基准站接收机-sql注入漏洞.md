@@ -3,6 +3,7 @@ title: 南方卫星GNSS基准站接收机 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 南方卫星GNSS基准站接收机
 published: '2024-11-14'
 poc: Not yet public

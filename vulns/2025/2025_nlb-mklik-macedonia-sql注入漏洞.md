@@ -3,6 +3,7 @@ title: NLB mKlik Macedonia SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: NLB mKlik Macedonia
 published: '2025-12-31'
 poc: Not yet public

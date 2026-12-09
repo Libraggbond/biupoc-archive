@@ -3,6 +3,7 @@ title: 'gcloud-org-workload-identity: Workload Identity Cluster Creation Not Dis
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-org-workload-identity
 published: '2025-08-01'
 poc: Public

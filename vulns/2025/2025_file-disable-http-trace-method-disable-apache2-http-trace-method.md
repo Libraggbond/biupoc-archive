@@ -3,6 +3,7 @@ title: 'file-disable-http-trace-method: Disable Apache2 HTTP TRACE Method'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Aapache2
 published: '2025-08-01'
 poc: Public

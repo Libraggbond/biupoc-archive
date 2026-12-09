@@ -3,6 +3,7 @@ title: Red Hat JBoss Seam参数化EL表达式远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Red Hat
 published: '2010-08-05'
 poc: Not yet public

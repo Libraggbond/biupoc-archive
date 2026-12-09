@@ -3,6 +3,7 @@ title: Tosei 自助洗衣机 web 管理端 network_test.php 文件 host 参数�
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Tosei
 published: '2023-10-25 16:46:36'
 poc: Not yet public

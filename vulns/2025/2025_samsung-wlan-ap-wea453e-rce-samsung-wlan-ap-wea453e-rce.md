@@ -3,6 +3,7 @@ title: 'samsung-wlan-ap-wea453e-rce: Samsung Wlan AP Wea453e RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Samsung Wlan AP Wea453e
 published: '2025-09-01'
 poc: Not yet public

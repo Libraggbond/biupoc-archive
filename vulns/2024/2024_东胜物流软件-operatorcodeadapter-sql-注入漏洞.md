@@ -3,6 +3,7 @@ title: 东胜物流软件 OPERATORCODEAdapter SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2024-08-27'
 poc: Not yet public

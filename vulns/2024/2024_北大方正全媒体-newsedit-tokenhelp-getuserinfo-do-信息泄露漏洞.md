@@ -3,6 +3,7 @@ title: 北大方正全媒体 /newsedit/tokenHelp/getUserInfo.do 信息泄露漏�
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 方正
 product: 北大方正全媒体
 published: '2024-11-15'
 poc: Not yet public

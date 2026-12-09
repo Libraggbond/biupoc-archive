@@ -3,6 +3,7 @@ title: 易捷OA协同办公软件 ShowPic 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: 易捷OAShowPic
 published: '2024-08-06'
 poc: Not yet public

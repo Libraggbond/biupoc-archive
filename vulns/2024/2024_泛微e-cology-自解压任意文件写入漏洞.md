@@ -3,6 +3,7 @@ title: 泛微e-cology 自解压任意文件写入漏洞
 cve: ''
 severity: 严重
 type: 文件写入
+vendor: 泛微
 product: 泛微e-cology
 published: '2024-09-25'
 poc: Not yet public

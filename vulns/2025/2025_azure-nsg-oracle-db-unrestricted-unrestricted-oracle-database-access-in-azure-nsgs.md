@@ -3,6 +3,7 @@ title: 'azure-nsg-oracle-db-unrestricted: Unrestricted Oracle Database Access in
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: oracle database
 published: '2025-08-01'
 poc: Public

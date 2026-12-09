@@ -3,6 +3,7 @@ title: 宏脉医美行业管理系统DownLoadServerFile任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 宏脉医美行业管理系统
 published: '2024-07-26'
 poc: Not yet public

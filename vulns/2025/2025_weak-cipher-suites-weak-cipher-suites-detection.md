@@ -3,6 +3,7 @@ title: 'weak-cipher-suites: Weak Cipher Suites Detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Weak Cipher Suites
 published: '2025-08-01'
 poc: Public

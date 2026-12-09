@@ -3,6 +3,7 @@ title: 'privesc-aa-exec: aa-exec - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: aa-exec
 published: '2025-08-01'
 poc: Public

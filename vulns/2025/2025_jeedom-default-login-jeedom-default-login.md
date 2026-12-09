@@ -3,6 +3,7 @@ title: 'jeedom-default-login: Jeedom - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: jeedom
 product: Jeedom
 published: '2025-08-01'
 poc: Public

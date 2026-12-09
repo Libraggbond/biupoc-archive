@@ -3,6 +3,7 @@ title: 'nopcommerce-installer: nopCommerce Installer - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: nopcommerce
 product: nopcommerce installer
 published: '2025-08-01'
 poc: Public

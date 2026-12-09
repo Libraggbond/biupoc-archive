@@ -3,6 +3,7 @@ title: phpMyAdmin /phpmyadmin/index.php 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: phpmyadmin
 product: phpMyAdmin
 published: '2025-07-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'filezilla-exposed: Filezilla'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Filezilla
 published: '2025-08-01'
 poc: Public

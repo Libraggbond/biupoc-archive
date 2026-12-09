@@ -3,6 +3,7 @@ title: 赛蓝 企业管理系统 SubmitUploadify 未授权 任意文件上传漏
 cve: ''
 severity: 严重
 type: ''
+vendor: langgenius
 product: Dify
 published: '2024-08-12'
 poc: Not yet public

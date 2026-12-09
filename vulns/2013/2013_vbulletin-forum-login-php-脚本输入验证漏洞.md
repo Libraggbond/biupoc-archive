@@ -3,6 +3,7 @@ title: vBulletin ‘forum/login.php’脚本输入验证漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: vbulletin
 product: vBulletin
 published: '2013-01-01'
 poc: Not yet public

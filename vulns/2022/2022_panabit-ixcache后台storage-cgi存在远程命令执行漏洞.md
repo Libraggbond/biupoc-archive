@@ -3,6 +3,7 @@ title: Panabit iXCache后台storage.cgi存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Panabit
 published: '2022-05-13'
 poc: Not yet public

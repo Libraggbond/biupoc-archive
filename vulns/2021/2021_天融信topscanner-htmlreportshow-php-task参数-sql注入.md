@@ -3,6 +3,7 @@ title: 天融信TopScanner htmlReportShow.php task参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天融信
 product: 天融信TopScanner
 published: '2021-01-19'
 poc: Not yet public

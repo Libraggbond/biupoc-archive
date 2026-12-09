@@ -3,6 +3,7 @@ title: 'oracle-fatwire-lfi: Oracle Fatwire 6.3 - Path Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: Oracle Fatwire
 published: '2025-08-01'
 poc: Public

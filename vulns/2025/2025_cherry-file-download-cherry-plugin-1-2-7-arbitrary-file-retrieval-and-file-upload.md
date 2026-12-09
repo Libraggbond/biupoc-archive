@@ -3,6 +3,7 @@ title: 'cherry-file-download: Cherry Plugin < 1.2.7 - Arbitrary File Retrieval a
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Cherry Plugin
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Ditop File Center Server 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Ditop File Center Server
 published: '2024-12-09'
 poc: Not yet public

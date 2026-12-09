@@ -3,6 +3,7 @@ title: 关于U9 cloud存在接口无授权访问漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2026-08-21'
 poc: Not yet public

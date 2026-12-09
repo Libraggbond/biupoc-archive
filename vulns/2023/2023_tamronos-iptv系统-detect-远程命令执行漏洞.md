@@ -3,6 +3,7 @@ title: TamronOS IPTV系统 detect 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: TamronOS
 published: '2023-10-13 13:08:25'
 poc: Not yet public

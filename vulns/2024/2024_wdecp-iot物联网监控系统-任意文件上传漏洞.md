@@ -3,6 +3,7 @@ title: WDECP-IOT物联网监控系统 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: WDECP IOT
 published: '2024-05-20'
 poc: Not yet public

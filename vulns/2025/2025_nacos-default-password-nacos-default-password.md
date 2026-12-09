@@ -3,6 +3,7 @@ title: 'nacos-default-password: Nacos Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: alibaba
 product: Nacos
 published: '2025-08-01'
 poc: Public

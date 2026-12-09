@@ -3,6 +3,7 @@ title: Layton HelpBox 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Layton HelpBox
 published: '2008-01-10'
 poc: Not yet public

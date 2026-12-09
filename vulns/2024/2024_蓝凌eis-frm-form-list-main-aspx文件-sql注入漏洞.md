@@ -3,6 +3,7 @@ title: 蓝凌EIS frm_form_list_main.aspx文件 sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2024-01-08'
 poc: Not yet public

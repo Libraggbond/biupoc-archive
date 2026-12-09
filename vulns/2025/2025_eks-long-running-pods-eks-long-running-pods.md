@@ -3,6 +3,7 @@ title: 'eks-long-running-pods: EKS Long Running Pods'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: eks-long-running-pods
 published: '2025-08-01'
 poc: Public

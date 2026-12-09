@@ -3,6 +3,7 @@ title: 关于NC系统天威CA的sql注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统天威CA
 published: '2026-03-16'
 poc: Not yet public

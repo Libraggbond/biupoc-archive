@@ -3,6 +3,7 @@ title: cailsoft企业管理系统 GetExcellTemperature 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: cailsoft企业管理系统GetExcellTemperature
 published: '2024-06-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 方天云智慧平台系统/AjaxMethods.asmx/GetSalQuatation接口存在S
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 方天云智慧平台系统
 published: '2024-08-02'
 poc: Not yet public

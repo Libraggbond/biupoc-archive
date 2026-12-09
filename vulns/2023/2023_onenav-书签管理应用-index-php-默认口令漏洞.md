@@ -3,6 +3,7 @@ title: OneNav 书签管理应用 index.php 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: ''
 product: OneNav Bookmarks Management Application
 published: '2023-08-10'
 poc: Not yet public

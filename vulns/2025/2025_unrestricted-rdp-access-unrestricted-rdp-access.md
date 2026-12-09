@@ -3,6 +3,7 @@ title: 'unrestricted-rdp-access: Unrestricted - RDP Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Unrestricted RDP Access
 published: '2025-08-01'
 poc: Public

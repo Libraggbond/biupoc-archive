@@ -3,6 +3,7 @@ title: 泛微 E-Office /E-mobile/App/System/UserSelect/index.php 信息泄露漏
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 泛微
 product: 泛微E-Office
 published: '2024-04-26'
 poc: Not yet public

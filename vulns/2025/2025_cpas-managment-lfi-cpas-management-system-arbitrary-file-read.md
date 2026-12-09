@@ -3,6 +3,7 @@ title: 'cpas-managment-lfi: CPAS Management System - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CPAS Management System
 published: '2025-08-01'
 poc: Public

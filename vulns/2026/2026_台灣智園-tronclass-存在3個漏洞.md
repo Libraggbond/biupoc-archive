@@ -3,6 +3,7 @@ title: 台灣智園｜Tronclass - 存在3個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-14'
 poc: Not yet public

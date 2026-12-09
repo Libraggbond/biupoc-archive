@@ -3,6 +3,7 @@ title: SPIP /spip.php autosave 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: ''
 published: '2026-10-26'
 poc: Not yet public

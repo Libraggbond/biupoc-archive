@@ -3,6 +3,7 @@ title: 章管家 saveUser存在任意用户创建漏洞
 cve: ''
 severity: 严重
 type: 鉴权绕过
+vendor: ''
 product: 章管家
 published: '2024-08-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Underscore JavaScript Package 任意代码注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Underscore
 published: '2024-07-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 普元EOS Platform /eos.jmx 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 普元EOS Platform
 published: '2024-10-18'
 poc: Not yet public

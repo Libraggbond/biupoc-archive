@@ -3,6 +3,7 @@ title: OpenCms 存在重定向漏洞
 cve: ''
 severity: 低危
 type: 鉴权绕过
+vendor: alkacon
 product: OpenCms
 published: '2023-12-07'
 poc: Not yet public

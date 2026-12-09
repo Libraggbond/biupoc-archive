@@ -3,6 +3,7 @@ title: 'ems-sqli: Employee Management System 1.0 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Employee Management System
 published: '2025-08-01'
 poc: Public

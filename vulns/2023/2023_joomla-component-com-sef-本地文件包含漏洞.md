@@ -3,6 +3,7 @@ title: Joomla Component com_sef 本地文件包含漏洞
 cve: ''
 severity: 中危
 type: 本地文件包含
+vendor: joomla
 product: Joomla
 published: '2023-11-24'
 poc: Not yet public

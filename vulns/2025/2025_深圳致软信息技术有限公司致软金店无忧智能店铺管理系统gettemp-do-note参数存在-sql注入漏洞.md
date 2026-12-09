@@ -3,6 +3,7 @@ title: 深圳致软信息技术有限公司致软金店无忧智能店铺管理�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 致软金店无忧智能店铺管理系统
 published: '2025-12-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 华视私云CDN直播加速服务器 uploadBin.php存在命令执行漏�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: CDN
 published: '2025-01-13 11:47:05'
 poc: Not yet public

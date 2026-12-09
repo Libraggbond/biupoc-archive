@@ -3,6 +3,7 @@ title: WordPress plugin Active Products Tables for WooCommerce 跨站脚本漏�
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2024-11-08'
 poc: Not yet public

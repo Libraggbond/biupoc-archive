@@ -3,6 +3,7 @@ title: 畅想之星非书资源管理平台 /eml_courseware_xxxx.aspx 路径存�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 畅想之星
 published: '2023-03-21'
 poc: Not yet public

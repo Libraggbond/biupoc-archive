@@ -3,6 +3,7 @@ title: 世邦通信SPON IP网络对讲广播系统 /php/getuserdata.php 信息�
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: 世邦通信SPON IP
 published: '2025-11-28'
 poc: Public

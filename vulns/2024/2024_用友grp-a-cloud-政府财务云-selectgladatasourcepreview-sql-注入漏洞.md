@@ -3,6 +3,7 @@ title: 用友GRP A++Cloud 政府财务云 /selectGlaDatasourcePreview SQL 注入
 cve: ''
 severity: 中危
 type: SQL注入,HW-2024
+vendor: 用友
 product: 用友GRP A Cloud
 published: '2024-07-30'
 poc: Public

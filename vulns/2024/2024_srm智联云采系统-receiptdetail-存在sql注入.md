@@ -3,6 +3,7 @@ title: SRM智联云采系统 receiptDetail 存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SRM智联云采系统
 published: '2024-11-20'
 poc: Public

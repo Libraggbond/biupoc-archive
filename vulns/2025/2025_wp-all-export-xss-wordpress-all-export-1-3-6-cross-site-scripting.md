@@ -3,6 +3,7 @@ title: 'wp-all-export-xss: WordPress All Export <1.3.6 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress All Export
 published: '2025-08-01'
 poc: Public

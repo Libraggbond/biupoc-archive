@@ -3,6 +3,7 @@ title: 顺景ERP管理系统UploadInvtSpBuzPlanFile存在任意文件上传漏�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 顺景ERP
 published: '2024-11-11'
 poc: Public

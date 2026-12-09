@@ -3,6 +3,7 @@ title: 'lanemonitor-getvideo-sqli: 停车场后台管理系统GetVideo存在SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Lanemonitor GetVideo
 published: '2025-08-01'
 poc: Public

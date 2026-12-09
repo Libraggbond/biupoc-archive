@@ -3,6 +3,7 @@ title: 宇视科技视频监控config文件信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 宇视科技
 published: '2021-01-19'
 poc: Not yet public

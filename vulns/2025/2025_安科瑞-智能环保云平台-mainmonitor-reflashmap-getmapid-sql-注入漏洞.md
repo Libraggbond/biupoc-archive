@@ -3,6 +3,7 @@ title: 安科瑞-智能环保云平台 /MainMonitor/ReflashMap/GetMapId SQL 注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 安科瑞智能环保云平台
 published: '2025-11-21'
 poc: Not yet public

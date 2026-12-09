@@ -3,6 +3,7 @@ title: 华厚天成 iRDM4000智慧站房 userId 越权访问漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: 华厚天成iRDM4000智慧站房
 published: '2021-09-22'
 poc: Not yet public

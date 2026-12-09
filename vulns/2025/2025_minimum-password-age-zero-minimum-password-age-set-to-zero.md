@@ -3,6 +3,7 @@ title: 'minimum-password-age-zero: Minimum Password Age Set to Zero'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: minimum password age zero
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Atlassian OAuth服务器端请求伪造漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: atlassian
 product: oauth
 published: '2017-08-23'
 poc: Not yet public

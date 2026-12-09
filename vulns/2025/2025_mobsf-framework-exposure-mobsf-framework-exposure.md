@@ -3,6 +3,7 @@ title: 'mobsf-framework-exposure: MobSF Framework - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MobSF Framework
 published: '2025-08-01'
 poc: Public

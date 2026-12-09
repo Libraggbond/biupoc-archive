@@ -3,6 +3,7 @@ title: 'posteio-installer: First Poste.io Configuration Installation Wizard'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: posteio-installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 锐捷RG-UAC nmc_sync.php 命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷RG-UAC
 published: '2023-09-11 13:51:35'
 poc: Not yet public

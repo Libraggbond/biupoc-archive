@@ -3,6 +3,7 @@ title: 泛微E-Office /eoffice10/server/public/api/attachment/atuh-file 代码�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 泛微
 product: 泛微E Office
 published: '2024-04-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Tenda AC18 formexeCommand 缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda AC18
 published: '2024-06-28'
 poc: Not yet public

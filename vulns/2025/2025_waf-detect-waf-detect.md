@@ -3,6 +3,7 @@ title: 'waf-detect: WAF Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: WAF Detect
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: UEditor1.4.3.3/1.5.0-任意文件上传漏洞可获得Shell
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: baidu
 product: UEditor
 published: '2021-01-19'
 poc: Not yet public

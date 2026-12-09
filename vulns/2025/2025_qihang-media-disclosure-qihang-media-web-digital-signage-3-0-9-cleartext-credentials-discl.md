@@ -3,6 +3,7 @@ title: 'qihang-media-disclosure: QiHang Media Web Digital Signage 3.0.9 - Cleart
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: QiHang Media Web Digital Signage
 published: '2025-08-01'
 poc: Public

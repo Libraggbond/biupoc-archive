@@ -3,6 +3,7 @@ title: 用友NCCloud /PMCloudDriveProjectStateServlet 路径存在远程命令�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 用友
 product: 用友NC
 published: '2023-12-18 17:46:24'
 poc: Not yet public

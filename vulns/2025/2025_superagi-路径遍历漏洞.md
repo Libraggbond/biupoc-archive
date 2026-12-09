@@ -3,6 +3,7 @@ title: SuperAGI 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: SuperAGI
 published: '2025-06-23 00:13:29'
 poc: Not yet public

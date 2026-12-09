@@ -3,6 +3,7 @@ title: 金蝶云星空 InOutDataService 反序列化
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 金蝶
 product: 金蝶云星空
 published: '2023-11-08'
 poc: Not yet public

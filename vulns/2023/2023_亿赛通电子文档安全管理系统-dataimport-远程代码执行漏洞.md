@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 dataimport 远程代码执行漏�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2023-08-18'
 poc: Not yet public

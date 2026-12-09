@@ -3,6 +3,7 @@ title: 'cisco-webex-log4j-rce: Cisco WebEx - Remote Code Execution (Apache Log4j
 cve: ''
 severity: 高危
 type: ''
+vendor: cisco
 product: Cisco WebEx
 published: '2025-08-01'
 poc: Public

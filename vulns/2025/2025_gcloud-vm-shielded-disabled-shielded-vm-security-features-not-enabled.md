@@ -3,6 +3,7 @@ title: 'gcloud-vm-shielded-disabled: Shielded VM Security Features Not Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-vm-shielded-disabled
 published: '2025-08-01'
 poc: Public

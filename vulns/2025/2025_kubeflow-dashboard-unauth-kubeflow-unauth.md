@@ -3,6 +3,7 @@ title: 'kubeflow-dashboard-unauth: Kubeflow Unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Kubeflow
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: OpenText Content Suite Platform 任意文件删除漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: OpenText Content Suite Platform
 published: '2024-02-07'
 poc: Not yet public

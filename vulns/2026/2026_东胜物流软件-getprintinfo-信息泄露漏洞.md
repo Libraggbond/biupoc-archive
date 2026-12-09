@@ -3,6 +3,7 @@ title: 东胜物流软件 GetPrintInfo 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 东胜
 product: 东胜物流软件
 published: '2026-01-20'
 poc: Not yet public

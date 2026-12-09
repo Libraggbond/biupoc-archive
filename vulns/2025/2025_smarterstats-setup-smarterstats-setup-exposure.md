@@ -3,6 +3,7 @@ title: 'smarterstats-setup: SmarterStats Setup Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: smartertools
 product: smarterstats setup
 published: '2025-08-01'
 poc: Public

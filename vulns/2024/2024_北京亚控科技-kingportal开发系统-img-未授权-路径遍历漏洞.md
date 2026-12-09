@@ -3,6 +3,7 @@ title: 北京亚控科技 KingPortal开发系统 img 未授权 路径遍历漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: KingPortal
 published: '2024-11-04'
 poc: Not yet public

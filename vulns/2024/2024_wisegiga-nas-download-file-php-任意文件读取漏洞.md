@@ -3,6 +3,7 @@ title: WISEGIGA NAS /download_file.php 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: WiseGiga NAS
 published: '2024-03-27'
 poc: Not yet public

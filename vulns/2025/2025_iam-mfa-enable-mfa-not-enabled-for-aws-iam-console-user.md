@@ -3,6 +3,7 @@ title: 'iam-mfa-enable: MFA not enabled for AWS IAM Console User'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: aws iam
 published: '2025-08-01'
 poc: Public

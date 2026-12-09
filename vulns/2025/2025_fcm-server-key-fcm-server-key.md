@@ -3,6 +3,7 @@ title: 'fcm-server-key: FCM Server Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: fcm server key
 published: '2025-08-01'
 poc: Public

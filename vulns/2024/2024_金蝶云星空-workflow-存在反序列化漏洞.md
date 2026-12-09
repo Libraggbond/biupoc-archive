@@ -3,6 +3,7 @@ title: 金蝶云星空 Workflow 存在反序列化漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 金蝶
 product: 金蝶云星空
 published: '2024-04-23'
 poc: Not yet public

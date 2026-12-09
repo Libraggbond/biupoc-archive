@@ -3,6 +3,7 @@ title: CRMEB /api/products selectId 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: crmeb
 product: CRMEB
 published: '2024-12-02'
 poc: Not yet public

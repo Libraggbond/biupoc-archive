@@ -3,6 +3,7 @@ title: 飞企互联-FE企业运营管理平台 /oaerp/ui/common/publicData.js%70
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 飞企互联
 product: 飞企互联FE企业运营管理平台
 published: '2024-11-08'
 poc: Not yet public

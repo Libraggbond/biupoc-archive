@@ -3,6 +3,7 @@ title: 用友FE templateOfTaohong_manager 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: 用友
 product: 用友FE
 published: '2022-09-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 亿赛通 电子文档安全管理系统 DecryptApplication 多处SQL注�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亿赛通
 published: '2025-09-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: JEPaaS 低代码平台 accessToTeanantInfo SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: JEPaaS
 published: '2024-06-19'
 poc: Public

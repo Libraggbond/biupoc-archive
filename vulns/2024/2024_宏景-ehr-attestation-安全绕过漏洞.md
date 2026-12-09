@@ -3,6 +3,7 @@ title: 宏景 eHR attestation 安全绕过漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 宏景
 product: 宏景eHR
 published: '2024-04-18'
 poc: Not yet public

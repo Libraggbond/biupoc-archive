@@ -3,6 +3,7 @@ title: 'datadog-login-check: Datadog Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: datadog
 published: '2025-08-01'
 poc: Public

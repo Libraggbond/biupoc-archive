@@ -3,6 +3,7 @@ title: NetMizer 日志管理系统 /data/hostdelay/hostdelay.php 命令执行漏
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: NetMizer日志管理系统
 published: '2024-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'fanruanoa2012-disclosure: Fanruan Report 2012 Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: 帆软
 product: Fanruan Report 2012
 published: '2025-08-01'
 poc: Public

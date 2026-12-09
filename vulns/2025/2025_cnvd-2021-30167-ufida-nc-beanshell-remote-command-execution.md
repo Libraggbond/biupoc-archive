@@ -3,6 +3,7 @@ title: 'CNVD-2021-30167: UFIDA NC BeanShell Remote Command Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: UFIDA NC
 published: '2025-08-01'
 poc: Public

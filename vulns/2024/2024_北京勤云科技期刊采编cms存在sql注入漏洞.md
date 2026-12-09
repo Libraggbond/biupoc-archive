@@ -3,6 +3,7 @@ title: 北京勤云科技期刊采编CMS存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 北京勤云科技期刊采编CMS
 published: '2024-12-24'
 poc: Not yet public

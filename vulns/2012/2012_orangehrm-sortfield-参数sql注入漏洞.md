@@ -3,6 +3,7 @@ title: OrangeHRM ‘sortField’参数SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: OrangeHRM
 published: '2012-12-04'
 poc: Not yet public

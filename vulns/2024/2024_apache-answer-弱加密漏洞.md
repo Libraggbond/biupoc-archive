@@ -3,6 +3,7 @@ title: Apache Answer 弱加密漏洞
 cve: ''
 severity: 中危
 type: 其它
+vendor: apache
 product: Answer
 published: '2024-09-26'
 poc: Not yet public

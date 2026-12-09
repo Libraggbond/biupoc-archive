@@ -3,6 +3,7 @@ title: 云安宝-云匣子 config存在命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 云安宝 云匣子
 published: '2023-12-06'
 poc: Not yet public

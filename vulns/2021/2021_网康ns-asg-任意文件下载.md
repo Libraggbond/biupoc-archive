@@ -3,6 +3,7 @@ title: 网康NS-ASG-任意文件下载
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: 网康
 product: 网康NS ASG
 published: '2021-01-19'
 poc: Not yet public

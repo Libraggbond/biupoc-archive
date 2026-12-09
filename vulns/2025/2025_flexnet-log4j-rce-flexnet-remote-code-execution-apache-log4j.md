@@ -3,6 +3,7 @@ title: 'flexnet-log4j-rce: Flexnet - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: flexera
 product: flexnet
 published: '2025-08-01'
 poc: Public

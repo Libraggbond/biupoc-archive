@@ -3,6 +3,7 @@ title: 关于U9 cloud使用kkfileview存在安全问题的公告
 cve: ''
 severity: 高危
 type: ''
+vendor: kkfileview
 product: 用友U9
 published: '2024-12-25'
 poc: Not yet public

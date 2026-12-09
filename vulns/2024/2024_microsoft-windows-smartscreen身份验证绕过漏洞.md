@@ -3,6 +3,7 @@ title: Microsoft Windows SmartScreen身份验证绕过漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-02-22'
 poc: Not yet public

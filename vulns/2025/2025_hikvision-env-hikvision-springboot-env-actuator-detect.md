@@ -3,6 +3,7 @@ title: 'hikvision-env: Hikvision Springboot Env Actuator - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: Hikvision Springboot Env Actuator
 published: '2025-08-01'
 poc: Public

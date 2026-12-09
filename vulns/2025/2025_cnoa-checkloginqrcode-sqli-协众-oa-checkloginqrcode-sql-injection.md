@@ -3,6 +3,7 @@ title: 'cnoa-checkLoginQrCode-sqli: 协众 OA checkLoginQrCode SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cnoa
 published: '2025-08-01'
 poc: Public

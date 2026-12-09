@@ -3,6 +3,7 @@ title: 'clickhouse-api-unauth: ClickHouse API 数据库接口未授权访问漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ClickHouse API
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: AjaXplorer 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: AjaXplorer
 published: '2022-02-08'
 poc: Not yet public

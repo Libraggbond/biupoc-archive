@@ -3,6 +3,7 @@ title: HIKVISION 视频编码设备接入网关 任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: 海康威视
 product: HIKVISION视频编码设备接入网关
 published: '2021-06-28'
 poc: Not yet public

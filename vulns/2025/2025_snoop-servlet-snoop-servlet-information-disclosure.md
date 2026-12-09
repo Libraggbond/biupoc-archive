@@ -3,6 +3,7 @@ title: 'snoop-servlet: Snoop Servlet - Information Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Snoop Servlet
 published: '2025-08-01'
 poc: Public

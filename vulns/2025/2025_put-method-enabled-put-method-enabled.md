@@ -3,6 +3,7 @@ title: 'put-method-enabled: PUT Method Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: put method enabled
 published: '2025-08-01'
 poc: Public

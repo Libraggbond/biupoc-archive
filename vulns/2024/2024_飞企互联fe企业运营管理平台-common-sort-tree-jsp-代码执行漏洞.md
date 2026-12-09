@@ -3,6 +3,7 @@ title: 飞企互联FE企业运营管理平台 /common_sort_tree.jsp 代码执行
 cve: ''
 severity: 严重
 type: 代码执行,两高一弱
+vendor: 飞企互联
 product: 飞企互联FE
 published: '2024-09-27'
 poc: Not yet public

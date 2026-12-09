@@ -3,6 +3,7 @@ title: 'viewlinc-crlf-injection: viewLinc 5.1.2.367 - Carriage Return Line Feed 
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: viewLinc 5.1.2.367
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: TamronOSIPTV系统存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: TamronOSIPTV
 published: '2023-06-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 正方教务管理系统ResultXml_common.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 正方教务管理系统
 published: '2021-01-19'
 poc: Public

@@ -3,6 +3,7 @@ title: AJ-Report 权限绕过致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: AJ Report
 published: '2024-08-04'
 poc: Not yet public

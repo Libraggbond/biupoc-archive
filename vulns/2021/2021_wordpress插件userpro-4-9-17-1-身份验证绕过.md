@@ -3,6 +3,7 @@ title: WordPress插件Userpro <4.9.17.1-身份验证绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

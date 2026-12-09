@@ -3,6 +3,7 @@ title: 'ikuai-login-panel: iKuai 登录爱快流控路由登录页面'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: iKuai
 published: '2025-08-01'
 poc: Public

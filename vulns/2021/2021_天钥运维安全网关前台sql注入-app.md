@@ -3,6 +3,7 @@ title: 天钥运维安全网关前台sql注入/app
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 天钥运维安全网关
 published: '2021-10-08'
 poc: Not yet public

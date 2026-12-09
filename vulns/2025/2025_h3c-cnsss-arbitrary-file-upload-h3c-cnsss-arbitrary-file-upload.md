@@ -3,6 +3,7 @@ title: 'h3c-cnsss-arbitrary-file-upload: H3C CNSSS - Arbitrary File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H3C CNSSS
 published: '2025-08-01'
 poc: Public

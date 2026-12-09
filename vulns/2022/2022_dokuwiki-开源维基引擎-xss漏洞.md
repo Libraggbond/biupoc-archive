@@ -3,6 +3,7 @@ title: DokuWiki 开源维基引擎 XSS漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: dokuwiki
 product: DokuWiki
 published: '2022-09-05'
 poc: Not yet public

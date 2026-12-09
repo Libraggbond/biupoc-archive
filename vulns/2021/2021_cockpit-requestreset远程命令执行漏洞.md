@@ -3,6 +3,7 @@ title: Cockpit requestreset远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Cockpit
 published: '2021-07-26'
 poc: Not yet public

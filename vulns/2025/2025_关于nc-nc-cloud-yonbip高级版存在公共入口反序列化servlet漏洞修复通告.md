@@ -3,6 +3,7 @@ title: 关于NC、NC Cloud、YonBIP高级版存在公共入口反序列化Servle
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC NC Cloud
 published: '2025-04-03'
 poc: Not yet public

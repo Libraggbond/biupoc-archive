@@ -3,6 +3,7 @@ title: 'landray-eis-sqli: Landray EIS - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2025-08-01'
 poc: Public

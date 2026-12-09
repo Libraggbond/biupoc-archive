@@ -3,6 +3,7 @@ title: Apple QuickTime TKHD 元素处理远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: apple
 product: QuickTime
 published: '2011-10-28'
 poc: Not yet public

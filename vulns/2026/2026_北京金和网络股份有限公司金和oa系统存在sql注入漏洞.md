@@ -3,6 +3,7 @@ title: 北京金和网络股份有限公司金和OA系统存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA系统
 published: '2026-02-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 重庆猫扑网络科技有限公司 UpImg.aspx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 重庆猫扑网络科技有限公司
 published: '2022-09-16'
 poc: Not yet public

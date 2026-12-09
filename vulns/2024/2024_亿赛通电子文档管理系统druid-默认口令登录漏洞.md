@@ -3,6 +3,7 @@ title: 亿赛通电子文档管理系统Druid 默认口令登录漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: apache
 product: 亿赛通电子文档管理系统Druid
 published: '2024-07-25'
 poc: Not yet public

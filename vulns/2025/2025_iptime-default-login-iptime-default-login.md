@@ -3,6 +3,7 @@ title: 'iptime-default-login: ipTIME Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: iptime
 published: '2025-08-01'
 poc: Public

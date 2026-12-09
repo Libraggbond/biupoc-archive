@@ -3,6 +3,7 @@ title: Fortinet FortiClient SSLVPN 信息泄露漏洞
 cve: ''
 severity: 低危
 type: 敏感信息泄露
+vendor: fortinet
 product: ssl
 published: '2016-09-05'
 poc: Not yet public

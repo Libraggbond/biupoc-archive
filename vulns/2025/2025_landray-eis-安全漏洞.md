@@ -3,6 +3,7 @@ title: Landray EIS 安全漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2025-01-09'
 poc: Not yet public

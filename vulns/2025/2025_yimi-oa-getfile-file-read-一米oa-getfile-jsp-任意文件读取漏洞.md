@@ -3,6 +3,7 @@ title: 'yimi-oa-getfile-file-read: 一米OA getfile.jsp 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: yimi-oa
 published: '2025-08-01'
 poc: Public

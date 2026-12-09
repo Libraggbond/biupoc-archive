@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 /manage/authMultiplePeople/queryManyPeopl
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-07-07'
 poc: Not yet public

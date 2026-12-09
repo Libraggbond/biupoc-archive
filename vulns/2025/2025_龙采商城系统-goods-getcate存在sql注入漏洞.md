@@ -3,6 +3,7 @@ title: 龙采商城系统 /goods/getcate存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 龙采商城系统
 published: '2025-02-13'
 poc: Not yet public

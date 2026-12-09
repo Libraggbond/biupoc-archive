@@ -3,6 +3,7 @@ title: 上海格尔安全认证网关管理系统 /PrivManager.php 路径存在�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 上海格尔安全管理认证网关系统
 published: '2023-03-14'
 poc: Not yet public

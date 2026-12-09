@@ -3,6 +3,7 @@ title: 'glodon-linkworks-getimdirectionary-sqli: 广联达 Linkworks GetIMDictio
 cve: ''
 severity: 高危
 type: ''
+vendor: 广联达
 product: 广联达Linkworks
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'CNVD-2020-26585: Showdoc <2.8.6 - File Uploads'
 cve: ''
 severity: 高危
 type: ''
+vendor: star7th
 product: Showdoc
 published: '2025-08-01'
 poc: Public

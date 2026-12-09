@@ -3,6 +3,7 @@ title: Acer ControlCenter - Remote Code Execution
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Acer ControlCenter
 published: ''
 poc: Not yet public

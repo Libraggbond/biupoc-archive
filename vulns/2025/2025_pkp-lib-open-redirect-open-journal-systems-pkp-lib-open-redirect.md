@@ -3,6 +3,7 @@ title: 'pkp-lib-open-redirect: Open Journal Systems pkp-lib - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: public_knowledge_project
 product: Open Journal Systems
 published: '2025-08-01'
 poc: Public

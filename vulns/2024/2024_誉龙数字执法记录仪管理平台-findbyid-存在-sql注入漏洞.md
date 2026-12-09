@@ -3,6 +3,7 @@ title: 誉龙数字执法记录仪管理平台 FindById 存在 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 譽龍數字執法記錄儀管理平台
 published: '2024-09-14'
 poc: Not yet public

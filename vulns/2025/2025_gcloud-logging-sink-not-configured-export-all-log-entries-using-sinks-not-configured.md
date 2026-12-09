@@ -3,6 +3,7 @@ title: 'gcloud-logging-sink-not-configured: Export All Log Entries Using Sinks N
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

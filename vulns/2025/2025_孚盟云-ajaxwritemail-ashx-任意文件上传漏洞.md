@@ -3,6 +3,7 @@ title: 孚盟云 AjaxWriteMail.ashx 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: 孚盟云
 product: 孚盟云
 published: '2025-10-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ntop-panel-exposed: ntop Network Traffix Exposed'
 cve: ''
 severity: ''
 type: ''
+vendor: ntop
 product: ntop panel exposed
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Cacti spikekill.php 跨站脚本攻击漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: cacti
 product: Cacti
 published: '2024-04-26'
 poc: Not yet public

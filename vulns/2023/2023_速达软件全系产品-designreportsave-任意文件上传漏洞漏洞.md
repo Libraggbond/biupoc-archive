@@ -3,6 +3,7 @@ title: 速达软件全系产品 DesignReportSave 任意文件上传漏洞漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 速达软件全系产品DesignReportSave
 published: '2023-12-04'
 poc: Not yet public

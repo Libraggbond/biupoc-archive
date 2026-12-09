@@ -3,6 +3,7 @@ title: WordPress Advanced Custom Fields 插件 post_status 反射型跨站脚本
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-07'
 poc: Not yet public

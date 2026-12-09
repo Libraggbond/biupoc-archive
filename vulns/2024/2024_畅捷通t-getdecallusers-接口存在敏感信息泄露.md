@@ -3,6 +3,7 @@ title: 畅捷通T+ GetDecAllUsers 接口存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 用友
 product: 畅捷通T+
 published: '2024-03-01'
 poc: Not yet public

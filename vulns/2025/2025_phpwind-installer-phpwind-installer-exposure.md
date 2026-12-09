@@ -3,6 +3,7 @@ title: 'phpwind-installer: phpwind Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpwind
 product: phpwind_installer
 published: '2025-08-01'
 poc: Public

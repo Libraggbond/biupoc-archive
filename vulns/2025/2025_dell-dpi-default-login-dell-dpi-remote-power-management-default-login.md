@@ -3,6 +3,7 @@ title: 'dell-dpi-default-login: Dell DPI Remote Power Management - Default Login
 cve: ''
 severity: 中危
 type: ''
+vendor: dell
 product: Dell DPI
 published: '2025-08-01'
 poc: Public

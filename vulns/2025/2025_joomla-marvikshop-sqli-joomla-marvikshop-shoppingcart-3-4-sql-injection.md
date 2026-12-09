@@ -3,6 +3,7 @@ title: 'joomla-marvikshop-sqli: Joomla MarvikShop ShoppingCart 3.4 - Sql Injecti
 cve: ''
 severity: 高危
 type: ''
+vendor: joomla
 product: Joomla MarvikShop
 published: '2025-08-01'
 poc: Public

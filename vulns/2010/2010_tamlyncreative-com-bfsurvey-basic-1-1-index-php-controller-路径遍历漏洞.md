@@ -3,6 +3,7 @@ title: Tamlyncreative Com Bfsurvey Basic 1.1 index.php controller 路径遍历�
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: com_bfsurvey_basic
 published: '2010-06-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ngrok-status-page: Ngrok Status Page'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Ngrok Status Page
 published: '2025-08-01'
 poc: Public

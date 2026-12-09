@@ -3,6 +3,7 @@ title: 'wekan-signup-page: Wekan Sign Up Page - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: wekan
 published: '2026-01-24'
 poc: Public

@@ -3,6 +3,7 @@ title: 'azure-nsg-rule-delete-unalerted: Azure NSG Rule Delete Alert Not Configu
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure NSG Rule Delete Unalerted
 published: '2025-08-01'
 poc: Public

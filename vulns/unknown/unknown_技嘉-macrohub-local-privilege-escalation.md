@@ -3,6 +3,7 @@ title: 技嘉｜MacroHub - Local Privilege Escalation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 技嘉MacroHub
 published: ''
 poc: Not yet public

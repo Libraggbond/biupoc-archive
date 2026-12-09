@@ -3,6 +3,7 @@ title: 'wp-acf-fpd: Advanced Custom Fields (ACF) - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Advanced Custom Fields (ACF)
 published: '2026-01-08'
 poc: Public

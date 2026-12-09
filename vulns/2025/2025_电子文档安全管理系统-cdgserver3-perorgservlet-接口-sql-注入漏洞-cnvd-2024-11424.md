@@ -3,6 +3,7 @@ title: 电子文档安全管理系统 /CDGServer3/PerOrgServlet 接口 SQL 注�
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱2025,盲注
+vendor: ''
 product: 电子文档安全管理系统
 published: '2025-08-22'
 poc: Not yet public

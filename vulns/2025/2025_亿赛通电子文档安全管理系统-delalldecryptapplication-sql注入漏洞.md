@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 DelAllDecryptApplication SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2025-09-08'
 poc: Not yet public

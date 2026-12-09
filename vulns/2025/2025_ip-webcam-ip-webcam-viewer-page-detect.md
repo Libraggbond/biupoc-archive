@@ -3,6 +3,7 @@ title: 'ip-webcam: IP Webcam Viewer Page - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ip webcam
 published: '2025-08-01'
 poc: Public

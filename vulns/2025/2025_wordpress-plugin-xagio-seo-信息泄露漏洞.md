@@ -3,6 +3,7 @@ title: WordPress plugin Xagio SEO 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: wordpress
 product: WordPress
 published: '2025-08-29 21:24:11'
 poc: Not yet public

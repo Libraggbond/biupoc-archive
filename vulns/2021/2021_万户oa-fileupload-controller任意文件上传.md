@@ -3,6 +3,7 @@ title: 万户oa fileupload.controller任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 万户
 product: 万户oa
 published: '2021-07-27'
 poc: Not yet public

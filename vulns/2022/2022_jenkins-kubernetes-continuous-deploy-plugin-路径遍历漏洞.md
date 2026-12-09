@@ -3,6 +3,7 @@ title: Jenkins Kubernetes Continuous Deploy Plugin 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: jenkins
 product: Jenkins
 published: '2022-03-16'
 poc: Not yet public

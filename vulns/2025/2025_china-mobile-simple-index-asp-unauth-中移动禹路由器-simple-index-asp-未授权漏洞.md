@@ -3,6 +3,7 @@ title: 'china-mobile-simple-index-asp-unauth: 中移动禹路由器 simple-index
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中移动禹routers
 published: '2025-08-01'
 poc: Public

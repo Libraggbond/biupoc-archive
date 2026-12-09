@@ -3,6 +3,7 @@ title: Yii Framework 信息泄露漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: ''
 product: Yii
 published: '2018-01-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gude-default-login: GUDE - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: GUDE
 published: '2026-02-03'
 poc: Public

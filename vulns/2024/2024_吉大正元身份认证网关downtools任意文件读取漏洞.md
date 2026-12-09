@@ -3,6 +3,7 @@ title: 吉大正元身份认证网关downTools任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 吉大正元身份认证网关
 published: '2024-11-03'
 poc: Public

@@ -3,6 +3,7 @@ title: 飞企互联 FE 业务协作平台 /ProxyServletUtil 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 飞企互联
 product: 飞企互联FE
 published: '2024-11-01'
 poc: Not yet public

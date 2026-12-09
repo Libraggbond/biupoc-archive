@@ -3,6 +3,7 @@ title: LiveGBS user/save 存在任意用户添加漏洞
 cve: ''
 severity: 高危
 type: 任意用户注册
+vendor: ''
 product: LiveGBS
 published: '2024-04-30'
 poc: Not yet public

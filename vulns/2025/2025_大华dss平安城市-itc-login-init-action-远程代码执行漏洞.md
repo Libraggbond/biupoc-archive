@@ -3,6 +3,7 @@ title: 大华DSS平安城市 /itc/login_init.action 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 大华
 product: 大华DSS
 published: '2025-01-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'nacos-token-create-user: Nacos 默认密钥创建用户'
 cve: ''
 severity: 高危
 type: ''
+vendor: alibaba
 product: Nacos
 published: '2025-08-01'
 poc: Public

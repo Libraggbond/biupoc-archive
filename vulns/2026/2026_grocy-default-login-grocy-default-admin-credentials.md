@@ -3,6 +3,7 @@ title: 'grocy-default-login: Grocy - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: grocy
 product: Grocy
 published: '2026-04-09'
 poc: Public

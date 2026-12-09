@@ -3,6 +3,7 @@ title: grafanaplugin 命令注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Gin
 published: '2023-06-07'
 poc: Not yet public

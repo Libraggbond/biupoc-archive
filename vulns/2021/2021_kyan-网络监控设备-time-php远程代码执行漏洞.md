@@ -3,6 +3,7 @@ title: Kyan 网络监控设备 time.php远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Kyan网络监控设备
 published: '2021-09-14'
 poc: Not yet public

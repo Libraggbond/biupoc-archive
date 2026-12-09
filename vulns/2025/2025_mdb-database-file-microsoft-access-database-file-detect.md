@@ -3,6 +3,7 @@ title: 'mdb-database-file: Microsoft Access Database File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Microsoft Access
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'gcloud-logging-global-buckets-check: Logging Buckets Not Configured with
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

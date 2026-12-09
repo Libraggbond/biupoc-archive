@@ -3,6 +3,7 @@ title: 'unpkg-hyperscript-csp-bypass: Content-Security-Policy Bypass - Unpkg Hyp
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Unpkg Hyperscript
 published: '2025-08-01'
 poc: Public

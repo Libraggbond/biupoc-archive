@@ -3,6 +3,7 @@ title: swagger ui XSS漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: SWAG
 published: '2024-01-12'
 poc: Not yet public

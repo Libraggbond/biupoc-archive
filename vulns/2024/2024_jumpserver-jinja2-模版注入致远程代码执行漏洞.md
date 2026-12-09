@@ -3,6 +3,7 @@ title: Jumpserver Jinja2 模版注入致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: SSTI
+vendor: fit2cloud
 product: Jumpserver
 published: '2024-03-30'
 poc: Not yet public

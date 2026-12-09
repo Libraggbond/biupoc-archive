@@ -3,6 +3,7 @@ title: 用友 U8 Cloud /lfw/chart XML实体注入漏洞
 cve: ''
 severity: 严重
 type: XXE
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-04-15'
 poc: Public

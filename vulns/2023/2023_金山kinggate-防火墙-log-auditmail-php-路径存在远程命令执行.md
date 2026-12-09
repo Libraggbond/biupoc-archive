@@ -3,6 +3,7 @@ title: 金山KingGate 防火墙 /log/auditmail.php 路径存在远程命令执�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 金山KingGate
 published: '2023-03-14'
 poc: Not yet public

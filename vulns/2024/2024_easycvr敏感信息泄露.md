@@ -3,6 +3,7 @@ title: EasyCVR敏感信息泄露
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: EasyCVR
 published: '2024-02-21'
 poc: Not yet public

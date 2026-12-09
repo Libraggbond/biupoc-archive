@@ -3,6 +3,7 @@ title: weiphp开源微信公众号平台开发框架前台-SQL注入集合
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

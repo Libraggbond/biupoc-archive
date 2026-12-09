@@ -3,6 +3,7 @@ title: 宗煜科技 停車場管理系統 - Missing Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 宗煜科技停車場管理系統
 published: ''
 poc: Not yet public

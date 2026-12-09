@@ -3,6 +3,7 @@ title: WSO2 Enterprise Integrator 反射型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: WSO2 Enterprise Integrator
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'couchbase-buckets-api: Couchbase Buckets Unauthenticated REST API - Dete
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: couchbase buckets
 published: '2025-08-01'
 poc: Public

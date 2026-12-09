@@ -3,6 +3,7 @@ title: 五指CMS系统sms_check.php文件param参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 五指CMS
 published: '2021-01-19'
 poc: Public

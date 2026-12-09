@@ -3,6 +3,7 @@ title: PearAdminAbp默认密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: PearAdminAbp
 published: '2022-04-07'
 poc: Not yet public

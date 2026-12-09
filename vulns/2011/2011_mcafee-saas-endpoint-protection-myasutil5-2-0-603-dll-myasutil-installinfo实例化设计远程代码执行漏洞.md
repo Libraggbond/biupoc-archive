@@ -3,6 +3,7 @@ title: McAfee SaaS Endpoint Protection MyAsUtil5.2.0.603.dll MyASUtil.InstallInf
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: McAfee SaaS Endpoint Protection
 published: '2011-08-11'
 poc: Not yet public

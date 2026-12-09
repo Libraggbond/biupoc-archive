@@ -3,6 +3,7 @@ title: RZK Fortilogger /SaveUploadedHotspotLogoFile 路径存在任意文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: fortilogger
 product: FortiLogger
 published: '2023-03-13'
 poc: Not yet public

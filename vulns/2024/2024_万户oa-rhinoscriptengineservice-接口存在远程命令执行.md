@@ -3,6 +3,7 @@ title: 万户OA RhinoScriptEngineService 接口存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 万户
 product: 万户OA
 published: '2024-03-07 20:26:11'
 poc: Not yet public

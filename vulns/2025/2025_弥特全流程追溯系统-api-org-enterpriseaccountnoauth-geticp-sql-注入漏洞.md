@@ -3,6 +3,7 @@ title: 弥特全流程追溯系统 /api/org/enterpriseaccountnoauth/geticp SQL �
 cve: ''
 severity: 严重
 type: HW-2023,SQL注入,HW-2025
+vendor: ''
 product: 弥特全流程追溯系统
 published: '2025-07-24'
 poc: Not yet public

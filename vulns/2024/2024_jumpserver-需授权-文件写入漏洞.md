@@ -3,6 +3,7 @@ title: JumpServer 需授权 文件写入漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: fit2cloud
 product: JumpServer
 published: '2024-07-18'
 poc: Not yet public

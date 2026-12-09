@@ -3,6 +3,7 @@ title: 华德安-移动执法综合管理平台 msgPush/create 任意文件上�
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 华德安移动执法综合管理平台
 published: '2024-12-04'
 poc: Not yet public

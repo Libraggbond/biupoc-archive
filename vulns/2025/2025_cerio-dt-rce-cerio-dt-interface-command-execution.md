@@ -3,6 +3,7 @@ title: 'cerio-dt-rce: CERIO-DT Interface - Command Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cerio-dt-rce
 published: '2025-08-01'
 poc: Public

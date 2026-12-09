@@ -3,6 +3,7 @@ title: Adobe Acrobat Reader 越界读写漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: adobe
 product: Reader
 published: '2024-02-07'
 poc: Not yet public

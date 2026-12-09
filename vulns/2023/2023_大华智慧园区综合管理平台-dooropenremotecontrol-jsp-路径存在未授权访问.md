@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 /doorOpenRemoteControl.jsp 路径存
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2023-09-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微 E-Cology /hrm/hrm_e9/orgChart/js/jquery/plugins/jqueryFileTree/con
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: 泛微
 product: 泛微E-Cology
 published: '2026-06-05'
 poc: Not yet public

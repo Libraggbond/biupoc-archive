@@ -3,6 +3,7 @@ title: Samba 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Samba
 published: '2017-05-31'
 poc: Not yet public

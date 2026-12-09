@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 /manage/personnel/fileDownload.do 文件�
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-07-16'
 poc: Not yet public

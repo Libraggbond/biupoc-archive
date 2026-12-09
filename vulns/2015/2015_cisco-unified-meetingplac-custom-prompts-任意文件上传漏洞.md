@@ -3,6 +3,7 @@ title: Cisco Unified MeetingPlac Custom Prompts 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: cisco
 product: Cisco Unified MeetingPlac
 published: '2015-04-21'
 poc: Not yet public

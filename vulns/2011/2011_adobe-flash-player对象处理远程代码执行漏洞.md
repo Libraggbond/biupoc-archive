@@ -3,6 +3,7 @@ title: Adobe Flash Player对象处理远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: adobe
 product: Adobe Flash Player
 published: '2011-04-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'glpi-directory-listing: GLPI - Directory Listing and Session Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: glpi-directory-listing
 published: '2025-08-01'
 poc: Public

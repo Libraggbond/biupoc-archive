@@ -3,6 +3,7 @@ title: SRM智联云采系统sql注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SRM智联云采系统
 published: '2024-10-13'
 poc: Not yet public

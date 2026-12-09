@@ -3,6 +3,7 @@ title: 致远M3-Server /mobile_portal/logs/autoLogin.log 敏感信息泄露漏�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 致远M3 Server
 published: '2024-05-07'
 poc: Not yet public

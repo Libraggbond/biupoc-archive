@@ -3,6 +3,7 @@ title: wordpress hb-audio-gallery-lite插件audio-download.php file_path参数-�
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

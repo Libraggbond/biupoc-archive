@@ -3,6 +3,7 @@ title: 'smartbi-deserialization: Smartbi windowunloading Interface - Deserializa
 cve: ''
 severity: 高危
 type: ''
+vendor: smartbi
 product: smartbi
 published: '2025-08-01'
 poc: Public

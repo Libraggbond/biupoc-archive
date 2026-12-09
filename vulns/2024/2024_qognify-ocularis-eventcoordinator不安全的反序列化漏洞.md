@@ -3,6 +3,7 @@ title: Qognify Ocularis EventCoordinator不安全的反序列化漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Qognify Ocularis EventCoordinator
 published: '2024-01-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Sensio Labs Twig 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Sensio Labs Twig
 published: '2015-11-07'
 poc: Not yet public

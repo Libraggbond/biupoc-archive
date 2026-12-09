@@ -3,6 +3,7 @@ title: InoERP0.7.2-反序列化sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: InoERP0.7.2
 published: '2021-10-11'
 poc: Not yet public

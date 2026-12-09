@@ -3,6 +3,7 @@ title: SpringBoot logging.config 属性存在远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: SpringBoot
 published: '2023-12-21 10:44:32'
 poc: Not yet public

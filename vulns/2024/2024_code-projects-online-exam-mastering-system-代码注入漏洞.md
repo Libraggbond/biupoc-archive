@@ -3,6 +3,7 @@ title: code-projects Online Exam Mastering System 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: code-projects Online Exam Mastering System
 published: '2024-12-24'
 poc: Not yet public

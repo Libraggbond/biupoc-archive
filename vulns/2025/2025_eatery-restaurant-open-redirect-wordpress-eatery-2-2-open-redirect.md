@@ -3,6 +3,7 @@ title: 'eatery-restaurant-open-redirect: WordPress Eatery 2.2 - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Eatery
 published: '2025-08-01'
 poc: Public

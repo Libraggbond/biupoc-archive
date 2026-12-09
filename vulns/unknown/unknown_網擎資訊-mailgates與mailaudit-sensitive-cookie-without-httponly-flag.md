@@ -3,6 +3,7 @@ title: 網擎資訊 MailGates與MailAudit - Sensitive Cookie Without 'HttpOnly' 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MailGates MailAudit
 published: ''
 poc: Not yet public

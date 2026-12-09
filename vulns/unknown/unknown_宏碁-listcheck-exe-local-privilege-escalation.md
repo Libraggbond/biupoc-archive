@@ -3,6 +3,7 @@ title: 宏碁｜ListCheck.exe - Local Privilege Escalation
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 宏碁ListCheck.exe
 published: ''
 poc: Not yet public

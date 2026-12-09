@@ -3,6 +3,7 @@ title: JeePlus-Vue快速开发平台 druid未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: jeeplus
 product: JeePlus
 published: '2024-10-23'
 poc: Not yet public

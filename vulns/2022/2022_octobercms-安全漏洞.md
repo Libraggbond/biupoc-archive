@@ -3,6 +3,7 @@ title: Octobercms 安全漏洞
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: ''
 product: october
 published: '2022-02-23'
 poc: Not yet public

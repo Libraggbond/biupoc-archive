@@ -3,6 +3,7 @@ title: interlib图书馆集群管理系统 downLoad 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: interlib
 published: '2024-05-08'
 poc: Not yet public

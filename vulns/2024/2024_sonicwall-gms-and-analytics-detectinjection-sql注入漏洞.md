@@ -3,6 +3,7 @@ title: SonicWall GMS and Analytics detectInjection SQL注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: sonicwall
 product: SonicWall GMS
 published: '2024-02-07'
 poc: Not yet public

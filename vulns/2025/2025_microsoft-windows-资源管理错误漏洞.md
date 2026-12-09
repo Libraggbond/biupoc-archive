@@ -3,6 +3,7 @@ title: Microsoft Windows 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: microsoft
 product: Windows
 published: '2025-02-14'
 poc: Not yet public

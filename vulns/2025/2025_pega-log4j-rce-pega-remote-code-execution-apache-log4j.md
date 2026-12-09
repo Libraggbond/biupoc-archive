@@ -3,6 +3,7 @@ title: 'pega-log4j-rce: Pega - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: pega
 product: Pega
 published: '2025-08-01'
 poc: Public

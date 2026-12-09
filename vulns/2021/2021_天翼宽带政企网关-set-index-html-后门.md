@@ -3,6 +3,7 @@ title: 天翼宽带政企网关 /set/index.html-后门
 cve: ''
 severity: 高危
 type: 后门
+vendor: ''
 product: 天翼宽带政企网关
 published: '2021-01-19'
 poc: Not yet public

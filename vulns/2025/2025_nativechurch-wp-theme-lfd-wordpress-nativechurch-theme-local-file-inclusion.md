@@ -3,6 +3,7 @@ title: 'nativechurch-wp-theme-lfd: WordPress NativeChurch Theme - Local File Inc
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress NativeChurch Theme
 published: '2025-08-01'
 poc: Public

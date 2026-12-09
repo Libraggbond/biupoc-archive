@@ -3,6 +3,7 @@ title: 方天云ERP /GRReport/GRHandler.ashx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 方天云ERP
 published: '2026-04-30'
 poc: Not yet public

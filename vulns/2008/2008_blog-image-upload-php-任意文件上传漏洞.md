@@ -3,6 +3,7 @@ title: BLOG 'image_upload.php' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2008-12-27'
 poc: Not yet public

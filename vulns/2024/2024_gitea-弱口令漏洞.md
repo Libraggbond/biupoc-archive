@@ -3,6 +3,7 @@ title: Gitea 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: gitea
 product: Gitea
 published: '2024-06-11'
 poc: Not yet public

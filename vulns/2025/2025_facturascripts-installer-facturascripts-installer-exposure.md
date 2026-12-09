@@ -3,6 +3,7 @@ title: 'facturascripts-installer: FacturaScripts Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: facturascripts
 product: facturascripts-installer
 published: '2025-08-01'
 poc: Public

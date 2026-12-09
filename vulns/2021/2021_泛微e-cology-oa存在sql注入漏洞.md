@@ -3,6 +3,7 @@ title: 泛微E-cology OA存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 泛微
 product: 泛微E-cology OA
 published: '2021-01-19'
 poc: Not yet public

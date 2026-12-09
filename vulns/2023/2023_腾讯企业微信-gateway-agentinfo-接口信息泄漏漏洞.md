@@ -3,6 +3,7 @@ title: 腾讯企业微信 gateway/agentinfo 接口信息泄漏漏洞
 cve: ''
 severity: 严重
 type: 信息泄露
+vendor: 腾讯
 product: 腾讯企业微信
 published: '2023-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'laravel-nova-unauth: Laravel Nova - Unauthenticated Admin Panel Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: Laravel Nova
 published: '2026-06-17'
 poc: Public

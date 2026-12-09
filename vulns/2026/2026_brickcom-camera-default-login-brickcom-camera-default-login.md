@@ -3,6 +3,7 @@ title: 'brickcom-camera-default-login: Brickcom Camera - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Brickcom Camera
 published: '2026-03-25'
 poc: Public

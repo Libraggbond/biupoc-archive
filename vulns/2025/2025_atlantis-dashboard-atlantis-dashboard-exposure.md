@@ -3,6 +3,7 @@ title: 'atlantis-dashboard: Atlantis Dashboard - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: runatlantis
 product: atlantis-dashboard
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Oracle MySQL Cluster Management API dumpState 缓冲区溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: oracle
 product: Oracle
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 多款Apple产品整数溢出漏洞
 cve: ''
 severity: 高危
 type: 整数溢出
+vendor: apple
 product: macos
 published: '2020-12-09'
 poc: Not yet public

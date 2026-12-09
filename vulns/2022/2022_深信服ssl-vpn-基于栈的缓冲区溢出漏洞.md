@@ -3,6 +3,7 @@ title: 深信服SSL VPN 基于栈的缓冲区溢出漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: 深信服
 product: ssl
 published: '2022-02-08'
 poc: Not yet public

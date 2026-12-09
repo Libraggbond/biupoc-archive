@@ -3,6 +3,7 @@ title: 悦库企业网盘 login.html SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 悦库企业网盘
 published: '2024-08-02'
 poc: Not yet public

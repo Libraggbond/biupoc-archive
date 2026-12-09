@@ -3,6 +3,7 @@ title: 'avaya-phone-default-login: Avaya Phone Web Interface - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Avaya Phone Web Interface
 published: '2026-05-09'
 poc: Public

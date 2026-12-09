@@ -3,6 +3,7 @@ title: 和信下一代云桌面系统 fileupload.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 和信下一代云桌面系统
 published: '2024-04-17'
 poc: Not yet public

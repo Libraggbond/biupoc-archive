@@ -3,6 +3,7 @@ title: 脸爱云一脸通智慧平台UserMng.ashx接口处存在信息泄露漏�
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 脸爱云一脸通智慧平台
 published: '2024-04-28'
 poc: Not yet public

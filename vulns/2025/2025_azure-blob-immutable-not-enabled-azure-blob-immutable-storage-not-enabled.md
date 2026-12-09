@@ -3,6 +3,7 @@ title: 'azure-blob-immutable-not-enabled: Azure Blob Immutable Storage Not Enabl
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Blob
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 科立讯通信指挥调度平台 invite_one_member.php 文件上传漏�
 cve: ''
 severity: 严重
 type: 命令执行,HW-2024,文件上传
+vendor: ''
 product: 科立讯通信指挥调度平台
 published: '2024-07-24'
 poc: Not yet public

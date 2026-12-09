@@ -3,6 +3,7 @@ title: Alibaba Nacos serverIdentity 存在鉴权绕过
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: alibaba
 product: Alibaba Nacos
 published: '2023-05-17'
 poc: Not yet public

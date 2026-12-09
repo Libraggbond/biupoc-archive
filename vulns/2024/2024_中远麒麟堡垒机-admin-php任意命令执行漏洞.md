@@ -3,6 +3,7 @@ title: 中远麒麟堡垒机/admin.php任意命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 中远麒麟堡垒机
 published: '2024-07-17'
 poc: Not yet public

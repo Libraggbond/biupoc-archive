@@ -3,6 +3,7 @@ title: 'o2oa-default-password: o2oa default password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: o2oa default password
 published: '2025-08-01'
 poc: Public

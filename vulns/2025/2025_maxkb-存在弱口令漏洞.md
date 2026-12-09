@@ -3,6 +3,7 @@ title: MaxKB 存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 1panel
 product: MaxKB
 published: '2025-04-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Linux kernel fs/proc/array.c do_task_stat函数信息泄露漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: ''
 product: Linux kernel
 published: '2011-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 因酷教育平台 webapp/queryUserById 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 因酷教育平台
 published: '2026-01-23'
 poc: Not yet public

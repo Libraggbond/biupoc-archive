@@ -3,6 +3,7 @@ title: WordPress MultiSafepay plugin for WooCommerce任意文件读取漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-22'
 poc: Not yet public

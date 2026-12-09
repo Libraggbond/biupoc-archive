@@ -3,6 +3,7 @@ title: Panalog日志系统flowzb存在XSS
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: Panalog
 published: '2022-12-06'
 poc: Not yet public

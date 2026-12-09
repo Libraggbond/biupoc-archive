@@ -3,6 +3,7 @@ title: 'rack-mini-profiler: rack-mini-profiler - Environment Information Disclos
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rack-mini-profiler
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Nexus Repository Manager 3 coreui_Component 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 代码问题
+vendor: ''
 product: nexus
 published: '2019-03-22'
 poc: Not yet public

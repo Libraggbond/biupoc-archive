@@ -3,6 +3,7 @@ title: 'woodwing-git: Woodwing Studio Server - Git Config'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Woodwing Studio Server
 published: '2025-08-01'
 poc: Public

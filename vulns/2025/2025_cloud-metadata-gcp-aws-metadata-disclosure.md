@@ -3,6 +3,7 @@ title: 'cloud-metadata: GCP/AWS Metadata Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: cloud metadata
 published: '2025-08-01'
 poc: Public

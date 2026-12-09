@@ -3,6 +3,7 @@ title: Glacies IceHRM SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Glacies IceHRM
 published: '2020-07-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jeeplus-cms-resetpassword-sqli: JeePlus CMS - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: jeeplus
 product: JeePlus CMS
 published: '2025-08-01'
 poc: Public

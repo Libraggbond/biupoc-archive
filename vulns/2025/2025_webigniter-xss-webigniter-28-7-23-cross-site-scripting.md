@@ -3,6 +3,7 @@ title: 'webigniter-xss: Webigniter 28.7.23 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Webigniter
 published: '2025-08-01'
 poc: Public

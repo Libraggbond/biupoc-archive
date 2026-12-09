@@ -3,6 +3,7 @@ title: 'junos-xss: JunOS - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: juniper
 product: junos-xss
 published: '2025-08-01'
 poc: Public

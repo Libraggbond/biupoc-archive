@@ -3,6 +3,7 @@ title: Apache Airflow Experimental API身份验证绕过漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: apache
 product: Apache Airflow
 published: '2024-05-23'
 poc: Not yet public

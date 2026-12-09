@@ -3,6 +3,7 @@ title: PbootCMS login接口 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: pbootcms
 product: PbootCMS
 published: '2024-06-04'
 poc: Not yet public

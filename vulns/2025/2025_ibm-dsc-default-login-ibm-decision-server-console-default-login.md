@@ -3,6 +3,7 @@ title: 'ibm-dsc-default-login: IBM Decision Server Console - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ibm-dsc-default-login
 published: '2025-08-01'
 poc: Public

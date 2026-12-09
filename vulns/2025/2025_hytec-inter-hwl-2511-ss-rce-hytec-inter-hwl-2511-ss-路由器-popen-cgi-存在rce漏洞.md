@@ -3,6 +3,7 @@ title: 'hytec-inter-hwl-2511-ss-rce: Hytec Inter HWL-2511-SS 路由器 popen.cgi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hytec InterHWL-2511-SS路由器
 published: '2025-08-01'
 poc: Public

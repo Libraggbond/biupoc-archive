@@ -3,6 +3,7 @@ title: Joomla内容管理系统com_macgallery插件数据库-文件泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: joomla
 product: Joomla
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 朗坤智慧科技智能企业管理系统 reportServlet 任意文件读�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 朗坤智慧科技智能企业管理系统
 published: '2024-06-19'
 poc: Not yet public

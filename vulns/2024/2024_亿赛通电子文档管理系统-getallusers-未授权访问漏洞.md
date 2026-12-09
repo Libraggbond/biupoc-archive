@@ -3,6 +3,7 @@ title: 亿赛通电子文档管理系统 getAllUsers 未授权访问漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 亿赛通电子文档管理系统
 published: '2024-08-15'
 poc: Not yet public

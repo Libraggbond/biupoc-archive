@@ -3,6 +3,7 @@ title: 'opensis-lfi: openSIS 5.1 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: os4ed
 product: openSIS
 published: '2025-08-01'
 poc: Public

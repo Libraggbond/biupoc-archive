@@ -3,6 +3,7 @@ title: WordPress plugin Password Protect Plugin for WordPress 跨站请求伪造
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: WordPress
 published: '2025-01-18'
 poc: Not yet public

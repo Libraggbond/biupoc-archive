@@ -3,6 +3,7 @@ title: 'kace-sma-installer: KACE Systems Management Appliance - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: quest
 product: KACE Systems Management Appliance
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: LibreNMS UserController.php Username 存储型XSS漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: librenms
 product: LibreNMS
 published: '2024-02-22'
 poc: Not yet public

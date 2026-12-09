@@ -3,6 +3,7 @@ title: 用友NC DataPowerService接口存在任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 用友
 product: 用友NC
 published: '2024-02-27'
 poc: Not yet public

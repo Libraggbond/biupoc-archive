@@ -3,6 +3,7 @@ title: WordPress force_download.php强制下载页面file参数-任意文件下�
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

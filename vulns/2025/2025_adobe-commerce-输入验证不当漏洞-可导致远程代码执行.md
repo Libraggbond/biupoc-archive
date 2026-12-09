@@ -3,6 +3,7 @@ title: Adobe Commerce 输入验证不当漏洞 可导致远程代码执行
 cve: ''
 severity: 严重
 type: ''
+vendor: adobe
 product: Adobe Commerce
 published: '2025-09-11'
 poc: Not yet public

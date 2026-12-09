@@ -3,6 +3,7 @@ title: 'wp-nextgen-xss: WordPress NextGEN Gallery 1.9.10 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress NextGEN Gallery
 published: '2025-08-01'
 poc: Public

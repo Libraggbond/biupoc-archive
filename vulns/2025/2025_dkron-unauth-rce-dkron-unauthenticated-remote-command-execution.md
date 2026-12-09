@@ -3,6 +3,7 @@ title: 'dkron-unauth-rce: Dkron - Unauthenticated Remote Command Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Dkron
 published: '2025-08-01'
 poc: Public

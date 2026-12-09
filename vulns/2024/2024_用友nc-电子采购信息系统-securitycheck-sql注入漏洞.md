@@ -3,6 +3,7 @@ title: 用友NC 电子采购信息系统 securitycheck SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-05-28'
 poc: Not yet public

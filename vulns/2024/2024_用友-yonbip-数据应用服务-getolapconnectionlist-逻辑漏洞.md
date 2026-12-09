@@ -3,6 +3,7 @@ title: 用友-YonBIP-数据应用服务 GetOlapConnectionList 逻辑漏洞
 cve: ''
 severity: 中危
 type: 逻辑漏洞
+vendor: 用友
 product: 用友YonBIP
 published: '2024-08-19'
 poc: Not yet public

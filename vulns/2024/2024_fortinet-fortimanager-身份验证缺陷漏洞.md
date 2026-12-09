@@ -3,6 +3,7 @@ title: Fortinet FortiManager 身份验证缺陷漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: fortinet
 product: Fortinet FortiManager
 published: '2024-10-24'
 poc: Not yet public

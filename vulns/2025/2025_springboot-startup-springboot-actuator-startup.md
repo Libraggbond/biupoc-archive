@@ -3,6 +3,7 @@ title: 'springboot-startup: Springboot Actuator startup'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Springboot Actuator
 published: '2025-08-01'
 poc: Public

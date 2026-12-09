@@ -3,6 +3,7 @@ title: 'finereport-sqli-rce: FineReport SQLi - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2025-08-01'
 poc: Public

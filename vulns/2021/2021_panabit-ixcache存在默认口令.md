@@ -3,6 +3,7 @@ title: Panabit iXCache存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Panabit
 published: '2021-08-05'
 poc: Not yet public

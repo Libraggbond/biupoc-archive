@@ -3,6 +3,7 @@ title: 'gcloud-gke-monitoring-disabled: GKE Clusters Without Cloud Monitoring En
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke monitoring
 published: '2025-08-01'
 poc: Public

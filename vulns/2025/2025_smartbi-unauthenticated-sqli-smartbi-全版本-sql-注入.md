@@ -3,6 +3,7 @@ title: 'smartbi-unauthenticated-sqli: SmartBi 全版本 SQl 注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: smartbi
 product: SmartBi
 published: '2025-08-01'
 poc: Public

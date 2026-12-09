@@ -3,6 +3,7 @@ title: 'odoo-unprotected-database: Odoo - Unprotected Database'
 cve: ''
 severity: 高危
 type: ''
+vendor: odoo
 product: Odoo
 published: '2025-08-01'
 poc: Public

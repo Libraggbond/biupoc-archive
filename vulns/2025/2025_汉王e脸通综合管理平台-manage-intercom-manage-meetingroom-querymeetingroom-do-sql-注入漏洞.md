@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 /manage/intercom/..;/..;/manage/meetingRo
 cve: ''
 severity: 高危
 type: SQL注入,HW-2025
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-07-17'
 poc: Not yet public

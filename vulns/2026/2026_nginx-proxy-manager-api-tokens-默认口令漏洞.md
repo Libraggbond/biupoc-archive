@@ -3,6 +3,7 @@ title: Nginx Proxy Manager /api/tokens 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: nginx
 product: Nginx Proxy Manager
 published: '2026-04-17'
 poc: Public

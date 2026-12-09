@@ -3,6 +3,7 @@ title: 数字通云平台 /document/query/index SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 数字通云平台
 published: '2024-11-28'
 poc: Not yet public

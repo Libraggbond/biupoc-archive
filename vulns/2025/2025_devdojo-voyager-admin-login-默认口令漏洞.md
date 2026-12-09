@@ -3,6 +3,7 @@ title: DevDojo Voyager /admin/login 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: ''
 product: DevDojo Voyager
 published: '2025-04-25'
 poc: Not yet public

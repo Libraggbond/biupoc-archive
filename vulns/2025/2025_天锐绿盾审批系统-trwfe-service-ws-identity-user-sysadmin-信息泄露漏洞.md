@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 /trwfe/service/../ws/identity/user/sysadmin 信�
 cve: ''
 severity: 高危
 type: HW-2025,信息泄露
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-07-29'
 poc: Not yet public

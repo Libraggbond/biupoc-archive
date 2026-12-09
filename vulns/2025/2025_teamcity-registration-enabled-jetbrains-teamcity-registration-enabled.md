@@ -3,6 +3,7 @@ title: 'teamcity-registration-enabled: JetBrains TeamCity - Registration Enabled
 cve: ''
 severity: 高危
 type: ''
+vendor: jetbrains
 product: JetBrains TeamCity
 published: '2025-08-01'
 poc: Public

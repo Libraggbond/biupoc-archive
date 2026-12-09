@@ -3,6 +3,7 @@ title: 开源数据大屏 AJ-Report 产品 /dataSetParam/verification;swagger-ui
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 开源数据大屏AJ-Report
 published: '2024-05-24'
 poc: Not yet public

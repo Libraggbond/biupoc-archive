@@ -3,6 +3,7 @@ title: Poultry Farm管理系统 sell_product.php SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Poultry Farm管理系统
 published: '2024-08-20'
 poc: Not yet public

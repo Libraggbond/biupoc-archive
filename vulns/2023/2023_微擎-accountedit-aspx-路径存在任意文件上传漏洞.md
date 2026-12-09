@@ -3,6 +3,7 @@ title: 微擎 /AccountEdit.aspx 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 微擎
 published: '2023-10-27'
 poc: Not yet public

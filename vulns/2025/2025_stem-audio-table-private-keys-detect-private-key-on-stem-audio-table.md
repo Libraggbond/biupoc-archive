@@ -3,6 +3,7 @@ title: 'stem-audio-table-private-keys: Detect Private Key on STEM Audio Table'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: STEM Audio Table
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Huawei Mate 30越界读写漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: 华为
 product: Huawei Mate 30
 published: '2022-02-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wso2-default-login: WSO2 Management Console Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: wso2
 product: WSO2
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Merit Lilin IP Cameras-信息泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: Merit Lilin IP Cameras
 published: '2021-01-19'
 poc: Not yet public

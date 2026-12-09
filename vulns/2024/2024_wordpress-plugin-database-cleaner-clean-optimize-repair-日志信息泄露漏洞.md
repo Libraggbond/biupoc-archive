@@ -3,6 +3,7 @@ title: 'WordPress Plugin Database Cleaner: Clean, Optimize & Repair 日志信息
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: wordpress
 product: WordPress
 published: '2024-01-10'
 poc: Not yet public

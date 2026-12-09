@@ -3,6 +3,7 @@ title: 'servicenow-widget-misconfig: ServiceNow Widget-Simple-List - Misconfigur
 cve: ''
 severity: ''
 type: ''
+vendor: servicenow
 product: ServiceNow Widget
 published: '2025-08-01'
 poc: Public

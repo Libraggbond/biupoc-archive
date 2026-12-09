@@ -3,6 +3,7 @@ title: Wordpress Product Options for WooCommerce Plugin-文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

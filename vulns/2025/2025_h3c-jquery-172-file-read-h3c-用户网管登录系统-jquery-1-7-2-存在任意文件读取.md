@@ -3,6 +3,7 @@ title: 'h3c-jquery-172-file-read: H3C 用户网管登录系统 jQuery-1.7.2 存�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H3C用户网管登录系统jQuery-1.7.2
 published: '2025-08-01'
 poc: Public

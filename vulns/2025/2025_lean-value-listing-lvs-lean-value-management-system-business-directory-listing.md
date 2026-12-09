@@ -3,6 +3,7 @@ title: 'lean-value-listing: LVS Lean Value Management System Business - Director
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: LVS Lean Value Management System
 published: '2025-08-01'
 poc: Public

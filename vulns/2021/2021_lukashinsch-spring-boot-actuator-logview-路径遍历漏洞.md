@@ -3,6 +3,7 @@ title: Lukashinsch Spring Boot Actuator Logview 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: spring
 product: Spring Boot Actuator Logview
 published: '2021-01-06'
 poc: Not yet public

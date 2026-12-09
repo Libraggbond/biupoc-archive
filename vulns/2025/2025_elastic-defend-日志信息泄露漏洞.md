@@ -3,6 +3,7 @@ title: Elastic Defend 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Elastic Defend
 published: '2025-04-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友U8 Cloud /u8cloud/api/hrta/returnleave/submit SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025,AI
+vendor: 用友
 product: 用友U8 Cloud
 published: '2025-07-10'
 poc: Not yet public

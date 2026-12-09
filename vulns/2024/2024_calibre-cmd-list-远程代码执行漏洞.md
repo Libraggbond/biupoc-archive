@@ -3,6 +3,7 @@ title: Calibre cmd list 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: calibre-ebook
 product: Calibre
 published: '2024-08-20'
 poc: Not yet public

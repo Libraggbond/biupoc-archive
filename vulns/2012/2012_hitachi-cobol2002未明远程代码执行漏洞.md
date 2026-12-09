@@ -3,6 +3,7 @@ title: Hitachi COBOL2002未明远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Hitachi COBOL
 published: '2012-01-25'
 poc: Not yet public

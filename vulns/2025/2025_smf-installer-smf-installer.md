@@ -3,6 +3,7 @@ title: 'smf-installer: SMF Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: simplemachines
 product: SMF Installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'docmosis-tornado-server: Docmosis Tornado Server Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: docmosis
 product: Docmosis Tornado Server
 published: '2025-08-01'
 poc: Public

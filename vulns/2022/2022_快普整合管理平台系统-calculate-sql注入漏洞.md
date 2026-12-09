@@ -3,6 +3,7 @@ title: 快普整合管理平台系统 Calculate SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 快普整合管理平台系统
 published: '2022-08-16'
 poc: Not yet public

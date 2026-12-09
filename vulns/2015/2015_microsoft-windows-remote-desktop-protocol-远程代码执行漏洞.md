@@ -3,6 +3,7 @@ title: Microsoft Windows Remote Desktop Protocol 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: microsoft
 product: Windows
 published: '2015-07-15'
 poc: Not yet public

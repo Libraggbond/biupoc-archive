@@ -3,6 +3,7 @@ title: 'CNVD-2021-64035: Leadsec VPN - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Leadsec VPN
 published: '2025-08-01'
 poc: Public

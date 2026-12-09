@@ -3,6 +3,7 @@ title: IBM InfoSphere Information Server 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: IBM InfoSphere Information Server
 published: '2024-03-22'
 poc: Not yet public

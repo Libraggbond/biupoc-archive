@@ -3,6 +3,7 @@ title: 赛普 EAP企业适配管理平台 Upload 未授权 文件上传限制不
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: 赛普EAP企业适配管理平台
 published: '2024-11-19'
 poc: Not yet public

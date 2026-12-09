@@ -3,6 +3,7 @@ title: Apache httpd mod_lua req_parsebody 整数溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache
 published: '2024-02-07'
 poc: Not yet public

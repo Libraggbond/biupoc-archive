@@ -3,6 +3,7 @@ title: 'avcon6-org-execl-file-download: AVCON6 系统管理平台 org_execl_down
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AVCON6 系统管理平台
 published: '2025-08-01'
 poc: Public

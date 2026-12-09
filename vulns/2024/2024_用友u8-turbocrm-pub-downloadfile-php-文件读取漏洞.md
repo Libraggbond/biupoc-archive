@@ -3,6 +3,7 @@ title: 用友U8-TurboCRM /pub/downloadfile.php 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 用友
 product: 用友U8 TurboCRM
 published: '2024-05-17'
 poc: Not yet public

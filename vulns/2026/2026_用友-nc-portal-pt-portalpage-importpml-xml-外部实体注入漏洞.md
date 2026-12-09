@@ -3,6 +3,7 @@ title: 用友 NC /portal/pt/portalpage/importPml XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 用友
 product: 用友NC
 published: '2026-03-13'
 poc: Public

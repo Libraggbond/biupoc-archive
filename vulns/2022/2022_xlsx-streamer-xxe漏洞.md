@@ -3,6 +3,7 @@ title: xlsx-streamer XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: ''
 product: xlsx-streamer
 published: '2022-12-14 11:06:00'
 poc: Not yet public

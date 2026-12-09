@@ -3,6 +3,7 @@ title: 'clipbucket-installer: ClipBucket Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: clip-bucket
 product: clipbucket-installer
 published: '2025-08-01'
 poc: Public

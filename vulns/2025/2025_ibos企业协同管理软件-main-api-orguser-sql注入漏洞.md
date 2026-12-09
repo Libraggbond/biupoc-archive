@@ -3,6 +3,7 @@ title: IBOS企业协同管理软件 main/api/OrgUser SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: IBOS企业协同管理软件
 published: '2025-02-11'
 poc: Not yet public

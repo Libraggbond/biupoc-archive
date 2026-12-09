@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Interlib图书馆集群管理系统
 published: '2022-04-26'
 poc: Not yet public

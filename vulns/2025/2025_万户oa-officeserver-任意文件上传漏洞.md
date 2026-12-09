@@ -3,6 +3,7 @@ title: 万户OA officeserver 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: 万户
 product: 万户OA ezoffice
 published: '2025-11-27'
 poc: Not yet public

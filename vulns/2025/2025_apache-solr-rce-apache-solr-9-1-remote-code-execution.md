@@ -3,6 +3,7 @@ title: 'apache-solr-rce: Apache Solr 9.1 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Solr
 published: '2025-08-01'
 poc: Public

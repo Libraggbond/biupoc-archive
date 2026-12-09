@@ -3,6 +3,7 @@ title: 'sequoiadb-default-login: SequoiaDB Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SequoiaDB
 published: '2025-08-01'
 poc: Public

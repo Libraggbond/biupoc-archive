@@ -3,6 +3,7 @@ title: AVCON-网络视频服务系统 editusercommit.php 任意用户密码重�
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: AVCON网络视频服务系统
 published: '2024-08-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hongyun-mobileaction-filedownload.yaml: 鸿运主动安全监控云平�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鸿运主动安全监控云平台
 published: '2025-08-01'
 poc: Public

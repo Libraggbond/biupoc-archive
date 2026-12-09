@@ -3,6 +3,7 @@ title: 'hfs-rce: HFS 远程命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: hfs rce
 published: '2025-08-01'
 poc: Public

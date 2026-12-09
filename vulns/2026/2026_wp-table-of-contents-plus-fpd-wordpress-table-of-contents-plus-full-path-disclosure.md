@@ -3,6 +3,7 @@ title: 'wp-table-of-contents-plus-fpd: WordPress Table of Contents Plus - Full P
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: wp-table-of-contents-plus-fpd
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: SawtoothSoftware Lighthouse Studio 存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码注入
+vendor: ''
 product: SawtoothSoftware Lighthouse Studio
 published: '2025-07-17'
 poc: Not yet public

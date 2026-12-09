@@ -3,6 +3,7 @@ title: Discourse 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: discourse
 product: Discourse
 published: '2025-02-06'
 poc: Not yet public

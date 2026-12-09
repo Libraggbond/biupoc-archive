@@ -3,6 +3,7 @@ title: VMware ESXi 越界写入漏洞
 cve: ''
 severity: 高危
 type: 越界访问
+vendor: vmware
 product: VMware ESXi
 published: '2025-03-04'
 poc: Not yet public

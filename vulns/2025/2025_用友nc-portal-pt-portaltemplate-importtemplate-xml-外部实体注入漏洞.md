@@ -3,6 +3,7 @@ title: 用友NC /portal/pt/portaltemplate/importTemplate XML 外部实体注入�
 cve: ''
 severity: 高危
 type: XML外部实体注入,两高一弱2025
+vendor: 用友
 product: 用友NC
 published: '2025-07-17'
 poc: Not yet public

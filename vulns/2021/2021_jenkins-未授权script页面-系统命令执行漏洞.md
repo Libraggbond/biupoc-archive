@@ -3,6 +3,7 @@ title: Jenkins 未授权Script页面-系统命令执行漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: jenkins
 product: Jenkins
 published: '2021-01-19'
 poc: Not yet public

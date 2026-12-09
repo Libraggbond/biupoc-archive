@@ -3,6 +3,7 @@ title: 泛微 E-Office /E-mobile/create/ajax_do.php 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微E-Office
 published: '2025-09-03'
 poc: Not yet public

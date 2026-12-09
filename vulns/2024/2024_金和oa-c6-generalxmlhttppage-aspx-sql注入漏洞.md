@@ -3,6 +3,7 @@ title: 金和OA C6 GeneralXmlhttpPage.aspx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 金和
 product: 金和OA
 published: '2024-07-30'
 poc: Not yet public

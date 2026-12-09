@@ -3,6 +3,7 @@ title: 'radarr-dashboard-unauth: Radarr Dashboard - Unauthenticated'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Radarr Dashboard
 published: '2025-08-01'
 poc: Public

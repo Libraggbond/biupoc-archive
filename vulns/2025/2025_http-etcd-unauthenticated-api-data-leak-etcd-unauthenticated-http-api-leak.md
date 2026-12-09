@@ -3,6 +3,7 @@ title: 'http-etcd-unauthenticated-api-data-leak: etcd Unauthenticated HTTP API L
 cve: ''
 severity: 高危
 type: ''
+vendor: etcd
 product: etcd
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统 /BaseModule/ExcelImport/GetImportDetailJson SQL 
 cve: ''
 severity: 高危
 type: HW-2024,SQL注入
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-08-14'
 poc: Not yet public

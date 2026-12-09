@@ -3,6 +3,7 @@ title: 海康威视 iVMS 综合安防系统 svm/api/external/report 接口文件
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 海康威视
 product: 海康威视iVMS综合安防系统
 published: '2023-08-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-h5vp-fpd: WordPress H5VP Plugin - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress H5VP Plugin
 published: '2026-02-03'
 poc: Public

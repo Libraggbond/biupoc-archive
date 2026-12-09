@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 create_SmartSec_mysql 信息泄�
 cve: ''
 severity: 严重
 type: 敏感信息泄露
+vendor: oracle
 product: 亿赛通电子文档安全管理系统
 published: '2024-03-26'
 poc: Not yet public

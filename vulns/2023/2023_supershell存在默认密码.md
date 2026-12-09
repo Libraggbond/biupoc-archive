@@ -3,6 +3,7 @@ title: SuperShell存在默认密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Supershell
 published: '2023-08-10'
 poc: Not yet public

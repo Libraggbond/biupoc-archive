@@ -3,6 +3,7 @@ title: MapProxy存在本地文件包含漏洞
 cve: ''
 severity: 中危
 type: 本地文件包含
+vendor: mapproxy
 product: MapProxy
 published: '2025-08-19'
 poc: Not yet public

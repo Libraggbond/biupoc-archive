@@ -3,6 +3,7 @@ title: 锐捷校园网自助服务系统 gueryAccountNumReportDataDetail SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 锐捷
 product: 锐捷校园网自助服务系统
 published: '2024-04-24'
 poc: Not yet public

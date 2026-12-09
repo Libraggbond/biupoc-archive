@@ -3,6 +3,7 @@ title: 網韻資訊｜NewSiteServer (NSS) 新式校園網站系統 - Missing Aut
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NewSiteServer
 published: '2026-08-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: DrayTek Vigor AP910C 路由器 /goform/addRouting 远程命令执行漏�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: draytek
 product: Draytek Vigor
 published: '2024-06-04 16:27:24'
 poc: Not yet public

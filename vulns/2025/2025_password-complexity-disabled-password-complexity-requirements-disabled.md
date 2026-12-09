@@ -3,6 +3,7 @@ title: 'password-complexity-disabled: Password Complexity Requirements Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: password complexity disabled
 published: '2025-08-01'
 poc: Public

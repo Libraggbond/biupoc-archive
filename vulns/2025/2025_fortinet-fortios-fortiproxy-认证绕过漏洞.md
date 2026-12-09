@@ -3,6 +3,7 @@ title: Fortinet FortiOS/FortiProxy 认证绕过漏洞
 cve: ''
 severity: 严重
 type: 鉴权绕过
+vendor: fortinet
 product: Fortinet FortiOS FortiProxy
 published: '2025-01-16'
 poc: Not yet public

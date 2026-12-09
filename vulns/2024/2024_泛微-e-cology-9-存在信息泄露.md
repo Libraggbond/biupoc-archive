@@ -3,6 +3,7 @@ title: 泛微 E-Cology 9 存在信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: weaver
 product: E-Cology
 published: '2024-08-01'
 poc: Not yet public

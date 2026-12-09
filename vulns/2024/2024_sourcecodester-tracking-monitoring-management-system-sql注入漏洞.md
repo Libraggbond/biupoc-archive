@@ -3,6 +3,7 @@ title: SourceCodester Tracking Monitoring Management System SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SourceCodester Tracking Monitoring Management System
 published: '2024-08-03'
 poc: Not yet public

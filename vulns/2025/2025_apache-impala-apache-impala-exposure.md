@@ -3,6 +3,7 @@ title: 'apache-impala: Apache Impala - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Impala
 published: '2025-08-01'
 poc: Public

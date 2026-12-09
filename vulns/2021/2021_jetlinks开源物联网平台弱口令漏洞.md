@@ -3,6 +3,7 @@ title: JetLinks开源物联网平台弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: JetLinks
 published: '2021-09-30'
 poc: Not yet public

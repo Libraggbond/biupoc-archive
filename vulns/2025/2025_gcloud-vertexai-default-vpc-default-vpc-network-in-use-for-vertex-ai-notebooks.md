@@ -3,6 +3,7 @@ title: 'gcloud-vertexai-default-vpc: Default VPC Network In Use for Vertex AI No
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud vertexai default vpc
 published: '2025-08-01'
 poc: Public

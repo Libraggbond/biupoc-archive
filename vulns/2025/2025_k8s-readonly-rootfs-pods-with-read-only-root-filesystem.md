@@ -3,6 +3,7 @@ title: 'k8s-readonly-rootfs: Pods with read-only root filesystem'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s readonly rootfs
 published: '2025-08-01'
 poc: Public

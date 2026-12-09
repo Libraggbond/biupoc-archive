@@ -3,6 +3,7 @@ title: 'googleadservices-partner-csp-bypass: Content-Security-Policy Bypass - Go
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google Ad Services Partner
 published: '2025-08-01'
 poc: Public

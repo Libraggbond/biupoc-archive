@@ -3,6 +3,7 @@ title: 'tenda-11n-cookie-unauth-access: Tenda 11N无线路由器 Cookie 越权�
 cve: ''
 severity: 高危
 type: ''
+vendor: tenda
 product: Tenda 11N
 published: '2025-08-01'
 poc: Public

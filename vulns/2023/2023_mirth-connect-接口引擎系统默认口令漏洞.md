@@ -3,6 +3,7 @@ title: Mirth Connect 接口引擎系统默认口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Mirth Connect接口引擎系统
 published: '2023-09-08'
 poc: Not yet public

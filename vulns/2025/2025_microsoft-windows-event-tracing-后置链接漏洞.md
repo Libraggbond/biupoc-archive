@@ -3,6 +3,7 @@ title: Microsoft Windows Event Tracing 后置链接漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: microsoft
 product: Windows
 published: '2025-01-16'
 poc: Not yet public

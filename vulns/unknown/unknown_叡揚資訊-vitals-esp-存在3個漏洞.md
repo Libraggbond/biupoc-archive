@@ -3,6 +3,7 @@ title: 叡揚資訊｜Vitals ESP - 存在3個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 叡揚資訊Vitals ESP
 published: ''
 poc: Not yet public

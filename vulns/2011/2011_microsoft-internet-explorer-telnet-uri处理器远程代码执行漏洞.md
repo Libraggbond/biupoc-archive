@@ -3,6 +3,7 @@ title: Microsoft Internet Explorer Telnet URI处理器远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft Internet Explorer
 published: '2011-08-11'
 poc: Not yet public

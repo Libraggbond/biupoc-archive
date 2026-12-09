@@ -3,6 +3,7 @@ title: 'idocview-2word-fileupload: I Doc View /html/2word 任意文件上传漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: idocview-2word-fileupload
 published: '2025-08-01'
 poc: Public

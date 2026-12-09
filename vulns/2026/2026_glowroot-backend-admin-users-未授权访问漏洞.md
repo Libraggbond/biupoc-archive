@@ -3,6 +3,7 @@ title: Glowroot /backend/admin/users 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Glowroot
 published: '2026-05-22'
 poc: Not yet public

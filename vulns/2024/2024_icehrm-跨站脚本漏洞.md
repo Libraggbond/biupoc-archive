@@ -3,6 +3,7 @@ title: IceHrm 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IceHrm
 published: '2024-01-26'
 poc: Not yet public

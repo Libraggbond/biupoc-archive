@@ -3,6 +3,7 @@ title: 'unauth-mautic-upgrade: Unauthenticated Mautic Upgrade.php Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: acquia
 product: mautic
 published: '2025-08-01'
 poc: Public

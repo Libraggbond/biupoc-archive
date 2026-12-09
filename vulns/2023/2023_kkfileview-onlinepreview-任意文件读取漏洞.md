@@ -3,6 +3,7 @@ title: kkFileView onlinePreview 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: keking
 product: kkFileView
 published: '2023-06-01'
 poc: Not yet public

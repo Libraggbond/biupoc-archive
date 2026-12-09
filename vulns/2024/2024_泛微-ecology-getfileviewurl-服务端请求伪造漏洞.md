@@ -3,6 +3,7 @@ title: 泛微 ecology getFileViewUrl 服务端请求伪造漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: 泛微
 product: 泛微ecology
 published: '2024-08-02'
 poc: Not yet public

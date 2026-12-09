@@ -3,6 +3,7 @@ title: 金山终端安全系统V8 pdf_maker.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 金山终端安全系统
 published: '2021-04-28'
 poc: Not yet public

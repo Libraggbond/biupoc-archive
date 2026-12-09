@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 searchVisitReason.do 存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-08-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'smb-shares: SMB Shares - Enumeration'
 cve: ''
 severity: 低危
 type: ''
+vendor: dionaea
 product: SMB Shares
 published: '2025-08-01'
 poc: Public

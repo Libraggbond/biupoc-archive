@@ -3,6 +3,7 @@ title: 'crash-on-audit-fail: Shutdown on Audit Failure Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: crash-on-audit-fail
 published: '2025-08-01'
 poc: Public

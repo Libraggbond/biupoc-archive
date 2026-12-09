@@ -3,6 +3,7 @@ title: 杭州吉拉科技有限公司LVS精益价值管理系统LVS.Web.ashx 接
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 杭州吉拉科技有限公司LVS精益价值管理系统LVS.Web.ashx
 published: '2026-06-08'
 poc: Not yet public

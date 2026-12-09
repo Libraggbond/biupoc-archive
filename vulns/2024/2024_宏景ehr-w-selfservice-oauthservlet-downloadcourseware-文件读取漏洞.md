@@ -3,6 +3,7 @@ title: 宏景eHR /w_selfservice/oauthservlet/../../DownLoadCourseware 文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 宏景
 product: 宏景eHR
 published: '2024-07-12'
 poc: Not yet public

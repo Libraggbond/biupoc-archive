@@ -3,6 +3,7 @@ title: AVCON-系统管理平台存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: AVCON系统管理平台
 published: '2026-05-14'
 poc: Not yet public

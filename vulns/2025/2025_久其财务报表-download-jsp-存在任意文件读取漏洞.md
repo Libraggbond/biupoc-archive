@@ -3,6 +3,7 @@ title: 久其财务报表 download.jsp 存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: 久其财务报表
 published: '2025-04-28'
 poc: Not yet public

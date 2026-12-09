@@ -3,6 +3,7 @@ title: 时空智友企业信息管理系统 /formservice XML 外部实体注入�
 cve: ''
 severity: 高危
 type: XML外部实体注入,HW-2025
+vendor: 时空智友
 product: 时空智友企业信息管理系统
 published: '2025-07-25'
 poc: Not yet public

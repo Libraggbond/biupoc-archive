@@ -3,6 +3,7 @@ title: 绿盟SAS堡垒机 /webconf/GetFile 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 绿盟
 product: 绿盟SAS
 published: '2023-08-11'
 poc: Public

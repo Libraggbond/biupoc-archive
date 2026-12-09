@@ -3,6 +3,7 @@ title: 帆软FineReport V9文件覆盖导致GetShell漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2021-04-28'
 poc: Not yet public

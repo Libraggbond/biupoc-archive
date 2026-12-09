@@ -3,6 +3,7 @@ title: 'joomla-com-booking-component: Joomla! com_booking component 2.4.9 - Info
 cve: ''
 severity: 高危
 type: ''
+vendor: joomla
 product: Joomla com booking component
 published: '2025-08-01'
 poc: Public

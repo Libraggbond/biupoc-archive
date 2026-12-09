@@ -3,6 +3,7 @@ title: 'unigui-server-monitor-exposure: UniGUI Server Monitor Panel - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: UniGUI Server Monitor Panel
 published: '2025-08-01'
 poc: Public

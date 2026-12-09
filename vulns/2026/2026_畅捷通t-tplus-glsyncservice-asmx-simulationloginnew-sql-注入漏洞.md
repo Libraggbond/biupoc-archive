@@ -3,6 +3,7 @@ title: 畅捷通T+ /tplus/GLSyncService.asmx/SimulationLoginNew SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 畅捷通T
 published: '2026-05-09'
 poc: Public

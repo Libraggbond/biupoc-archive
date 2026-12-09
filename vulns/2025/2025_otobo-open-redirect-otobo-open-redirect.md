@@ -3,6 +3,7 @@ title: 'otobo-open-redirect: Otobo - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: otobo
 published: '2025-08-01'
 poc: Public

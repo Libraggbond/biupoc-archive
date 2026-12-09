@@ -3,6 +3,7 @@ title: 百卓Smart S85F decodmail.php 后台远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Smart S85F
 published: '2023-12-29 18:26:32'
 poc: Not yet public

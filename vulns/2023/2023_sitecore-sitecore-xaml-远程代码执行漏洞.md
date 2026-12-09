@@ -3,6 +3,7 @@ title: SiteCore sitecore_xaml 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: sitecore
 product: Sitecore
 published: '2023-06-28'
 poc: Not yet public

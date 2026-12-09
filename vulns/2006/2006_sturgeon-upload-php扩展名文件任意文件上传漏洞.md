@@ -3,6 +3,7 @@ title: SturGeoN Upload .php扩展名文件任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: SturGeoN
 published: '2006-07-07'
 poc: Not yet public

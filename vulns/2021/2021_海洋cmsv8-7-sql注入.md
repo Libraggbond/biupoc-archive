@@ -3,6 +3,7 @@ title: 海洋CMSV8.7-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 海洋CMSV8.7
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-duplicate-post-fpd: Duplicate Post - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: wp-duplicate-post-fpd
 published: '2026-01-08'
 poc: Public

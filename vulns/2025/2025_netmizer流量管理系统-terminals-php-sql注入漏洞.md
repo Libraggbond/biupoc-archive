@@ -3,6 +3,7 @@ title: Netmizer流量管理系统 terminals.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Netmizer
 published: '2025-05-07'
 poc: Not yet public

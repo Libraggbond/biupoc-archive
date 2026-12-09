@@ -3,6 +3,7 @@ title: 联达OA 前台存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 联达OA
 published: '2024-04-02'
 poc: Not yet public

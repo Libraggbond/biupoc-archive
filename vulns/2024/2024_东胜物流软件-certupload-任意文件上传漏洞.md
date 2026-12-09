@@ -3,6 +3,7 @@ title: 东胜物流软件 CertUpload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2024-11-18'
 poc: Public

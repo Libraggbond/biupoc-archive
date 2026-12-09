@@ -3,6 +3,7 @@ title: 浪潮GSP企业管理软件 FileMgrSrv.asmx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 浪潮
 product: 浪潮GSP企业 管理 软件
 published: '2025-07-14 11:25:30'
 poc: Public

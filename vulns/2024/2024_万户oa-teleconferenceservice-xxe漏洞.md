@@ -3,6 +3,7 @@ title: 万户OA TeleConferenceService XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 万户
 product: Wanhu OA TeleConference Service
 published: '2024-08-13 10:45:20'
 poc: Not yet public

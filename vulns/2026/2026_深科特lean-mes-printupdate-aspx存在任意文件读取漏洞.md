@@ -3,6 +3,7 @@ title: 深科特LEAN MES PrintUpdate.aspx存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 深科特
 product: 深科特LEAN MES
 published: '2026-03-13'
 poc: Not yet public

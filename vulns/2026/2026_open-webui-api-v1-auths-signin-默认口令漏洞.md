@@ -3,6 +3,7 @@ title: Open WebUI /api/v1/auths/signin 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: Open
 published: '2026-04-17'
 poc: Public

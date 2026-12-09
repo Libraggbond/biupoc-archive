@@ -3,6 +3,7 @@ title: 'x11-unauth-access: x11 - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: x11
 published: '2025-08-01'
 poc: Public

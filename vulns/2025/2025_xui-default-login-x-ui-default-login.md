@@ -3,6 +3,7 @@ title: 'xui-default-login: X-UI - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: vaxilu
 product: X-UI
 published: '2025-08-01'
 poc: Public

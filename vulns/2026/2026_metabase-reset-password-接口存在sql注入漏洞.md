@@ -3,6 +3,7 @@ title: metaBase reset_password 接口存在sql注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 友訊科技｜DWM-222W Wi-Fi 6 USB 行動網路卡 - Brute-Force Protect
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: DWM-222W Wi-Fi 6 USB行動網路卡
 published: '2026-04-24'
 poc: Not yet public

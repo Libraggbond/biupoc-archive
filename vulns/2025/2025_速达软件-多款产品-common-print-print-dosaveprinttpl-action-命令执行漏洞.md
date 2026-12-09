@@ -3,6 +3,7 @@ title: 速达软件 多款产品 /common/print/print!doSavePrintTpl.action 命�
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱
+vendor: ''
 product: 速达软件
 published: '2025-01-10'
 poc: Not yet public

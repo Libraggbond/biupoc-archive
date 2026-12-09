@@ -3,6 +3,7 @@ title: WordPress plugin Job Board Manager 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: Job Board Manager
 published: '2025-01-27'
 poc: Not yet public

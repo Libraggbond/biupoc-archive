@@ -3,6 +3,7 @@ title: 西软云接口operate存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-08-02'
 poc: Not yet public

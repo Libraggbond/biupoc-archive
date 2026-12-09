@@ -3,6 +3,7 @@ title: Zstack Clound存在信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Zstack Clound
 published: '2022-03-08'
 poc: Not yet public

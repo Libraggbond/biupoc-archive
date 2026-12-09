@@ -3,6 +3,7 @@ title: Ivanti 身份验证绕过及命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Ivanti
 published: '2024-07-18'
 poc: Not yet public

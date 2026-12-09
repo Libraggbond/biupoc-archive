@@ -3,6 +3,7 @@ title: Weblogic T3 SequenceExternalizable 反序列化漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: oracle
 product: Weblogic
 published: '2024-08-03'
 poc: Not yet public

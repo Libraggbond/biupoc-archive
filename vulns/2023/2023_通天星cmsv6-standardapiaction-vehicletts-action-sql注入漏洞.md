@@ -3,6 +3,7 @@ title: 通天星CMSV6 /StandardApiAction_vehicleTTS.action SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 通天星
 published: '2023-10-10'
 poc: Not yet public

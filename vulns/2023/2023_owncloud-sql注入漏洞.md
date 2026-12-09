@@ -3,6 +3,7 @@ title: ownCloud SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: owncloud
 product: ownCloud
 published: '2023-02-15'
 poc: Not yet public

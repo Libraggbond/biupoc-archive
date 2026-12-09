@@ -3,6 +3,7 @@ title: WMP1000视讯管理平台系统 getUserList 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: WMP1000视讯管理平台
 published: '2024-09-04'
 poc: Not yet public

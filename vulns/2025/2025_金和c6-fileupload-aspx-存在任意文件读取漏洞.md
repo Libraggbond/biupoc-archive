@@ -3,6 +3,7 @@ title: 金和C6 FileUpload.aspx 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 金和
 product: 金和C6
 published: '2025-07-26'
 poc: Public

@@ -3,6 +3,7 @@ title: pyLoad 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: pyload
 product: pyLoad
 published: '2025-08-05 17:37:17'
 poc: Not yet public

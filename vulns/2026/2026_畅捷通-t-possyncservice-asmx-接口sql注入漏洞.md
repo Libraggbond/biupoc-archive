@@ -3,6 +3,7 @@ title: 畅捷通 T+ POSSyncService.asmx 接口SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-09-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 奥威亚教育视频云平台 VideoCover.aspx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 奥威亚教育视频云平台
 published: '2023-12-25'
 poc: Not yet public

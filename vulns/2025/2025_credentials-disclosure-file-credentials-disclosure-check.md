@@ -3,6 +3,7 @@ title: 'credentials-disclosure-file: Credentials Disclosure Check'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: credentials disclosure
 published: '2025-08-01'
 poc: Public

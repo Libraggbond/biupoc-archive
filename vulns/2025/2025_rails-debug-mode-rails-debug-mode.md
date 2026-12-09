@@ -3,6 +3,7 @@ title: 'rails-debug-mode: Rails Debug Mode'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: rails-debug-mode
 published: '2025-08-01'
 poc: Public

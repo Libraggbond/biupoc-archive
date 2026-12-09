@@ -3,6 +3,7 @@ title: WordPress plugin Keep Backup Daily 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: wordpress
 product: WordPress
 published: '2025-02-19'
 poc: Not yet public

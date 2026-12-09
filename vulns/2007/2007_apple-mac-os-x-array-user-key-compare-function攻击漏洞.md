@@ -3,6 +3,7 @@ title: Apple Mac OS X array_user_key_compare function攻击漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: apple
 product: Apple Mac OS X
 published: '2007-03-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'prometheus-unauth: Prometheus Monitoring System - Unauthenticated'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Prometheus Monitoring System
 published: '2025-08-01'
 poc: Public

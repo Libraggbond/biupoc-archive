@@ -3,6 +3,7 @@ title: 'tugboat-config-exposure: Tugboat Configuration File Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Tugboat
 published: '2025-08-01'
 poc: Public

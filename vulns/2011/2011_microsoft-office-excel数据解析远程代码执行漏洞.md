@@ -3,6 +3,7 @@ title: Microsoft Office Excel数据解析远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: microsoft
 product: Microsoft Office Excel
 published: '2011-09-15'
 poc: Not yet public

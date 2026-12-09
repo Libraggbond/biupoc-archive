@@ -3,6 +3,7 @@ title: 'phpshe-sqli: phpshe sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpshe
 product: phpshe
 published: '2025-08-01'
 poc: Public

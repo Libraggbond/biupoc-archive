@@ -3,6 +3,7 @@ title: Langflow auto_login 存在 access token 泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: langflow
 product: Langflow
 published: '2026-03-20'
 poc: Not yet public

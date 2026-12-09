@@ -3,6 +3,7 @@ title: D-Link DSL6740C - Arbitrary File Reading through Path Traversal
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: D-Link DSL6740C
 published: ''
 poc: Not yet public

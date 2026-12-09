@@ -3,6 +3,7 @@ title: 'doris-dashboard: Doris Dashboard - Exposed'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Doris Dashboard
 published: '2025-08-01'
 poc: Public

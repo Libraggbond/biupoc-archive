@@ -3,6 +3,7 @@ title: itsourcecode Open Source Job Portal SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: itsourcecode
 published: '2025-10-01 00:05:07'
 poc: Not yet public

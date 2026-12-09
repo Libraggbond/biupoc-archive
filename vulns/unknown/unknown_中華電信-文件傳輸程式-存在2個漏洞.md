@@ -3,6 +3,7 @@ title: 中華電信｜文件傳輸程式 - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中華電信文件傳輸程式
 published: ''
 poc: Not yet public

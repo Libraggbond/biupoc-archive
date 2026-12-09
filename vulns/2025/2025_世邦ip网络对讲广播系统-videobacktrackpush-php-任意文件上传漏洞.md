@@ -3,6 +3,7 @@ title: 世邦IP网络对讲广播系统 videobacktrackpush.php 任意文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 世邦IP网络对讲广播系统
 published: '2025-03-31'
 poc: Public

@@ -3,6 +3,7 @@ title: Tenda TX9 SetVirtualServerCfg 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda TX9
 published: '2024-08-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'phpok-sqli: phpok sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpok
 product: phpok
 published: '2025-08-01'
 poc: Public

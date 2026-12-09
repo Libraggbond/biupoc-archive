@@ -3,6 +3,7 @@ title: WordPress plugin what3words Address Field 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: wordpress
 product: Gin
 published: '2025-02-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和OA存在XXE漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 金和
 product: 金和OA
 published: '2024-01-16'
 poc: Not yet public

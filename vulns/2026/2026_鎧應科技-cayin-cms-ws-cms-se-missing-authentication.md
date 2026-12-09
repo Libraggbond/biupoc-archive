@@ -3,6 +3,7 @@ title: 鎧應科技｜CAYIN CMS-WS/CMS-SE - Missing Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CAYIN CMS-WS CMS-SE
 published: '2026-08-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'exposed-adb: Exposed Android Debug Bridge'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Android Debug Bridge
 published: '2025-08-01'
 poc: Public

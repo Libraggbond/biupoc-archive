@@ -3,6 +3,7 @@ title: 'esafenet-sql-mysql-fileread: 亿赛通未授权文件下载'
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: esafenet
 published: '2025-09-01'
 poc: Not yet public

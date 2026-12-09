@@ -3,6 +3,7 @@ title: 帆软 FineReport帆软报表 /webroot/decision/nx/report/v9/print/ie/pdf
 cve: ''
 severity: 高危
 type: 代码执行,HW-2025
+vendor: 帆软
 product: 帆软FineReport
 published: '2025-07-02'
 poc: Not yet public

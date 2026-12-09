@@ -3,6 +3,7 @@ title: Line-TCPRS1工业级通信网关存在默认密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Line-TCPRS1工业级通信网关
 published: '2026-03-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SourceCodester Web-based Pharmacy Product Management System 命令注入�
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: SourceCodester Web-based Pharmacy Product Management System
 published: '2025-04-19'
 poc: Not yet public

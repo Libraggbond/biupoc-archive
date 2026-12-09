@@ -3,6 +3,7 @@ title: 泛微OA E-Office mysql数据库信息泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 泛微
 product: 泛微OA
 published: '2023-06-01'
 poc: Not yet public

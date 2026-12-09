@@ -3,6 +3,7 @@ title: 银达汇智 智慧综合管理平台 FileUp.aspx 任意文件上传漏�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 银达汇智 智慧综合管理平台
 published: '2022-04-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 深圳新为SmartLearning前台任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 深圳新为SmartLearning
 published: '2024-08-15'
 poc: Not yet public

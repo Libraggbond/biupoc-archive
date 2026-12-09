@@ -3,6 +3,7 @@ title: 'hikvision-ivms-file-upload-bypass: Hikvison iVMS - File Upload Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: hikvision ivms
 published: '2025-08-01'
 poc: Public

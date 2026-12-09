@@ -3,6 +3,7 @@ title: EnjoySCM UploadFile 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: EnjoySCM
 published: '2023-08-19'
 poc: Not yet public

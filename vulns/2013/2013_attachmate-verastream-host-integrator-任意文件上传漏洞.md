@@ -3,6 +3,7 @@ title: Attachmate Verastream Host Integrator 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: Attachmate Verastream Host Integrator
 published: '2013-11-06'
 poc: Not yet public

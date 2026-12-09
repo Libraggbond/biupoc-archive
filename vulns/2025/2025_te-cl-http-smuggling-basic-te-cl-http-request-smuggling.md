@@ -3,6 +3,7 @@ title: 'te-cl-http-smuggling: Basic TE.CL - HTTP Request Smuggling'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: te-cl-http-smuggling
 published: '2025-11-11'
 poc: Public

@@ -3,6 +3,7 @@ title: 'akamai-content-csp-bypass: Content-Security-Policy Bypass - Akamai Conte
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: akamai-content
 published: '2025-08-01'
 poc: Public

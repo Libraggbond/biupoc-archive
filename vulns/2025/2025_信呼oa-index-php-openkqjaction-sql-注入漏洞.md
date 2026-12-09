@@ -3,6 +3,7 @@ title: 信呼OA index.php openkqjAction SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: ''
 product: 信呼OA
 published: '2025-11-14'
 poc: Not yet public

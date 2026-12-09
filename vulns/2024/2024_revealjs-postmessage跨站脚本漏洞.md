@@ -3,6 +3,7 @@ title: RevealJS postMessage跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: revealjs
 product: RevealJS
 published: '2024-02-22'
 poc: Not yet public

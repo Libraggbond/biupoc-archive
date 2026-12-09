@@ -3,6 +3,7 @@ title: 'arcgis-default-password: ArcGis Admin/Manager/Rest Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ArcGIS Default Password
 published: '2025-08-01'
 poc: Public

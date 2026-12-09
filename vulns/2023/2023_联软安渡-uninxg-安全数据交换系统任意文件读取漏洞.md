@@ -3,6 +3,7 @@ title: 联软安渡 UniNXG 安全数据交换系统任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 联软安渡UniNXG
 published: '2023-11-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'avaya-aura-xss: Avaya Aura Utility Services Administration - Cross-Site 
 cve: ''
 severity: 中危
 type: ''
+vendor: avaya
 product: avaya-aura-xss
 published: '2025-08-01'
 poc: Public

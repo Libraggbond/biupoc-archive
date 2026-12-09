@@ -3,6 +3,7 @@ title: Atlassian Confluence Server和Data Center远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: atlassian
 product: Confluence Server和Data Center
 published: '2024-02-22'
 poc: Not yet public

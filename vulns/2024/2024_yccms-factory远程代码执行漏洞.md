@@ -3,6 +3,7 @@ title: YCCMS Factory远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: YCCMS Factory
 published: '2024-05-17'
 poc: Not yet public

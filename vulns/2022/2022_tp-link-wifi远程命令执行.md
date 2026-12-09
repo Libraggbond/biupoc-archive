@@ -3,6 +3,7 @@ title: TP-link-Wifi远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: tp-link
 product: TP-link-Wifi
 published: '2022-01-04'
 poc: Not yet public

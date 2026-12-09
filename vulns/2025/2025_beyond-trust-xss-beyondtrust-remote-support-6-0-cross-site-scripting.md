@@ -3,6 +3,7 @@ title: 'beyond-trust-xss: BeyondTrust Remote Support 6.0 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: beyondtrust
 product: BeyondTrust Remote Support 6.0
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress plugin AI Chatbot for WordPress – Hyve Lite 跨站脚本漏�
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Hyve Lite
 published: '2025-01-27'
 poc: Not yet public

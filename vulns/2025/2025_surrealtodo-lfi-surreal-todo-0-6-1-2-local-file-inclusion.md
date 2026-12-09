@@ -3,6 +3,7 @@ title: 'surrealtodo-lfi: Surreal ToDo 0.6.1.2 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Surreal ToDo
 published: '2025-08-01'
 poc: Public

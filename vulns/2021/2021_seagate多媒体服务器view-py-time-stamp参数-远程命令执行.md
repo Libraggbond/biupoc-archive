@@ -3,6 +3,7 @@ title: Seagate多媒体服务器view.py time_stamp参数-远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Seagate
 published: '2021-01-19'
 poc: Not yet public

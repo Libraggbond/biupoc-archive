@@ -3,6 +3,7 @@ title: 'git-config-nginxoffbyslash: Nginx - Git Configuration Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: nginx
 product: git-config-nginx
 published: '2025-08-01'
 poc: Public

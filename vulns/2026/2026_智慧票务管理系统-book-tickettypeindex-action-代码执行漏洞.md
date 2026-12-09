@@ -3,6 +3,7 @@ title: 智慧票务管理系统 /book/tickettypeindex.action 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 智慧票务管理系统
 published: '2026-05-29'
 poc: Not yet public

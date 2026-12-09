@@ -3,6 +3,7 @@ title: 'multilaser-pro-setup: Multilaser Pro Setup Page - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: multilaser
 product: multilaser pro setup
 published: '2025-08-01'
 poc: Public

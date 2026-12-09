@@ -3,6 +3,7 @@ title: 青龙面板dependencies 登录绕过导致命令执行
 cve: ''
 severity: 严重
 type: 鉴权绕过,命令注入
+vendor: ''
 product: 青龙面板
 published: '2026-03-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 九思OA /jsoa/OfficeServer 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 九思
 product: 九思OA
 published: '2025-11-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友NC ConfigResourceServlet 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: NC
 published: '2023-02-02'
 poc: Not yet public

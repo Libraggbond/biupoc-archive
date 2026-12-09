@@ -3,6 +3,7 @@ title: GitLab CE/EE 未授权 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: gitlab
 product: GitLab
 published: '2024-09-12'
 poc: Not yet public

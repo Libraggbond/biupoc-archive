@@ -3,6 +3,7 @@ title: SuperMap iServer /login.json 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: SuperMap iServer
 published: '2024-10-18'
 poc: Not yet public

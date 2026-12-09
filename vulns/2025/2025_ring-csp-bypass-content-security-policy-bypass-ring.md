@@ -3,6 +3,7 @@ title: 'ring-csp-bypass: Content-Security-Policy Bypass - Ring'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Ring
 published: '2025-08-01'
 poc: Public

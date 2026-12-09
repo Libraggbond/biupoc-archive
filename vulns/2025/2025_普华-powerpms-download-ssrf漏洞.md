@@ -3,6 +3,7 @@ title: 普华 PowerPMS download SSRF漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: ''
 product: powerpms
 published: '2025-10-10'
 poc: Not yet public

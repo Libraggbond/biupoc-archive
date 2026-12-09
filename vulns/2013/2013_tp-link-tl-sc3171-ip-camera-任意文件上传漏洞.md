@@ -3,6 +3,7 @@ title: TP-LINK TL-SC3171 IP Camera 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: tp-link
 product: TP-LINK TL-SC3171
 published: '2013-10-12'
 poc: Not yet public

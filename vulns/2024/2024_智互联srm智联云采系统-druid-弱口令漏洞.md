@@ -3,6 +3,7 @@ title: 智互联SRM智联云采系统 druid 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: 智互联SRM智联云采系统
 published: '2024-08-21'
 poc: Not yet public

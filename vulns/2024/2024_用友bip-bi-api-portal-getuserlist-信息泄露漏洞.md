@@ -3,6 +3,7 @@ title: 用友BIP /bi/api/Portal/GetUserList 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: 用友
 product: 用友BIP
 published: '2024-11-29'
 poc: Not yet public

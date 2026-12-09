@@ -3,6 +3,7 @@ title: 多款上网行为管理设备ping.php 后台远程命令执行漏洞(包
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 天融信
 product: 天融信任子行NETSYS中科网威WAYOSIGP
 published: '2021-12-10'
 poc: Not yet public

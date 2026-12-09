@@ -3,6 +3,7 @@ title: 智慧物联网综合服务平台ListFileManager存在目录枚举漏洞
 cve: ''
 severity: 低危
 type: 目录遍历
+vendor: ''
 product: ''
 published: '2026-08-17'
 poc: Not yet public

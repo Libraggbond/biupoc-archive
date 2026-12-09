@@ -3,6 +3,7 @@ title: 红帆OA iorepsavexml 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 红帆
 product: 红帆OA
 published: '2024-01-25'
 poc: Not yet public

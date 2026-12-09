@@ -3,6 +3,7 @@ title: 'laravel-debug-error: Larvel Debug Method Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: laravel
 product: laravel
 published: '2025-08-01'
 poc: Public

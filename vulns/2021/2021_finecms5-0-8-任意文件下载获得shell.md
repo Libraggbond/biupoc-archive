@@ -3,6 +3,7 @@ title: FineCMS5.0.8-任意文件下载获得Shell
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: finecms
 product: FineCMS
 published: '2021-01-19'
 poc: Not yet public

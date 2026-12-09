@@ -3,6 +3,7 @@ title: 'trace-axd-expose: ASP.NET Trace.AXD - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: trace-axd-expose
 published: '2026-05-14'
 poc: Public

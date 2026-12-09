@@ -3,6 +3,7 @@ title: PhotoPrism未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: photoprism
 product: PhotoPrism
 published: '2025-07-10'
 poc: Not yet public

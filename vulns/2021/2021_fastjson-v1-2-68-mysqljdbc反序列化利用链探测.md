@@ -3,6 +3,7 @@ title: fastjson v1.2.68 mysqljdbc反序列化利用链探测
 cve: ''
 severity: 低危
 type: 远程命令执行
+vendor: ''
 product: JSON
 published: '2021-09-29'
 poc: Not yet public

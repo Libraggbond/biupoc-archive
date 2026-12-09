@@ -3,6 +3,7 @@ title: Windows USB Attached SCSI (UAS) 协议远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: windows_server_2012
 published: '2024-03-12'
 poc: Not yet public

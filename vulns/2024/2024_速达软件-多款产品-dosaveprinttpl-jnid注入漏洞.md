@@ -3,6 +3,7 @@ title: 速达软件 多款产品 doSavePrintTpl JNID注入漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 速达软件
 published: '2024-03-21'
 poc: Not yet public

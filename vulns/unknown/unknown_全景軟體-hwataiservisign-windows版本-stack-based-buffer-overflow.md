@@ -3,6 +3,7 @@ title: 全景軟體 HWATAIServiSign Windows版本 - Stack-based Buffer Overflow
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: 全景軟體HWATAIServiSignWindows版本
 published: ''
 poc: Not yet public

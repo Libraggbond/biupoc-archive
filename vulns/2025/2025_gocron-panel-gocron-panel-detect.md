@@ -3,6 +3,7 @@ title: 'gocron-panel: Gocron Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Gocron Panel
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'lazy-file-manager: Lazy File Manager'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Lazy File Manager
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'docker-hub-login-check: Docker Hub Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Docker Hub
 published: '2025-08-01'
 poc: Public

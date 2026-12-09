@@ -3,6 +3,7 @@ title: Zeroshell 3.9.5 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: zeroshell
 product: Zeroshell
 published: '2024-02-22'
 poc: Not yet public

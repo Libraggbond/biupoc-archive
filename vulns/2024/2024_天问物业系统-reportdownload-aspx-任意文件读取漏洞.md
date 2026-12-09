@@ -3,6 +3,7 @@ title: 天问物业系统 ReportDownLoad.aspx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 天问
 product: 天问物业系统
 published: '2024-08-26'
 poc: Not yet public

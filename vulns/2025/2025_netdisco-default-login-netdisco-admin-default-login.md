@@ -3,6 +3,7 @@ title: 'netdisco-default-login: Netdisco Admin - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Netdisco Admin
 published: '2025-08-01'
 poc: Public

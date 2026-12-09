@@ -3,6 +3,7 @@ title: 东软通用门户软件 UniPortal 1.2通用型-未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: 东软通用门户软件UniPortal
 published: '2021-01-19'
 poc: Not yet public

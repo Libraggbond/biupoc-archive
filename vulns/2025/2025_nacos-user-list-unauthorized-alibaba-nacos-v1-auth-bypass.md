@@ -3,6 +3,7 @@ title: 'nacos-user-list-unauthorized: Alibaba Nacos V1 Auth Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: 阿里云
 product: Alibaba N-aos
 published: '2025-08-01'
 poc: Public

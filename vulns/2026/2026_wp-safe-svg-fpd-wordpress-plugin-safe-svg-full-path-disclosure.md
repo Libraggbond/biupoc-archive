@@ -3,6 +3,7 @@ title: 'wp-safe-svg-fpd: WordPress Plugin Safe SVG - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WP Safe SVG FPD
 published: '2026-01-08'
 poc: Public

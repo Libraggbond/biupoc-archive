@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 /emap/devicePoint_addImgIco 存在�
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2023-07-26'
 poc: Not yet public

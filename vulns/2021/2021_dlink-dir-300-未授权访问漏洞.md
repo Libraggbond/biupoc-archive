@@ -3,6 +3,7 @@ title: DLink-DIR-300 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: d-link
 product: DLink DIR 300
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 亿华人力资源管理系统unloadfile.ashx存在任意文件上传漏�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 亿华人力资源管理系统
 published: '2023-12-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'open-web-analytics-installer: Open Web Analytics Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Open Web Analytics Installer
 published: '2025-08-01'
 poc: Public

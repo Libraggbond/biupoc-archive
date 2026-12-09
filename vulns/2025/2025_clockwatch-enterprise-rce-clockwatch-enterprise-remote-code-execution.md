@@ -3,6 +3,7 @@ title: 'clockwatch-enterprise-rce: ClockWatch Enterprise - Remote Code Execution
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ClockWatch Enterprise
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'oracle-business-intelligence-login: Oracle Business Intelligence Default
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: Oracle Business Intelligence
 published: '2025-08-01'
 poc: Public

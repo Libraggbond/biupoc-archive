@@ -3,6 +3,7 @@ title: I Doc View任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: I Doc View
 published: '2024-01-02'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress WP-JS-External-Link-Info 插件 redirect.php开放重定向漏�
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-01-18'
 poc: Not yet public

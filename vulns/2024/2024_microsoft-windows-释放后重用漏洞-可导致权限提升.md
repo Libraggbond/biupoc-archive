@@ -3,6 +3,7 @@ title: Microsoft Windows 释放后重用漏洞 可导致权限提升
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-11-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: CERIO 11nbg 2.4Ghz High Power Wireless Router-信息泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: CERIO 11nbg 2.4Ghz High Power Wireless Router
 published: '2021-01-19'
 poc: Not yet public

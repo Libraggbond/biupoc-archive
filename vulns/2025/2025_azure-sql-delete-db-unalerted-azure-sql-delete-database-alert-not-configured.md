@@ -3,6 +3,7 @@ title: 'azure-sql-delete-db-unalerted: Azure SQL Delete Database Alert Not Confi
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure SQL
 published: '2025-08-01'
 poc: Public

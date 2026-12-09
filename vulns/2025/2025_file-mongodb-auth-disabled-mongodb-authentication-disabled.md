@@ -3,6 +3,7 @@ title: 'file-mongodb-auth-disabled: MongoDB Authentication Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MongoDB
 published: '2025-08-01'
 poc: Public

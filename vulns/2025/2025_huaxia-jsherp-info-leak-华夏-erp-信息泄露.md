@@ -3,6 +3,7 @@ title: 'huaxia-jsherp-info-leak: 华夏 ERP 信息泄露'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: huaxia jsherp
 published: '2025-08-01'
 poc: Public

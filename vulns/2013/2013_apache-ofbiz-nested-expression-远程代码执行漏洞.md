@@ -3,6 +3,7 @@ title: Apache OFBiz Nested Expression 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apache
 product: Apache OFBiz
 published: '2013-08-16'
 poc: Not yet public

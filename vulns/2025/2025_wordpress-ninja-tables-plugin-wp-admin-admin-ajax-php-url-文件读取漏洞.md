@@ -3,6 +3,7 @@ title: WordPress Ninja Tables Plugin /wp-admin/admin-ajax.php url 文件读取�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: wordpress
 product: WordPress Ninja Tables
 published: '2025-08-21'
 poc: Not yet public

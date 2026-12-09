@@ -3,6 +3,7 @@ title: 关于U9 cloudERP软件接口Print/PDFDirectPrint.aspx存在命令执行�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2025-07-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: H3C Web网管系统 /webui/?g=log_fw_operate_jsondata SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: H3C Web
 published: '2024-12-24'
 poc: Not yet public

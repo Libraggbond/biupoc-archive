@@ -3,6 +3,7 @@ title: 电力多个系统存在uddi-SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: 电力
 published: '2021-01-29'
 poc: Not yet public

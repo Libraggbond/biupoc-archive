@@ -3,6 +3,7 @@ title: Rebuild /filex/proxy-download 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: HTTP
 published: '2024-02-01'
 poc: Not yet public

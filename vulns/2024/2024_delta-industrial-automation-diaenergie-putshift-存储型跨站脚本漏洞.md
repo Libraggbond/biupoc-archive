@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAEnergie PutShift 存储型跨站脚本漏�
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Delta Industrial Automation DIAEnergie PutShift
 published: '2024-02-22'
 poc: Not yet public

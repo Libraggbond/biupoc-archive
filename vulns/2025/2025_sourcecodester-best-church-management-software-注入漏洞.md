@@ -3,6 +3,7 @@ title: SourceCodester Best Church Management Software 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: SourceCodester Best Church Management Software
 published: '2025-02-27'
 poc: Not yet public

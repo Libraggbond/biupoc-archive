@@ -3,6 +3,7 @@ title: 'exposed-vscode: Visual Studio Code Directories - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Visual Studio Code
 published: '2025-08-01'
 poc: Public

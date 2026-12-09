@@ -3,6 +3,7 @@ title: 'square-access: Square Access Token'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: square access
 published: '2025-08-01'
 poc: Public

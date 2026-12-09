@@ -3,6 +3,7 @@ title: 'amazon-aax-eu-csp-bypass: Content-Security-Policy Bypass - Amazon AAX EU
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Amazon AAX EU
 published: '2025-08-01'
 poc: Public

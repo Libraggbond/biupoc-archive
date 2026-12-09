@@ -3,6 +3,7 @@ title: Cacti remote_agent.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: cacti
 product: Cacti
 published: '2024-02-22'
 poc: Not yet public

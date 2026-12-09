@@ -3,6 +3,7 @@ title: AJ-Report 数据大屏系统存在JWT密钥硬编码导致Token伪造绕�
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: anji-plus
 product: AJ-Report
 published: '2024-07-03'
 poc: Not yet public

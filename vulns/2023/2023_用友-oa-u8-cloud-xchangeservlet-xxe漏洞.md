@@ -3,6 +3,7 @@ title: 用友 OA-U8-Cloud /XChangeServlet XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友U8 Cloud
 published: '2023-10-16 11:15:07'
 poc: Not yet public

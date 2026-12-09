@@ -3,6 +3,7 @@ title: JeeWMS /rest/../iconController.do 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: jeewms
 product: JeeWMS
 published: '2026-05-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PageOffice /loginseal.zz 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: PageOffice
 published: '2025-09-19'
 poc: Public

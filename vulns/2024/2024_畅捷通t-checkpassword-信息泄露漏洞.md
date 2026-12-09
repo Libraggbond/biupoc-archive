@@ -3,6 +3,7 @@ title: 畅捷通T+ CheckPassword 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 用友
 product: 畅捷通T+
 published: '2024-03-29'
 poc: Not yet public

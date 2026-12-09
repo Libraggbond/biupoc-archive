@@ -3,6 +3,7 @@ title: Niushop CMS promotionZone SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: SHOP++
 published: '2024-03-07'
 poc: Not yet public

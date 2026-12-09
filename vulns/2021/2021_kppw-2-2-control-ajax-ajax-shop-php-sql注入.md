@@ -3,6 +3,7 @@ title: KPPW 2.2 /control/ajax/ajax_shop.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: KPPW
 published: '2021-01-19'
 poc: Not yet public

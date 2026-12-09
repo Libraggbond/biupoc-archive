@@ -3,6 +3,7 @@ title: 智慧养老服务平台/DevApi/Uploader任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 智慧养老服务平台
 published: '2021-08-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 海信智能公交企业管理系统 /YZSoft/Forms/XForm/OA/apply.aspx SQ
 cve: ''
 severity: 严重
 type: AI,HW-2025,SQL注入
+vendor: ''
 product: 海信智能公交企业管理系统
 published: '2025-07-18'
 poc: Not yet public

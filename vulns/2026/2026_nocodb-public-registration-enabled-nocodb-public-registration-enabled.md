@@ -3,6 +3,7 @@ title: 'nocodb-public-registration-enabled: NocoDB Public Registration Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: nocodb
 product: NocoDB
 published: '2026-01-24'
 poc: Public

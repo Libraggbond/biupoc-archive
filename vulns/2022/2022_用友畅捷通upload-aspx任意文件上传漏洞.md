@@ -3,6 +3,7 @@ title: 用友畅捷通Upload.aspx任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 用友
 product: 用友畅捷通
 published: '2022-08-31'
 poc: Not yet public

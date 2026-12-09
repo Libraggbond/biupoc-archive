@@ -3,6 +3,7 @@ title: 'gcloud-vm-deletion-protection-disabled: VM Instance Deletion Protection 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud vm deletion protection disabled
 published: '2025-08-01'
 poc: Public

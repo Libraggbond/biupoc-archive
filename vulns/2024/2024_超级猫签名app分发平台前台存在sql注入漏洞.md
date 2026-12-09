@@ -3,6 +3,7 @@ title: 超级猫签名APP分发平台前台存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 超级猫签名APP分发平台
 published: '2024-07-28'
 poc: Public

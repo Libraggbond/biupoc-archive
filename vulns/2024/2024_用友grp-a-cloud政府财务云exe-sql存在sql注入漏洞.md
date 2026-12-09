@@ -3,6 +3,7 @@ title: 用友GRP A++Cloud政府财务云exe_sql存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友GRP A++Cloud政府财务云
 published: '2024-02-02'
 poc: Not yet public

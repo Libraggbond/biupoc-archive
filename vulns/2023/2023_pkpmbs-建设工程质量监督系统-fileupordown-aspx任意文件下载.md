@@ -3,6 +3,7 @@ title: pkpmbs 建设工程质量监督系统 FileUpOrDown.aspx任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: sigb
 product: PMB
 published: '2023-11-22'
 poc: Not yet public

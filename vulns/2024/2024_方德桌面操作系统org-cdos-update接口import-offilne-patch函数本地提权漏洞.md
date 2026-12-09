@@ -3,6 +3,7 @@ title: 方德桌面操作系统org.cdos.update接口import_offilne_patch函数�
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: 方德桌面操作系统
 published: '2024-04-15'
 poc: Not yet public

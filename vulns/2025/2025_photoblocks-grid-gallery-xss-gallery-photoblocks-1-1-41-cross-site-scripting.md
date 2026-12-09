@@ -3,6 +3,7 @@ title: 'photoblocks-grid-gallery-xss: Gallery Photoblocks < 1.1.41 - Cross-Site 
 cve: ''
 severity: 中危
 type: ''
+vendor: wpchill
 product: photoblocks grid gallery xss
 published: '2025-08-01'
 poc: Public

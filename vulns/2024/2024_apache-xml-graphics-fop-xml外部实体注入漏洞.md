@@ -3,6 +3,7 @@ title: Apache XML Graphics FOP XML外部实体注入漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: apache
 product: Apache XML Graphics FOP
 published: '2024-10-10'
 poc: Not yet public

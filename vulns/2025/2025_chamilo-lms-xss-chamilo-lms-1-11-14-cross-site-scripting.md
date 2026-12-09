@@ -3,6 +3,7 @@ title: 'chamilo-lms-xss: Chamilo LMS 1.11.14 Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: chamilo
 product: Chamilo LMS
 published: '2025-08-01'
 poc: Public

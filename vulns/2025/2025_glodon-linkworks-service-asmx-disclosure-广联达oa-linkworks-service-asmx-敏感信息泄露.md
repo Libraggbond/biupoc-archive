@@ -3,6 +3,7 @@ title: 'glodon-linkworks-Service.asmx-disclosure: 广联达oa Linkworks Service.
 cve: ''
 severity: 高危
 type: ''
+vendor: 广联达
 product: glodon-linkworks-Service.asmx
 published: '2025-08-01'
 poc: Public

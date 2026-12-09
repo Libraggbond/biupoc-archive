@@ -3,6 +3,7 @@ title: Vitek /upload_check.php 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: vitejs
 product: Vite
 published: '2023-03-27'
 poc: Not yet public

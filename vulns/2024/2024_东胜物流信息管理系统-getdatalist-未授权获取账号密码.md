@@ -3,6 +3,7 @@ title: 东胜物流信息管理系统 GetDataList 未授权获取账号密码
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2024-06-06'
 poc: Public

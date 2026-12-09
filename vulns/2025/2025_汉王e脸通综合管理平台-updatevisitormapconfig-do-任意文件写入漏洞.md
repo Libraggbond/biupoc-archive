@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 updateVisitorMapConfig.do 任意文件写
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-07-11 16:52:42'
 poc: Not yet public

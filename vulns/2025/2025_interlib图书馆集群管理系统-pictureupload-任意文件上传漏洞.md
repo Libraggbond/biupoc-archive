@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统 PictureUpload 任意文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Interlib图书馆集群管理系统
 published: '2025-06-12'
 poc: Public

@@ -3,6 +3,7 @@ title: WellinTech KingSCADA/KingAlarm&Event/KingGraphic 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: WellinTech KingSCADA KingAlarm Event KingGraphic
 published: '2014-01-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'coinbase-commerce-csp-bypass: Content-Security-Policy Bypass - Coinbase 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Coinbase Commerce
 published: '2025-08-01'
 poc: Public

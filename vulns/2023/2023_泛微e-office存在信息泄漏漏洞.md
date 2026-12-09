@@ -3,6 +3,7 @@ title: 泛微e-office存在信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 泛微
 product: 泛微eoffice
 published: '2023-10-19'
 poc: Not yet public

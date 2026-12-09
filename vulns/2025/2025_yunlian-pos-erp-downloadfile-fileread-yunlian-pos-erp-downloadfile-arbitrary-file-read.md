@@ -3,6 +3,7 @@ title: 'yunlian-pos-erp-downloadfile-fileread: YunLian POS-ERP DownloadFile Arbi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: YunLian POS-ERP
 published: '2025-08-01'
 poc: Public

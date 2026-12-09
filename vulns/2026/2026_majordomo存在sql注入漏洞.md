@@ -3,6 +3,7 @@ title: MajorDoMo存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: MajorDoMo
 published: '2026-05-06'
 poc: Not yet public

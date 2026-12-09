@@ -3,6 +3,7 @@ title: 'coveralls-configuration-file-exposure: Coveralls Configuration File Expo
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: coveralls
 published: '2026-05-09'
 poc: Public

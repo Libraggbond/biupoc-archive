@@ -3,6 +3,7 @@ title: Apache OFBiz createAnonContact 服务端模板注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: apache
 product: Apache OFBiz
 published: '2024-02-22'
 poc: Not yet public

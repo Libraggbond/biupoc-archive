@@ -3,6 +3,7 @@ title: 海康威视 NCG 联网网关 login.php 文件目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: 海康威视
 product: 海康威视NCG联网网关
 published: '2023-05-19'
 poc: Not yet public

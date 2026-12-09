@@ -3,6 +3,7 @@ title: Jeecg-Boot jeecgFormDemoController 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: jeecg
 product: Jeecg-Boot
 published: '2024-07-10'
 poc: Not yet public

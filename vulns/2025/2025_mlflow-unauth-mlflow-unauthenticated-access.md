@@ -3,6 +3,7 @@ title: 'mlflow-unauth: Mlflow - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: lfprojects
 product: Mlflow
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 普华科技-PowerPMS FileBrowserPdf.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: PowerPMS
 published: '2025-07-24 17:05:43'
 poc: Public

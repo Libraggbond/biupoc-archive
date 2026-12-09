@@ -3,6 +3,7 @@ title: 用友NC /portal/pt/infopathimport/importExcelTemplate pageId 文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友NC
 published: '2025-11-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 新视窗新一代物业管理系统 GetCertificateInfoByStudentId SQL注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 新视窗新一代物业管理系统
 published: '2024-06-18'
 poc: Not yet public

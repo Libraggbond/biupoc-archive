@@ -3,6 +3,7 @@ title: 'ip-api-edns-csp-bypass: Content-Security-Policy Bypass - IP-API EDNS'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: IP API EDNS
 published: '2025-08-01'
 poc: Public

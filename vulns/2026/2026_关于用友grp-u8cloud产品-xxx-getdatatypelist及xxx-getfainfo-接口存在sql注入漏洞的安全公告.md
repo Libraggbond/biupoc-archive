@@ -3,6 +3,7 @@ title: 关于用友GRP-U8Cloud产品(XXX/getDataTypeList及XXX/getFAInfo)接口�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8Cloud
 published: '2026-03-02'
 poc: Not yet public

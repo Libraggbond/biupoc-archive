@@ -3,6 +3,7 @@ title: 企望 ERP系统 /mainFunctions/drawGrid.action 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ERP
 published: '2024-11-15'
 poc: Not yet public

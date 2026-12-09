@@ -3,6 +3,7 @@ title: Google Chrome 越界写入漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: Google Chrome
 published: '2024-05-17'
 poc: Not yet public

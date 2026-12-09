@@ -3,6 +3,7 @@ title: 脸爱云一脸通智慧平台UpLoadPic.ashx接口处存在文件上传�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 脸爱云一脸通智慧平台
 published: '2024-04-28'
 poc: Not yet public

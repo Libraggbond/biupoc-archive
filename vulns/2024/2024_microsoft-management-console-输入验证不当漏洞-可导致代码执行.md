@@ -3,6 +3,7 @@ title: Microsoft Management Console 输入验证不当漏洞 可导致代码执�
 cve: ''
 severity: 高危
 type: 其它
+vendor: microsoft
 product: Microsoft Management Console
 published: '2024-10-09'
 poc: Not yet public

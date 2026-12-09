@@ -3,6 +3,7 @@ title: RG-MCP云营销平台 /thirdWifiOpen/thirdWifiOpen!setAppIdAuthen.action 
 cve: ''
 severity: 严重
 type: 命令执行,HW-2023
+vendor: ''
 product: RG-MCP云营销
 published: '2025-07-10'
 poc: Not yet public

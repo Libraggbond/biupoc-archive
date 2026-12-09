@@ -3,6 +3,7 @@ title: 'swiftype-api-csp-bypass: Content-Security-Policy Bypass - Swiftype API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Swiftype API
 published: '2025-08-01'
 poc: Public

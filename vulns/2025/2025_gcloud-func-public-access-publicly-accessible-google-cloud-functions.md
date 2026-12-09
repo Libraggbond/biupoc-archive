@@ -3,6 +3,7 @@ title: 'gcloud-func-public-access: Publicly Accessible Google Cloud Functions'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Google Cloud Functions
 published: '2025-08-01'
 poc: Public

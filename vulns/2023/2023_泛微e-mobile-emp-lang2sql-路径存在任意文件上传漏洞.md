@@ -3,6 +3,7 @@ title: 泛微E-Mobile /emp/lang2sql 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2023-10-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Apache Commons Configuration 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Commons Configuration
 published: '2024-01-26'
 poc: Not yet public

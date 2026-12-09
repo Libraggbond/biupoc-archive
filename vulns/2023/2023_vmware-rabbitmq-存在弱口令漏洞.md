@@ -3,6 +3,7 @@ title: VMware RabbitMQ 存在弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: vmware
 product: RabbitMQ
 published: '2023-06-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: optilink 账号密码泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: OptiLink
 published: '2022-07-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'lmszai-installer: LMSZAI Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: LMSZAI Installer
 published: '2025-08-01'
 poc: Public

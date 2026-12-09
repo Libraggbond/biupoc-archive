@@ -3,6 +3,7 @@ title: phpcms index.php?m=member前台-获得Shell
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

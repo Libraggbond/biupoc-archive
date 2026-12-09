@@ -3,6 +3,7 @@ title: 全程云 /DocService.asmx 文件上传漏洞
 cve: ''
 severity: 中危
 type: 文件上传
+vendor: ''
 product: 全程云
 published: '2024-11-01'
 poc: Not yet public

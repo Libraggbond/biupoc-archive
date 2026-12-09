@@ -3,6 +3,7 @@ title: 百卓网络智能管理平台web.php任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: php
 product: PHP
 published: '2024-06-13'
 poc: Not yet public

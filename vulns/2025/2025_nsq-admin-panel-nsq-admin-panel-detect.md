@@ -3,6 +3,7 @@ title: 'nsq-admin-panel: NSQ Admin Panel - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: NSQ Admin Panel
 published: '2025-08-01'
 poc: Public

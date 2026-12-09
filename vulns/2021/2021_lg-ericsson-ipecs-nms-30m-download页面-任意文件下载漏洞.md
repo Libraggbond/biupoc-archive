@@ -3,6 +3,7 @@ title: LG-Ericsson iPECS NMS 30M Download页面-任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: iPECS
 published: '2021-01-19'
 poc: Not yet public

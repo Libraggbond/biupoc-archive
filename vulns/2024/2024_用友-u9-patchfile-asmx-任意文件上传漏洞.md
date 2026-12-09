@@ -3,6 +3,7 @@ title: 用友 U9 PatchFile.asmx 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 用友
 product: 用友U9
 published: '2024-07-04'
 poc: Not yet public

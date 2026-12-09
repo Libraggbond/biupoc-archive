@@ -3,6 +3,7 @@ title: 致翔OA /msg.aspx 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 致翔OA
 published: '2023-03-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Array Networks APV应用交付系统 ping_hosts 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Array Networks APV
 published: '2024-09-14 17:11:52'
 poc: Not yet public

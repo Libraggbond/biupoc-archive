@@ -3,6 +3,7 @@ title: 'opcache-status-exposure: OPcache Status Page - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: OPcache
 published: '2025-08-01'
 poc: Public

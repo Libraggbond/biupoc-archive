@@ -3,6 +3,7 @@ title: 厦门四信监控管理主机设备管理平台 ExeclUserDefine 接口�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 厦门四信监控管理主机设备管理平台
 published: '2021-12-01'
 poc: Not yet public

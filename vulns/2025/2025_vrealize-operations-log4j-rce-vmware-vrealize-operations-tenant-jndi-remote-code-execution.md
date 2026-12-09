@@ -3,6 +3,7 @@ title: 'vrealize-operations-log4j-rce: VMware vRealize Operations Tenant - JNDI 
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: VMware vRealize Operations
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'salesforce-csp-bypass: Content-Security-Policy Bypass - salesforce'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: salesforce
 published: '2025-08-01'
 poc: Public

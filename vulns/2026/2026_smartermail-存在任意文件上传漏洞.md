@@ -3,6 +3,7 @@ title: SmarterMail 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: SmarterMail
 published: '2026-01-22'
 poc: Not yet public

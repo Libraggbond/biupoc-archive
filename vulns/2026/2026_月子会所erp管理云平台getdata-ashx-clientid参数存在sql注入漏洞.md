@@ -3,6 +3,7 @@ title: 月子会所ERP管理云平台GetData.ashx clientid参数存在SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-10-05'
 poc: Not yet public

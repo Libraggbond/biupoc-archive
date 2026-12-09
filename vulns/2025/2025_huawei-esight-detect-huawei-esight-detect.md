@@ -3,6 +3,7 @@ title: 'huawei-esight-detect: Huawei ESight Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: 华为
 product: HuaweiESightDetect
 published: '2025-08-01'
 poc: Public

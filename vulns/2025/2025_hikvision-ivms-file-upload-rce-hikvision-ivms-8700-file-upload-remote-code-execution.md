@@ -3,6 +3,7 @@ title: 'hikvision-ivms-file-upload-rce: Hikvision iVMS-8700 - File Upload Remote
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: Hikvision iVMS-8700
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Netgear DGN1000 Setup.cgi远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: netgear
 product: NETGEAR DGN1000
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'exposed-alps-spring: Exposed Spring Data REST Application-Level Profile 
 cve: ''
 severity: 中危
 type: ''
+vendor: spring
 product: exposed-alps-spring
 published: '2025-08-01'
 poc: Public

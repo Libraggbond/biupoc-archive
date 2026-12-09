@@ -3,6 +3,7 @@ title: 同享人力资源管理系统-TXEHR V15 UploadHandler.ashx 任意文件�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: TXEHR V15
 published: '2024-08-02'
 poc: Not yet public

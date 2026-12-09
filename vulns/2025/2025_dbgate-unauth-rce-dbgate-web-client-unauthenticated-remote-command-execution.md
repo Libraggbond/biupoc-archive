@@ -3,6 +3,7 @@ title: 'dbgate-unauth-rce: DbGate Web Client - Unauthenticated Remote Command Ex
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: DbGate Web Client
 published: '2025-08-01'
 poc: Public

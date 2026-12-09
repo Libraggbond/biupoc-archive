@@ -3,6 +3,7 @@ title: 万户OA /defaultroot/yzConvertFile/file2Html.controller 服务器端请�
 cve: ''
 severity: 高危
 type: 服务器端请求伪造,两高一弱2025
+vendor: 万户
 product: 万户OA
 published: '2025-08-08'
 poc: Not yet public

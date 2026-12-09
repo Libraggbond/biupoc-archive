@@ -3,6 +3,7 @@ title: 用友U8Cloud pubsmsservlet 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 用友
 product: 用友U8 Cloud
 published: '2025-10-15'
 poc: Public

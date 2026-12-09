@@ -3,6 +3,7 @@ title: 'zabbix-dashboards-access: zabbix-dashboards-access'
 cve: ''
 severity: 中危
 type: ''
+vendor: zabbix
 product: zabbix dashboards access
 published: '2025-08-01'
 poc: Public

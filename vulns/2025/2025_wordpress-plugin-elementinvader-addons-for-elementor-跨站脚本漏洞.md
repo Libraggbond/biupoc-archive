@@ -3,6 +3,7 @@ title: WordPress plugin ElementInvader Addons for Elementor 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: ElementInvader Addons for Elementor
 published: '2025-01-27'
 poc: Not yet public

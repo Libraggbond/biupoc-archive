@@ -3,6 +3,7 @@ title: 'microsoft-exchange-panel: Microsoft Exchange Control Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: microsoft
 product: Microsoft Exchange Control Panel
 published: '2025-08-01'
 poc: Public

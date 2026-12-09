@@ -3,6 +3,7 @@ title: 用友GRP A++Cloud 政府财务云 反序列化远程代码执行
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 用友
 product: 用友GRP A++Cloud
 published: '2024-10-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Acidcat CMS 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Acidcat CMS
 published: '2008-04-28'
 poc: Not yet public

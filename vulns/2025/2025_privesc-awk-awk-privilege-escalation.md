@@ -3,6 +3,7 @@ title: 'privesc-awk: awk - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: awk
 published: '2025-08-01'
 poc: Public

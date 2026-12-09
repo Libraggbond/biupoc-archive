@@ -3,6 +3,7 @@ title: 通达OA存在URL跳转漏洞
 cve: ''
 severity: 低危
 type: SSRF
+vendor: 通达
 product: 通达OA
 published: '2024-02-27'
 poc: Not yet public

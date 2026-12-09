@@ -3,6 +3,7 @@ title: wordpress插件Photo Gallery by 10Web < 1.6.0 - SQL 注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 10web
 product: Photo Gallery by 10Web
 published: '2023-08-05'
 poc: Not yet public

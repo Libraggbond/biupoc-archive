@@ -3,6 +3,7 @@ title: 福斯康姆-摄像头check_user2.cgi-弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 福斯康姆
 published: '2021-01-19'
 poc: Not yet public

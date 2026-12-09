@@ -3,6 +3,7 @@ title: Supermap iServer /iserver/output/../WEB-IN%2546/iserver-system.xml 文件
 cve: ''
 severity: 高危
 type: 文件读取,AI
+vendor: ''
 product: Supermap iServer
 published: '2025-05-16'
 poc: Not yet public

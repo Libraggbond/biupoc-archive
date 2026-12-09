@@ -3,6 +3,7 @@ title: WordPress plugin Elementor Website 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: wordpress
 product: website_builder
 published: '2022-06-13'
 poc: Not yet public

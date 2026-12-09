@@ -3,6 +3,7 @@ title: Vim Retab 整数型溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: Vim Retab
 published: '2024-02-22'
 poc: Not yet public

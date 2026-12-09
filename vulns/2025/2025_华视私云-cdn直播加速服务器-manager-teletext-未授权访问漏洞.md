@@ -3,6 +3,7 @@ title: 华视私云-CDN直播加速服务器 /manager/teletext 未授权访问�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 华视私云
 published: '2025-01-08'
 poc: Not yet public

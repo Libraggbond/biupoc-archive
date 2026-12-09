@@ -3,6 +3,7 @@ title: 'analytify-plugin-xss: Analytify <4.2.1 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: analytify
 product: Analytify
 published: '2025-08-01'
 poc: Public

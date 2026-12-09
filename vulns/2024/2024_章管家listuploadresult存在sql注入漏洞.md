@@ -3,6 +3,7 @@ title: 章管家listUploadResult存在sql注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 章管家
 published: '2024-07-15'
 poc: Not yet public

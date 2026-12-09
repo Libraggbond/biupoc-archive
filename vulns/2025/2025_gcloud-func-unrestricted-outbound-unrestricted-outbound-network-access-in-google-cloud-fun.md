@@ -3,6 +3,7 @@ title: 'gcloud-func-unrestricted-outbound: Unrestricted Outbound Network Access 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-func-unrestricted-outbound
 published: '2025-08-01'
 poc: Public

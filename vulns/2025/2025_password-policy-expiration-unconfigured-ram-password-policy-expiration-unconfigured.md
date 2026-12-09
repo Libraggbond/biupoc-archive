@@ -3,6 +3,7 @@ title: 'password-policy-expiration-unconfigured: RAM Password Policy Expiration 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RAM Password Policy Expiration
 published: '2025-08-01'
 poc: Public

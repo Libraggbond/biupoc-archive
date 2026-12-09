@@ -3,6 +3,7 @@ title: 'blue-ocean-excellence-lfi: Blue Ocean Excellence - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Blue Ocean Excellence
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'showdoc-uploadfile: Showdoc Uploadfile'
 cve: ''
 severity: 高危
 type: ''
+vendor: star7th
 product: Showdoc
 published: '2025-09-01'
 poc: Not yet public

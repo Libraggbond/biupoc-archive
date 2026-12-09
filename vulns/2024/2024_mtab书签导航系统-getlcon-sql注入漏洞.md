@@ -3,6 +3,7 @@ title: Mtab书签导航系统 getlcon SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Mtab
 published: '2024-08-09'
 poc: Not yet public

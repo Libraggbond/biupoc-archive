@@ -3,6 +3,7 @@ title: 'idocview-lfi: IDoc View - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IDoc View
 published: '2025-08-01'
 poc: Public

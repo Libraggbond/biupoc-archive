@@ -3,6 +3,7 @@ title: 'smb-v1-enabled: SMB v1 Protocol Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: smb v1
 published: '2025-08-01'
 poc: Public

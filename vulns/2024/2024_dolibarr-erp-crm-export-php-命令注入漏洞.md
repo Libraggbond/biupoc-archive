@@ -3,6 +3,7 @@ title: Dolibarr ERP CRM export.php 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: dolibarr
 product: Dolibarr
 published: '2024-02-29'
 poc: Not yet public

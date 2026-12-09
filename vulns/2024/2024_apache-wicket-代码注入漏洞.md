@@ -3,6 +3,7 @@ title: Apache Wicket 代码注入漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: apache
 product: Apache Wicket
 published: '2024-07-06'
 poc: Not yet public

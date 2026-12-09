@@ -3,6 +3,7 @@ title: Apache CloudStack baremetal组件输入验证错误漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: apache
 product: Apache CloudStack
 published: '2020-05-15'
 poc: Not yet public

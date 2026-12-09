@@ -3,6 +3,7 @@ title: 动态专家解决方案CMS pages.php SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 动态专家解决方案
 published: '2021-11-16'
 poc: Not yet public

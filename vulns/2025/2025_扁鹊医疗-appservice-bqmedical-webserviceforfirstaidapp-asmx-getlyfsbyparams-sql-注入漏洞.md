@@ -3,6 +3,7 @@ title: 扁鹊医疗 /AppService/BQMedical/WebServiceForFirstaidApp.asmx/GetLyfsB
 cve: ''
 severity: 严重
 type: AI,HW-2025,SQL注入
+vendor: ''
 product: 扁鹊医疗
 published: '2025-07-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'siemens-simatic-default-login: Siemens SIMATIC HMI Miniweb - Default Log
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Siemens SIMATIC HMI Miniweb
 published: '2025-08-01'
 poc: Public

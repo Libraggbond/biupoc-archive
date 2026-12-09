@@ -3,6 +3,7 @@ title: 泛微OA E-Cology /rest/ofs/ProcessDoneRequestByXml XML 外部实体注�
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 泛微
 product: 泛微OA
 published: '2026-02-06'
 poc: Public

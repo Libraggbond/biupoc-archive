@@ -3,6 +3,7 @@ title: 'smb-allow-unencrypted-passwords: Unencrypted Passwords to SMB Servers Al
 cve: ''
 severity: 高危
 type: ''
+vendor: dionaea
 product: smb
 published: '2025-08-01'
 poc: Public

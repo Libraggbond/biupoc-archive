@@ -3,6 +3,7 @@ title: Openfire DWR 接口存在未授权访问
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: igniterealtime
 product: Openfire
 published: '2007-06-01'
 poc: Not yet public

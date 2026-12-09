@@ -3,6 +3,7 @@ title: 点晴MIS upload_personal.asp Cookie可登录绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: 点晴MIS
 published: '2022-04-20'
 poc: Not yet public

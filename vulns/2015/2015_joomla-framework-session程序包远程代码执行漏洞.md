@@ -3,6 +3,7 @@ title: Joomla! Framework Session程序包远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: joomla
 product: Joomla
 published: '2015-12-17'
 poc: Not yet public

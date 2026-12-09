@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 /CrmBasicAction.entcrm 路径存在�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2024-02-21'
 poc: Not yet public

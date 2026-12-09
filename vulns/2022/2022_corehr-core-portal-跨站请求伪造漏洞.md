@@ -3,6 +3,7 @@ title: CoreHR Core Portal 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: ''
 product: CoreHR Core Portal
 published: '2022-06-15'
 poc: Not yet public

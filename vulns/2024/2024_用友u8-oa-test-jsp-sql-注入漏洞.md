@@ -3,6 +3,7 @@ title: 用友U8-OA /test.jsp SQL 注入漏洞
 cve: ''
 severity: 高危
 type: 两高一弱,SQL注入
+vendor: 用友
 product: 用友U8-OA
 published: '2024-09-20'
 poc: Not yet public

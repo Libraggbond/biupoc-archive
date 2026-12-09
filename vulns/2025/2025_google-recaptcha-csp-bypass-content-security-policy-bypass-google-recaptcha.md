@@ -3,6 +3,7 @@ title: 'google-recaptcha-csp-bypass: Content-Security-Policy Bypass - Google reC
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google reCAPTCHA
 published: '2025-08-01'
 poc: Public

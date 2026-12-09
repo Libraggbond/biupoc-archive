@@ -3,6 +3,7 @@ title: 'metadata-service-gcp: Google GCP Metadata Service Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Google GCP Metadata Service
 published: '2025-08-01'
 poc: Public

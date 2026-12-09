@@ -3,6 +3,7 @@ title: Openfire /login.jsp 路径存在 URL重定向
 cve: ''
 severity: 低危
 type: URL跳转
+vendor: igniterealtime
 product: Openfire
 published: '2009-03-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 万户OA /custom_documentmanager/smartUpload.jsp 路径存在任意文件
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 万户
 product: 万户OA
 published: '2023-09-11'
 poc: Not yet public

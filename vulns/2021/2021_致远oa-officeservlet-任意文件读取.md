@@ -3,6 +3,7 @@ title: 致远OA officeservlet 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 致远
 product: 致远OA
 published: '2021-09-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'restrict-anonymous-access-disabled: Restrict Anonymous Access Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: restrict anonymous access disabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 应用服务器TongWeb文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 东方通
 product: TongWeb
 published: '2021-10-08'
 poc: Not yet public

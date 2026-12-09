@@ -3,6 +3,7 @@ title: WordPress plugin Subscription DNA 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: wordpress
 product: Subscription DNA
 published: '2025-01-27'
 poc: Not yet public

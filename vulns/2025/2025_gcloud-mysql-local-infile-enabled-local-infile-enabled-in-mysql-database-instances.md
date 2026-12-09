@@ -3,6 +3,7 @@ title: 'gcloud-mysql-local-infile-enabled: Local Infile Enabled in MySQL Databas
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: gcloud-mysql
 published: '2025-08-01'
 poc: Public

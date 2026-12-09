@@ -3,6 +3,7 @@ title: 英特內 DreamMaker - Arbitrary File Upload through Path Traversal
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 英特內DreamMaker
 published: ''
 poc: Not yet public

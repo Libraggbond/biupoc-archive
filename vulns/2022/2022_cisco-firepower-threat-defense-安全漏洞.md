@@ -3,6 +3,7 @@ title: Cisco Firepower Threat Defense 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: cisco
 product: firepower_threat_defense
 published: '2022-11-15'
 poc: Not yet public

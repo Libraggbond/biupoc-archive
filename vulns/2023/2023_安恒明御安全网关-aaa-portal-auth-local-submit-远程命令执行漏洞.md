@@ -3,6 +3,7 @@ title: 安恒明御安全网关 aaa_portal_auth_local_submit 远程命令执行�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 安恒
 product: 安恒明御安全网关
 published: '2023-08-18 14:38:11'
 poc: Not yet public

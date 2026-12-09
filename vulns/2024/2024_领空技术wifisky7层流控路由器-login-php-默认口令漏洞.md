@@ -3,6 +3,7 @@ title: 领空技术WIFISKY7层流控路由器 /login.php 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: ''
 product: 领空技术WIFISKY7
 published: '2024-07-12'
 poc: Not yet public

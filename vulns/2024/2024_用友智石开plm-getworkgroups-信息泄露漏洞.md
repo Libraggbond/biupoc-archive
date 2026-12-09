@@ -3,6 +3,7 @@ title: 用友智石开PLM getWorkGroups 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 用友
 product: 用友智石开PLM
 published: '2024-07-26'
 poc: Not yet public

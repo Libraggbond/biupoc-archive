@@ -3,6 +3,7 @@ title: 思迅商旗10商业管理系统 /WebPages/Adm/OperatorStop.aspx 未授�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 思迅商旗
 published: '2024-10-15'
 poc: Not yet public

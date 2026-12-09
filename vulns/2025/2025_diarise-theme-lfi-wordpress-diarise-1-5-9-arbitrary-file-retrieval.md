@@ -3,6 +3,7 @@ title: 'diarise-theme-lfi: WordPress Diarise 1.5.9 - Arbitrary File Retrieval'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Diarise
 published: '2025-08-01'
 poc: Public

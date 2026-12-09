@@ -3,6 +3,7 @@ title: 云时空社会化商业ERP系统validateLoginName处SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 云时空社会化商业ERP系统
 published: '2021-08-31'
 poc: Not yet public

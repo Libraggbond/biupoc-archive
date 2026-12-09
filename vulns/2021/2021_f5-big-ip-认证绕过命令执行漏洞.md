@@ -3,6 +3,7 @@ title: F5 BIG-IP 认证绕过命令执行漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: f5
 product: big-ip_advanced_firewall_manager
 published: '2021-03-10'
 poc: Not yet public

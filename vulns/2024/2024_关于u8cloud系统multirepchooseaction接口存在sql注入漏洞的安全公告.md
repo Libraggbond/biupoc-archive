@@ -3,6 +3,7 @@ title: 关于U8cloud系统MultiRepChooseAction接口存在SQL注入漏洞的安�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2024-09-02'
 poc: Not yet public

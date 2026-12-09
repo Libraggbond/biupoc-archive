@@ -3,6 +3,7 @@ title: GitLab EE 需授权 输入验证不当漏洞 可导致敏感信息泄露
 cve: ''
 severity: 中危
 type: 其它
+vendor: gitlab
 product: GitLab
 published: '2024-09-26'
 poc: Not yet public

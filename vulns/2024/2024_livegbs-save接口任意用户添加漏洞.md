@@ -3,6 +3,7 @@ title: LiveGBS save接口任意用户添加漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: LiveGBS
 published: '2024-05-09'
 poc: Not yet public

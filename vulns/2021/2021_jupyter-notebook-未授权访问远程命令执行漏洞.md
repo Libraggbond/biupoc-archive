@@ -3,6 +3,7 @@ title: Jupyter Notebook 未授权访问远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: jupyter
 product: Jupyter Notebook
 published: '2021-07-07'
 poc: Not yet public

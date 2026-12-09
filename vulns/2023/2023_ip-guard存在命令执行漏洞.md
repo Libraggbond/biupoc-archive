@@ -3,6 +3,7 @@ title: IP-guard存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: IP-guard
 published: '2023-11-09'
 poc: Not yet public

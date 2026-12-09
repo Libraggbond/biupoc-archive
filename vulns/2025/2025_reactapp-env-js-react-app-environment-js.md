@@ -3,6 +3,7 @@ title: 'reactapp-env-js: React App Environment Js'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: reactapp
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'aspcms-backend-leak: ASPCMS Backend Leak'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ASPCMS Backend
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'gcloud-default-vpc-in-use: Default VPC Network In Use'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud default vpc in use
 published: '2025-08-01'
 poc: Public

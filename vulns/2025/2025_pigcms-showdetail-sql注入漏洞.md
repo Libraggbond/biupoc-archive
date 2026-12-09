@@ -3,6 +3,7 @@ title: PigCMS ShowDetail SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: PigCMS ShowDetail
 published: '2025-03-20'
 poc: Not yet public

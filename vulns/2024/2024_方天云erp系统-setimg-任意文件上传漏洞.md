@@ -3,6 +3,7 @@ title: 方天云ERP系统 setImg 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 方天云ERP系统
 published: '2024-08-14'
 poc: Not yet public

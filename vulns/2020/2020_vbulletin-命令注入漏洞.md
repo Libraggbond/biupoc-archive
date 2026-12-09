@@ -3,6 +3,7 @@ title: vBulletin 命令注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: vbulletin
 product: vBulletin
 published: '2020-10-31'
 poc: Not yet public

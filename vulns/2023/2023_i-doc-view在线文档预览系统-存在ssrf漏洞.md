@@ -3,6 +3,7 @@ title: I Doc View在线文档预览系统 存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: I Doc View
 published: '2023-12-15'
 poc: Not yet public

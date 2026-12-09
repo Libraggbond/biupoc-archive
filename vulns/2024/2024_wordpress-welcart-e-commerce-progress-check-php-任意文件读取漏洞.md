@@ -3,6 +3,7 @@ title: WordPress Welcart e-Commerce progress-check.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: wordpress
 product: WordPress
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'download-unsigned-activex-allowed: Download of Unsigned ActiveX Controls
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Download Unsigned ActiveX Controls Allowed
 published: '2025-08-01'
 poc: Public

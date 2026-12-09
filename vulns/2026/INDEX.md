@@ -2062,19 +2062,19 @@
 | 2026-08-31 | - | [用友时空-KSOA /worksheet/agent_work_report.jsp SQL 注入漏洞](2026_用友时空-ksoa-worksheet-agent-work-report-jsp-sql-注入漏洞.md) | 高危 | SQL注入,盲注 | - | — |
 | 2026-08-31 | - | [用友时空-KSOA /worksheet/agent_worksadd.jsp SQL 注入漏洞](2026_用友时空-ksoa-worksheet-agent-worksadd-jsp-sql-注入漏洞.md) | 高危 | SQL注入,盲注 | - | — |
 | 2026-08-31 | - | [采集服务管理工具平台存在服务器目录文件越界读取漏洞](2026_采集服务管理工具平台存在服务器目录文件越界读取漏洞.md) | 高危 | 信息泄漏 | - | — |
-| 2026-09-01 | CVE-2026-0743 | [CVE-2026-0743: WP Content Permission <= 1.2 - Cross-Site Scripting](CVE-2026-0743_wp-content-permission-1-2-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-09-01 | CVE-2026-32475 | [CVE-2026-32475: Elementor Pro <=4.2.1 - Unauthenticated Arbitrary File Upload via Form Handler](CVE-2026-32475_elementor-pro-4-2-1-unauthenticated-arbitrary-file-upload-via-form-handler.md) | 高危 | - | - | ✅ |
+| 2026-09-01 | CVE-2026-0743 | [CVE-2026-0743: WP Content Permission <= 1.2 - Cross-Site Scripting](CVE-2026-0743_wp-content-permission-1-2-cross-site-scripting.md) | 中危 | - | wp-content-permission | ✅ |
+| 2026-09-01 | CVE-2026-32475 | [CVE-2026-32475: Elementor Pro <=4.2.1 - Unauthenticated Arbitrary File Upload via Form Handler](CVE-2026-32475_elementor-pro-4-2-1-unauthenticated-arbitrary-file-upload-via-form-handler.md) | 高危 | - | elementor-pro | ✅ |
 | 2026-09-01 | CVE-2026-42596 | [CVE-2026-42596: Gotenberg < 8.31.0 - Server-Side Request Forgery](CVE-2026-42596_gotenberg-8-31-0-server-side-request-forgery.md) | 高危 | - | - | ✅ |
-| 2026-09-01 | CVE-2026-44177 | [CVE-2026-44177: Kirby CMS 5.3.0-5.4.0 - Path Traversal](CVE-2026-44177_kirby-cms-5-3-0-5-4-0-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-09-01 | CVE-2026-55229 | [CVE-2026-55229: Gotenberg < 8.34.0 - Local File Disclosure](CVE-2026-55229_gotenberg-8-34-0-local-file-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-09-01 | CVE-2026-73034 | [CVE-2026-73034: DB-GPT <= 0.8.1 - Arbitrary File Write](CVE-2026-73034_db-gpt-0-8-1-arbitrary-file-write.md) | 高危 | - | - | ✅ |
-| 2026-09-01 | CVE-2026-9133 | [CVE-2026-9133: Amazon rabbitmq-aws 0.1.0 through 0.2.0 - Arbitrary File Read](CVE-2026-9133_amazon-rabbitmq-aws-0-1-0-through-0-2-0-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-09-01 | - | [grafana-loki-api-exposure: Grafana Loki - Unauthenticated API Access](2026_grafana-loki-api-exposure-grafana-loki-unauthenticated-api-access.md) | 中危 | - | - | ✅ |
-| 2026-09-01 | - | [johnson-controls-default-login: Johnson Controls Frick Quantum HD Compressors - Default Login](2026_johnson-controls-default-login-johnson-controls-frick-quantum-hd-compressors-default-login.md) | 高危 | - | - | ✅ |
+| 2026-09-01 | CVE-2026-44177 | [CVE-2026-44177: Kirby CMS 5.3.0-5.4.0 - Path Traversal](CVE-2026-44177_kirby-cms-5-3-0-5-4-0-path-traversal.md) | 高危 | - | kirby | ✅ |
+| 2026-09-01 | CVE-2026-55229 | [CVE-2026-55229: Gotenberg < 8.34.0 - Local File Disclosure](CVE-2026-55229_gotenberg-8-34-0-local-file-disclosure.md) | 高危 | - | gotenberg | ✅ |
+| 2026-09-01 | CVE-2026-73034 | [CVE-2026-73034: DB-GPT <= 0.8.1 - Arbitrary File Write](CVE-2026-73034_db-gpt-0-8-1-arbitrary-file-write.md) | 高危 | - | db-gpt | ✅ |
+| 2026-09-01 | CVE-2026-9133 | [CVE-2026-9133: Amazon rabbitmq-aws 0.1.0 through 0.2.0 - Arbitrary File Read](CVE-2026-9133_amazon-rabbitmq-aws-0-1-0-through-0-2-0-arbitrary-file-read.md) | 高危 | - | rabbitmq-aws | ✅ |
+| 2026-09-01 | - | [grafana-loki-api-exposure: Grafana Loki - Unauthenticated API Access](2026_grafana-loki-api-exposure-grafana-loki-unauthenticated-api-access.md) | 中危 | - | loki | ✅ |
+| 2026-09-01 | - | [johnson-controls-default-login: Johnson Controls Frick Quantum HD Compressors - Default Login](2026_johnson-controls-default-login-johnson-controls-frick-quantum-hd-compressors-default-login.md) | 高危 | - | frick-quantum-hd | ✅ |
 | 2026-09-01 | - | [maven-settings-xml-exposure: Apache Maven settings.xml Credentials - Exposure](2026_maven-settings-xml-exposure-apache-maven-settings-xml-credentials-exposure.md) | 高危 | - | - | ✅ |
 | 2026-09-01 | - | [nuget-config-exposure: NuGet.config Package Source Credentials - Exposure](2026_nuget-config-exposure-nuget-config-package-source-credentials-exposure.md) | 高危 | - | - | ✅ |
 | 2026-09-01 | - | [pypirc-credentials-exposure: Python .pypirc Credentials - Exposure](2026_pypirc-credentials-exposure-python-pypirc-credentials-exposure.md) | 高危 | - | Python | ✅ |
-| 2026-09-01 | - | [victoriametrics-vmagent-api-exposure: VictoriaMetrics vmagent - Unauthenticated Targets Exposure](2026_victoriametrics-vmagent-api-exposure-victoriametrics-vmagent-unauthenticated-targets-expos.md) | 低危 | - | - | ✅ |
+| 2026-09-01 | - | [victoriametrics-vmagent-api-exposure: VictoriaMetrics vmagent - Unauthenticated Targets Exposure](2026_victoriametrics-vmagent-api-exposure-victoriametrics-vmagent-unauthenticated-targets-expos.md) | 低危 | - | vmagent | ✅ |
 | 2026-09-01 | - | [信呼oa task.php 接口存在sql注入、XSS漏洞](2026_信呼oa-task-php-接口存在sql注入-xss漏洞.md) | 高危 | SQL注入,XSS | - | — |
 | 2026-09-01 | - | [关于YonBIP产品的cas未授权访问漏洞安全通告](2026_关于yonbip产品的cas未授权访问漏洞安全通告.md) | 高危 | - | - | — |
 | 2026-09-01 | - | [湖南建研信息技术股份有限公司工程质量检测信息管理系统存在任意文件上传漏洞](2026_湖南建研信息技术股份有限公司工程质量检测信息管理系统存在任意文件上传漏洞.md) | 严重 | 任意文件上传 | - | — |
@@ -2104,63 +2104,63 @@
 | 2026-09-14 | - | [关于iuap-print表达式接口漏洞的安全通告](2026_关于iuap-print表达式接口漏洞的安全通告.md) | 高危 | - | iuap-print | — |
 | 2026-09-14 | - | [思考軟體科技｜電子柵欄 - SQL Injection](2026_思考軟體科技-電子柵欄-sql-injection.md) | 高危 | - | - | — |
 | 2026-09-14 | - | [華擎科技｜ASRock Polychrome SYNC/RGB software utility - 存在2個漏洞](2026_華擎科技-asrock-polychrome-sync-rgb-software-utility-存在2個漏洞.md) | 高危 | - | - | — |
-| 2026-09-16 | CVE-2026-0561 | [CVE-2026-0561: Shield Security <= 21.0.8 - Unauthenticated Reflected XSS](CVE-2026-0561_shield-security-21-0-8-unauthenticated-reflected-xss.md) | 中危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-0650 | [CVE-2026-0650: OpenFlagr <= 1.1.18 - Authentication Bypass](CVE-2026-0650_openflagr-1-1-18-authentication-bypass.md) | 高危 | - | - | ✅ |
+| 2026-09-16 | CVE-2026-0561 | [CVE-2026-0561: Shield Security <= 21.0.8 - Unauthenticated Reflected XSS](CVE-2026-0561_shield-security-21-0-8-unauthenticated-reflected-xss.md) | 中危 | - | shield-security | ✅ |
+| 2026-09-16 | CVE-2026-0650 | [CVE-2026-0650: OpenFlagr <= 1.1.18 - Authentication Bypass](CVE-2026-0650_openflagr-1-1-18-authentication-bypass.md) | 高危 | - | flagr | ✅ |
 | 2026-09-16 | CVE-2026-0702 | [CVE-2026-0702: VidShop for WooCommerce <= 1.1.4 - SQL Injection](CVE-2026-0702_vidshop-for-woocommerce-1-1-4-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-0768 | [CVE-2026-0768: Langflow <=1.2.x - Unauthenticated Remote Code Execution via validate_code](CVE-2026-0768_langflow-1-2-x-unauthenticated-remote-code-execution-via-validate-code.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-1281 | [CVE-2026-1281: Ivanti EPMM <=12.7.0.0 - Unauthenticated Code Injection](CVE-2026-1281_ivanti-epmm-12-7-0-0-unauthenticated-code-injection.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-19092 | [CVE-2026-19092: Tutor LMS < 4.0.6 - Unauthenticated Arbitrary PHP Function Invocation](CVE-2026-19092_tutor-lms-4-0-6-unauthenticated-arbitrary-php-function-invocation.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-19632 | [CVE-2026-19632: TranslatePress <= 3.3.1 - Unauthenticated Account Takeover](CVE-2026-19632_translatepress-3-3-1-unauthenticated-account-takeover.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-2113 | [CVE-2026-2113: tpadmin <= 1.3.12 - Remote Code Execution](CVE-2026-2113_tpadmin-1-3-12-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-21875 | [CVE-2026-21875: ClipBucket v5 <= 5.5.2 - Unauthenticated Blind SQL Injection](CVE-2026-21875_clipbucket-v5-5-5-2-unauthenticated-blind-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-23693 | [CVE-2026-23693: ElementsKit Lite <3.7.9 - Unauthenticated Mailchimp Proxy](CVE-2026-23693_elementskit-lite-3-7-9-unauthenticated-mailchimp-proxy.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-26265 | [CVE-2026-26265: Discourse - Private User Field Disclosure via Directory Items IDOR](CVE-2026-26265_discourse-private-user-field-disclosure-via-directory-items-idor.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-27454 | [CVE-2026-27454: Discourse <=2026.2.0 - Hidden Post Revision Disclosure via revert_to Authorization Bypass](CVE-2026-27454_discourse-2026-2-0-hidden-post-revision-disclosure-via-revert-to-authorization-bypass.md) | 中危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-28141 | [CVE-2026-28141: NextGEN Gallery <= 4.2.3 - Reflected Cross-Site Scripting](CVE-2026-28141_nextgen-gallery-4-2-3-reflected-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-28411 | [CVE-2026-28411: WeGIA < 3.6.5 - Unauthenticated Authentication Bypass via extract()](CVE-2026-28411_wegia-3-6-5-unauthenticated-authentication-bypass-via-extract.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-29962 | [CVE-2026-29962: HSC MailInspector - Local File Inclusion](CVE-2026-29962_hsc-mailinspector-local-file-inclusion.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-29963 | [CVE-2026-29963: HSC MailInspector - Unauthenticated Arbitrary File Read](CVE-2026-29963_hsc-mailinspector-unauthenticated-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-30849 | [CVE-2026-30849: MantisBT < 2.28.1 - SOAP API Authentication Bypass](CVE-2026-30849_mantisbt-2-28-1-soap-api-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-34234 | [CVE-2026-34234: CtrlPanel <= 1.1.1 - Remote Code Execution](CVE-2026-34234_ctrlpanel-1-1-1-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-41452 | [CVE-2026-41452: Krayin CRM < 2.2.1 - Installer Authentication Bypass](CVE-2026-41452_krayin-crm-2-2-1-installer-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-41456 | [CVE-2026-41456: Bludit CMS <= 3.20.0 - Cross-Site Scripting](CVE-2026-41456_bludit-cms-3-20-0-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-41679 | [CVE-2026-41679: Paperclip - Remote Code Execution](CVE-2026-41679_paperclip-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-41948 | [CVE-2026-41948: Dify <=1.14.1 - Unauthenticated Plugin Daemon Path Traversal](CVE-2026-41948_dify-1-14-1-unauthenticated-plugin-daemon-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-42221 | [CVE-2026-42221: Nginx UI <= 2.3.7 - Unauthenticated Installer Exposure](CVE-2026-42221_nginx-ui-2-3-7-unauthenticated-installer-exposure.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-44343 | [CVE-2026-44343: WGDashboard < 4.3.2 - Unauthenticated File Read](CVE-2026-44343_wgdashboard-4-3-2-unauthenticated-file-read.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-48558 | [CVE-2026-48558: SimpleHelp <=5.5.15 - OIDC JWT Authentication Bypass](CVE-2026-48558_simplehelp-5-5-15-oidc-jwt-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-53595 | [CVE-2026-53595: FreeScout < 1.8.224 - Invite Hash Authorization Bypass](CVE-2026-53595_freescout-1-8-224-invite-hash-authorization-bypass.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-5524 | [CVE-2026-5524: Divi Form Builder <=5.1.8 - Unauthenticated Arbitrary File Upload RCE](CVE-2026-5524_divi-form-builder-5-1-8-unauthenticated-arbitrary-file-upload-rce.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-5562 | [CVE-2026-5562: Provectus kafka-ui <=0.7.2 - Remote Code Execution](CVE-2026-5562_provectus-kafka-ui-0-7-2-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-56292 | [CVE-2026-56292: AcyMailing < 10.11.1 - Unauthenticated SQL Injection](CVE-2026-56292_acymailing-10-11-1-unauthenticated-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-57582 | [CVE-2026-57582: GeoNetwork - Reflected Cross-Site Scripting](CVE-2026-57582_geonetwork-reflected-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-58123 | [CVE-2026-58123: Hermes WebUI < 0.51.788 - Remote Code Execution](CVE-2026-58123_hermes-webui-0-51-788-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-58191 | [CVE-2026-58191: Appium base-driver <=10.6.0 - Reflected Cross-Site Scripting](CVE-2026-58191_appium-base-driver-10-6-0-reflected-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-59177 | [CVE-2026-59177: ESPHome Device Builder <1.0.10 - Unauthenticated Dashboard Access](CVE-2026-59177_esphome-device-builder-1-0-10-unauthenticated-dashboard-access.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-59509 | [CVE-2026-59509: cve-search 4.0-6.0.0 - Unauthenticated NoSQL Injection](CVE-2026-59509_cve-search-4-0-6-0-0-unauthenticated-nosql-injection.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-59726 | [CVE-2026-59726: ruflo MCP Bridge - Unauthenticated RCE via terminal_execute](CVE-2026-59726_ruflo-mcp-bridge-unauthenticated-rce-via-terminal-execute.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-60105 | [CVE-2026-60105: Monsta FTP <= 2.14.4 - Unauthenticated SSRF via IPv6 Blocklist Bypass](CVE-2026-60105_monsta-ftp-2-14-4-unauthenticated-ssrf-via-ipv6-blocklist-bypass.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-61736 | [CVE-2026-61736: LightRAG <= 1.5.3 - Credentialed CORS Wildcard](CVE-2026-61736_lightrag-1-5-3-credentialed-cors-wildcard.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-62382 | [CVE-2026-62382: PasswordPusher v1.45.11-v2.9.5 - Unauthenticated Anonymous Push Deletion via Ownership Bypass](CVE-2026-62382_passwordpusher-v1-45-11-v2-9-5-unauthenticated-anonymous-push-deletion-via-ownership-bypas.md) | 中危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-81199 | [CVE-2026-81199: MasterStudy LMS < 3.7.46 - Unauthenticated Student Statistics Disclosure](CVE-2026-81199_masterstudy-lms-3-7-46-unauthenticated-student-statistics-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-81578 | [CVE-2026-81578: PaperCut NG/MF <=26.0.4 - Unauthenticated ConfigEditor Access via Tapestry Complex-Direct](CVE-2026-81578_papercut-ng-mf-26-0-4-unauthenticated-configeditor-access-via-tapestry-complex-direct.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-82222 | [CVE-2026-82222: GiveWP <= 4.16.7.1 - Remote Code Execution](CVE-2026-82222_givewp-4-16-7-1-remote-code-execution.md) | 高危 | - | - | ✅ |
+| 2026-09-16 | CVE-2026-0768 | [CVE-2026-0768: Langflow <=1.2.x - Unauthenticated Remote Code Execution via validate_code](CVE-2026-0768_langflow-1-2-x-unauthenticated-remote-code-execution-via-validate-code.md) | 高危 | - | langflow | ✅ |
+| 2026-09-16 | CVE-2026-1281 | [CVE-2026-1281: Ivanti EPMM <=12.7.0.0 - Unauthenticated Code Injection](CVE-2026-1281_ivanti-epmm-12-7-0-0-unauthenticated-code-injection.md) | 高危 | - | endpoint-manager-mobile | ✅ |
+| 2026-09-16 | CVE-2026-19092 | [CVE-2026-19092: Tutor LMS < 4.0.6 - Unauthenticated Arbitrary PHP Function Invocation](CVE-2026-19092_tutor-lms-4-0-6-unauthenticated-arbitrary-php-function-invocation.md) | 高危 | - | tutor_lms | ✅ |
+| 2026-09-16 | CVE-2026-19632 | [CVE-2026-19632: TranslatePress <= 3.3.1 - Unauthenticated Account Takeover](CVE-2026-19632_translatepress-3-3-1-unauthenticated-account-takeover.md) | 高危 | - | translatepress-multilingual | ✅ |
+| 2026-09-16 | CVE-2026-2113 | [CVE-2026-2113: tpadmin <= 1.3.12 - Remote Code Execution](CVE-2026-2113_tpadmin-1-3-12-remote-code-execution.md) | 高危 | - | tpadmin | ✅ |
+| 2026-09-16 | CVE-2026-21875 | [CVE-2026-21875: ClipBucket v5 <= 5.5.2 - Unauthenticated Blind SQL Injection](CVE-2026-21875_clipbucket-v5-5-5-2-unauthenticated-blind-sql-injection.md) | 高危 | - | clipbucket | ✅ |
+| 2026-09-16 | CVE-2026-23693 | [CVE-2026-23693: ElementsKit Lite <3.7.9 - Unauthenticated Mailchimp Proxy](CVE-2026-23693_elementskit-lite-3-7-9-unauthenticated-mailchimp-proxy.md) | 高危 | - | elementskit-lite | ✅ |
+| 2026-09-16 | CVE-2026-26265 | [CVE-2026-26265: Discourse - Private User Field Disclosure via Directory Items IDOR](CVE-2026-26265_discourse-private-user-field-disclosure-via-directory-items-idor.md) | 高危 | - | discourse | ✅ |
+| 2026-09-16 | CVE-2026-27454 | [CVE-2026-27454: Discourse <=2026.2.0 - Hidden Post Revision Disclosure via revert_to Authorization Bypass](CVE-2026-27454_discourse-2026-2-0-hidden-post-revision-disclosure-via-revert-to-authorization-bypass.md) | 中危 | - | discourse | ✅ |
+| 2026-09-16 | CVE-2026-28141 | [CVE-2026-28141: NextGEN Gallery <= 4.2.3 - Reflected Cross-Site Scripting](CVE-2026-28141_nextgen-gallery-4-2-3-reflected-cross-site-scripting.md) | 高危 | - | nextgen-gallery | ✅ |
+| 2026-09-16 | CVE-2026-28411 | [CVE-2026-28411: WeGIA < 3.6.5 - Unauthenticated Authentication Bypass via extract()](CVE-2026-28411_wegia-3-6-5-unauthenticated-authentication-bypass-via-extract.md) | 高危 | - | wegia | ✅ |
+| 2026-09-16 | CVE-2026-29962 | [CVE-2026-29962: HSC MailInspector - Local File Inclusion](CVE-2026-29962_hsc-mailinspector-local-file-inclusion.md) | 高危 | - | mailinspector | ✅ |
+| 2026-09-16 | CVE-2026-29963 | [CVE-2026-29963: HSC MailInspector - Unauthenticated Arbitrary File Read](CVE-2026-29963_hsc-mailinspector-unauthenticated-arbitrary-file-read.md) | 高危 | - | mailinspector | ✅ |
+| 2026-09-16 | CVE-2026-30849 | [CVE-2026-30849: MantisBT < 2.28.1 - SOAP API Authentication Bypass](CVE-2026-30849_mantisbt-2-28-1-soap-api-authentication-bypass.md) | 高危 | - | mantisbt | ✅ |
+| 2026-09-16 | CVE-2026-34234 | [CVE-2026-34234: CtrlPanel <= 1.1.1 - Remote Code Execution](CVE-2026-34234_ctrlpanel-1-1-1-remote-code-execution.md) | 高危 | - | ctrlpanel | ✅ |
+| 2026-09-16 | CVE-2026-41452 | [CVE-2026-41452: Krayin CRM < 2.2.1 - Installer Authentication Bypass](CVE-2026-41452_krayin-crm-2-2-1-installer-authentication-bypass.md) | 高危 | - | krayin-laravel-crm | ✅ |
+| 2026-09-16 | CVE-2026-41456 | [CVE-2026-41456: Bludit CMS <= 3.20.0 - Cross-Site Scripting](CVE-2026-41456_bludit-cms-3-20-0-cross-site-scripting.md) | 中危 | - | bludit | ✅ |
+| 2026-09-16 | CVE-2026-41679 | [CVE-2026-41679: Paperclip - Remote Code Execution](CVE-2026-41679_paperclip-remote-code-execution.md) | 高危 | - | paperclipai | ✅ |
+| 2026-09-16 | CVE-2026-41948 | [CVE-2026-41948: Dify <=1.14.1 - Unauthenticated Plugin Daemon Path Traversal](CVE-2026-41948_dify-1-14-1-unauthenticated-plugin-daemon-path-traversal.md) | 高危 | - | dify | ✅ |
+| 2026-09-16 | CVE-2026-42221 | [CVE-2026-42221: Nginx UI <= 2.3.7 - Unauthenticated Installer Exposure](CVE-2026-42221_nginx-ui-2-3-7-unauthenticated-installer-exposure.md) | 高危 | - | nginx-ui | ✅ |
+| 2026-09-16 | CVE-2026-44343 | [CVE-2026-44343: WGDashboard < 4.3.2 - Unauthenticated File Read](CVE-2026-44343_wgdashboard-4-3-2-unauthenticated-file-read.md) | 高危 | - | wgdashboard | ✅ |
+| 2026-09-16 | CVE-2026-48558 | [CVE-2026-48558: SimpleHelp <=5.5.15 - OIDC JWT Authentication Bypass](CVE-2026-48558_simplehelp-5-5-15-oidc-jwt-authentication-bypass.md) | 高危 | - | simplehelp | ✅ |
+| 2026-09-16 | CVE-2026-53595 | [CVE-2026-53595: FreeScout < 1.8.224 - Invite Hash Authorization Bypass](CVE-2026-53595_freescout-1-8-224-invite-hash-authorization-bypass.md) | 高危 | - | freescout | ✅ |
+| 2026-09-16 | CVE-2026-5524 | [CVE-2026-5524: Divi Form Builder <=5.1.8 - Unauthenticated Arbitrary File Upload RCE](CVE-2026-5524_divi-form-builder-5-1-8-unauthenticated-arbitrary-file-upload-rce.md) | 高危 | - | divi-form-builder | ✅ |
+| 2026-09-16 | CVE-2026-5562 | [CVE-2026-5562: Provectus kafka-ui <=0.7.2 - Remote Code Execution](CVE-2026-5562_provectus-kafka-ui-0-7-2-remote-code-execution.md) | 高危 | - | kafka-ui | ✅ |
+| 2026-09-16 | CVE-2026-56292 | [CVE-2026-56292: AcyMailing < 10.11.1 - Unauthenticated SQL Injection](CVE-2026-56292_acymailing-10-11-1-unauthenticated-sql-injection.md) | 高危 | - | acymailing | ✅ |
+| 2026-09-16 | CVE-2026-57582 | [CVE-2026-57582: GeoNetwork - Reflected Cross-Site Scripting](CVE-2026-57582_geonetwork-reflected-cross-site-scripting.md) | 高危 | - | core-geonetwork | ✅ |
+| 2026-09-16 | CVE-2026-58123 | [CVE-2026-58123: Hermes WebUI < 0.51.788 - Remote Code Execution](CVE-2026-58123_hermes-webui-0-51-788-remote-code-execution.md) | 高危 | - | hermes-webui | ✅ |
+| 2026-09-16 | CVE-2026-58191 | [CVE-2026-58191: Appium base-driver <=10.6.0 - Reflected Cross-Site Scripting](CVE-2026-58191_appium-base-driver-10-6-0-reflected-cross-site-scripting.md) | 中危 | - | appium | ✅ |
+| 2026-09-16 | CVE-2026-59177 | [CVE-2026-59177: ESPHome Device Builder <1.0.10 - Unauthenticated Dashboard Access](CVE-2026-59177_esphome-device-builder-1-0-10-unauthenticated-dashboard-access.md) | 高危 | - | device-builder | ✅ |
+| 2026-09-16 | CVE-2026-59509 | [CVE-2026-59509: cve-search 4.0-6.0.0 - Unauthenticated NoSQL Injection](CVE-2026-59509_cve-search-4-0-6-0-0-unauthenticated-nosql-injection.md) | 高危 | - | cve-search | ✅ |
+| 2026-09-16 | CVE-2026-59726 | [CVE-2026-59726: ruflo MCP Bridge - Unauthenticated RCE via terminal_execute](CVE-2026-59726_ruflo-mcp-bridge-unauthenticated-rce-via-terminal-execute.md) | 高危 | - | ruflo | ✅ |
+| 2026-09-16 | CVE-2026-60105 | [CVE-2026-60105: Monsta FTP <= 2.14.4 - Unauthenticated SSRF via IPv6 Blocklist Bypass](CVE-2026-60105_monsta-ftp-2-14-4-unauthenticated-ssrf-via-ipv6-blocklist-bypass.md) | 高危 | - | monsta-ftp | ✅ |
+| 2026-09-16 | CVE-2026-61736 | [CVE-2026-61736: LightRAG <= 1.5.3 - Credentialed CORS Wildcard](CVE-2026-61736_lightrag-1-5-3-credentialed-cors-wildcard.md) | 高危 | - | lightrag | ✅ |
+| 2026-09-16 | CVE-2026-62382 | [CVE-2026-62382: PasswordPusher v1.45.11-v2.9.5 - Unauthenticated Anonymous Push Deletion via Ownership Bypass](CVE-2026-62382_passwordpusher-v1-45-11-v2-9-5-unauthenticated-anonymous-push-deletion-via-ownership-bypas.md) | 中危 | - | passwordpusher | ✅ |
+| 2026-09-16 | CVE-2026-81199 | [CVE-2026-81199: MasterStudy LMS < 3.7.46 - Unauthenticated Student Statistics Disclosure](CVE-2026-81199_masterstudy-lms-3-7-46-unauthenticated-student-statistics-disclosure.md) | 中危 | - | masterstudy-lms | ✅ |
+| 2026-09-16 | CVE-2026-81578 | [CVE-2026-81578: PaperCut NG/MF <=26.0.4 - Unauthenticated ConfigEditor Access via Tapestry Complex-Direct](CVE-2026-81578_papercut-ng-mf-26-0-4-unauthenticated-configeditor-access-via-tapestry-complex-direct.md) | 高危 | - | papercut_ng,papercut_mf | ✅ |
+| 2026-09-16 | CVE-2026-82222 | [CVE-2026-82222: GiveWP <= 4.16.7.1 - Remote Code Execution](CVE-2026-82222_givewp-4-16-7-1-remote-code-execution.md) | 高危 | - | givewp | ✅ |
 | 2026-09-16 | CVE-2026-82329 | [CVE-2026-82329: JFrog Artifactory Access Blank Join Key Authentication Bypass](CVE-2026-82329_jfrog-artifactory-access-blank-join-key-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-85200 | [CVE-2026-85200: GEO my WP <=4.5.5.3 - Unauthenticated Local File Inclusion](CVE-2026-85200_geo-my-wp-4-5-5-3-unauthenticated-local-file-inclusion.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-85706 | [CVE-2026-85706: GitLab CE/EE <=19.1.7/19.2.5/19.3.1 - Arbitrary File Read](CVE-2026-85706_gitlab-ce-ee-19-1-7-19-2-5-19-3-1-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-86206 | [CVE-2026-86206: N-able N-central - Access Control Bypass via Path Confusion and Forwarded Header Spoofing](CVE-2026-86206_n-able-n-central-access-control-bypass-via-path-confusion-and-forwarded-header-spoofing.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-86207 | [CVE-2026-86207: N-able N-central - Authentication Bypass](CVE-2026-86207_n-able-n-central-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-86426 | [CVE-2026-86426: LibreNMS <= 26.7.0 - Unauthenticated API Access](CVE-2026-86426_librenms-26-7-0-unauthenticated-api-access.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-87820 | [CVE-2026-87820: CyberPanel 2.4.3-2.4.5 - AI Scanner Debug Disclosure](CVE-2026-87820_cyberpanel-2-4-3-2-4-5-ai-scanner-debug-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-88062 | [CVE-2026-88062: OmniRoute < 3.8.49 - Unauthenticated RCE](CVE-2026-88062_omniroute-3-8-49-unauthenticated-rce.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | CVE-2026-9586 | [CVE-2026-9586: Sangoma Switchvox < 8.4.0.2 - Unauthenticated SQL Injection](CVE-2026-9586_sangoma-switchvox-8-4-0-2-unauthenticated-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-09-16 | - | [apache-livy-logs: Apache Livy - Logs Exposed](2026_apache-livy-logs-apache-livy-logs-exposed.md) | 中危 | - | - | ✅ |
-| 2026-09-16 | - | [nacos-v3-auth-scope-bypass: Nacos 3.x - Unauthenticated Admin Takeover](2026_nacos-v3-auth-scope-bypass-nacos-3-x-unauthenticated-admin-takeover.md) | 高危 | - | - | ✅ |
-| 2026-09-17 | CVE-2026-18072 | [CVE-2026-18072: Advanced Responsive Video Embedder 10.8.7/10.8.8 - Hardcoded Backdoor Authentication Bypass](CVE-2026-18072_advanced-responsive-video-embedder-10-8-7-10-8-8-hardcoded-backdoor-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-09-17 | CVE-2026-27960 | [CVE-2026-27960: OpenCTI < 6.9.13 - Authentication Bypass via User Impersonation](CVE-2026-27960_opencti-6-9-13-authentication-bypass-via-user-impersonation.md) | 高危 | - | - | ✅ |
-| 2026-09-17 | - | [arangodb-auth-bypass: ArangoDB - Authentication Bypass via URL-Encoded Underscore (%5f) to RCE](2026_arangodb-auth-bypass-arangodb-authentication-bypass-via-url-encoded-underscore-5f-to-rce.md) | 高危 | - | - | ✅ |
-| 2026-09-17 | - | [flowise-chatflows-exposure: Flowise AI - Unauthenticated Chatflows API Exposure](2026_flowise-chatflows-exposure-flowise-ai-unauthenticated-chatflows-api-exposure.md) | 高危 | - | - | ✅ |
-| 2026-09-17 | - | [langflow-api-exposure: Langflow - Unauthenticated API Exposure](2026_langflow-api-exposure-langflow-unauthenticated-api-exposure.md) | 高危 | - | - | ✅ |
+| 2026-09-16 | CVE-2026-85200 | [CVE-2026-85200: GEO my WP <=4.5.5.3 - Unauthenticated Local File Inclusion](CVE-2026-85200_geo-my-wp-4-5-5-3-unauthenticated-local-file-inclusion.md) | 高危 | - | geo-my-wp | ✅ |
+| 2026-09-16 | CVE-2026-85706 | [CVE-2026-85706: GitLab CE/EE <=19.1.7/19.2.5/19.3.1 - Arbitrary File Read](CVE-2026-85706_gitlab-ce-ee-19-1-7-19-2-5-19-3-1-arbitrary-file-read.md) | 高危 | - | gitlab | ✅ |
+| 2026-09-16 | CVE-2026-86206 | [CVE-2026-86206: N-able N-central - Access Control Bypass via Path Confusion and Forwarded Header Spoofing](CVE-2026-86206_n-able-n-central-access-control-bypass-via-path-confusion-and-forwarded-header-spoofing.md) | 高危 | - | n-central | ✅ |
+| 2026-09-16 | CVE-2026-86207 | [CVE-2026-86207: N-able N-central - Authentication Bypass](CVE-2026-86207_n-able-n-central-authentication-bypass.md) | 高危 | - | n-central | ✅ |
+| 2026-09-16 | CVE-2026-86426 | [CVE-2026-86426: LibreNMS <= 26.7.0 - Unauthenticated API Access](CVE-2026-86426_librenms-26-7-0-unauthenticated-api-access.md) | 高危 | - | librenms | ✅ |
+| 2026-09-16 | CVE-2026-87820 | [CVE-2026-87820: CyberPanel 2.4.3-2.4.5 - AI Scanner Debug Disclosure](CVE-2026-87820_cyberpanel-2-4-3-2-4-5-ai-scanner-debug-disclosure.md) | 中危 | - | cyberpanel | ✅ |
+| 2026-09-16 | CVE-2026-88062 | [CVE-2026-88062: OmniRoute < 3.8.49 - Unauthenticated RCE](CVE-2026-88062_omniroute-3-8-49-unauthenticated-rce.md) | 高危 | - | omniroute | ✅ |
+| 2026-09-16 | CVE-2026-9586 | [CVE-2026-9586: Sangoma Switchvox < 8.4.0.2 - Unauthenticated SQL Injection](CVE-2026-9586_sangoma-switchvox-8-4-0-2-unauthenticated-sql-injection.md) | 高危 | - | switchvox | ✅ |
+| 2026-09-16 | - | [apache-livy-logs: Apache Livy - Logs Exposed](2026_apache-livy-logs-apache-livy-logs-exposed.md) | 中危 | - | livy | ✅ |
+| 2026-09-16 | - | [nacos-v3-auth-scope-bypass: Nacos 3.x - Unauthenticated Admin Takeover](2026_nacos-v3-auth-scope-bypass-nacos-3-x-unauthenticated-admin-takeover.md) | 高危 | - | nacos | ✅ |
+| 2026-09-17 | CVE-2026-18072 | [CVE-2026-18072: Advanced Responsive Video Embedder 10.8.7/10.8.8 - Hardcoded Backdoor Authentication Bypass](CVE-2026-18072_advanced-responsive-video-embedder-10-8-7-10-8-8-hardcoded-backdoor-authentication-bypass.md) | 高危 | - | advanced-responsive-video-embedder | ✅ |
+| 2026-09-17 | CVE-2026-27960 | [CVE-2026-27960: OpenCTI < 6.9.13 - Authentication Bypass via User Impersonation](CVE-2026-27960_opencti-6-9-13-authentication-bypass-via-user-impersonation.md) | 高危 | - | opencti | ✅ |
+| 2026-09-17 | - | [arangodb-auth-bypass: ArangoDB - Authentication Bypass via URL-Encoded Underscore (%5f) to RCE](2026_arangodb-auth-bypass-arangodb-authentication-bypass-via-url-encoded-underscore-5f-to-rce.md) | 高危 | - | arangodb | ✅ |
+| 2026-09-17 | - | [flowise-chatflows-exposure: Flowise AI - Unauthenticated Chatflows API Exposure](2026_flowise-chatflows-exposure-flowise-ai-unauthenticated-chatflows-api-exposure.md) | 高危 | - | flowise | ✅ |
+| 2026-09-17 | - | [langflow-api-exposure: Langflow - Unauthenticated API Exposure](2026_langflow-api-exposure-langflow-unauthenticated-api-exposure.md) | 高危 | - | langflow | ✅ |
 | 2026-09-18 | - | [CuteHttpFileServer/chfs存在未授权任意文件上传](2026_cutehttpfileserver-chfs存在未授权任意文件上传.md) | 严重 | 任意文件上传 | - | — |
 | 2026-09-18 | - | [VX Talent人事管理云存在前台任意文件上传](2026_vx-talent人事管理云存在前台任意文件上传.md) | 高危 | 任意文件上传 | - | — |
 | 2026-09-18 | - | [云智慧数据中心智能运维管理平台存在任意用户登录漏洞](2026_云智慧数据中心智能运维管理平台存在任意用户登录漏洞.md) | 高危 | 认证绕过/未认证 | - | — |
@@ -2179,25 +2179,25 @@
 | 2026-09-18 | - | [金蝶eascloud管理控制端任意文件上传](2026_金蝶eascloud管理控制端任意文件上传.md) | 高危 | 任意文件上传 | - | — |
 | 2026-09-19 | - | [森鑫炬水务企业综合运营平台GetByName存在SQL注入漏洞](2026_森鑫炬水务企业综合运营平台getbyname存在sql注入漏洞.md) | 高危 | SQL注入 | - | — |
 | 2026-09-21 | CVE-2026-13153 | [CVE-2026-13153: Essential Blocks < 6.4.0 - Information Disclosure](CVE-2026-13153_essential-blocks-6-4-0-information-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-09-21 | CVE-2026-1340 | [CVE-2026-1340: Ivanti EPMM < 12.8.0.0 - Remote Code Execution](CVE-2026-1340_ivanti-epmm-12-8-0-0-remote-code-execution.md) | 高危 | - | - | ✅ |
+| 2026-09-21 | CVE-2026-1340 | [CVE-2026-1340: Ivanti EPMM < 12.8.0.0 - Remote Code Execution](CVE-2026-1340_ivanti-epmm-12-8-0-0-remote-code-execution.md) | 高危 | - | endpoint_manager_mobile | ✅ |
 | 2026-09-21 | CVE-2026-42018 | [CVE-2026-42018: JFrog Artifactory - Anonymous Token Disclosure via Trailing Slash Auth Bypass](CVE-2026-42018_jfrog-artifactory-anonymous-token-disclosure-via-trailing-slash-auth-bypass.md) | 高危 | - | - | ✅ |
-| 2026-09-21 | CVE-2026-55549 | [CVE-2026-55549: Yamcs <=5.8.6 - Cross-Site Scripting](CVE-2026-55549_yamcs-5-8-6-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-09-21 | CVE-2026-69085 | [CVE-2026-69085: SiYuan <=3.7.2 - SQL Injection](CVE-2026-69085_siyuan-3-7-2-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-09-21 | CVE-2026-82456 | [CVE-2026-82456: argocd-mcp 0.8.0 - Unauthenticated MCP Session and Tool Access](CVE-2026-82456_argocd-mcp-0-8-0-unauthenticated-mcp-session-and-tool-access.md) | 高危 | - | - | ✅ |
-| 2026-09-21 | CVE-2026-84434 | [CVE-2026-84434: WordPress Gravity Forms Plugin <=3.1.0.4 - Unauthenticated Arbitrary File Upload](CVE-2026-84434_wordpress-gravity-forms-plugin-3-1-0-4-unauthenticated-arbitrary-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-09-21 | CVE-2026-85688 | [CVE-2026-85688: TEN Framework - Arbitrary File Read & Write](CVE-2026-85688_ten-framework-arbitrary-file-read-write.md) | 高危 | - | - | ✅ |
-| 2026-09-21 | CVE-2026-86218 | [CVE-2026-86218: N-able N-central <2026.3.1.14 - Pre-Authentication Remote Code Execution](CVE-2026-86218_n-able-n-central-2026-3-1-14-pre-authentication-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-09-21 | CVE-2026-9103 | [CVE-2026-9103: Langflow OSS - Superuser Token Issuance](CVE-2026-9103_langflow-oss-superuser-token-issuance.md) | 高危 | - | - | ✅ |
-| 2026-09-21 | - | [http-etcd-unauthenticated-api-v3: etcd v3 Unauthenticated API](2026_http-etcd-unauthenticated-api-v3-etcd-v3-unauthenticated-api.md) | 高危 | - | - | ✅ |
-| 2026-09-21 | - | [http-etcd-unauthenticated-raft: etcd RAFT Unauthenticated API](2026_http-etcd-unauthenticated-raft-etcd-raft-unauthenticated-api.md) | 高危 | - | - | ✅ |
-| 2026-09-21 | - | [wordpress-click2shell: WordPress Click2Shell Theme Preview Selector Injection](2026_wordpress-click2shell-wordpress-click2shell-theme-preview-selector-injection.md) | 高危 | - | - | ✅ |
-| 2026-09-23 | CVE-2026-49060 | [CVE-2026-49060: Hippoo Mobile App for WooCommerce - Broken Access Control](CVE-2026-49060_hippoo-mobile-app-for-woocommerce-broken-access-control.md) | 高危 | - | - | ✅ |
-| 2026-09-23 | CVE-2026-58467 | [CVE-2026-58467: Cockpit CMS <= 2.14.0 - Path Traversal / Local File Inclusion](CVE-2026-58467_cockpit-cms-2-14-0-path-traversal-local-file-inclusion.md) | 高危 | - | - | ✅ |
-| 2026-09-23 | CVE-2026-6639 | [CVE-2026-6639: AI Copilot Content Generator <=1.4.6 - Unauthenticated Task Data Exposure](CVE-2026-6639_ai-copilot-content-generator-1-4-6-unauthenticated-task-data-exposure.md) | 高危 | - | - | ✅ |
-| 2026-09-23 | CVE-2026-80099 | [CVE-2026-80099: Newfold WordPress Plugins - Unauthenticated Admin Bypass via Empty HMAC Secret](CVE-2026-80099_newfold-wordpress-plugins-unauthenticated-admin-bypass-via-empty-hmac-secret.md) | 高危 | - | - | ✅ |
+| 2026-09-21 | CVE-2026-55549 | [CVE-2026-55549: Yamcs <=5.8.6 - Cross-Site Scripting](CVE-2026-55549_yamcs-5-8-6-cross-site-scripting.md) | 中危 | - | yamcs | ✅ |
+| 2026-09-21 | CVE-2026-69085 | [CVE-2026-69085: SiYuan <=3.7.2 - SQL Injection](CVE-2026-69085_siyuan-3-7-2-sql-injection.md) | 高危 | - | siyuan | ✅ |
+| 2026-09-21 | CVE-2026-82456 | [CVE-2026-82456: argocd-mcp 0.8.0 - Unauthenticated MCP Session and Tool Access](CVE-2026-82456_argocd-mcp-0-8-0-unauthenticated-mcp-session-and-tool-access.md) | 高危 | - | mcp-for-argocd | ✅ |
+| 2026-09-21 | CVE-2026-84434 | [CVE-2026-84434: WordPress Gravity Forms Plugin <=3.1.0.4 - Unauthenticated Arbitrary File Upload](CVE-2026-84434_wordpress-gravity-forms-plugin-3-1-0-4-unauthenticated-arbitrary-file-upload.md) | 高危 | - | gravityforms | ✅ |
+| 2026-09-21 | CVE-2026-85688 | [CVE-2026-85688: TEN Framework - Arbitrary File Read & Write](CVE-2026-85688_ten-framework-arbitrary-file-read-write.md) | 高危 | - | ten-framework | ✅ |
+| 2026-09-21 | CVE-2026-86218 | [CVE-2026-86218: N-able N-central <2026.3.1.14 - Pre-Authentication Remote Code Execution](CVE-2026-86218_n-able-n-central-2026-3-1-14-pre-authentication-remote-code-execution.md) | 高危 | - | n-central | ✅ |
+| 2026-09-21 | CVE-2026-9103 | [CVE-2026-9103: Langflow OSS - Superuser Token Issuance](CVE-2026-9103_langflow-oss-superuser-token-issuance.md) | 高危 | - | langflow | ✅ |
+| 2026-09-21 | - | [http-etcd-unauthenticated-api-v3: etcd v3 Unauthenticated API](2026_http-etcd-unauthenticated-api-v3-etcd-v3-unauthenticated-api.md) | 高危 | - | etcd | ✅ |
+| 2026-09-21 | - | [http-etcd-unauthenticated-raft: etcd RAFT Unauthenticated API](2026_http-etcd-unauthenticated-raft-etcd-raft-unauthenticated-api.md) | 高危 | - | etcd | ✅ |
+| 2026-09-21 | - | [wordpress-click2shell: WordPress Click2Shell Theme Preview Selector Injection](2026_wordpress-click2shell-wordpress-click2shell-theme-preview-selector-injection.md) | 高危 | - | wordpress | ✅ |
+| 2026-09-23 | CVE-2026-49060 | [CVE-2026-49060: Hippoo Mobile App for WooCommerce - Broken Access Control](CVE-2026-49060_hippoo-mobile-app-for-woocommerce-broken-access-control.md) | 高危 | - | hippoo | ✅ |
+| 2026-09-23 | CVE-2026-58467 | [CVE-2026-58467: Cockpit CMS <= 2.14.0 - Path Traversal / Local File Inclusion](CVE-2026-58467_cockpit-cms-2-14-0-path-traversal-local-file-inclusion.md) | 高危 | - | cockpit | ✅ |
+| 2026-09-23 | CVE-2026-6639 | [CVE-2026-6639: AI Copilot Content Generator <=1.4.6 - Unauthenticated Task Data Exposure](CVE-2026-6639_ai-copilot-content-generator-1-4-6-unauthenticated-task-data-exposure.md) | 高危 | - | ai-copilot-content-generator | ✅ |
+| 2026-09-23 | CVE-2026-80099 | [CVE-2026-80099: Newfold WordPress Plugins - Unauthenticated Admin Bypass via Empty HMAC Secret](CVE-2026-80099_newfold-wordpress-plugins-unauthenticated-admin-bypass-via-empty-hmac-secret.md) | 高危 | - | wp-module-data,bluehost-wordpress-plugin,hostgator,wp-plugin-web,crazy-domains | ✅ |
 | 2026-09-23 | - | [oidc-signing-alg-none-supported: OpenID Connect - Unsigned (alg none) ID Token Supported](2026_oidc-signing-alg-none-supported-openid-connect-unsigned-alg-none-id-token-supported.md) | 中危 | - | - | ✅ |
-| 2026-09-23 | - | [powerdns-monitor-exposure: PowerDNS Authoritative Server Monitor - Unauthenticated Exposure](2026_powerdns-monitor-exposure-powerdns-authoritative-server-monitor-unauthenticated-exposure.md) | 中危 | - | - | ✅ |
-| 2026-09-23 | - | [qdrant-telemetry-exposure: Qdrant - Telemetry Exposure](2026_qdrant-telemetry-exposure-qdrant-telemetry-exposure.md) | 中危 | - | - | ✅ |
+| 2026-09-23 | - | [powerdns-monitor-exposure: PowerDNS Authoritative Server Monitor - Unauthenticated Exposure](2026_powerdns-monitor-exposure-powerdns-authoritative-server-monitor-unauthenticated-exposure.md) | 中危 | - | authoritative_server | ✅ |
+| 2026-09-23 | - | [qdrant-telemetry-exposure: Qdrant - Telemetry Exposure](2026_qdrant-telemetry-exposure-qdrant-telemetry-exposure.md) | 中危 | - | qdrant | ✅ |
 | 2026-09-23 | - | [全景軟體｜CGServiSign - OS Command Injection](2026_全景軟體-cgservisign-os-command-injection.md) | 高危 | - | - | — |
 | 2026-09-23 | - | [关于NC系统的文件控制台SQL注入漏洞的安全通告](2026_关于nc系统的文件控制台sql注入漏洞的安全通告.md) | 高危 | - | - | — |
 | 2026-09-23 15:10:34 | - | [统信桌面操作系统任意文件写入漏洞](2026_统信桌面操作系统任意文件写入漏洞.md) | 高危 | 文件写入 | - | — |
@@ -2215,13 +2215,13 @@
 | 2026-09-24 | - | [浪潮GS7前台SQL注入漏洞](2026_浪潮gs7前台sql注入漏洞.md) | 高危 | SQL注入 | - | — |
 | 2026-09-24 | - | [致远互联分析云 DownloadFile 接口存在任意文件读取漏洞](2026_致远互联分析云-downloadfile-接口存在任意文件读取漏洞.md) | 高危 | 任意文件读取 | 致远互联分析云 | — |
 | 2026-09-24 | - | [融易網路｜GPM LIGHT - Sensitive Data Exposure](2026_融易網路-gpm-light-sensitive-data-exposure.md) | 高危 | - | - | — |
-| 2026-09-28 | CVE-2026-12227 | [CVE-2026-12227: Visual Composer <= 45.16.0 - Unauthenticated LFI](CVE-2026-12227_visual-composer-45-16-0-unauthenticated-lfi.md) | 高危 | - | - | ✅ |
-| 2026-09-28 | CVE-2026-25703 | [CVE-2026-25703: NeuVector - Information Disclosure](CVE-2026-25703_neuvector-information-disclosure.md) | 高危 | - | - | ✅ |
+| 2026-09-28 | CVE-2026-12227 | [CVE-2026-12227: Visual Composer <= 45.16.0 - Unauthenticated LFI](CVE-2026-12227_visual-composer-45-16-0-unauthenticated-lfi.md) | 高危 | - | visualcomposer | ✅ |
+| 2026-09-28 | CVE-2026-25703 | [CVE-2026-25703: NeuVector - Information Disclosure](CVE-2026-25703_neuvector-information-disclosure.md) | 高危 | - | neuvector-manager | ✅ |
 | 2026-09-28 | CVE-2026-56681 | [CVE-2026-56681: 9router <=0.5.4 - Authentication Bypass](CVE-2026-56681_9router-0-5-4-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-09-28 | CVE-2026-61560 | [CVE-2026-61560: GitLab MCP Server < 2.1.27 - Unauthenticated SSE Transport Access](CVE-2026-61560_gitlab-mcp-server-2-1-27-unauthenticated-sse-transport-access.md) | 高危 | - | - | ✅ |
-| 2026-09-28 | CVE-2026-87902 | [CVE-2026-87902: WordPress Core - PHP Template Path Traversal](CVE-2026-87902_wordpress-core-php-template-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-09-28 | CVE-2026-89013 | [CVE-2026-89013: Dolibarr < 24.0.0 - Authorization Bypass via hashp Parameter](CVE-2026-89013_dolibarr-24-0-0-authorization-bypass-via-hashp-parameter.md) | 高危 | - | - | ✅ |
-| 2026-09-28 | CVE-2026-89063 | [CVE-2026-89063: Bookly <=28.1 - IDOR Unauthenticated Sensitive Data Access](CVE-2026-89063_bookly-28-1-idor-unauthenticated-sensitive-data-access.md) | 高危 | - | - | ✅ |
+| 2026-09-28 | CVE-2026-61560 | [CVE-2026-61560: GitLab MCP Server < 2.1.27 - Unauthenticated SSE Transport Access](CVE-2026-61560_gitlab-mcp-server-2-1-27-unauthenticated-sse-transport-access.md) | 高危 | - | gitlab-mcp | ✅ |
+| 2026-09-28 | CVE-2026-87902 | [CVE-2026-87902: WordPress Core - PHP Template Path Traversal](CVE-2026-87902_wordpress-core-php-template-path-traversal.md) | 高危 | - | wordpress | ✅ |
+| 2026-09-28 | CVE-2026-89013 | [CVE-2026-89013: Dolibarr < 24.0.0 - Authorization Bypass via hashp Parameter](CVE-2026-89013_dolibarr-24-0-0-authorization-bypass-via-hashp-parameter.md) | 高危 | - | dolibarr | ✅ |
+| 2026-09-28 | CVE-2026-89063 | [CVE-2026-89063: Bookly <=28.1 - IDOR Unauthenticated Sensitive Data Access](CVE-2026-89063_bookly-28-1-idor-unauthenticated-sensitive-data-access.md) | 高危 | - | bookly-responsive-appointment-booking-tool | ✅ |
 | 2026-09-28 | - | [mcp-streamable-http-exposure: MCP Streamable HTTP Server - Unauthenticated Initialize](2026_mcp-streamable-http-exposure-mcp-streamable-http-server-unauthenticated-initialize.md) | - | - | - | ✅ |
 | 2026-09-29 | - | [Apache Cocoon /xmlui/themes/Mirage2 目录遍历漏洞](2026_apache-cocoon-xmlui-themes-mirage2-目录遍历漏洞.md) | 中危 | 目录遍历 | - | ✅ |
 | 2026-09-29 | CVE-2026-78166 | [Apache Kafka UI /smartfilters/testexecutions 代码执行漏洞（CVE-2026-78166）](CVE-2026-78166_apache-kafka-ui-smartfilters-testexecutions-代码执行漏洞-cve-2026-78166.md) | 严重 | 代码执行 | - | — |
@@ -2241,15 +2241,15 @@
 | 2026-10-05 | - | [月子会所ERP管理云平台GetData.ashx clientid参数存在SQL注入漏洞](2026_月子会所erp管理云平台getdata-ashx-clientid参数存在sql注入漏洞.md) | 高危 | SQL注入 | - | — |
 | 2026-10-07 | - | [月子会所ERP管理云平台存在任意文件读取漏洞](2026_月子会所erp管理云平台存在任意文件读取漏洞.md) | 高危 | 任意文件读取 | - | — |
 | 2026-10-07 | - | [畅捷通 T+ GetAnonymousTPlusToken 接口SQL注入漏洞](2026_畅捷通-t-getanonymoustplustoken-接口sql注入漏洞.md) | 高危 | - | - | — |
-| 2026-10-08 | CVE-2026-0692 | [CVE-2026-0692: BlueSnap Payment Gateway for WooCommerce <=3.4.0 - IPN Authorization Bypass](CVE-2026-0692_bluesnap-payment-gateway-for-woocommerce-3-4-0-ipn-authorization-bypass.md) | 高危 | - | - | ✅ |
-| 2026-10-08 | CVE-2026-10818 | [CVE-2026-10818: WPForms Pro <= 1.10.1.1 - Unauthenticated Arbitrary File Upload](CVE-2026-10818_wpforms-pro-1-10-1-1-unauthenticated-arbitrary-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-10-08 | CVE-2026-21589 | [CVE-2026-21589: Atlassian Jira/Confluence/Bitbucket - Pre-Auth Arbitrary File Read](CVE-2026-21589_atlassian-jira-confluence-bitbucket-pre-auth-arbitrary-file-read.md) | 高危 | - | - | ✅ |
+| 2026-10-08 | CVE-2026-0692 | [CVE-2026-0692: BlueSnap Payment Gateway for WooCommerce <=3.4.0 - IPN Authorization Bypass](CVE-2026-0692_bluesnap-payment-gateway-for-woocommerce-3-4-0-ipn-authorization-bypass.md) | 高危 | - | bluesnap-payment-gateway-for-woocommerce | ✅ |
+| 2026-10-08 | CVE-2026-10818 | [CVE-2026-10818: WPForms Pro <= 1.10.1.1 - Unauthenticated Arbitrary File Upload](CVE-2026-10818_wpforms-pro-1-10-1-1-unauthenticated-arbitrary-file-upload.md) | 高危 | - | wpforms | ✅ |
+| 2026-10-08 | CVE-2026-21589 | [CVE-2026-21589: Atlassian Jira/Confluence/Bitbucket - Pre-Auth Arbitrary File Read](CVE-2026-21589_atlassian-jira-confluence-bitbucket-pre-auth-arbitrary-file-read.md) | 高危 | - | jira,confluence,bitbucket | ✅ |
 | 2026-10-08 | CVE-2026-26216 | [CVE-2026-26216: Crawl4AI < 0.8.0 - Unauthenticated Remote Code Execution via Hooks Parameter](CVE-2026-26216_crawl4ai-0-8-0-unauthenticated-remote-code-execution-via-hooks-parameter.md) | 高危 | - | - | ✅ |
-| 2026-10-08 | CVE-2026-29058 | [CVE-2026-29058: WWBN AVideo Encoder < 7.0 - Unauthenticated OS Command Injection](CVE-2026-29058_wwbn-avideo-encoder-7-0-unauthenticated-os-command-injection.md) | 高危 | - | - | ✅ |
-| 2026-10-08 | CVE-2026-40281 | [CVE-2026-40281: Gotenberg <= 8.30.1 - Remote Code Execution](CVE-2026-40281_gotenberg-8-30-1-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-10-08 | CVE-2026-49468 | [CVE-2026-49468: LiteLLM Proxy < 1.84.0 - Host Header Authentication Bypass](CVE-2026-49468_litellm-proxy-1-84-0-host-header-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-10-08 | CVE-2026-55552 | [CVE-2026-55552: Yamcs <=5.11.12 - Arbitrary File Read](CVE-2026-55552_yamcs-5-11-12-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-10-08 | CVE-2026-86242 | [CVE-2026-86242: Bifrost < 1.6.3 - Unauthenticated Remote Plugin URL Fetch](CVE-2026-86242_bifrost-1-6-3-unauthenticated-remote-plugin-url-fetch.md) | 高危 | - | - | ✅ |
+| 2026-10-08 | CVE-2026-29058 | [CVE-2026-29058: WWBN AVideo Encoder < 7.0 - Unauthenticated OS Command Injection](CVE-2026-29058_wwbn-avideo-encoder-7-0-unauthenticated-os-command-injection.md) | 高危 | - | avideo | ✅ |
+| 2026-10-08 | CVE-2026-40281 | [CVE-2026-40281: Gotenberg <= 8.30.1 - Remote Code Execution](CVE-2026-40281_gotenberg-8-30-1-remote-code-execution.md) | 高危 | - | gotenberg | ✅ |
+| 2026-10-08 | CVE-2026-49468 | [CVE-2026-49468: LiteLLM Proxy < 1.84.0 - Host Header Authentication Bypass](CVE-2026-49468_litellm-proxy-1-84-0-host-header-authentication-bypass.md) | 高危 | - | litellm | ✅ |
+| 2026-10-08 | CVE-2026-55552 | [CVE-2026-55552: Yamcs <=5.11.12 - Arbitrary File Read](CVE-2026-55552_yamcs-5-11-12-arbitrary-file-read.md) | 高危 | - | yamcs | ✅ |
+| 2026-10-08 | CVE-2026-86242 | [CVE-2026-86242: Bifrost < 1.6.3 - Unauthenticated Remote Plugin URL Fetch](CVE-2026-86242_bifrost-1-6-3-unauthenticated-remote-plugin-url-fetch.md) | 高危 | - | bifrost | ✅ |
 | 2026-10-08 | - | [serverless-framework-config-exposure: Serverless Framework - Configuration Exposure](2026_serverless-framework-config-exposure-serverless-framework-configuration-exposure.md) | 中危 | - | - | ✅ |
 | 2026-10-08 | - | [terraform-tfstate-exposure: Terraform State - File Exposure](2026_terraform-tfstate-exposure-terraform-state-file-exposure.md) | 高危 | - | - | ✅ |
 | 2026-10-08 | - | [terraformrc-credentials-exposure: Terraform CLI Configuration - Credentials Exposure](2026_terraformrc-credentials-exposure-terraform-cli-configuration-credentials-exposure.md) | 高危 | - | - | ✅ |
@@ -2269,31 +2269,31 @@
 | 2026-10-14 | - | [北京神州视翰科技有限公司多媒体综合业务显示系统存在信息泄露漏洞](2026_北京神州视翰科技有限公司多媒体综合业务显示系统存在信息泄露漏洞.md) | 中危 | 信息泄漏 | - | — |
 | 2026-10-14 | - | [台灣智園｜Tronclass - 存在3個漏洞](2026_台灣智園-tronclass-存在3個漏洞.md) | 高危 | - | - | — |
 | 2026-10-14 | CVE-2026-16723 | [安全预警｜BiuTrap 捕获针对 JumpServer 的大规模窃密攻击](CVE-2026-16723_安全预警-biutrap-捕获针对-jumpserver-的大规模窃密攻击.md) | 严重 | 反序列化 | JumpServer | — |
-| 2026-10-15 | CVE-2026-104935 | [CVE-2026-104935: Ivanti Connect Secure <= 22.8R2.4 - Authentication Bypass via X-DSCGI-PATH Header](CVE-2026-104935_ivanti-connect-secure-22-8r2-4-authentication-bypass-via-x-dscgi-path-header.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-12609 | [CVE-2026-12609: Eclipse Theia - Unauthenticated Path Traversal](CVE-2026-12609_eclipse-theia-unauthenticated-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-12741 | [CVE-2026-12741: WP Fast Total Search <= 1.80.280 - Unauthenticated Time-Based Blind SQL Injection](CVE-2026-12741_wp-fast-total-search-1-80-280-unauthenticated-time-based-blind-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-26077 | [CVE-2026-26077: Discourse - Unauthenticated Mailpace Webhook Bounce-Score Forgery](CVE-2026-26077_discourse-unauthenticated-mailpace-webhook-bounce-score-forgery.md) | 中危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-27604 | [CVE-2026-27604: FOSSBilling 0.5.4-0.7.x - Unauthenticated System API Role Authorization Bypass](CVE-2026-27604_fossbilling-0-5-4-0-7-x-unauthenticated-system-api-role-authorization-bypass.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-27934 | [CVE-2026-27934: Discourse < 2026.1.2/2026.2.1/2026.3.0-latest.1 - Unauthenticated Private User Action Disclosure](CVE-2026-27934_discourse-2026-1-2-2026-2-1-2026-3-0-latest-1-unauthenticated-private-user-action-disclosu.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-33425 | [CVE-2026-33425: Discourse - Private Group Membership Inference via exclude_groups](CVE-2026-33425_discourse-private-group-membership-inference-via-exclude-groups.md) | 中危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-54617 | [CVE-2026-54617: GravitLauncher LaunchServer <=5.7.11 - Unauthenticated Path Traversal to Arbitrary File Read](CVE-2026-54617_gravitlauncher-launchserver-5-7-11-unauthenticated-path-traversal-to-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-63358 | [CVE-2026-63358: FileGator < 7.14.2 - Privilege Escalation](CVE-2026-63358_filegator-7-14-2-privilege-escalation.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-6377 | [CVE-2026-6377: Next4Biz CSM - Arbitrary File Read via DownloadFileHandler](CVE-2026-6377_next4biz-csm-arbitrary-file-read-via-downloadfilehandler.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-69137 | [CVE-2026-69137: SuiteCRM <= 7.15.1, <= 8.10.1 - Authenticated SSRF](CVE-2026-69137_suitecrm-7-15-1-8-10-1-authenticated-ssrf.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-80462 | [CVE-2026-80462: Chef Automate API Gateway - Authentication Bypass](CVE-2026-80462_chef-automate-api-gateway-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-8089 | [CVE-2026-8089: WordPress weMail < 2.1.3 - Cross-Site Scripting](CVE-2026-8089_wordpress-wemail-2-1-3-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-90898 | [CVE-2026-90898: Bifrost < 2.1.0 - Unauthenticated MCP Stdio Command Execution](CVE-2026-90898_bifrost-2-1-0-unauthenticated-mcp-stdio-command-execution.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-91136 | [CVE-2026-91136: Divi Plus <= 2.4.0 - Unauthenticated Arbitrary File Read](CVE-2026-91136_divi-plus-2-4-0-unauthenticated-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-93616 | [CVE-2026-93616: Check Point Security Management - Unauthenticated Directory Traversal to RCE](CVE-2026-93616_check-point-security-management-unauthenticated-directory-traversal-to-rce.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-93674 | [CVE-2026-93674: Langflow OSS <=1.12.2 - Unauthenticated RCE via Import Code Execution](CVE-2026-93674_langflow-oss-1-12-2-unauthenticated-rce-via-import-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2026-9833 | [CVE-2026-9833: WordPress Tag Groups < 2.2.0 - Reflected Cross-Site Scripting](CVE-2026-9833_wordpress-tag-groups-2-2-0-reflected-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | - | [apache-skywalking-default-login: Apache SkyWalking Horizon UI - Default Login](2026_apache-skywalking-default-login-apache-skywalking-horizon-ui-default-login.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | - | [apache-skywalking-horizon-ui-config: Apache SkyWalking Horizon UI - Config Exposure](2026_apache-skywalking-horizon-ui-config-apache-skywalking-horizon-ui-config-exposure.md) | 低危 | - | - | ✅ |
-| 2026-10-15 | - | [caldera-default-login: MITRE Caldera - Default Login](2026_caldera-default-login-mitre-caldera-default-login.md) | 高危 | - | - | ✅ |
+| 2026-10-15 | CVE-2026-104935 | [CVE-2026-104935: Ivanti Connect Secure <= 22.8R2.4 - Authentication Bypass via X-DSCGI-PATH Header](CVE-2026-104935_ivanti-connect-secure-22-8r2-4-authentication-bypass-via-x-dscgi-path-header.md) | 高危 | - | connect_secure | ✅ |
+| 2026-10-15 | CVE-2026-12609 | [CVE-2026-12609: Eclipse Theia - Unauthenticated Path Traversal](CVE-2026-12609_eclipse-theia-unauthenticated-path-traversal.md) | 高危 | - | theia | ✅ |
+| 2026-10-15 | CVE-2026-12741 | [CVE-2026-12741: WP Fast Total Search <= 1.80.280 - Unauthenticated Time-Based Blind SQL Injection](CVE-2026-12741_wp-fast-total-search-1-80-280-unauthenticated-time-based-blind-sql-injection.md) | 高危 | - | wp_fast_total_search | ✅ |
+| 2026-10-15 | CVE-2026-26077 | [CVE-2026-26077: Discourse - Unauthenticated Mailpace Webhook Bounce-Score Forgery](CVE-2026-26077_discourse-unauthenticated-mailpace-webhook-bounce-score-forgery.md) | 中危 | - | discourse | ✅ |
+| 2026-10-15 | CVE-2026-27604 | [CVE-2026-27604: FOSSBilling 0.5.4-0.7.x - Unauthenticated System API Role Authorization Bypass](CVE-2026-27604_fossbilling-0-5-4-0-7-x-unauthenticated-system-api-role-authorization-bypass.md) | 高危 | - | fossbilling | ✅ |
+| 2026-10-15 | CVE-2026-27934 | [CVE-2026-27934: Discourse < 2026.1.2/2026.2.1/2026.3.0-latest.1 - Unauthenticated Private User Action Disclosure](CVE-2026-27934_discourse-2026-1-2-2026-2-1-2026-3-0-latest-1-unauthenticated-private-user-action-disclosu.md) | 高危 | - | discourse | ✅ |
+| 2026-10-15 | CVE-2026-33425 | [CVE-2026-33425: Discourse - Private Group Membership Inference via exclude_groups](CVE-2026-33425_discourse-private-group-membership-inference-via-exclude-groups.md) | 中危 | - | discourse | ✅ |
+| 2026-10-15 | CVE-2026-54617 | [CVE-2026-54617: GravitLauncher LaunchServer <=5.7.11 - Unauthenticated Path Traversal to Arbitrary File Read](CVE-2026-54617_gravitlauncher-launchserver-5-7-11-unauthenticated-path-traversal-to-arbitrary-file-read.md) | 高危 | - | launchserver | ✅ |
+| 2026-10-15 | CVE-2026-63358 | [CVE-2026-63358: FileGator < 7.14.2 - Privilege Escalation](CVE-2026-63358_filegator-7-14-2-privilege-escalation.md) | 高危 | - | filegator | ✅ |
+| 2026-10-15 | CVE-2026-6377 | [CVE-2026-6377: Next4Biz CSM - Arbitrary File Read via DownloadFileHandler](CVE-2026-6377_next4biz-csm-arbitrary-file-read-via-downloadfilehandler.md) | 高危 | - | csm | ✅ |
+| 2026-10-15 | CVE-2026-69137 | [CVE-2026-69137: SuiteCRM <= 7.15.1, <= 8.10.1 - Authenticated SSRF](CVE-2026-69137_suitecrm-7-15-1-8-10-1-authenticated-ssrf.md) | 高危 | - | suitecrm | ✅ |
+| 2026-10-15 | CVE-2026-80462 | [CVE-2026-80462: Chef Automate API Gateway - Authentication Bypass](CVE-2026-80462_chef-automate-api-gateway-authentication-bypass.md) | 高危 | - | chef_automate | ✅ |
+| 2026-10-15 | CVE-2026-8089 | [CVE-2026-8089: WordPress weMail < 2.1.3 - Cross-Site Scripting](CVE-2026-8089_wordpress-wemail-2-1-3-cross-site-scripting.md) | 高危 | - | weMail | ✅ |
+| 2026-10-15 | CVE-2026-90898 | [CVE-2026-90898: Bifrost < 2.1.0 - Unauthenticated MCP Stdio Command Execution](CVE-2026-90898_bifrost-2-1-0-unauthenticated-mcp-stdio-command-execution.md) | 高危 | - | bifrost | ✅ |
+| 2026-10-15 | CVE-2026-91136 | [CVE-2026-91136: Divi Plus <= 2.4.0 - Unauthenticated Arbitrary File Read](CVE-2026-91136_divi-plus-2-4-0-unauthenticated-arbitrary-file-read.md) | 高危 | - | divi_plus | ✅ |
+| 2026-10-15 | CVE-2026-93616 | [CVE-2026-93616: Check Point Security Management - Unauthenticated Directory Traversal to RCE](CVE-2026-93616_check-point-security-management-unauthenticated-directory-traversal-to-rce.md) | 高危 | - | quantum_security_management | ✅ |
+| 2026-10-15 | CVE-2026-93674 | [CVE-2026-93674: Langflow OSS <=1.12.2 - Unauthenticated RCE via Import Code Execution](CVE-2026-93674_langflow-oss-1-12-2-unauthenticated-rce-via-import-code-execution.md) | 高危 | - | langflow | ✅ |
+| 2026-10-15 | CVE-2026-9833 | [CVE-2026-9833: WordPress Tag Groups < 2.2.0 - Reflected Cross-Site Scripting](CVE-2026-9833_wordpress-tag-groups-2-2-0-reflected-cross-site-scripting.md) | 高危 | - | tag-groups | ✅ |
+| 2026-10-15 | - | [apache-skywalking-default-login: Apache SkyWalking Horizon UI - Default Login](2026_apache-skywalking-default-login-apache-skywalking-horizon-ui-default-login.md) | 高危 | - | skywalking | ✅ |
+| 2026-10-15 | - | [apache-skywalking-horizon-ui-config: Apache SkyWalking Horizon UI - Config Exposure](2026_apache-skywalking-horizon-ui-config-apache-skywalking-horizon-ui-config-exposure.md) | 低危 | - | skywalking-horizon-ui | ✅ |
+| 2026-10-15 | - | [caldera-default-login: MITRE Caldera - Default Login](2026_caldera-default-login-mitre-caldera-default-login.md) | 高危 | - | caldera | ✅ |
 | 2026-10-16 | - | [清宁智能科技石家庄有限公司实验室信息管理系统download 接口存在任意文件读取漏洞](2026_清宁智能科技石家庄有限公司实验室信息管理系统download-接口存在任意文件读取漏洞.md) | 中危 | 任意文件读取 | - | — |
-| 2026-10-17 | CVE-2026-108578 | [CVE-2026-108578: Neterbit NW-431F - Unauthenticated SMS Disclosure](CVE-2026-108578_neterbit-nw-431f-unauthenticated-sms-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-10-17 | CVE-2026-18143 | [CVE-2026-18143: Request Quote for WooCommerce <= 2.9.2 - Unauthenticated Arbitrary File Upload](CVE-2026-18143_request-quote-for-woocommerce-2-9-2-unauthenticated-arbitrary-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-10-17 | CVE-2026-76268 | [CVE-2026-76268: Splunk Enterprise Patroni REST API - Missing Authentication RCE](CVE-2026-76268_splunk-enterprise-patroni-rest-api-missing-authentication-rce.md) | 高危 | - | - | ✅ |
+| 2026-10-17 | CVE-2026-108578 | [CVE-2026-108578: Neterbit NW-431F - Unauthenticated SMS Disclosure](CVE-2026-108578_neterbit-nw-431f-unauthenticated-sms-disclosure.md) | 中危 | - | nw-431f | ✅ |
+| 2026-10-17 | CVE-2026-18143 | [CVE-2026-18143: Request Quote for WooCommerce <= 2.9.2 - Unauthenticated Arbitrary File Upload](CVE-2026-18143_request-quote-for-woocommerce-2-9-2-unauthenticated-arbitrary-file-upload.md) | 高危 | - | woocommerce-request-a-quote | ✅ |
+| 2026-10-17 | CVE-2026-76268 | [CVE-2026-76268: Splunk Enterprise Patroni REST API - Missing Authentication RCE](CVE-2026-76268_splunk-enterprise-patroni-rest-api-missing-authentication-rce.md) | 高危 | - | splunk_enterprise | ✅ |
 | 2026-10-19 | - | [YouDianCMS-前台Cookie点存在SQL注入漏洞](2026_youdiancms-前台cookie点存在sql注入漏洞.md) | 高危 | SQL注入 | - | — |
 | 2026-10-20 | - | [亞璿資訊｜BA-Workflow 工作流程表單平台 - 存在3個漏洞](2026_亞璿資訊-ba-workflow-工作流程表單平台-存在3個漏洞.md) | 高危 | - | - | — |
 | 2026-10-20 | - | [凱發科技｜WebITR - Insecure Deserialization](2026_凱發科技-webitr-insecure-deserialization.md) | 高危 | - | - | — |
@@ -2360,130 +2360,130 @@
 | 2026-11-06 | - | [关于NC系统的xml注入漏洞的安全通告](2026_关于nc系统的xml注入漏洞的安全通告.md) | 高危 | - | - | — |
 | 2026-11-06 | CVE-2026-58115 | [西门子 SIMATIC IoT2050 /flows 未授权访问漏洞（CVE-2026-58115）](CVE-2026-58115_西门子-simatic-iot2050-flows-未授权访问漏洞-cve-2026-58115.md) | 严重 | 未授权访问,热点 | - | — |
 | 2026-11-08 | - | [智跃人力资源管理系统send_message.ashx SQL注入漏洞](2026_智跃人力资源管理系统send-message-ashx-sql注入漏洞.md) | 高危 | SQL注入 | - | — |
-| 2026-11-09 | CVE-2026-102764 | [CVE-2026-102764: BeyondTrust Remote Support <= 26.2.3 - Origin Validation File Upload](CVE-2026-102764_beyondtrust-remote-support-26-2-3-origin-validation-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-102782 | [CVE-2026-102782: OrdaSoft Simple Membership < 7.4.0 - SQL Injection](CVE-2026-102782_ordasoft-simple-membership-7-4-0-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-102878 | [CVE-2026-102878: mcp-chrome-bridge (hangwin/mcp-chrome) <= 1.0.31 - CORS Origin Bypass (CSWSH)](CVE-2026-102878_mcp-chrome-bridge-hangwin-mcp-chrome-1-0-31-cors-origin-bypass-cswsh.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-103956 | [CVE-2026-103956: Loom for AWS < 1.6.1 - Unauthenticated Super-Admin Access](CVE-2026-103956_loom-for-aws-1-6-1-unauthenticated-super-admin-access.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-104736 | [CVE-2026-104736: LearnPress <= 4.4.9.1 - PHP Object Injection](CVE-2026-104736_learnpress-4-4-9-1-php-object-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-105133 | [CVE-2026-105133: AhsayCBS - JSON API Authentication Bypass](CVE-2026-105133_ahsaycbs-json-api-authentication-bypass.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-105134 | [CVE-2026-105134: AhsayCBS <= 10.3.4 - Unauthenticated RCE](CVE-2026-105134_ahsaycbs-10-3-4-unauthenticated-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-10525 | [CVE-2026-10525: NEX-Forms Express WP Form Builder < 9.2.3 - Unauthenticated Stored XSS](CVE-2026-10525_nex-forms-express-wp-form-builder-9-2-3-unauthenticated-stored-xss.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-105740 | [CVE-2026-105740: Langflow 1.8.3 and 1.9.0 - Authenticated MCP Stdio Command Execution](CVE-2026-105740_langflow-1-8-3-and-1-9-0-authenticated-mcp-stdio-command-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-108123 | [CVE-2026-108123: WP Booking System <= 2.1.0.3 - Unauthenticated Email Log Disclosure](CVE-2026-108123_wp-booking-system-2-1-0-3-unauthenticated-email-log-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-109618 | [CVE-2026-109618: PHP2Shell (CVE-2026-109618/CVE-2026-109619) - Active Crash Detection](CVE-2026-109618_php2shell-cve-2026-109618-cve-2026-109619-active-crash-detection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-109619 | [CVE-2026-109619: PHP 8.2 < 8.2.35, 8.3 < 8.3.36, 8.4 < 8.4.27, 8.5 < 8.5.12 - Use-After-Free Remote Code Execution](CVE-2026-109619_php-8-2-8-2-35-8-3-8-3-36-8-4-8-4-27-8-5-8-5-12-use-after-free-remote-code-execution.md) | 高危 | - | - | ✅ |
+| 2026-11-09 | CVE-2026-102764 | [CVE-2026-102764: BeyondTrust Remote Support <= 26.2.3 - Origin Validation File Upload](CVE-2026-102764_beyondtrust-remote-support-26-2-3-origin-validation-file-upload.md) | 高危 | - | remote_support | ✅ |
+| 2026-11-09 | CVE-2026-102782 | [CVE-2026-102782: OrdaSoft Simple Membership < 7.4.0 - SQL Injection](CVE-2026-102782_ordasoft-simple-membership-7-4-0-sql-injection.md) | 高危 | - | simple_membership | ✅ |
+| 2026-11-09 | CVE-2026-102878 | [CVE-2026-102878: mcp-chrome-bridge (hangwin/mcp-chrome) <= 1.0.31 - CORS Origin Bypass (CSWSH)](CVE-2026-102878_mcp-chrome-bridge-hangwin-mcp-chrome-1-0-31-cors-origin-bypass-cswsh.md) | 高危 | - | mcp-chrome-bridge | ✅ |
+| 2026-11-09 | CVE-2026-103956 | [CVE-2026-103956: Loom for AWS < 1.6.1 - Unauthenticated Super-Admin Access](CVE-2026-103956_loom-for-aws-1-6-1-unauthenticated-super-admin-access.md) | 高危 | - | loom-for-aws | ✅ |
+| 2026-11-09 | CVE-2026-104736 | [CVE-2026-104736: LearnPress <= 4.4.9.1 - PHP Object Injection](CVE-2026-104736_learnpress-4-4-9-1-php-object-injection.md) | 高危 | - | learnpress | ✅ |
+| 2026-11-09 | CVE-2026-105133 | [CVE-2026-105133: AhsayCBS - JSON API Authentication Bypass](CVE-2026-105133_ahsaycbs-json-api-authentication-bypass.md) | 中危 | - | ahsaycbs | ✅ |
+| 2026-11-09 | CVE-2026-105134 | [CVE-2026-105134: AhsayCBS <= 10.3.4 - Unauthenticated RCE](CVE-2026-105134_ahsaycbs-10-3-4-unauthenticated-rce.md) | 高危 | - | ahsaycbs | ✅ |
+| 2026-11-09 | CVE-2026-10525 | [CVE-2026-10525: NEX-Forms Express WP Form Builder < 9.2.3 - Unauthenticated Stored XSS](CVE-2026-10525_nex-forms-express-wp-form-builder-9-2-3-unauthenticated-stored-xss.md) | 高危 | - | nex-forms-express-wp-form-builder | ✅ |
+| 2026-11-09 | CVE-2026-105740 | [CVE-2026-105740: Langflow 1.8.3 and 1.9.0 - Authenticated MCP Stdio Command Execution](CVE-2026-105740_langflow-1-8-3-and-1-9-0-authenticated-mcp-stdio-command-execution.md) | 高危 | - | langflow | ✅ |
+| 2026-11-09 | CVE-2026-108123 | [CVE-2026-108123: WP Booking System <= 2.1.0.3 - Unauthenticated Email Log Disclosure](CVE-2026-108123_wp-booking-system-2-1-0-3-unauthenticated-email-log-disclosure.md) | 高危 | - | wp-booking-system | ✅ |
+| 2026-11-09 | CVE-2026-109618 | [CVE-2026-109618: PHP2Shell (CVE-2026-109618/CVE-2026-109619) - Active Crash Detection](CVE-2026-109618_php2shell-cve-2026-109618-cve-2026-109619-active-crash-detection.md) | 高危 | - | php | ✅ |
+| 2026-11-09 | CVE-2026-109619 | [CVE-2026-109619: PHP 8.2 < 8.2.35, 8.3 < 8.3.36, 8.4 < 8.4.27, 8.5 < 8.5.12 - Use-After-Free Remote Code Execution](CVE-2026-109619_php-8-2-8-2-35-8-3-8-3-36-8-4-8-4-27-8-5-8-5-12-use-after-free-remote-code-execution.md) | 高危 | - | php | ✅ |
 | 2026-11-09 | CVE-2026-110372 | [CVE-2026-110372: WordPress OttoKit Plugin <= 1.1.40 - Unauthenticated Privilege Escalation via connection-denied Token](CVE-2026-110372_wordpress-ottokit-plugin-1-1-40-unauthenticated-privilege-escalation-via-connection-denied.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-110447 | [CVE-2026-110447: Collabora Built-in CODE Server < 26.4.303 - OS Command Injection](CVE-2026-110447_collabora-built-in-code-server-26-4-303-os-command-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-111497 | [CVE-2026-111497: Node.js Brotli Request-Body Integer Overflow (node2shell) - Remote Code Execution](CVE-2026-111497_node-js-brotli-request-body-integer-overflow-node2shell-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-112866 | [CVE-2026-112866: Product Filter by WBW <= 3.4.6 - SQL Injection](CVE-2026-112866_product-filter-by-wbw-3-4-6-sql-injection.md) | 高危 | - | - | ✅ |
+| 2026-11-09 | CVE-2026-110447 | [CVE-2026-110447: Collabora Built-in CODE Server < 26.4.303 - OS Command Injection](CVE-2026-110447_collabora-built-in-code-server-26-4-303-os-command-injection.md) | 高危 | - | richdocumentscode | ✅ |
+| 2026-11-09 | CVE-2026-111497 | [CVE-2026-111497: Node.js Brotli Request-Body Integer Overflow (node2shell) - Remote Code Execution](CVE-2026-111497_node-js-brotli-request-body-integer-overflow-node2shell-remote-code-execution.md) | 高危 | - | node.js | ✅ |
+| 2026-11-09 | CVE-2026-112866 | [CVE-2026-112866: Product Filter by WBW <= 3.4.6 - SQL Injection](CVE-2026-112866_product-filter-by-wbw-3-4-6-sql-injection.md) | 高危 | - | woo-product-filter | ✅ |
 | 2026-11-09 | CVE-2026-114509 | [CVE-2026-114509: Laravel TokenGuard - Authentication Bypass](CVE-2026-114509_laravel-tokenguard-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-115574 | [CVE-2026-115574: Zulip Server 11.0 - 12.1 - Unauthenticated Custom Profile Field Disclosure](CVE-2026-115574_zulip-server-11-0-12-1-unauthenticated-custom-profile-field-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-11565 | [CVE-2026-11565: WordPress Advanced File Manager < 5.4.13 - Arbitrary File Read](CVE-2026-11565_wordpress-advanced-file-manager-5-4-13-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-115886 | [CVE-2026-115886: MLflow <3.17.0 - Unauthenticated SSRF via Third-Party (TruLens) Scorer](CVE-2026-115886_mlflow-3-17-0-unauthenticated-ssrf-via-third-party-trulens-scorer.md) | 中危 | - | - | ✅ |
+| 2026-11-09 | CVE-2026-115574 | [CVE-2026-115574: Zulip Server 11.0 - 12.1 - Unauthenticated Custom Profile Field Disclosure](CVE-2026-115574_zulip-server-11-0-12-1-unauthenticated-custom-profile-field-disclosure.md) | 中危 | - | zulip_server | ✅ |
+| 2026-11-09 | CVE-2026-11565 | [CVE-2026-11565: WordPress Advanced File Manager < 5.4.13 - Arbitrary File Read](CVE-2026-11565_wordpress-advanced-file-manager-5-4-13-arbitrary-file-read.md) | 高危 | - | file-manager-advanced | ✅ |
+| 2026-11-09 | CVE-2026-115886 | [CVE-2026-115886: MLflow <3.17.0 - Unauthenticated SSRF via Third-Party (TruLens) Scorer](CVE-2026-115886_mlflow-3-17-0-unauthenticated-ssrf-via-third-party-trulens-scorer.md) | 中危 | - | mlflow | ✅ |
 | 2026-11-09 | CVE-2026-116006 | [CVE-2026-116006: Ruoyi-Vue-Pro - Unauthenticated Admin Takeover via Predictable SMS Code](CVE-2026-116006_ruoyi-vue-pro-unauthenticated-admin-takeover-via-predictable-sms-code.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-116067 | [CVE-2026-116067: Paisa < 0.7.8 - Unauthenticated Path Traversal](CVE-2026-116067_paisa-0-7-8-unauthenticated-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-116070 | [CVE-2026-116070: Docker-Proxy hubcmdui - Missing Authentication on /api/config](CVE-2026-116070_docker-proxy-hubcmdui-missing-authentication-on-api-config.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-116167 | [CVE-2026-116167: SiYuan 2.9.0-3.8.6 - Unauthenticated XSS via check-auth "to" Parameter](CVE-2026-116167_siyuan-2-9-0-3-8-6-unauthenticated-xss-via-check-auth-to-parameter.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-116205 | [CVE-2026-116205: YesWiki < 4.7.0 - Unauthenticated Server-Side Request Forgery](CVE-2026-116205_yeswiki-4-7-0-unauthenticated-server-side-request-forgery.md) | 高危 | - | - | ✅ |
+| 2026-11-09 | CVE-2026-116067 | [CVE-2026-116067: Paisa < 0.7.8 - Unauthenticated Path Traversal](CVE-2026-116067_paisa-0-7-8-unauthenticated-path-traversal.md) | 高危 | - | paisa | ✅ |
+| 2026-11-09 | CVE-2026-116070 | [CVE-2026-116070: Docker-Proxy hubcmdui - Missing Authentication on /api/config](CVE-2026-116070_docker-proxy-hubcmdui-missing-authentication-on-api-config.md) | 中危 | - | docker-proxy | ✅ |
+| 2026-11-09 | CVE-2026-116167 | [CVE-2026-116167: SiYuan 2.9.0-3.8.6 - Unauthenticated XSS via check-auth "to" Parameter](CVE-2026-116167_siyuan-2-9-0-3-8-6-unauthenticated-xss-via-check-auth-to-parameter.md) | 高危 | - | siyuan | ✅ |
+| 2026-11-09 | CVE-2026-116205 | [CVE-2026-116205: YesWiki < 4.7.0 - Unauthenticated Server-Side Request Forgery](CVE-2026-116205_yeswiki-4-7-0-unauthenticated-server-side-request-forgery.md) | 高危 | - | yeswiki | ✅ |
 | 2026-11-09 | CVE-2026-116366 | [CVE-2026-116366: ClickHouse Server - Brotli v1.2.0 Decoder DoS/OOB-Write](CVE-2026-116366_clickhouse-server-brotli-v1-2-0-decoder-dos-oob-write.md) | 高危 | - | - | ✅ |
 | 2026-11-09 | CVE-2026-116485 | [CVE-2026-116485: danmu_api - Unauthenticated Access to Admin API via Default Token](CVE-2026-116485_danmu-api-unauthenticated-access-to-admin-api-via-default-token.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-116548 | [CVE-2026-116548: VikRentCar <= 1.4.10 - Cross-Site Scripting](CVE-2026-116548_vikrentcar-1-4-10-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-116606 | [CVE-2026-116606: Barracuda Email Security Gateway - Authentication Bypass](CVE-2026-116606_barracuda-email-security-gateway-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-116690 | [CVE-2026-116690: MLflow 3.10.0-3.16.1 - Arbitrary File Read](CVE-2026-116690_mlflow-3-10-0-3-16-1-arbitrary-file-read.md) | 高危 | - | - | ✅ |
+| 2026-11-09 | CVE-2026-116548 | [CVE-2026-116548: VikRentCar <= 1.4.10 - Cross-Site Scripting](CVE-2026-116548_vikrentcar-1-4-10-cross-site-scripting.md) | 高危 | - | vikrentcar | ✅ |
+| 2026-11-09 | CVE-2026-116606 | [CVE-2026-116606: Barracuda Email Security Gateway - Authentication Bypass](CVE-2026-116606_barracuda-email-security-gateway-authentication-bypass.md) | 高危 | - | email_security_gateway | ✅ |
+| 2026-11-09 | CVE-2026-116690 | [CVE-2026-116690: MLflow 3.10.0-3.16.1 - Arbitrary File Read](CVE-2026-116690_mlflow-3-10-0-3-16-1-arbitrary-file-read.md) | 高危 | - | mlflow | ✅ |
 | 2026-11-09 | CVE-2026-116748 | [CVE-2026-116748: Transmission 4.0.0-4.1.2 - Permissive CORS Exposes RPC Session ID](CVE-2026-116748_transmission-4-0-0-4-1-2-permissive-cors-exposes-rpc-session-id.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-116817 | [CVE-2026-116817: OpenPanel - Unauthenticated Bull Board Queue Dashboard](CVE-2026-116817_openpanel-unauthenticated-bull-board-queue-dashboard.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-118066 | [CVE-2026-118066: LatePoint < 5.7.7 - Unauthenticated Authentication Bypass / Account Takeover](CVE-2026-118066_latepoint-5-7-7-unauthenticated-authentication-bypass-account-takeover.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-118267 | [CVE-2026-118267: WP Data Access <= 5.5.89 - Incorrect Authorization to Privilege Escalation](CVE-2026-118267_wp-data-access-5-5-89-incorrect-authorization-to-privilege-escalation.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-118523 | [CVE-2026-118523: EventPrime < 4.3.6.1 - Unauthenticated Pending Post Disclosure](CVE-2026-118523_eventprime-4-3-6-1-unauthenticated-pending-post-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-118539 | [CVE-2026-118539: Drupal Commerce Core < 3.3.13 / < 8.x-2.41 - Guest Cart Admin Access Bypass](CVE-2026-118539_drupal-commerce-core-3-3-13-8-x-2-41-guest-cart-admin-access-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-119495 | [CVE-2026-119495: WordPress Better Search < 4.5.3 - Unauthenticated Arbitrary Post Type Content Disclosure](CVE-2026-119495_wordpress-better-search-4-5-3-unauthenticated-arbitrary-post-type-content-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-120201 | [CVE-2026-120201: Jpom 2.10.0-2.11.12 - Authentication Bypass](CVE-2026-120201_jpom-2-10-0-2-11-12-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-120442 | [CVE-2026-120442: ape-volo-admin <= 3.5.2 - Authentication Bypass via Hardcoded JWT Signing Key](CVE-2026-120442_ape-volo-admin-3-5-2-authentication-bypass-via-hardcoded-jwt-signing-key.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-120446 | [CVE-2026-120446: madong-admin-saas <= 5.1.4 - Unauthenticated Platform Tenant Management Access](CVE-2026-120446_madong-admin-saas-5-1-4-unauthenticated-platform-tenant-management-access.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-120597 | [CVE-2026-120597: WordPress Welcart e-Commerce < 2.12.7 - Cross-Site Scripting](CVE-2026-120597_wordpress-welcart-e-commerce-2-12-7-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-12583 | [CVE-2026-12583: Newsletters < 4.15 - Unauthenticated PHP Object Injection via Subscriber Custom Field](CVE-2026-12583_newsletters-4-15-unauthenticated-php-object-injection-via-subscriber-custom-field.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-12592 | [CVE-2026-12592: SlimStat Analytics < 5.5.0 - Unauthenticated Stored XSS via CF-IPCountry Header](CVE-2026-12592_slimstat-analytics-5-5-0-unauthenticated-stored-xss-via-cf-ipcountry-header.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-12800 | [CVE-2026-12800: Premium Packages – Sell Digital Products Securely - SQL Injection](CVE-2026-12800_premium-packages-sell-digital-products-securely-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-12970 | [CVE-2026-12970: WordPress LearnPress < 4.4.1 - Cross-Site Scripting](CVE-2026-12970_wordpress-learnpress-4-4-1-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-14554 | [CVE-2026-14554: WordPress Check & Log Email < 2.0.15 - SQL Injection](CVE-2026-14554_wordpress-check-log-email-2-0-15-sql-injection.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-14870 | [CVE-2026-14870: WordPress Database for Contact Form 7, WPforms, Elementor forms < 1.5.3 - Cross-Site Scripting](CVE-2026-14870_wordpress-database-for-contact-form-7-wpforms-elementor-forms-1-5-3-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-15015 | [CVE-2026-15015: MountDev AI MCP Connector <= 1.6.1 - Unauthenticated Admin OAuth Token Exposure](CVE-2026-15015_mountdev-ai-mcp-connector-1-6-1-unauthenticated-admin-oauth-token-exposure.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-16062 | [CVE-2026-16062: Event Booking Manager for WooCommerce <= 5.3.6 - PHP Object Injection](CVE-2026-16062_event-booking-manager-for-woocommerce-5-3-6-php-object-injection.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-16065 | [CVE-2026-16065: Welcart e-Commerce < 2.11.32 - SQL Injection](CVE-2026-16065_welcart-e-commerce-2-11-32-sql-injection.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-16535 | [CVE-2026-16535: WordPress Link Library < 7.9.4 - Cross-Site Scripting](CVE-2026-16535_wordpress-link-library-7-9-4-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-16959 | [CVE-2026-16959: WordPress Media Library Assistant < 3.40 - SQL Injection](CVE-2026-16959_wordpress-media-library-assistant-3-40-sql-injection.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-17540 | [CVE-2026-17540: WordPress Bit File Manager < 6.9.1 - Arbitrary File Read](CVE-2026-17540_wordpress-bit-file-manager-6-9-1-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-18051 | [CVE-2026-18051: W3 Total Cache < 2.10.5 - Unauthenticated Arbitrary Directory File Write](CVE-2026-18051_w3-total-cache-2-10-5-unauthenticated-arbitrary-directory-file-write.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-18110 | [CVE-2026-18110: Concrete CMS - User Enumeration](CVE-2026-18110_concrete-cms-user-enumeration.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-18315 | [CVE-2026-18315: TrueBooker <= 1.2.6 - Unauthenticated Authorization Bypass](CVE-2026-18315_truebooker-1-2-6-unauthenticated-authorization-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-18937 | [CVE-2026-18937: WordPress Broken Link Checker < 2.4.12 - Remote Code Execution](CVE-2026-18937_wordpress-broken-link-checker-2-4-12-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-19089 | [CVE-2026-19089: Product Input Fields for WooCommerce < 2.0.2 - Arbitrary File Upload to RCE](CVE-2026-19089_product-input-fields-for-woocommerce-2-0-2-arbitrary-file-upload-to-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-22777 | [CVE-2026-22777: ComfyUI-Manager < 3.39.2 - CRLF Configuration Injection](CVE-2026-22777_comfyui-manager-3-39-2-crlf-configuration-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-24898 | [CVE-2026-24898: OpenEMR < 8.0.0 - MedEx Callback Unauthenticated Token Disclosure](CVE-2026-24898_openemr-8-0-0-medex-callback-unauthenticated-token-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-34151 | [CVE-2026-34151: XWiki Platform - Path Traversal](CVE-2026-34151_xwiki-platform-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-42564 | [CVE-2026-42564: jotty.page < 1.22.0 - Path Traversal](CVE-2026-42564_jotty-page-1-22-0-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-48048 | [CVE-2026-48048: XWiki Platform - Password Hash Disclosure](CVE-2026-48048_xwiki-platform-password-hash-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-4883 | [CVE-2026-4883: Piotnet Forms Pro <= 2.1.40 - Unauthenticated Arbitrary File Upload RCE](CVE-2026-4883_piotnet-forms-pro-2-1-40-unauthenticated-arbitrary-file-upload-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-49772 | [CVE-2026-49772: The Events Calendar 6.15.12 - 6.16.2 - Unauthenticated Blind SQL Injection](CVE-2026-49772_the-events-calendar-6-15-12-6-16-2-unauthenticated-blind-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-52715 | [CVE-2026-52715: GEO my WP <= 4.5.5 - Unauthenticated SQL Injection](CVE-2026-52715_geo-my-wp-4-5-5-unauthenticated-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-53468 | [CVE-2026-53468: Typemill CMS < 2.23.0 - Cross-Site Scripting](CVE-2026-53468_typemill-cms-2-23-0-cross-site-scripting.md) | 中危 | - | - | ✅ |
+| 2026-11-09 | CVE-2026-116817 | [CVE-2026-116817: OpenPanel - Unauthenticated Bull Board Queue Dashboard](CVE-2026-116817_openpanel-unauthenticated-bull-board-queue-dashboard.md) | 中危 | - | openpanel | ✅ |
+| 2026-11-09 | CVE-2026-118066 | [CVE-2026-118066: LatePoint < 5.7.7 - Unauthenticated Authentication Bypass / Account Takeover](CVE-2026-118066_latepoint-5-7-7-unauthenticated-authentication-bypass-account-takeover.md) | 高危 | - | latepoint | ✅ |
+| 2026-11-09 | CVE-2026-118267 | [CVE-2026-118267: WP Data Access <= 5.5.89 - Incorrect Authorization to Privilege Escalation](CVE-2026-118267_wp-data-access-5-5-89-incorrect-authorization-to-privilege-escalation.md) | 高危 | - | wp-data-access | ✅ |
+| 2026-11-09 | CVE-2026-118523 | [CVE-2026-118523: EventPrime < 4.3.6.1 - Unauthenticated Pending Post Disclosure](CVE-2026-118523_eventprime-4-3-6-1-unauthenticated-pending-post-disclosure.md) | 中危 | - | eventprime-event-calendar-management | ✅ |
+| 2026-11-09 | CVE-2026-118539 | [CVE-2026-118539: Drupal Commerce Core < 3.3.13 / < 8.x-2.41 - Guest Cart Admin Access Bypass](CVE-2026-118539_drupal-commerce-core-3-3-13-8-x-2-41-guest-cart-admin-access-bypass.md) | 高危 | - | commerce_core | ✅ |
+| 2026-11-09 | CVE-2026-119495 | [CVE-2026-119495: WordPress Better Search < 4.5.3 - Unauthenticated Arbitrary Post Type Content Disclosure](CVE-2026-119495_wordpress-better-search-4-5-3-unauthenticated-arbitrary-post-type-content-disclosure.md) | 中危 | - | better-search | ✅ |
+| 2026-11-09 | CVE-2026-120201 | [CVE-2026-120201: Jpom 2.10.0-2.11.12 - Authentication Bypass](CVE-2026-120201_jpom-2-10-0-2-11-12-authentication-bypass.md) | 高危 | - | jpom | ✅ |
+| 2026-11-09 | CVE-2026-120442 | [CVE-2026-120442: ape-volo-admin <= 3.5.2 - Authentication Bypass via Hardcoded JWT Signing Key](CVE-2026-120442_ape-volo-admin-3-5-2-authentication-bypass-via-hardcoded-jwt-signing-key.md) | 高危 | - | ape-volo-admin | ✅ |
+| 2026-11-09 | CVE-2026-120446 | [CVE-2026-120446: madong-admin-saas <= 5.1.4 - Unauthenticated Platform Tenant Management Access](CVE-2026-120446_madong-admin-saas-5-1-4-unauthenticated-platform-tenant-management-access.md) | 高危 | - | madong-admin-saas | ✅ |
+| 2026-11-09 | CVE-2026-120597 | [CVE-2026-120597: WordPress Welcart e-Commerce < 2.12.7 - Cross-Site Scripting](CVE-2026-120597_wordpress-welcart-e-commerce-2-12-7-cross-site-scripting.md) | 中危 | - | welcart_e-commerce | ✅ |
+| 2026-11-09 | CVE-2026-12583 | [CVE-2026-12583: Newsletters < 4.15 - Unauthenticated PHP Object Injection via Subscriber Custom Field](CVE-2026-12583_newsletters-4-15-unauthenticated-php-object-injection-via-subscriber-custom-field.md) | 高危 | - | newsletters-lite | ✅ |
+| 2026-11-09 | CVE-2026-12592 | [CVE-2026-12592: SlimStat Analytics < 5.5.0 - Unauthenticated Stored XSS via CF-IPCountry Header](CVE-2026-12592_slimstat-analytics-5-5-0-unauthenticated-stored-xss-via-cf-ipcountry-header.md) | 高危 | - | slimstat-analytics | ✅ |
+| 2026-11-09 | CVE-2026-12800 | [CVE-2026-12800: Premium Packages – Sell Digital Products Securely - SQL Injection](CVE-2026-12800_premium-packages-sell-digital-products-securely-sql-injection.md) | 高危 | - | wpdm-premium-packages | ✅ |
+| 2026-11-09 | CVE-2026-12970 | [CVE-2026-12970: WordPress LearnPress < 4.4.1 - Cross-Site Scripting](CVE-2026-12970_wordpress-learnpress-4-4-1-cross-site-scripting.md) | 高危 | - | learnpress | ✅ |
+| 2026-11-09 | CVE-2026-14554 | [CVE-2026-14554: WordPress Check & Log Email < 2.0.15 - SQL Injection](CVE-2026-14554_wordpress-check-log-email-2-0-15-sql-injection.md) | 中危 | - | check-email | ✅ |
+| 2026-11-09 | CVE-2026-14870 | [CVE-2026-14870: WordPress Database for Contact Form 7, WPforms, Elementor forms < 1.5.3 - Cross-Site Scripting](CVE-2026-14870_wordpress-database-for-contact-form-7-wpforms-elementor-forms-1-5-3-cross-site-scripting.md) | 高危 | - | contact-form-entries | ✅ |
+| 2026-11-09 | CVE-2026-15015 | [CVE-2026-15015: MountDev AI MCP Connector <= 1.6.1 - Unauthenticated Admin OAuth Token Exposure](CVE-2026-15015_mountdev-ai-mcp-connector-1-6-1-unauthenticated-admin-oauth-token-exposure.md) | 高危 | - | mountdev-ai-mcp-connector | ✅ |
+| 2026-11-09 | CVE-2026-16062 | [CVE-2026-16062: Event Booking Manager for WooCommerce <= 5.3.6 - PHP Object Injection](CVE-2026-16062_event-booking-manager-for-woocommerce-5-3-6-php-object-injection.md) | 中危 | - | mage-eventpress | ✅ |
+| 2026-11-09 | CVE-2026-16065 | [CVE-2026-16065: Welcart e-Commerce < 2.11.32 - SQL Injection](CVE-2026-16065_welcart-e-commerce-2-11-32-sql-injection.md) | 中危 | - | usc-e-shop | ✅ |
+| 2026-11-09 | CVE-2026-16535 | [CVE-2026-16535: WordPress Link Library < 7.9.4 - Cross-Site Scripting](CVE-2026-16535_wordpress-link-library-7-9-4-cross-site-scripting.md) | 中危 | - | link-library | ✅ |
+| 2026-11-09 | CVE-2026-16959 | [CVE-2026-16959: WordPress Media Library Assistant < 3.40 - SQL Injection](CVE-2026-16959_wordpress-media-library-assistant-3-40-sql-injection.md) | 中危 | - | media-library-assistant | ✅ |
+| 2026-11-09 | CVE-2026-17540 | [CVE-2026-17540: WordPress Bit File Manager < 6.9.1 - Arbitrary File Read](CVE-2026-17540_wordpress-bit-file-manager-6-9-1-arbitrary-file-read.md) | 高危 | - | file-manager | ✅ |
+| 2026-11-09 | CVE-2026-18051 | [CVE-2026-18051: W3 Total Cache < 2.10.5 - Unauthenticated Arbitrary Directory File Write](CVE-2026-18051_w3-total-cache-2-10-5-unauthenticated-arbitrary-directory-file-write.md) | 高危 | - | w3-total-cache | ✅ |
+| 2026-11-09 | CVE-2026-18110 | [CVE-2026-18110: Concrete CMS - User Enumeration](CVE-2026-18110_concrete-cms-user-enumeration.md) | 高危 | - | concretecms | ✅ |
+| 2026-11-09 | CVE-2026-18315 | [CVE-2026-18315: TrueBooker <= 1.2.6 - Unauthenticated Authorization Bypass](CVE-2026-18315_truebooker-1-2-6-unauthenticated-authorization-bypass.md) | 高危 | - | truebooker-appointment-booking | ✅ |
+| 2026-11-09 | CVE-2026-18937 | [CVE-2026-18937: WordPress Broken Link Checker < 2.4.12 - Remote Code Execution](CVE-2026-18937_wordpress-broken-link-checker-2-4-12-remote-code-execution.md) | 高危 | - | broken-link-checker | ✅ |
+| 2026-11-09 | CVE-2026-19089 | [CVE-2026-19089: Product Input Fields for WooCommerce < 2.0.2 - Arbitrary File Upload to RCE](CVE-2026-19089_product-input-fields-for-woocommerce-2-0-2-arbitrary-file-upload-to-rce.md) | 高危 | - | product-input-fields-for-woocommerce | ✅ |
+| 2026-11-09 | CVE-2026-22777 | [CVE-2026-22777: ComfyUI-Manager < 3.39.2 - CRLF Configuration Injection](CVE-2026-22777_comfyui-manager-3-39-2-crlf-configuration-injection.md) | 高危 | - | comfyui-manager | ✅ |
+| 2026-11-09 | CVE-2026-24898 | [CVE-2026-24898: OpenEMR < 8.0.0 - MedEx Callback Unauthenticated Token Disclosure](CVE-2026-24898_openemr-8-0-0-medex-callback-unauthenticated-token-disclosure.md) | 高危 | - | openemr | ✅ |
+| 2026-11-09 | CVE-2026-34151 | [CVE-2026-34151: XWiki Platform - Path Traversal](CVE-2026-34151_xwiki-platform-path-traversal.md) | 高危 | - | xwiki | ✅ |
+| 2026-11-09 | CVE-2026-42564 | [CVE-2026-42564: jotty.page < 1.22.0 - Path Traversal](CVE-2026-42564_jotty-page-1-22-0-path-traversal.md) | 高危 | - | jotty | ✅ |
+| 2026-11-09 | CVE-2026-48048 | [CVE-2026-48048: XWiki Platform - Password Hash Disclosure](CVE-2026-48048_xwiki-platform-password-hash-disclosure.md) | 高危 | - | xwiki | ✅ |
+| 2026-11-09 | CVE-2026-4883 | [CVE-2026-4883: Piotnet Forms Pro <= 2.1.40 - Unauthenticated Arbitrary File Upload RCE](CVE-2026-4883_piotnet-forms-pro-2-1-40-unauthenticated-arbitrary-file-upload-rce.md) | 高危 | - | piotnetforms-pro | ✅ |
+| 2026-11-09 | CVE-2026-49772 | [CVE-2026-49772: The Events Calendar 6.15.12 - 6.16.2 - Unauthenticated Blind SQL Injection](CVE-2026-49772_the-events-calendar-6-15-12-6-16-2-unauthenticated-blind-sql-injection.md) | 高危 | - | the_events_calendar | ✅ |
+| 2026-11-09 | CVE-2026-52715 | [CVE-2026-52715: GEO my WP <= 4.5.5 - Unauthenticated SQL Injection](CVE-2026-52715_geo-my-wp-4-5-5-unauthenticated-sql-injection.md) | 高危 | - | geo-my-wp | ✅ |
+| 2026-11-09 | CVE-2026-53468 | [CVE-2026-53468: Typemill CMS < 2.23.0 - Cross-Site Scripting](CVE-2026-53468_typemill-cms-2-23-0-cross-site-scripting.md) | 中危 | - | typemill | ✅ |
 | 2026-11-09 | CVE-2026-54419 | [CVE-2026-54419: PIAF-HMS ec.php - SQL Injection](CVE-2026-54419_piaf-hms-ec-php-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-55864 | [CVE-2026-55864: GeoNetwork - Server-Side Request Forgery (SSRF)](CVE-2026-55864_geonetwork-server-side-request-forgery-ssrf.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-56062 | [CVE-2026-56062: Quotes llama <= 3.1.5 - SQL Injection](CVE-2026-56062_quotes-llama-3-1-5-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-56070 | [CVE-2026-56070: Advance Product Search <= 1.4.4 - Unauthenticated Time-Based Blind SQL Injection](CVE-2026-56070_advance-product-search-1-4-4-unauthenticated-time-based-blind-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-59707 | [CVE-2026-59707: LocalAI < 4.6.0 - Server-Side Request Forgery](CVE-2026-59707_localai-4-6-0-server-side-request-forgery.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-6279 | [CVE-2026-6279: Avada Builder (fusion-builder) <= 3.15.2 - Unauthenticated RCE via PHP Function Injection](CVE-2026-6279_avada-builder-fusion-builder-3-15-2-unauthenticated-rce-via-php-function-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-6495 | [CVE-2026-6495: WordPress Ajax Load More < 7.8.4 - Reflected Cross-Site Scripting](CVE-2026-6495_wordpress-ajax-load-more-7-8-4-reflected-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-66914 | [CVE-2026-66914: SEBLOD for Joomla < 3.30.0/< 4.7.0/< 6.0.1 - Path Traversal](CVE-2026-66914_seblod-for-joomla-3-30-0-4-7-0-6-0-1-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-72867 | [CVE-2026-72867: Dokploy <= 0.29.12 - Authenticated RCE via Command Injection](CVE-2026-72867_dokploy-0-29-12-authenticated-rce-via-command-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-75128 | [CVE-2026-75128: Langchain-Chatchat <= 0.3.1.3 - Unauthenticated RCE](CVE-2026-75128_langchain-chatchat-0-3-1-3-unauthenticated-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-75650 | [CVE-2026-75650: Adobe Commerce/Magento <= 2.4.9 - StyleSmuggler Unauthenticated RCE via SSTI](CVE-2026-75650_adobe-commerce-magento-2-4-9-stylesmuggler-unauthenticated-rce-via-ssti.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-76460 | [CVE-2026-76460: Cisco Identity Services Engine - ise-kong API Gateway Authentication Bypass](CVE-2026-76460_cisco-identity-services-engine-ise-kong-api-gateway-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-7873 | [CVE-2026-7873: Langflow 1.7.2-1.10.0 - Authenticated Remote Code Execution](CVE-2026-7873_langflow-1-7-2-1-10-0-authenticated-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-82186 | [CVE-2026-82186: WordPress WPLP Cookie Consent < 4.4.2 - SQL Injection](CVE-2026-82186_wordpress-wplp-cookie-consent-4-4-2-sql-injection.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-82901 | [CVE-2026-82901: Ultimate Addons for Contact Form 7 <= 3.5.50 - Arbitrary File Upload](CVE-2026-82901_ultimate-addons-for-contact-form-7-3-5-50-arbitrary-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-85097 | [CVE-2026-85097: Bricksforge WordPress Plugin <=3.1.8.9 - Unauthenticated Arbitrary File Upload](CVE-2026-85097_bricksforge-wordpress-plugin-3-1-8-9-unauthenticated-arbitrary-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-85595 | [CVE-2026-85595: Traefik < 2.11.55 / 3.0.0 - 3.7.10 - Digest Authentication Bypass](CVE-2026-85595_traefik-2-11-55-3-0-0-3-7-10-digest-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-85714 | [CVE-2026-85714: Stirling PDF <= 2.13.1 - H2 Database Import Remote Code Execution](CVE-2026-85714_stirling-pdf-2-13-1-h2-database-import-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-88804 | [CVE-2026-88804: SUSE Rancher - Stored XSS via Unauthenticated Settings Override](CVE-2026-88804_suse-rancher-stored-xss-via-unauthenticated-settings-override.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-89026 | [CVE-2026-89026: Issabel Framework - Hard-Coded PBX API JWT Key](CVE-2026-89026_issabel-framework-hard-coded-pbx-api-jwt-key.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-89079 | [CVE-2026-89079: Theme My Login <= 7.2.1 - Privilege Escalation](CVE-2026-89079_theme-my-login-7-2-1-privilege-escalation.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-9062 | [CVE-2026-9062: WordPress Agile Store Locator < 1.6.9 - Arbitrary File Read](CVE-2026-9062_wordpress-agile-store-locator-1-6-9-arbitrary-file-read.md) | 低危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-90774 | [CVE-2026-90774: rustypaste < 0.18.1 - Filename Header Path Traversal](CVE-2026-90774_rustypaste-0-18-1-filename-header-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-90817 | [CVE-2026-90817: REDCap >= 13.3.0 - Unauthenticated Remote Code Execution via Survey Passthru](CVE-2026-90817_redcap-13-3-0-unauthenticated-remote-code-execution-via-survey-passthru.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-93485 | [CVE-2026-93485: WordPress Core < 7.1.1 - Unauthenticated Stored XSS via Comment (Comment2Shell)](CVE-2026-93485_wordpress-core-7-1-1-unauthenticated-stored-xss-via-comment-comment2shell.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-94169 | [CVE-2026-94169: The Grid <= 2.8.1 - Unauthenticated Code Injection](CVE-2026-94169_the-grid-2-8-1-unauthenticated-code-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-96652 | [CVE-2026-96652: Plex Media Server < 1.43.3.10861 - Unauthenticated SSRF via Companion Protocol (plex2shell)](CVE-2026-96652_plex-media-server-1-43-3-10861-unauthenticated-ssrf-via-companion-protocol-plex2shell.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-96655 | [CVE-2026-96655: Plex Media Server < 1.43.3.10861 - SSRF via Transcoder](CVE-2026-96655_plex-media-server-1-43-3-10861-ssrf-via-transcoder.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-97229 | [CVE-2026-97229: GitLab CE/EE 19.2, 19.3, and 19.4 - CI/CD Regex Integer Overflow (Version Detection)](CVE-2026-97229_gitlab-ce-ee-19-2-19-3-and-19-4-ci-cd-regex-integer-overflow-version-detection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-97359 | [CVE-2026-97359: Rejetto HTTP File Server 2.4.x - Template Injection](CVE-2026-97359_rejetto-http-file-server-2-4-x-template-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2026-9848 | [CVE-2026-9848: WP Ticket <= 6.0.4 - SQL Injection](CVE-2026-9848_wp-ticket-6-0-4-sql-injection.md) | 高危 | - | - | ✅ |
+| 2026-11-09 | CVE-2026-55864 | [CVE-2026-55864: GeoNetwork - Server-Side Request Forgery (SSRF)](CVE-2026-55864_geonetwork-server-side-request-forgery-ssrf.md) | 高危 | - | core-geonetwork | ✅ |
+| 2026-11-09 | CVE-2026-56062 | [CVE-2026-56062: Quotes llama <= 3.1.5 - SQL Injection](CVE-2026-56062_quotes-llama-3-1-5-sql-injection.md) | 高危 | - | quotes_llama | ✅ |
+| 2026-11-09 | CVE-2026-56070 | [CVE-2026-56070: Advance Product Search <= 1.4.4 - Unauthenticated Time-Based Blind SQL Injection](CVE-2026-56070_advance-product-search-1-4-4-unauthenticated-time-based-blind-sql-injection.md) | 高危 | - | advance-product-search | ✅ |
+| 2026-11-09 | CVE-2026-59707 | [CVE-2026-59707: LocalAI < 4.6.0 - Server-Side Request Forgery](CVE-2026-59707_localai-4-6-0-server-side-request-forgery.md) | 高危 | - | localai | ✅ |
+| 2026-11-09 | CVE-2026-6279 | [CVE-2026-6279: Avada Builder (fusion-builder) <= 3.15.2 - Unauthenticated RCE via PHP Function Injection](CVE-2026-6279_avada-builder-fusion-builder-3-15-2-unauthenticated-rce-via-php-function-injection.md) | 高危 | - | fusion-builder | ✅ |
+| 2026-11-09 | CVE-2026-6495 | [CVE-2026-6495: WordPress Ajax Load More < 7.8.4 - Reflected Cross-Site Scripting](CVE-2026-6495_wordpress-ajax-load-more-7-8-4-reflected-cross-site-scripting.md) | 高危 | - | ajax-load-more | ✅ |
+| 2026-11-09 | CVE-2026-66914 | [CVE-2026-66914: SEBLOD for Joomla < 3.30.0/< 4.7.0/< 6.0.1 - Path Traversal](CVE-2026-66914_seblod-for-joomla-3-30-0-4-7-0-6-0-1-path-traversal.md) | 高危 | - | seblod | ✅ |
+| 2026-11-09 | CVE-2026-72867 | [CVE-2026-72867: Dokploy <= 0.29.12 - Authenticated RCE via Command Injection](CVE-2026-72867_dokploy-0-29-12-authenticated-rce-via-command-injection.md) | 高危 | - | dokploy | ✅ |
+| 2026-11-09 | CVE-2026-75128 | [CVE-2026-75128: Langchain-Chatchat <= 0.3.1.3 - Unauthenticated RCE](CVE-2026-75128_langchain-chatchat-0-3-1-3-unauthenticated-rce.md) | 高危 | - | langchain-chatchat | ✅ |
+| 2026-11-09 | CVE-2026-75650 | [CVE-2026-75650: Adobe Commerce/Magento <= 2.4.9 - StyleSmuggler Unauthenticated RCE via SSTI](CVE-2026-75650_adobe-commerce-magento-2-4-9-stylesmuggler-unauthenticated-rce-via-ssti.md) | 高危 | - | magento | ✅ |
+| 2026-11-09 | CVE-2026-76460 | [CVE-2026-76460: Cisco Identity Services Engine - ise-kong API Gateway Authentication Bypass](CVE-2026-76460_cisco-identity-services-engine-ise-kong-api-gateway-authentication-bypass.md) | 高危 | - | identity_services_engine | ✅ |
+| 2026-11-09 | CVE-2026-7873 | [CVE-2026-7873: Langflow 1.7.2-1.10.0 - Authenticated Remote Code Execution](CVE-2026-7873_langflow-1-7-2-1-10-0-authenticated-remote-code-execution.md) | 高危 | - | langflow | ✅ |
+| 2026-11-09 | CVE-2026-82186 | [CVE-2026-82186: WordPress WPLP Cookie Consent < 4.4.2 - SQL Injection](CVE-2026-82186_wordpress-wplp-cookie-consent-4-4-2-sql-injection.md) | 中危 | - | gdpr-cookie-consent | ✅ |
+| 2026-11-09 | CVE-2026-82901 | [CVE-2026-82901: Ultimate Addons for Contact Form 7 <= 3.5.50 - Arbitrary File Upload](CVE-2026-82901_ultimate-addons-for-contact-form-7-3-5-50-arbitrary-file-upload.md) | 高危 | - | ultimate-addons-for-contact-form-7 | ✅ |
+| 2026-11-09 | CVE-2026-85097 | [CVE-2026-85097: Bricksforge WordPress Plugin <=3.1.8.9 - Unauthenticated Arbitrary File Upload](CVE-2026-85097_bricksforge-wordpress-plugin-3-1-8-9-unauthenticated-arbitrary-file-upload.md) | 高危 | - | bricksforge | ✅ |
+| 2026-11-09 | CVE-2026-85595 | [CVE-2026-85595: Traefik < 2.11.55 / 3.0.0 - 3.7.10 - Digest Authentication Bypass](CVE-2026-85595_traefik-2-11-55-3-0-0-3-7-10-digest-authentication-bypass.md) | 高危 | - | traefik | ✅ |
+| 2026-11-09 | CVE-2026-85714 | [CVE-2026-85714: Stirling PDF <= 2.13.1 - H2 Database Import Remote Code Execution](CVE-2026-85714_stirling-pdf-2-13-1-h2-database-import-remote-code-execution.md) | 高危 | - | stirling-pdf | ✅ |
+| 2026-11-09 | CVE-2026-88804 | [CVE-2026-88804: SUSE Rancher - Stored XSS via Unauthenticated Settings Override](CVE-2026-88804_suse-rancher-stored-xss-via-unauthenticated-settings-override.md) | 高危 | - | rancher | ✅ |
+| 2026-11-09 | CVE-2026-89026 | [CVE-2026-89026: Issabel Framework - Hard-Coded PBX API JWT Key](CVE-2026-89026_issabel-framework-hard-coded-pbx-api-jwt-key.md) | 高危 | - | framework | ✅ |
+| 2026-11-09 | CVE-2026-89079 | [CVE-2026-89079: Theme My Login <= 7.2.1 - Privilege Escalation](CVE-2026-89079_theme-my-login-7-2-1-privilege-escalation.md) | 高危 | - | theme-my-login | ✅ |
+| 2026-11-09 | CVE-2026-9062 | [CVE-2026-9062: WordPress Agile Store Locator < 1.6.9 - Arbitrary File Read](CVE-2026-9062_wordpress-agile-store-locator-1-6-9-arbitrary-file-read.md) | 低危 | - | agile-store-locator | ✅ |
+| 2026-11-09 | CVE-2026-90774 | [CVE-2026-90774: rustypaste < 0.18.1 - Filename Header Path Traversal](CVE-2026-90774_rustypaste-0-18-1-filename-header-path-traversal.md) | 高危 | - | rustypaste | ✅ |
+| 2026-11-09 | CVE-2026-90817 | [CVE-2026-90817: REDCap >= 13.3.0 - Unauthenticated Remote Code Execution via Survey Passthru](CVE-2026-90817_redcap-13-3-0-unauthenticated-remote-code-execution-via-survey-passthru.md) | 高危 | - | redcap | ✅ |
+| 2026-11-09 | CVE-2026-93485 | [CVE-2026-93485: WordPress Core < 7.1.1 - Unauthenticated Stored XSS via Comment (Comment2Shell)](CVE-2026-93485_wordpress-core-7-1-1-unauthenticated-stored-xss-via-comment-comment2shell.md) | 高危 | - | wordpress | ✅ |
+| 2026-11-09 | CVE-2026-94169 | [CVE-2026-94169: The Grid <= 2.8.1 - Unauthenticated Code Injection](CVE-2026-94169_the-grid-2-8-1-unauthenticated-code-injection.md) | 高危 | - | the-grid | ✅ |
+| 2026-11-09 | CVE-2026-96652 | [CVE-2026-96652: Plex Media Server < 1.43.3.10861 - Unauthenticated SSRF via Companion Protocol (plex2shell)](CVE-2026-96652_plex-media-server-1-43-3-10861-unauthenticated-ssrf-via-companion-protocol-plex2shell.md) | 中危 | - | plex_media_server | ✅ |
+| 2026-11-09 | CVE-2026-96655 | [CVE-2026-96655: Plex Media Server < 1.43.3.10861 - SSRF via Transcoder](CVE-2026-96655_plex-media-server-1-43-3-10861-ssrf-via-transcoder.md) | 中危 | - | plex_media_server | ✅ |
+| 2026-11-09 | CVE-2026-97229 | [CVE-2026-97229: GitLab CE/EE 19.2, 19.3, and 19.4 - CI/CD Regex Integer Overflow (Version Detection)](CVE-2026-97229_gitlab-ce-ee-19-2-19-3-and-19-4-ci-cd-regex-integer-overflow-version-detection.md) | 高危 | - | gitlab | ✅ |
+| 2026-11-09 | CVE-2026-97359 | [CVE-2026-97359: Rejetto HTTP File Server 2.4.x - Template Injection](CVE-2026-97359_rejetto-http-file-server-2-4-x-template-injection.md) | 高危 | - | http_file_server | ✅ |
+| 2026-11-09 | CVE-2026-9848 | [CVE-2026-9848: WP Ticket <= 6.0.4 - SQL Injection](CVE-2026-9848_wp-ticket-6-0-4-sql-injection.md) | 高危 | - | wp-ticket | ✅ |
 | 2026-11-09 | - | [bwapp-default-login: bWAPP Default Login](2026_bwapp-default-login-bwapp-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | - | [diafan-cms-xss: Diafan CMS 6.0 - Cross-Site Scripting](2026_diafan-cms-xss-diafan-cms-6-0-cross-site-scripting.md) | 中危 | - | - | ✅ |
+| 2026-11-09 | - | [diafan-cms-xss: Diafan CMS 6.0 - Cross-Site Scripting](2026_diafan-cms-xss-diafan-cms-6-0-cross-site-scripting.md) | 中危 | - | diafan | ✅ |
 | 2026-11-09 | - | [dvwa-setup: DVWA Exposed Setup Page](2026_dvwa-setup-dvwa-exposed-setup-page.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | - | [elementor-rest-nonce-bypass: Elementor 4.3.0 - 4.3.1 - REST Nonce Bypass](2026_elementor-rest-nonce-bypass-elementor-4-3-0-4-3-1-rest-nonce-bypass.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | - | [glpi-planning-user-enum: GLPI Planning - Unauthenticated Username Enumeration](2026_glpi-planning-user-enum-glpi-planning-unauthenticated-username-enumeration.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | - | [jboss-admin-console-default-login: JBoss AS/EAP Admin Console - Default Login](2026_jboss-admin-console-default-login-jboss-as-eap-admin-console-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | - | [jetpack-reader-xss: WordPress Jetpack < 16.1.3 - Reflected Cross-Site Scripting](2026_jetpack-reader-xss-wordpress-jetpack-16-1-3-reflected-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | - | [lighter-config: Lighter - Config Exposed](2026_lighter-config-lighter-config-exposed.md) | 中危 | - | - | ✅ |
-| 2026-11-09 | - | [nuuo-unauth-rce: NUUO Crystal Server - Unauthenticated File Upload Remote Code Execution](2026_nuuo-unauth-rce-nuuo-crystal-server-unauthenticated-file-upload-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | - | [prefect-api-exposure: Prefect Server Unauthenticated API Exposure](2026_prefect-api-exposure-prefect-server-unauthenticated-api-exposure.md) | 中危 | - | - | ✅ |
+| 2026-11-09 | - | [elementor-rest-nonce-bypass: Elementor 4.3.0 - 4.3.1 - REST Nonce Bypass](2026_elementor-rest-nonce-bypass-elementor-4-3-0-4-3-1-rest-nonce-bypass.md) | 中危 | - | elementor | ✅ |
+| 2026-11-09 | - | [glpi-planning-user-enum: GLPI Planning - Unauthenticated Username Enumeration](2026_glpi-planning-user-enum-glpi-planning-unauthenticated-username-enumeration.md) | 中危 | - | glpi | ✅ |
+| 2026-11-09 | - | [jboss-admin-console-default-login: JBoss AS/EAP Admin Console - Default Login](2026_jboss-admin-console-default-login-jboss-as-eap-admin-console-default-login.md) | 高危 | - | jboss_application_server | ✅ |
+| 2026-11-09 | - | [jetpack-reader-xss: WordPress Jetpack < 16.1.3 - Reflected Cross-Site Scripting](2026_jetpack-reader-xss-wordpress-jetpack-16-1-3-reflected-cross-site-scripting.md) | 中危 | - | jetpack | ✅ |
+| 2026-11-09 | - | [lighter-config: Lighter - Config Exposed](2026_lighter-config-lighter-config-exposed.md) | 中危 | - | lighter | ✅ |
+| 2026-11-09 | - | [nuuo-unauth-rce: NUUO Crystal Server - Unauthenticated File Upload Remote Code Execution](2026_nuuo-unauth-rce-nuuo-crystal-server-unauthenticated-file-upload-remote-code-execution.md) | 高危 | - | crystal-server | ✅ |
+| 2026-11-09 | - | [prefect-api-exposure: Prefect Server Unauthenticated API Exposure](2026_prefect-api-exposure-prefect-server-unauthenticated-api-exposure.md) | 中危 | - | prefect | ✅ |
 | 2026-11-09 | - | [智跃人力资源管理系统get_employee_list.ashx SQL注入漏洞](2026_智跃人力资源管理系统get-employee-list-ashx-sql注入漏洞.md) | 高危 | SQL注入 | - | — |
 | 2026-11-10 | - | [关于U8+渠道管理(高级版)存在路径遍历漏洞的公告](2026_关于u8-渠道管理-高级版-存在路径遍历漏洞的公告.md) | 高危 | - | - | — |
 | 2026-11-10 | - | [关于U8cloud所有版本RegisterServlet接口存在未授权访问漏洞的安全公告](2026_关于u8cloud所有版本registerservlet接口存在未授权访问漏洞的安全公告.md) | 高危 | - | - | — |
-| 2026-11-11 | CVE-2026-116747 | [CVE-2026-116747: Kener - Authentication Bypass](CVE-2026-116747_kener-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-11 | CVE-2026-123270 | [CVE-2026-123270: Redpanda Connect Streams API - Unauthenticated Remote Code Execution](CVE-2026-123270_redpanda-connect-streams-api-unauthenticated-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-11 | CVE-2026-19697 | [CVE-2026-19697: GutenKit Blocks Addon < 2.5.0 - Stored Cross-Site Scripting](CVE-2026-19697_gutenkit-blocks-addon-2-5-0-stored-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-11 | CVE-2026-62850 | [CVE-2026-62850: FreeScout < 1.8.225 - Unauthenticated Maintenance File Existence Oracle](CVE-2026-62850_freescout-1-8-225-unauthenticated-maintenance-file-existence-oracle.md) | 中危 | - | - | ✅ |
-| 2026-11-11 | CVE-2026-92998 | [CVE-2026-92998: Click n Chat < 1.1.3 - Unauthenticated SQL Injection](CVE-2026-92998_click-n-chat-1-1-3-unauthenticated-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-11 | - | [meilisearch-unauth: Meilisearch - Unauthenticated Index Exposure](2026_meilisearch-unauth-meilisearch-unauthenticated-index-exposure.md) | 中危 | - | - | ✅ |
+| 2026-11-11 | CVE-2026-116747 | [CVE-2026-116747: Kener - Authentication Bypass](CVE-2026-116747_kener-authentication-bypass.md) | 高危 | - | kener | ✅ |
+| 2026-11-11 | CVE-2026-123270 | [CVE-2026-123270: Redpanda Connect Streams API - Unauthenticated Remote Code Execution](CVE-2026-123270_redpanda-connect-streams-api-unauthenticated-remote-code-execution.md) | 高危 | - | redpanda-connect | ✅ |
+| 2026-11-11 | CVE-2026-19697 | [CVE-2026-19697: GutenKit Blocks Addon < 2.5.0 - Stored Cross-Site Scripting](CVE-2026-19697_gutenkit-blocks-addon-2-5-0-stored-cross-site-scripting.md) | 中危 | - | gutenkit-blocks-addon | ✅ |
+| 2026-11-11 | CVE-2026-62850 | [CVE-2026-62850: FreeScout < 1.8.225 - Unauthenticated Maintenance File Existence Oracle](CVE-2026-62850_freescout-1-8-225-unauthenticated-maintenance-file-existence-oracle.md) | 中危 | - | freescout | ✅ |
+| 2026-11-11 | CVE-2026-92998 | [CVE-2026-92998: Click n Chat < 1.1.3 - Unauthenticated SQL Injection](CVE-2026-92998_click-n-chat-1-1-3-unauthenticated-sql-injection.md) | 高危 | - | click-n-chat | ✅ |
+| 2026-11-11 | - | [meilisearch-unauth: Meilisearch - Unauthenticated Index Exposure](2026_meilisearch-unauth-meilisearch-unauthenticated-index-exposure.md) | 中危 | - | meilisearch | ✅ |
 | 2026-11-12 | CVE-2026-49877 | [Apache ActiveMQ /admin/queues.jsp 权限绕过漏洞（CVE-2026-49877）](CVE-2026-49877_apache-activemq-admin-queues-jsp-权限绕过漏洞-cve-2026-49877.md) | 严重 | 权限绕过 | - | — |
-| 2026-11-12 | CVE-2026-123488 | [CVE-2026-123488: Craft CMS < 4.18.9, < 5.11.2 - Unauthenticated SQL Injection](CVE-2026-123488_craft-cms-4-18-9-5-11-2-unauthenticated-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-12 | CVE-2026-125357 | [CVE-2026-125357: Munin munin-httpd 2.99.1-2.999.18 - Unauthenticated Path Traversal](CVE-2026-125357_munin-munin-httpd-2-99-1-2-999-18-unauthenticated-path-traversal.md) | 中危 | - | - | ✅ |
-| 2026-11-12 | CVE-2026-25939 | [CVE-2026-25939: FUXA - Authorization Bypass](CVE-2026-25939_fuxa-authorization-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-12 | CVE-2026-34577 | [CVE-2026-34577: Postiz < 2.21.3 - Unauthenticated Server-Side Request Forgery](CVE-2026-34577_postiz-2-21-3-unauthenticated-server-side-request-forgery.md) | 高危 | - | - | ✅ |
-| 2026-11-12 | CVE-2026-42016 | [CVE-2026-42016: JFrog Artifactory - Unauthenticated Admin Token Minting via Token Scope Bypass](CVE-2026-42016_jfrog-artifactory-unauthenticated-admin-token-minting-via-token-scope-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-12 | CVE-2026-7482 | [CVE-2026-7482: Ollama < 0.17.1 - Information Disclosure](CVE-2026-7482_ollama-0-17-1-information-disclosure.md) | 高危 | - | - | ✅ |
+| 2026-11-12 | CVE-2026-123488 | [CVE-2026-123488: Craft CMS < 4.18.9, < 5.11.2 - Unauthenticated SQL Injection](CVE-2026-123488_craft-cms-4-18-9-5-11-2-unauthenticated-sql-injection.md) | 高危 | - | craft_cms | ✅ |
+| 2026-11-12 | CVE-2026-125357 | [CVE-2026-125357: Munin munin-httpd 2.99.1-2.999.18 - Unauthenticated Path Traversal](CVE-2026-125357_munin-munin-httpd-2-99-1-2-999-18-unauthenticated-path-traversal.md) | 中危 | - | munin-httpd | ✅ |
+| 2026-11-12 | CVE-2026-25939 | [CVE-2026-25939: FUXA - Authorization Bypass](CVE-2026-25939_fuxa-authorization-bypass.md) | 高危 | - | fuxa | ✅ |
+| 2026-11-12 | CVE-2026-34577 | [CVE-2026-34577: Postiz < 2.21.3 - Unauthenticated Server-Side Request Forgery](CVE-2026-34577_postiz-2-21-3-unauthenticated-server-side-request-forgery.md) | 高危 | - | postiz | ✅ |
+| 2026-11-12 | CVE-2026-42016 | [CVE-2026-42016: JFrog Artifactory - Unauthenticated Admin Token Minting via Token Scope Bypass](CVE-2026-42016_jfrog-artifactory-unauthenticated-admin-token-minting-via-token-scope-bypass.md) | 高危 | - | artifactory | ✅ |
+| 2026-11-12 | CVE-2026-7482 | [CVE-2026-7482: Ollama < 0.17.1 - Information Disclosure](CVE-2026-7482_ollama-0-17-1-information-disclosure.md) | 高危 | - | ollama | ✅ |
 | 2026-11-12 | CVE-2026-85200 | [GEO my WP /wp-admin/admin-ajax.php 文件包含漏洞（CVE-2026-85200）](CVE-2026-85200_geo-my-wp-wp-admin-admin-ajax-php-文件包含漏洞-cve-2026-85200.md) | 高危 | 文件包含 | - | — |
 | 2026-11-12 | CVE-2026-80428 | [ILIAS /shib_logout.php 代码执行漏洞（CVE-2026-80428）](CVE-2026-80428_ilias-shib-logout-php-代码执行漏洞-cve-2026-80428.md) | 严重 | 代码执行 | - | — |
 | 2026-11-12 | CVE-2026-97163 | [Joomla UP 插件 /index.php 未认证远程代码安装 - 文件创建漏洞（CVE-2026-97163）](CVE-2026-97163_joomla-up-插件-index-php-未认证远程代码安装-文件创建漏洞-cve-2026-97163.md) | 高危 | 文件创建 | - | — |
@@ -2507,38 +2507,38 @@
 | 2026-11-12 | - | [大蚂蚁即时通讯存在ssrf漏洞](2026_大蚂蚁即时通讯存在ssrf漏洞.md) | 高危 | SSRF | - | — |
 | 2026-11-12 | - | [睿贝外贸ERP /getPictureByType.action 文件读取漏洞](2026_睿贝外贸erp-getpicturebytype-action-文件读取漏洞.md) | 高危 | 文件读取 | - | — |
 | 2026-11-12 | - | [誉龙视音频综合管理平台 /index.php?r=apiGps/accept SQL 注入漏洞](2026_誉龙视音频综合管理平台-index-php-r-apigps-accept-sql-注入漏洞.md) | 高危 | SQL注入 | - | — |
-| 2026-11-13 | CVE-2026-119302 | [CVE-2026-119302: NotificationX < 3.3.7 - Unauthenticated Notification Preview](CVE-2026-119302_notificationx-3-3-7-unauthenticated-notification-preview.md) | 高危 | - | - | ✅ |
+| 2026-11-13 | CVE-2026-119302 | [CVE-2026-119302: NotificationX < 3.3.7 - Unauthenticated Notification Preview](CVE-2026-119302_notificationx-3-3-7-unauthenticated-notification-preview.md) | 高危 | - | notificationx | ✅ |
 | 2026-11-13 | CVE-2026-27175 | [CVE-2026-27175: MajorDoMo - OS Command Injection via Race Condition](CVE-2026-27175_majordomo-os-command-injection-via-race-condition.md) | 高危 | - | - | ✅ |
-| 2026-11-13 | CVE-2026-28318 | [CVE-2026-28318: SolarWinds Serv-U - Denial of Service](CVE-2026-28318_solarwinds-serv-u-denial-of-service.md) | 高危 | - | - | ✅ |
-| 2026-11-13 | CVE-2026-28517 | [CVE-2026-28517: openDCIM - Unauthenticated SQL Injection to OS Command Injection](CVE-2026-28517_opendcim-unauthenticated-sql-injection-to-os-command-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-13 | CVE-2026-39813 | [CVE-2026-39813: Fortinet FortiSandbox - Path Traversal Authentication Bypass](CVE-2026-39813_fortinet-fortisandbox-path-traversal-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-13 | CVE-2026-64858 | [CVE-2026-64858: vulnerability-operator < 0.28.16 - Unauthenticated Report Directory Listing](CVE-2026-64858_vulnerability-operator-0-28-16-unauthenticated-report-directory-listing.md) | 中危 | - | - | ✅ |
-| 2026-11-14 | CVE-2026-110355 | [CVE-2026-110355: Imperia CMS SiteActive <=11.5.4 - Unauthenticated SSTI Remote Code Execution](CVE-2026-110355_imperia-cms-siteactive-11-5-4-unauthenticated-ssti-remote-code-execution.md) | 高危 | - | - | ✅ |
+| 2026-11-13 | CVE-2026-28318 | [CVE-2026-28318: SolarWinds Serv-U - Denial of Service](CVE-2026-28318_solarwinds-serv-u-denial-of-service.md) | 高危 | - | serv-u | ✅ |
+| 2026-11-13 | CVE-2026-28517 | [CVE-2026-28517: openDCIM - Unauthenticated SQL Injection to OS Command Injection](CVE-2026-28517_opendcim-unauthenticated-sql-injection-to-os-command-injection.md) | 高危 | - | opendcim | ✅ |
+| 2026-11-13 | CVE-2026-39813 | [CVE-2026-39813: Fortinet FortiSandbox - Path Traversal Authentication Bypass](CVE-2026-39813_fortinet-fortisandbox-path-traversal-authentication-bypass.md) | 高危 | - | fortisandbox | ✅ |
+| 2026-11-13 | CVE-2026-64858 | [CVE-2026-64858: vulnerability-operator < 0.28.16 - Unauthenticated Report Directory Listing](CVE-2026-64858_vulnerability-operator-0-28-16-unauthenticated-report-directory-listing.md) | 中危 | - | vulnerability-operator | ✅ |
+| 2026-11-14 | CVE-2026-110355 | [CVE-2026-110355: Imperia CMS SiteActive <=11.5.4 - Unauthenticated SSTI Remote Code Execution](CVE-2026-110355_imperia-cms-siteactive-11-5-4-unauthenticated-ssti-remote-code-execution.md) | 高危 | - | imperia-cms | ✅ |
 | 2026-11-14 | CVE-2026-116000 | [CVE-2026-116000: PrivateGPT - Server-Side Request Forgery via UriArtifact](CVE-2026-116000_privategpt-server-side-request-forgery-via-uriartifact.md) | 高危 | - | - | ✅ |
-| 2026-11-14 | CVE-2026-124027 | [CVE-2026-124027: ChatWiki < 2.10.0 - Cross-Tenant Document Page Disclosure](CVE-2026-124027_chatwiki-2-10-0-cross-tenant-document-page-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-11-14 | CVE-2026-33344 | [CVE-2026-33344: dagu <= 2.3.0 - Path Traversal via Encoded Slashes in DAG Name](CVE-2026-33344_dagu-2-3-0-path-traversal-via-encoded-slashes-in-dag-name.md) | 高危 | - | - | ✅ |
-| 2026-11-14 | CVE-2026-65600 | [CVE-2026-65600: Traefik - Authentication Bypass - Version Detection](CVE-2026-65600_traefik-authentication-bypass-version-detection.md) | 高危 | - | - | ✅ |
-| 2026-11-14 | CVE-2026-81648 | [CVE-2026-81648: CryptoPayment Gateway <= 1.2.2 - Unauthenticated Broken Access Control](CVE-2026-81648_cryptopayment-gateway-1-2-2-unauthenticated-broken-access-control.md) | 高危 | - | - | ✅ |
-| 2026-11-14 | CVE-2026-96654 | [CVE-2026-96654: Plex Media Server < 1.43.3.10861 - Server Side Request Forgery](CVE-2026-96654_plex-media-server-1-43-3-10861-server-side-request-forgery.md) | 中危 | - | - | ✅ |
-| 2026-11-14 | CVE-2026-96656 | [CVE-2026-96656: Plex Media Server < 1.43.3.10861 - Arbitrary File Write to Code Execution](CVE-2026-96656_plex-media-server-1-43-3-10861-arbitrary-file-write-to-code-execution.md) | 高危 | - | - | ✅ |
+| 2026-11-14 | CVE-2026-124027 | [CVE-2026-124027: ChatWiki < 2.10.0 - Cross-Tenant Document Page Disclosure](CVE-2026-124027_chatwiki-2-10-0-cross-tenant-document-page-disclosure.md) | 高危 | - | chatwiki | ✅ |
+| 2026-11-14 | CVE-2026-33344 | [CVE-2026-33344: dagu <= 2.3.0 - Path Traversal via Encoded Slashes in DAG Name](CVE-2026-33344_dagu-2-3-0-path-traversal-via-encoded-slashes-in-dag-name.md) | 高危 | - | dagu | ✅ |
+| 2026-11-14 | CVE-2026-65600 | [CVE-2026-65600: Traefik - Authentication Bypass - Version Detection](CVE-2026-65600_traefik-authentication-bypass-version-detection.md) | 高危 | - | traefik | ✅ |
+| 2026-11-14 | CVE-2026-81648 | [CVE-2026-81648: CryptoPayment Gateway <= 1.2.2 - Unauthenticated Broken Access Control](CVE-2026-81648_cryptopayment-gateway-1-2-2-unauthenticated-broken-access-control.md) | 高危 | - | cryptopayment-gateway | ✅ |
+| 2026-11-14 | CVE-2026-96654 | [CVE-2026-96654: Plex Media Server < 1.43.3.10861 - Server Side Request Forgery](CVE-2026-96654_plex-media-server-1-43-3-10861-server-side-request-forgery.md) | 中危 | - | plex_media_server | ✅ |
+| 2026-11-14 | CVE-2026-96656 | [CVE-2026-96656: Plex Media Server < 1.43.3.10861 - Arbitrary File Write to Code Execution](CVE-2026-96656_plex-media-server-1-43-3-10861-arbitrary-file-write-to-code-execution.md) | 高危 | - | plex_media_server | ✅ |
 | 2026-11-14 | - | [杭州吉拉科技有限公司LVS精益价值管理系统purchaseNo参数存在SQL注入漏洞](2026_杭州吉拉科技有限公司lvs精益价值管理系统purchaseno参数存在sql注入漏洞.md) | 高危 | SQL注入 | - | — |
-| 2026-11-16 | CVE-2026-119485 | [CVE-2026-119485: Dokan Lite <= 5.3.2 - Unauthenticated Vendor-Only Product Data Disclosure](CVE-2026-119485_dokan-lite-5-3-2-unauthenticated-vendor-only-product-data-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-16 | CVE-2026-22679 | [CVE-2026-22679: Weaver (Fanwei) E-cology 10.0 - Remote Code Execution](CVE-2026-22679_weaver-fanwei-e-cology-10-0-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | CVE-2026-45247 | [CVE-2026-45247: Mirasvit Full Page Cache Warmer < 1.11.12 - Remote Code Execution](CVE-2026-45247_mirasvit-full-page-cache-warmer-1-11-12-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | CVE-2026-5430 | [CVE-2026-5430: WSO2 API Manager - Authentication Bypass](CVE-2026-5430_wso2-api-manager-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | CVE-2026-63645 | [CVE-2026-63645: OpenObserve <= 0.90.2 - Unauthenticated Runtime Configuration Disclosure](CVE-2026-63645_openobserve-0-90-2-unauthenticated-runtime-configuration-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | - | [apache-amoro-default-login: Apache Amoro - Default Login](2026_apache-amoro-default-login-apache-amoro-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | - | [apache-fineract-default-login: Apache Fineract - Default Login](2026_apache-fineract-default-login-apache-fineract-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | - | [apache-seata-default-login: Apache Seata - Default Login](2026_apache-seata-default-login-apache-seata-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | - | [apache-shenyu-default-login: Apache ShenYu Admin - Default Login](2026_apache-shenyu-default-login-apache-shenyu-admin-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | - | [apicurio-registry-unauth: Apicurio Registry - Unauthenticated Access](2026_apicurio-registry-unauth-apicurio-registry-unauthenticated-access.md) | 中危 | - | - | ✅ |
-| 2026-11-16 | - | [gotify-default-login: Gotify - Default Login](2026_gotify-default-login-gotify-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | - | [maxkb-default-login: MaxKB - Default Login](2026_maxkb-default-login-maxkb-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | - | [mobsf-default-login: MobSF - Default Login](2026_mobsf-default-login-mobsf-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | - | [nessie-unauth: Project Nessie - Unauthenticated API Access](2026_nessie-unauth-project-nessie-unauthenticated-api-access.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | - | [xen-orchestra-default-login: Xen Orchestra - Default Login](2026_xen-orchestra-default-login-xen-orchestra-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | - | [yearning-default-login: Yearning - Default Login](2026_yearning-default-login-yearning-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-17 | CVE-2026-102895 | [CVE-2026-102895: GPUStack < 2.2.0 - Authentication Bypass](CVE-2026-102895_gpustack-2-2-0-authentication-bypass.md) | 高危 | - | - | ✅ |
+| 2026-11-16 | CVE-2026-119485 | [CVE-2026-119485: Dokan Lite <= 5.3.2 - Unauthenticated Vendor-Only Product Data Disclosure](CVE-2026-119485_dokan-lite-5-3-2-unauthenticated-vendor-only-product-data-disclosure.md) | 中危 | - | dokan-lite | ✅ |
+| 2026-11-16 | CVE-2026-22679 | [CVE-2026-22679: Weaver (Fanwei) E-cology 10.0 - Remote Code Execution](CVE-2026-22679_weaver-fanwei-e-cology-10-0-remote-code-execution.md) | 高危 | - | e-cology | ✅ |
+| 2026-11-16 | CVE-2026-45247 | [CVE-2026-45247: Mirasvit Full Page Cache Warmer < 1.11.12 - Remote Code Execution](CVE-2026-45247_mirasvit-full-page-cache-warmer-1-11-12-remote-code-execution.md) | 高危 | - | full_page_cache_warmer | ✅ |
+| 2026-11-16 | CVE-2026-5430 | [CVE-2026-5430: WSO2 API Manager - Authentication Bypass](CVE-2026-5430_wso2-api-manager-authentication-bypass.md) | 高危 | - | api_manager | ✅ |
+| 2026-11-16 | CVE-2026-63645 | [CVE-2026-63645: OpenObserve <= 0.90.2 - Unauthenticated Runtime Configuration Disclosure](CVE-2026-63645_openobserve-0-90-2-unauthenticated-runtime-configuration-disclosure.md) | 高危 | - | openobserve | ✅ |
+| 2026-11-16 | - | [apache-amoro-default-login: Apache Amoro - Default Login](2026_apache-amoro-default-login-apache-amoro-default-login.md) | 高危 | - | amoro | ✅ |
+| 2026-11-16 | - | [apache-fineract-default-login: Apache Fineract - Default Login](2026_apache-fineract-default-login-apache-fineract-default-login.md) | 高危 | - | fineract | ✅ |
+| 2026-11-16 | - | [apache-seata-default-login: Apache Seata - Default Login](2026_apache-seata-default-login-apache-seata-default-login.md) | 高危 | - | seata | ✅ |
+| 2026-11-16 | - | [apache-shenyu-default-login: Apache ShenYu Admin - Default Login](2026_apache-shenyu-default-login-apache-shenyu-admin-default-login.md) | 高危 | - | shenyu | ✅ |
+| 2026-11-16 | - | [apicurio-registry-unauth: Apicurio Registry - Unauthenticated Access](2026_apicurio-registry-unauth-apicurio-registry-unauthenticated-access.md) | 中危 | - | apicurio_registry | ✅ |
+| 2026-11-16 | - | [gotify-default-login: Gotify - Default Login](2026_gotify-default-login-gotify-default-login.md) | 高危 | - | server | ✅ |
+| 2026-11-16 | - | [maxkb-default-login: MaxKB - Default Login](2026_maxkb-default-login-maxkb-default-login.md) | 高危 | - | maxkb | ✅ |
+| 2026-11-16 | - | [mobsf-default-login: MobSF - Default Login](2026_mobsf-default-login-mobsf-default-login.md) | 高危 | - | mobsf | ✅ |
+| 2026-11-16 | - | [nessie-unauth: Project Nessie - Unauthenticated API Access](2026_nessie-unauth-project-nessie-unauthenticated-api-access.md) | 高危 | - | nessie | ✅ |
+| 2026-11-16 | - | [xen-orchestra-default-login: Xen Orchestra - Default Login](2026_xen-orchestra-default-login-xen-orchestra-default-login.md) | 高危 | - | xen_orchestra | ✅ |
+| 2026-11-16 | - | [yearning-default-login: Yearning - Default Login](2026_yearning-default-login-yearning-default-login.md) | 高危 | - | yearning | ✅ |
+| 2026-11-17 | CVE-2026-102895 | [CVE-2026-102895: GPUStack < 2.2.0 - Authentication Bypass](CVE-2026-102895_gpustack-2-2-0-authentication-bypass.md) | 高危 | - | gpustack | ✅ |
 | 2026-11-17 | - | [关于NC Cloud、YonBIP高级版的单点登录漏洞的安全通告](2026_关于nc-cloud-yonbip高级版的单点登录漏洞的安全通告.md) | 高危 | - | - | — |
 | 2026-11-17 | - | [关于NC Cloud、YonBIP高级版的未授权漏洞的安全通告](2026_关于nc-cloud-yonbip高级版的未授权漏洞的安全通告.md) | 高危 | - | - | — |
 | 2026-11-17 | - | [关于NC Cloud的opm未授权漏洞的安全通告](2026_关于nc-cloud的opm未授权漏洞的安全通告.md) | 高危 | - | - | — |
@@ -2582,281 +2582,281 @@
 | 2026-11-27 | - | [友訊科技｜D-Link DWM-222W - Use of Hard-coded Credentials](2026_友訊科技-d-link-dwm-222w-use-of-hard-coded-credentials.md) | 高危 | - | - | — |
 | 2026-11-27 | - | [德瑞數位科技｜智能入口網 - 存在2個漏洞](2026_德瑞數位科技-智能入口網-存在2個漏洞.md) | 高危 | - | - | — |
 | 2026-11-27 | - | [網擎資訊｜Mail2000 - Reflected Cross-site Scripting](2026_網擎資訊-mail2000-reflected-cross-site-scripting.md) | 高危 | - | - | — |
-| 2026-11-29 | CVE-2026-0769 | [CVE-2026-0769: Langflow - Remote Code Execution via custom_component eval_custom_component_code](CVE-2026-0769_langflow-remote-code-execution-via-custom-component-eval-custom-component-code.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-100519 | [CVE-2026-100519: PDF Generator for WP <= 1.6.5 - Unauthenticated Arbitrary Post PDF Disclosure via genpdf](CVE-2026-100519_pdf-generator-for-wp-1-6-5-unauthenticated-arbitrary-post-pdf-disclosure-via-genpdf.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-102657 | [CVE-2026-102657: esm.sh web handler < v137_7 - Path Traversal](CVE-2026-102657_esm-sh-web-handler-v137-7-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-104129 | [CVE-2026-104129: pREST 2.3.0 - SQL Injection via _groupby](CVE-2026-104129_prest-2-3-0-sql-injection-via-groupby.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-104286 | [CVE-2026-104286: Fortinet FortiMail - Path Traversal (passive)](CVE-2026-104286_fortinet-fortimail-path-traversal-passive.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-104476 | [CVE-2026-104476: Backdrop CMS - Unauthenticated Configuration Export Archive Disclosure](CVE-2026-104476_backdrop-cms-unauthenticated-configuration-export-archive-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-107844 | [CVE-2026-107844: Contao - Path Traversal via ImagesController](CVE-2026-107844_contao-path-traversal-via-imagescontroller.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-109991 | [CVE-2026-109991: FunnelKit Payment Gateway for Stripe WooCommerce < 1.16.0 - Unauthenticated Data Exposure](CVE-2026-109991_funnelkit-payment-gateway-for-stripe-woocommerce-1-16-0-unauthenticated-data-exposure.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-110016 | [CVE-2026-110016: Data Tables Generator by Supsystic < 1.15.8 - Unauthenticated Table Content Disclosure](CVE-2026-110016_data-tables-generator-by-supsystic-1-15-8-unauthenticated-table-content-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-111057 | [CVE-2026-111057: Mercury 3.0.0 - 3.2.3 - Unauthenticated Terminal Access](CVE-2026-111057_mercury-3-0-0-3-2-3-unauthenticated-terminal-access.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-112947 | [CVE-2026-112947: Vite Dev Server - server.fs Bypass via vite-wasm-instance](CVE-2026-112947_vite-dev-server-server-fs-bypass-via-vite-wasm-instance.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-114516 | [CVE-2026-114516: Etherpad 1.8.14 - 3.3.2 - Path Traversal](CVE-2026-114516_etherpad-1-8-14-3-3-2-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-116207 | [CVE-2026-116207: YesWiki - SQL Injection](CVE-2026-116207_yeswiki-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-116692 | [CVE-2026-116692: MLflow < 3.17.0 - Third-Party Scorer Deserialization Remote Code Execution](CVE-2026-116692_mlflow-3-17-0-third-party-scorer-deserialization-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-117566 | [CVE-2026-117566: EasyImages2.0 <= 2.8.6 - Unauthenticated Path Traversal in app/down.php](CVE-2026-117566_easyimages2-0-2-8-6-unauthenticated-path-traversal-in-app-down-php.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-118423 | [CVE-2026-118423: WP Libre Form - Unrestricted File Upload RCE](CVE-2026-118423_wp-libre-form-unrestricted-file-upload-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-119199 | [CVE-2026-119199: Nuxt < 4.6.3 - Private runtimeConfig Exposure via Dev Server](CVE-2026-119199_nuxt-4-6-3-private-runtimeconfig-exposure-via-dev-server.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-120409 | [CVE-2026-120409: All-in-One Video Gallery < 5.1.1 - Unauthenticated Password-Protected Video Source Disclosure](CVE-2026-120409_all-in-one-video-gallery-5-1-1-unauthenticated-password-protected-video-source-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-120413 | [CVE-2026-120413: Yoast SEO < 28.9 - Unauthenticated Private Content Disclosure via Headless REST Head Endpoint](CVE-2026-120413_yoast-seo-28-9-unauthenticated-private-content-disclosure-via-headless-rest-head-endpoint.md) | 低危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-120735 | [CVE-2026-120735: LatePoint <= 5.7.7 - Unauthenticated Invoice Disclosure via Access-Key Condition Injection](CVE-2026-120735_latepoint-5-7-7-unauthenticated-invoice-disclosure-via-access-key-condition-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-120846 | [CVE-2026-120846: Uncanny Automator <= 7.7.1 - Unauthenticated Recipe Disclosure](CVE-2026-120846_uncanny-automator-7-7-1-unauthenticated-recipe-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-12122 | [CVE-2026-12122: Kirki - Unauthenticated Symbol Metadata Disclosure](CVE-2026-12122_kirki-unauthenticated-symbol-metadata-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-121853 | [CVE-2026-121853: AppPresser < 5.0.0 - Unauthenticated Installed Plugin Version Disclosure](CVE-2026-121853_apppresser-5-0-0-unauthenticated-installed-plugin-version-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-122060 | [CVE-2026-122060: WP Recipe Maker < 10.9.2 - Unauthenticated Password-Protected Recipe Disclosure](CVE-2026-122060_wp-recipe-maker-10-9-2-unauthenticated-password-protected-recipe-disclosure.md) | 中危 | - | - | ✅ |
+| 2026-11-29 | CVE-2026-0769 | [CVE-2026-0769: Langflow - Remote Code Execution via custom_component eval_custom_component_code](CVE-2026-0769_langflow-remote-code-execution-via-custom-component-eval-custom-component-code.md) | 高危 | - | langflow | ✅ |
+| 2026-11-29 | CVE-2026-100519 | [CVE-2026-100519: PDF Generator for WP <= 1.6.5 - Unauthenticated Arbitrary Post PDF Disclosure via genpdf](CVE-2026-100519_pdf-generator-for-wp-1-6-5-unauthenticated-arbitrary-post-pdf-disclosure-via-genpdf.md) | 中危 | - | pdf-generator-for-wp | ✅ |
+| 2026-11-29 | CVE-2026-102657 | [CVE-2026-102657: esm.sh web handler < v137_7 - Path Traversal](CVE-2026-102657_esm-sh-web-handler-v137-7-path-traversal.md) | 高危 | - | esm.sh | ✅ |
+| 2026-11-29 | CVE-2026-104129 | [CVE-2026-104129: pREST 2.3.0 - SQL Injection via _groupby](CVE-2026-104129_prest-2-3-0-sql-injection-via-groupby.md) | 高危 | - | prest | ✅ |
+| 2026-11-29 | CVE-2026-104286 | [CVE-2026-104286: Fortinet FortiMail - Path Traversal (passive)](CVE-2026-104286_fortinet-fortimail-path-traversal-passive.md) | 高危 | - | fortimail | ✅ |
+| 2026-11-29 | CVE-2026-104476 | [CVE-2026-104476: Backdrop CMS - Unauthenticated Configuration Export Archive Disclosure](CVE-2026-104476_backdrop-cms-unauthenticated-configuration-export-archive-disclosure.md) | 中危 | - | backdrop_cms | ✅ |
+| 2026-11-29 | CVE-2026-107844 | [CVE-2026-107844: Contao - Path Traversal via ImagesController](CVE-2026-107844_contao-path-traversal-via-imagescontroller.md) | 中危 | - | contao | ✅ |
+| 2026-11-29 | CVE-2026-109991 | [CVE-2026-109991: FunnelKit Payment Gateway for Stripe WooCommerce < 1.16.0 - Unauthenticated Data Exposure](CVE-2026-109991_funnelkit-payment-gateway-for-stripe-woocommerce-1-16-0-unauthenticated-data-exposure.md) | 高危 | - | funnelkit-stripe-woo-payment-gateway | ✅ |
+| 2026-11-29 | CVE-2026-110016 | [CVE-2026-110016: Data Tables Generator by Supsystic < 1.15.8 - Unauthenticated Table Content Disclosure](CVE-2026-110016_data-tables-generator-by-supsystic-1-15-8-unauthenticated-table-content-disclosure.md) | 中危 | - | data_tables_generator_by_supsystic | ✅ |
+| 2026-11-29 | CVE-2026-111057 | [CVE-2026-111057: Mercury 3.0.0 - 3.2.3 - Unauthenticated Terminal Access](CVE-2026-111057_mercury-3-0-0-3-2-3-unauthenticated-terminal-access.md) | 高危 | - | mercury | ✅ |
+| 2026-11-29 | CVE-2026-112947 | [CVE-2026-112947: Vite Dev Server - server.fs Bypass via vite-wasm-instance](CVE-2026-112947_vite-dev-server-server-fs-bypass-via-vite-wasm-instance.md) | 中危 | - | vite | ✅ |
+| 2026-11-29 | CVE-2026-114516 | [CVE-2026-114516: Etherpad 1.8.14 - 3.3.2 - Path Traversal](CVE-2026-114516_etherpad-1-8-14-3-3-2-path-traversal.md) | 高危 | - | etherpad | ✅ |
+| 2026-11-29 | CVE-2026-116207 | [CVE-2026-116207: YesWiki - SQL Injection](CVE-2026-116207_yeswiki-sql-injection.md) | 高危 | - | yeswiki | ✅ |
+| 2026-11-29 | CVE-2026-116692 | [CVE-2026-116692: MLflow < 3.17.0 - Third-Party Scorer Deserialization Remote Code Execution](CVE-2026-116692_mlflow-3-17-0-third-party-scorer-deserialization-remote-code-execution.md) | 高危 | - | mlflow | ✅ |
+| 2026-11-29 | CVE-2026-117566 | [CVE-2026-117566: EasyImages2.0 <= 2.8.6 - Unauthenticated Path Traversal in app/down.php](CVE-2026-117566_easyimages2-0-2-8-6-unauthenticated-path-traversal-in-app-down-php.md) | 中危 | - | easyimages2.0 | ✅ |
+| 2026-11-29 | CVE-2026-118423 | [CVE-2026-118423: WP Libre Form - Unrestricted File Upload RCE](CVE-2026-118423_wp-libre-form-unrestricted-file-upload-rce.md) | 高危 | - | wp-libre-form | ✅ |
+| 2026-11-29 | CVE-2026-119199 | [CVE-2026-119199: Nuxt < 4.6.3 - Private runtimeConfig Exposure via Dev Server](CVE-2026-119199_nuxt-4-6-3-private-runtimeconfig-exposure-via-dev-server.md) | 中危 | - | nuxt | ✅ |
+| 2026-11-29 | CVE-2026-120409 | [CVE-2026-120409: All-in-One Video Gallery < 5.1.1 - Unauthenticated Password-Protected Video Source Disclosure](CVE-2026-120409_all-in-one-video-gallery-5-1-1-unauthenticated-password-protected-video-source-disclosure.md) | 中危 | - | all-in-one_video_gallery | ✅ |
+| 2026-11-29 | CVE-2026-120413 | [CVE-2026-120413: Yoast SEO < 28.9 - Unauthenticated Private Content Disclosure via Headless REST Head Endpoint](CVE-2026-120413_yoast-seo-28-9-unauthenticated-private-content-disclosure-via-headless-rest-head-endpoint.md) | 低危 | - | wordpress-seo | ✅ |
+| 2026-11-29 | CVE-2026-120735 | [CVE-2026-120735: LatePoint <= 5.7.7 - Unauthenticated Invoice Disclosure via Access-Key Condition Injection](CVE-2026-120735_latepoint-5-7-7-unauthenticated-invoice-disclosure-via-access-key-condition-injection.md) | 高危 | - | latepoint | ✅ |
+| 2026-11-29 | CVE-2026-120846 | [CVE-2026-120846: Uncanny Automator <= 7.7.1 - Unauthenticated Recipe Disclosure](CVE-2026-120846_uncanny-automator-7-7-1-unauthenticated-recipe-disclosure.md) | 中危 | - | uncanny_automator | ✅ |
+| 2026-11-29 | CVE-2026-12122 | [CVE-2026-12122: Kirki - Unauthenticated Symbol Metadata Disclosure](CVE-2026-12122_kirki-unauthenticated-symbol-metadata-disclosure.md) | 中危 | - | kirki | ✅ |
+| 2026-11-29 | CVE-2026-121853 | [CVE-2026-121853: AppPresser < 5.0.0 - Unauthenticated Installed Plugin Version Disclosure](CVE-2026-121853_apppresser-5-0-0-unauthenticated-installed-plugin-version-disclosure.md) | 中危 | - | apppresser | ✅ |
+| 2026-11-29 | CVE-2026-122060 | [CVE-2026-122060: WP Recipe Maker < 10.9.2 - Unauthenticated Password-Protected Recipe Disclosure](CVE-2026-122060_wp-recipe-maker-10-9-2-unauthenticated-password-protected-recipe-disclosure.md) | 中危 | - | wp-recipe-maker | ✅ |
 | 2026-11-29 | CVE-2026-123655 | [CVE-2026-123655: Moodle < 5.1.8 - Unauthenticated H5P Content File Disclosure](CVE-2026-123655_moodle-5-1-8-unauthenticated-h5p-content-file-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-123698 | [CVE-2026-123698: Security For WooCommerce <= 1.0.16 - Unauthenticated Settings Disclosure](CVE-2026-123698_security-for-woocommerce-1-0-16-unauthenticated-settings-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-123751 | [CVE-2026-123751: WP Duplicate <= 1.1.11 - Unauthenticated File Upload to RCE](CVE-2026-123751_wp-duplicate-1-1-11-unauthenticated-file-upload-to-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-123807 | [CVE-2026-123807: Signal K Server 2.0.0 - 2.33.x - Path Traversal](CVE-2026-123807_signal-k-server-2-0-0-2-33-x-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-123903 | [CVE-2026-123903: VMware vCenter - Authentication Bypass](CVE-2026-123903_vmware-vcenter-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-124002 | [CVE-2026-124002: Copeland/Dixell XWEB EVO - Pre-Auth OS Command Injection via Username](CVE-2026-124002_copeland-dixell-xweb-evo-pre-auth-os-command-injection-via-username.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-124426 | [CVE-2026-124426: Craft CMS 5.0.0 - 5.11.1 - Unauthenticated GraphQL Sites-Scope Bypass via Localized Field Eager-Loading](CVE-2026-124426_craft-cms-5-0-0-5-11-1-unauthenticated-graphql-sites-scope-bypass-via-localized-field-eage.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-124450 | [CVE-2026-124450: OpenEMR FaxSMS Module - Authenticated Arbitrary File Read via disposeDocument](CVE-2026-124450_openemr-faxsms-module-authenticated-arbitrary-file-read-via-disposedocument.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-125444 | [CVE-2026-125444: King Addons for Elementor <= 51.1.87 - Unauthenticated Arbitrary Widget Rendering via Faceted Filters AJAX](CVE-2026-125444_king-addons-for-elementor-51-1-87-unauthenticated-arbitrary-widget-rendering-via-faceted-f.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-129014 | [CVE-2026-129014: Frontend Admin by DynamiApps <= 3.30.2 - Unauthenticated Arbitrary Object Pointer via change_form AJAX](CVE-2026-129014_frontend-admin-by-dynamiapps-3-30-2-unauthenticated-arbitrary-object-pointer-via-change-fo.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-129131 | [CVE-2026-129131: Gameyfin < 2.6.2 - Missing Authorization in Synchronous Hilla Endpoints](CVE-2026-129131_gameyfin-2-6-2-missing-authorization-in-synchronous-hilla-endpoints.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-129243 | [CVE-2026-129243: GeoServer Service Security Bypass via Prefixed Service Name (x/WFS)](CVE-2026-129243_geoserver-service-security-bypass-via-prefixed-service-name-x-wfs.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-129448 | [CVE-2026-129448: Apache Roller - XML-RPC Pre-Auth Deserialization RCE](CVE-2026-129448_apache-roller-xml-rpc-pre-auth-deserialization-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-130352 | [CVE-2026-130352: phpMyFAQ < 4.1.12 - Unauthenticated Private Editor Notes Disclosure via FAQ API](CVE-2026-130352_phpmyfaq-4-1-12-unauthenticated-private-editor-notes-disclosure-via-faq-api.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-130765 | [CVE-2026-130765: Obot <= 0.26.3 - Open Redirect via Tab Character in Sign-out Redirect](CVE-2026-130765_obot-0-26-3-open-redirect-via-tab-character-in-sign-out-redirect.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-131720 | [CVE-2026-131720: BookIt <= 2.6.0.8 - Unauthenticated Payment Settings (incl. Stripe Secret Key) Disclosure via Calendar Vue Prop](CVE-2026-131720_bookit-2-6-0-8-unauthenticated-payment-settings-incl-stripe-secret-key-disclosure-via-cale.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-133335 | [CVE-2026-133335: VirtueMart 4.0.0 - 4.8.7 - Unauthenticated Local File Inclusion](CVE-2026-133335_virtuemart-4-0-0-4-8-7-unauthenticated-local-file-inclusion.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-133469 | [CVE-2026-133469: XO (Xen Orchestra) - Authentication Bypass](CVE-2026-133469_xo-xen-orchestra-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-133968 | [CVE-2026-133968: monailabel - Directory Traversal](CVE-2026-133968_monailabel-directory-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-134748 | [CVE-2026-134748: Members <= 3.3.1 - Unauthenticated Private Site Bypass via Login-Path Exemption Query-Var Override](CVE-2026-134748_members-3-3-1-unauthenticated-private-site-bypass-via-login-path-exemption-query-var-overr.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-135208 | [CVE-2026-135208: Kerberos Agent - Authentication Bypass](CVE-2026-135208_kerberos-agent-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-18351 | [CVE-2026-18351: Drag and Drop File Upload for Elementor Forms <= 1.6.0 - Unauthenticated PHP File Upload](CVE-2026-18351_drag-and-drop-file-upload-for-elementor-forms-1-6-0-unauthenticated-php-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-19715 | [CVE-2026-19715: WP OAuth Server <= 6.3.0 - Unauthenticated Sensitive Data Exposure via Legacy Debug Log](CVE-2026-19715_wp-oauth-server-6-3-0-unauthenticated-sensitive-data-exposure-via-legacy-debug-log.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-20045 | [CVE-2026-20045: Cisco Unified Communications Manager - Remote Code Execution](CVE-2026-20045_cisco-unified-communications-manager-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-20131 | [CVE-2026-20131: Cisco Secure Firewall Management Center - RCE](CVE-2026-20131_cisco-secure-firewall-management-center-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-20963 | [CVE-2026-20963: Microsoft Office SharePoint - Insecure Deserialization](CVE-2026-20963_microsoft-office-sharepoint-insecure-deserialization.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-23734 | [CVE-2026-23734: XWiki Platform - Path Traversal](CVE-2026-23734_xwiki-platform-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-23794 | [CVE-2026-23794: Apache Syncope Console/Enduser < 3.0.16 / 4.0.4 - Cross-Site Scripting](CVE-2026-23794_apache-syncope-console-enduser-3-0-16-4-0-4-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-24124 | [CVE-2026-24124: Dragonfly Manager < 2.4.1 - Missing Authentication on Jobs API](CVE-2026-24124_dragonfly-manager-2-4-1-missing-authentication-on-jobs-api.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-25123 | [CVE-2026-25123: Homarr <= 1.51.0 - Unauthenticated Server-Side Request Forgery](CVE-2026-25123_homarr-1-51-0-unauthenticated-server-side-request-forgery.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-25242 | [CVE-2026-25242: Gogs <= 0.13.3 - Unauthenticated Attachment Upload](CVE-2026-25242_gogs-0-13-3-unauthenticated-attachment-upload.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-25505 | [CVE-2026-25505: Bambuddy < 0.1.7 - Missing Authentication on API Routes](CVE-2026-25505_bambuddy-0-1-7-missing-authentication-on-api-routes.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-25660 | [CVE-2026-25660: CodeChecker - Authentication Bypass](CVE-2026-25660_codechecker-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-27493 | [CVE-2026-27493: n8n < 1.123.22 - Unauthenticated Expression Injection via Form Node](CVE-2026-27493_n8n-1-123-22-unauthenticated-expression-injection-via-form-node.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-27797 | [CVE-2026-27797: Homarr <= 1.53.2 - Unauthenticated Server-Side Request Forgery](CVE-2026-27797_homarr-1-53-2-unauthenticated-server-side-request-forgery.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-27948 | [CVE-2026-27948: Copyparty < 1.20.9 - Cross-Site Scripting via setck](CVE-2026-27948_copyparty-1-20-9-cross-site-scripting-via-setck.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-28516 | [CVE-2026-28516: openDCIM - Unauthenticated SQL Injection to Remote Code Execution](CVE-2026-28516_opendcim-unauthenticated-sql-injection-to-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-29038 | [CVE-2026-29038: changedetection.io < 0.54.4 - Reflected Cross-Site Scripting via RSS Tag Feed](CVE-2026-29038_changedetection-io-0-54-4-reflected-cross-site-scripting-via-rss-tag-feed.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-29178 | [CVE-2026-29178: Lemmy <= 0.19.15 - Unauthenticated Server-Side Request Forgery](CVE-2026-29178_lemmy-0-19-15-unauthenticated-server-side-request-forgery.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-30778 | [CVE-2026-30778: Apache SkyWalking OAP < 10.4.0 - Storage Password Disclosure](CVE-2026-30778_apache-skywalking-oap-10-4-0-storage-password-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-30975 | [CVE-2026-30975: Sonarr < 4.0.16.2942 - X-Forwarded-For Authentication Bypass](CVE-2026-30975_sonarr-4-0-16-2942-x-forwarded-for-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-32201 | [CVE-2026-32201: Microsoft Office SharePoint - Spoofing](CVE-2026-32201_microsoft-office-sharepoint-spoofing.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-32248 | [CVE-2026-32248: Parse Server < 8.6.38 - Unauthenticated AuthData Non-String Id Bypass](CVE-2026-32248_parse-server-8-6-38-unauthenticated-authdata-non-string-id-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-32275 | [CVE-2026-32275: Tautulli <= 2.16.1 - Cross-Site Scripting via JSONP Callback](CVE-2026-32275_tautulli-2-16-1-cross-site-scripting-via-jsonp-callback.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-32609 | [CVE-2026-32609: Glances < 4.5.2 - Information Disclosure](CVE-2026-32609_glances-4-5-2-information-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-32760 | [CVE-2026-32760: File Browser <= 2.61.2 - Self-Registration Privilege Escalation to Administrator](CVE-2026-32760_file-browser-2-61-2-self-registration-privilege-escalation-to-administrator.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-32767 | [CVE-2026-32767: SiYuan <= 3.6.0 - Reader Role Raw SQL via fullTextSearchBlock](CVE-2026-32767_siyuan-3-6-0-reader-role-raw-sql-via-fulltextsearchblock.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-33638 | [CVE-2026-33638: Ech0 < 4.2.0 - Unauthenticated User List Disclosure](CVE-2026-33638_ech0-4-2-0-unauthenticated-user-list-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-33669 | [CVE-2026-33669: SiYuan < 3.6.2 - Publishing Service Unauthenticated Document Reading](CVE-2026-33669_siyuan-3-6-2-publishing-service-unauthenticated-document-reading.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-33670 | [CVE-2026-33670: SiYuan < 3.6.2 - Publishing Service Unauthenticated Directory Listing](CVE-2026-33670_siyuan-3-6-2-publishing-service-unauthenticated-directory-listing.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-34400 | [CVE-2026-34400: Alerta - SQL Injection](CVE-2026-34400_alerta-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-3514 | [CVE-2026-3514: Prefect Server < 3.6.22 - Authentication Bypass via Health Check Path Suffix](CVE-2026-3514_prefect-server-3-6-22-authentication-bypass-via-health-check-path-suffix.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-35413 | [CVE-2026-35413: Directus < 11.16.1 - GraphQL Introspection Control Bypass](CVE-2026-35413_directus-11-16-1-graphql-introspection-control-bypass.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-35672 | [CVE-2026-35672: phpMyFAQ <= 4.1.2 - Authentication Bypass via Empty API Token](CVE-2026-35672_phpmyfaq-4-1-2-authentication-bypass-via-empty-api-token.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-39732 | [CVE-2026-39732: Transliterator < 2.5.14 - Unauthenticated SQL Injection](CVE-2026-39732_transliterator-2-5-14-unauthenticated-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-39938 | [CVE-2026-39938: Cacti <= 1.2.30 - Unauthenticated Local File Inclusion via graph_theme](CVE-2026-39938_cacti-1-2-30-unauthenticated-local-file-inclusion-via-graph-theme.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-40293 | [CVE-2026-40293: OpenFGA <= 1.13.1 - Preshared API Key Disclosure](CVE-2026-40293_openfga-1-13-1-preshared-api-key-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-41130 | [CVE-2026-41130: Craft CMS < 4.17.9, < 5.9.15 - Unauthenticated Server-Side Request Forgery](CVE-2026-41130_craft-cms-4-17-9-5-9-15-unauthenticated-server-side-request-forgery.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-41327 | [CVE-2026-41327: Dgraph < 25.3.3 / < 24.1.8 - DQL Injection](CVE-2026-41327_dgraph-25-3-3-24-1-8-dql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-41428 | [CVE-2026-41428: Budibase <= 3.35.3 - Authentication Bypass](CVE-2026-41428_budibase-3-35-3-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-41661 | [CVE-2026-41661: Admidio <= 5.0.8 - Cross-Site Scripting](CVE-2026-41661_admidio-5-0-8-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-42608 | [CVE-2026-42608: Grav CMS < 1.7.53.4 - Unauthenticated Path Traversal via FormFlash](CVE-2026-42608_grav-cms-1-7-53-4-unauthenticated-path-traversal-via-formflash.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-42897 | [CVE-2026-42897: Microsoft Exchange Server - Stored XSS](CVE-2026-42897_microsoft-exchange-server-stored-xss.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-43644 | [CVE-2026-43644: podinfo <= 6.11.2 - Cross-Site Scripting](CVE-2026-43644_podinfo-6-11-2-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-44478 | [CVE-2026-44478: Hoppscotch < 2026.4.0 - Onboarding Config Disclosure via Empty Recovery Token](CVE-2026-44478_hoppscotch-2026-4-0-onboarding-config-disclosure-via-empty-recovery-token.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-45140 | [CVE-2026-45140: Chamilo LMS <= 2.0.0 - Unauthenticated Arbitrary File Upload via CStudio big-upload.php](CVE-2026-45140_chamilo-lms-2-0-0-unauthenticated-arbitrary-file-upload-via-cstudio-big-upload-php.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-45627 | [CVE-2026-45627: Arcane <= 1.18.1 - Cross-Site Scripting](CVE-2026-45627_arcane-1-18-1-cross-site-scripting.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-48053 | [CVE-2026-48053: Kolibri <= 0.19.3 - Unauthenticated Server-Side Request Forgery](CVE-2026-48053_kolibri-0-19-3-unauthenticated-server-side-request-forgery.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-48356 | [CVE-2026-48356: Adobe Commerce & Magento Open Source - Unrestricted File Upload](CVE-2026-48356_adobe-commerce-magento-open-source-unrestricted-file-upload.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-49352 | [CVE-2026-49352: 9router 0.2.21-0.4.41 - Hardcoded JWT Secret Authentication Bypass](CVE-2026-49352_9router-0-2-21-0-4-41-hardcoded-jwt-secret-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-49360 | [CVE-2026-49360: Recce <= 1.49.0 - Unauthenticated SQL Execution to Local File Read](CVE-2026-49360_recce-1-49-0-unauthenticated-sql-execution-to-local-file-read.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-49869 | [CVE-2026-49869: Kestra OSS - Authentication Bypass via Configs Path Suffix](CVE-2026-49869_kestra-oss-authentication-bypass-via-configs-path-suffix.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-49980 | [CVE-2026-49980: Rclone 1.46.0 - 1.74.2 - Unauthenticated Arbitrary File Read via --rc-serve](CVE-2026-49980_rclone-1-46-0-1-74-2-unauthenticated-arbitrary-file-read-via-rc-serve.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-50522 | [CVE-2026-50522: Microsoft SharePoint Server - Remote Code Execution](CVE-2026-50522_microsoft-sharepoint-server-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-52769 | [CVE-2026-52769: YesWiki 4.6.2 - 4.6.5 - Unauthenticated Server-Side Request Forgery](CVE-2026-52769_yeswiki-4-6-2-4-6-5-unauthenticated-server-side-request-forgery.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-52881 | [CVE-2026-52881: MantisBT <= 2.28.3 - Cross-Site Scripting](CVE-2026-52881_mantisbt-2-28-3-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-53754 | [CVE-2026-53754: Crawl4AI - Server Side Request Forgery](CVE-2026-53754_crawl4ai-server-side-request-forgery.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-54386 | [CVE-2026-54386: marimo < 0.23.9 - Cross-Site Scripting](CVE-2026-54386_marimo-0-23-9-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-55641 | [CVE-2026-55641: 9router < 0.5.2 - Authentication Bypass via Host Header Spoofing](CVE-2026-55641_9router-0-5-2-authentication-bypass-via-host-header-spoofing.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-56164 | [CVE-2026-56164: Microsoft Office SharePoint - Broken Access Control](CVE-2026-56164_microsoft-office-sharepoint-broken-access-control.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-57148 | [CVE-2026-57148: PraisonAI Platform <= 0.1.4 - Hardcoded JWT Secret Authentication Bypass](CVE-2026-57148_praisonai-platform-0-1-4-hardcoded-jwt-secret-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-57573 | [CVE-2026-57573: Crawl4AI <= 0.8.9 - Server-Side Request Forgery via Streaming Crawl](CVE-2026-57573_crawl4ai-0-8-9-server-side-request-forgery-via-streaming-crawl.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-58400 | [CVE-2026-58400: GeoNetwork < 4.4.12 / < 4.2.17 - Unauthenticated RCE](CVE-2026-58400_geonetwork-4-4-12-4-2-17-unauthenticated-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-59148 | [CVE-2026-59148: Mockoon < 9.7.0 - Unauthenticated Admin API](CVE-2026-59148_mockoon-9-7-0-unauthenticated-admin-api.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-59309 | [CVE-2026-59309: VMware vCenter Server - Authentication Bypass](CVE-2026-59309_vmware-vcenter-server-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-59310 | [CVE-2026-59310: VMware vCenter Server - Remote Code Execution](CVE-2026-59310_vmware-vcenter-server-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-61426 | [CVE-2026-61426: PraisonAI AgentOS < 1.7.3 - Missing Authentication](CVE-2026-61426_praisonai-agentos-1-7-3-missing-authentication.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-61740 | [CVE-2026-61740: LightRAG < 1.5.4 - Authentication Bypass via Guest Token](CVE-2026-61740_lightrag-1-5-4-authentication-bypass-via-guest-token.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-62032 | [CVE-2026-62032: DirectoryPress <= 3.6.27 - Unauthenticated Local File Inclusion](CVE-2026-62032_directorypress-3-6-27-unauthenticated-local-file-inclusion.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-62252 | [CVE-2026-62252: Homer < 11.0.283 - Hardcoded Default Admin Password](CVE-2026-62252_homer-11-0-283-hardcoded-default-admin-password.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-62253 | [CVE-2026-62253: Homer - Authentication Bypass](CVE-2026-62253_homer-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-62314 | [CVE-2026-62314: Anubis 1.22.0 - 1.25.0 - Bot Protection Bypass via X-Original-URI](CVE-2026-62314_anubis-1-22-0-1-25-0-bot-protection-bypass-via-x-original-uri.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-63189 | [CVE-2026-63189: Dialoqbase < 1.11.5 - Unauthenticated Arbitrary File Read](CVE-2026-63189_dialoqbase-1-11-5-unauthenticated-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-63219 | [CVE-2026-63219: GeoNetwork - Pre-Auth Formatter Upload (Missing Authorization)](CVE-2026-63219_geonetwork-pre-auth-formatter-upload-missing-authorization.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-63445 | [CVE-2026-63445: Perses < 0.54.0-rc.0 - Path Traversal Arbitrary File Read](CVE-2026-63445_perses-0-54-0-rc-0-path-traversal-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-63520 | [CVE-2026-63520: Microsoft Office SharePoint - Remote Code Execution](CVE-2026-63520_microsoft-office-sharepoint-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-63644 | [CVE-2026-63644: bird-lgproxy <= 1.4.6 - Arbitrary File Read](CVE-2026-63644_bird-lgproxy-1-4-6-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-69083 | [CVE-2026-69083: SiYuan <= 3.7.2 - Asset Content Search SQL Injection](CVE-2026-69083_siyuan-3-7-2-asset-content-search-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-71427 | [CVE-2026-71427: WPGraphQL Content Blocks < 4.8.6 - Password-Protected Post Block Disclosure](CVE-2026-71427_wpgraphql-content-blocks-4-8-6-password-protected-post-block-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-72788 | [CVE-2026-72788: SiYuan < 3.8.0 - Publish Service UI Layout Disclosure](CVE-2026-72788_siyuan-3-8-0-publish-service-ui-layout-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-73245 | [CVE-2026-73245: Kestra < 2.0.0 - Unauthenticated Management Endpoint Exposure](CVE-2026-73245_kestra-2-0-0-unauthenticated-management-endpoint-exposure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-73969 | [CVE-2026-73969: AnsibleForms <= 6.2.0 - Authentication Bypass via Hard-coded Default JWT Signing Secret](CVE-2026-73969_ansibleforms-6-2-0-authentication-bypass-via-hard-coded-default-jwt-signing-secret.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-75597 | [CVE-2026-75597: pyLoad <= 0.5.0b3.dev100 - Missing Authentication on Template Rendering](CVE-2026-75597_pyload-0-5-0b3-dev100-missing-authentication-on-template-rendering.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-75918 | [CVE-2026-75918: phpMyFAQ < 4.1.7 - Password Reset Token Exposure via Public Tracking File](CVE-2026-75918_phpmyfaq-4-1-7-password-reset-token-exposure-via-public-tracking-file.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-77244 | [CVE-2026-77244: mcp-atlassian - Unauthenticated Global Credential Fallback](CVE-2026-77244_mcp-atlassian-unauthenticated-global-credential-fallback.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-77318 | [CVE-2026-77318: Jupyter MCP Server <= 1.0.2 - Unauthenticated Management Routes](CVE-2026-77318_jupyter-mcp-server-1-0-2-unauthenticated-management-routes.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-77606 | [CVE-2026-77606: Semantic MediaWiki <= 7.1.0 - Cross-Site Scripting](CVE-2026-77606_semantic-mediawiki-7-1-0-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-77608 | [CVE-2026-77608: Semantic MediaWiki <= 7.1.0 - Reflected Cross-Site Scripting](CVE-2026-77608_semantic-mediawiki-7-1-0-reflected-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-77610 | [CVE-2026-77610: Semantic MediaWiki <= 7.1.0 - Reflected Cross-Site Scripting via Query Debug Output](CVE-2026-77610_semantic-mediawiki-7-1-0-reflected-cross-site-scripting-via-query-debug-output.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-77616 | [CVE-2026-77616: Semantic MediaWiki 7.0.0-7.1.0 - Cross-Site Scripting](CVE-2026-77616_semantic-mediawiki-7-0-0-7-1-0-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-81195 | [CVE-2026-81195: MasterStudy LMS < 3.7.46 - Student Enrollment Disclosure](CVE-2026-81195_masterstudy-lms-3-7-46-student-enrollment-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-81197 | [CVE-2026-81197: MasterStudy LMS < 3.7.46 - Unauthenticated Unpublished Course Disclosure](CVE-2026-81197_masterstudy-lms-3-7-46-unauthenticated-unpublished-course-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-86538 | [CVE-2026-86538: knowns <= 0.29.1 - Unauthenticated Arbitrary File Read via Template Preview Path Traversal](CVE-2026-86538_knowns-0-29-1-unauthenticated-arbitrary-file-read-via-template-preview-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-87916 | [CVE-2026-87916: WPBot - Unauthenticated Chat Session Data Disclosure](CVE-2026-87916_wpbot-unauthenticated-chat-session-data-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-88995 | [CVE-2026-88995: Bookit < 2.6.0.1 - Unauthenticated Appointment Data Disclosure via Availability Check](CVE-2026-88995_bookit-2-6-0-1-unauthenticated-appointment-data-disclosure-via-availability-check.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2026-96662 | [CVE-2026-96662: LatePoint <= 5.7.2 - Unauthenticated SQL Injection](CVE-2026-96662_latepoint-5-7-2-unauthenticated-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [acti-web-configurator-default-login: ACTi Web Configurator - Default Login](2026_acti-web-configurator-default-login-acti-web-configurator-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [anylogic-server-default-login: AnyLogic Team License Server - Default Login](2026_anylogic-server-default-login-anylogic-team-license-server-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [audiobookshelf-installer: Audiobookshelf - Installer](2026_audiobookshelf-installer-audiobookshelf-installer.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [cyber-power-ups-default-login: CyberPower UPS Remote Management - Default Login](2026_cyber-power-ups-default-login-cyberpower-ups-remote-management-default-login.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | - | [dinky-default-login: Dinky - Default Login](2026_dinky-default-login-dinky-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [engenius-default-login: EnGenius Wireless Access Point - Default Login](2026_engenius-default-login-engenius-wireless-access-point-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [gw-security-camera-default-login: GW Security IP Camera - Default Login](2026_gw-security-camera-default-login-gw-security-ip-camera-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [kerberos-agent-default-login: Kerberos.io Agent - Default Login](2026_kerberos-agent-default-login-kerberos-io-agent-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [komga-installer: Komga - Installer Exposure](2026_komga-installer-komga-installer-exposure.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [kuboard-default-login: Kuboard - Default Login](2026_kuboard-default-login-kuboard-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [mealie-default-login: Mealie - Default Login](2026_mealie-default-login-mealie-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [misp-default-login: MISP - Default Login](2026_misp-default-login-misp-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [pgweb-unauth: Pgweb - Unauthenticated Database Access](2026_pgweb-unauth-pgweb-unauthenticated-database-access.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [polycom-default-login: Polycom Web Configuration Utility - Default Login](2026_polycom-default-login-polycom-web-configuration-utility-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [schneider-electric-default-login: Schneider Electric - Default Login](2026_schneider-electric-default-login-schneider-electric-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [sitesage-default-login: Powerhouse Dynamics SiteSage Gateway - Default Login](2026_sitesage-default-login-powerhouse-dynamics-sitesage-gateway-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [star-printer-default-login: Star Micronics TSP100III Printer - Default Login](2026_star-printer-default-login-star-micronics-tsp100iii-printer-default-login.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | - | [symetrix-default-login: Symetrix VoIP Interface - Default Login](2026_symetrix-default-login-symetrix-voip-interface-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [technitium-dns-server-default-login: Technitium DNS Server - Default Login](2026_technitium-dns-server-default-login-technitium-dns-server-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [unity-catalog-unauth: Unity Catalog - Unauthenticated API Access](2026_unity-catalog-unauth-unity-catalog-unauthenticated-api-access.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [wallabag-default-login: wallabag - Default Login](2026_wallabag-default-login-wallabag-default-login.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | - | [xerox-altalink-default-login: Xerox AltaLink Printer - Default Login](2026_xerox-altalink-default-login-xerox-altalink-printer-default-login.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | - | [zebra-web-default-login: Zebra Print Server - Default Login](2026_zebra-web-default-login-zebra-print-server-default-login.md) | 高危 | - | - | ✅ |
+| 2026-11-29 | CVE-2026-123698 | [CVE-2026-123698: Security For WooCommerce <= 1.0.16 - Unauthenticated Settings Disclosure](CVE-2026-123698_security-for-woocommerce-1-0-16-unauthenticated-settings-disclosure.md) | 中危 | - | ultimate-security-for-woocommerce | ✅ |
+| 2026-11-29 | CVE-2026-123751 | [CVE-2026-123751: WP Duplicate <= 1.1.11 - Unauthenticated File Upload to RCE](CVE-2026-123751_wp-duplicate-1-1-11-unauthenticated-file-upload-to-rce.md) | 高危 | - | local-sync | ✅ |
+| 2026-11-29 | CVE-2026-123807 | [CVE-2026-123807: Signal K Server 2.0.0 - 2.33.x - Path Traversal](CVE-2026-123807_signal-k-server-2-0-0-2-33-x-path-traversal.md) | 高危 | - | signalk-server | ✅ |
+| 2026-11-29 | CVE-2026-123903 | [CVE-2026-123903: VMware vCenter - Authentication Bypass](CVE-2026-123903_vmware-vcenter-authentication-bypass.md) | 高危 | - | vcenter_server | ✅ |
+| 2026-11-29 | CVE-2026-124002 | [CVE-2026-124002: Copeland/Dixell XWEB EVO - Pre-Auth OS Command Injection via Username](CVE-2026-124002_copeland-dixell-xweb-evo-pre-auth-os-command-injection-via-username.md) | 高危 | - | XWEB EVO | ✅ |
+| 2026-11-29 | CVE-2026-124426 | [CVE-2026-124426: Craft CMS 5.0.0 - 5.11.1 - Unauthenticated GraphQL Sites-Scope Bypass via Localized Field Eager-Loading](CVE-2026-124426_craft-cms-5-0-0-5-11-1-unauthenticated-graphql-sites-scope-bypass-via-localized-field-eage.md) | 中危 | - | craft_cms | ✅ |
+| 2026-11-29 | CVE-2026-124450 | [CVE-2026-124450: OpenEMR FaxSMS Module - Authenticated Arbitrary File Read via disposeDocument](CVE-2026-124450_openemr-faxsms-module-authenticated-arbitrary-file-read-via-disposedocument.md) | 高危 | - | openemr | ✅ |
+| 2026-11-29 | CVE-2026-125444 | [CVE-2026-125444: King Addons for Elementor <= 51.1.87 - Unauthenticated Arbitrary Widget Rendering via Faceted Filters AJAX](CVE-2026-125444_king-addons-for-elementor-51-1-87-unauthenticated-arbitrary-widget-rendering-via-faceted-f.md) | 中危 | - | king-addons-for-elementor | ✅ |
+| 2026-11-29 | CVE-2026-129014 | [CVE-2026-129014: Frontend Admin by DynamiApps <= 3.30.2 - Unauthenticated Arbitrary Object Pointer via change_form AJAX](CVE-2026-129014_frontend-admin-by-dynamiapps-3-30-2-unauthenticated-arbitrary-object-pointer-via-change-fo.md) | 中危 | - | acf-frontend-form-element | ✅ |
+| 2026-11-29 | CVE-2026-129131 | [CVE-2026-129131: Gameyfin < 2.6.2 - Missing Authorization in Synchronous Hilla Endpoints](CVE-2026-129131_gameyfin-2-6-2-missing-authorization-in-synchronous-hilla-endpoints.md) | 中危 | - | gameyfin | ✅ |
+| 2026-11-29 | CVE-2026-129243 | [CVE-2026-129243: GeoServer Service Security Bypass via Prefixed Service Name (x/WFS)](CVE-2026-129243_geoserver-service-security-bypass-via-prefixed-service-name-x-wfs.md) | 高危 | - | geoserver | ✅ |
+| 2026-11-29 | CVE-2026-129448 | [CVE-2026-129448: Apache Roller - XML-RPC Pre-Auth Deserialization RCE](CVE-2026-129448_apache-roller-xml-rpc-pre-auth-deserialization-rce.md) | 高危 | - | roller | ✅ |
+| 2026-11-29 | CVE-2026-130352 | [CVE-2026-130352: phpMyFAQ < 4.1.12 - Unauthenticated Private Editor Notes Disclosure via FAQ API](CVE-2026-130352_phpmyfaq-4-1-12-unauthenticated-private-editor-notes-disclosure-via-faq-api.md) | 中危 | - | phpmyfaq | ✅ |
+| 2026-11-29 | CVE-2026-130765 | [CVE-2026-130765: Obot <= 0.26.3 - Open Redirect via Tab Character in Sign-out Redirect](CVE-2026-130765_obot-0-26-3-open-redirect-via-tab-character-in-sign-out-redirect.md) | 中危 | - | obot | ✅ |
+| 2026-11-29 | CVE-2026-131720 | [CVE-2026-131720: BookIt <= 2.6.0.8 - Unauthenticated Payment Settings (incl. Stripe Secret Key) Disclosure via Calendar Vue Prop](CVE-2026-131720_bookit-2-6-0-8-unauthenticated-payment-settings-incl-stripe-secret-key-disclosure-via-cale.md) | 高危 | - | bookit | ✅ |
+| 2026-11-29 | CVE-2026-133335 | [CVE-2026-133335: VirtueMart 4.0.0 - 4.8.7 - Unauthenticated Local File Inclusion](CVE-2026-133335_virtuemart-4-0-0-4-8-7-unauthenticated-local-file-inclusion.md) | 高危 | - | virtuemart | ✅ |
+| 2026-11-29 | CVE-2026-133469 | [CVE-2026-133469: XO (Xen Orchestra) - Authentication Bypass](CVE-2026-133469_xo-xen-orchestra-authentication-bypass.md) | 高危 | - | xen-orchestra | ✅ |
+| 2026-11-29 | CVE-2026-133968 | [CVE-2026-133968: monailabel - Directory Traversal](CVE-2026-133968_monailabel-directory-traversal.md) | 高危 | - | monailabel | ✅ |
+| 2026-11-29 | CVE-2026-134748 | [CVE-2026-134748: Members <= 3.3.1 - Unauthenticated Private Site Bypass via Login-Path Exemption Query-Var Override](CVE-2026-134748_members-3-3-1-unauthenticated-private-site-bypass-via-login-path-exemption-query-var-overr.md) | 中危 | - | members | ✅ |
+| 2026-11-29 | CVE-2026-135208 | [CVE-2026-135208: Kerberos Agent - Authentication Bypass](CVE-2026-135208_kerberos-agent-authentication-bypass.md) | 高危 | - | agent | ✅ |
+| 2026-11-29 | CVE-2026-18351 | [CVE-2026-18351: Drag and Drop File Upload for Elementor Forms <= 1.6.0 - Unauthenticated PHP File Upload](CVE-2026-18351_drag-and-drop-file-upload-for-elementor-forms-1-6-0-unauthenticated-php-file-upload.md) | 高危 | - | drag-and-drop-file-upload-for-elementor-forms | ✅ |
+| 2026-11-29 | CVE-2026-19715 | [CVE-2026-19715: WP OAuth Server <= 6.3.0 - Unauthenticated Sensitive Data Exposure via Legacy Debug Log](CVE-2026-19715_wp-oauth-server-6-3-0-unauthenticated-sensitive-data-exposure-via-legacy-debug-log.md) | 高危 | - | miniorange-oauth-20-server | ✅ |
+| 2026-11-29 | CVE-2026-20045 | [CVE-2026-20045: Cisco Unified Communications Manager - Remote Code Execution](CVE-2026-20045_cisco-unified-communications-manager-remote-code-execution.md) | 高危 | - | unified_communications_manager | ✅ |
+| 2026-11-29 | CVE-2026-20131 | [CVE-2026-20131: Cisco Secure Firewall Management Center - RCE](CVE-2026-20131_cisco-secure-firewall-management-center-rce.md) | 高危 | - | secure_firewall_management_center | ✅ |
+| 2026-11-29 | CVE-2026-20963 | [CVE-2026-20963: Microsoft Office SharePoint - Insecure Deserialization](CVE-2026-20963_microsoft-office-sharepoint-insecure-deserialization.md) | 高危 | - | sharepoint_server | ✅ |
+| 2026-11-29 | CVE-2026-23734 | [CVE-2026-23734: XWiki Platform - Path Traversal](CVE-2026-23734_xwiki-platform-path-traversal.md) | 高危 | - | xwiki | ✅ |
+| 2026-11-29 | CVE-2026-23794 | [CVE-2026-23794: Apache Syncope Console/Enduser < 3.0.16 / 4.0.4 - Cross-Site Scripting](CVE-2026-23794_apache-syncope-console-enduser-3-0-16-4-0-4-cross-site-scripting.md) | 中危 | - | syncope | ✅ |
+| 2026-11-29 | CVE-2026-24124 | [CVE-2026-24124: Dragonfly Manager < 2.4.1 - Missing Authentication on Jobs API](CVE-2026-24124_dragonfly-manager-2-4-1-missing-authentication-on-jobs-api.md) | 高危 | - | dragonfly | ✅ |
+| 2026-11-29 | CVE-2026-25123 | [CVE-2026-25123: Homarr <= 1.51.0 - Unauthenticated Server-Side Request Forgery](CVE-2026-25123_homarr-1-51-0-unauthenticated-server-side-request-forgery.md) | 中危 | - | homarr | ✅ |
+| 2026-11-29 | CVE-2026-25242 | [CVE-2026-25242: Gogs <= 0.13.3 - Unauthenticated Attachment Upload](CVE-2026-25242_gogs-0-13-3-unauthenticated-attachment-upload.md) | 高危 | - | gogs | ✅ |
+| 2026-11-29 | CVE-2026-25505 | [CVE-2026-25505: Bambuddy < 0.1.7 - Missing Authentication on API Routes](CVE-2026-25505_bambuddy-0-1-7-missing-authentication-on-api-routes.md) | 高危 | - | bambuddy | ✅ |
+| 2026-11-29 | CVE-2026-25660 | [CVE-2026-25660: CodeChecker - Authentication Bypass](CVE-2026-25660_codechecker-authentication-bypass.md) | 高危 | - | codechecker | ✅ |
+| 2026-11-29 | CVE-2026-27493 | [CVE-2026-27493: n8n < 1.123.22 - Unauthenticated Expression Injection via Form Node](CVE-2026-27493_n8n-1-123-22-unauthenticated-expression-injection-via-form-node.md) | 高危 | - | n8n | ✅ |
+| 2026-11-29 | CVE-2026-27797 | [CVE-2026-27797: Homarr <= 1.53.2 - Unauthenticated Server-Side Request Forgery](CVE-2026-27797_homarr-1-53-2-unauthenticated-server-side-request-forgery.md) | 中危 | - | homarr | ✅ |
+| 2026-11-29 | CVE-2026-27948 | [CVE-2026-27948: Copyparty < 1.20.9 - Cross-Site Scripting via setck](CVE-2026-27948_copyparty-1-20-9-cross-site-scripting-via-setck.md) | 中危 | - | copyparty | ✅ |
+| 2026-11-29 | CVE-2026-28516 | [CVE-2026-28516: openDCIM - Unauthenticated SQL Injection to Remote Code Execution](CVE-2026-28516_opendcim-unauthenticated-sql-injection-to-remote-code-execution.md) | 高危 | - | opendcim | ✅ |
+| 2026-11-29 | CVE-2026-29038 | [CVE-2026-29038: changedetection.io < 0.54.4 - Reflected Cross-Site Scripting via RSS Tag Feed](CVE-2026-29038_changedetection-io-0-54-4-reflected-cross-site-scripting-via-rss-tag-feed.md) | 中危 | - | changedetection | ✅ |
+| 2026-11-29 | CVE-2026-29178 | [CVE-2026-29178: Lemmy <= 0.19.15 - Unauthenticated Server-Side Request Forgery](CVE-2026-29178_lemmy-0-19-15-unauthenticated-server-side-request-forgery.md) | 高危 | - | lemmy | ✅ |
+| 2026-11-29 | CVE-2026-30778 | [CVE-2026-30778: Apache SkyWalking OAP < 10.4.0 - Storage Password Disclosure](CVE-2026-30778_apache-skywalking-oap-10-4-0-storage-password-disclosure.md) | 高危 | - | skywalking | ✅ |
+| 2026-11-29 | CVE-2026-30975 | [CVE-2026-30975: Sonarr < 4.0.16.2942 - X-Forwarded-For Authentication Bypass](CVE-2026-30975_sonarr-4-0-16-2942-x-forwarded-for-authentication-bypass.md) | 高危 | - | sonarr | ✅ |
+| 2026-11-29 | CVE-2026-32201 | [CVE-2026-32201: Microsoft Office SharePoint - Spoofing](CVE-2026-32201_microsoft-office-sharepoint-spoofing.md) | 中危 | - | sharepoint_server | ✅ |
+| 2026-11-29 | CVE-2026-32248 | [CVE-2026-32248: Parse Server < 8.6.38 - Unauthenticated AuthData Non-String Id Bypass](CVE-2026-32248_parse-server-8-6-38-unauthenticated-authdata-non-string-id-bypass.md) | 高危 | - | parse-server | ✅ |
+| 2026-11-29 | CVE-2026-32275 | [CVE-2026-32275: Tautulli <= 2.16.1 - Cross-Site Scripting via JSONP Callback](CVE-2026-32275_tautulli-2-16-1-cross-site-scripting-via-jsonp-callback.md) | 中危 | - | tautulli | ✅ |
+| 2026-11-29 | CVE-2026-32609 | [CVE-2026-32609: Glances < 4.5.2 - Information Disclosure](CVE-2026-32609_glances-4-5-2-information-disclosure.md) | 高危 | - | glances | ✅ |
+| 2026-11-29 | CVE-2026-32760 | [CVE-2026-32760: File Browser <= 2.61.2 - Self-Registration Privilege Escalation to Administrator](CVE-2026-32760_file-browser-2-61-2-self-registration-privilege-escalation-to-administrator.md) | 高危 | - | filebrowser | ✅ |
+| 2026-11-29 | CVE-2026-32767 | [CVE-2026-32767: SiYuan <= 3.6.0 - Reader Role Raw SQL via fullTextSearchBlock](CVE-2026-32767_siyuan-3-6-0-reader-role-raw-sql-via-fulltextsearchblock.md) | 高危 | - | siyuan | ✅ |
+| 2026-11-29 | CVE-2026-33638 | [CVE-2026-33638: Ech0 < 4.2.0 - Unauthenticated User List Disclosure](CVE-2026-33638_ech0-4-2-0-unauthenticated-user-list-disclosure.md) | 中危 | - | ech0 | ✅ |
+| 2026-11-29 | CVE-2026-33669 | [CVE-2026-33669: SiYuan < 3.6.2 - Publishing Service Unauthenticated Document Reading](CVE-2026-33669_siyuan-3-6-2-publishing-service-unauthenticated-document-reading.md) | 高危 | - | siyuan | ✅ |
+| 2026-11-29 | CVE-2026-33670 | [CVE-2026-33670: SiYuan < 3.6.2 - Publishing Service Unauthenticated Directory Listing](CVE-2026-33670_siyuan-3-6-2-publishing-service-unauthenticated-directory-listing.md) | 高危 | - | siyuan | ✅ |
+| 2026-11-29 | CVE-2026-34400 | [CVE-2026-34400: Alerta - SQL Injection](CVE-2026-34400_alerta-sql-injection.md) | 高危 | - | alerta | ✅ |
+| 2026-11-29 | CVE-2026-3514 | [CVE-2026-3514: Prefect Server < 3.6.22 - Authentication Bypass via Health Check Path Suffix](CVE-2026-3514_prefect-server-3-6-22-authentication-bypass-via-health-check-path-suffix.md) | 高危 | - | prefect | ✅ |
+| 2026-11-29 | CVE-2026-35413 | [CVE-2026-35413: Directus < 11.16.1 - GraphQL Introspection Control Bypass](CVE-2026-35413_directus-11-16-1-graphql-introspection-control-bypass.md) | 中危 | - | directus | ✅ |
+| 2026-11-29 | CVE-2026-35672 | [CVE-2026-35672: phpMyFAQ <= 4.1.2 - Authentication Bypass via Empty API Token](CVE-2026-35672_phpmyfaq-4-1-2-authentication-bypass-via-empty-api-token.md) | 高危 | - | phpmyfaq | ✅ |
+| 2026-11-29 | CVE-2026-39732 | [CVE-2026-39732: Transliterator < 2.5.14 - Unauthenticated SQL Injection](CVE-2026-39732_transliterator-2-5-14-unauthenticated-sql-injection.md) | 高危 | - | serbian-transliteration | ✅ |
+| 2026-11-29 | CVE-2026-39938 | [CVE-2026-39938: Cacti <= 1.2.30 - Unauthenticated Local File Inclusion via graph_theme](CVE-2026-39938_cacti-1-2-30-unauthenticated-local-file-inclusion-via-graph-theme.md) | 高危 | - | cacti | ✅ |
+| 2026-11-29 | CVE-2026-40293 | [CVE-2026-40293: OpenFGA <= 1.13.1 - Preshared API Key Disclosure](CVE-2026-40293_openfga-1-13-1-preshared-api-key-disclosure.md) | 中危 | - | openfga | ✅ |
+| 2026-11-29 | CVE-2026-41130 | [CVE-2026-41130: Craft CMS < 4.17.9, < 5.9.15 - Unauthenticated Server-Side Request Forgery](CVE-2026-41130_craft-cms-4-17-9-5-9-15-unauthenticated-server-side-request-forgery.md) | 中危 | - | craft_cms | ✅ |
+| 2026-11-29 | CVE-2026-41327 | [CVE-2026-41327: Dgraph < 25.3.3 / < 24.1.8 - DQL Injection](CVE-2026-41327_dgraph-25-3-3-24-1-8-dql-injection.md) | 高危 | - | dgraph | ✅ |
+| 2026-11-29 | CVE-2026-41428 | [CVE-2026-41428: Budibase <= 3.35.3 - Authentication Bypass](CVE-2026-41428_budibase-3-35-3-authentication-bypass.md) | 高危 | - | budibase | ✅ |
+| 2026-11-29 | CVE-2026-41661 | [CVE-2026-41661: Admidio <= 5.0.8 - Cross-Site Scripting](CVE-2026-41661_admidio-5-0-8-cross-site-scripting.md) | 中危 | - | admidio | ✅ |
+| 2026-11-29 | CVE-2026-42608 | [CVE-2026-42608: Grav CMS < 1.7.53.4 - Unauthenticated Path Traversal via FormFlash](CVE-2026-42608_grav-cms-1-7-53-4-unauthenticated-path-traversal-via-formflash.md) | 高危 | - | grav | ✅ |
+| 2026-11-29 | CVE-2026-42897 | [CVE-2026-42897: Microsoft Exchange Server - Stored XSS](CVE-2026-42897_microsoft-exchange-server-stored-xss.md) | 高危 | - | exchange_server | ✅ |
+| 2026-11-29 | CVE-2026-43644 | [CVE-2026-43644: podinfo <= 6.11.2 - Cross-Site Scripting](CVE-2026-43644_podinfo-6-11-2-cross-site-scripting.md) | 中危 | - | podinfo | ✅ |
+| 2026-11-29 | CVE-2026-44478 | [CVE-2026-44478: Hoppscotch < 2026.4.0 - Onboarding Config Disclosure via Empty Recovery Token](CVE-2026-44478_hoppscotch-2026-4-0-onboarding-config-disclosure-via-empty-recovery-token.md) | 高危 | - | hoppscotch | ✅ |
+| 2026-11-29 | CVE-2026-45140 | [CVE-2026-45140: Chamilo LMS <= 2.0.0 - Unauthenticated Arbitrary File Upload via CStudio big-upload.php](CVE-2026-45140_chamilo-lms-2-0-0-unauthenticated-arbitrary-file-upload-via-cstudio-big-upload-php.md) | 高危 | - | chamilo_lms | ✅ |
+| 2026-11-29 | CVE-2026-45627 | [CVE-2026-45627: Arcane <= 1.18.1 - Cross-Site Scripting](CVE-2026-45627_arcane-1-18-1-cross-site-scripting.md) | 高危 | - | arcane | ✅ |
+| 2026-11-29 | CVE-2026-48053 | [CVE-2026-48053: Kolibri <= 0.19.3 - Unauthenticated Server-Side Request Forgery](CVE-2026-48053_kolibri-0-19-3-unauthenticated-server-side-request-forgery.md) | 中危 | - | kolibri | ✅ |
+| 2026-11-29 | CVE-2026-48356 | [CVE-2026-48356: Adobe Commerce & Magento Open Source - Unrestricted File Upload](CVE-2026-48356_adobe-commerce-magento-open-source-unrestricted-file-upload.md) | 高危 | - | commerce | ✅ |
+| 2026-11-29 | CVE-2026-49352 | [CVE-2026-49352: 9router 0.2.21-0.4.41 - Hardcoded JWT Secret Authentication Bypass](CVE-2026-49352_9router-0-2-21-0-4-41-hardcoded-jwt-secret-authentication-bypass.md) | 高危 | - | 9router | ✅ |
+| 2026-11-29 | CVE-2026-49360 | [CVE-2026-49360: Recce <= 1.49.0 - Unauthenticated SQL Execution to Local File Read](CVE-2026-49360_recce-1-49-0-unauthenticated-sql-execution-to-local-file-read.md) | 高危 | - | recce | ✅ |
+| 2026-11-29 | CVE-2026-49869 | [CVE-2026-49869: Kestra OSS - Authentication Bypass via Configs Path Suffix](CVE-2026-49869_kestra-oss-authentication-bypass-via-configs-path-suffix.md) | 高危 | - | kestra | ✅ |
+| 2026-11-29 | CVE-2026-49980 | [CVE-2026-49980: Rclone 1.46.0 - 1.74.2 - Unauthenticated Arbitrary File Read via --rc-serve](CVE-2026-49980_rclone-1-46-0-1-74-2-unauthenticated-arbitrary-file-read-via-rc-serve.md) | 高危 | - | rclone | ✅ |
+| 2026-11-29 | CVE-2026-50522 | [CVE-2026-50522: Microsoft SharePoint Server - Remote Code Execution](CVE-2026-50522_microsoft-sharepoint-server-remote-code-execution.md) | 高危 | - | sharepoint_server | ✅ |
+| 2026-11-29 | CVE-2026-52769 | [CVE-2026-52769: YesWiki 4.6.2 - 4.6.5 - Unauthenticated Server-Side Request Forgery](CVE-2026-52769_yeswiki-4-6-2-4-6-5-unauthenticated-server-side-request-forgery.md) | 高危 | - | yeswiki | ✅ |
+| 2026-11-29 | CVE-2026-52881 | [CVE-2026-52881: MantisBT <= 2.28.3 - Cross-Site Scripting](CVE-2026-52881_mantisbt-2-28-3-cross-site-scripting.md) | 中危 | - | mantisbt | ✅ |
+| 2026-11-29 | CVE-2026-53754 | [CVE-2026-53754: Crawl4AI - Server Side Request Forgery](CVE-2026-53754_crawl4ai-server-side-request-forgery.md) | 高危 | - | crawl4ai | ✅ |
+| 2026-11-29 | CVE-2026-54386 | [CVE-2026-54386: marimo < 0.23.9 - Cross-Site Scripting](CVE-2026-54386_marimo-0-23-9-cross-site-scripting.md) | 中危 | - | marimo | ✅ |
+| 2026-11-29 | CVE-2026-55641 | [CVE-2026-55641: 9router < 0.5.2 - Authentication Bypass via Host Header Spoofing](CVE-2026-55641_9router-0-5-2-authentication-bypass-via-host-header-spoofing.md) | 高危 | - | 9router | ✅ |
+| 2026-11-29 | CVE-2026-56164 | [CVE-2026-56164: Microsoft Office SharePoint - Broken Access Control](CVE-2026-56164_microsoft-office-sharepoint-broken-access-control.md) | 高危 | - | sharepoint_server | ✅ |
+| 2026-11-29 | CVE-2026-57148 | [CVE-2026-57148: PraisonAI Platform <= 0.1.4 - Hardcoded JWT Secret Authentication Bypass](CVE-2026-57148_praisonai-platform-0-1-4-hardcoded-jwt-secret-authentication-bypass.md) | 高危 | - | praisonai-platform | ✅ |
+| 2026-11-29 | CVE-2026-57573 | [CVE-2026-57573: Crawl4AI <= 0.8.9 - Server-Side Request Forgery via Streaming Crawl](CVE-2026-57573_crawl4ai-0-8-9-server-side-request-forgery-via-streaming-crawl.md) | 高危 | - | crawl4ai | ✅ |
+| 2026-11-29 | CVE-2026-58400 | [CVE-2026-58400: GeoNetwork < 4.4.12 / < 4.2.17 - Unauthenticated RCE](CVE-2026-58400_geonetwork-4-4-12-4-2-17-unauthenticated-rce.md) | 高危 | - | core-geonetwork | ✅ |
+| 2026-11-29 | CVE-2026-59148 | [CVE-2026-59148: Mockoon < 9.7.0 - Unauthenticated Admin API](CVE-2026-59148_mockoon-9-7-0-unauthenticated-admin-api.md) | 高危 | - | mockoon | ✅ |
+| 2026-11-29 | CVE-2026-59309 | [CVE-2026-59309: VMware vCenter Server - Authentication Bypass](CVE-2026-59309_vmware-vcenter-server-authentication-bypass.md) | 高危 | - | vcenter_server | ✅ |
+| 2026-11-29 | CVE-2026-59310 | [CVE-2026-59310: VMware vCenter Server - Remote Code Execution](CVE-2026-59310_vmware-vcenter-server-remote-code-execution.md) | 高危 | - | vcenter_server | ✅ |
+| 2026-11-29 | CVE-2026-61426 | [CVE-2026-61426: PraisonAI AgentOS < 1.7.3 - Missing Authentication](CVE-2026-61426_praisonai-agentos-1-7-3-missing-authentication.md) | 高危 | - | praisonai | ✅ |
+| 2026-11-29 | CVE-2026-61740 | [CVE-2026-61740: LightRAG < 1.5.4 - Authentication Bypass via Guest Token](CVE-2026-61740_lightrag-1-5-4-authentication-bypass-via-guest-token.md) | 高危 | - | lightrag | ✅ |
+| 2026-11-29 | CVE-2026-62032 | [CVE-2026-62032: DirectoryPress <= 3.6.27 - Unauthenticated Local File Inclusion](CVE-2026-62032_directorypress-3-6-27-unauthenticated-local-file-inclusion.md) | 高危 | - | directorypress | ✅ |
+| 2026-11-29 | CVE-2026-62252 | [CVE-2026-62252: Homer < 11.0.283 - Hardcoded Default Admin Password](CVE-2026-62252_homer-11-0-283-hardcoded-default-admin-password.md) | 高危 | - | homer | ✅ |
+| 2026-11-29 | CVE-2026-62253 | [CVE-2026-62253: Homer - Authentication Bypass](CVE-2026-62253_homer-authentication-bypass.md) | 高危 | - | homer | ✅ |
+| 2026-11-29 | CVE-2026-62314 | [CVE-2026-62314: Anubis 1.22.0 - 1.25.0 - Bot Protection Bypass via X-Original-URI](CVE-2026-62314_anubis-1-22-0-1-25-0-bot-protection-bypass-via-x-original-uri.md) | 中危 | - | anubis | ✅ |
+| 2026-11-29 | CVE-2026-63189 | [CVE-2026-63189: Dialoqbase < 1.11.5 - Unauthenticated Arbitrary File Read](CVE-2026-63189_dialoqbase-1-11-5-unauthenticated-arbitrary-file-read.md) | 高危 | - | dialoqbase | ✅ |
+| 2026-11-29 | CVE-2026-63219 | [CVE-2026-63219: GeoNetwork - Pre-Auth Formatter Upload (Missing Authorization)](CVE-2026-63219_geonetwork-pre-auth-formatter-upload-missing-authorization.md) | 高危 | - | core-geonetwork | ✅ |
+| 2026-11-29 | CVE-2026-63445 | [CVE-2026-63445: Perses < 0.54.0-rc.0 - Path Traversal Arbitrary File Read](CVE-2026-63445_perses-0-54-0-rc-0-path-traversal-arbitrary-file-read.md) | 高危 | - | perses | ✅ |
+| 2026-11-29 | CVE-2026-63520 | [CVE-2026-63520: Microsoft Office SharePoint - Remote Code Execution](CVE-2026-63520_microsoft-office-sharepoint-remote-code-execution.md) | 高危 | - | sharepoint_server | ✅ |
+| 2026-11-29 | CVE-2026-63644 | [CVE-2026-63644: bird-lgproxy <= 1.4.6 - Arbitrary File Read](CVE-2026-63644_bird-lgproxy-1-4-6-arbitrary-file-read.md) | 高危 | - | bird-lgproxy | ✅ |
+| 2026-11-29 | CVE-2026-69083 | [CVE-2026-69083: SiYuan <= 3.7.2 - Asset Content Search SQL Injection](CVE-2026-69083_siyuan-3-7-2-asset-content-search-sql-injection.md) | 高危 | - | siyuan | ✅ |
+| 2026-11-29 | CVE-2026-71427 | [CVE-2026-71427: WPGraphQL Content Blocks < 4.8.6 - Password-Protected Post Block Disclosure](CVE-2026-71427_wpgraphql-content-blocks-4-8-6-password-protected-post-block-disclosure.md) | 中危 | - | wp-graphql-content-blocks | ✅ |
+| 2026-11-29 | CVE-2026-72788 | [CVE-2026-72788: SiYuan < 3.8.0 - Publish Service UI Layout Disclosure](CVE-2026-72788_siyuan-3-8-0-publish-service-ui-layout-disclosure.md) | 中危 | - | siyuan | ✅ |
+| 2026-11-29 | CVE-2026-73245 | [CVE-2026-73245: Kestra < 2.0.0 - Unauthenticated Management Endpoint Exposure](CVE-2026-73245_kestra-2-0-0-unauthenticated-management-endpoint-exposure.md) | 中危 | - | kestra | ✅ |
+| 2026-11-29 | CVE-2026-73969 | [CVE-2026-73969: AnsibleForms <= 6.2.0 - Authentication Bypass via Hard-coded Default JWT Signing Secret](CVE-2026-73969_ansibleforms-6-2-0-authentication-bypass-via-hard-coded-default-jwt-signing-secret.md) | 高危 | - | ansibleforms | ✅ |
+| 2026-11-29 | CVE-2026-75597 | [CVE-2026-75597: pyLoad <= 0.5.0b3.dev100 - Missing Authentication on Template Rendering](CVE-2026-75597_pyload-0-5-0b3-dev100-missing-authentication-on-template-rendering.md) | 中危 | - | pyload | ✅ |
+| 2026-11-29 | CVE-2026-75918 | [CVE-2026-75918: phpMyFAQ < 4.1.7 - Password Reset Token Exposure via Public Tracking File](CVE-2026-75918_phpmyfaq-4-1-7-password-reset-token-exposure-via-public-tracking-file.md) | 高危 | - | phpmyfaq | ✅ |
+| 2026-11-29 | CVE-2026-77244 | [CVE-2026-77244: mcp-atlassian - Unauthenticated Global Credential Fallback](CVE-2026-77244_mcp-atlassian-unauthenticated-global-credential-fallback.md) | 高危 | - | mcp-atlassian | ✅ |
+| 2026-11-29 | CVE-2026-77318 | [CVE-2026-77318: Jupyter MCP Server <= 1.0.2 - Unauthenticated Management Routes](CVE-2026-77318_jupyter-mcp-server-1-0-2-unauthenticated-management-routes.md) | 高危 | - | jupyter-mcp-server | ✅ |
+| 2026-11-29 | CVE-2026-77606 | [CVE-2026-77606: Semantic MediaWiki <= 7.1.0 - Cross-Site Scripting](CVE-2026-77606_semantic-mediawiki-7-1-0-cross-site-scripting.md) | 中危 | - | semantic_mediawiki | ✅ |
+| 2026-11-29 | CVE-2026-77608 | [CVE-2026-77608: Semantic MediaWiki <= 7.1.0 - Reflected Cross-Site Scripting](CVE-2026-77608_semantic-mediawiki-7-1-0-reflected-cross-site-scripting.md) | 中危 | - | semantic_mediawiki | ✅ |
+| 2026-11-29 | CVE-2026-77610 | [CVE-2026-77610: Semantic MediaWiki <= 7.1.0 - Reflected Cross-Site Scripting via Query Debug Output](CVE-2026-77610_semantic-mediawiki-7-1-0-reflected-cross-site-scripting-via-query-debug-output.md) | 中危 | - | semantic_mediawiki | ✅ |
+| 2026-11-29 | CVE-2026-77616 | [CVE-2026-77616: Semantic MediaWiki 7.0.0-7.1.0 - Cross-Site Scripting](CVE-2026-77616_semantic-mediawiki-7-0-0-7-1-0-cross-site-scripting.md) | 中危 | - | semantic_mediawiki | ✅ |
+| 2026-11-29 | CVE-2026-81195 | [CVE-2026-81195: MasterStudy LMS < 3.7.46 - Student Enrollment Disclosure](CVE-2026-81195_masterstudy-lms-3-7-46-student-enrollment-disclosure.md) | 中危 | - | masterstudy_lms | ✅ |
+| 2026-11-29 | CVE-2026-81197 | [CVE-2026-81197: MasterStudy LMS < 3.7.46 - Unauthenticated Unpublished Course Disclosure](CVE-2026-81197_masterstudy-lms-3-7-46-unauthenticated-unpublished-course-disclosure.md) | 中危 | - | masterstudy-lms | ✅ |
+| 2026-11-29 | CVE-2026-86538 | [CVE-2026-86538: knowns <= 0.29.1 - Unauthenticated Arbitrary File Read via Template Preview Path Traversal](CVE-2026-86538_knowns-0-29-1-unauthenticated-arbitrary-file-read-via-template-preview-path-traversal.md) | 高危 | - | knowns | ✅ |
+| 2026-11-29 | CVE-2026-87916 | [CVE-2026-87916: WPBot - Unauthenticated Chat Session Data Disclosure](CVE-2026-87916_wpbot-unauthenticated-chat-session-data-disclosure.md) | 中危 | - | wpbot | ✅ |
+| 2026-11-29 | CVE-2026-88995 | [CVE-2026-88995: Bookit < 2.6.0.1 - Unauthenticated Appointment Data Disclosure via Availability Check](CVE-2026-88995_bookit-2-6-0-1-unauthenticated-appointment-data-disclosure-via-availability-check.md) | 中危 | - | bookit | ✅ |
+| 2026-11-29 | CVE-2026-96662 | [CVE-2026-96662: LatePoint <= 5.7.2 - Unauthenticated SQL Injection](CVE-2026-96662_latepoint-5-7-2-unauthenticated-sql-injection.md) | 高危 | - | latepoint | ✅ |
+| 2026-11-29 | - | [acti-web-configurator-default-login: ACTi Web Configurator - Default Login](2026_acti-web-configurator-default-login-acti-web-configurator-default-login.md) | 高危 | - | camera_firmware | ✅ |
+| 2026-11-29 | - | [anylogic-server-default-login: AnyLogic Team License Server - Default Login](2026_anylogic-server-default-login-anylogic-team-license-server-default-login.md) | 高危 | - | team_license_server | ✅ |
+| 2026-11-29 | - | [audiobookshelf-installer: Audiobookshelf - Installer](2026_audiobookshelf-installer-audiobookshelf-installer.md) | 高危 | - | audiobookshelf | ✅ |
+| 2026-11-29 | - | [cyber-power-ups-default-login: CyberPower UPS Remote Management - Default Login](2026_cyber-power-ups-default-login-cyberpower-ups-remote-management-default-login.md) | 中危 | - | remote_management_card | ✅ |
+| 2026-11-29 | - | [dinky-default-login: Dinky - Default Login](2026_dinky-default-login-dinky-default-login.md) | 高危 | - | dinky | ✅ |
+| 2026-11-29 | - | [engenius-default-login: EnGenius Wireless Access Point - Default Login](2026_engenius-default-login-engenius-wireless-access-point-default-login.md) | 高危 | - | wireless_access_point | ✅ |
+| 2026-11-29 | - | [gw-security-camera-default-login: GW Security IP Camera - Default Login](2026_gw-security-camera-default-login-gw-security-ip-camera-default-login.md) | 高危 | - | ip_camera | ✅ |
+| 2026-11-29 | - | [kerberos-agent-default-login: Kerberos.io Agent - Default Login](2026_kerberos-agent-default-login-kerberos-io-agent-default-login.md) | 高危 | - | agent | ✅ |
+| 2026-11-29 | - | [komga-installer: Komga - Installer Exposure](2026_komga-installer-komga-installer-exposure.md) | 高危 | - | komga | ✅ |
+| 2026-11-29 | - | [kuboard-default-login: Kuboard - Default Login](2026_kuboard-default-login-kuboard-default-login.md) | 高危 | - | kuboard | ✅ |
+| 2026-11-29 | - | [mealie-default-login: Mealie - Default Login](2026_mealie-default-login-mealie-default-login.md) | 高危 | - | mealie | ✅ |
+| 2026-11-29 | - | [misp-default-login: MISP - Default Login](2026_misp-default-login-misp-default-login.md) | 高危 | - | misp | ✅ |
+| 2026-11-29 | - | [pgweb-unauth: Pgweb - Unauthenticated Database Access](2026_pgweb-unauth-pgweb-unauthenticated-database-access.md) | 高危 | - | pgweb | ✅ |
+| 2026-11-29 | - | [polycom-default-login: Polycom Web Configuration Utility - Default Login](2026_polycom-default-login-polycom-web-configuration-utility-default-login.md) | 高危 | - | uc_software | ✅ |
+| 2026-11-29 | - | [schneider-electric-default-login: Schneider Electric - Default Login](2026_schneider-electric-default-login-schneider-electric-default-login.md) | 高危 | - | ups_network_management_card | ✅ |
+| 2026-11-29 | - | [sitesage-default-login: Powerhouse Dynamics SiteSage Gateway - Default Login](2026_sitesage-default-login-powerhouse-dynamics-sitesage-gateway-default-login.md) | 高危 | - | sitesage_gateway | ✅ |
+| 2026-11-29 | - | [star-printer-default-login: Star Micronics TSP100III Printer - Default Login](2026_star-printer-default-login-star-micronics-tsp100iii-printer-default-login.md) | 中危 | - | tsp100iii | ✅ |
+| 2026-11-29 | - | [symetrix-default-login: Symetrix VoIP Interface - Default Login](2026_symetrix-default-login-symetrix-voip-interface-default-login.md) | 高危 | - | voip_interface | ✅ |
+| 2026-11-29 | - | [technitium-dns-server-default-login: Technitium DNS Server - Default Login](2026_technitium-dns-server-default-login-technitium-dns-server-default-login.md) | 高危 | - | dnsserver | ✅ |
+| 2026-11-29 | - | [unity-catalog-unauth: Unity Catalog - Unauthenticated API Access](2026_unity-catalog-unauth-unity-catalog-unauthenticated-api-access.md) | 高危 | - | unity_catalog | ✅ |
+| 2026-11-29 | - | [wallabag-default-login: wallabag - Default Login](2026_wallabag-default-login-wallabag-default-login.md) | 高危 | - | wallabag | ✅ |
+| 2026-11-29 | - | [xerox-altalink-default-login: Xerox AltaLink Printer - Default Login](2026_xerox-altalink-default-login-xerox-altalink-printer-default-login.md) | 中危 | - | altalink | ✅ |
+| 2026-11-29 | - | [zebra-web-default-login: Zebra Print Server - Default Login](2026_zebra-web-default-login-zebra-print-server-default-login.md) | 高危 | - | print_server | ✅ |
 | 2026-11-30 | - | [昌佳企業｜財產管理資訊系統 - 存在2個漏洞](2026_昌佳企業-財產管理資訊系統-存在2個漏洞.md) | 高危 | - | - | — |
 | 2026-12-01 | - | [Vite safe_module存在远程代码执行漏洞](2026_vite-safe-module存在远程代码执行漏洞.md) | 严重 | 命令注入 | - | — |
 | 2026-12-01 | - | [计讯物联智慧路灯云平台 issueInfoDownload.do存在任意文件读取漏洞](2026_计讯物联智慧路灯云平台-issueinfodownload-do存在任意文件读取漏洞.md) | 中危 | 任意文件读取 | - | — |
 | 2026-12-02 | - | [关于用友BIP数据应用服务登录接口认证绕过漏洞存在逻辑缺陷漏洞的安全公告](2026_关于用友bip数据应用服务登录接口认证绕过漏洞存在逻辑缺陷漏洞的安全公告.md) | 高危 | - | - | — |
-| 2026-12-04 | CVE-2026-100397 | [CVE-2026-100397: Rucio - Authentication Bypass via SSH Challenge Token](CVE-2026-100397_rucio-authentication-bypass-via-ssh-challenge-token.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-100885 | [CVE-2026-100885: Krayin laravel-crm - Authorization installer Bypass](CVE-2026-100885_krayin-laravel-crm-authorization-installer-bypass.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-102359 | [CVE-2026-102359: Kroki TikZ Backend < 0.31.2 - Local File Read](CVE-2026-102359_kroki-tikz-backend-0-31-2-local-file-read.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-107328 | [CVE-2026-107328: IBM Langflow OSS - Remote Code Execution](CVE-2026-107328_ibm-langflow-oss-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-107654 | [CVE-2026-107654: WPGuppy One to one user Chat - SQL Injection](CVE-2026-107654_wpguppy-one-to-one-user-chat-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-109367 | [CVE-2026-109367: All in One SEO <= 5.0.3 - Unauthenticated Smart Tag Injection via Search Term](CVE-2026-109367_all-in-one-seo-5-0-3-unauthenticated-smart-tag-injection-via-search-term.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-110706 | [CVE-2026-110706: Postie <= 1.9.89 - Unauthenticated Debug Output Exposure](CVE-2026-110706_postie-1-9-89-unauthenticated-debug-output-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-112244 | [CVE-2026-112244: Duplicator < 5.1.0 - Full Path Disclosure](CVE-2026-112244_duplicator-5-1-0-full-path-disclosure.md) | 中危 | - | - | ✅ |
+| 2026-12-04 | CVE-2026-100397 | [CVE-2026-100397: Rucio - Authentication Bypass via SSH Challenge Token](CVE-2026-100397_rucio-authentication-bypass-via-ssh-challenge-token.md) | 高危 | - | rucio | ✅ |
+| 2026-12-04 | CVE-2026-100885 | [CVE-2026-100885: Krayin laravel-crm - Authorization installer Bypass](CVE-2026-100885_krayin-laravel-crm-authorization-installer-bypass.md) | 高危 | - | laravel-crm | ✅ |
+| 2026-12-04 | CVE-2026-102359 | [CVE-2026-102359: Kroki TikZ Backend < 0.31.2 - Local File Read](CVE-2026-102359_kroki-tikz-backend-0-31-2-local-file-read.md) | 高危 | - | kroki | ✅ |
+| 2026-12-04 | CVE-2026-107328 | [CVE-2026-107328: IBM Langflow OSS - Remote Code Execution](CVE-2026-107328_ibm-langflow-oss-remote-code-execution.md) | 高危 | - | langflow | ✅ |
+| 2026-12-04 | CVE-2026-107654 | [CVE-2026-107654: WPGuppy One to one user Chat - SQL Injection](CVE-2026-107654_wpguppy-one-to-one-user-chat-sql-injection.md) | 高危 | - | wpguppy | ✅ |
+| 2026-12-04 | CVE-2026-109367 | [CVE-2026-109367: All in One SEO <= 5.0.3 - Unauthenticated Smart Tag Injection via Search Term](CVE-2026-109367_all-in-one-seo-5-0-3-unauthenticated-smart-tag-injection-via-search-term.md) | 中危 | - | all_in_one_seo | ✅ |
+| 2026-12-04 | CVE-2026-110706 | [CVE-2026-110706: Postie <= 1.9.89 - Unauthenticated Debug Output Exposure](CVE-2026-110706_postie-1-9-89-unauthenticated-debug-output-exposure.md) | 高危 | - | postie | ✅ |
+| 2026-12-04 | CVE-2026-112244 | [CVE-2026-112244: Duplicator < 5.1.0 - Full Path Disclosure](CVE-2026-112244_duplicator-5-1-0-full-path-disclosure.md) | 中危 | - | duplicator | ✅ |
 | 2026-12-04 | CVE-2026-116069 | [CVE-2026-116069: NiubiGEO - Server-Side Request Forgery](CVE-2026-116069_niubigeo-server-side-request-forgery.md) | 中危 | - | - | ✅ |
 | 2026-12-04 | CVE-2026-116192 | [CVE-2026-116192: rclone - Server-Side Request Forgery](CVE-2026-116192_rclone-server-side-request-forgery.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-116214 | [CVE-2026-116214: MacCMS v10 < 2026.1000.4054 - Account Takeover](CVE-2026-116214_maccms-v10-2026-1000-4054-account-takeover.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-118168 | [CVE-2026-118168: MapPress < 2.97.15 - Unauthenticated User Email Disclosure](CVE-2026-118168_mappress-2-97-15-unauthenticated-user-email-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-118754 | [CVE-2026-118754: Dolibarr ERP/CRM < 24.0.2 - Unauthenticated Draft Job Position Disclosure](CVE-2026-118754_dolibarr-erp-crm-24-0-2-unauthenticated-draft-job-position-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-119757 | [CVE-2026-119757: BTCPay Server < 2.4.2 - Unauthenticated LND REST API Exposure](CVE-2026-119757_btcpay-server-2-4-2-unauthenticated-lnd-rest-api-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-119977 | [CVE-2026-119977: WordPress Core < 7.1.4 - Remote Code Execution](CVE-2026-119977_wordpress-core-7-1-4-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-122062 | [CVE-2026-122062: Pronamic Pay < 11.1.0 - Unauthenticated Form Submission Disclosure](CVE-2026-122062_pronamic-pay-11-1-0-unauthenticated-form-submission-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-123704 | [CVE-2026-123704: Security For WooCommerce <= 1.0.16 - Administrator Email Disclosure](CVE-2026-123704_security-for-woocommerce-1-0-16-administrator-email-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-125799 | [CVE-2026-125799: Flow-Flow Social Stream - Information Disclosure](CVE-2026-125799_flow-flow-social-stream-information-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-125812 | [CVE-2026-125812: WP Media WP Rocket - Path Traversal](CVE-2026-125812_wp-media-wp-rocket-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-126997 | [CVE-2026-126997: JeecgBoot - Server Side Request Forgery](CVE-2026-126997_jeecgboot-server-side-request-forgery.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-129020 | [CVE-2026-129020: LearnPress <= 4.4.13 - In-App Purchase Receipt Verification](CVE-2026-129020_learnpress-4-4-13-in-app-purchase-receipt-verification.md) | 中危 | - | - | ✅ |
+| 2026-12-04 | CVE-2026-116214 | [CVE-2026-116214: MacCMS v10 < 2026.1000.4054 - Account Takeover](CVE-2026-116214_maccms-v10-2026-1000-4054-account-takeover.md) | 高危 | - | maccms | ✅ |
+| 2026-12-04 | CVE-2026-118168 | [CVE-2026-118168: MapPress < 2.97.15 - Unauthenticated User Email Disclosure](CVE-2026-118168_mappress-2-97-15-unauthenticated-user-email-disclosure.md) | 中危 | - | mappress | ✅ |
+| 2026-12-04 | CVE-2026-118754 | [CVE-2026-118754: Dolibarr ERP/CRM < 24.0.2 - Unauthenticated Draft Job Position Disclosure](CVE-2026-118754_dolibarr-erp-crm-24-0-2-unauthenticated-draft-job-position-disclosure.md) | 中危 | - | dolibarr-erp-crm | ✅ |
+| 2026-12-04 | CVE-2026-119757 | [CVE-2026-119757: BTCPay Server < 2.4.2 - Unauthenticated LND REST API Exposure](CVE-2026-119757_btcpay-server-2-4-2-unauthenticated-lnd-rest-api-exposure.md) | 高危 | - | btcpayserver | ✅ |
+| 2026-12-04 | CVE-2026-119977 | [CVE-2026-119977: WordPress Core < 7.1.4 - Remote Code Execution](CVE-2026-119977_wordpress-core-7-1-4-remote-code-execution.md) | 高危 | - | wordpress | ✅ |
+| 2026-12-04 | CVE-2026-122062 | [CVE-2026-122062: Pronamic Pay < 11.1.0 - Unauthenticated Form Submission Disclosure](CVE-2026-122062_pronamic-pay-11-1-0-unauthenticated-form-submission-disclosure.md) | 中危 | - | pronamic-pay | ✅ |
+| 2026-12-04 | CVE-2026-123704 | [CVE-2026-123704: Security For WooCommerce <= 1.0.16 - Administrator Email Disclosure](CVE-2026-123704_security-for-woocommerce-1-0-16-administrator-email-disclosure.md) | 中危 | - | ultimate-security-for-woocommerce | ✅ |
+| 2026-12-04 | CVE-2026-125799 | [CVE-2026-125799: Flow-Flow Social Stream - Information Disclosure](CVE-2026-125799_flow-flow-social-stream-information-disclosure.md) | 高危 | - | flow-flow-social-streams | ✅ |
+| 2026-12-04 | CVE-2026-125812 | [CVE-2026-125812: WP Media WP Rocket - Path Traversal](CVE-2026-125812_wp-media-wp-rocket-path-traversal.md) | 高危 | - | wp-rocket | ✅ |
+| 2026-12-04 | CVE-2026-126997 | [CVE-2026-126997: JeecgBoot - Server Side Request Forgery](CVE-2026-126997_jeecgboot-server-side-request-forgery.md) | 高危 | - | jeecg_boot | ✅ |
+| 2026-12-04 | CVE-2026-129020 | [CVE-2026-129020: LearnPress <= 4.4.13 - In-App Purchase Receipt Verification](CVE-2026-129020_learnpress-4-4-13-in-app-purchase-receipt-verification.md) | 中危 | - | learnpress | ✅ |
 | 2026-12-04 | CVE-2026-129171 | [CVE-2026-129171: NginxPulse 1.5.0 < 1.6.26 - Unauthenticated SQL Injection](CVE-2026-129171_nginxpulse-1-5-0-1-6-26-unauthenticated-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-129244 | [CVE-2026-129244: GeoServer WFS Stored-Query - Data Directory Path Disclosure](CVE-2026-129244_geoserver-wfs-stored-query-data-directory-path-disclosure.md) | 低危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-129484 | [CVE-2026-129484: Kroki < 0.36.0 - Cross-Site Scripting](CVE-2026-129484_kroki-0-36-0-cross-site-scripting.md) | 中危 | - | - | ✅ |
+| 2026-12-04 | CVE-2026-129244 | [CVE-2026-129244: GeoServer WFS Stored-Query - Data Directory Path Disclosure](CVE-2026-129244_geoserver-wfs-stored-query-data-directory-path-disclosure.md) | 低危 | - | geoserver | ✅ |
+| 2026-12-04 | CVE-2026-129484 | [CVE-2026-129484: Kroki < 0.36.0 - Cross-Site Scripting](CVE-2026-129484_kroki-0-36-0-cross-site-scripting.md) | 中危 | - | kroki | ✅ |
 | 2026-12-04 | CVE-2026-130353 | [CVE-2026-130353: phpMyFAQ <= 4.1.11 - Email Disclosure](CVE-2026-130353_phpmyfaq-4-1-11-email-disclosure.md) | 中危 | - | - | ✅ |
 | 2026-12-04 | CVE-2026-130841 | [CVE-2026-130841: ioBroker.lovelace < 7.0.0 - Path Traversal](CVE-2026-130841_iobroker-lovelace-7-0-0-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-135273 | [CVE-2026-135273: WP Directory Kit - SQL Injection](CVE-2026-135273_wp-directory-kit-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-15090 | [CVE-2026-15090: WordPress Link Library <= 7.9.2 - Unauthenticated SQL Injection](CVE-2026-15090_wordpress-link-library-7-9-2-unauthenticated-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-19490 | [CVE-2026-19490: Citrix NetScaler ADC & Gateway - SAML nFactor Context Authentication Bypass](CVE-2026-19490_citrix-netscaler-adc-gateway-saml-nfactor-context-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-21726 | [CVE-2026-21726: Grafana Loki < 3.6.4 - Path Traversal](CVE-2026-21726_grafana-loki-3-6-4-path-traversal.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-24127 | [CVE-2026-24127: Typemill < 2.19.2 - Cross-Site Scripting](CVE-2026-24127_typemill-2-19-2-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-27584 | [CVE-2026-27584: Actual Budget < 26.2.1 - Missing Authentication](CVE-2026-27584_actual-budget-26-2-1-missing-authentication.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-31882 | [CVE-2026-31882: Dagu < 2.2.4 - Authentication Bypass](CVE-2026-31882_dagu-2-2-4-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-33309 | [CVE-2026-33309: Langflow - Arbitrary File Write & Remote Code Execution](CVE-2026-33309_langflow-arbitrary-file-write-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-34909 | [CVE-2026-34909: UniFi OS - Path Traversal](CVE-2026-34909_unifi-os-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-37004 | [CVE-2026-37004: LiteLLM <= 1.82.4 - Server-Side Template Injection to RCE](CVE-2026-37004_litellm-1-82-4-server-side-template-injection-to-rce.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-39743 | [CVE-2026-39743: WordPress WCFM Membership < 2.12.1 - Membership Selection Bypass](CVE-2026-39743_wordpress-wcfm-membership-2-12-1-membership-selection-bypass.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-40498 | [CVE-2026-40498: FreeScout < 1.8.213 - Broken Access Control](CVE-2026-40498_freescout-1-8-213-broken-access-control.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-41473 | [CVE-2026-41473: CyberPanel - Authentication Bypass](CVE-2026-41473_cyberpanel-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-44025 | [CVE-2026-44025: Fluentd < 1.19.3 - Monitor Agent Information Disclosure](CVE-2026-44025_fluentd-1-19-3-monitor-agent-information-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-44373 | [CVE-2026-44373: Nitro < 2.13.4 / < 3.0.260429-beta - routeRules Proxy Scope Bypass](CVE-2026-44373_nitro-2-13-4-3-0-260429-beta-routerules-proxy-scope-bypass.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-53998 | [CVE-2026-53998: Arize Phoenix 13.0.0 - 15.6.x - Format String Injection](CVE-2026-53998_arize-phoenix-13-0-0-15-6-x-format-string-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-55255 | [CVE-2026-55255: Langflow < 1.9.1 - Insecure Direct Object Reference](CVE-2026-55255_langflow-1-9-1-insecure-direct-object-reference.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-59822 | [CVE-2026-59822: LiteLLM < 1.84.0 - MCP Authentication Bypass](CVE-2026-59822_litellm-1-84-0-mcp-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-61500 | [CVE-2026-61500: Rejetto HFS 3.0.0 - 3.2.0 - Session Forgery via Predictable Signing Key](CVE-2026-61500_rejetto-hfs-3-0-0-3-2-0-session-forgery-via-predictable-signing-key.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-73665 | [CVE-2026-73665: FreePBX - Command Injection](CVE-2026-73665_freepbx-command-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-77367 | [CVE-2026-77367: Daptin <= 0.12.29 - SQL Injection](CVE-2026-77367_daptin-0-12-29-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-77770 | [CVE-2026-77770: miniOrange 2FA WordPress plugin - Broken Access Control](CVE-2026-77770_miniorange-2fa-wordpress-plugin-broken-access-control.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-87842 | [CVE-2026-87842: Zonify <= 1.0.4 - Stored API Key Disclosure](CVE-2026-87842_zonify-1-0-4-stored-api-key-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-90436 | [CVE-2026-90436: Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation](CVE-2026-90436_apache-axis-1-x-1-4-soap-fault-remote-class-instantiation.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2026-93389 | [CVE-2026-93389: LiteSpeed Cache <= 7.9.1 - WooCommerce Store API Cart Cache Exposure](CVE-2026-93389_litespeed-cache-7-9-1-woocommerce-store-api-cart-cache-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [calibre-web-default-login: Calibre-Web - Default Login](2026_calibre-web-default-login-calibre-web-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [confluent-schema-registry-unauth: Confluent Schema Registry - Unauthenticated API Access](2026_confluent-schema-registry-unauth-confluent-schema-registry-unauthenticated-api-access.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [devpi-default-login: devpi - Default Login](2026_devpi-default-login-devpi-default-login.md) | 高危 | - | - | ✅ |
+| 2026-12-04 | CVE-2026-135273 | [CVE-2026-135273: WP Directory Kit - SQL Injection](CVE-2026-135273_wp-directory-kit-sql-injection.md) | 高危 | - | wp-directory-kit | ✅ |
+| 2026-12-04 | CVE-2026-15090 | [CVE-2026-15090: WordPress Link Library <= 7.9.2 - Unauthenticated SQL Injection](CVE-2026-15090_wordpress-link-library-7-9-2-unauthenticated-sql-injection.md) | 高危 | - | link-library | ✅ |
+| 2026-12-04 | CVE-2026-19490 | [CVE-2026-19490: Citrix NetScaler ADC & Gateway - SAML nFactor Context Authentication Bypass](CVE-2026-19490_citrix-netscaler-adc-gateway-saml-nfactor-context-authentication-bypass.md) | 高危 | - | netscaler_gateway | ✅ |
+| 2026-12-04 | CVE-2026-21726 | [CVE-2026-21726: Grafana Loki < 3.6.4 - Path Traversal](CVE-2026-21726_grafana-loki-3-6-4-path-traversal.md) | 中危 | - | loki | ✅ |
+| 2026-12-04 | CVE-2026-24127 | [CVE-2026-24127: Typemill < 2.19.2 - Cross-Site Scripting](CVE-2026-24127_typemill-2-19-2-cross-site-scripting.md) | 中危 | - | typemill | ✅ |
+| 2026-12-04 | CVE-2026-27584 | [CVE-2026-27584: Actual Budget < 26.2.1 - Missing Authentication](CVE-2026-27584_actual-budget-26-2-1-missing-authentication.md) | 高危 | - | actual | ✅ |
+| 2026-12-04 | CVE-2026-31882 | [CVE-2026-31882: Dagu < 2.2.4 - Authentication Bypass](CVE-2026-31882_dagu-2-2-4-authentication-bypass.md) | 高危 | - | dagu | ✅ |
+| 2026-12-04 | CVE-2026-33309 | [CVE-2026-33309: Langflow - Arbitrary File Write & Remote Code Execution](CVE-2026-33309_langflow-arbitrary-file-write-remote-code-execution.md) | 高危 | - | langflow | ✅ |
+| 2026-12-04 | CVE-2026-34909 | [CVE-2026-34909: UniFi OS - Path Traversal](CVE-2026-34909_unifi-os-path-traversal.md) | 高危 | - | unifi | ✅ |
+| 2026-12-04 | CVE-2026-37004 | [CVE-2026-37004: LiteLLM <= 1.82.4 - Server-Side Template Injection to RCE](CVE-2026-37004_litellm-1-82-4-server-side-template-injection-to-rce.md) | 高危 | - | litellm | ✅ |
+| 2026-12-04 | CVE-2026-39743 | [CVE-2026-39743: WordPress WCFM Membership < 2.12.1 - Membership Selection Bypass](CVE-2026-39743_wordpress-wcfm-membership-2-12-1-membership-selection-bypass.md) | 中危 | - | wcfm-membership | ✅ |
+| 2026-12-04 | CVE-2026-40498 | [CVE-2026-40498: FreeScout < 1.8.213 - Broken Access Control](CVE-2026-40498_freescout-1-8-213-broken-access-control.md) | 高危 | - | freescout | ✅ |
+| 2026-12-04 | CVE-2026-41473 | [CVE-2026-41473: CyberPanel - Authentication Bypass](CVE-2026-41473_cyberpanel-authentication-bypass.md) | 高危 | - | cyberpanel | ✅ |
+| 2026-12-04 | CVE-2026-44025 | [CVE-2026-44025: Fluentd < 1.19.3 - Monitor Agent Information Disclosure](CVE-2026-44025_fluentd-1-19-3-monitor-agent-information-disclosure.md) | 高危 | - | fluentd | ✅ |
+| 2026-12-04 | CVE-2026-44373 | [CVE-2026-44373: Nitro < 2.13.4 / < 3.0.260429-beta - routeRules Proxy Scope Bypass](CVE-2026-44373_nitro-2-13-4-3-0-260429-beta-routerules-proxy-scope-bypass.md) | 中危 | - | nitro | ✅ |
+| 2026-12-04 | CVE-2026-53998 | [CVE-2026-53998: Arize Phoenix 13.0.0 - 15.6.x - Format String Injection](CVE-2026-53998_arize-phoenix-13-0-0-15-6-x-format-string-injection.md) | 高危 | - | phoenix | ✅ |
+| 2026-12-04 | CVE-2026-55255 | [CVE-2026-55255: Langflow < 1.9.1 - Insecure Direct Object Reference](CVE-2026-55255_langflow-1-9-1-insecure-direct-object-reference.md) | 高危 | - | langflow | ✅ |
+| 2026-12-04 | CVE-2026-59822 | [CVE-2026-59822: LiteLLM < 1.84.0 - MCP Authentication Bypass](CVE-2026-59822_litellm-1-84-0-mcp-authentication-bypass.md) | 高危 | - | litellm | ✅ |
+| 2026-12-04 | CVE-2026-61500 | [CVE-2026-61500: Rejetto HFS 3.0.0 - 3.2.0 - Session Forgery via Predictable Signing Key](CVE-2026-61500_rejetto-hfs-3-0-0-3-2-0-session-forgery-via-predictable-signing-key.md) | 高危 | - | http_file_server | ✅ |
+| 2026-12-04 | CVE-2026-73665 | [CVE-2026-73665: FreePBX - Command Injection](CVE-2026-73665_freepbx-command-injection.md) | 高危 | - | freepbx | ✅ |
+| 2026-12-04 | CVE-2026-77367 | [CVE-2026-77367: Daptin <= 0.12.29 - SQL Injection](CVE-2026-77367_daptin-0-12-29-sql-injection.md) | 高危 | - | daptin | ✅ |
+| 2026-12-04 | CVE-2026-77770 | [CVE-2026-77770: miniOrange 2FA WordPress plugin - Broken Access Control](CVE-2026-77770_miniorange-2fa-wordpress-plugin-broken-access-control.md) | 高危 | - | miniorange-2-factor-authentication | ✅ |
+| 2026-12-04 | CVE-2026-87842 | [CVE-2026-87842: Zonify <= 1.0.4 - Stored API Key Disclosure](CVE-2026-87842_zonify-1-0-4-stored-api-key-disclosure.md) | 高危 | - | zonify | ✅ |
+| 2026-12-04 | CVE-2026-90436 | [CVE-2026-90436: Apache Axis 1.x <= 1.4 - SOAP Fault Remote Class Instantiation](CVE-2026-90436_apache-axis-1-x-1-4-soap-fault-remote-class-instantiation.md) | 高危 | - | axis | ✅ |
+| 2026-12-04 | CVE-2026-93389 | [CVE-2026-93389: LiteSpeed Cache <= 7.9.1 - WooCommerce Store API Cart Cache Exposure](CVE-2026-93389_litespeed-cache-7-9-1-woocommerce-store-api-cart-cache-exposure.md) | 高危 | - | litespeed_cache | ✅ |
+| 2026-12-04 | - | [calibre-web-default-login: Calibre-Web - Default Login](2026_calibre-web-default-login-calibre-web-default-login.md) | 高危 | - | calibre-web | ✅ |
+| 2026-12-04 | - | [confluent-schema-registry-unauth: Confluent Schema Registry - Unauthenticated API Access](2026_confluent-schema-registry-unauth-confluent-schema-registry-unauthenticated-api-access.md) | 高危 | - | schema_registry | ✅ |
+| 2026-12-04 | - | [devpi-default-login: devpi - Default Login](2026_devpi-default-login-devpi-default-login.md) | 高危 | - | devpi-server | ✅ |
 | 2026-12-04 | - | [drupal-jsonapi-file-enum: Drupal JSON:API meta.count - File Enumeration](2026_drupal-jsonapi-file-enum-drupal-json-api-meta-count-file-enumeration.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | - | [espocrm-default-login: EspoCRM - Default Login](2026_espocrm-default-login-espocrm-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [fastx3-gritty-unauth-rce: StarNet FastX 3 - Remote Code Execution](2026_fastx3-gritty-unauth-rce-starnet-fastx-3-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [fiware-keyrock-default-login: FIWARE Keyrock - Default Login](2026_fiware-keyrock-default-login-fiware-keyrock-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [go2rtc-unauth: go2rtc - Unauthenticated API Access](2026_go2rtc-unauth-go2rtc-unauthenticated-api-access.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [greptimedb-unauth: GreptimeDB - Unauthenticated SQL API Exposure](2026_greptimedb-unauth-greptimedb-unauthenticated-sql-api-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [gritty-unauth-terminal: gritty Web Terminal - Unauthenticated Remote Code Execution](2026_gritty-unauth-terminal-gritty-web-terminal-unauthenticated-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [home-assistant-installer: Home Assistant - Installer Exposure](2026_home-assistant-installer-home-assistant-installer-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [jellyfin-installer: Jellyfin - Installer Exposure](2026_jellyfin-installer-jellyfin-installer-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [koel-default-login: Koel - Default Login](2026_koel-default-login-koel-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [manticore-unauth: Manticore Search - Unauthenticated SQL API Exposure](2026_manticore-unauth-manticore-search-unauthenticated-sql-api-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [mattermost-installer: Mattermost - Installer Exposure](2026_mattermost-installer-mattermost-installer-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [mediawiki-installer: MediaWiki - Installer Exposure](2026_mediawiki-installer-mediawiki-installer-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [nuxeo-default-login: Nuxeo Platform - Default Login](2026_nuxeo-default-login-nuxeo-platform-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [one-api-default-login: One API - Default Login](2026_one-api-default-login-one-api-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [openmrs-default-login: OpenMRS - Default Login](2026_openmrs-default-login-openmrs-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [parseable-default-login: Parseable - Default Login](2026_parseable-default-login-parseable-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [radicale-unauth-access: Radicale - Authentication Disabled](2026_radicale-unauth-access-radicale-authentication-disabled.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [sensu-go-default-login: Sensu Go - Default Login](2026_sensu-go-default-login-sensu-go-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [shaarli-installer: Shaarli - Installer Exposure](2026_shaarli-installer-shaarli-installer-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [shiori-default-login: Shiori - Default Login](2026_shiori-default-login-shiori-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [tdengine-default-login: TDengine taosAdapter - Default Login](2026_tdengine-default-login-tdengine-taosadapter-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | - | [typecho-installer: Typecho - Installer Exposure](2026_typecho-installer-typecho-installer-exposure.md) | 高危 | - | - | ✅ |
+| 2026-12-04 | - | [espocrm-default-login: EspoCRM - Default Login](2026_espocrm-default-login-espocrm-default-login.md) | 高危 | - | espocrm | ✅ |
+| 2026-12-04 | - | [fastx3-gritty-unauth-rce: StarNet FastX 3 - Remote Code Execution](2026_fastx3-gritty-unauth-rce-starnet-fastx-3-remote-code-execution.md) | 高危 | - | fastx | ✅ |
+| 2026-12-04 | - | [fiware-keyrock-default-login: FIWARE Keyrock - Default Login](2026_fiware-keyrock-default-login-fiware-keyrock-default-login.md) | 高危 | - | keyrock | ✅ |
+| 2026-12-04 | - | [go2rtc-unauth: go2rtc - Unauthenticated API Access](2026_go2rtc-unauth-go2rtc-unauthenticated-api-access.md) | 高危 | - | go2rtc | ✅ |
+| 2026-12-04 | - | [greptimedb-unauth: GreptimeDB - Unauthenticated SQL API Exposure](2026_greptimedb-unauth-greptimedb-unauthenticated-sql-api-exposure.md) | 高危 | - | greptimedb | ✅ |
+| 2026-12-04 | - | [gritty-unauth-terminal: gritty Web Terminal - Unauthenticated Remote Code Execution](2026_gritty-unauth-terminal-gritty-web-terminal-unauthenticated-remote-code-execution.md) | 高危 | - | gritty | ✅ |
+| 2026-12-04 | - | [home-assistant-installer: Home Assistant - Installer Exposure](2026_home-assistant-installer-home-assistant-installer-exposure.md) | 高危 | - | home-assistant | ✅ |
+| 2026-12-04 | - | [jellyfin-installer: Jellyfin - Installer Exposure](2026_jellyfin-installer-jellyfin-installer-exposure.md) | 高危 | - | jellyfin | ✅ |
+| 2026-12-04 | - | [koel-default-login: Koel - Default Login](2026_koel-default-login-koel-default-login.md) | 高危 | - | koel | ✅ |
+| 2026-12-04 | - | [manticore-unauth: Manticore Search - Unauthenticated SQL API Exposure](2026_manticore-unauth-manticore-search-unauthenticated-sql-api-exposure.md) | 高危 | - | manticoresearch | ✅ |
+| 2026-12-04 | - | [mattermost-installer: Mattermost - Installer Exposure](2026_mattermost-installer-mattermost-installer-exposure.md) | 高危 | - | mattermost_server | ✅ |
+| 2026-12-04 | - | [mediawiki-installer: MediaWiki - Installer Exposure](2026_mediawiki-installer-mediawiki-installer-exposure.md) | 高危 | - | mediawiki | ✅ |
+| 2026-12-04 | - | [nuxeo-default-login: Nuxeo Platform - Default Login](2026_nuxeo-default-login-nuxeo-platform-default-login.md) | 高危 | - | nuxeo | ✅ |
+| 2026-12-04 | - | [one-api-default-login: One API - Default Login](2026_one-api-default-login-one-api-default-login.md) | 高危 | - | one-api | ✅ |
+| 2026-12-04 | - | [openmrs-default-login: OpenMRS - Default Login](2026_openmrs-default-login-openmrs-default-login.md) | 高危 | - | openmrs | ✅ |
+| 2026-12-04 | - | [parseable-default-login: Parseable - Default Login](2026_parseable-default-login-parseable-default-login.md) | 高危 | - | parseable | ✅ |
+| 2026-12-04 | - | [radicale-unauth-access: Radicale - Authentication Disabled](2026_radicale-unauth-access-radicale-authentication-disabled.md) | 高危 | - | radicale | ✅ |
+| 2026-12-04 | - | [sensu-go-default-login: Sensu Go - Default Login](2026_sensu-go-default-login-sensu-go-default-login.md) | 高危 | - | sensu_go | ✅ |
+| 2026-12-04 | - | [shaarli-installer: Shaarli - Installer Exposure](2026_shaarli-installer-shaarli-installer-exposure.md) | 高危 | - | shaarli | ✅ |
+| 2026-12-04 | - | [shiori-default-login: Shiori - Default Login](2026_shiori-default-login-shiori-default-login.md) | 高危 | - | shiori | ✅ |
+| 2026-12-04 | - | [tdengine-default-login: TDengine taosAdapter - Default Login](2026_tdengine-default-login-tdengine-taosadapter-default-login.md) | 高危 | - | tdengine | ✅ |
+| 2026-12-04 | - | [typecho-installer: Typecho - Installer Exposure](2026_typecho-installer-typecho-installer-exposure.md) | 高危 | - | typecho | ✅ |
 | 2026-12-04 | - | [英特內｜S-HR人力資源管理系統 - 存在3個漏洞](2026_英特內-s-hr人力資源管理系統-存在3個漏洞.md) | 高危 | - | - | — |
-| 2026-12-06 | CVE-2026-126752 | [CVE-2026-126752: Dagu - Command Injection](CVE-2026-126752_dagu-command-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-06 | CVE-2026-21606 | [CVE-2026-21606: Atlassian Jira Software Data Center - Unauthenticated Path Traversal](CVE-2026-21606_atlassian-jira-software-data-center-unauthenticated-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-12-06 | - | [mitmweb-unauth: mitmweb - Unauthenticated Web Interface Access](2026_mitmweb-unauth-mitmweb-unauthenticated-web-interface-access.md) | 高危 | - | - | ✅ |
+| 2026-12-06 | CVE-2026-126752 | [CVE-2026-126752: Dagu - Command Injection](CVE-2026-126752_dagu-command-injection.md) | 高危 | - | dagu | ✅ |
+| 2026-12-06 | CVE-2026-21606 | [CVE-2026-21606: Atlassian Jira Software Data Center - Unauthenticated Path Traversal](CVE-2026-21606_atlassian-jira-software-data-center-unauthenticated-path-traversal.md) | 高危 | - | jira_software_data_center | ✅ |
+| 2026-12-06 | - | [mitmweb-unauth: mitmweb - Unauthenticated Web Interface Access](2026_mitmweb-unauth-mitmweb-unauthenticated-web-interface-access.md) | 高危 | - | mitmproxy | ✅ |
 | 2026-12-07 | - | [傑印資訊｜機關電子公布欄系統 - 存在2個漏洞](2026_傑印資訊-機關電子公布欄系統-存在2個漏洞.md) | 高危 | - | - | — |
 | 2026-12-07 | - | [关于U8cloud所有版本NCCloudGatewayServlet接口存在未授权访问漏洞的安全公告](2026_关于u8cloud所有版本nccloudgatewayservlet接口存在未授权访问漏洞的安全公告.md) | 高危 | - | - | — |
-| 2026-12-08 | CVE-2026-109586 | [CVE-2026-109586: WP STAGING - Authorization Bypass](CVE-2026-109586_wp-staging-authorization-bypass.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-116512 | [CVE-2026-116512: WordPress Project Manager Plugin <= 4.1.1 - Unauthenticated Remote Code Execution](CVE-2026-116512_wordpress-project-manager-plugin-4-1-1-unauthenticated-remote-code-execution.md) | 高危 | - | - | ✅ |
+| 2026-12-08 | CVE-2026-109586 | [CVE-2026-109586: WP STAGING - Authorization Bypass](CVE-2026-109586_wp-staging-authorization-bypass.md) | 高危 | - | wp-staging | ✅ |
+| 2026-12-08 | CVE-2026-116512 | [CVE-2026-116512: WordPress Project Manager Plugin <= 4.1.1 - Unauthenticated Remote Code Execution](CVE-2026-116512_wordpress-project-manager-plugin-4-1-1-unauthenticated-remote-code-execution.md) | 高危 | - | wedevs-project-manager | ✅ |
 | 2026-12-08 | CVE-2026-123044 | [CVE-2026-123044: ContentPen < 1.1.1 - API Key Disclosure](CVE-2026-123044_contentpen-1-1-1-api-key-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-136113 | [CVE-2026-136113: Hello Clever Gateway for WooCommerce <= 1.8.4 - SQL Injection](CVE-2026-136113_hello-clever-gateway-for-woocommerce-1-8-4-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-136716 | [CVE-2026-136716: Drupal Core < 10.6.23, 11.3.23, 11.4.14 - Exposed Installer Access Bypass](CVE-2026-136716_drupal-core-10-6-23-11-3-23-11-4-14-exposed-installer-access-bypass.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-140348 | [CVE-2026-140348: PraisonAIUI <= 0.3.154 - Unprefixed Route Authentication Bypass](CVE-2026-140348_praisonaiui-0-3-154-unprefixed-route-authentication-bypass.md) | 高危 | - | - | ✅ |
+| 2026-12-08 | CVE-2026-136113 | [CVE-2026-136113: Hello Clever Gateway for WooCommerce <= 1.8.4 - SQL Injection](CVE-2026-136113_hello-clever-gateway-for-woocommerce-1-8-4-sql-injection.md) | 高危 | - | cleverpay_gateway | ✅ |
+| 2026-12-08 | CVE-2026-136716 | [CVE-2026-136716: Drupal Core < 10.6.23, 11.3.23, 11.4.14 - Exposed Installer Access Bypass](CVE-2026-136716_drupal-core-10-6-23-11-3-23-11-4-14-exposed-installer-access-bypass.md) | 高危 | - | drupal | ✅ |
+| 2026-12-08 | CVE-2026-140348 | [CVE-2026-140348: PraisonAIUI <= 0.3.154 - Unprefixed Route Authentication Bypass](CVE-2026-140348_praisonaiui-0-3-154-unprefixed-route-authentication-bypass.md) | 高危 | - | praisonaiui | ✅ |
 | 2026-12-08 | CVE-2026-14491 | [CVE-2026-14491: WP Duplicate <= 1.1.11 - Path Traversal](CVE-2026-14491_wp-duplicate-1-1-11-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-16262 | [CVE-2026-16262: Estatik Real Estate Plugin < 4.3.3 - Authentication Bypass via Login CSRF (Missing OAuth State)](CVE-2026-16262_estatik-real-estate-plugin-4-3-3-authentication-bypass-via-login-csrf-missing-oauth-state.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-19264 | [CVE-2026-19264: Postiz < 2.22.1 - Unauthenticated Arbitrary File Read](CVE-2026-19264_postiz-2-22-1-unauthenticated-arbitrary-file-read.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-72529 | [CVE-2026-72529: TrueConf server - Remote Code Execution (passive)](CVE-2026-72529_trueconf-server-remote-code-execution-passive.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-77295 | [CVE-2026-77295: MyMangaDB <= 2.7.1 - Database Export](CVE-2026-77295_mymangadb-2-7-1-database-export.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-78006 | [CVE-2026-78006: The Events Calendar ≤ 6.17.4 - PHP Object Injection to RCE](CVE-2026-78006_the-events-calendar-6-17-4-php-object-injection-to-rce.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-80325 | [CVE-2026-80325: PingIDM - Incorrect Permission Assignment](CVE-2026-80325_pingidm-incorrect-permission-assignment.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | CVE-2026-88771 | [CVE-2026-88771: Citrix NetScaler ADC & Gateway - Command Injection](CVE-2026-88771_citrix-netscaler-adc-gateway-command-injection.md) | 高危 | - | - | ✅ |
+| 2026-12-08 | CVE-2026-16262 | [CVE-2026-16262: Estatik Real Estate Plugin < 4.3.3 - Authentication Bypass via Login CSRF (Missing OAuth State)](CVE-2026-16262_estatik-real-estate-plugin-4-3-3-authentication-bypass-via-login-csrf-missing-oauth-state.md) | 高危 | - | estatik | ✅ |
+| 2026-12-08 | CVE-2026-19264 | [CVE-2026-19264: Postiz < 2.22.1 - Unauthenticated Arbitrary File Read](CVE-2026-19264_postiz-2-22-1-unauthenticated-arbitrary-file-read.md) | 高危 | - | postiz | ✅ |
+| 2026-12-08 | CVE-2026-72529 | [CVE-2026-72529: TrueConf server - Remote Code Execution (passive)](CVE-2026-72529_trueconf-server-remote-code-execution-passive.md) | 高危 | - | trueconf_server | ✅ |
+| 2026-12-08 | CVE-2026-77295 | [CVE-2026-77295: MyMangaDB <= 2.7.1 - Database Export](CVE-2026-77295_mymangadb-2-7-1-database-export.md) | 高危 | - | mymangadb | ✅ |
+| 2026-12-08 | CVE-2026-78006 | [CVE-2026-78006: The Events Calendar ≤ 6.17.4 - PHP Object Injection to RCE](CVE-2026-78006_the-events-calendar-6-17-4-php-object-injection-to-rce.md) | 高危 | - | the-events-calendar | ✅ |
+| 2026-12-08 | CVE-2026-80325 | [CVE-2026-80325: PingIDM - Incorrect Permission Assignment](CVE-2026-80325_pingidm-incorrect-permission-assignment.md) | 高危 | - | pingidm | ✅ |
+| 2026-12-08 | CVE-2026-88771 | [CVE-2026-88771: Citrix NetScaler ADC & Gateway - Command Injection](CVE-2026-88771_citrix-netscaler-adc-gateway-command-injection.md) | 高危 | - | netscaler_adc | ✅ |
 | 2026-12-08 | - | [PowerJob 存在信息泄露漏洞](2026_powerjob-存在信息泄露漏洞.md) | 高危 | 认证绕过/未认证 | - | — |
-| 2026-12-08 | - | [apache-roller-xmlrpc-extensions: Apache Roller < 6.1.6 - XML-RPC Vendor Extension Exposure](2026_apache-roller-xmlrpc-extensions-apache-roller-6-1-6-xml-rpc-vendor-extension-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | - | [bookstack-default-login: BookStack - Default Login](2026_bookstack-default-login-bookstack-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | - | [dask-dashboard-exposure: Dask Scheduler Dashboard - Exposure](2026_dask-dashboard-exposure-dask-scheduler-dashboard-exposure.md) | 中危 | - | - | ✅ |
-| 2026-12-08 | - | [nzbget-default-login: NZBGet - Default Login](2026_nzbget-default-login-nzbget-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | - | [optuna-dashboard-unauth: Optuna Dashboard - Unauthenticated Access](2026_optuna-dashboard-unauth-optuna-dashboard-unauthenticated-access.md) | 中危 | - | - | ✅ |
-| 2026-12-08 | - | [readeck-installer: Readeck - Installer Exposure](2026_readeck-installer-readeck-installer-exposure.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | - | [rq-dashboard-unauth: RQ Dashboard - Unauthenticated Access](2026_rq-dashboard-unauth-rq-dashboard-unauthenticated-access.md) | 中危 | - | - | ✅ |
-| 2026-12-08 | - | [rqlite-unauth: rqlite - Unauthenticated HTTP API Access](2026_rqlite-unauth-rqlite-unauthenticated-http-api-access.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | - | [scrapyd-unauth: Scrapyd - Unauthenticated API Access](2026_scrapyd-unauth-scrapyd-unauthenticated-api-access.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | - | [thehive-default-login: TheHive - Default Login](2026_thehive-default-login-thehive-default-login.md) | 高危 | - | - | ✅ |
-| 2026-12-08 | - | [ttyd-unauth: ttyd - Unauthenticated Web Terminal](2026_ttyd-unauth-ttyd-unauthenticated-web-terminal.md) | 高危 | - | - | ✅ |
+| 2026-12-08 | - | [apache-roller-xmlrpc-extensions: Apache Roller < 6.1.6 - XML-RPC Vendor Extension Exposure](2026_apache-roller-xmlrpc-extensions-apache-roller-6-1-6-xml-rpc-vendor-extension-exposure.md) | 高危 | - | roller | ✅ |
+| 2026-12-08 | - | [bookstack-default-login: BookStack - Default Login](2026_bookstack-default-login-bookstack-default-login.md) | 高危 | - | bookstack | ✅ |
+| 2026-12-08 | - | [dask-dashboard-exposure: Dask Scheduler Dashboard - Exposure](2026_dask-dashboard-exposure-dask-scheduler-dashboard-exposure.md) | 中危 | - | distributed | ✅ |
+| 2026-12-08 | - | [nzbget-default-login: NZBGet - Default Login](2026_nzbget-default-login-nzbget-default-login.md) | 高危 | - | nzbget | ✅ |
+| 2026-12-08 | - | [optuna-dashboard-unauth: Optuna Dashboard - Unauthenticated Access](2026_optuna-dashboard-unauth-optuna-dashboard-unauthenticated-access.md) | 中危 | - | optuna-dashboard | ✅ |
+| 2026-12-08 | - | [readeck-installer: Readeck - Installer Exposure](2026_readeck-installer-readeck-installer-exposure.md) | 高危 | - | readeck | ✅ |
+| 2026-12-08 | - | [rq-dashboard-unauth: RQ Dashboard - Unauthenticated Access](2026_rq-dashboard-unauth-rq-dashboard-unauthenticated-access.md) | 中危 | - | rq-dashboard | ✅ |
+| 2026-12-08 | - | [rqlite-unauth: rqlite - Unauthenticated HTTP API Access](2026_rqlite-unauth-rqlite-unauthenticated-http-api-access.md) | 高危 | - | rqlite | ✅ |
+| 2026-12-08 | - | [scrapyd-unauth: Scrapyd - Unauthenticated API Access](2026_scrapyd-unauth-scrapyd-unauthenticated-api-access.md) | 高危 | - | scrapyd | ✅ |
+| 2026-12-08 | - | [thehive-default-login: TheHive - Default Login](2026_thehive-default-login-thehive-default-login.md) | 高危 | - | thehive | ✅ |
+| 2026-12-08 | - | [ttyd-unauth: ttyd - Unauthenticated Web Terminal](2026_ttyd-unauth-ttyd-unauthenticated-web-terminal.md) | 高危 | - | ttyd | ✅ |
 | 2026-12-08 | - | [上海慧寻网络科技有限公司慧寻蓝牙智能系统存在信息泄露漏洞](2026_上海慧寻网络科技有限公司慧寻蓝牙智能系统存在信息泄露漏洞.md) | 高危 | 信息泄漏 | - | — |
 | 2026-12-09 | - | [中華電信｜HiCOS PKI Smart Card - OS Command Injection](2026_中華電信-hicos-pki-smart-card-os-command-injection.md) | 高危 | - | - | — |

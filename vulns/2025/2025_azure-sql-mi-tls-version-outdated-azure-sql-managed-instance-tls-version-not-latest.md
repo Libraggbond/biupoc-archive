@@ -3,6 +3,7 @@ title: 'azure-sql-mi-tls-version-outdated: Azure SQL Managed Instance TLS Versio
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure SQL MI
 published: '2025-08-01'
 poc: Public

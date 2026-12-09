@@ -3,6 +3,7 @@ title: 'gcloud-cdn-origin-auth-unconfigured: Unconfigured Cloud CDN Origin Authe
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Cloud CDN
 published: '2025-08-01'
 poc: Public

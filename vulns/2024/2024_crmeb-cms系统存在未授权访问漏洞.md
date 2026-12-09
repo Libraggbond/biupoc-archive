@@ -3,6 +3,7 @@ title: CRMEB cms系统存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: crmeb
 product: CRMEB
 published: '2024-02-29'
 poc: Not yet public

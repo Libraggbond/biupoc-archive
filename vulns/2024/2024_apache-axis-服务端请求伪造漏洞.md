@@ -3,6 +3,7 @@ title: Apache Axis 服务端请求伪造漏洞
 cve: ''
 severity: 中危
 type: 服务器端请求伪造
+vendor: apache
 product: Apache Axis
 published: '2024-01-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'prestashop-installer: Prestashop Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: prestashop
 product: prestashop
 published: '2025-08-01'
 poc: Public

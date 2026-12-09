@@ -3,6 +3,7 @@ title: Cisco RV132W dumpmdm.cmd-敏感信息泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: cisco
 product: Cisco RV132W
 published: '2021-01-19'
 poc: Not yet public

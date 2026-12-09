@@ -3,6 +3,7 @@ title: 宏景人力资源管理系统 orgsettree SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景人力资源管理系统
 published: '2025-07-18 10:20:36'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SpringBlade actuator 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: spring
 product: SpringBlade actuator
 published: '2024-04-19'
 poc: Not yet public

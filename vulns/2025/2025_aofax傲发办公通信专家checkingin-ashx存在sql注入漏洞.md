@@ -3,6 +3,7 @@ title: AOFAX傲发办公通信专家Checkingin.ashx存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: AOFAX傲发办公通信专家
 published: '2025-05-27'
 poc: Not yet public

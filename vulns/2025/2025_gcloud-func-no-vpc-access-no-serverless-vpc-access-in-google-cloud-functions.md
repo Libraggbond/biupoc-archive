@@ -3,6 +3,7 @@ title: 'gcloud-func-no-vpc-access: No Serverless VPC Access in Google Cloud Func
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Google Cloud Functions
 published: '2025-08-01'
 poc: Public

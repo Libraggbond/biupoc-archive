@@ -3,6 +3,7 @@ title: 'wayos-default-password: wayos-default-password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wayos
 published: '2025-08-01'
 poc: Public

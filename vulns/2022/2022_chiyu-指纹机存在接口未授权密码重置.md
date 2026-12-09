@@ -3,6 +3,7 @@ title: CHIYU 指纹机存在接口未授权密码重置
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: CHIYU指纹机
 published: '2022-08-15'
 poc: Not yet public

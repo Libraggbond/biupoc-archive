@@ -3,6 +3,7 @@ title: 'kingsoft-v8-rce: 金山 V8 终端安全系统 pdf_maker.php 命令执行
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 金山V8 终端安全系统
 published: '2025-08-01'
 poc: Public

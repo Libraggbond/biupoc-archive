@@ -3,6 +3,7 @@ title: 'gcs-bucket-listing: Google Cloud Storage - Public Bucket Listing'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: Google Cloud Storage
 published: '2026-01-08'
 poc: Public

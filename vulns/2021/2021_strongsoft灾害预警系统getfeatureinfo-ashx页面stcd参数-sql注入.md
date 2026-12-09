@@ -3,6 +3,7 @@ title: strongsoft灾害预警系统GetFeatureInfo.ashx页面STCD参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: strongsoft
 published: '2021-01-19'
 poc: Not yet public

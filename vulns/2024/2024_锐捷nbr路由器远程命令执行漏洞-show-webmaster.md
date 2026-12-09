@@ -3,6 +3,7 @@ title: 锐捷NBR路由器远程命令执行漏洞 (show webmaster)
 cve: ''
 severity: 中危
 type: ''
+vendor: 锐捷
 product: 锐捷NBR路由器
 published: '2024-01-18'
 poc: Not yet public

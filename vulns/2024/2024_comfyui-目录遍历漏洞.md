@@ -3,6 +3,7 @@ title: ComfyUI 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历,任意文件读取
+vendor: ''
 product: ComfyUI
 published: '2024-02-28'
 poc: Not yet public

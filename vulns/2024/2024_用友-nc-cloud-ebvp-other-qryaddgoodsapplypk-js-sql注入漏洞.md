@@ -3,6 +3,7 @@ title: 用友 NC Cloud /ebvp/other/qryAddGoodsApplyPK;.js SQL注入漏洞
 cve: ''
 severity: 高危
 type: 两高一弱,SQL注入
+vendor: 用友
 product: 用友NC Cloud
 published: '2024-09-27'
 poc: Not yet public

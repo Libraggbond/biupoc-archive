@@ -3,6 +3,7 @@ title: 'k8s-host-network-namespace-shared: Host Network Namespace Sharing'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: k8s host network namespace shared
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 九思OA XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 九思
 product: 九思OA
 published: '2023-12-29'
 poc: Not yet public

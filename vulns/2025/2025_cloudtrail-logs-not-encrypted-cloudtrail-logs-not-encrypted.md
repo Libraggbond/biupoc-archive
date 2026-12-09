@@ -3,6 +3,7 @@ title: 'cloudtrail-logs-not-encrypted: CloudTrail Logs Not Encrypted'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: cloudtrail
 published: '2025-08-01'
 poc: Public

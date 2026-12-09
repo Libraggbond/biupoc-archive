@@ -3,6 +3,7 @@ title: 'telnet-service-misconfiguration: Check for Misconfigured Telnet Service'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Telnet Service
 published: '2025-08-01'
 poc: Public

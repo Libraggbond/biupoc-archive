@@ -3,6 +3,7 @@ title: FastAdmin /upload 低权限用户任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: fastadmin
 product: FastAdmin
 published: '2023-07-21'
 poc: Not yet public

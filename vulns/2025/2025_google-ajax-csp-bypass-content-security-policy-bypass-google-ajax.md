@@ -3,6 +3,7 @@ title: 'google-ajax-csp-bypass: Content-Security-Policy Bypass - Google AJAX'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google Ajax CSP
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'azure-sql-tde-not-enabled: Azure SQL Transparent Data Encryption Not Ena
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure SQL
 published: '2025-08-01'
 poc: Public

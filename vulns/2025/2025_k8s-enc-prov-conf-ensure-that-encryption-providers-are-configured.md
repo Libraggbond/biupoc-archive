@@ -3,6 +3,7 @@ title: 'k8s-enc-prov-conf: Ensure that encryption providers are configured'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s-enc-prov-conf
 published: '2025-08-01'
 poc: Public

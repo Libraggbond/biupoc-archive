@@ -3,6 +3,7 @@ title: 'recaptcha-net-csp-bypass: Content-Security-Policy Bypass - reCAPTCHA Net
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: recaptcha net
 published: '2025-08-01'
 poc: Public

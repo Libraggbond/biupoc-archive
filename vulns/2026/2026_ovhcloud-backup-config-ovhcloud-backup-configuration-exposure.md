@@ -3,6 +3,7 @@ title: 'ovhcloud-backup-config: OVHcloud Backup Configuration - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OVHcloud Backup Config
 published: '2026-01-24'
 poc: Public

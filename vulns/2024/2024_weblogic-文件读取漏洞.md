@@ -3,6 +3,7 @@ title: WebLogic 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,两高一弱
+vendor: oracle
 product: WebLogic
 published: '2024-09-30'
 poc: Not yet public

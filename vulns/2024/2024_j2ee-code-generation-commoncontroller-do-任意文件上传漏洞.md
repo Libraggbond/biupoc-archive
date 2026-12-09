@@ -3,6 +3,7 @@ title: J2EE Code Generation commonController.do 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: J2EE Code Generation
 published: '2024-04-26'
 poc: Not yet public

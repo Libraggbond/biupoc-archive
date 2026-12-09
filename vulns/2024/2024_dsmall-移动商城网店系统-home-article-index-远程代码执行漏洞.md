@@ -3,6 +3,7 @@ title: DSMall 移动商城网店系统 home/article/index 远程代码执行漏�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: DSMall移动商城网店系统
 published: '2024-06-04'
 poc: Not yet public

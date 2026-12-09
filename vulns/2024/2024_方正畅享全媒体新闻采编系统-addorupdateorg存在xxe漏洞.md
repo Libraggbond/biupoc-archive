@@ -3,6 +3,7 @@ title: 方正畅享全媒体新闻采编系统 addOrUpdateOrg存在XXE漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 方正
 product: 方正畅享全媒体新闻采编系统
 published: '2024-10-10'
 poc: Not yet public

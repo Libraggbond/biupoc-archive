@@ -3,6 +3,7 @@ title: 天融信WEB应用安全网关 /ssh/file_ssh.php 路径存在远程命令
 cve: ''
 severity: 严重
 type: 其他
+vendor: 天融信
 product: 天融信WEB应用安全网关
 published: '2023-03-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 重庆顺章科技有限公司 /pages信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 重庆顺章科技有限公司
 published: '2022-03-21'
 poc: Not yet public

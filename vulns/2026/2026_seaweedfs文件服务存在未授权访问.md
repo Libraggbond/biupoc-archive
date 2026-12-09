@@ -3,6 +3,7 @@ title: SeaweedFS文件服务存在未授权访问
 cve: ''
 severity: 低危
 type: 鉴权绕过
+vendor: seaweedfs
 product: SeaweedFS
 published: '2026-06-08'
 poc: Not yet public

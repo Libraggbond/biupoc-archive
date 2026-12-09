@@ -3,6 +3,7 @@ title: WordPress Plugin Ads by datafeedr.com 代码注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: wordpress
 product: WordPress
 published: '2023-10-30'
 poc: Not yet public

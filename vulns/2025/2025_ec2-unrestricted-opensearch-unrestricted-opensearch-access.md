@@ -3,6 +3,7 @@ title: 'ec2-unrestricted-opensearch: Unrestricted OpenSearch Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EC2 Unrestricted OpenSearch
 published: '2025-08-01'
 poc: Public

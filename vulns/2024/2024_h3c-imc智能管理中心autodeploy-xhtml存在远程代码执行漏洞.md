@@ -3,6 +3,7 @@ title: H3C-iMC智能管理中心autoDeploy.xhtml存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: H3C-iMC智能管理中心
 published: '2024-08-10'
 poc: Public

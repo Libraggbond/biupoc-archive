@@ -3,6 +3,7 @@ title: 'n8n-config: N8n - Config'
 cve: ''
 severity: 中危
 type: ''
+vendor: n8n
 product: N8n
 published: '2025-08-01'
 poc: Public

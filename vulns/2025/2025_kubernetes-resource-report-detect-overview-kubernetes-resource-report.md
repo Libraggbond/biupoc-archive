@@ -3,6 +3,7 @@ title: 'kubernetes-resource-report: Detect Overview Kubernetes Resource Report'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Kubernetes Resource Report
 published: '2025-08-01'
 poc: Public

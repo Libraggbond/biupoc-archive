@@ -3,6 +3,7 @@ title: 用友NC存在 oncelogin/getAuth SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2025-11-27'
 poc: Not yet public

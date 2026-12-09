@@ -3,6 +3,7 @@ title: 锐捷 RG-NBS2026G-P 交换机 ping.htm 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 锐捷
 product: 锐捷RG-NBS2026G-P交换机
 published: '2024-07-23'
 poc: Not yet public

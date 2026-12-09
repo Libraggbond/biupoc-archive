@@ -3,6 +3,7 @@ title: Schneider Electric IGSS IGSSdataServer.exe ALMNOTE 整数型溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IGSSdataServer.exe
 published: '2024-02-07'
 poc: Not yet public

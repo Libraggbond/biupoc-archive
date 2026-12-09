@@ -3,6 +3,7 @@ title: FEBS 后台权限管理系统 Shiro 反序列化漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: apache
 product: Shiro
 published: '2024-02-28'
 poc: Not yet public

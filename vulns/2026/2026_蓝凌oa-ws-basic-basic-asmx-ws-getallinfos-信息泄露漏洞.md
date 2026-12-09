@@ -3,6 +3,7 @@ title: 蓝凌OA /WS/Basic/Basic.asmx WS_getAllInfos 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2026-05-09'
 poc: Not yet public

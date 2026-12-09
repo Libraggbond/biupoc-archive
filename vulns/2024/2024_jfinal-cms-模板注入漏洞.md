@@ -3,6 +3,7 @@ title: Jfinal CMS 模板注入漏洞
 cve: ''
 severity: 高危
 type: SSTI
+vendor: ''
 product: JFinal
 published: '2024-12-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'zoneminder-system-log: ZoneMinder System Log - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: zoneminder
 product: ZoneMinder
 published: '2026-07-31'
 poc: Public

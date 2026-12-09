@@ -3,6 +3,7 @@ title: 用友BIP uploadServlet 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友BIP
 published: '2025-07-11 15:06:31'
 poc: Not yet public

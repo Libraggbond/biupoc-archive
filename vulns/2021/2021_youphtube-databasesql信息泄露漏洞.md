@@ -3,6 +3,7 @@ title: youphtube DatabaseSQL信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: youphtube
 published: '2021-01-19'
 poc: Not yet public

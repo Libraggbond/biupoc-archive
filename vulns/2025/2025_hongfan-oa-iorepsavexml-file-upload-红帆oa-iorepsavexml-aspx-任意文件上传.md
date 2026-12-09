@@ -3,6 +3,7 @@ title: 'hongfan-oa-iorepsavexml-file-upload: 红帆OA iorepsavexml.aspx 任意�
 cve: ''
 severity: 高危
 type: ''
+vendor: 红帆
 product: hongfan-oa
 published: '2025-08-01'
 poc: Public

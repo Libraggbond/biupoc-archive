@@ -3,6 +3,7 @@ title: GitLab CE/EE GraphQL 身份验证缺陷漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: gitlab
 product: GitLab CE EE
 published: '2025-10-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友U8Cloud MailApproveServlet存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: ''
 published: '2026-08-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'tamron-os-iptv-ping-rce: TamronOS IPTV系统 ping 任意命令执行漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: TamronOS IPTV系统
 published: '2025-08-01'
 poc: Public

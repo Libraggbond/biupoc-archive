@@ -3,6 +3,7 @@ title: likeshop单商户商城系统 formImage 任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: SHOP++
 published: '2023-11-23'
 poc: Not yet public

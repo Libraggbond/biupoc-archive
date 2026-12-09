@@ -3,6 +3,7 @@ title: 章管家 listUploadIntelligent SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 章管家listUploadIntelligent
 published: '2024-08-14'
 poc: Not yet public

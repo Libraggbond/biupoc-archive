@@ -3,6 +3,7 @@ title: WIFISKY-7层流控路由器（碧海威 L7多款产品） 弱口令后台
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: WIFISKY-7层流控路由器
 published: '2021-07-21'
 poc: Not yet public

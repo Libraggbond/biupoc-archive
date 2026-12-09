@@ -3,6 +3,7 @@ title: DOClever默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: DOClever
 published: '2024-03-21'
 poc: Not yet public

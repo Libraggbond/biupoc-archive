@@ -3,6 +3,7 @@ title: LiveBOS /UploadImage.do 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: LiveBOS
 published: '2023-08-09'
 poc: Not yet public

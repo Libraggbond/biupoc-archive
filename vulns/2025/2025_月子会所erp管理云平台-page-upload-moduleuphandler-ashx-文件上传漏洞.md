@@ -3,6 +3,7 @@ title: 月子会所ERP管理云平台 /Page/upload/ModuleUpHandler.ashx 文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: ERP管理云平台
 published: '2025-12-05'
 poc: Not yet public

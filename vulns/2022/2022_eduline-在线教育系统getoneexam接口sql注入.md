@@ -3,6 +3,7 @@ title: Eduline-在线教育系统getOneExam接口SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Eduline
 published: '2022-09-06'
 poc: Not yet public

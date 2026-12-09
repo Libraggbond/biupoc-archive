@@ -3,6 +3,7 @@ title: 'vpms-auth-bypass: Vehicle Parking Management System 1.0 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Vehicle Parking Management System
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 蓝凌OA /kmImeetingRes.do 后台路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: landray
 product: 蓝凌EKP
 published: '2023-12-15'
 poc: Not yet public

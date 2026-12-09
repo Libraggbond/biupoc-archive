@@ -3,6 +3,7 @@ title: 'secret-token-rb: Secret Token Ruby - File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: rubyonrails
 product: secret token rb
 published: '2025-08-01'
 poc: Public

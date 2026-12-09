@@ -3,6 +3,7 @@ title: 齐治堡垒机 /worksheet_check.php 路径存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 齐治堡垒机
 published: '2023-06-12 18:09:54'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Hisense-智能公交企业管理系统 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Hisense
 published: '2024-11-12'
 poc: Not yet public

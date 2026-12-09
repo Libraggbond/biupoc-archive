@@ -3,6 +3,7 @@ title: 'google-tagmanager-csp-bypass: Content-Security-Policy Bypass - Google Ta
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: google-tagmanager-csp-bypass
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 润乾报表平台reportCenterServlet 存在任意用户添加漏洞
 cve: ''
 severity: 高危
 type: 任意用户注册,弱口令
+vendor: ''
 product: 润乾报表
 published: '2024-06-21'
 poc: Not yet public

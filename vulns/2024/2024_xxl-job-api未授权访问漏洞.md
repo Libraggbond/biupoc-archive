@@ -3,6 +3,7 @@ title: XXL-JOB api未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证,信息泄漏
+vendor: xuxueli
 product: XXL-JOB
 published: '2024-06-14'
 poc: Not yet public

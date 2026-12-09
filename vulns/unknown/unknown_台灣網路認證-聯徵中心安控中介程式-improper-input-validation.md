@@ -3,6 +3,7 @@ title: 台灣網路認證 聯徵中心安控中介程式 - Improper Input Valida
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 台灣網路認證 聯徵中心安控中介程式
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: All-in-one Floating Contact Form插件反射式XSS漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: All-in-one Floating Contact Form
 published: '2024-02-22'
 poc: Not yet public

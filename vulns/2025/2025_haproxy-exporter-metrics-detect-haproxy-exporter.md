@@ -3,6 +3,7 @@ title: 'haproxy-exporter-metrics: Detect Haproxy Exporter'
 cve: ''
 severity: 低危
 type: ''
+vendor: haproxy
 product: haproxy-exporter-metrics
 published: '2025-08-01'
 poc: Public

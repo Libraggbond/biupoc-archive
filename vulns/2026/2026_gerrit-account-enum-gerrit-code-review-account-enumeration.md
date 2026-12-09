@@ -3,6 +3,7 @@ title: 'gerrit-account-enum: Gerrit Code Review - Account Enumeration'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Gerrit Code Review
 published: '2026-01-24'
 poc: Public

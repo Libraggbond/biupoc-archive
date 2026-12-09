@@ -3,6 +3,7 @@ title: 'feiqi-parsetree-sqli: 飞企互联-FE企业运营管理平台 parseTree 
 cve: ''
 severity: 高危
 type: ''
+vendor: 飞企互联
 product: 飞企互联FE企业运营管理平台
 published: '2025-09-01'
 poc: Not yet public

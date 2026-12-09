@@ -3,6 +3,7 @@ title: Spider-Flow爬虫平台信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Spider-Flow
 published: '2024-04-04'
 poc: Not yet public

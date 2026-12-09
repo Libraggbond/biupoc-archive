@@ -3,6 +3,7 @@ title: 達煬科技｜WinMatrix3 Web套件 - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WinMatrix3 Web套件
 published: ''
 poc: Not yet public

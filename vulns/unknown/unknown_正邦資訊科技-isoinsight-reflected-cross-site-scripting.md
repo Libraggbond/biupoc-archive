@@ -3,6 +3,7 @@ title: 正邦資訊科技｜ISOinsight - Reflected Cross-site Scripting
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 正邦資訊科技ISOinsight
 published: ''
 poc: Not yet public

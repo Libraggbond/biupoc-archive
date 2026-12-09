@@ -3,6 +3,7 @@ title: FlowiseAI Flowise 未授权 路径遍历漏洞 可导致任意文件写�
 cve: ''
 severity: 严重
 type: ''
+vendor: flowiseai
 product: FlowiseAI Flowise
 published: '2025-09-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 志华软件 /oa/isprit/module/openfile.aspx 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 志华软件
 published: '2024-11-08'
 poc: Not yet public

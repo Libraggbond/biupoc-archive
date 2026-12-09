@@ -3,6 +3,7 @@ title: 'phpmyadmin-misconfiguration: Sensitive data exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpmyadmin
 product: phpmyadmin
 published: '2025-08-01'
 poc: Public

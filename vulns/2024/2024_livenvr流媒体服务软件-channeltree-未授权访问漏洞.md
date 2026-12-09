@@ -3,6 +3,7 @@ title: LiveNVR流媒体服务软件 channeltree 未授权访问漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: LiveNVR
 published: '2024-07-26'
 poc: Not yet public

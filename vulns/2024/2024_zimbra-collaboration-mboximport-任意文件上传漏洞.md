@@ -3,6 +3,7 @@ title: Zimbra Collaboration Mboximport 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: zimbra
 product: Zimbra
 published: '2024-02-22'
 poc: Not yet public

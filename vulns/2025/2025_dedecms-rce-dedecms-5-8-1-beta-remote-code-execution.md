@@ -3,6 +3,7 @@ title: 'dedecms-rce: DedeCMS 5.8.1-beta - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: dedecms
 product: DedeCMS
 published: '2025-08-01'
 poc: Public

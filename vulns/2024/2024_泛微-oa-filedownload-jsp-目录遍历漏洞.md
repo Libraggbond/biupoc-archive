@@ -3,6 +3,7 @@ title: 泛微 OA filedownload.jsp 目录遍历漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: 泛微
 product: 泛微OA
 published: '2024-08-16'
 poc: Not yet public

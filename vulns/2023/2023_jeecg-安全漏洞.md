@@ -3,6 +3,7 @@ title: jeecg 安全漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: jeecg
 product: Jeecg
 published: '2023-12-31'
 poc: Not yet public

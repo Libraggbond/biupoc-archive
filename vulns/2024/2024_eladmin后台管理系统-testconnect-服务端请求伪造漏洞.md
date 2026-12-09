@@ -3,6 +3,7 @@ title: ELADMIN后台管理系统 testConnect 服务端请求伪造漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: ''
 product: ELADMINTestConnect
 published: '2024-08-09'
 poc: Not yet public

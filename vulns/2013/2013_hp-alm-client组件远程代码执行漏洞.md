@@ -3,6 +3,7 @@ title: HP ALM client组件远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: HP ALM client
 published: '2013-11-05'
 poc: Not yet public

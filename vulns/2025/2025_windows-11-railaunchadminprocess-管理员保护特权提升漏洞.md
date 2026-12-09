@@ -3,6 +3,7 @@ title: Windows 11 RAiLaunchAdminProcess 管理员保护特权提升漏洞
 cve: ''
 severity: 高危
 type: 不受信任的搜索路径引用
+vendor: microsoft
 product: windows_11_24h2
 published: '2025-11-11'
 poc: Not yet public

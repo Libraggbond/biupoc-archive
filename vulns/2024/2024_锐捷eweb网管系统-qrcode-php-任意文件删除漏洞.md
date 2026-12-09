@@ -3,6 +3,7 @@ title: 锐捷EWEB网管系统 qrcode.php 任意文件删除漏洞
 cve: ''
 severity: 高危
 type: 文件删除
+vendor: 锐捷
 product: 锐捷EWEB网管系统
 published: '2024-11-25'
 poc: Not yet public

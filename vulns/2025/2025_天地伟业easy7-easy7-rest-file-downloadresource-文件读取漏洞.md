@@ -3,6 +3,7 @@ title: 天地伟业Easy7 /Easy7/rest/file/downloadResource 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2025-07-03'
 poc: Public

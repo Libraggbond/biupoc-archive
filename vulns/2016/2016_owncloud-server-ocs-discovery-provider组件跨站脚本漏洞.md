@@ -3,6 +3,7 @@ title: OwnCloud Server OCS discovery provider组件跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: ownCloud Server
 published: '2016-01-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FlowiseAI/Flosise SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: FlowiseAI Flosise
 published: '2025-09-17'
 poc: Not yet public

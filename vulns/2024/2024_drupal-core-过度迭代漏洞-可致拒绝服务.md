@@ -3,6 +3,7 @@ title: Drupal Core 过度迭代漏洞 可致拒绝服务
 cve: ''
 severity: 高危
 type: ''
+vendor: drupal
 product: Drupal
 published: '2024-12-06'
 poc: Not yet public

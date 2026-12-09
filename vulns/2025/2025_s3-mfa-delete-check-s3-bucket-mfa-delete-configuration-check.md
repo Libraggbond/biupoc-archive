@@ -3,6 +3,7 @@ title: 's3-mfa-delete-check: S3 Bucket MFA Delete Configuration Check'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: s3
 published: '2025-08-01'
 poc: Public

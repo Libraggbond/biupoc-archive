@@ -3,6 +3,7 @@ title: 'imprivata-installer: Imprivata Appliance Installation Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Imprivata Installer
 published: '2025-08-01'
 poc: Public

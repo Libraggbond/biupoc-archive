@@ -3,6 +3,7 @@ title: 'maike-ras-cookie-bypass: 科迈 RAS系统 Cookie验证越权漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 科迈RAS系统
 published: '2025-08-01'
 poc: Public

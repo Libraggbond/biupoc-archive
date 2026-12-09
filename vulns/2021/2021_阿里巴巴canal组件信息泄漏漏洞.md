@@ -3,6 +3,7 @@ title: 阿里巴巴Canal组件信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Canal
 published: '2021-01-27'
 poc: Not yet public

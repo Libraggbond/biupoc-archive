@@ -3,6 +3,7 @@ title: 旭聯科技｜CTMS培訓大師與CAPS績效大師 - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 旭聯科技CTMS培訓大師與CAPS績效大師
 published: '2026-04-30'
 poc: Not yet public

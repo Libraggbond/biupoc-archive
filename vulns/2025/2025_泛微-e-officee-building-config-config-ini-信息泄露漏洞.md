@@ -3,6 +3,7 @@ title: 泛微 E-Officee /building/config/config.ini 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 泛微
 product: 泛微E-Office
 published: '2025-04-30'
 poc: Not yet public

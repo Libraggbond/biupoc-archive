@@ -3,6 +3,7 @@ title: 'hadoop-disclosure: Apache Hadoop Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache Hadoop
 published: '2025-08-01'
 poc: Public

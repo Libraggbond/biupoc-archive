@@ -3,6 +3,7 @@ title: Homematic CCU2 2.29.23 Test.exe-远程代码执行
 cve: ''
 severity: 中危
 type: 远程命令执行
+vendor: ''
 product: Homematic CCU2
 published: '2021-01-19'
 poc: Not yet public

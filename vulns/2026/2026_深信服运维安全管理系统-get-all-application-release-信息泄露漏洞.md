@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 get_all_application_release 信息泄�
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2026-01-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 樂衍有限公司樂易秀醫事管理系統 - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 樂衍有限公司樂易秀醫事管理系統
 published: ''
 poc: Not yet public

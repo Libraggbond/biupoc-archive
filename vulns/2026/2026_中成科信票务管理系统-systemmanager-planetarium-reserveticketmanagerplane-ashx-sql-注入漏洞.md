@@ -3,6 +3,7 @@ title: 中成科信票务管理系统 /SystemManager/Planetarium/ReserveTicketMa
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: ''
 published: '2026-08-31'
 poc: Not yet public

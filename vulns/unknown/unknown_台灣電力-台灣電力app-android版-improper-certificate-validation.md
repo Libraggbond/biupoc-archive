@@ -3,6 +3,7 @@ title: 台灣電力｜台灣電力APP(Android版) - Improper Certificate Validat
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 台灣電力APP Android版
 published: ''
 poc: Not yet public

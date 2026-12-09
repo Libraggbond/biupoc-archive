@@ -3,6 +3,7 @@ title: 'CNVD-2021-46825: Apache storm未经授权的访问'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache storm
 published: '2025-08-01'
 poc: Public

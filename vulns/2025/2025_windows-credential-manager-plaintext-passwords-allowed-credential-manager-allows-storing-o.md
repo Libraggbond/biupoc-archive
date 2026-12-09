@@ -3,6 +3,7 @@ title: 'windows-credential-manager-plaintext-passwords-allowed: Credential Manag
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Windows Credential Manager
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Srun3000系统user_info.php文件uid参数-命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Srun3000系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Sickrage电视节目管理系统general-未授权访问后台
 cve: ''
 severity: 中危
 type: 远程命令执行
+vendor: ''
 product: Sickrage
 published: '2021-01-19'
 poc: Not yet public

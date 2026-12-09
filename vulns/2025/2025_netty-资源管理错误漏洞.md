@@ -3,6 +3,7 @@ title: Netty 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Netty
 published: '2025-02-14'
 poc: Not yet public

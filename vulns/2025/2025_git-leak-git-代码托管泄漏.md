@@ -3,6 +3,7 @@ title: 'git-leak: Git 代码托管泄漏'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Git
 published: '2025-08-01'
 poc: Public

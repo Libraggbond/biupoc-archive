@@ -3,6 +3,7 @@ title: 锐捷网络-EWEB系统 dhcp.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 锐捷
 product: 锐捷网络EWB系统
 published: '2025-05-06'
 poc: Not yet public

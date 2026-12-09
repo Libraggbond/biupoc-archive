@@ -3,6 +3,7 @@ title: 致远互联 致远OA personalBind 任意用户密码修改漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: 致远互联 致远OA
 published: '2025-11-19'
 poc: Not yet public

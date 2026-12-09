@@ -3,6 +3,7 @@ title: 金和OA /jc6/JHSoft.WCF/TEST/GetAttOut SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2024-06-28'
 poc: Not yet public

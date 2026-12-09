@@ -3,6 +3,7 @@ title: 'gradio-ssrf: Gradio 3.47 - 3.50.2 - Server-Side Request Forgery'
 cve: ''
 severity: 高危
 type: ''
+vendor: gradio_project
 product: Gradio
 published: '2025-08-01'
 poc: Public

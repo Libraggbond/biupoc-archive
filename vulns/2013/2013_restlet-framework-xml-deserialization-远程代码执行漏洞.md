@@ -3,6 +3,7 @@ title: Restlet Framework XML Deserialization 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 不安全的配置
+vendor: ''
 product: Restlet Framework
 published: '2013-10-10'
 poc: Not yet public

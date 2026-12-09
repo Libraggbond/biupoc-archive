@@ -3,6 +3,7 @@ title: 用友u9 cloud 存在文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 用友
 product: 用友U9
 published: '2025-07-08'
 poc: Not yet public

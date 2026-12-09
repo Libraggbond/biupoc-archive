@@ -3,6 +3,7 @@ title: ownCloud 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: owncloud
 product: ownCloud
 published: '2021-09-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FTWCM存在管理员登录绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: FTWCM
 published: '2024-08-01'
 poc: Not yet public

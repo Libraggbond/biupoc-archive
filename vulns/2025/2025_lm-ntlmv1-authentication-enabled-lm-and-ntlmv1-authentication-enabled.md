@@ -3,6 +3,7 @@ title: 'lm-ntlmv1-authentication-enabled: LM and NTLMv1 Authentication Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: lm-ntlmv1
 published: '2025-08-01'
 poc: Public

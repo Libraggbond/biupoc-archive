@@ -3,6 +3,7 @@ title: 房地产信息管理系统 ContractCodeInfo.aspx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 房地产信息管理系统
 published: '2024-04-29'
 poc: Not yet public

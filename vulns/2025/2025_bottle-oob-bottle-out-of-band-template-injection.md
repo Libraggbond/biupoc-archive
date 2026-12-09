@@ -3,6 +3,7 @@ title: 'bottle-oob: Bottle - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Bottle
 published: '2025-08-01'
 poc: Public

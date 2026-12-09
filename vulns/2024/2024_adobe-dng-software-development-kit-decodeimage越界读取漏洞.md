@@ -3,6 +3,7 @@ title: Adobe DNG Software Development Kit DecodeImage越界读取漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: adobe
 product: Adobe DNG Software Development Kit
 published: '2024-04-11'
 poc: Not yet public

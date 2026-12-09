@@ -3,6 +3,7 @@ title: 深信服应用交付系统 /rep/login 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 深信服
 product: 深信服应用交付系统
 published: '2023-08-01 18:01:09'
 poc: Not yet public

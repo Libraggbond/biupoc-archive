@@ -3,6 +3,7 @@ title: Shanghai Brad Technology BladeX SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Brad Technology BladeX
 published: '2024-03-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ignite Realtime Openfire 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: igniterealtime
 product: Ignite Realtime Openfire
 published: '2014-04-11'
 poc: Not yet public

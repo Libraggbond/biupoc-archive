@@ -3,6 +3,7 @@ title: Apache Apisix 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: apache
 product: Apache APISIX
 published: '2022-05-05'
 poc: Not yet public

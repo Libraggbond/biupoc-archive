@@ -3,6 +3,7 @@ title: 金蝶OA /portal.jsp 路径 id 参数存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金蝶
 product: 金蝶OA
 published: '2024-04-23'
 poc: Not yet public

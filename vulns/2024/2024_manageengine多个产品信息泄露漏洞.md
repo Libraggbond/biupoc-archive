@@ -3,6 +3,7 @@ title: ManageEngine多个产品信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: Gin
 published: '2024-03-07'
 poc: Not yet public

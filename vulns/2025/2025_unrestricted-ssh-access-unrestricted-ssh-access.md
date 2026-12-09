@@ -3,6 +3,7 @@ title: 'unrestricted-ssh-access: Unrestricted - SSH Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: unrestricted ssh access
 published: '2025-08-01'
 poc: Public

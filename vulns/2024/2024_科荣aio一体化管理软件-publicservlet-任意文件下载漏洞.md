@@ -3,6 +3,7 @@ title: 科荣AIO一体化管理软件 PublicServlet 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 科荣AIO一体化管理软件
 published: '2024-01-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PivotX 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: PivotX
 published: '2014-04-15'
 poc: Not yet public

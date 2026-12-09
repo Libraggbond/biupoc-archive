@@ -3,6 +3,7 @@ title: 'wamp-server-configuration: default-wamp-server-page'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: wamp-server
 published: '2025-08-01'
 poc: Public

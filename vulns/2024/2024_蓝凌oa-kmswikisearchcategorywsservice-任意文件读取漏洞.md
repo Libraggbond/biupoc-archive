@@ -3,6 +3,7 @@ title: 蓝凌OA kmsWikiSearchCategoryWSService 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: landray
 product: 蓝凌EKP
 published: '2024-12-26'
 poc: Not yet public

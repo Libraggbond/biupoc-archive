@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 /bitmap/bitMap_addLayer.action 路径存在�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 大华
 product: 大华DSS综合管理平台
 published: '2023-03-21'
 poc: Not yet public

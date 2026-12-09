@@ -3,6 +3,7 @@ title: WordPress plugin EKC Tournament Manager 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: EKC Tournament Manager
 published: '2024-11-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 畅捷通 T+ Ufida.T.DI.UIP.RRA.RRATableController 反序列化漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 用友
 product: 畅捷通T+
 published: '2023-08-22'
 poc: Not yet public

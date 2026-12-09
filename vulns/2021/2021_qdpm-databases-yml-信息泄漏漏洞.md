@@ -3,6 +3,7 @@ title: qdPM databases.yml 信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: qdpm
 product: qdPM
 published: '2021-08-06'
 poc: Not yet public

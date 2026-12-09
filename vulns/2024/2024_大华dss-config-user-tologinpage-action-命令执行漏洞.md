@@ -3,6 +3,7 @@ title: 大华DSS /config/user_toLoginPage.action 命令执行漏洞
 cve: ''
 severity: 严重
 type: HW-2024,命令执行
+vendor: 大华
 product: 大华DSS
 published: '2024-08-07'
 poc: Not yet public

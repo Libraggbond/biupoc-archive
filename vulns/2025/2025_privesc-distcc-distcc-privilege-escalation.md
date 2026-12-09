@@ -3,6 +3,7 @@ title: 'privesc-distcc: distcc - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: distcc
 published: '2025-08-01'
 poc: Public

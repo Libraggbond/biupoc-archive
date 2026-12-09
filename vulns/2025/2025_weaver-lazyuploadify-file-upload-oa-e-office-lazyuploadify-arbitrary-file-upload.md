@@ -3,6 +3,7 @@ title: 'weaver-lazyuploadify-file-upload: OA E-Office LazyUploadify - Arbitrary 
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: OA E-Office LazyUploadify
 published: '2025-08-01'
 poc: Public

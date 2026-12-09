@@ -3,6 +3,7 @@ title: 'trino-unauth-cluster: Trino Cluster Overview - Unauthenticated Dashboard
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Trino
 published: '2026-07-31'
 poc: Public

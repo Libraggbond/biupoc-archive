@@ -3,6 +3,7 @@ title: 'unattached-vminstance-encryption-disabled: Encryption for VM Instance Di
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: VM Instance Disks
 published: '2025-08-01'
 poc: Public

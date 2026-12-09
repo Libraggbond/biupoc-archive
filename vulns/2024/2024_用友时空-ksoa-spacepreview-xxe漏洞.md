@@ -3,6 +3,7 @@ title: 用友时空 KSOA SpacePreview XXE漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 用友
 product: KSOA SpacePreview
 published: '2024-09-19'
 poc: Not yet public

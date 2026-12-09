@@ -3,6 +3,7 @@ title: Django-site-admin /admin/login/ 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: djangoproject
 product: Django
 published: '2024-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 锐捷-EWEB /patch.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: 锐捷
 product: 锐捷EWEB
 published: '2025-06-20'
 poc: Not yet public

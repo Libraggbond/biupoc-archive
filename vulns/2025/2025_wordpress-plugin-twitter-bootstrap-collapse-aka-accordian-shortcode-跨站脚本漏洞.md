@@ -3,6 +3,7 @@ title: WordPress plugin Twitter Bootstrap Collapse aka Accordian Shortcode 跨�
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2025-01-17'
 poc: Not yet public

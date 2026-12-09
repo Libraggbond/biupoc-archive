@@ -3,6 +3,7 @@ title: 用友A++ V8.31 selectGlaDatasourcePreview SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 用友
 product: 用友A++
 published: '2024-07-27'
 poc: Public

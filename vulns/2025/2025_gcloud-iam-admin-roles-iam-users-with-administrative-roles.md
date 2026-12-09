@@ -3,6 +3,7 @@ title: 'gcloud-iam-admin-roles: IAM Users with Administrative Roles'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud iam admin roles
 published: '2025-08-01'
 poc: Public

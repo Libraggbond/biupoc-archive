@@ -3,6 +3,7 @@ title: 用友UFIDA NC dorado存在XXE漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 用友
 product: 用友UFIDA NC
 published: '2023-12-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: ARRIS路由器信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: ARRIS路由器
 published: '2023-11-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: R Radio Network密码泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: R Radio Network
 published: '2024-02-29'
 poc: Not yet public

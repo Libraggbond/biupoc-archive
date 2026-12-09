@@ -3,6 +3,7 @@ title: 'aem-crx-search: Adobe AEM CRX Search Exposed'
 cve: ''
 severity: ''
 type: ''
+vendor: adobe
 product: Adobe AEM CRX Search
 published: '2025-08-01'
 poc: Public

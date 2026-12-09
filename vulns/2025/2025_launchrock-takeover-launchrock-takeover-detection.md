@@ -3,6 +3,7 @@ title: 'launchrock-takeover: Launchrock Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Launchrock
 published: '2025-08-01'
 poc: Public

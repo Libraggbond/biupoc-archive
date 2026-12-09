@@ -3,6 +3,7 @@ title: 锐捷NBR路由器 /local/auth/php/getCfile.php 任意文件包含漏洞
 cve: ''
 severity: 高危
 type: 文件包含
+vendor: 锐捷
 product: 锐捷NBR路由器
 published: '2023-10-19'
 poc: Not yet public

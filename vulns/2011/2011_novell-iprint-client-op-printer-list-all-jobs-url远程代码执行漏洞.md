@@ -3,6 +3,7 @@ title: Novell iPrint Client op-printer-list-all-jobs url远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Novell iPrint Client
 published: '2011-06-10'
 poc: Not yet public

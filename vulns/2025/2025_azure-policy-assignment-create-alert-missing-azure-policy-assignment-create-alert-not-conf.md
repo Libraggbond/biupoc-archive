@@ -3,6 +3,7 @@ title: 'azure-policy-assignment-create-alert-missing: Azure Policy Assignment Cr
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Policy Assignment
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友GRP-U8 PayReturnForWcp XXE漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 用友
 product: 用友GRP-U8
 published: '2025-03-03'
 poc: Not yet public

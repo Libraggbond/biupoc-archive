@@ -3,6 +3,7 @@ title: 世邦通信股份有限公司IP网络对讲广播系统 getuserdata存�
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 世邦通信股份有限公司IP网络对讲广播系统
 published: '2024-01-16'
 poc: Not yet public

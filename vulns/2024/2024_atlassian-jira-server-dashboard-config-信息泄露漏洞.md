@@ -3,6 +3,7 @@ title: Atlassian JIRA Server Dashboard Config 信息泄露漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: atlassian
 product: Atlassian Jira
 published: '2024-01-26'
 poc: Not yet public

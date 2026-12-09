@@ -3,6 +3,7 @@ title: 'polycom-hdx-web-exposure: Polycom HDX - Web Interface Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Polycom HDX
 published: '2026-01-24'
 poc: Public

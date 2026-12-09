@@ -3,6 +3,7 @@ title: 紫光电子档案管理系统 /Archive/ErecordManage/mergeFile SQL 注�
 cve: ''
 severity: 严重
 type: AI,两高一弱2025,SQL注入
+vendor: 紫光
 product: 紫光电子档案管理系统
 published: '2025-07-24'
 poc: Public

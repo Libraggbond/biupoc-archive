@@ -3,6 +3,7 @@ title: XMeyeP2P摄像头默认用户登录
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: XMeyeP2P
 published: '2021-01-19'
 poc: Not yet public

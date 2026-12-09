@@ -3,6 +3,7 @@ title: unibox路由器存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: unibox
 published: '2025-06-30'
 poc: Not yet public

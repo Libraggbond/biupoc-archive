@@ -3,6 +3,7 @@ title: 用友NC /epp/detail/publishinfodetail.jsp 路径 pk_message 参数存在
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-04-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-openai-private-endpoints-unconfigured: Azure OpenAI Service Instan
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure OpenAI Private Endpoints Unconfigured
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 万户 ezOFFICE /defaultroot/public/iSignatureHTML.jsp/DocumentHistory.js
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: 万户
 product: 万户ezOFFICE
 published: '2025-03-14'
 poc: Not yet public

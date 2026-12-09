@@ -3,6 +3,7 @@ title: 智邦国际ERP /out/downfile.asp 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取,AI
+vendor: ''
 product: 智邦国际ERP
 published: '2026-07-24'
 poc: Public

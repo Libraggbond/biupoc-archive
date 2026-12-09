@@ -3,6 +3,7 @@ title: Mida eFramework任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: midasolutions
 product: Mida eFramework
 published: '2021-11-15'
 poc: Not yet public

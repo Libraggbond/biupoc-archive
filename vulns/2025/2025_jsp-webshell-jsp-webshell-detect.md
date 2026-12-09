@@ -3,6 +3,7 @@ title: 'jsp-webshell: JSP Webshell - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: jsp webshell
 published: '2025-08-01'
 poc: Public

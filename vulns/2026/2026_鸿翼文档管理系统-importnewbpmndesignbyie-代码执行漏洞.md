@@ -3,6 +3,7 @@ title: 鸿翼文档管理系统 importNewBpmnDesignByIe 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 鸿翼文档管理系统
 published: '2026-07-24'
 poc: Not yet public

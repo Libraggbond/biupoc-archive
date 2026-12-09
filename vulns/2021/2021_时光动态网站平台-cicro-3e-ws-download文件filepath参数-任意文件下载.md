@@ -3,6 +3,7 @@ title: 时光动态网站平台(Cicro 3e WS) DownLoad文件filePath参数-任意
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: 时光动态网站平台Cicro 3e WS
 published: '2021-01-19'
 poc: Not yet public

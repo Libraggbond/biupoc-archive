@@ -3,6 +3,7 @@ title: exands网关敏感信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: exands
 published: '2024-12-04'
 poc: Not yet public

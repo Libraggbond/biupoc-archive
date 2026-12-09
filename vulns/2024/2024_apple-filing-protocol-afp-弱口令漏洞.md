@@ -3,6 +3,7 @@ title: Apple Filing Protocol(AFP) 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apple
 product: Apple Filing Protocol
 published: '2024-05-09'
 poc: Not yet public

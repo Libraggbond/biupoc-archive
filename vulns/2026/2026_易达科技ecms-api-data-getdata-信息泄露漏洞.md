@@ -3,6 +3,7 @@ title: 易达科技ECMS /api/data/getData 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 易达科技ECMS
 published: '2026-05-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金和OA C6 UploadFileEditorSave 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传,HW-2024
+vendor: 金和
 product: 金和OA C6
 published: '2024-08-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: D-Link DIR-852 命令注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: d-link
 product: D-Link DIR-852
 published: '2025-10-12 00:32:26'
 poc: Not yet public

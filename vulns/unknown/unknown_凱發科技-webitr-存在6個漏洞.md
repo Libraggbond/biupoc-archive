@@ -3,6 +3,7 @@ title: 凱發科技｜WebITR - 存在6個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 凱發科技WebITR
 published: ''
 poc: Not yet public

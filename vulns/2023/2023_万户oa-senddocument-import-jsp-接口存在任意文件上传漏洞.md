@@ -3,6 +3,7 @@ title: 万户OA /senddocument_import.jsp 接口存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 万户
 product: 万户OA
 published: '2023-09-02'
 poc: Not yet public

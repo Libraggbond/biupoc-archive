@@ -3,6 +3,7 @@ title: 'prometheus-metrics: Prometheus Metrics - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: prometheusmetrics
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 汉王EFaceGo /manage/intercom/..;/..;/manage/resourceUpload/upload.do �
 cve: ''
 severity: 严重
 type: 文件上传,AI,HW-2025
+vendor: 汉王
 product: 汉王EFaceGo
 published: '2025-07-08'
 poc: Not yet public

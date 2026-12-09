@@ -3,6 +3,7 @@ title: 科讯 一卡通管理系统 get_kq_tj_today 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 科讯 一卡通管理系统
 published: '2024-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sse-cmk-disabled: Server-Side Encryption with Customer Managed Key - Dis
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sse-cmk-disabled
 published: '2025-08-01'
 poc: Public

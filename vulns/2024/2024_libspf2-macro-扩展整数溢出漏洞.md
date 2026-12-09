@@ -3,6 +3,7 @@ title: libspf2 Macro 扩展整数溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: libspf2
 published: '2024-08-14'
 poc: Not yet public

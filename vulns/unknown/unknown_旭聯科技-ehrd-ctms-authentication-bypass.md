@@ -3,6 +3,7 @@ title: 旭聯科技 eHRD CTMS - Authentication Bypass
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 旭聯科技eHRD CTMS
 published: ''
 poc: Not yet public

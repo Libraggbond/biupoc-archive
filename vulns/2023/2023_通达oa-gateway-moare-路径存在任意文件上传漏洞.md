@@ -3,6 +3,7 @@ title: 通达OA /gateway/moare 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 通达
 product: 通达OA
 published: '2023-10-05'
 poc: Not yet public

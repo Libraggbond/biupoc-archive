@@ -3,6 +3,7 @@ title: 锐捷统一上网行为管理与审计系统 static_convert.php 命令�
 cve: ''
 severity: 严重
 type: 命令执行,HW-2024
+vendor: 锐捷
 product: 锐捷统一上网行为管理与审计系统
 published: '2024-08-12'
 poc: Not yet public

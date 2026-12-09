@@ -3,6 +3,7 @@ title: 'wordpress-wpconfig-inclosure: Wordpress wpconfig disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: Wordpress
 published: '2025-09-01'
 poc: Not yet public

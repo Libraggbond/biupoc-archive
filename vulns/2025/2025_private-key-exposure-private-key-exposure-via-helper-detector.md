@@ -3,6 +3,7 @@ title: 'private-key-exposure: Private key exposure via helper detector'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: helper detector
 published: '2025-08-01'
 poc: Public

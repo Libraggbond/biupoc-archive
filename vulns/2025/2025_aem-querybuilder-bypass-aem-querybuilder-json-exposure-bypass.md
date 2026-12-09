@@ -3,6 +3,7 @@ title: 'aem-querybuilder-bypass: AEM QueryBuilder JSON Exposure - Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AEM QueryBuilder
 published: '2025-08-01'
 poc: Public

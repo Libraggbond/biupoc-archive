@@ -3,6 +3,7 @@ title: 唯徳知识产权管理系统 /wxInterface/Case.ashx/WSDownloadPDF 文�
 cve: ''
 severity: 中危
 type: 文件读取,HW-2025
+vendor: ''
 product: 唯徳知识产权管理系统
 published: '2025-07-08'
 poc: Not yet public

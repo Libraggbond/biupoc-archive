@@ -3,6 +3,7 @@ title: Miyabi CGI Tools SEO Links 'index.pl'远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Miyabi CGI Tools
 published: '2010-07-03'
 poc: Not yet public

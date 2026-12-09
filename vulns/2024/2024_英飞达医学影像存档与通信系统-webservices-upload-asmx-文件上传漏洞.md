@@ -3,6 +3,7 @@ title: 英飞达医学影像存档与通信系统 /webservices/Upload.asmx 文�
 cve: ''
 severity: 严重
 type: 文件上传,HW-2024
+vendor: ''
 product: 英飞达医学影像存档与通信系统
 published: '2024-10-25'
 poc: Not yet public

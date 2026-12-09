@@ -3,6 +3,7 @@ title: Open Management Infrastructure 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Open Management Infrastructure
 published: '2021-09-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 全球系統整合 GATEKEEPER運維管理平台(GKP) - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全球系統整合GATEKEEPER運維管理平台(GKP)
 published: ''
 poc: Not yet public

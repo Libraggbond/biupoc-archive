@@ -3,6 +3,7 @@ title: Baby Names Search Engine 1.0-index.php-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Gin
 published: '2021-01-19'
 poc: Not yet public

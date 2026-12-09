@@ -3,6 +3,7 @@ title: 'yonyou-usermanager-init-sqli: 用友移动系统管理 /maportal/userman
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友移动系统管理
 published: '2025-08-01'
 poc: Public

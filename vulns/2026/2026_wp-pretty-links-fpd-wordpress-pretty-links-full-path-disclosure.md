@@ -3,6 +3,7 @@ title: 'wp-pretty-links-fpd: WordPress Pretty Links - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WordPress Pretty Links
 published: '2026-01-08'
 poc: Public

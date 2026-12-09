@@ -3,6 +3,7 @@ title: 'netentsec-ns-asg-index-php-rce: 网康NS-ASG安全网关index.php远程�
 cve: ''
 severity: 高危
 type: ''
+vendor: 网康
 product: netentsec NS ASG
 published: '2025-08-01'
 poc: Public

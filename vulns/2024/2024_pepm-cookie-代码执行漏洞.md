@@ -3,6 +3,7 @@ title: PEPM Cookie 代码执行漏洞
 cve: ''
 severity: 严重
 type: HW-2024,代码执行
+vendor: ''
 product: PEPM Cookie
 published: '2024-08-06'
 poc: Not yet public

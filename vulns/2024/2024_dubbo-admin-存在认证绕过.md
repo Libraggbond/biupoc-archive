@@ -3,6 +3,7 @@ title: Dubbo-admin-存在认证绕过
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: Dubbo admin
 published: '2024-02-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: TerraMaster-TOS 前台存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: terra-master
 product: TerraMaster TOS
 published: '2024-04-02'
 poc: Not yet public

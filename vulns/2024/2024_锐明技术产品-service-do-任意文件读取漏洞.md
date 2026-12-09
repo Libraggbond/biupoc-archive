@@ -3,6 +3,7 @@ title: 锐明技术产品 Service.do 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 锐明技术产品
 published: '2024-07-25'
 poc: Not yet public

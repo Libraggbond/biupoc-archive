@@ -3,6 +3,7 @@ title: Microsoft Windows远程桌面许可管理服务 存在缓冲区溢出漏�
 cve: ''
 severity: 严重
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-08-12'
 poc: Not yet public

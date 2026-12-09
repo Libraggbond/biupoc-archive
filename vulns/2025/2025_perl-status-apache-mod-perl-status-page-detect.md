@@ -3,6 +3,7 @@ title: 'perl-status: Apache Mod_perl Status Page - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache
 published: '2025-08-01'
 poc: Public

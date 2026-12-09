@@ -3,6 +3,7 @@ title: 'crushftp-default-login: CrushFTP - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: crushftp
 product: CrushFTP
 published: '2025-08-01'
 poc: Public

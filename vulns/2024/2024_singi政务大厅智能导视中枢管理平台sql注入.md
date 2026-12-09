@@ -3,6 +3,7 @@ title: SINGI政务大厅智能导视中枢管理平台SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SINGI
 published: '2024-06-12'
 poc: Not yet public

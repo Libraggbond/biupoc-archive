@@ -3,6 +3,7 @@ title: 'storm-unauthorized-access: Apache Storm Unauthorized Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Storm
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'hybris-default-login: Hybris - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: sap
 product: Hybris
 published: '2025-08-01'
 poc: Public

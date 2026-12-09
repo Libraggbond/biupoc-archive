@@ -3,6 +3,7 @@ title: IBM TXSeries for Multiplatforms 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: ''
 product: IBM TXSeries for Multiplatforms
 published: '2025-04-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 绿盟SAS堡垒机 /webconf/Exec 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 绿盟
 product: 绿盟SAS
 published: '2023-08-11'
 poc: Not yet public

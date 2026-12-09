@@ -3,6 +3,7 @@ title: 'azure-aks-kubernetes-version-outdated: Azure AKS Kubernetes Version Not 
 cve: ''
 severity: 低危
 type: ''
+vendor: microsoft
 product: Azure AKS Kubernetes
 published: '2025-08-01'
 poc: Public

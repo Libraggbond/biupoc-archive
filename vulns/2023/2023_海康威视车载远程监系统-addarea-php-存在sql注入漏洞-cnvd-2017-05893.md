@@ -3,6 +3,7 @@ title: 海康威视车载远程监系统 /AddArea.php 存在SQL注入漏洞(CNVD
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 海康威视
 product: 海康威视车载远程监控系统
 published: '2023-03-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Apache Kafka Connect JNDI注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: apache
 product: Apache Kafka
 published: '2024-05-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: cuteflow工作流系统-任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: cuteflow工作流系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友 NC OAContactsFuzzySearchServlet 接口远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 用友
 product: 用友NC
 published: '2023-11-15'
 poc: Not yet public

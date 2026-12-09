@@ -3,6 +3,7 @@ title: Issabel 目录遍历
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: Issabel
 published: '2023-07-14'
 poc: Not yet public

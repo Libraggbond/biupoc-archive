@@ -3,6 +3,7 @@ title: 用友移动管理平台 DownloadServlet 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 用友
 product: 用友移动管理平台
 published: '2024-07-18'
 poc: Not yet public

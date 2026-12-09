@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 ExamCDGDocService1 接口远程�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 亿赛通电子文档安全管理系统ExamCDGDocService1
 published: '2024-01-30'
 poc: Not yet public

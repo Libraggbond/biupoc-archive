@@ -3,6 +3,7 @@ title: ThinkCMF display 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: ThinkCMF
 published: '2021-12-23'
 poc: Not yet public

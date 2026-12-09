@@ -3,6 +3,7 @@ title: EarCMS index-uplog.php 任意文件上传漏洞(CNVD-2019-12763)
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: EarCMS
 published: '2022-04-26'
 poc: Not yet public

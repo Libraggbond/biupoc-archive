@@ -3,6 +3,7 @@ title: ragflow-plus 存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: RAGFlow
 published: '2025-06-18'
 poc: Not yet public

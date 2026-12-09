@@ -3,6 +3,7 @@ title: 飞致云 JumpServer 需授权 任意文件读取漏洞
 cve: ''
 severity: 严重
 type: 其它
+vendor: fit2cloud
 product: JumpServer
 published: '2024-07-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-org-sql-public-ip: Public IP Access for Cloud SQL Instances Not R
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-org-sql-public-ip
 published: '2025-08-01'
 poc: Public

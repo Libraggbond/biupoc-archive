@@ -3,6 +3,7 @@ title: 帆软报表v10 /decision/remote/design/channel 存在反序列化漏洞(
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2024-08-08'
 poc: Not yet public

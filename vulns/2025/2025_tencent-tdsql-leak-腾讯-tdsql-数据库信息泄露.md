@@ -3,6 +3,7 @@ title: 'tencent-tdsql-leak: 腾讯 TDSQL 数据库信息泄露'
 cve: ''
 severity: 高危
 type: ''
+vendor: 腾讯
 product: 腾讯TDSQL
 published: '2025-08-01'
 poc: Public

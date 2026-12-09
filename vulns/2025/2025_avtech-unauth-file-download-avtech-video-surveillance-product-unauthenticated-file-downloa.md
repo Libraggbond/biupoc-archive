@@ -3,6 +3,7 @@ title: 'avtech-unauth-file-download: AVTECH Video Surveillance Product - Unauthe
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AVTECH Video Surveillance Product
 published: '2025-08-01'
 poc: Public

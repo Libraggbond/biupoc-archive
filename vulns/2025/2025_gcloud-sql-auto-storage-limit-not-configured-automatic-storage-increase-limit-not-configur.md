@@ -3,6 +3,7 @@ title: 'gcloud-sql-auto-storage-limit-not-configured: Automatic Storage Increase
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud sql auto storage
 published: '2025-08-01'
 poc: Public

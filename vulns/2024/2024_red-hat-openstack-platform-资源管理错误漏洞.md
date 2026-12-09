@@ -3,6 +3,7 @@ title: Red Hat OpenStack Platform 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Red Hat
 published: '2024-05-09'
 poc: Not yet public

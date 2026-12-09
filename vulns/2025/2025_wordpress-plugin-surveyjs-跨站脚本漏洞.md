@@ -3,6 +3,7 @@ title: WordPress plugin SurveyJS 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2025-05-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 浪潮政务系统参数infoflowId-SQL盲注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 浪潮
 product: 浪潮政务系统
 published: '2021-01-19'
 poc: Not yet public

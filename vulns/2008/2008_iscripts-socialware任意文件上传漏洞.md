@@ -3,6 +3,7 @@ title: iScripts SocialWare任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: iScripts SocialWare
 published: '2008-04-16'
 poc: Not yet public

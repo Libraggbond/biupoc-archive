@@ -3,6 +3,7 @@ title: 天锐绿盘 userExitList.do 存在信息泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 天锐绿盾
 product: 天锐绿盘
 published: '2025-09-25'
 poc: Not yet public

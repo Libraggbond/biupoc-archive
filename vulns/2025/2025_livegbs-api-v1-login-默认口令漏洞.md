@@ -3,6 +3,7 @@ title: LiveGBS /api/v1/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: LiveGBS
 published: '2025-04-30'
 poc: Not yet public

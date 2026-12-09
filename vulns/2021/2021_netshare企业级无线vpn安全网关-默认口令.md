@@ -3,6 +3,7 @@ title: NetShare企业级无线VPN安全网关-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: NetShare
 published: '2021-01-19'
 poc: Not yet public

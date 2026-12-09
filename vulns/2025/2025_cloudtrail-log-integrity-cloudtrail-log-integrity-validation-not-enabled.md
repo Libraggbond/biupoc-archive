@@ -3,6 +3,7 @@ title: 'cloudtrail-log-integrity: CloudTrail Log Integrity Validation not Enable
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cloudtrail-log-integrity
 published: '2025-08-01'
 poc: Public

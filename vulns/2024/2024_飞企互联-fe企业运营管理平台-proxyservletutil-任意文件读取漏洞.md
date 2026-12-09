@@ -3,6 +3,7 @@ title: 飞企互联 FE企业运营管理平台 ProxyServletUtil 任意文件读�
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 飞企互联
 product: 飞企互联FE企业运营管理平台
 published: '2024-07-29'
 poc: Not yet public

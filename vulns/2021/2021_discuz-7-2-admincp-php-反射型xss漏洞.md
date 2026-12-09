@@ -3,6 +3,7 @@ title: Discuz 7.2 admincp.php-反射型XSS漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: ''
 product: Discuz
 published: '2021-01-19'
 poc: Not yet public

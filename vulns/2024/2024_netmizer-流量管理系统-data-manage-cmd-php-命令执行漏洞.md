@@ -3,6 +3,7 @@ title: Netmizer 流量管理系统 /data/manage/cmd.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 两高一弱,命令执行
+vendor: ''
 product: Netmizer
 published: '2024-08-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Xinference /ui 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Xinference
 published: '2025-04-03'
 poc: Not yet public

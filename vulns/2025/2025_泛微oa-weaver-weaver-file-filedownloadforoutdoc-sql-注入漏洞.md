@@ -3,6 +3,7 @@ title: 泛微OA /weaver/weaver.file.FileDownloadForOutDoc SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025,盲注
+vendor: 泛微
 product: 泛微OA
 published: '2025-08-21'
 poc: Not yet public

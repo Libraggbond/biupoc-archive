@@ -3,6 +3,7 @@ title: 's3-auth-fullcontrol: Restrict S3 Buckets FULL_CONTROL Access for Authent
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: s3
 published: '2025-08-01'
 poc: Public

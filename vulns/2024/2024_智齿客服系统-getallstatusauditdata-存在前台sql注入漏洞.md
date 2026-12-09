@@ -3,6 +3,7 @@ title: 智齿客服系统 getAllStatusAuditData 存在前台SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智齿客服系统
 published: '2024-04-29'
 poc: Not yet public

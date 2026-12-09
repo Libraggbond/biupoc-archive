@@ -3,6 +3,7 @@ title: Schneider Electric IIoT Monitor Zip目录遍历漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: ''
 product: Schneider Electric IIoT Monitor
 published: '2024-06-28'
 poc: Not yet public

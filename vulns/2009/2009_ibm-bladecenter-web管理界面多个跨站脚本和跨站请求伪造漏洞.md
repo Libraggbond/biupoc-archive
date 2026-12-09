@@ -3,6 +3,7 @@ title: IBM BladeCenter web管理界面多个跨站脚本和跨站请求伪造漏
 cve: ''
 severity: 中危
 type: CSRF
+vendor: ''
 product: IBM BladeCenter
 published: '2009-04-14'
 poc: Not yet public

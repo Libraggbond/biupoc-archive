@@ -3,6 +3,7 @@ title: 福建科立讯通信指挥调度管理平台 invite2videoconf.php 远程
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 福建科立讯通信指挥调度管理平台
 published: '2024-07-22'
 poc: Not yet public

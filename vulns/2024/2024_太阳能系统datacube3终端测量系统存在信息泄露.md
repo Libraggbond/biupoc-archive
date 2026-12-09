@@ -3,6 +3,7 @@ title: 太阳能系统DataCube3终端测量系统存在信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 太阳能系统DataCube3终端测量系统
 published: '2024-03-20'
 poc: Not yet public

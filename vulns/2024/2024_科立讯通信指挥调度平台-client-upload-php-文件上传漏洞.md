@@ -3,6 +3,7 @@ title: 科立讯通信指挥调度平台 /client/upload.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,命令执行,HW-2024
+vendor: ''
 product: 科立讯通信指挥调度平台
 published: '2024-07-25'
 poc: Not yet public

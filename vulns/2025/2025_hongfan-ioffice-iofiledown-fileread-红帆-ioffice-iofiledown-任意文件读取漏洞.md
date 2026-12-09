@@ -3,6 +3,7 @@ title: 'hongfan-ioffice-iofiledown-fileread: 红帆 iOffice ioFileDown 任意文
 cve: ''
 severity: 高危
 type: ''
+vendor: 红帆
 product: iOffice ioFileDown
 published: '2025-08-01'
 poc: Public

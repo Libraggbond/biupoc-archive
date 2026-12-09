@@ -3,6 +3,7 @@ title: 天融信 运维安全审计系统 /iam/download 存在路径遍历漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: 天融信
 product: 天融信
 published: '2024-11-04'
 poc: Not yet public

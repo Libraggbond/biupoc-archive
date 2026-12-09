@@ -3,6 +3,7 @@ title: beecms接口admin_pic_upload.php存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: beecms
 published: '2024-07-25'
 poc: Not yet public

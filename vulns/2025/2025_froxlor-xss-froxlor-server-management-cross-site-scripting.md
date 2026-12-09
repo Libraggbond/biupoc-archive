@@ -3,6 +3,7 @@ title: 'froxlor-xss: Froxlor Server Management - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: froxlor
 product: Froxlor Server Management
 published: '2025-08-01'
 poc: Public

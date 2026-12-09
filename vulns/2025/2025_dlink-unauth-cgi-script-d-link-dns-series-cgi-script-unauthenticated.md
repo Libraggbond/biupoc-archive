@@ -3,6 +3,7 @@ title: 'dlink-unauth-cgi-script: D-Link DNS Series CGI Script - Unauthenticated'
 cve: ''
 severity: 低危
 type: ''
+vendor: dlink
 product: D-Link DNS Series
 published: '2025-08-01'
 poc: Public

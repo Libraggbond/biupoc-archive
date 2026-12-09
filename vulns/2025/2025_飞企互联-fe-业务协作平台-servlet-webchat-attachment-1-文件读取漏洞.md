@@ -3,6 +3,7 @@ title: 飞企互联 FE 业务协作平台 servlet/webchat/attachment/1 文件读
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 飞企互联
 product: 飞企互联FE业务协作平台
 published: '2025-12-05'
 poc: Not yet public

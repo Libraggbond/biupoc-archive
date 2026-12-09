@@ -3,6 +3,7 @@ title: 万户OA /defaultroot/modules/govoffice/gov_documentmanager/govdocumentma
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 万户
 product: 万户OA
 published: '2025-11-28'
 poc: Not yet public

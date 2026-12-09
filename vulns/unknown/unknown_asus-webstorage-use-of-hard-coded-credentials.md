@@ -3,6 +3,7 @@ title: ASUS WebStorage - Use of Hard-coded Credentials
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS WebStorage
 published: ''
 poc: Not yet public

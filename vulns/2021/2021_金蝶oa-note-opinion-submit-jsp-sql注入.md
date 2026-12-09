@@ -3,6 +3,7 @@ title: 金蝶OA note_opinion_submit.jsp-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金蝶
 product: 金蝶OA
 published: '2021-01-19'
 poc: Not yet public

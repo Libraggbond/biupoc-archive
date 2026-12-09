@@ -3,6 +3,7 @@ title: 'cakephp-config: CakePHP Configuration File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: cakephp
 product: cakephp-config
 published: '2025-08-01'
 poc: Public

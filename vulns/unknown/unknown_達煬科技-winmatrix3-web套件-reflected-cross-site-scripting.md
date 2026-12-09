@@ -3,6 +3,7 @@ title: 達煬科技｜WinMatrix3 Web套件 - Reflected Cross-Site Scripting
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 達煬科技WinMatrix3 Web套件
 published: ''
 poc: Not yet public

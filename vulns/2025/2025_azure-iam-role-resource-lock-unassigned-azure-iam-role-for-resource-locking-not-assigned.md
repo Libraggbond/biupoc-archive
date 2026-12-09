@@ -3,6 +3,7 @@ title: 'azure-iam-role-resource-lock-unassigned: Azure IAM Role for Resource Loc
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure IAM
 published: '2025-08-01'
 poc: Public

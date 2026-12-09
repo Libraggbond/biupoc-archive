@@ -3,6 +3,7 @@ title: Rusavtomatika Weintek EasyWeb cMT 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Rusavtomatika Weintek EasyWeb cMT
 published: '2022-02-08'
 poc: Not yet public

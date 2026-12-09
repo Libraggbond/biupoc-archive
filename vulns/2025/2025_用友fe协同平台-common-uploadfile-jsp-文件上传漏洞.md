@@ -3,6 +3,7 @@ title: 用友FE协同平台 /common/uploadFile.jsp 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2025,AI
+vendor: 用友
 product: 用友FE协同平台
 published: '2025-07-09'
 poc: Not yet public

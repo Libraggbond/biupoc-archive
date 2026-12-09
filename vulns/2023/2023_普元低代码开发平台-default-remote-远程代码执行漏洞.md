@@ -3,6 +3,7 @@ title: 普元低代码开发平台 default remote 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,信创
+vendor: ''
 product: 普元低代码开发平台default remote
 published: '2023-08-09'
 poc: Not yet public

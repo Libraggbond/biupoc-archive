@@ -3,6 +3,7 @@ title: 四川掌上时代科技有限公司多客圈子论坛系统goodShow存�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 多客圈子论坛系统goodShow
 published: '2026-03-18'
 poc: Not yet public

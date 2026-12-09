@@ -3,6 +3,7 @@ title: IDEMIA BIOMetrics 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令爆破
+vendor: ''
 product: sigma_wide
 published: '2025-09-17'
 poc: Not yet public

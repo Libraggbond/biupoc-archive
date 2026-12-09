@@ -3,6 +3,7 @@ title: IBM Kenexa LMS on Cloud 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: IBM Kenexa LMS on Cloud
 published: '2017-02-02'
 poc: Not yet public

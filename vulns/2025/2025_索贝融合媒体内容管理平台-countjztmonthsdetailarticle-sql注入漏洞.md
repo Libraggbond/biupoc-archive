@@ -3,6 +3,7 @@ title: 索贝融合媒体内容管理平台 countJztMonthsDetailArticle SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 索贝
 product: 索贝融合媒体内容管理平台
 published: '2025-09-17'
 poc: Not yet public

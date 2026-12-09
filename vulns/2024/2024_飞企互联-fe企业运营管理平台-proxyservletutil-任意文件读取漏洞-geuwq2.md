@@ -3,6 +3,7 @@ title: 飞企互联-FE企业运营管理平台 proxyservletutil 任意文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 飞企互联
 product: 飞企互联FE企业运营管理平台
 published: '2024-03-15'
 poc: Not yet public

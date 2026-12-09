@@ -3,6 +3,7 @@ title: 致远M3server反序列化RCE漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 致远M3server
 published: '2023-11-24'
 poc: Not yet public

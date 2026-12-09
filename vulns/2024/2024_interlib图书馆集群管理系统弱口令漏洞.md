@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Interlib
 published: '2024-11-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SIMHL Version 3.2-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SIMHL Version 3.2
 published: '2021-01-19'
 poc: Not yet public

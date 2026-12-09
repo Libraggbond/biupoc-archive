@@ -3,6 +3,7 @@ title: Microsoft SharePoint Server ChartWebPartDataStorage 不安全的反序列
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Microsoft SharePoint
 published: '2024-02-22'
 poc: Not yet public

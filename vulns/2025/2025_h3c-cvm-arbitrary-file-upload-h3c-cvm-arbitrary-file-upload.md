@@ -3,6 +3,7 @@ title: 'h3c-cvm-arbitrary-file-upload: H3C CVM - Arbitrary File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H3C CVM
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: LiveGBS /api/v1/user/list 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: ''
 product: LiveGBS
 published: '2026-04-17'
 poc: Public

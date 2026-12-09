@@ -3,6 +3,7 @@ title: 'docker-api-unauthorized-rce: docker api未授权访问rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: docker-api
 published: '2025-08-01'
 poc: Public

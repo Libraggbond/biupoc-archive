@@ -3,6 +3,7 @@ title: 'seeyon-oa-cookie-leak-login-bypass: Seeyon OA Cookie Leakage'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Seeyon OA
 published: '2025-08-01'
 poc: Public

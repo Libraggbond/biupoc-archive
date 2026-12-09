@@ -3,6 +3,7 @@ title: Microsoft Windows 输入验证不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-11-13'
 poc: Not yet public

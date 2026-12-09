@@ -3,6 +3,7 @@ title: VMware vCenter Server Directory Service 认证绕过漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: vmware
 product: VMware vCenter Server
 published: '2024-02-07'
 poc: Not yet public

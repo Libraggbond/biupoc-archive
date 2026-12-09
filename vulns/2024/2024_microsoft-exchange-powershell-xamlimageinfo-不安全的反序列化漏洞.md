@@ -3,6 +3,7 @@ title: Microsoft Exchange PowerShell Xamlimageinfo 不安全的反序列化漏�
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: microsoft
 product: Microsoft Exchange
 published: '2024-08-01'
 poc: Not yet public

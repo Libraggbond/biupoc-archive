@@ -3,6 +3,7 @@ title: 北京清大新洋科技建站系统dzxmjsajax.jsp页面nameparm参数-SQ
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 北京清大新洋科技建站系统
 published: '2021-01-19'
 poc: Not yet public

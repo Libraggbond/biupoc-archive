@@ -3,6 +3,7 @@ title: SonicWall SMA100 SSLVPN web管理页面 缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: sonicwall
 product: ssl
 published: '2024-12-06'
 poc: Not yet public

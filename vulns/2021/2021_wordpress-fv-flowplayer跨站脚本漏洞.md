@@ -3,6 +3,7 @@ title: WordPress FV Flowplayer跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: wordpress
 product: fv_flowplayer_video_player
 published: '2021-10-07'
 poc: Not yet public

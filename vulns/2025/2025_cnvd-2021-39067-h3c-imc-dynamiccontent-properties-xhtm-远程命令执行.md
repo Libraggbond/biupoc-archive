@@ -3,6 +3,7 @@ title: 'CNVD-2021-39067: H3C IMC dynamiccontent.properties.xhtm 远程命令执�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: H3C IMC
 published: '2025-08-01'
 poc: Public

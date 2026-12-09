@@ -3,6 +3,7 @@ title: 禅道项目管理系统 /convert-importNotice-db.html路径 dbName参数
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 禅道
 product: 禅道项目管理系统
 published: '2023-08-01'
 poc: Not yet public

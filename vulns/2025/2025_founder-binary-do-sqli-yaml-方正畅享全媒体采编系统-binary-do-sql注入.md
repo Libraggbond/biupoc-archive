@@ -3,6 +3,7 @@ title: 'founder-binary-do-sqli.yaml: 方正畅享全媒体采编系统 binary.do
 cve: ''
 severity: 高危
 type: ''
+vendor: 方正
 product: 方正畅享全媒体采编系统
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: eking管理易 /Html5Upload.ihtm 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: eking管理易
 published: '2024-10-25'
 poc: Not yet public

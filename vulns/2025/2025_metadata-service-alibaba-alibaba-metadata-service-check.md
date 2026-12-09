@@ -3,6 +3,7 @@ title: 'metadata-service-alibaba: Alibaba Metadata Service Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: 阿里云
 product: Metadata Service Alibaba
 published: '2025-08-01'
 poc: Public

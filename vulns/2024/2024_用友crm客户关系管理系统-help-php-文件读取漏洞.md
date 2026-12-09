@@ -3,6 +3,7 @@ title: 用友CRM客户关系管理系统 help.php 文件读取漏洞
 cve: ''
 severity: 高危
 type: HW-2024,文件读取
+vendor: 用友
 product: 用友CRM客户关系管理系统
 published: '2024-08-14'
 poc: Not yet public

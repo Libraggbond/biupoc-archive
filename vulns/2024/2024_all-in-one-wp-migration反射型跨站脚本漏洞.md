@@ -3,6 +3,7 @@ title: All-in-One WP Migration反射型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: All-in-One WP Migration
 published: '2024-02-07'
 poc: Not yet public

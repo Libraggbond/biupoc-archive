@@ -3,6 +3,7 @@ title: 通天星主动安全监控云平台 StandardLineAction_report 反序列�
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 通天星主动安全监控云平台
 published: '2024-07-27'
 poc: Not yet public

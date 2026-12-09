@@ -3,6 +3,7 @@ title: 中科聚网一体化运营平台 importVisualModuleImg 文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 中科聚网一体化运营平台
 published: '2024-07-10'
 poc: Public

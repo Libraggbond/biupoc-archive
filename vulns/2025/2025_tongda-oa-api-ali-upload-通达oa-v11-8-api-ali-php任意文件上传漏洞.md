@@ -3,6 +3,7 @@ title: 'tongda-oa-api-ali-upload: 通达OA v11.8 api.ali.php任意文件上传�
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA v11.8
 published: '2025-08-01'
 poc: Public

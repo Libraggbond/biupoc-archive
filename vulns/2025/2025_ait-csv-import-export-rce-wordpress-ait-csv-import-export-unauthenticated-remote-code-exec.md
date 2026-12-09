@@ -3,6 +3,7 @@ title: 'ait-csv-import-export-rce: WordPress AIT CSV Import Export - Unauthentic
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress AIT CSV Import Export
 published: '2025-08-01'
 poc: Public

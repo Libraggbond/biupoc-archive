@@ -3,6 +3,7 @@ title: 'apollo-adminservice-unauth: Apollo Admin Service - Unauthenticated Acces
 cve: ''
 severity: 中危
 type: ''
+vendor: ctrip
 product: Apollo Admin Service
 published: '2025-08-01'
 poc: Public

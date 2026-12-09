@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统 ReadTxtLog 文件读取漏洞
 cve: ''
 severity: 高危
 type: HW-2024,文件读取
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-07-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 浪潮 Inspur ClusterEngine 存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 浪潮
 product: Gin
 published: '2023-03-13'
 poc: Not yet public

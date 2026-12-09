@@ -3,6 +3,7 @@ title: 畅捷通TPlus反序列化命令执行
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 用友
 product: 畅捷通T+
 published: '2023-06-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: TP-Link WR941N 硬编码后门
 cve: ''
 severity: 严重
 type: 后门
+vendor: tp-link
 product: TP-Link
 published: '2023-03-22'
 poc: Not yet public

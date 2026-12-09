@@ -3,6 +3,7 @@ title: 'ejs-underscore-oob: Ejs AND Underscore - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ejs-underscore-oob
 published: '2025-08-01'
 poc: Public

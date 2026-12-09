@@ -3,6 +3,7 @@ title: 宏景eHR /templates/attestation/../../general/muster/hmuster/openFile.js
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 宏景
 product: 宏景eHR
 published: '2024-07-19'
 poc: Not yet public

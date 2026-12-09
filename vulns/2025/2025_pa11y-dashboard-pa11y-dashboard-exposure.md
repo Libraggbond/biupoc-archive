@@ -3,6 +3,7 @@ title: 'pa11y-dashboard: Pa11y Dashboard Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: pa11y
 published: '2025-08-01'
 poc: Public

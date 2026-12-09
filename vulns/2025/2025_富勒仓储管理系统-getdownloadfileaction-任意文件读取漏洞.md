@@ -3,6 +3,7 @@ title: 富勒仓储管理系统 getDownloadFileAction 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: ''
 product: 富勒仓储管理系统
 published: '2025-10-23'
 poc: Public

@@ -3,6 +3,7 @@ title: SonicWall SonicOS 权限管理安全漏洞
 cve: ''
 severity: 高危
 type: 权限分配不正确
+vendor: sonicwall
 product: sonicos
 published: '2019-02-20'
 poc: Not yet public

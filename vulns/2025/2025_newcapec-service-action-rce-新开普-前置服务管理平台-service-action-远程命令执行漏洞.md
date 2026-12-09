@@ -3,6 +3,7 @@ title: 'newcapec-service-action-rce: 新开普 前置服务管理平台 service.
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 新开普 前置服务管理平台
 published: '2025-08-01'
 poc: Public

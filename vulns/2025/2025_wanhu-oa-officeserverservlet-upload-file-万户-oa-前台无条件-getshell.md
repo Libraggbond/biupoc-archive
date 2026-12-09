@@ -3,6 +3,7 @@ title: 'wanhu-oa-officeserverservlet-upload-file: 万户 OA 前台无条件 GETS
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: wanhu-oa-officeserverservlet-upload-file
 published: '2025-08-01'
 poc: Public

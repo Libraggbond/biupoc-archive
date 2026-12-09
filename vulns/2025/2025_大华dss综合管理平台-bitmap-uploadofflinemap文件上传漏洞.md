@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 bitMap_uploadOfflineMap文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 大华
 product: 大华DSS综合管理平台
 published: '2025-07-18 10:31:58'
 poc: Not yet public

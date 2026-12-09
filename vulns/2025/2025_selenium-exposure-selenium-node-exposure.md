@@ -3,6 +3,7 @@ title: 'selenium-exposure: Selenium - Node Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: selenium
 product: Selenium
 published: '2025-08-01'
 poc: Public

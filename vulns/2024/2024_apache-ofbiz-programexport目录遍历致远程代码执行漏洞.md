@@ -3,6 +3,7 @@ title: Apache OFBiz ProgramExport目录遍历致远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: apache
 product: Apache OFBiz
 published: '2024-05-09'
 poc: Not yet public

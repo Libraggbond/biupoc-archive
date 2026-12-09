@@ -3,6 +3,7 @@ title: Google Android System拒绝服务漏洞（CNVD-2019-00128）
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Google Android System
 published: '2022-02-08'
 poc: Not yet public

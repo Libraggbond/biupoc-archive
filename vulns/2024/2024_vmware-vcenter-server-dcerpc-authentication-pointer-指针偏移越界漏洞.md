@@ -3,6 +3,7 @@ title: VMware vCenter Server DCERPC Authentication Pointer 指针偏移越界漏
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: VMware vCenter Server
 published: '2024-02-07'
 poc: Not yet public

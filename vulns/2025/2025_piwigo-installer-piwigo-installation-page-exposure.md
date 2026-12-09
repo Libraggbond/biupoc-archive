@@ -3,6 +3,7 @@ title: 'piwigo-installer: Piwigo Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: piwigo
 product: piwigo installer
 published: '2025-08-01'
 poc: Public

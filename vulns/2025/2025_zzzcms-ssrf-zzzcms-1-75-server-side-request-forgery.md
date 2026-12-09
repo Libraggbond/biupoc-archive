@@ -3,6 +3,7 @@ title: 'zzzcms-ssrf: ZzzCMS 1.75 - Server-Side Request Forgery'
 cve: ''
 severity: 高危
 type: ''
+vendor: zzzcms
 product: ZzzCMS
 published: '2025-08-01'
 poc: Public

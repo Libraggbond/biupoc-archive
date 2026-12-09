@@ -3,6 +3,7 @@ title: Compro摄像机一系列型号弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Compro摄像机
 published: '2021-09-06'
 poc: Not yet public

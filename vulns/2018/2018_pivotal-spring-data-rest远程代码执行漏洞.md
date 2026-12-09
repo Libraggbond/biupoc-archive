@@ -3,6 +3,7 @@ title: Pivotal Spring Data REST远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: spring
 product: Pivotal Spring Data REST
 published: '2018-01-04'
 poc: Not yet public

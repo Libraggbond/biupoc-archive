@@ -3,6 +3,7 @@ title: 'commax-credentials-disclosure: COMMAX Smart Home Ruvie CCTV Bridge DVR -
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: COMMAX Smart Home Ruvie CCTV Bridge DVR
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: O2OA open 后台任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: O2OA open
 published: '2024-04-23'
 poc: Not yet public

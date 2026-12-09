@@ -3,6 +3,7 @@ title: 'atlassian-bamboo-build: Atlassian Bamboo Build Dashboard'
 cve: ''
 severity: ''
 type: ''
+vendor: atlassian
 product: atlassian-bamboo-build
 published: '2025-08-01'
 poc: Public

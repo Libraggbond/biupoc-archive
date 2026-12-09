@@ -3,6 +3,7 @@ title: 天地伟业 /Easy7/rest/itsFacility/query SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 天地伟业
 product: 天地伟业
 published: '2026-05-29'
 poc: Not yet public

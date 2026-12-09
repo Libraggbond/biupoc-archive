@@ -3,6 +3,7 @@ title: DLink Devices SOAP 接口命令执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: d-link
 product: DLink Devices
 published: '2024-08-07'
 poc: Not yet public

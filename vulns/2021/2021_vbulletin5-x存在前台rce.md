@@ -3,6 +3,7 @@ title: vBulletin5.X存在前台RCE
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: vbulletin
 product: vBulletin
 published: '2021-01-19'
 poc: Not yet public

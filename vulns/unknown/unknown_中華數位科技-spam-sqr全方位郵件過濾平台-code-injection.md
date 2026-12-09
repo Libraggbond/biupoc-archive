@@ -3,6 +3,7 @@ title: 中華數位科技 SPAM SQR全方位郵件過濾平台 - Code Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中華數位科技SPAM SQR全方位郵件過濾平台
 published: ''
 poc: Not yet public

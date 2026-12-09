@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 /servlet/sys/option/customreport/tre
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2024-04-29'
 poc: Not yet public

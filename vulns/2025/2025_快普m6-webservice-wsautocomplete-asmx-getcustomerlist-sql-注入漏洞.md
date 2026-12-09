@@ -3,6 +3,7 @@ title: 快普M6 WebService/wsAutoComplete.asmx/GetCustomerList SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 快普M6
 published: '2025-12-05'
 poc: Not yet public

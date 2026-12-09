@@ -3,6 +3,7 @@ title: Django Admin 弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: djangoproject
 product: Django
 published: '2023-12-20'
 poc: Not yet public

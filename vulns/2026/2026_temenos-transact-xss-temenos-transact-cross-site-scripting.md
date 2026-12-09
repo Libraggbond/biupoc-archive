@@ -3,6 +3,7 @@ title: 'temenos-transact-xss: Temenos Transact - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Temenos Transact
 published: '2026-08-18'
 poc: Public

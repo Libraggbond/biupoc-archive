@@ -3,6 +3,7 @@ title: 'slack-user-token: Slack User token disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: slack_archivebot_project
 product: slack-user-token
 published: '2025-08-01'
 poc: Public

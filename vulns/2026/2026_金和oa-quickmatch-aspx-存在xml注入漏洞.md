@@ -3,6 +3,7 @@ title: 金和OA QuickMatch.aspx 存在XML注入漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 金和
 product: 金和OA QuickMatch
 published: '2026-01-06'
 poc: Not yet public

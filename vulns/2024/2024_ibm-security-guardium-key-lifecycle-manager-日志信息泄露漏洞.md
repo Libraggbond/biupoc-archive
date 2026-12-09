@@ -3,6 +3,7 @@ title: IBM Security Guardium Key Lifecycle Manager 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: IBM Security Guardium Key Lifecycle Manager
 published: '2024-12-20'
 poc: Not yet public

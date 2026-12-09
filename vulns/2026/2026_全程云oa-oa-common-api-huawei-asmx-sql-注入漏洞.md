@@ -3,6 +3,7 @@ title: 全程云OA /OA/Common/API/Huawei.asmx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 华为
 product: 全程云OA
 published: '2026-05-29'
 poc: Not yet public

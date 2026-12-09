@@ -3,6 +3,7 @@ title: 'ibm-security-verify-default-login: IBM Security Verify Access - Default 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IBM Security Verify Access
 published: '2025-08-01'
 poc: Public

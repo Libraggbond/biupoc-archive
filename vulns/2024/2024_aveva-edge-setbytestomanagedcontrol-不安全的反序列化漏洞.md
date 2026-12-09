@@ -3,6 +3,7 @@ title: AVEVA Edge SetBytesToManagedControl 不安全的反序列化漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: ''
 product: AVEVA Edge
 published: '2024-02-29'
 poc: Not yet public

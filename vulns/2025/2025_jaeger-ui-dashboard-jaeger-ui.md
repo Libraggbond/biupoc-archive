@@ -3,6 +3,7 @@ title: 'jaeger-ui-dashboard: Jaeger UI'
 cve: ''
 severity: 低危
 type: ''
+vendor: jaegertracing
 product: Jaeger UI
 published: '2025-08-01'
 poc: Public

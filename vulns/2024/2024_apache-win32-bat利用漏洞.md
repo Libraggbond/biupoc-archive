@@ -3,6 +3,7 @@ title: Apache Win32 .Bat利用漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Win32
 published: '2024-02-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 关于用友U9 cloud存在逻辑缺陷漏洞的通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2024-11-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ups-network-lfi: UPS Network Management Card 4 Path Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: riello-ups
 product: UPS Network Management Card
 published: '2025-08-01'
 poc: Public

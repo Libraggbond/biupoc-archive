@@ -3,6 +3,7 @@ title: GeoServer 存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: geoserver
 product: GeoServer
 published: '2024-03-22'
 poc: Not yet public

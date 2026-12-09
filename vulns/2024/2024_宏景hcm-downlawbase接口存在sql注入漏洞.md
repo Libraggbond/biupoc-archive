@@ -3,6 +3,7 @@ title: 宏景HCM-downlawbase接口存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景HCM
 published: '2024-03-12'
 poc: Public

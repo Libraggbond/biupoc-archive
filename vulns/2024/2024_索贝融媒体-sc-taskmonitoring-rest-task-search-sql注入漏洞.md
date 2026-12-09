@@ -3,6 +3,7 @@ title: 索贝融媒体 /Sc-TaskMonitoring/rest/task/search SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 索贝
 product: 索贝
 published: '2024-11-20'
 poc: Public

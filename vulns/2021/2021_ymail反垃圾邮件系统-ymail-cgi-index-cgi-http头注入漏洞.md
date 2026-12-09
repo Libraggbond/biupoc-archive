@@ -3,6 +3,7 @@ title: YMail反垃圾邮件系统 /ymail/cgi/index.cgi-HTTP头注入漏洞
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: ''
 product: YMail
 published: '2021-01-19'
 poc: Not yet public

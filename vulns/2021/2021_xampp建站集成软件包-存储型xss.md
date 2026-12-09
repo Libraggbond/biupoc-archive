@@ -3,6 +3,7 @@ title: XAMPP建站集成软件包-存储型XSS
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: XAMPP
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 绿盟 Web 应用防火墙 cloudlogin 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 绿盟
 product: 绿盟Web应用防火墙
 published: '2024-03-14'
 poc: Not yet public

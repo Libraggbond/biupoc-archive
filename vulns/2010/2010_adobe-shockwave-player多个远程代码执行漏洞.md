@@ -3,6 +3,7 @@ title: Adobe Shockwave Player多个远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: adobe
 product: Adobe Shockwave Player
 published: '2010-05-14'
 poc: Not yet public

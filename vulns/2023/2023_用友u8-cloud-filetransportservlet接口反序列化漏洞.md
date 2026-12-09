@@ -3,6 +3,7 @@ title: 用友U8 cloud FileTransportServlet接口反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: 用友U8+
 published: '2023-12-06'
 poc: Not yet public

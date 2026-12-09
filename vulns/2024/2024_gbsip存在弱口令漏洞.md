@@ -3,6 +3,7 @@ title: GBSIP存在弱口令漏洞
 cve: ''
 severity: 低危
 type: 弱口令
+vendor: ''
 product: GBSIP
 published: '2024-08-02'
 poc: Not yet public

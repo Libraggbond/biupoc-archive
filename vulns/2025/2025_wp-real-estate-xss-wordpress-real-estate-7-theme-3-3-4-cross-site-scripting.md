@@ -3,6 +3,7 @@ title: 'wp-real-estate-xss: WordPress Real Estate 7 Theme <= 3.3.4 - Cross-Site 
 cve: ''
 severity: 中危
 type: ''
+vendor: contempothemes
 product: WordPress Real Estate 7
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'graphql-voyager: GraphQL Voyager - Exposed'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: GraphQL Voyager
 published: '2025-08-01'
 poc: Public

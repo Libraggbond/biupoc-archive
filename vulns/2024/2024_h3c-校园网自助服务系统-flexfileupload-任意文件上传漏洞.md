@@ -3,6 +3,7 @@ title: H3C-校园网自助服务系统 flexfileupload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: H3C校园网自助服务系统
 published: '2024-03-07'
 poc: Not yet public

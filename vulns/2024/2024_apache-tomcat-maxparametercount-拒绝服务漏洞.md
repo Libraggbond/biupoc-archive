@@ -3,6 +3,7 @@ title: Apache Tomcat maxParameterCount 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: apache
 product: Apache Tomcat
 published: '2024-03-07'
 poc: Not yet public

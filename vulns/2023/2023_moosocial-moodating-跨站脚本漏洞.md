@@ -3,6 +3,7 @@ title: mooSocial mooDating 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: moosocial
 product: moodating
 published: '2023-07-23'
 poc: Not yet public

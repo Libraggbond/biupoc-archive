@@ -3,6 +3,7 @@ title: 'gemfury-takeover: Gemfury Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Gemfury
 published: '2025-08-01'
 poc: Public

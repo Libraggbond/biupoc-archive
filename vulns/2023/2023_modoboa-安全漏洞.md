@@ -3,6 +3,7 @@ title: modoboa 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: modoboa
 product: modoboa
 published: '2023-04-18'
 poc: Not yet public

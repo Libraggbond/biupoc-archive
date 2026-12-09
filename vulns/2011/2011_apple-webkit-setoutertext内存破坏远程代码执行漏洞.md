@@ -3,6 +3,7 @@ title: Apple Webkit setOuterText内存破坏远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: apple
 product: Apple Webkit
 published: '2011-03-04'
 poc: Not yet public

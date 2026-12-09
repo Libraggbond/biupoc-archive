@@ -3,6 +3,7 @@ title: 'kubernetes-web-view: Kubernetes Local Cluster Web View Panel- Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: kubernetes
 product: kubernetes-web-view
 published: '2025-08-01'
 poc: Public

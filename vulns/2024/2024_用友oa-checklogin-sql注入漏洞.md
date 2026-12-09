@@ -3,6 +3,7 @@ title: 用友OA CheckLogin SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友OA
 published: '2024-06-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微e-cology QRcodeBuildAction 存在认证绕过导致 SQL 注入漏�
 cve: ''
 severity: 高危
 type: SQL注入,认证绕过/未认证
+vendor: 泛微
 product: 泛微e-cology
 published: '2024-07-19'
 poc: Not yet public

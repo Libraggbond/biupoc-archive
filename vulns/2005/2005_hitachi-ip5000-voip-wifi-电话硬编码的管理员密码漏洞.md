@@ -3,6 +3,7 @@ title: Hitachi IP5000 VOIP WIFI 电话硬编码的管理员密码漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Hitachi IP5000
 published: '2005-11-21'
 poc: Not yet public

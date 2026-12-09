@@ -3,6 +3,7 @@ title: 'next-terminal-default-login: Next Terminal - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Next Terminal
 published: '2025-08-01'
 poc: Public

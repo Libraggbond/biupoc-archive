@@ -3,6 +3,7 @@ title: Tenda AC1206 WriteFacMac 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Tenda AC1206
 published: '2024-08-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统UninstallApplicationService1存在
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-01-31'
 poc: Not yet public

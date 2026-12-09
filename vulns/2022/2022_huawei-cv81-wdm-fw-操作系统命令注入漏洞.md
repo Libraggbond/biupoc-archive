@@ -3,6 +3,7 @@ title: Huawei CV81-WDM FW 操作系统命令注入漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: 华为
 product: Huawei CV81-WDM FW
 published: '2022-06-15'
 poc: Not yet public

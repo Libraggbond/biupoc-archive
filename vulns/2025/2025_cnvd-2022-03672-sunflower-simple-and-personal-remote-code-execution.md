@@ -3,6 +3,7 @@ title: 'CNVD-2022-03672: Sunflower Simple and Personal - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: sunlogin
 product: Sunflower Simple and Personal
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 博华网龙防火墙 cmd.php命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 博华网龙防火墙
 published: '2021-11-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ivanti Avalanche EnterpriseServer Service SQL 注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2024-02-07'
 poc: Not yet public

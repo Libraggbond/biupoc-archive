@@ -3,6 +3,7 @@ title: 'e-weaver-eoffice-webservice-upload-fileupload: E-Weaver EOffice webservi
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: e-weaver e-office webservice upload fileupload
 published: '2025-09-01'
 poc: Not yet public

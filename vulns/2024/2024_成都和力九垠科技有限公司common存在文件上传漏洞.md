@@ -3,6 +3,7 @@ title: 成都和力九垠科技有限公司Common存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: Common
 published: '2024-12-30'
 poc: Not yet public

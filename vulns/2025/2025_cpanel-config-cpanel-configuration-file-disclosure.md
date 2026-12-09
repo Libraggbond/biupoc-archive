@@ -3,6 +3,7 @@ title: 'cpanel-config: cPanel Configuration - File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: cpanel-config
 published: '2025-08-01'
 poc: Public

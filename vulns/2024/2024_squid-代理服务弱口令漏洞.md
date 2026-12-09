@@ -3,6 +3,7 @@ title: Squid 代理服务弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Squid
 published: '2024-02-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 厦门网中网财会实训平台 douploadbill 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 厦门网中网财会实训平台
 published: '2024-06-06'
 poc: Not yet public

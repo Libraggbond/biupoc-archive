@@ -3,6 +3,7 @@ title: 无线控制器 /main.asp 未授权访问漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: ''
 product: 无线控制器
 published: '2024-11-08'
 poc: Not yet public

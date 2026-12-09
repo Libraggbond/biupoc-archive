@@ -3,6 +3,7 @@ title: Horde Groupware Webmail Edition /imp/test.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Horde Groupware Webmail Edition
 published: '2023-09-04 17:45:36'
 poc: Not yet public

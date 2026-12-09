@@ -3,6 +3,7 @@ title: 'fork-installer: Fork CMS - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: fork CMS
 published: '2026-01-16'
 poc: Public

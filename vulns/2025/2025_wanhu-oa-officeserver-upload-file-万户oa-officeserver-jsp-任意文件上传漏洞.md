@@ -3,6 +3,7 @@ title: 'wanhu-oa-officeserver-upload-file: 万户OA OfficeServer.jsp 任意文�
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: 万户OA OfficeServer
 published: '2025-08-01'
 poc: Public

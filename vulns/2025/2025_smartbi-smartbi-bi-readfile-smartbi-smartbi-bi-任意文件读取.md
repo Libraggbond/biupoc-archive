@@ -3,6 +3,7 @@ title: 'smartbi-smartbi-bi-readfile: Smartbi smartbi_bi 任意文件读取'
 cve: ''
 severity: 高危
 type: ''
+vendor: smartbi
 product: Smartbi
 published: '2025-09-01'
 poc: Not yet public

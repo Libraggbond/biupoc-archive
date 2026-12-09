@@ -3,6 +3,7 @@ title: 'gcloud-enable-vpc-flow-logs: Enable VPC Flow Logs for VPC Subnets'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

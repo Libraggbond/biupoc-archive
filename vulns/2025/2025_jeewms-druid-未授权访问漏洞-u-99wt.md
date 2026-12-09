@@ -3,6 +3,7 @@ title: JeeWMS druid 未授权访问漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: jeewms
 product: JeeWMS
 published: '2025-04-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'file-disable-server-header: Disable Apache2 Server Header'
 cve: ''
 severity: 中危
 type: ''
+vendor: php
 product: Apache2
 published: '2025-08-01'
 poc: Public

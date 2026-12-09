@@ -3,6 +3,7 @@ title: 'sar2html-rce: sar2html 3.2.1 - Remote Command Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: cemtan
 product: sar2html
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'agilecrm-takeover: AgileCRM Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: agilecrm takeover
 published: '2025-08-01'
 poc: Public

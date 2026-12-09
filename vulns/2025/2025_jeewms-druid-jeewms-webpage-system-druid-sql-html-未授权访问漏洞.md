@@ -3,6 +3,7 @@ title: JeeWMS druid /jeewms/webpage/system/druid/sql.html 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: jeewms
 product: JeeWMS
 published: '2025-05-16'
 poc: Not yet public

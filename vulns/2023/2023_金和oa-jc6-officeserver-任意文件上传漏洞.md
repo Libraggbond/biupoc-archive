@@ -3,6 +3,7 @@ title: 金和OA /jc6/OfficeServer 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 金和
 product: 金和OA
 published: '2023-08-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 华为USG多个型号 /default.html 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令,两高一弱2025
+vendor: 华为
 product: 华为USG
 published: '2025-08-08'
 poc: Not yet public

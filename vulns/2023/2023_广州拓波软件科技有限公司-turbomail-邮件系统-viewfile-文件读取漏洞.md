@@ -3,6 +3,7 @@ title: 广州拓波软件科技有限公司 TurboMail 邮件系统 viewfile 文�
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: TurboMail邮件系统
 published: '2023-12-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友-时空 KSOA PayBill 文件 name 参数 SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友时空KSOA PayBill
 published: '2023-08-10'
 poc: Not yet public

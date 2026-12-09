@@ -3,6 +3,7 @@ title: 管理易 FileUpload 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 管理易FileUpload
 published: '2023-11-03'
 poc: Not yet public

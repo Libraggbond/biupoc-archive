@@ -3,6 +3,7 @@ title: 'shiziyu-cms-apicontroller-sqli: Shiziyu CMS Api Controller - SQL Injecti
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Shiziyu CMS Api Controller
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Artica Proxy Loopback服务认证绕过漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: Artica Proxy Loopback
 published: '2024-08-07'
 poc: Not yet public

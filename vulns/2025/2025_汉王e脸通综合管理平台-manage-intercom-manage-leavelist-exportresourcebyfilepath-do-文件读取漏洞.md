@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 /manage/intercom/..;/..;/manage/leaveList
 cve: ''
 severity: 高危
 type: HW-2025,文件读取
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-07-19'
 poc: Not yet public

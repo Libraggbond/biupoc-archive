@@ -3,6 +3,7 @@ title: 'azure-delete-lb-alert-unconfigured: Azure Delete Load Balancer Alert Not
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure
 published: '2025-08-01'
 poc: Public

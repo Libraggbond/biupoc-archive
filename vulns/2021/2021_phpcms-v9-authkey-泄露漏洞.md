@@ -3,6 +3,7 @@ title: phpcms v9 authkey-泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

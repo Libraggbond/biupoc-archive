@@ -3,6 +3,7 @@ title: 紫金桥监控组态软件RealInfo 6.5缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: RealInfo
 published: '2024-05-07'
 poc: Not yet public

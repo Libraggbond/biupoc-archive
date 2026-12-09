@@ -3,6 +3,7 @@ title: 可视化融合指挥调度平台alarmConfig存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 可视化融合指挥调度平台
 published: '2026-03-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Elber Wayber 模拟/数字音频存在密码重置漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证,弱口令
+vendor: ''
 product: Elber Wayber
 published: '2025-01-22'
 poc: Not yet public

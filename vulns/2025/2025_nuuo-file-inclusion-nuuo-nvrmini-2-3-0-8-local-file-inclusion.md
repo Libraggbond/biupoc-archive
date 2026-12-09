@@ -3,6 +3,7 @@ title: 'nuuo-file-inclusion: NUUO NVRmini 2 3.0.8 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NUUO NVRmini 2 3.0.8
 published: '2025-08-01'
 poc: Public

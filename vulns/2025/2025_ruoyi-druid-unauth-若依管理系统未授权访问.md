@@ -3,6 +3,7 @@ title: 'ruoyi-druid-unauth: 若依管理系统未授权访问'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: ruoyi-druid-unauth
 published: '2025-08-01'
 poc: Public

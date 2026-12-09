@@ -3,6 +3,7 @@ title: RuvaOA wf_template_sync_content.aspx SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: RuvaOA
 published: '2023-04-21'
 poc: Not yet public

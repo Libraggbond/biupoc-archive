@@ -3,6 +3,7 @@ title: 'camunda-default-login: Camunda - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Camunda
 published: '2025-08-01'
 poc: Public

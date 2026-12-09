@@ -3,6 +3,7 @@ title: 广联达-Linkworks getusercodesbyorgcodes 存在XML注入漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 广联达
 product: Linkworks
 published: '2024-05-11'
 poc: Not yet public

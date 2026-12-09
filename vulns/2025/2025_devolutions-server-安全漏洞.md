@@ -3,6 +3,7 @@ title: Devolutions Server 安全漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: Devolutions Server
 published: '2025-11-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PowerJob appId参数 敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: powerjob
 product: PowerJob
 published: '2023-09-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Artifex Ghostscript PostScript Handling s_xBCPE_process缓冲区溢出漏
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ghost
 published: '2024-02-07'
 poc: Not yet public

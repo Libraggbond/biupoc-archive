@@ -3,6 +3,7 @@ title: OPSTECH CMS index.php页面id_sub参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: OPSTECH CMS
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'pinterest-api-csp-bypass: Content-Security-Policy Bypass - Pinterest API
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Pinterest API
 published: '2025-08-01'
 poc: Public

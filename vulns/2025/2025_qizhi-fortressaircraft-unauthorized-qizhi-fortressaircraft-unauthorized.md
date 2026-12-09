@@ -3,6 +3,7 @@ title: 'qizhi-fortressaircraft-unauthorized: qizhi fortressaircraft unauthorized
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: qizhi fortressaircraft
 published: '2025-09-01'
 poc: Not yet public

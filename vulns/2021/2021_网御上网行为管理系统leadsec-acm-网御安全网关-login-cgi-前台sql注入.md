@@ -3,6 +3,7 @@ title: 网御上网行为管理系统Leadsec ACM(网御安全网关 login.cgi)�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Leadsec ACM
 published: '2021-10-25'
 poc: Not yet public

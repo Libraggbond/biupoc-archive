@@ -3,6 +3,7 @@ title: 'yonyou-u8-oa-sqli: Yonyou U8 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U8
 published: '2025-08-01'
 poc: Public

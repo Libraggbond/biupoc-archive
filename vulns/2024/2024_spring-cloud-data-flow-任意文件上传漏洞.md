@@ -3,6 +3,7 @@ title: Spring Cloud Data Flow 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: spring
 product: Spring Cloud Data Flow
 published: '2024-06-14'
 poc: Not yet public

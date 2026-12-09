@@ -3,6 +3,7 @@ title: 'tcp-demo: TCP Demo'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: tcp demo
 published: '2025-09-01'
 poc: Not yet public

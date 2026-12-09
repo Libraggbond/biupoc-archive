@@ -3,6 +3,7 @@ title: U+畅捷 sysconfig2_set 存在任意密码修改漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: 畅捷sysconfig2_set
 published: '2024-04-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 南大通用GBase 8c二进制漏洞
 cve: ''
 severity: 中危
 type: 内存安全
+vendor: ''
 product: ''
 published: '2026-09-23 15:10:46'
 poc: Not yet public

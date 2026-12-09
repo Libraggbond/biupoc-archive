@@ -3,6 +3,7 @@ title: Spring Cloud Function SPEL 表达式注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: spring
 product: Spring Cloud Function
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Hadoop HUE弱口令B
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Hadoop HUE
 published: '2021-08-16'
 poc: Not yet public

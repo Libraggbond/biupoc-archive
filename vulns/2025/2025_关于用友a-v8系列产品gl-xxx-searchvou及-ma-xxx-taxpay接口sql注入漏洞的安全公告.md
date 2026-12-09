@@ -3,6 +3,7 @@ title: 关于用友A++V8系列产品gl/XXX/searchVou及/ma/XXX/taxPay接口SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友A++
 published: '2025-07-16'
 poc: Not yet public

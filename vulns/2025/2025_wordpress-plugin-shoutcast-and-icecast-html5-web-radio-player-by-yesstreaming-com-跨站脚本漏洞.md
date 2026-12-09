@@ -3,6 +3,7 @@ title: WordPress plugin Shoutcast and Icecast HTML5 Web Radio Player by YesStrea
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2025-01-18'
 poc: Not yet public

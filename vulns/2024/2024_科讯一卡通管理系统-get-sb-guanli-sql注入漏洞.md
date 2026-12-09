@@ -3,6 +3,7 @@ title: 科讯一卡通管理系统 get_sb_guanli SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 科讯一卡通管理系统
 published: '2024-08-08'
 poc: Not yet public

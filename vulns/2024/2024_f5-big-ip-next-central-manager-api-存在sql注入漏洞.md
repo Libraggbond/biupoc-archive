@@ -3,6 +3,7 @@ title: F5 BIG-IP Next Central Manager API 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: f5
 product: F5 BIG-IP Next Central Manager
 published: '2024-05-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: pgAdmin 4 存在身份验证缺陷漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: pgAdmin
 published: '2024-09-25'
 poc: Not yet public

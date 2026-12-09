@@ -3,6 +3,7 @@ title: 'youku-acs-csp-bypass: Content-Security-Policy Bypass - Youku ACS'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: youku-acs-csp-bypass
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Sourcecodester Car Rental Management System 跨站脚本漏洞
 cve: ''
 severity: ''
 type: ''
+vendor: car_rental_management_system_project
 product: Sourcecodester Car Rental Management System
 published: '2024-02-22'
 poc: Not yet public

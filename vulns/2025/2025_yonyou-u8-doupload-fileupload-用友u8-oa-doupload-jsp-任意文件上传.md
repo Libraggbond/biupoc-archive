@@ -3,6 +3,7 @@ title: 'yonyou-u8-doupload-fileupload: 用友U8-OA doUpload.jsp 任意文件上�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U8-OA
 published: '2025-08-01'
 poc: Public

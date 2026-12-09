@@ -3,6 +3,7 @@ title: 'metadata-service-oracle: Oracle Cloud Metadata Service Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: metadata service oracle
 published: '2025-08-01'
 poc: Public

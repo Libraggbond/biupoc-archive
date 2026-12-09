@@ -3,6 +3,7 @@ title: 星网锐捷SVG6000系列语音网关userLogin-默认口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 锐捷
 product: 星网锐捷SVG6000系列语音网关
 published: '2021-01-19'
 poc: Not yet public

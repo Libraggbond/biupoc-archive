@@ -3,6 +3,7 @@ title: 'ecology-e-office-mysql-config-leak: 泛微OA E-Office mysql_config.ini �
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA E-Office
 published: '2025-08-01'
 poc: Public

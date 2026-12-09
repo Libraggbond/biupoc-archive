@@ -3,6 +3,7 @@ title: 'download-monitor-unauth-log-export: Download Monitor < 1.9.7 - Unauthent
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Download Monitor
 published: '2026-05-09'
 poc: Public

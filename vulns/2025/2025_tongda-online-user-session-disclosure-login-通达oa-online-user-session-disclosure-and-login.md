@@ -3,6 +3,7 @@ title: 'tongda-online-user-session-disclosure-login: 通达OA Online User Sessio
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA
 published: '2025-08-01'
 poc: Public

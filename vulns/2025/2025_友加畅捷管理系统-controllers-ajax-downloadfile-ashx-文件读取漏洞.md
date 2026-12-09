@@ -3,6 +3,7 @@ title: 友加畅捷管理系统 /Controllers/ajax/downloadfile.ashx 文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 友加畅捷
 product: 友加畅捷管理系统
 published: '2025-11-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sns-topic-public-accessible: Public Access of SNS Topics via Policy'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sns topic public accessible
 published: '2025-08-01'
 poc: Public

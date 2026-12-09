@@ -3,6 +3,7 @@ title: thinkphp3.2.x 代码执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: php
 product: PHP
 published: '2022-06-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Home Assistant 权限绕过致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Home Assistant
 published: '2023-03-10'
 poc: Not yet public

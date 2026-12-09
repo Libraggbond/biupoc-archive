@@ -3,6 +3,7 @@ title: appcms SSRF-绕过漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: appcms
 product: appcms
 published: '2021-01-19'
 poc: Not yet public

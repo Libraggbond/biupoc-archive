@@ -3,6 +3,7 @@ title: 致远A6-m协同管理软件 doUpload.jsp 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 致远
 product: 致远A6m协同管理软件
 published: '2023-10-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jenkins-dashboard-unauth: Jenkins Dashboard 未授权访问'
 cve: ''
 severity: 高危
 type: ''
+vendor: jenkins
 product: Jenkins Dashboard
 published: '2025-08-01'
 poc: Public

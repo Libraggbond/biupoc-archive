@@ -3,6 +3,7 @@ title: 威茗國際｜旅行社管理系統 - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 威茗國際旅行社管理系統
 published: '2026-08-11'
 poc: Not yet public

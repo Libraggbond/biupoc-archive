@@ -3,6 +3,7 @@ title: Apache Apisix 安全漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: apache
 product: Apache APISIX
 published: '2020-12-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Easy File Sharing Web Server7.2 disk_c-认证绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Easy File Sharing Web Server
 published: '2021-01-19'
 poc: Not yet public

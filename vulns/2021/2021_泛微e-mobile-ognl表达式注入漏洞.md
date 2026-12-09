@@ -3,6 +3,7 @@ title: 泛微E-Mobile Ognl表达式注入漏洞
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Avaya Aura Device Services r软件 PhoneBackup 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: Avaya Aura Device Services r软件
 published: '2023-07-03'
 poc: Not yet public

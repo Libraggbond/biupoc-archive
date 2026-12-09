@@ -3,6 +3,7 @@ title: 'huizhi-erp-filehandle-fileread: 汇智ERP接口filehandle.aspx存在任�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 汇智ERP
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'retool-dom-xss: Retool <3.82.0 Edge OAuth Authorize - DOM Based XSS'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Retool
 published: '2025-08-01'
 poc: Public

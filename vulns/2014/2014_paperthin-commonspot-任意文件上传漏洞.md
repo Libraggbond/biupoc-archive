@@ -3,6 +3,7 @@ title: PaperThin CommonSpot 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: PaperThin CommonSpot
 published: '2014-04-16'
 poc: Not yet public

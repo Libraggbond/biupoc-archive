@@ -3,6 +3,7 @@ title: 指挥调度管理平台 /client/upload.php 存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 指挥调度管理平台
 published: '2023-11-28'
 poc: Not yet public

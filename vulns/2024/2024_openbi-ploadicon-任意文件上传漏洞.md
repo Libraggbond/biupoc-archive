@@ -3,6 +3,7 @@ title: openBI ploadIcon 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: openBI
 published: '2024-01-31'
 poc: Not yet public

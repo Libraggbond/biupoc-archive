@@ -3,6 +3,7 @@ title: 关于U8cloud系统hrss前台存在XSS漏洞的安全公告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2024-11-01'
 poc: Not yet public

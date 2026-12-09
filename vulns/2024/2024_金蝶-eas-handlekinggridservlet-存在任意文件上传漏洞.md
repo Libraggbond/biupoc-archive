@@ -3,6 +3,7 @@ title: 金蝶 EAS HandleKinggridServlet 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 金蝶
 product: 金蝶EAS
 published: '2024-08-07'
 poc: Public

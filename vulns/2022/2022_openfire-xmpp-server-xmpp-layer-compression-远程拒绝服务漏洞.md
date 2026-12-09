@@ -3,6 +3,7 @@ title: Openfire XMPP Server XMPP-Layer Compression 远程拒绝服务漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: igniterealtime
 product: Openfire
 published: '2022-02-08'
 poc: Not yet public

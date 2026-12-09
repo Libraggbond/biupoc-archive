@@ -3,6 +3,7 @@ title: 通天星主动安全监控云平台 downLoad.action 任意文件读取�
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: 通天星主动安全监控云平台
 published: '2024-07-27'
 poc: Not yet public

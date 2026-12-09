@@ -3,6 +3,7 @@ title: 'route53-dns-query-disabled: DNS Query Logging for Route 53 Hosted Zones 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Route 53
 published: '2025-08-01'
 poc: Public

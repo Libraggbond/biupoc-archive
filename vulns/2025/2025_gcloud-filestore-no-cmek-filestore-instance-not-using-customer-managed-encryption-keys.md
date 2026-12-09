@@ -3,6 +3,7 @@ title: 'gcloud-filestore-no-cmek: Filestore Instance Not Using Customer-Managed 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-filestore
 published: '2025-08-01'
 poc: Public

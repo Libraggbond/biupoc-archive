@@ -3,6 +3,7 @@ title: Microsoft Office 访问控制不当漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: microsoft
 product: Microsoft Office
 published: '2024-10-09'
 poc: Not yet public

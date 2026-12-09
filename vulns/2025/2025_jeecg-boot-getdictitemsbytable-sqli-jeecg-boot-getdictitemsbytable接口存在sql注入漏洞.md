@@ -3,6 +3,7 @@ title: 'jeecg-boot-getdictitemsbytable-sqli: jeecg-boot getDictItemsByTable接�
 cve: ''
 severity: 高危
 type: ''
+vendor: jeecg
 product: jeecg boot getdictitemsbytable sqli
 published: '2025-08-01'
 poc: Public

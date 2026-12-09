@@ -3,6 +3,7 @@ title: 安财报销系统DownLoadPage.aspx FileName参数-任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: 安财报销系统
 published: '2021-01-19'
 poc: Not yet public

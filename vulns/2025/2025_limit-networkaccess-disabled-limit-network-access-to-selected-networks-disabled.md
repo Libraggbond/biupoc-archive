@@ -3,6 +3,7 @@ title: 'limit-networkaccess-disabled: Limit Network Access to Selected Networks 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: limit network access disabled
 published: '2025-08-01'
 poc: Public

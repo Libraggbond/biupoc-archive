@@ -3,6 +3,7 @@ title: 'dell-laser-printer-unauth: Dell Laser Printer - Unauthenticated Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Dell Laser Printer
 published: '2025-08-01'
 poc: Public

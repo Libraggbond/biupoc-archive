@@ -3,6 +3,7 @@ title: 'manage-engine-ad-search: Manage Engine AD Search'
 cve: ''
 severity: 高危
 type: ''
+vendor: zohocorp
 product: Manage Engine AD Search
 published: '2025-08-01'
 poc: Public

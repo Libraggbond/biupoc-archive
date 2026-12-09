@@ -3,6 +3,7 @@ title: 湖南建研检测系统 /Common/DownLoad2.aspx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,AI
+vendor: ''
 product: 湖南建研检测系统
 published: '2025-05-16'
 poc: Not yet public

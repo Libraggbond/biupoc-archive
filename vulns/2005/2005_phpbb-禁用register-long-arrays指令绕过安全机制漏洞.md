@@ -3,6 +3,7 @@ title: phpBB 禁用register_long_arrays指令绕过安全机制漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2005-11-02'
 poc: Not yet public

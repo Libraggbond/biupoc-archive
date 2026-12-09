@@ -3,6 +3,7 @@ title: Siemens Jt2go 和 Teamcenter Visualization 安全漏洞
 cve: ''
 severity: 高危
 type: 栈溢出
+vendor: ''
 product: teamcenter_visualization
 published: '2021-01-13'
 poc: Not yet public

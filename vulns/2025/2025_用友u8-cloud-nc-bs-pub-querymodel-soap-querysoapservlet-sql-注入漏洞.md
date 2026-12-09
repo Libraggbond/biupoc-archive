@@ -3,6 +3,7 @@ title: 用友U8 Cloud nc.bs.pub.querymodel.soap.QuerySoapServlet SQL 注入漏�
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱2025,盲注
+vendor: 用友
 product: 用友U8 Cloud
 published: '2025-08-08'
 poc: Not yet public

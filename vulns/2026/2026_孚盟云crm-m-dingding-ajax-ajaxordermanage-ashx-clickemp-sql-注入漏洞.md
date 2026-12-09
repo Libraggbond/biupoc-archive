@@ -3,6 +3,7 @@ title: 孚盟云CRM /m/Dingding/Ajax/AjaxOrderManage.ashx clickEmp SQL 注入漏
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-02-06'
 poc: Not yet public

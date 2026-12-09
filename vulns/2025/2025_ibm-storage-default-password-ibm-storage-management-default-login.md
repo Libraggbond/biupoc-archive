@@ -3,6 +3,7 @@ title: 'ibm-storage-default-password: IBM Storage Management Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IBM Storage Management
 published: '2025-09-01'
 poc: Not yet public

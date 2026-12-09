@@ -3,6 +3,7 @@ title: 'package-json: NPM package.json Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: package-json
 published: '2026-08-18'
 poc: Public

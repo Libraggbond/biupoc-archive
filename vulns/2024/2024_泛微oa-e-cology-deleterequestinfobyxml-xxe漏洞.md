@@ -3,6 +3,7 @@ title: 泛微OA E-Cology deleteRequestInfoByXml XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 泛微
 product: 泛微OA
 published: '2024-08-05 18:13:13'
 poc: Not yet public

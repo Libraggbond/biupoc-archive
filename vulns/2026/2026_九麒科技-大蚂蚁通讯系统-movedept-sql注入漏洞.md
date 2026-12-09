@@ -3,6 +3,7 @@ title: 九麒科技 大蚂蚁通讯系统 moveDept SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 大蚂蚁通讯系统
 published: '2026-03-03'
 poc: Not yet public

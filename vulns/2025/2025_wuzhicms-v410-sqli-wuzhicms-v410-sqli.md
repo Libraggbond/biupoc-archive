@@ -3,6 +3,7 @@ title: 'wuzhicms-v410-sqli: WuzhiCMS V410 sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WuzhiCMS V410
 published: '2025-09-01'
 poc: Not yet public

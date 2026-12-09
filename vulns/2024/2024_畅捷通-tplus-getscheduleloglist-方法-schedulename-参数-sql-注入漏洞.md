@@ -3,6 +3,7 @@ title: 畅捷通-TPlus GetScheduleLogList 方法 scheduleName 参数 SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 畅捷通TPlus
 published: '2024-03-14'
 poc: Not yet public

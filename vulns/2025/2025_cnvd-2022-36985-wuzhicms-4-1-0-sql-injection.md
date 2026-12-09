@@ -3,6 +3,7 @@ title: 'CNVD-2022-36985: Wuzhicms 4.1.0 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: wuzhicms
 product: Wuzhicms 4.1.0
 published: '2025-08-01'
 poc: Public

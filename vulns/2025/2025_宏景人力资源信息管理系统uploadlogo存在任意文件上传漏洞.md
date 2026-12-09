@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统uploadLogo存在任意文件上传漏
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2025-03-13'
 poc: Public

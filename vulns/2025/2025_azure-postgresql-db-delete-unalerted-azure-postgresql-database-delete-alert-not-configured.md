@@ -3,6 +3,7 @@ title: 'azure-postgresql-db-delete-unalerted: Azure PostgreSQL Database Delete A
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: Azure PostgreSQL Database
 published: '2025-08-01'
 poc: Public

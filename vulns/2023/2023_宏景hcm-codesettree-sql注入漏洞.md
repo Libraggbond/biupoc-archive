@@ -3,6 +3,7 @@ title: 宏景HCM codesettree SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景HCM
 published: '2023-05-15'
 poc: Not yet public

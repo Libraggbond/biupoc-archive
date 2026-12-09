@@ -3,6 +3,7 @@ title: 'ictbroadcast-installer: ICTBroadcast Installation Wizard'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ictbroadcast-installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'phpweb-appplus-php-upload: phpweb 前台任意文件上传'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: phpweb
 published: '2025-08-01'
 poc: Public

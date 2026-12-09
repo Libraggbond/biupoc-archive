@@ -3,6 +3,7 @@ title: vBulletin 开放重定向漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: vbulletin
 product: vBulletin
 published: '2014-11-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 时空智友企业流程化管控系统indexService.notice存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 时空智友
 product: 时空智友企业流程化管控系统
 published: '2025-04-28'
 poc: Not yet public

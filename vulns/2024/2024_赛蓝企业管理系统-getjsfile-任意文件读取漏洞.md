@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统 GetJSFile 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-07-25'
 poc: Public

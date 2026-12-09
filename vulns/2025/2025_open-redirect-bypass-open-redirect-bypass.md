@@ -3,6 +3,7 @@ title: 'open-redirect-bypass: Open Redirect Bypass'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: open-redirect-bypass
 published: '2025-08-01'
 poc: Public

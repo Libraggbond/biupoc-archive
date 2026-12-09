@@ -3,6 +3,7 @@ title: 新中新智慧校园信息管理系统 /PSE/Upload 任意文件上传漏
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 新中新智慧校园信息管理系统
 published: '2024-07-15'
 poc: Not yet public

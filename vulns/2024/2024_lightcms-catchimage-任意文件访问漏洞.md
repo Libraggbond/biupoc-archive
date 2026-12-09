@@ -3,6 +3,7 @@ title: LightCMS catchImage 任意文件访问漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: LightCMS
 published: '2024-07-04'
 poc: Not yet public

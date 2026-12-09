@@ -3,6 +3,7 @@ title: 亿赛通 电子文档安全管理系统 SecretKeyService 未授权 SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SecretKeyService
 published: '2024-08-14'
 poc: Not yet public

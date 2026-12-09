@@ -3,6 +3,7 @@ title: 'dedecms-config-xss: DedeCMS 5.7 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: dedecms
 product: DedeCMS
 published: '2025-08-01'
 poc: Public

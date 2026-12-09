@@ -3,6 +3,7 @@ title: 蓝凌OA jg_service.jsp 任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: landray
 product: 蓝凌EKP
 published: '2023-06-06'
 poc: Not yet public

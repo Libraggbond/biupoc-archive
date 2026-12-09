@@ -3,6 +3,7 @@ title: Prometheus 未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: prometheus
 product: Prometheus
 published: '2021-10-25'
 poc: Not yet public

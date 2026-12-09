@@ -3,6 +3,7 @@ title: TPshop index.php file_url参数-远程文件包含
 cve: ''
 severity: 高危
 type: 远程文件包含
+vendor: ''
 product: SHOP++
 published: '2021-01-19'
 poc: Not yet public

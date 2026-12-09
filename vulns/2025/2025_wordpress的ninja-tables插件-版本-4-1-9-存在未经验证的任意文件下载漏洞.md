@@ -3,6 +3,7 @@ title: WordPress的Ninja Tables插件（版本<4.1.9）存在未经验证的任�
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: wordpress
 product: WordPress
 published: '2025-08-21'
 poc: Not yet public

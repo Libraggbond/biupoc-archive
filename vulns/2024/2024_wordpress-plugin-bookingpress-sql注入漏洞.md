@@ -3,6 +3,7 @@ title: WordPress plugin BookingPress SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2024-11-04'
 poc: Not yet public

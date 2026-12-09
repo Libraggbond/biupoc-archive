@@ -3,6 +3,7 @@ title: 'cube-105-install: Cube-105 - Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Cube 105
 published: '2025-08-01'
 poc: Public

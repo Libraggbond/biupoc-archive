@@ -3,6 +3,7 @@ title: Smartbi 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: smartbi
 product: Smartbi
 published: '2023-07-06'
 poc: Not yet public

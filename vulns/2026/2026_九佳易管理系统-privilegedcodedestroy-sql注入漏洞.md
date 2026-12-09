@@ -3,6 +3,7 @@ title: 九佳易管理系统 PrivilegedCodeDestroy SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 九佳易管理系统
 published: '2026-03-02'
 poc: Not yet public

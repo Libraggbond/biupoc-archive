@@ -3,6 +3,7 @@ title: 'dnsmasq-config: Dnsmasq Config - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: dnsmasq
 published: '2025-08-01'
 poc: Public

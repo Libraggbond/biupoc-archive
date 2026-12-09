@@ -3,6 +3,7 @@ title: JeePlus低代码开发平台多处SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: jeeplus
 product: JeePlus
 published: '2024-07-26'
 poc: Not yet public

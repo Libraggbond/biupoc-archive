@@ -3,6 +3,7 @@ title: LiveGBS /apidoc/ 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄露,未授权访问
+vendor: ''
 product: LiveGBS
 published: '2025-04-30'
 poc: Not yet public

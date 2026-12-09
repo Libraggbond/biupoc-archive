@@ -3,6 +3,7 @@ title: HP Sprinter 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: HP Sprinter
 published: '2014-10-10'
 poc: Not yet public

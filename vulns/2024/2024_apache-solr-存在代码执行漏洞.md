@@ -3,6 +3,7 @@ title: Apache Solr 存在代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: apache
 product: Apache Solr
 published: '2024-02-23'
 poc: Not yet public

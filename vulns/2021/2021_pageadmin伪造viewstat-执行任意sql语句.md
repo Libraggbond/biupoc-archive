@@ -3,6 +3,7 @@ title: PageAdmin伪造VIEWSTAT-执行任意SQL语句
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: PageAdmin
 published: '2021-01-19'
 poc: Not yet public

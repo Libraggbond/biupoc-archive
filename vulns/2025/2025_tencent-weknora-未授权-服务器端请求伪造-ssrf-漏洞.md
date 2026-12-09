@@ -3,6 +3,7 @@ title: Tencent WeKnora 未授权 服务器端请求伪造(SSRF)漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 腾讯
 product: Tencent WeKnora
 published: '2025-09-29'
 poc: Not yet public

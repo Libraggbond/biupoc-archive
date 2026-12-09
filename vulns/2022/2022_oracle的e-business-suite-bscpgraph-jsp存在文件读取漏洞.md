@@ -3,6 +3,7 @@ title: Oracle的E-Business-Suite bscpgraph.jsp存在文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: oracle
 product: Oracle
 published: '2022-09-08'
 poc: Not yet public

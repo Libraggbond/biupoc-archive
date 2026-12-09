@@ -3,6 +3,7 @@ title: 'apache-sling-default-login: Apache Sling - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Sling
 published: '2026-04-09'
 poc: Public

@@ -3,6 +3,7 @@ title: HAMED任意文件下载漏洞
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: HAMED
 published: '2021-01-19'
 poc: Not yet public

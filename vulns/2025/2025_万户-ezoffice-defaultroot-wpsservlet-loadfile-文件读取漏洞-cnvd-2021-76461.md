@@ -3,6 +3,7 @@ title: 万户 ezOFFICE /defaultroot/wpsservlet loadFile 文件读取漏洞（CNV
 cve: ''
 severity: 高危
 type: 文件读取,两高一弱2025
+vendor: 万户
 product: 万户ezOFFICE
 published: '2025-08-22'
 poc: Not yet public

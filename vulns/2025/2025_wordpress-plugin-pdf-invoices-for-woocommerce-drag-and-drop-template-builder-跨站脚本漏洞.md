@@ -3,6 +3,7 @@ title: WordPress plugin PDF Invoices for WooCommerce + Drag and Drop Template Bu
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: PDF Invoices for WooCommerce
 published: '2025-01-27'
 poc: Not yet public

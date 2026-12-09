@@ -3,6 +3,7 @@ title: 'wp-toc-plus-fpd: WordPress Plugin Table of Contents Plus - Full Path Dis
 cve: ''
 severity: 低危
 type: ''
+vendor: michael
 product: WordPress Plugin Table of Contents Plus
 published: '2026-01-08'
 poc: Public

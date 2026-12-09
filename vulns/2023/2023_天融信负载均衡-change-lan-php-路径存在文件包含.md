@@ -3,6 +3,7 @@ title: 天融信负载均衡 /change_lan.php 路径存在文件包含
 cve: ''
 severity: 严重
 type: 文件包含
+vendor: 天融信
 product: 天融信负载均衡
 published: '2023-03-22'
 poc: Not yet public

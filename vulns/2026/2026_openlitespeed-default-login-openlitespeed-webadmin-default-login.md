@@ -3,6 +3,7 @@ title: 'openlitespeed-default-login: OpenLiteSpeed WebAdmin - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OpenLiteSpeed WebAdmin
 published: '2026-01-24'
 poc: Public

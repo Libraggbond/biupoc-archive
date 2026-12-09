@@ -3,6 +3,7 @@ title: JM-DATA ONU JF511-TV 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: 跨站请求伪造
+vendor: ''
 product: JM-DATA ONU JF511-TV
 published: '2025-12-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sendgrid-api-key-file: Sendgrid API Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Sendgrid
 published: '2025-08-01'
 poc: Public

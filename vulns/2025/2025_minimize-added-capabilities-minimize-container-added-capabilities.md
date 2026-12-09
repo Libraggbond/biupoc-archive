@@ -3,6 +3,7 @@ title: 'minimize-added-capabilities: Minimize container added capabilities'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: minimize-added-capabilities
 published: '2025-08-01'
 poc: Public

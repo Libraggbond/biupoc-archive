@@ -3,6 +3,7 @@ title: 用友政务财务云A++ ma/emp/maEmp/download 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友政务财务云A++
 published: '2024-05-09'
 poc: Public

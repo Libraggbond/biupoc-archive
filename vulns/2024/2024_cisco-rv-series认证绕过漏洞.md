@@ -3,6 +3,7 @@ title: Cisco RV Series认证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: cisco
 product: Cisco RV Series
 published: '2024-02-22'
 poc: Not yet public

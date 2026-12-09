@@ -3,6 +3,7 @@ title: 信息发布系统userSetting接口未授权信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 信息发布系统
 published: '2022-01-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'privesc-ruby: Ruby - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ruby
 published: '2025-08-01'
 poc: Public

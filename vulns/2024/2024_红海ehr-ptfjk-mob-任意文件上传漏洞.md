@@ -3,6 +3,7 @@ title: 红海EHR PtFjk.mob 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 红海云
 product: 红海云eHR
 published: '2024-05-17'
 poc: Not yet public

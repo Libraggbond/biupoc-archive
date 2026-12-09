@@ -3,6 +3,7 @@ title: Cisco AsyncOS输入验证错误漏洞（CNVD-2025-03529）
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: cisco
 product: asyncos
 published: '2025-02-05'
 poc: Not yet public

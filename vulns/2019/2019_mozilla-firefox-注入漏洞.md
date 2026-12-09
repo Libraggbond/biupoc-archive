@@ -3,6 +3,7 @@ title: Mozilla Firefox 注入漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: ''
 product: leap
 published: '2019-07-23'
 poc: Not yet public

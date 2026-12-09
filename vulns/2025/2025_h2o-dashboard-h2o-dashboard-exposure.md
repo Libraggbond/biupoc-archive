@@ -3,6 +3,7 @@ title: 'h2o-dashboard: H2O Dashboard - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: h2o
 product: H2O Dashboard
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 博彩CMS 乐购28 recently_lottery_beting存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 博彩CMS
 published: '2021-12-06'
 poc: Not yet public

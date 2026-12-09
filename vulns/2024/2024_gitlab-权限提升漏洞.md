@@ -3,6 +3,7 @@ title: GitLab 权限提升漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: gitlab
 product: GitLab
 published: '2024-12-10'
 poc: Not yet public

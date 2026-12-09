@@ -3,6 +3,7 @@ title: Schneider Electric IGSS IGSSdataServer.exe 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Schneider Electric IGSS IGSSdataServer.exe
 published: '2024-03-14'
 poc: Not yet public

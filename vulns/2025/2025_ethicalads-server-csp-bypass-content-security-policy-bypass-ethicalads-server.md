@@ -3,6 +3,7 @@ title: 'ethicalads-server-csp-bypass: Content-Security-Policy Bypass - EthicalAd
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: EthicalAds Server
 published: '2025-08-01'
 poc: Public

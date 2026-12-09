@@ -3,6 +3,7 @@ title: 用友NC /fs/console 接口存在鉴权绕过
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 用友
 product: 用友NC
 published: '2023-08-14'
 poc: Not yet public

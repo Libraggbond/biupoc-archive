@@ -3,6 +3,7 @@ title: 'untangle-admin-setup: Untangle Exposed Admin Signup'
 cve: ''
 severity: 中危
 type: ''
+vendor: untangle
 product: untangleadminsetup
 published: '2025-08-01'
 poc: Public

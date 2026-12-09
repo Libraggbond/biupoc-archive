@@ -3,6 +3,7 @@ title: KingPortal开发系统 kingclient 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: KingPortal
 published: '2024-10-30'
 poc: Not yet public

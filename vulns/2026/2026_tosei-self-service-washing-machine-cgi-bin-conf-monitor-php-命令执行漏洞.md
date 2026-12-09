@@ -3,6 +3,7 @@ title: Tosei Self-service Washing Machine /cgi-bin/conf_monitor.php 命令执行
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Tosei
 published: '2026-03-09'
 poc: Not yet public

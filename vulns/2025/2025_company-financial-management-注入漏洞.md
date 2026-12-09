@@ -3,6 +3,7 @@ title: company-financial-management 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: company-financial-management
 published: '2025-04-09'
 poc: Not yet public

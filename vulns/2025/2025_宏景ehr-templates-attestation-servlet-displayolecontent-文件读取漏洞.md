@@ -3,6 +3,7 @@ title: 宏景eHR /templates/attestation/../../servlet/DisplayOleContent 文件�
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 宏景
 product: 宏景eHR
 published: '2025-07-08'
 poc: Not yet public

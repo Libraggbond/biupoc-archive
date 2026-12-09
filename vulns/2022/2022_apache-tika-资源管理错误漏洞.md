@@ -3,6 +3,7 @@ title: Apache Tika 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: apache
 product: Apache Tika
 published: '2022-05-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ntopng-traffic-dashboard: Ntopng Traffic Dashboard - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ntop
 product: ntopng-traffic-dashboard
 published: '2025-08-01'
 poc: Public

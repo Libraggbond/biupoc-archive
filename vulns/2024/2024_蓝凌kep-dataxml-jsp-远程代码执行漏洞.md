@@ -3,6 +3,7 @@ title: 蓝凌KEP dataxml.jsp 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 蓝凌
 product: 蓝凌KEP
 published: '2024-07-24'
 poc: Not yet public

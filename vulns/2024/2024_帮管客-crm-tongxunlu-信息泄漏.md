@@ -3,6 +3,7 @@ title: 帮管客-CRM-tongxunlu-信息泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 帮管客CRM
 published: '2024-03-16'
 poc: Not yet public

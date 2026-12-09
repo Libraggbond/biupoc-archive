@@ -3,6 +3,7 @@ title: Itechscripts School Management Software 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: itechscripts school management software
 published: '2025-01-28'
 poc: Not yet public

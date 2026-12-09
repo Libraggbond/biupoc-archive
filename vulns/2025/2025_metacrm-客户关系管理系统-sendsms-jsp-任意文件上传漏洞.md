@@ -3,6 +3,7 @@ title: MetaCRM 客户关系管理系统 sendsms.jsp 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: MetaCRM客户关系管理系统
 published: '2025-06-27 16:14:36'
 poc: Not yet public

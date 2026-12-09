@@ -3,6 +3,7 @@ title: Car Rental Management System多个SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: car_rental_management_system_project
 product: Car Rental Management System
 published: '2024-02-22'
 poc: Not yet public

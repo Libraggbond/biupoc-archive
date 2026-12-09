@@ -3,6 +3,7 @@ title: OpenClaw Gateway 存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: OpenClaw Gateway
 published: '2026-02-03'
 poc: Not yet public

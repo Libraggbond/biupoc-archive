@@ -3,6 +3,7 @@ title: 视群电商管理系统classlabel.html处存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 视群电商管理系统
 published: '2023-09-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 北京信安世纪科技有限公司应用安全网关webui_utils接口�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 北京信安世纪科技有限公司 应用安全网关
 published: '2024-07-23'
 poc: Not yet public

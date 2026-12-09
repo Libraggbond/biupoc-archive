@@ -3,6 +3,7 @@ title: 'bitbucket-public-repository: Atlassian Bitbucket Public Repository Expos
 cve: ''
 severity: 低危
 type: ''
+vendor: atlassian
 product: Atlassian Bitbucket
 published: '2025-08-01'
 poc: Public

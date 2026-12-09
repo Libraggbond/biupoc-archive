@@ -3,6 +3,7 @@ title: NetMizer 日志管理系统存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: NetMizer
 published: '2023-10-10'
 poc: Not yet public

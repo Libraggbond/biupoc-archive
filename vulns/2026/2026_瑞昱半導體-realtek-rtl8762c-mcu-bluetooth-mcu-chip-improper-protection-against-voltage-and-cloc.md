@@ -5,6 +5,7 @@ title: '瑞昱半導體｜Realtek RTL8762C MCU (Bluetooth/MCU Chip) - Improper P
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-11-26'
 poc: Not yet public

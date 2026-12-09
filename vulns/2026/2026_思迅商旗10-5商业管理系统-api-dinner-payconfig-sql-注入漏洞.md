@@ -3,6 +3,7 @@ title: 思迅商旗10.5商业管理系统 /api/Dinner/PayConfig SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 思迅商旗10.5商业管理系统
 published: '2026-01-23'
 poc: Public

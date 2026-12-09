@@ -3,6 +3,7 @@ title: jeeplus-vue快速开发平台 /download 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: jeeplus
 product: JeePlus
 published: '2024-10-16'
 poc: Not yet public

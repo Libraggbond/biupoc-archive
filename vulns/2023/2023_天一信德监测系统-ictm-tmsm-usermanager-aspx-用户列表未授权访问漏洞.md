@@ -3,6 +3,7 @@ title: 天一信德监测系统 ICTM_TMSM_UserManager.aspx 用户列表未授权
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 天一信德监测系统
 published: '2023-07-25'
 poc: Not yet public

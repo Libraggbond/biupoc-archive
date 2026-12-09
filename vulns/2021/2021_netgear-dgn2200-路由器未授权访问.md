@@ -3,6 +3,7 @@ title: netgear DGN2200 路由器未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: netgear
 product: netgear DGN2200
 published: '2021-12-20'
 poc: Not yet public

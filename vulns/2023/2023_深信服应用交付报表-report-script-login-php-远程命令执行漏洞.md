@@ -3,6 +3,7 @@ title: 深信服应用交付报表 /report/script/login.php 远程命令执行�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 深信服
 product: 深信服
 published: '2023-08-31 16:28:14'
 poc: Not yet public

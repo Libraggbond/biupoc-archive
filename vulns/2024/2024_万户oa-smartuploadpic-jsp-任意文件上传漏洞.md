@@ -3,6 +3,7 @@ title: 万户OA smartUploadPic.jsp 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 万户
 product: 万户OA
 published: '2024-05-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PostgreSQL JDBC SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: postgresql
 product: PostgreSQL
 published: '2024-02-22'
 poc: Not yet public

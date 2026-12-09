@@ -3,6 +3,7 @@ title: 达梦企业管理器 /dem/dem/imp_exp 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 达梦企业管理器
 published: '2025-03-10'
 poc: Not yet public

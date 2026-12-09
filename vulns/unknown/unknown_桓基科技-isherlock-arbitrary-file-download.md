@@ -3,6 +3,7 @@ title: 桓基科技 iSherlock - Arbitrary File Download
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 桓基科技iSherlock
 published: ''
 poc: Not yet public

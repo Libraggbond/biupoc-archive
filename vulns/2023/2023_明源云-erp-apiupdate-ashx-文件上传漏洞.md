@@ -3,6 +3,7 @@ title: 明源云 ERP ApiUpdate.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 明源云
 product: 明源云ERP
 published: '2023-08-12'
 poc: Not yet public

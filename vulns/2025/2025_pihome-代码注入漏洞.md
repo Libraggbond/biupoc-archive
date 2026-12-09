@@ -3,6 +3,7 @@ title: PiHome 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: PiHome
 published: '2025-03-02'
 poc: Not yet public

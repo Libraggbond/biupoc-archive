@@ -3,6 +3,7 @@ title: 心理云CT系统 /DataSyncManage/DataSync/GetGridJson 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 心理云CT系统
 published: '2026-05-29'
 poc: Not yet public

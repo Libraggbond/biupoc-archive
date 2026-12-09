@@ -3,6 +3,7 @@ title: 用友U8 KeyWordReportQuery SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 用友
 product: 用友U8+
 published: '2024-05-31'
 poc: Not yet public

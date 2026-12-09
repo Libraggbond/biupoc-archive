@@ -3,6 +3,7 @@ title: Apache SkyWalking基于log4J组件的远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: Apache SkyWalking
 published: '2021-12-22'
 poc: Not yet public

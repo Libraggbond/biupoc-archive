@@ -3,6 +3,7 @@ title: 'exposed-bitkeeper: BitKeeper Configuration - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: BitKeeper
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'unauth-akhq-dashboard: AKHQ Dashboard - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AKHQ Dashboard
 published: '2025-12-02'
 poc: Public

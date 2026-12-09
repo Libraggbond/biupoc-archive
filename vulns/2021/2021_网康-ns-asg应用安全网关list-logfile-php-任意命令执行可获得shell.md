@@ -3,6 +3,7 @@ title: 网康 NS-ASG应用安全网关list_logfile.php-任意命令执行可获�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 网康
 product: 网康NS-ASG
 published: '2021-01-19'
 poc: Not yet public

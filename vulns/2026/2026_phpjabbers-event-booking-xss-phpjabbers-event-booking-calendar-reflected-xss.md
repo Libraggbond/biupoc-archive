@@ -3,6 +3,7 @@ title: 'phpjabbers-event-booking-xss: PHPJabbers Event Booking Calendar - Reflec
 cve: ''
 severity: 中危
 type: ''
+vendor: phpjabbers
 product: php jabbers event booking
 published: '2026-05-19'
 poc: Public

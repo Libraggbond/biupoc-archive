@@ -3,6 +3,7 @@ title: 方维众筹商业系统 leader_moban 参数存在任意文件下载漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 方维众筹商业系统
 published: '2023-03-21'
 poc: Not yet public

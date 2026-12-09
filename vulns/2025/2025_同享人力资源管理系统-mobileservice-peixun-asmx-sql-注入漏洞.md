@@ -3,6 +3,7 @@ title: 同享人力资源管理系统 /MobileService/PeiXun.asmx SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: ''
 product: 同享人力资源管理系统
 published: '2025-11-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 天融信WEB应用安全网关 /wafconfig.db 路径存在敏感信息泄�
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 天融信
 product: 天融信WEB应用安全网关
 published: '2023-03-22'
 poc: Not yet public

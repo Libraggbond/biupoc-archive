@@ -3,6 +3,7 @@ title: 'kingdee-erp-rce: Kingdee OA Yunxingkong kdsvc - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 金蝶
 product: kingdee-erp-rce
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'feiqi-fe-showimageservlet-fileread: 飞企互联 FE业务协作平台 Sh
 cve: ''
 severity: 高危
 type: ''
+vendor: 飞企互联
 product: 飞企互联FE业务协作平台ShowImageServlet
 published: '2025-08-01'
 poc: Public

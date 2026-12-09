@@ -3,6 +3,7 @@ title: 'backdoored-zte: ZTE Router Panel - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: 中兴
 product: ZTE Router Panel
 published: '2025-08-01'
 poc: Public

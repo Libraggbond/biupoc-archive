@@ -3,6 +3,7 @@ title: WatchGuard Fireware OS 越界写入漏洞 可导致远程代码执行
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: WatchGuard Fireware OS
 published: '2025-11-06'
 poc: Not yet public

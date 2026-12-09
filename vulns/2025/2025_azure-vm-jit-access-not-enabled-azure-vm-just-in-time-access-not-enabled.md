@@ -3,6 +3,7 @@ title: 'azure-vm-jit-access-not-enabled: Azure VM Just-In-Time Access Not Enable
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure VM
 published: '2025-08-01'
 poc: Public

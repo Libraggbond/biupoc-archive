@@ -3,6 +3,7 @@ title: 锐捷EG易网关 timeout.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 锐捷
 product: 锐捷EG易网关
 published: '2024-05-07'
 poc: Not yet public

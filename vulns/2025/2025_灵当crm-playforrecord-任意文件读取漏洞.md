@@ -3,6 +3,7 @@ title: 灵当CRM Playforrecord 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 灵当
 product: 灵当Playforrecord
 published: '2025-05-13'
 poc: Not yet public

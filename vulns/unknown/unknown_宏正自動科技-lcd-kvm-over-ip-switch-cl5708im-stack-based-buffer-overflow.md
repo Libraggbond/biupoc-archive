@@ -3,6 +3,7 @@ title: 宏正自動科技 LCD KVM over IP Switch CL5708IM - Stack-based Buffer O
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 宏正自動科技LCD KVM over IP Switch CL5708IM
 published: ''
 poc: Not yet public

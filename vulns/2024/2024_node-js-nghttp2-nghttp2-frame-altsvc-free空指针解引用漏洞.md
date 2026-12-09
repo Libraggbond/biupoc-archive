@@ -3,6 +3,7 @@ title: Node.js nghttp2 nghttp2_frame_altsvc_free空指针解引用漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: HTTP
 published: '2024-03-21'
 poc: Not yet public

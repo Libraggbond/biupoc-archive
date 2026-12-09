@@ -3,6 +3,7 @@ title: 'private-key: Private Key Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: private-key
 published: '2025-08-01'
 poc: Public

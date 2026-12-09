@@ -3,6 +3,7 @@ title: Chinabugotech Hutool 代码注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Chinabugotech Hutool
 published: '2025-09-30'
 poc: Not yet public

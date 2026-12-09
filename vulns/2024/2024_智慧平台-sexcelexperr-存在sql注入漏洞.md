@@ -3,6 +3,7 @@ title: 智慧平台 SExcelExpErr 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智慧平台
 published: '2024-10-29'
 poc: Not yet public

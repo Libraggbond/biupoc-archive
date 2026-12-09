@@ -3,6 +3,7 @@ title: PHPGurukul Online Shopping Portal 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: SHOP++
 published: '2024-11-05'
 poc: Not yet public

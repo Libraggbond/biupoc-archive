@@ -3,6 +3,7 @@ title: 青龙面板 /open/user/init 登录绕过
 cve: ''
 severity: 严重
 type: 鉴权绕过
+vendor: ''
 product: 青龙面板
 published: '2026-02-27'
 poc: Not yet public

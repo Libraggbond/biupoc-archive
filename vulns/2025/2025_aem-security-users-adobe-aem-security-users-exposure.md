@@ -3,6 +3,7 @@ title: 'aem-security-users: Adobe AEM Security Users Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: Adobe AEM
 published: '2025-08-01'
 poc: Public

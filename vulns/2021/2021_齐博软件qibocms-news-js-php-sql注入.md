@@ -3,6 +3,7 @@ title: 齐博软件qibocms /news/js.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: qibocms
 published: '2021-01-19'
 poc: Not yet public

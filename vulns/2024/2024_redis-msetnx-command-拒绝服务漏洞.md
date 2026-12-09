@@ -3,6 +3,7 @@ title: Redis MSETNX command 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: redis
 product: Redis
 published: '2024-02-07'
 poc: Not yet public

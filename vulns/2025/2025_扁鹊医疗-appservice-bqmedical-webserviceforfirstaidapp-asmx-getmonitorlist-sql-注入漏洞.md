@@ -3,6 +3,7 @@ title: 扁鹊医疗 /AppService/BQMedical/WebServiceForFirstaidApp.asmx/GetMonit
 cve: ''
 severity: 高危
 type: SQL注入,AI,HW-2025
+vendor: ''
 product: 扁鹊医疗
 published: '2025-07-07'
 poc: Not yet public

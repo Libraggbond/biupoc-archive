@@ -3,6 +3,7 @@ title: Apache ActiveMQ Artemis 控制台 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令爆破
+vendor: apache
 product: activemq_artemis
 published: '2025-10-14'
 poc: Not yet public

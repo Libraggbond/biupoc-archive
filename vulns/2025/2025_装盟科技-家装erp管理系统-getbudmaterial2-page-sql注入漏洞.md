@@ -3,6 +3,7 @@ title: 装盟科技-家装ERP管理系统 getBudMaterial2_page SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 装盟科技-家装ERP管理系统
 published: '2025-04-18'
 poc: Not yet public

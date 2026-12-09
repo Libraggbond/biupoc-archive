@@ -3,6 +3,7 @@ title: 'huace-handler-filedownload: 华测监测预警系统任意文件下载'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: huace
 published: '2025-08-01'
 poc: Public

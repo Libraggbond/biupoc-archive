@@ -3,6 +3,7 @@ title: 'ftp-anonymous-check: Anonymous FTP Disabled Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ftp anonymous check
 published: '2025-08-01'
 poc: Public

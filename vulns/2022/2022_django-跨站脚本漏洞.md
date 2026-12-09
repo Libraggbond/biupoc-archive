@@ -3,6 +3,7 @@ title: Django 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: djangoproject
 product: Django
 published: '2022-07-29'
 poc: Not yet public

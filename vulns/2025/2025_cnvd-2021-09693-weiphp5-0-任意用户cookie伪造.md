@@ -3,6 +3,7 @@ title: 'CNVD-2021-09693: WeiPHP5.0 任意用户Cookie伪造'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WeiPHP5.0
 published: '2025-08-01'
 poc: Public

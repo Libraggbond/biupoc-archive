@@ -3,6 +3,7 @@ title: 'wp-ajax-search-lite-fpd: WordPress Ajax Search Lite - Full Path Disclosu
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Ajax Search Lite
 published: '2026-01-16'
 poc: Public

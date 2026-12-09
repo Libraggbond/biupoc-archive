@@ -3,6 +3,7 @@ title: 海康威视流媒体管理服务器 /downFile.php 任意文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 海康威视
 product: 海康威视
 published: '2021-07-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Siemens Location Intelligence Perpetual 密钥硬编码漏洞
 cve: ''
 severity: 高危
 type: 密码学问题
+vendor: ''
 product: Siemens Location Intelligence Perpetual
 published: '2024-02-14'
 poc: Not yet public

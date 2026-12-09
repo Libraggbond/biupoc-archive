@@ -3,6 +3,7 @@ title: 'groupoffice-lfi: Groupoffice 3.4.21 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Groupoffice
 published: '2025-08-01'
 poc: Public

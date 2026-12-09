@@ -3,6 +3,7 @@ title: 'prestashop-apmarketplace-sqli: PrestaShop Ap Marketplace - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PrestaShop Ap Marketplace
 published: '2025-08-01'
 poc: Public

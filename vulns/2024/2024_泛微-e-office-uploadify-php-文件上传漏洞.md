@@ -3,6 +3,7 @@ title: 泛微-e-office uploadify.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 两高一弱,文件上传
+vendor: 泛微
 product: 泛微e office
 published: '2024-09-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 信呼OA nickName 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 信呼OA
 published: '2024-08-03'
 poc: Not yet public

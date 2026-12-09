@@ -3,6 +3,7 @@ title: 'imageresizer-debug-exposure: ImageResizer Debug - Information Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ImageResizer
 published: '2026-01-08'
 poc: Public

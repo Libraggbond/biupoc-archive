@@ -3,6 +3,7 @@ title: 3C科技环境自动监测监控系统 /ajax/sys/LogService.ashx 文件�
 cve: ''
 severity: 中危
 type: 文件读取,HW-2024
+vendor: ''
 product: 3C科技环境自动监测监控系统
 published: '2024-08-08'
 poc: Public

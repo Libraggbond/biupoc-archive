@@ -3,6 +3,7 @@ title: 深信服SSL VPN远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 深信服
 product: ssl
 published: '2021-04-28'
 poc: Not yet public

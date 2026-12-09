@@ -3,6 +3,7 @@ title: 'azure-postgresql-geo-backup-disabled: Azure PostgreSQL Geo-Redundant Bac
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: Azure PostgreSQL
 published: '2025-08-01'
 poc: Public

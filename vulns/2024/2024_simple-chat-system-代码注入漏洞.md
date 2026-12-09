@@ -3,6 +3,7 @@ title: Simple Chat System 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Simple Chat System
 published: '2024-12-31'
 poc: Not yet public

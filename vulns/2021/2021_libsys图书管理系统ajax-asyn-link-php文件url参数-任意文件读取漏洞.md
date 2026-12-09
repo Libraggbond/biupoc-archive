@@ -3,6 +3,7 @@ title: libsys图书管理系统ajax_asyn_link.php文件url参数-任意文件读
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: libsys图书管理系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ilevia EVE X1 Server存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Ilevia EVE X1 Server
 published: '2025-08-06'
 poc: Not yet public

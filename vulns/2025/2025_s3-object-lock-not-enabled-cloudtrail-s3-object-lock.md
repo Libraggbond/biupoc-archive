@@ -3,6 +3,7 @@ title: 's3-object-lock-not-enabled: CloudTrail S3 Object Lock'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CloudTrail S3 Object Lock
 published: '2025-08-01'
 poc: Public

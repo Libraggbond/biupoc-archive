@@ -3,6 +3,7 @@ title: Alien ALR-F800 cmd.php 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Alien ALR-F800
 published: '2024-08-14'
 poc: Not yet public

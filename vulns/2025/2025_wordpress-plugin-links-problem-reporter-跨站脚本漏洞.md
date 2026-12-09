@@ -3,6 +3,7 @@ title: WordPress plugin Links/Problem Reporter 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Links Problem Reporter
 published: '2025-01-18'
 poc: Not yet public

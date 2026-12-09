@@ -3,6 +3,7 @@ title: 美特CRM存在druid未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: 美特
 product: 美特CRM
 published: '2025-07-03'
 poc: Not yet public

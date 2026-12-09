@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统 GetExcellTemperature SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-07-19'
 poc: Not yet public

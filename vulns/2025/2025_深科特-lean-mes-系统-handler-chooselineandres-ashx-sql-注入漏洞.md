@@ -3,6 +3,7 @@ title: 深科特 LEAN MES 系统 /Handler/ChooseLineAndRes.ashx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 深科特
 product: 深科特LEAN MES系统
 published: '2025-08-21'
 poc: Not yet public

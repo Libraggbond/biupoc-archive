@@ -3,6 +3,7 @@ title: 用友NC /portal/pt/psnImage/download SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: 用友
 product: 用友NC
 published: '2026-02-06'
 poc: Public

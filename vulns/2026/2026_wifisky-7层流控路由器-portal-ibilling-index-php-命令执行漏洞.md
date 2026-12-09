@@ -3,6 +3,7 @@ title: WIFISKY 7层流控路由器 /portal/ibilling/index.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: WIFISKY
 published: '2026-06-05'
 poc: Not yet public

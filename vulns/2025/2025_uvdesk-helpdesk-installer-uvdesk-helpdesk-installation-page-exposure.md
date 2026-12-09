@@ -3,6 +3,7 @@ title: 'uvdesk-helpdesk-installer: UVDesk Helpdesk Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: UVDesk Helpdesk Installer
 published: '2025-08-01'
 poc: Public

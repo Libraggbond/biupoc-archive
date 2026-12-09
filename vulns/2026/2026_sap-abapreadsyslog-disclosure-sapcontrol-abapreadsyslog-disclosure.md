@@ -3,6 +3,7 @@ title: 'sap-abapreadsyslog-disclosure: SAPControl ABAPReadSyslog - Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SAPControl ABAPReadSyslog
 published: '2026-02-24'
 poc: Public

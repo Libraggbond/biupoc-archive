@@ -3,6 +3,7 @@ title: 用友UFIDA-NC 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 用友
 product: UFIDA NC
 published: '2023-09-05'
 poc: Not yet public

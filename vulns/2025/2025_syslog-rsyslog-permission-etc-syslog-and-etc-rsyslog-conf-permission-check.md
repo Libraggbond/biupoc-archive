@@ -3,6 +3,7 @@ title: 'syslog-rsyslog-permission: /etc/syslog and /etc/rsyslog.conf Permission 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: syslogrsyslog
 published: '2025-08-01'
 poc: Public

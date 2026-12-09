@@ -3,6 +3,7 @@ title: 'springboot-jolokia: Detects Springboot Jolokia Actuator'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot jolokia
 published: '2025-08-01'
 poc: Public

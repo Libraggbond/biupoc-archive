@@ -3,6 +3,7 @@ title: 台灣數位學習科技 ee-class - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 台灣數位學習科技ee-class
 published: ''
 poc: Not yet public

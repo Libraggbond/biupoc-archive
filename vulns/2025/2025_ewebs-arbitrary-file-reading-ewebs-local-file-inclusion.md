@@ -3,6 +3,7 @@ title: 'ewebs-arbitrary-file-reading: EWEBS - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ewebs
 published: '2025-08-01'
 poc: Public

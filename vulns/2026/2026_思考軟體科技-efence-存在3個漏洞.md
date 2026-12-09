@@ -3,6 +3,7 @@ title: 思考軟體科技｜EFence - 存在3個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 思考軟體科技EFence
 published: '2026-08-26'
 poc: Not yet public

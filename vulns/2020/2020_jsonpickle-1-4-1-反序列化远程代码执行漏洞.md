@@ -3,6 +3,7 @@ title: Jsonpickle <=1.4.1 反序列化远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: JSON
 published: '2020-12-18'
 poc: Not yet public

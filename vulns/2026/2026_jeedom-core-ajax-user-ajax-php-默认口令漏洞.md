@@ -3,6 +3,7 @@ title: Jeedom /core/ajax/user.ajax.php 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: jeedom
 product: Jeedom
 published: '2026-03-09'
 poc: Public

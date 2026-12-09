@@ -3,6 +3,7 @@ title: 用友-移动系统管理 initlocationdata SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友移动系统管理
 published: '2023-10-24'
 poc: Not yet public

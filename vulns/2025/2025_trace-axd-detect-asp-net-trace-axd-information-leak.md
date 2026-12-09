@@ -3,6 +3,7 @@ title: 'trace-axd-detect: ASP.NET Trace.AXD Information Leak'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ASP.NET
 published: '2025-08-01'
 poc: Public

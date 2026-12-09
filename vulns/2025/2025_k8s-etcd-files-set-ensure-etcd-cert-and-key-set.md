@@ -3,6 +3,7 @@ title: 'k8s-etcd-files-set: Ensure etcd cert and key set'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s-etcd
 published: '2025-08-01'
 poc: Public

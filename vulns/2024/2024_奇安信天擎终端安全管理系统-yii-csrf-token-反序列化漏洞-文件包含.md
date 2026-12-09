@@ -3,6 +3,7 @@ title: 奇安信天擎终端安全管理系统 YII_CSRF_TOKEN 反序列化漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 奇安信
 product: 奇安信天擎终端安全管理系统
 published: '2024-01-18'
 poc: Not yet public

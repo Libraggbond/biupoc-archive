@@ -3,6 +3,7 @@ title: 'iam-expired-ssl: Remove Expired SSL/TLS Certificates in AWS IAM'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AWS IAM
 published: '2025-08-01'
 poc: Public

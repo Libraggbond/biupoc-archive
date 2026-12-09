@@ -3,6 +3,7 @@ title: Laravel Framework 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: laravel
 product: Laravel
 published: '2020-03-26'
 poc: Not yet public

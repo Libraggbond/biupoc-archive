@@ -3,6 +3,7 @@ title: Microsoft Internet Explorer Link属性远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: microsoft
 product: Microsoft Internet Explorer
 published: '2011-06-17'
 poc: Not yet public

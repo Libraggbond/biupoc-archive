@@ -3,6 +3,7 @@ title: Panalog 日志系统 /mailcious_down_fornode.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Panalog
 published: '2023-09-04 17:35:38'
 poc: Not yet public

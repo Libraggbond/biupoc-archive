@@ -3,6 +3,7 @@ title: 'huace-mews-config-xml-infoleak: 华测监测预警系统 config.xml 信�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 华测监测预警系统
 published: '2025-08-01'
 poc: Public

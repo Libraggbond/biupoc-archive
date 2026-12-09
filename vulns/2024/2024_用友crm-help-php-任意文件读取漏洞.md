@@ -3,6 +3,7 @@ title: 用友crm-help.php-任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 用友
 product: yonyou crm
 published: '2024-08-13'
 poc: Not yet public

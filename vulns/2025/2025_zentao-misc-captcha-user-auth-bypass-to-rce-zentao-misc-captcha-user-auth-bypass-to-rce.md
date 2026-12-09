@@ -3,6 +3,7 @@ title: 'zentao-misc-captcha-user-auth-bypass-to-rce: zentao misc-captcha-user au
 cve: ''
 severity: 高危
 type: ''
+vendor: 禅道
 product: zentao
 published: '2025-08-01'
 poc: Public

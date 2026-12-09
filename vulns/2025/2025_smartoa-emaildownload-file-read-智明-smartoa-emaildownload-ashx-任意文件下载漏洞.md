@@ -3,6 +3,7 @@ title: 'smartoa-emaildownload-file-read: 智明 SmartOA EmailDownload.ashx 任�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 智明SmartOA
 published: '2025-08-01'
 poc: Public

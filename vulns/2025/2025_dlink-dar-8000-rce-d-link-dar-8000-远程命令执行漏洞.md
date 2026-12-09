@@ -3,6 +3,7 @@ title: 'dlink-dar-8000-rce: D-Link DAR-8000 远程命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: dlink-dar-8000-rce
 published: '2025-08-01'
 poc: Public

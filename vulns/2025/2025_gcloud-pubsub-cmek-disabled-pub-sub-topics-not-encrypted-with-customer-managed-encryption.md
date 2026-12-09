@@ -3,6 +3,7 @@ title: 'gcloud-pubsub-cmek-disabled: Pub/Sub Topics Not Encrypted with Customer-
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

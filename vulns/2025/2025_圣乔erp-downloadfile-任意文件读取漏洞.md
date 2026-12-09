@@ -3,6 +3,7 @@ title: 圣乔ERP downloadFile 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 圣乔ERP
 published: '2025-01-02'
 poc: Not yet public

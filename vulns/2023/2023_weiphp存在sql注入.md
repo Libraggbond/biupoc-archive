@@ -3,6 +3,7 @@ title: Weiphp存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2023-11-08'
 poc: Not yet public

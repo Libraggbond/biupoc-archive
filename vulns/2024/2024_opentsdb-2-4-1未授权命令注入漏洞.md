@@ -3,6 +3,7 @@ title: OpenTSDB 2.4.1未授权命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: opentsdb
 product: OpenTSDB
 published: '2024-02-07'
 poc: Not yet public

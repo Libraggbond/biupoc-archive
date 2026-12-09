@@ -3,6 +3,7 @@ title: PowerPMS /APPAccount/APPGetUser 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: PowerPMS
 published: '2024-06-28'
 poc: Not yet public

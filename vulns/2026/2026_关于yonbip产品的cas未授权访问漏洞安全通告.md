@@ -3,6 +3,7 @@ title: 关于YonBIP产品的cas未授权访问漏洞安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-01'
 poc: Not yet public

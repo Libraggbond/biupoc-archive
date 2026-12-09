@@ -3,6 +3,7 @@ title: 用友NC IMsgCenterWebService 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱2025
+vendor: 用友
 product: 用友NC IMsgCenterWebService
 published: '2025-09-05'
 poc: Public

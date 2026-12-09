@@ -3,6 +3,7 @@ title: 泛微e-office /webservice/upload.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,AI,两高一弱
+vendor: 泛微
 product: 泛微e_office
 published: '2025-04-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: HP Business Service Management远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: HP Business Service Management
 published: '2012-05-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'db-xml-file: db.xml File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: db-xml-file
 published: '2025-08-01'
 poc: Public

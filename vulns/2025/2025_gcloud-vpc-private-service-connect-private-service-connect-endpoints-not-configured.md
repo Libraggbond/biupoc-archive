@@ -3,6 +3,7 @@ title: 'gcloud-vpc-private-service-connect: Private Service Connect Endpoints No
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud vpc private service connect
 published: '2025-08-01'
 poc: Public

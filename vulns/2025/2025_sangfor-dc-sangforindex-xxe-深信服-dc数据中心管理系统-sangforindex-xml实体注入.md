@@ -3,6 +3,7 @@ title: 'sangfor-dc-sangforindex-xxe: 深信服 DC数据中心管理系统 sangfo
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: 深信服DC数据中心管理系统
 published: '2025-08-01'
 poc: Public

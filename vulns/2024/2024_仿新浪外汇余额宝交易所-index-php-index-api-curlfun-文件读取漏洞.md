@@ -3,6 +3,7 @@ title: 仿新浪外汇余额宝交易所 /index.php/index/Api/curlfun 文件读�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 仿新浪外汇余额宝交易所
 published: '2024-09-20'
 poc: Not yet public

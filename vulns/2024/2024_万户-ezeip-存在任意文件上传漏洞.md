@@ -3,6 +3,7 @@ title: 万户-ezEIP 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 万户
 product: 万户ezEIP
 published: '2024-05-27'
 poc: Not yet public

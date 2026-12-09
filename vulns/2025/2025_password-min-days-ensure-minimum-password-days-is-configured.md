@@ -3,6 +3,7 @@ title: 'password-min-days: Ensure Minimum Password Days is Configured'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: password-min-days
 published: '2025-08-01'
 poc: Public

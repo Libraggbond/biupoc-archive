@@ -3,6 +3,7 @@ title: 'cacti-guest-access-enabled: Cacti - Guest User Access Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: cacti
 product: Cacti
 published: '2026-01-27'
 poc: Public

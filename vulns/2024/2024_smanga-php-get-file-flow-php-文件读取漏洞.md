@@ -3,6 +3,7 @@ title: smanga /php/get-file-flow.php 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: lkw199711
 product: smanga
 published: '2024-11-01'
 poc: Not yet public

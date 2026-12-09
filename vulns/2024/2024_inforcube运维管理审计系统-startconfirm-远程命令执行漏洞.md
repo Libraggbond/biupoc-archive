@@ -3,6 +3,7 @@ title: InforCube运维管理审计系统 StartConfirm 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: InforCube
 published: '2024-12-16 18:28:40'
 poc: Public

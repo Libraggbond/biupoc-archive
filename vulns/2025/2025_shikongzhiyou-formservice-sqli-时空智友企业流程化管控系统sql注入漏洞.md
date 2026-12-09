@@ -3,6 +3,7 @@ title: 'shikongzhiyou-formservice-sqli: 时空智友企业流程化管控系统S
 cve: ''
 severity: 高危
 type: ''
+vendor: 时空智友
 product: shikongzhiyou formservice sqli
 published: '2025-08-01'
 poc: Public

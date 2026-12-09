@@ -3,6 +3,7 @@ title: Sapido多款路由器命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Sapido
 published: '2021-06-28'
 poc: Not yet public

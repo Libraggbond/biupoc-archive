@@ -3,6 +3,7 @@ title: VMware vCenter Server Appliance 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: vmware
 product: VMware vCenter Server
 published: '2013-05-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Western Digital My Cloud NAS chk_vv_sharename.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: ''
 product: Western Digital My Cloud NAS
 published: '2025-06-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Jenkins Git Plugin 4.11.3未授权访问漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: jenkins
 product: Jenkins
 published: '2024-02-22'
 poc: Not yet public

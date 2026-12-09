@@ -3,6 +3,7 @@ title: APSystems ECU-R set_timezone 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: APSystems ECU-R
 published: '2024-02-29'
 poc: Not yet public

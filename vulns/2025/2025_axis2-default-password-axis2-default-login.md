@@ -3,6 +3,7 @@ title: 'axis2-default-password: Axis2 Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: axis2
 published: '2025-09-01'
 poc: Not yet public

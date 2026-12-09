@@ -3,6 +3,7 @@ title: 'tidb-unauth: TiDB - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: TiDB
 published: '2025-09-01'
 poc: Public

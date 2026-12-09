@@ -3,6 +3,7 @@ title: 万户ezoffice协同办公平台SignatureEditFrm存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户ezOFFICE
 published: '2024-10-27'
 poc: Public

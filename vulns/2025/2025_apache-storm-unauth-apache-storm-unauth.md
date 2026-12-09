@@ -3,6 +3,7 @@ title: 'apache-storm-unauth: Apache Storm Unauth'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Storm
 published: '2025-08-01'
 poc: Public

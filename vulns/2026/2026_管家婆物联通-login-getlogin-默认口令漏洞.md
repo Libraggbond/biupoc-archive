@@ -3,6 +3,7 @@ title: 管家婆物联通 /Login/getLogin 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: 管家婆物联通
 published: '2026-06-18'
 poc: Not yet public

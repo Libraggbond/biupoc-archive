@@ -3,6 +3,7 @@ title: 'openvpn-monitor-disclosure: OpenVPN Monitor Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: OpenVPN Monitor
 published: '2025-08-01'
 poc: Public

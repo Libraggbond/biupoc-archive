@@ -3,6 +3,7 @@ title: 'wp-easy-google-fonts-log-disclosure: WordPress Easy Google Fonts - Error
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Easy Google Fonts
 published: '2025-12-12'
 poc: Public

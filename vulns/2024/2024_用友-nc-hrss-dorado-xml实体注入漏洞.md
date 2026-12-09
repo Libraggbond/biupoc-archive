@@ -3,6 +3,7 @@ title: 用友 NC /hrss/dorado XML实体注入漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友NC
 published: '2024-05-09'
 poc: Not yet public

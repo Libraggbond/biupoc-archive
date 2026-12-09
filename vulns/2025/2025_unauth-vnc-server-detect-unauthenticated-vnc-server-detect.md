@@ -3,6 +3,7 @@ title: 'unauth-vnc-server-detect: Unauthenticated VNC Server - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: VNC Server
 published: '2025-08-01'
 poc: Public

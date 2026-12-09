@@ -3,6 +3,7 @@ title: 中科网威下一代防火墙控制系统 /view/DBManage/Backup_Server_c
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 中科网威下一代防火墙控制系统
 published: '2024-10-25'
 poc: Not yet public

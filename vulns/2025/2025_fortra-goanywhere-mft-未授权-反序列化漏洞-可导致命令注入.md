@@ -3,6 +3,7 @@ title: Fortra GoAnywhere MFT 未授权 反序列化漏洞 可导致命令注入
 cve: ''
 severity: 严重
 type: ''
+vendor: fortra
 product: Fortra GoAnywhere MFT
 published: '2025-09-25'
 poc: Not yet public

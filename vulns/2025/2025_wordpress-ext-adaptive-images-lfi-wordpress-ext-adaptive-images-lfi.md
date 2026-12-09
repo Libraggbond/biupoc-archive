@@ -3,6 +3,7 @@ title: 'wordpress-ext-adaptive-images-lfi: Wordpress Ext Adaptive Images lfi'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: wordpress ext adaptive images
 published: '2025-09-01'
 poc: Not yet public

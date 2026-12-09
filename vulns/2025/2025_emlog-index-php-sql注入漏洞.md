@@ -3,6 +3,7 @@ title: emlog index.php sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Emlog
 published: '2025-04-03'
 poc: Not yet public

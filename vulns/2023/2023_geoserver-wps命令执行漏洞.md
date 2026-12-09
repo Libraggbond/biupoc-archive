@@ -3,6 +3,7 @@ title: geoserver wps命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: geoserver
 product: GeoServer
 published: '2023-09-13'
 poc: Not yet public

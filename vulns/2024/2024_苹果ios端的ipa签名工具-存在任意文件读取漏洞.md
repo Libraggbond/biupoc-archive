@@ -3,6 +3,7 @@ title: 苹果IOS端的IPA签名工具 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取,SSRF
+vendor: apple
 product: 苹果IOS IPA签名工具
 published: '2024-09-23'
 poc: Not yet public

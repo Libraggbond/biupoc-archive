@@ -3,6 +3,7 @@ title: 'next-js-config-file: Next JS Config - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Next JS Config
 published: '2025-08-01'
 poc: Public

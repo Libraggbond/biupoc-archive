@@ -3,6 +3,7 @@ title: 聚恒中台系统 data.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 聚恒中台系统
 published: '2024-07-27'
 poc: Not yet public

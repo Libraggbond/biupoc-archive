@@ -3,6 +3,7 @@ title: 'stripe-api-key: Stripe API Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: stripe-api-key
 published: '2025-08-01'
 poc: Public

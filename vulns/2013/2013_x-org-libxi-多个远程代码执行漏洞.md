@@ -3,6 +3,7 @@ title: X.Org libXi 多个远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 缓冲区溢出
+vendor: ''
 product: X.Org libXi
 published: '2013-06-16'
 poc: Not yet public

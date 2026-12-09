@@ -3,6 +3,7 @@ title: WordPress plugin Formidable Form Builder 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: wordpress
 product: formidable_form_builder
 published: '2024-10-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Nocodb服务端请求伪造漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: nocodb
 product: NocoDB
 published: '2024-02-22'
 poc: Not yet public

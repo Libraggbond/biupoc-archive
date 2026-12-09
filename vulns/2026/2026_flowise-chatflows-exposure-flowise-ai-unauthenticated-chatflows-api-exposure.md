@@ -3,7 +3,8 @@ title: 'flowise-chatflows-exposure: Flowise AI - Unauthenticated Chatflows API E
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: flowiseai
+product: flowise
 published: '2026-09-17'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：flowise
 - **收录日期**：2026-09-17
 - **PoC 状态**：Public
 

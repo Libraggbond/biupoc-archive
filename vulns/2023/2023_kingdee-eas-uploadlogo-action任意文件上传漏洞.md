@@ -3,6 +3,7 @@ title: Kingdee-EAS uploadLogo.action任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 金蝶
 product: Kingdee EAS
 published: '2023-06-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'pollbot-redirect: Mozilla Pollbot - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Mozilla Pollbot
 published: '2025-08-01'
 poc: Public

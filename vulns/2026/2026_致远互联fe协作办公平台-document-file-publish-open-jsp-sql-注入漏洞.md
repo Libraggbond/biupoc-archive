@@ -3,6 +3,7 @@ title: 致远互联FE协作办公平台 /document/file_publish_open.jsp SQL 注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 致远
 product: 致远互联
 published: '2026-06-05'
 poc: Not yet public

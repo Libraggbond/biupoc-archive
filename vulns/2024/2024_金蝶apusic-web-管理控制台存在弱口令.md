@@ -3,6 +3,7 @@ title: 金蝶Apusic Web 管理控制台存在弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 金蝶
 product: 金蝶天燕Apusic应用服务器
 published: '2024-04-23'
 poc: Not yet public

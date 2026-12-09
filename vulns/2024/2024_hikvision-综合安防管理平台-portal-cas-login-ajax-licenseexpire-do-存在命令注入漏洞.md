@@ -3,6 +3,7 @@ title: Hikvision 综合安防管理平台 /portal/cas/login/ajax/licenseExpire.d
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: hikvision
 product: Hikvision
 published: '2024-07-31'
 poc: Not yet public

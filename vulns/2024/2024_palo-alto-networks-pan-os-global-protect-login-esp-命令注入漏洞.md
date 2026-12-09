@@ -3,6 +3,7 @@ title: Palo Alto Networks PAN-OS /global-protect/login.esp 命令注入漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: palo alto
 product: Palo Alto Networks
 published: '2024-04-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 大蚂蚁 (BigAnt) 即时通讯系统 upload_file 任意文件上传漏�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 大蚂蚁BigAnt即时通讯系统
 published: '2026-02-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'canny-takeover: Canny Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Canny Takeover
 published: '2025-08-01'
 poc: Public

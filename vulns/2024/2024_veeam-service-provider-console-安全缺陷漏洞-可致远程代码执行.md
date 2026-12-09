@@ -3,6 +3,7 @@ title: Veeam Service Provider Console 安全缺陷漏洞 可致远程代码执�
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Veeam Service Provider Console
 published: '2024-12-04'
 poc: Not yet public

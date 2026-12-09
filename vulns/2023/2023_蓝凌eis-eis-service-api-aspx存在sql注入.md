@@ -3,6 +3,7 @@ title: 蓝凌EIS /EIS/service/api.aspx存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2023-10-30'
 poc: Not yet public

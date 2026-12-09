@@ -3,6 +3,7 @@ title: 用友-移动系统管理平台 uploadApk.do 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友
 published: '2023-08-09'
 poc: Not yet public

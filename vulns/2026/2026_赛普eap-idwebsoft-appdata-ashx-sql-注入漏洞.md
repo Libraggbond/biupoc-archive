@@ -3,6 +3,7 @@ title: 赛普EAP /IDWebSoft/AppData.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 赛普EAP
 published: '2026-01-09'
 poc: Not yet public

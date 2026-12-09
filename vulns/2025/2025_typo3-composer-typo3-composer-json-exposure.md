@@ -3,6 +3,7 @@ title: 'typo3-composer: Typo3 composer.json Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: typo3
 product: typo3 composer
 published: '2025-08-01'
 poc: Public

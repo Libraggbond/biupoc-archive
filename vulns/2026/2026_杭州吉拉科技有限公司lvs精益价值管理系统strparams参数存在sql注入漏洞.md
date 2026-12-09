@@ -3,6 +3,7 @@ title: 杭州吉拉科技有限公司LVS精益价值管理系统strParams参数�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: LVS精益价值管理系统
 published: '2026-06-15'
 poc: Not yet public

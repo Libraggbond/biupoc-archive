@@ -3,6 +3,7 @@ title: Online Mobile Management Store /mobile_store/ SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Online Mobile Management Store
 published: '2024-04-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Fortinet FortiOS等 签名验证不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: fortinet
 product: Fortinet FortiOS
 published: '2025-12-19'
 poc: Not yet public

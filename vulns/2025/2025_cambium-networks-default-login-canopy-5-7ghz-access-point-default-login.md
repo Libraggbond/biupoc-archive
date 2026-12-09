@@ -3,6 +3,7 @@ title: 'cambium-networks-default-login: Canopy 5.7GHz Access Point - Default Log
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Canopy 5.7GHz Access Point
 published: '2025-08-01'
 poc: Public

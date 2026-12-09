@@ -3,6 +3,7 @@ title: Openfire /sipark-log-summary.jsp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: igniterealtime
 product: Openfire
 published: '2009-03-24'
 poc: Not yet public

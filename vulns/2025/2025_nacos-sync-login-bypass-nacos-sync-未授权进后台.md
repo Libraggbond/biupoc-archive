@@ -3,6 +3,7 @@ title: 'nacos-sync-login-bypass: Nacos-Sync 未授权进后台'
 cve: ''
 severity: 高危
 type: ''
+vendor: nacos
 product: nacos-sync
 published: '2025-09-01'
 poc: Not yet public

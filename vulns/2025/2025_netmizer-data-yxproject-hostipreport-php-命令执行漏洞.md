@@ -3,6 +3,7 @@ title: NetMizer /data/yxproject/hostipreport.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: AI,命令执行
+vendor: ''
 product: NetMizer
 published: '2025-04-01'
 poc: Not yet public

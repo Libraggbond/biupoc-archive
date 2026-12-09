@@ -3,6 +3,7 @@ title: 'dwr-index-detect: DWR detect test page detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: DWR
 published: '2025-08-01'
 poc: Public

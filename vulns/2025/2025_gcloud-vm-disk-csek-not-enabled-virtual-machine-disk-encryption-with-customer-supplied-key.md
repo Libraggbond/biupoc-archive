@@ -3,6 +3,7 @@ title: 'gcloud-vm-disk-csek-not-enabled: Virtual Machine Disk Encryption with Cu
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud vm disk csek not enabled
 published: '2025-08-01'
 poc: Public

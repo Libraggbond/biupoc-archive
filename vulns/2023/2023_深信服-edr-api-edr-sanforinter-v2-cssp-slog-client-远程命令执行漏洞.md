@@ -3,6 +3,7 @@ title: 深信服-EDR /api/edr/sanforinter/v2/cssp/slog_client 远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 深信服
 product: 深信服EDR
 published: '2023-07-21'
 poc: Not yet public

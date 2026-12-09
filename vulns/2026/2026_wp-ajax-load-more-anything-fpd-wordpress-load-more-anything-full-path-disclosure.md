@@ -3,6 +3,7 @@ title: 'wp-ajax-load-more-anything-fpd: WordPress Load More Anything - Full Path
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Load More Anything
 published: '2026-01-16'
 poc: Public

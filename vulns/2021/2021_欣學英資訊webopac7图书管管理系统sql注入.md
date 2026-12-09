@@ -3,6 +3,7 @@ title: 欣學英資訊webopac7图书管管理系统SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: webopac7
 published: '2021-12-06'
 poc: Not yet public

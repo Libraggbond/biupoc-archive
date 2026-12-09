@@ -3,6 +3,7 @@ title: 帆软报表 fs_remote_design 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2024-11-28'
 poc: Not yet public

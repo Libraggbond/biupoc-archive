@@ -3,6 +3,7 @@ title: WordPress plugin WP Simple Anchors Links 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WP Simple Anchors Links
 published: '2024-11-02'
 poc: Not yet public

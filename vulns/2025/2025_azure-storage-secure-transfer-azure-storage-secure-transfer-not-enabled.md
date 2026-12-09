@@ -3,6 +3,7 @@ title: 'azure-storage-secure-transfer: Azure Storage Secure Transfer Not Enabled
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Storage Secure Transfer
 published: '2025-08-01'
 poc: Public

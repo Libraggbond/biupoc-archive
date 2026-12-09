@@ -3,6 +3,7 @@ title: 金和OA /c6/Jhsoft.Web.addmenu/AccountSecuityForPhone.aspx/ SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: 金和
 product: 金和OA
 published: '2025-11-03'
 poc: Not yet public

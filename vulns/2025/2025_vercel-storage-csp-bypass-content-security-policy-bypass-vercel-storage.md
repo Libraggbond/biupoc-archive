@@ -3,6 +3,7 @@ title: 'vercel-storage-csp-bypass: Content-Security-Policy Bypass - Vercel Stora
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Vercel Storage
 published: '2025-08-01'
 poc: Public

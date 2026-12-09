@@ -3,6 +3,7 @@ title: 青龙-定时任务管理面板 /open/user/init 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过,热点
+vendor: ''
 product: 青龙
 published: '2026-03-02'
 poc: Public

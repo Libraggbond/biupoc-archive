@@ -3,6 +3,7 @@ title: 'laojiumen-caipiao-rce: 某彩票 任意代码执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 某彩票
 published: '2025-08-01'
 poc: Public

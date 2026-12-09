@@ -3,6 +3,7 @@ title: 'cloudfront-integrated-waf: CloudFront Integrated With WAF'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CloudFront Integrated With WAF
 published: '2025-08-01'
 poc: Public

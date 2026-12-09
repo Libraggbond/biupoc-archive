@@ -3,6 +3,7 @@ title: gongwalker API接口管理工具 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: gongwalker API接口管理工具
 published: '2021-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 易宝OA /api/system/ExecuteSqlForDataSet SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 易宝
 product: 易宝OA
 published: '2024-06-07'
 poc: Not yet public

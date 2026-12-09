@@ -3,6 +3,7 @@ title: HP StorageWorks Modular Smart Array多个固件特权提升漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: HP StorageWorks Modular Smart Array
 published: '2010-12-18'
 poc: Not yet public

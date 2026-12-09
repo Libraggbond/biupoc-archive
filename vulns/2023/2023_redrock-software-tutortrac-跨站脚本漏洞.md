@@ -3,6 +3,7 @@ title: Redrock Software TutorTrac 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Redrock Software TutorTrac
 published: '2023-02-22'
 poc: Not yet public

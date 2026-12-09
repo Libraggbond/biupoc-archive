@@ -3,6 +3,7 @@ title: 天锐股份 绿盾审批系统 /config/importDate.do 存在任意文件�
 cve: ''
 severity: 严重
 type: ''
+vendor: 天锐绿盾
 product: 天锐股份 绿盾审批系统
 published: '2025-11-07'
 poc: Not yet public

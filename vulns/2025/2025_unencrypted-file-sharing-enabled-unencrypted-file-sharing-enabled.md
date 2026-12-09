@@ -3,6 +3,7 @@ title: 'unencrypted-file-sharing-enabled: Unencrypted File Sharing Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Unencrypted File Sharing
 published: '2025-08-01'
 poc: Public

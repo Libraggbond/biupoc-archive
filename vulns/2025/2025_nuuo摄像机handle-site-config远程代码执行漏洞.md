@@ -3,6 +3,7 @@ title: NUUO摄像机handle_site_config远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: NUUO摄像机
 published: '2025-02-21'
 poc: Not yet public

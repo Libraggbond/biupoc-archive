@@ -3,6 +3,7 @@ title: WordPress MailPoet Newsletters插件远程文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: wordpress
 product: WordPress
 published: '2024-07-18'
 poc: Not yet public

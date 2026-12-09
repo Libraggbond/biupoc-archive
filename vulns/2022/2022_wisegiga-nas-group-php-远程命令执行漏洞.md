@@ -3,6 +3,7 @@ title: WiseGiga NAS group.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: WiseGiga NAS
 published: '2022-07-08'
 poc: Not yet public

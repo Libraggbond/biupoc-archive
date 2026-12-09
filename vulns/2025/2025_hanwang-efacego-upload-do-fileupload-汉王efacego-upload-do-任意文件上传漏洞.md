@@ -3,6 +3,7 @@ title: 'hanwang-efacego-upload-do-fileupload: 汉王EFaceGo upload.do 任意文�
 cve: ''
 severity: 高危
 type: ''
+vendor: 汉王
 product: hanwang efacego
 published: '2025-08-01'
 poc: Public

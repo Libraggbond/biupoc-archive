@@ -3,6 +3,7 @@ title: 'ecology-oa-deleteuserrequestinfobyxml-xxe: 泛微 OA deleteUserRequestIn
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: ZZCMS /zhanting/index.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ZCMS
 published: '2025-03-07'
 poc: Not yet public

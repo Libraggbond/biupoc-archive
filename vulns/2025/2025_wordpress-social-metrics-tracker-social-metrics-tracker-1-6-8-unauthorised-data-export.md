@@ -3,6 +3,7 @@ title: 'wordpress-social-metrics-tracker: Social Metrics Tracker <= 1.6.8 - Unau
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: wordpress-social-metrics-tracker
 published: '2025-08-01'
 poc: Public

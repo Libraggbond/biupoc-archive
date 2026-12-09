@@ -3,6 +3,7 @@ title: 'php-timeclock-xss: PHP Timeclock <=1.04 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PHP Timeclock
 published: '2025-08-01'
 poc: Public

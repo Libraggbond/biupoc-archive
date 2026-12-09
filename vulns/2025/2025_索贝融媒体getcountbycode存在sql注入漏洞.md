@@ -3,6 +3,7 @@ title: 索贝融媒体getCountByCode存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 索贝
 product: 索贝融媒体
 published: '2025-08-20'
 poc: Public

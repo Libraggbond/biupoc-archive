@@ -3,6 +3,7 @@ title: 用友U8cloud TableInputOperServlet 反序列化漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行,反序列化漏洞
+vendor: 用友
 product: 用友U8+
 published: '2023-12-22'
 poc: Not yet public

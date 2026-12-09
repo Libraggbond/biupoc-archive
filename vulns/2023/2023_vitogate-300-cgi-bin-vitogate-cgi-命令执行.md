@@ -3,6 +3,7 @@ title: Vitogate 300 /cgi-bin/vitogate.cgi 命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Vitogate
 published: '2023-09-28'
 poc: Not yet public

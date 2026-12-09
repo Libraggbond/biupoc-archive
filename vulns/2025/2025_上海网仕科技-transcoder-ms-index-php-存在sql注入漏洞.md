@@ -3,6 +3,7 @@ title: 上海网仕科技 Transcoder MS index.php 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Transcoder MS
 published: '2025-07-24'
 poc: Not yet public

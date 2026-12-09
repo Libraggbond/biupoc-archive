@@ -3,6 +3,7 @@ title: 深信服管理端口/cgi-bin/ocsp_cgi.cgi远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 深信服
 product: 深信服
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 中科汇联-aisite 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: aisite
 published: '2024-11-19'
 poc: Not yet public

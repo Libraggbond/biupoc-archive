@@ -3,6 +3,7 @@ title: 蓝海卓越 计费管理系统picUpLoad存在任意文件删除漏洞
 cve: ''
 severity: 高危
 type: 任意文件删除
+vendor: ''
 product: 蓝海卓越计费管理系统
 published: '2025-02-14'
 poc: Not yet public

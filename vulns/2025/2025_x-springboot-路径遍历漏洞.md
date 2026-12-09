@@ -3,6 +3,7 @@ title: X-SpringBoot 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: X-SpringBoot
 published: '2025-06-30 00:29:13'
 poc: Not yet public

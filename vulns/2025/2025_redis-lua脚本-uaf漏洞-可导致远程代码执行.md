@@ -3,6 +3,7 @@ title: Redis Lua脚本 UAF漏洞 可导致远程代码执行
 cve: ''
 severity: 严重
 type: ''
+vendor: redis
 product: Redis
 published: '2025-10-09'
 poc: Not yet public

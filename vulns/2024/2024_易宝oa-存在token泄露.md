@@ -3,6 +3,7 @@ title: 易宝OA 存在token泄露
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 易宝
 product: 易宝OA
 published: '2024-07-16'
 poc: Not yet public

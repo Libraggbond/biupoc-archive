@@ -3,6 +3,7 @@ title: AVTECH 监控产品-CloudSetup.cgi-后台远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: AVTECH监控产品
 published: '2022-01-12'
 poc: Not yet public

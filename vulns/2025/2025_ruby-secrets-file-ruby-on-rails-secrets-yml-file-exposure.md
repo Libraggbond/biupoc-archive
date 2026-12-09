@@ -3,6 +3,7 @@ title: 'ruby-secrets-file: Ruby on Rails secrets.yml File Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: rubyonrails
 product: Ruby on Rails
 published: '2025-08-01'
 poc: Public

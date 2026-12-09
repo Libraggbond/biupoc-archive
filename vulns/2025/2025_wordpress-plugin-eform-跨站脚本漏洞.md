@@ -3,6 +3,7 @@ title: WordPress plugin eForm 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2025-04-28'
 poc: Not yet public

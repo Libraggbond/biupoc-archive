@@ -3,6 +3,7 @@ title: 'azure-sql-db-update-unalerted: Azure SQL Database Create/Update Alert No
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure SQL Database
 published: '2025-08-01'
 poc: Public

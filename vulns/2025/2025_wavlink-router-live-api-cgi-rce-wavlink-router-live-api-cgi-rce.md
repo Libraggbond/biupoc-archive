@@ -3,6 +3,7 @@ title: 'wavlink-router-live-api-cgi-rce: WavLink Router Live API cgi RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WavLink Router Live API
 published: '2025-09-01'
 poc: Not yet public

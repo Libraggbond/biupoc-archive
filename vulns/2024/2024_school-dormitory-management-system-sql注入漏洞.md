@@ -3,6 +3,7 @@ title: School Dormitory Management System SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: school_dormitory_management_system_project
 product: School Dormitory Management System
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 大汉JCMS Session 重置致后台鉴权绕过
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 大汉JCMS
 published: '2024-04-23'
 poc: Not yet public

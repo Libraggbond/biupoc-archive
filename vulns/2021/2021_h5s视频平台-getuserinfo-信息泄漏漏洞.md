@@ -3,6 +3,7 @@ title: H5S视频平台 GetUserInfo 信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: H5S视频平台
 published: '2021-11-10'
 poc: Not yet public

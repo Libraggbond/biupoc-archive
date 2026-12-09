@@ -3,6 +3,7 @@ title: 易思智能物流无人值守系统 /api/SingleLogin/login SQL注入 漏
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 易思智能物流无人值守系统
 published: '2024-11-21'
 poc: Not yet public

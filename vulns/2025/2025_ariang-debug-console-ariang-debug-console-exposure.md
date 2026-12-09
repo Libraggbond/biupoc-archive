@@ -3,6 +3,7 @@ title: 'ariang-debug-console: AriaNg Debug Console - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ariang debug console
 published: '2025-08-01'
 poc: Public

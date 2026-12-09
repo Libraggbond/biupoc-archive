@@ -3,6 +3,7 @@ title: Windows通用日志文件系统驱动程序权限提升漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'shortpixel-image-optimizer-xss: WordPress ShortPixel Image Optimizer <4.
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: ShortPixel Image Optimizer
 published: '2025-08-01'
 poc: Public

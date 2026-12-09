@@ -3,6 +3,7 @@ title: 互動資通 Team+ 企業私有雲溝通協作平台 - Arbitrary File Mov
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 互動資通Team企業私有雲溝通協作平台
 published: ''
 poc: Not yet public

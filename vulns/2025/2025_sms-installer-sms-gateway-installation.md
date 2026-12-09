@@ -3,6 +3,7 @@ title: 'sms-installer: SMS Gateway Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SMS Installer
 published: '2025-08-01'
 poc: Public

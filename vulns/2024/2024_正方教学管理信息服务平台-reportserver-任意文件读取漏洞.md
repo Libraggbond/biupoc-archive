@@ -3,6 +3,7 @@ title: 正方教学管理信息服务平台 ReportServer 任意文件读取漏�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 正方教学管理信息服务平台
 published: '2024-03-15'
 poc: Not yet public

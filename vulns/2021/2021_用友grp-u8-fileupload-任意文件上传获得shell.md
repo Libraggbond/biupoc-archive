@@ -3,6 +3,7 @@ title: 用友GRP-U8 FileUpload-任意文件上传获得Shell
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 用友
 product: 用友GRP-U8
 published: '2021-01-19'
 poc: Not yet public

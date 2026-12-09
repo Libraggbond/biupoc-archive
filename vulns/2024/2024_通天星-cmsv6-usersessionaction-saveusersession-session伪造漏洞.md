@@ -3,6 +3,7 @@ title: 通天星 CMSV6 UserSessionAction_saveUserSession session伪造漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 通天星CMSV6
 published: '2024-08-05'
 poc: Not yet public

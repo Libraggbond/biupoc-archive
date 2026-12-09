@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 KhFieldTree 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景人力资源信息管理系统KhFieldTree
 published: '2023-10-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'graylog-log4j-rce: Graylog (Log4j) - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: graylog
 product: Graylog
 published: '2025-08-01'
 poc: Public

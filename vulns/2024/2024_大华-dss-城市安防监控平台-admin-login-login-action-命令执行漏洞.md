@@ -3,6 +3,7 @@ title: 大华 DSS 城市安防监控平台 /admin/login_login.action 命令执�
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 大华
 product: 大华DSS城市安防监控平台
 published: '2024-10-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'opcache-control-panel: Opcache control Panel - Unauthenticated Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Opcache Control Panel
 published: '2026-07-09'
 poc: Public

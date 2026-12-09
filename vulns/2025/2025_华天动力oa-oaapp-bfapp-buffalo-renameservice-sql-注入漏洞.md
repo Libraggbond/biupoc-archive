@@ -3,6 +3,7 @@ title: 华天动力OA /OAapp/bfapp/buffalo/renameService SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 华天动力
 product: 华天动力OA
 published: '2025-11-28'
 poc: Not yet public

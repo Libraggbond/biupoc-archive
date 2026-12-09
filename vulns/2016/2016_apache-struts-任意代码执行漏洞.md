@@ -3,6 +3,7 @@ title: Apache Struts 任意代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: apache
 product: Apache Struts
 published: '2016-04-13'
 poc: Not yet public

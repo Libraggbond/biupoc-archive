@@ -3,6 +3,7 @@ title: 'osasi-default-login: OSASI PLC - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OSASI PLC
 published: '2025-08-01'
 poc: Public

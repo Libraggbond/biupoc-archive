@@ -3,6 +3,7 @@ title: 網擎資訊｜SecuShare Pro - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-08'
 poc: Not yet public

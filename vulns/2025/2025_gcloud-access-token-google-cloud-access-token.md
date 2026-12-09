@@ -3,6 +3,7 @@ title: 'gcloud-access-token: Google Cloud Access Token'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-access-token
 published: '2025-08-01'
 poc: Public

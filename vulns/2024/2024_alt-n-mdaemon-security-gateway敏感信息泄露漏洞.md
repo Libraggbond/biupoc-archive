@@ -3,6 +3,7 @@ title: Alt-N MDaemon Security Gateway敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Alt-N MDaemon
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'cockroachdb-unauth-exposure: CockroachDB Unauthenticated Console Exposur
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CockroachDB
 published: '2025-11-11'
 poc: Public

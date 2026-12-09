@@ -3,6 +3,7 @@ title: 'yonyou-nc-arbitrary-file-upload: Yonyou NC Arbitrary file upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: yonyou
 product: Yonyou NC
 published: '2025-09-01'
 poc: Not yet public

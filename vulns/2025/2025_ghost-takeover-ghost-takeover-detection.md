@@ -3,6 +3,7 @@ title: 'ghost-takeover: ghost takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ghost-takeover
 published: '2025-08-01'
 poc: Public

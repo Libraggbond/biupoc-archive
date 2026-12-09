@@ -3,6 +3,7 @@ title: Cyberwisdom wizBank 学习管理平台 /user/checkUserName 路径存在SQ
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Cyberwisdom wizBank
 published: '2023-03-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 clientServer 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2023-10-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: CraftCMS ConditionsController.php 代码执行
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: craftcms
 product: Craft CMS
 published: '2024-06-05'
 poc: Not yet public

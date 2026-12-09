@@ -3,6 +3,7 @@ title: 'gitlab-ci-yml: GitLab CI YAML - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: gitlab
 product: GitLab CI YAML
 published: '2025-08-01'
 poc: Public

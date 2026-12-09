@@ -3,6 +3,7 @@ title: 思迪非现场开户系统 zipslip 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 思迪非现场开户系统
 published: '2024-12-12'
 poc: Not yet public

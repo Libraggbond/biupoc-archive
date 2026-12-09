@@ -3,6 +3,7 @@ title: 浪潮HCM Cloud系统 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 浪潮
 product: 浪潮HCM Cloud
 published: '2023-12-08'
 poc: Not yet public

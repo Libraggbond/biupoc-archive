@@ -3,6 +3,7 @@ title: 'wp-easy-fancybox-fpd: Easy FancyBox - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Easy FancyBox
 published: '2026-01-08'
 poc: Public

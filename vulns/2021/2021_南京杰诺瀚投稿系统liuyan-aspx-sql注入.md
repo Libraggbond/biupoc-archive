@@ -3,6 +3,7 @@ title: 南京杰诺瀚投稿系统liuyan.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 南京杰诺瀚投稿系统
 published: '2021-01-19'
 poc: Not yet public

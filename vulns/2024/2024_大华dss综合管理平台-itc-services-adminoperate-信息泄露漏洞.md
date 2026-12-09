@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 /itc/services/adminOperate 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 大华
 product: 大华DSS
 published: '2024-11-25'
 poc: Public

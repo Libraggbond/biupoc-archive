@@ -3,6 +3,7 @@ title: 'dlink-netgear-xss: Dlink DSR-250 and Netgear Prosafe - Cross-Site Script
 cve: ''
 severity: 中危
 type: ''
+vendor: netgear
 product: Dlink DSR-250 and Netgear Prosafe
 published: '2025-08-01'
 poc: Public

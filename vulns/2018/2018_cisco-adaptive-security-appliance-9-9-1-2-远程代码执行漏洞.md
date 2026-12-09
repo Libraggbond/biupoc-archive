@@ -3,6 +3,7 @@ title: Cisco Adaptive Security Appliance < 9.9.1.2 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: cisco
 product: Cisco Adaptive Security Appliance
 published: '2018-01-30'
 poc: Not yet public

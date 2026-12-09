@@ -3,6 +3,7 @@ title: 友加畅捷管理系统 RepFile.ashx 存在文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 友加畅捷
 product: 友加畅捷管理系统
 published: '2025-11-10'
 poc: Not yet public

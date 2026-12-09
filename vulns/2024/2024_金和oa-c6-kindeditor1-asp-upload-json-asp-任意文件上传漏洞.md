@@ -3,6 +3,7 @@ title: 金和OA /c6/KindEditor1/asp/upload_json.asp 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 金和
 product: 金和OA
 published: '2024-01-15'
 poc: Public

@@ -3,6 +3,7 @@ title: OIC Exponent CMS 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: OIC Exponent CMS
 published: '2017-02-14'
 poc: Not yet public

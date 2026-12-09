@@ -3,6 +3,7 @@ title: 'seeddms-default-password: SeedDMS Default Credential'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SeedDMS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友网络 U8+CRM mysearch.php 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8+CRM
 published: '2024-11-05'
 poc: Not yet public

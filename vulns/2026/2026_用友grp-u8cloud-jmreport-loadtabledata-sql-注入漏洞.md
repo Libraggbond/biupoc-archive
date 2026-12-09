@@ -3,6 +3,7 @@ title: 用友GRP-U8Cloud /jmreport/loadTableData SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友GRP-U8Cloud
 published: '2026-07-20'
 poc: Not yet public

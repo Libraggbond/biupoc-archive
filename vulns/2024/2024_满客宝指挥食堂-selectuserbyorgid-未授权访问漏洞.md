@@ -3,6 +3,7 @@ title: 满客宝指挥食堂 selectUserByOrgId 未授权访问漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 满客宝指挥食堂
 published: '2024-08-02'
 poc: Not yet public

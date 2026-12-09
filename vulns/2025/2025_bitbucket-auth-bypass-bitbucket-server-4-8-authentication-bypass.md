@@ -3,6 +3,7 @@ title: 'bitbucket-auth-bypass: Bitbucket Server > 4.8 - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: bitbucket
 published: '2025-08-01'
 poc: Public

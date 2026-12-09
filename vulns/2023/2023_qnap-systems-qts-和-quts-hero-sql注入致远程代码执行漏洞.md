@@ -3,6 +3,7 @@ title: QNAP Systems QTS 和 QuTS hero SQL注入致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: QTS QuTS hero
 published: '2023-02-12'
 poc: Not yet public

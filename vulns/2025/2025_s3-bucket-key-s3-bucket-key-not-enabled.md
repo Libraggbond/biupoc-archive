@@ -3,6 +3,7 @@ title: 's3-bucket-key: S3 Bucket Key not enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: S3 Bucket Key
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友NC saveImageServlet 文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 用友
 product: 用友NC
 published: '2024-04-11'
 poc: Not yet public

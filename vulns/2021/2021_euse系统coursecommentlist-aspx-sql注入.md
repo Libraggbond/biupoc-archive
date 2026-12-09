@@ -3,6 +3,7 @@ title: euse系统CourseCommentList.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: euse系统
 published: '2021-01-19'
 poc: Not yet public

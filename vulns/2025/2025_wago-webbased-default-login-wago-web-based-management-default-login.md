@@ -3,6 +3,7 @@ title: 'wago-webbased-default-login: WAGO Web based Management - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WAGO Web based Management
 published: '2025-08-01'
 poc: Public

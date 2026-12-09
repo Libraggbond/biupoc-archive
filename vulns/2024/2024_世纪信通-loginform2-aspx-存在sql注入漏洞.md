@@ -3,6 +3,7 @@ title: 世纪信通 LoginForm2.aspx 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 世纪信通
 published: '2024-05-06'
 poc: Not yet public

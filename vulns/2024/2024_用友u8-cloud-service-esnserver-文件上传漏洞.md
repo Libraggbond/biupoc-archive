@@ -3,6 +3,7 @@ title: 用友U8 cloud /service/esnserver 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友U8 cloud
 published: '2024-10-25'
 poc: Not yet public

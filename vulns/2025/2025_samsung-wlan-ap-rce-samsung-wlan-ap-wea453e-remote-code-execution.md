@@ -3,6 +3,7 @@ title: 'samsung-wlan-ap-rce: Samsung WLAN AP WEA453e - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Samsung WLAN AP
 published: '2025-08-01'
 poc: Public

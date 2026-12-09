@@ -3,6 +3,7 @@ title: 关于U8cloud系统2.6-5.1sp版本api接口存在SQL注入漏洞的安全
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2025-12-17'
 poc: Not yet public

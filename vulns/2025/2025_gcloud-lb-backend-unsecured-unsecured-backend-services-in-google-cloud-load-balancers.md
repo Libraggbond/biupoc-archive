@@ -3,6 +3,7 @@ title: 'gcloud-lb-backend-unsecured: Unsecured Backend Services in Google Cloud 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud lb backend unsecured
 published: '2025-08-01'
 poc: Public

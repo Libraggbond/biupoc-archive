@@ -3,6 +3,7 @@ title: 用友畅捷通-TPlus系统接口ajaxpro存在ssrf漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 用友
 product: 畅捷通T+
 published: '2024-08-01'
 poc: Public

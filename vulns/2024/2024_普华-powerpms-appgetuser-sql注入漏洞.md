@@ -3,6 +3,7 @@ title: 普华 PowerPMS APPGetUser SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: PowerPMS
 published: '2024-08-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'phoenix-contact-charx-multiple-vulnerabilities: Phoenix Contact CHARX SE
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Phoenix Contact CHARX
 published: '2025-08-01'
 poc: Public

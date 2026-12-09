@@ -3,6 +3,7 @@ title: kindeditor编辑器<=4.1.10 upload_json.php文件-文件上传
 cve: ''
 severity: 低危
 type: 任意文件上传
+vendor: ''
 product: kindeditor编辑器
 published: '2021-01-19'
 poc: Not yet public

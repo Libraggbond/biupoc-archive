@@ -3,6 +3,7 @@ title: JM-DATA ONU JF511-TV 安全漏洞
 cve: ''
 severity: 高危
 type: 使用默认凭据
+vendor: ''
 product: JM-DATA ONU JF511-TV
 published: '2025-12-31'
 poc: Not yet public

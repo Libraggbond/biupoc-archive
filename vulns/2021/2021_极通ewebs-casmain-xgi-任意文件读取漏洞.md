@@ -3,6 +3,7 @@ title: 极通EWEBS casmain.xgi 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 极通EWEBS
 published: '2021-06-18'
 poc: Not yet public

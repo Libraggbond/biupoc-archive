@@ -3,6 +3,7 @@ title: 网域科技NETSYS download.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: NETSYS
 published: '2022-09-07'
 poc: Not yet public

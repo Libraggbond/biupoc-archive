@@ -3,6 +3,7 @@ title: WordPress updater插件跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: bestwebsoft
 product: updater
 published: '2019-08-22'
 poc: Not yet public

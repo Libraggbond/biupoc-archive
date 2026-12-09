@@ -3,6 +3,7 @@ title: Hadoop-Hue /desktop/api/配置失误-路径泄露
 cve: ''
 severity: 低危
 type: 路径泄露
+vendor: ''
 product: Hadoop-Hue
 published: '2021-01-19'
 poc: Not yet public

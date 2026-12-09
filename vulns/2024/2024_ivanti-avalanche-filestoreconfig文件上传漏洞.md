@@ -3,6 +3,7 @@ title: Ivanti Avalanche FileStoreConfig文件上传漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ac-default-login: AC Centralized Management System - Default password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AC Centralized Management System
 published: '2025-08-01'
 poc: Public

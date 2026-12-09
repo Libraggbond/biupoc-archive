@@ -3,6 +3,7 @@ title: 用友 NC /portal/pt/nc5x/fwd 存在跨站点脚本攻击漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: 用友
 product: 用友NC
 published: '2025-10-11'
 poc: Not yet public

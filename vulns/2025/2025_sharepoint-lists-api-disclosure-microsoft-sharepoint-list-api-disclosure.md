@@ -3,6 +3,7 @@ title: 'sharepoint-lists-api-disclosure: Microsoft SharePoint - List API Disclos
 cve: ''
 severity: 低危
 type: ''
+vendor: microsoft
 product: Microsoft SharePoint
 published: '2025-12-12'
 poc: Public

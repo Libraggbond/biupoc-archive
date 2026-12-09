@@ -3,6 +3,7 @@ title: PageOffice imgpath 参数存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: PageOffice
 published: '2023-08-01'
 poc: Not yet public

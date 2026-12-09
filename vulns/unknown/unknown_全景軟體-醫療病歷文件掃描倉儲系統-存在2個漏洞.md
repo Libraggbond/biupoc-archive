@@ -3,6 +3,7 @@ title: 全景軟體｜醫療病歷文件掃描倉儲系統 - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全景軟體醫療病歷文件掃描倉儲系統
 published: ''
 poc: Not yet public

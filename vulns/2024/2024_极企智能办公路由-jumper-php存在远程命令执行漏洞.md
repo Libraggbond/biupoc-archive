@@ -3,6 +3,7 @@ title: 极企智能办公路由 jumper.php存在远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 极企智能办公路由
 published: '2024-07-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'chanjet-tplus-checkmutex-sqli: Chanjet Tplus CheckMutex - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: Chanjet Tplus CheckMutex
 published: '2025-08-01'
 poc: Public

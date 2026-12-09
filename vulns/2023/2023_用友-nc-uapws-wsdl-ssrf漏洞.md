@@ -3,6 +3,7 @@ title: 用友 NC uapws wsdl ssrf漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 用友
 product: 用友NC
 published: '2023-12-15'
 poc: Not yet public

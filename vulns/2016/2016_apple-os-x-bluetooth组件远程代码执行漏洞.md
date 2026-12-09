@@ -3,6 +3,7 @@ title: Apple OS X Bluetooth组件远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apple
 product: Apple OS X
 published: '2016-03-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 短视频矩阵营销系统 index.html 存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 短视频矩阵营销系统
 published: '2024-04-25'
 poc: Not yet public

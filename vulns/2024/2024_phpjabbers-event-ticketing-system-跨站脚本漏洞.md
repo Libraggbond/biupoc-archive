@@ -3,6 +3,7 @@ title: PHPJabbers Event Ticketing System 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: php
 product: PHP
 published: '2024-02-10'
 poc: Not yet public

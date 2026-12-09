@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 MailAction.entphone AppUpload 任意
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2024-07-03'
 poc: Not yet public

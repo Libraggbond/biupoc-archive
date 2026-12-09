@@ -3,6 +3,7 @@ title: 'dzzoffice-install: DzzOffice Installation Panel - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: dzzoffice
 product: DzzOffice
 published: '2025-08-01'
 poc: Public

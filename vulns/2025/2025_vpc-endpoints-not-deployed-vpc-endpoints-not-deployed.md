@@ -3,6 +3,7 @@ title: 'vpc-endpoints-not-deployed: VPC Endpoints Not Deployed'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: VPC
 published: '2025-08-01'
 poc: Public

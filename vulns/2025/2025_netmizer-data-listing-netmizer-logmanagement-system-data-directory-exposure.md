@@ -3,6 +3,7 @@ title: 'netmizer-data-listing: NetMizer LogManagement System Data - Directory Ex
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NetMizer LogManagement System Data
 published: '2025-08-01'
 poc: Public

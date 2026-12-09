@@ -3,6 +3,7 @@ title: 远古流媒体系统GetCaption.ashx-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 远古流媒体系统
 published: '2021-01-19'
 poc: Not yet public

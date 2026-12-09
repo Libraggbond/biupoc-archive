@@ -3,6 +3,7 @@ title: 江南科友运维系统user_export.php-文件信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 江南科友运维系统
 published: '2021-01-19'
 poc: Not yet public

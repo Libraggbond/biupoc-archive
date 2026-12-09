@@ -3,6 +3,7 @@ title: Combodo iTop 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: combodo
 product: Combodo iTop
 published: '2024-11-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WeiPHP5.0 bind_follow 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2023-07-05'
 poc: Not yet public

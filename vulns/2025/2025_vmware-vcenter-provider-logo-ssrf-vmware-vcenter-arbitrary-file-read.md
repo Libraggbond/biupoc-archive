@@ -3,6 +3,7 @@ title: 'vmware-vcenter-provider-logo-ssrf: Vmware VCenter - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: Vmware VCenter
 published: '2025-08-01'
 poc: Public

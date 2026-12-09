@@ -3,6 +3,7 @@ title: WordPress Kubio plugin kubio-site-edit-iframe-preview 任意文件读取�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: wordpress
 product: WordPress
 published: '2025-03-31'
 poc: Not yet public

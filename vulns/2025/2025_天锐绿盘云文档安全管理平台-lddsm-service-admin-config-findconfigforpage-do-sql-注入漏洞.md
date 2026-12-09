@@ -3,6 +3,7 @@ title: 天锐绿盘云文档安全管理平台 /lddsm/service/../admin/config/fi
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: 天锐绿盾
 product: 天锐绿盘云文档安全管理平台
 published: '2025-11-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PageOffice /sealimage.zz 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: PageOffice
 published: '2025-09-19'
 poc: Public

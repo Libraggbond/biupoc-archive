@@ -3,6 +3,7 @@ title: TurboMeeting 会议系统 common_name 参数命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: rhubcom
 product: TurboMeeting
 published: '2024-08-20'
 poc: Not yet public

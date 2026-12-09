@@ -3,6 +3,7 @@ title: 'opencart-core-sqli: OpenCart Core 4.0.2.3 ''search'' - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: opencart
 product: OpenCart Core
 published: '2025-08-01'
 poc: Public

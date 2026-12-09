@@ -3,6 +3,7 @@ title: 爱数-AnyShare Usrm_GetAllUsers 敏感信息泄漏漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: 爱数AnyShare
 published: '2024-11-08'
 poc: Public

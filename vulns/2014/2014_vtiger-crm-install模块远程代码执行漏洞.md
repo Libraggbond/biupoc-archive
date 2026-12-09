@@ -3,6 +3,7 @@ title: Vtiger CRM Install模块远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Vtiger CRM
 published: '2014-11-16'
 poc: Not yet public

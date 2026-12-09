@@ -3,6 +3,7 @@ title: ThinkPHP lang文件包含漏洞
 cve: ''
 severity: 中危
 type: 本地文件包含
+vendor: php
 product: PHP
 published: '2024-01-09'
 poc: Not yet public

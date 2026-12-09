@@ -3,6 +3,7 @@ title: 大华数字监控系统 user_edit.action 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 大华
 product: 大华数字监控系统
 published: '2024-07-26'
 poc: Not yet public

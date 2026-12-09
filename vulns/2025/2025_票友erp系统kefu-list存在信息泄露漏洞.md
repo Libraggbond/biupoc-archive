@@ -3,6 +3,7 @@ title: 票友ERP系统kefu_list存在信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 票友ERP系统
 published: '2025-07-30'
 poc: Public

@@ -3,6 +3,7 @@ title: 博硕工程拌和站智能管理平台 /ComboBoxAjaxHandler.ashx SQL 注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 博硕工程拌和站智能管理平台
 published: '2026-05-09'
 poc: Not yet public

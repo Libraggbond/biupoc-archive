@@ -3,6 +3,7 @@ title: ZTE光猫 manager_log_conf_t.gch-泄漏路由器日志信息
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 中兴
 product: ZTE光猫
 published: '2021-01-19'
 poc: Not yet public

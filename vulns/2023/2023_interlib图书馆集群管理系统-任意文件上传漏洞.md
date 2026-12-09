@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Interlib
 published: '2023-07-13'
 poc: Not yet public

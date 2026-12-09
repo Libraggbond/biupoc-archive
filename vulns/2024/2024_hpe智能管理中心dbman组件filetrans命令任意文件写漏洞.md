@@ -3,6 +3,7 @@ title: HPE智能管理中心dbman组件FileTrans命令任意文件写漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: HPE智能管理中心
 published: '2024-06-13'
 poc: Not yet public

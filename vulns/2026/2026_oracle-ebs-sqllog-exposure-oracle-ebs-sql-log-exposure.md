@@ -3,6 +3,7 @@ title: 'oracle-ebs-sqllog-exposure: Oracle EBS SQL Log - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: Oracle EBS
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 'weaver-oa-workrelate-file-upload: Weaver OA Workrelate File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: Weaver OA Workrelate File Upload
 published: '2025-09-01'
 poc: Not yet public

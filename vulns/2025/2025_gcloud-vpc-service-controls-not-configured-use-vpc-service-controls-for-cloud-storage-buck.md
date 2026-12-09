@@ -3,6 +3,7 @@ title: 'gcloud-vpc-service-controls-not-configured: Use VPC Service Controls for
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-vpc-service-controls-not-configured
 published: '2025-08-01'
 poc: Public

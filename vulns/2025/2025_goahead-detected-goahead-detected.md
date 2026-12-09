@@ -3,6 +3,7 @@ title: 'goahead-detected: Goahead Detected'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Goahead Detected
 published: '2025-08-01'
 poc: Public

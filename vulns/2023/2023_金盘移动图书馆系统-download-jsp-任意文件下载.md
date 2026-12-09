@@ -3,6 +3,7 @@ title: 金盘移动图书馆系统 download.jsp 任意文件下载
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 金盘移动图书馆系统download.jsp
 published: '2023-10-07'
 poc: Not yet public

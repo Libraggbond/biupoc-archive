@@ -3,6 +3,7 @@ title: valtimo-frontend-libraries 日志信息泄露漏洞
 cve: ''
 severity: 严重
 type: 敏感信息泄露
+vendor: ''
 product: valtimo frontend libraries
 published: '2024-05-20'
 poc: Not yet public

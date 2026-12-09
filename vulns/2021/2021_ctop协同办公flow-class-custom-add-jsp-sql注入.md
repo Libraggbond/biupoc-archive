@@ -3,6 +3,7 @@ title: CTOP协同办公flow_class_custom_add.jsp-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: CTOP协同办公
 published: '2021-01-19'
 poc: Not yet public

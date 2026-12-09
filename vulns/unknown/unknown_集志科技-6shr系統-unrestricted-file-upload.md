@@ -3,6 +3,7 @@ title: 集志科技 6SHR系統 - Unrestricted File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 集志科技 6SHR系統
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'facemeeting-struts2-rce: 飞视美 视频会议系统 Struts2 远程命�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 飞视美视频会议系统
 published: '2025-08-01'
 poc: Public

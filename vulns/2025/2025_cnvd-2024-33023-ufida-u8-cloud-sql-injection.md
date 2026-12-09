@@ -3,6 +3,7 @@ title: 'CNVD-2024-33023: UFIDA U8 Cloud - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U8 Cloud
 published: '2025-08-01'
 poc: Public

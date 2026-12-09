@@ -3,6 +3,7 @@ title: 'wp-iwp-client-fpd: WordPress Plugin InfiniteWP Client - Full Path Disclo
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WordPress Plugin InfiniteWP Client
 published: '2026-01-08'
 poc: Public

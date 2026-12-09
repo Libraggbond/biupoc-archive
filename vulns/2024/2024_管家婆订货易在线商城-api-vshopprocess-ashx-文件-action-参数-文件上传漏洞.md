@@ -3,6 +3,7 @@ title: 管家婆订货易在线商城 /API/VshopProcess.ashx 文件 action 参�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 管家婆订货易在线商城
 published: '2024-05-24'
 poc: Public

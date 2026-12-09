@@ -3,6 +3,7 @@ title: Grafana 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: grafana
 product: Grafana
 published: '2022-02-09'
 poc: Not yet public

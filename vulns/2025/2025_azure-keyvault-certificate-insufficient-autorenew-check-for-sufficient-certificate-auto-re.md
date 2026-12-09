@@ -3,6 +3,7 @@ title: 'azure-keyvault-certificate-insufficient-autorenew: Check for Sufficient 
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure key vault
 published: '2025-08-01'
 poc: Public

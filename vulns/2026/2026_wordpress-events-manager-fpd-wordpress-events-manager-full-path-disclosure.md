@@ -3,6 +3,7 @@ title: 'wordpress-events-manager-fpd: WordPress Events Manager - Full Path Discl
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: wordpress events manager fpd
 published: '2026-02-24'
 poc: Public

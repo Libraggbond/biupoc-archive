@@ -3,6 +3,7 @@ title: Siemens Solid Edge缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: 越界写入
+vendor: ''
 product: solid_edge
 published: '2021-01-13'
 poc: Not yet public

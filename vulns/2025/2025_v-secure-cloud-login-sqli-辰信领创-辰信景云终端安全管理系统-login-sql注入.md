@@ -3,6 +3,7 @@ title: 'v-secure-cloud-login-sqli: 辰信领创 辰信景云终端安全管理�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 辰信领创 辰信景云终端安全管理系统
 published: '2025-08-01'
 poc: Public

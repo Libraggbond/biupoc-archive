@@ -3,6 +3,7 @@ title: 风讯cms City_ajax.aspx uid参数-盲注漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 风讯cms
 published: '2021-01-19'
 poc: Not yet public

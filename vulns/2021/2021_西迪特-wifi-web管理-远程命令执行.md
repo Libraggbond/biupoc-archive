@@ -3,6 +3,7 @@ title: 西迪特 WiFi Web管理 远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 西迪特WiFi Web管理
 published: '2021-08-23'
 poc: Not yet public

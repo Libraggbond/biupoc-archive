@@ -3,6 +3,7 @@ title: 'profittrailer-installer: ProfitTrailer Setup Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ProfitTrailer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Hoverfly /api/v2/simulation 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Hoverfly
 published: '2024-09-09'
 poc: Not yet public

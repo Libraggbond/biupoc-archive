@@ -3,6 +3,7 @@ title: EyouCMS SQL注入漏洞
 cve: ''
 severity: 高危
 type: 注入
+vendor: eyoucms
 product: EyouCMS
 published: '2025-12-29'
 poc: Not yet public

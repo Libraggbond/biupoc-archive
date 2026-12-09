@@ -3,6 +3,7 @@ title: 海康威视运行管理中心component存在信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 海康威视
 product: 海康威视
 published: '2024-03-23'
 poc: Not yet public

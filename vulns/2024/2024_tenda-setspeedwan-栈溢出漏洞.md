@@ -3,6 +3,7 @@ title: Tenda SetSpeedWan 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: TendaSetSpeedWan
 published: '2024-06-28'
 poc: Not yet public

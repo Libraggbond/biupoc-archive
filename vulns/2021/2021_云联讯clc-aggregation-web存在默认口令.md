@@ -3,6 +3,7 @@ title: 云联讯CLC-Aggregation-Web存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 云联讯CLC Aggregation Web
 published: '2021-11-16'
 poc: Not yet public

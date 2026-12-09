@@ -3,6 +3,7 @@ title: 'kafka-manager-unauth: Kafka Manager Panel - Unauthorized Access'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: kafka-manager
 published: '2025-08-01'
 poc: Public

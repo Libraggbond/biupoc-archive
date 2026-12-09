@@ -3,6 +3,7 @@ title: Ymnets框架 /SysHelper/Upload 文件上传命令执行
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: Ymnets
 published: '2023-04-20'
 poc: Not yet public

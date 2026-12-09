@@ -3,6 +3,7 @@ title: Red Hat Advanced Cluster Management 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: ''
 product: Red Hat
 published: '2025-01-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友时空KSOA /kp/PrintZPYG.jsp SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: 用友
 product: 用友时空KSOA
 published: '2025-02-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 致远互联FE协作办公平台 loadInforData.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 致远
 product: 致远互联FE协作办公平台
 published: '2025-02-12'
 poc: Not yet public

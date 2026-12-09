@@ -3,6 +3,7 @@ title: 'tomcat-default-login: Apahce Tomcat Manager Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: ApaChe Tomcat Manager
 published: '2025-09-01'
 poc: Not yet public

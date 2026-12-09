@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 T0140_editAction.entweb SQL注入漏
 cve: ''
 severity: 高危
 type: Injection
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2024-05-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'postman-collection-exposure: Postman Collection Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Postman
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 青岛东胜伟业软件有限公司东胜物流软件GetUserMainFormSetI
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2025-12-11'
 poc: Not yet public

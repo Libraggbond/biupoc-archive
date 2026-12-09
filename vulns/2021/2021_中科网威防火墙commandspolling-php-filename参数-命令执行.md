@@ -3,6 +3,7 @@ title: 中科网威防火墙CommandsPolling.php filename参数-命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 中科网威防火墙
 published: '2021-01-19'
 poc: Not yet public

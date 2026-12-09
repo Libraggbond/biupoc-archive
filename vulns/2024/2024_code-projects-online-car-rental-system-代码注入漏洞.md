@@ -3,6 +3,7 @@ title: Code-Projects Online Car Rental System 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Code-Projects Online Car Rental System
 published: '2024-12-30'
 poc: Not yet public

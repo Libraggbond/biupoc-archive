@@ -3,6 +3,7 @@ title: 用友 GRP-U8 sqcxIndex SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友GRP-U8
 published: '2024-07-19'
 poc: Not yet public

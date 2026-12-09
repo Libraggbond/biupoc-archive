@@ -3,6 +3,7 @@ title: 'sound4-file-disclosure: SOUND4 IMPACT/FIRST/PULSE/Eco <=2.x (PHPTail) Un
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: sound4
 published: '2025-08-01'
 poc: Public

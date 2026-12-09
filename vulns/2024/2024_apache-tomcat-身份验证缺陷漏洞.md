@@ -3,6 +3,7 @@ title: Apache Tomcat 身份验证缺陷漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Tomcat
 published: '2024-11-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'untrusted-root-certificate: Untrusted Root Certificate - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: untrusted-root-certificate
 published: '2025-08-01'
 poc: Public

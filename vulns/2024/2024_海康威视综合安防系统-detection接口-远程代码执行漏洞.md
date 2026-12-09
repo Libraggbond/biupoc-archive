@@ -3,6 +3,7 @@ title: 海康威视综合安防系统 detection接口 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 海康威视
 product: 海康威视综合安防系统
 published: '2024-04-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: JeePlus平台 /a/sys/register/registerUser SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: jeeplus
 product: JeePlus平台
 published: '2024-11-21'
 poc: Not yet public

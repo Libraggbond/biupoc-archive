@@ -3,6 +3,7 @@ title: Rancher Rancher 权限管理不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: suse
 product: Rancher
 published: '2025-10-11'
 poc: Not yet public

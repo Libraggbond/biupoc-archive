@@ -3,6 +3,7 @@ title: 'smartbi-windowunloading-other: Smartbi 远程代码执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: smartbi
 product: Smartbi
 published: '2025-08-01'
 poc: Public

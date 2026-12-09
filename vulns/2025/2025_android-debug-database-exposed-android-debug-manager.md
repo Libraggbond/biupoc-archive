@@ -3,6 +3,7 @@ title: 'android-debug-database-exposed: Android Debug Manager'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Android Debug Manager
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 禅道项目管理系统 /custom-libreoffice.html 存在远程命令执�
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: 禅道
 product: 禅道项目管理系统
 published: '2023-10-11 23:13:39'
 poc: Not yet public

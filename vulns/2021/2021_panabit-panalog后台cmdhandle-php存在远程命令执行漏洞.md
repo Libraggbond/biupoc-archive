@@ -3,6 +3,7 @@ title: Panabit panalog后台cmdhandle.php存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Panabit
 published: '2021-08-10'
 poc: Not yet public

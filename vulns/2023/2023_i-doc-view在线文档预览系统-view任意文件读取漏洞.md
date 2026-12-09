@@ -3,6 +3,7 @@ title: I Doc View在线文档预览系统 view任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: I Doc View
 published: '2023-12-15'
 poc: Not yet public

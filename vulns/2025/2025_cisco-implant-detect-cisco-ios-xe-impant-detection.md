@@ -3,6 +3,7 @@ title: 'cisco-implant-detect: Cisco IOS XE - Impant Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: cisco
 product: Cisco IOS XE
 published: '2025-08-01'
 poc: Public

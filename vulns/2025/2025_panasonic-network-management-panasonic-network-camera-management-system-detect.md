@@ -3,6 +3,7 @@ title: 'panasonic-network-management: Panasonic Network Camera Management System
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Panasonic Network Management
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'icecast-config: Icecast Config - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: icecast-config
 published: '2025-08-01'
 poc: Public

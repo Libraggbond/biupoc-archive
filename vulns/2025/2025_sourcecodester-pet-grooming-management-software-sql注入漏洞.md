@@ -3,6 +3,7 @@ title: SourceCodester Pet Grooming Management Software SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SourceCodester Pet Grooming Management Software
 published: '2025-09-22 00:22:31'
 poc: Not yet public

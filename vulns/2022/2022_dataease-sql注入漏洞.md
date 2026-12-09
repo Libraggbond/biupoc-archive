@@ -3,6 +3,7 @@ title: DataEase SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: dataease
 product: DataEase
 published: '2022-07-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wd-nas-ftp-download-rce: 西部数码NAS-ftp_download.php接口存在命
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 西部数码NAS
 published: '2025-08-01'
 poc: Public

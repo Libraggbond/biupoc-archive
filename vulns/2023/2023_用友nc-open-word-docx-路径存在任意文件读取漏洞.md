@@ -3,6 +3,7 @@ title: 用友NC /open/word.docx 路径存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 用友
 product: 用友NC
 published: '2023-11-21'
 poc: Not yet public

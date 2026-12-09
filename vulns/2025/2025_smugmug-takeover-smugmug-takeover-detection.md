@@ -3,6 +3,7 @@ title: 'smugmug-takeover: Smugmug Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: smugmug
 published: '2025-08-01'
 poc: Public

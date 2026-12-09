@@ -3,6 +3,7 @@ title: 'firebase-config-exposure: Firebase Configuration File - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Firebase
 published: '2025-08-01'
 poc: Public

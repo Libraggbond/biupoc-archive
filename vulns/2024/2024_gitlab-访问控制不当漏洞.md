@@ -3,6 +3,7 @@ title: Gitlab 访问控制不当漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: gitlab
 product: GitLab
 published: '2024-07-11'
 poc: Not yet public

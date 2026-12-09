@@ -3,6 +3,7 @@ title: 'minio-default-login: Minio - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: minio
 product: minio
 published: '2025-08-01'
 poc: Public

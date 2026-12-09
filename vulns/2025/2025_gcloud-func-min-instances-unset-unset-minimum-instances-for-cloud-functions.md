@@ -3,6 +3,7 @@ title: 'gcloud-func-min-instances-unset: Unset Minimum Instances for Cloud Funct
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud func min instances unset
 published: '2025-08-01'
 poc: Public

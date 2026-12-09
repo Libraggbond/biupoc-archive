@@ -3,6 +3,7 @@ title: 'code42-log4j-rce: Apache Code42 - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Code42
 published: '2025-08-01'
 poc: Public

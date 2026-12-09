@@ -3,6 +3,7 @@ title: NetMizer 日志管理系统 /data/chart/hostdelay.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: NetMizer
 published: '2025-11-14'
 poc: Not yet public

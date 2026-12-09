@@ -3,6 +3,7 @@ title: Inductive Automation Ignition AuthenticatedPage 身份验证绕过漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Inductive Automation Ignition
 published: '2024-02-22'
 poc: Not yet public

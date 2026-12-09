@@ -3,6 +3,7 @@ title: Adobe Acrobat和Reader 'pushstring' 和'debugfile'远程代码执行漏�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: adobe
 product: Reader
 published: '2010-07-01'
 poc: Not yet public

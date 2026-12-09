@@ -3,6 +3,7 @@ title: 'jetpack-stored-xss: Jetpack < 6.5 - Stored Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: automattic
 product: Jetpack
 published: '2026-01-08'
 poc: Public

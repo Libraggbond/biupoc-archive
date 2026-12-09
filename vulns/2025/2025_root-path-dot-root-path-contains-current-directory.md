@@ -3,6 +3,7 @@ title: 'root-path-dot: Root PATH Contains Current Directory'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: root-path-dot
 published: '2025-08-01'
 poc: Public

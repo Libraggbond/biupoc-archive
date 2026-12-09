@@ -3,6 +3,7 @@ title: 'yunshikong-erp-sql-injection: 云时空 社会化商业ERP系统存在SQ
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 云时空 社会化商业ERP系统
 published: '2025-08-01'
 poc: Public

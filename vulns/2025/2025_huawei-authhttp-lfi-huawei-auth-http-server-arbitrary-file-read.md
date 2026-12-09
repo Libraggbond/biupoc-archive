@@ -3,6 +3,7 @@ title: 'huawei-authhttp-lfi: Huawei Auth Http Server - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: 华为
 product: Huawei Auth Http Server
 published: '2025-08-01'
 poc: Public

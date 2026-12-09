@@ -3,6 +3,7 @@ title: 泛微E-Mobile login.do Struts2 命令执行漏洞
 cve: ''
 severity: ''
 type: 命令执行
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2023-08-13'
 poc: Not yet public

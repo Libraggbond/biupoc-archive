@@ -3,6 +3,7 @@ title: SiteServer CMS 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SiteServer CMS
 published: '2024-02-22'
 poc: Not yet public

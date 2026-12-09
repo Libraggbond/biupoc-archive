@@ -3,6 +3,7 @@ title: 天地伟业 /Easy7/rest/inquestRoom/getCurrentUserInquestRooms_ZHGL SQL 
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 天地伟业
 product: 天地伟业
 published: '2025-12-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WPS Office 客户端远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: WPS Office
 published: '2023-08-09'
 poc: Not yet public

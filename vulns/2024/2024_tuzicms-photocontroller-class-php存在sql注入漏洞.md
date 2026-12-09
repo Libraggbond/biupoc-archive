@@ -3,6 +3,7 @@ title: TuziCMS PhotoController.class.php存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: iCMS
 published: '2024-02-24'
 poc: Not yet public

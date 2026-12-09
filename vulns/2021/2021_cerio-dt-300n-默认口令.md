@@ -3,6 +3,7 @@ title: CERIO_ DT-300N-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: CERIO DT 300N
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft Windows 输入验证不当漏洞 可导致远程代码执行
 cve: ''
 severity: 严重
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-11-13'
 poc: Not yet public

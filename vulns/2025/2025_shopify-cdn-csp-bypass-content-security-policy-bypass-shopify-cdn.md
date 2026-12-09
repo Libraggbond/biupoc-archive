@@ -3,6 +3,7 @@ title: 'shopify-cdn-csp-bypass: Content-Security-Policy Bypass - Shopify CDN'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: shopify cdn csp bypass
 published: '2025-08-01'
 poc: Public

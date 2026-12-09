@@ -3,6 +3,7 @@ title: 拓尔思-WCM /trswcm:SOAPService 路径存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 拓尔思
 published: '2023-03-27'
 poc: Not yet public

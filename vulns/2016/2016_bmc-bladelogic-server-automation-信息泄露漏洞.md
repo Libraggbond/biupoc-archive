@@ -3,6 +3,7 @@ title: BMC BladeLogic Server Automation 信息泄露漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: ELOG
 published: '2016-12-14'
 poc: Not yet public

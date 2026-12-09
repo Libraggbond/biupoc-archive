@@ -3,6 +3,7 @@ title: SECCN VPN系列产品存在通用默认root账户和密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: SECCN VPN系列产品
 published: '2023-06-30'
 poc: Not yet public

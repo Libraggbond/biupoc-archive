@@ -3,6 +3,7 @@ title: 'azure-appservice-entra-id-missing: Azure App Service Microsoft Entra ID 
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure app service
 published: '2025-08-01'
 poc: Public

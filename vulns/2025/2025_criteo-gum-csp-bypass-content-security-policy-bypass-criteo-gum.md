@@ -3,6 +3,7 @@ title: 'criteo-gum-csp-bypass: Content-Security-Policy Bypass - Criteo Gum'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: criteo gum
 published: '2025-08-01'
 poc: Public

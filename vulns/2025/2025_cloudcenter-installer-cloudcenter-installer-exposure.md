@@ -3,6 +3,7 @@ title: 'cloudcenter-installer: CloudCenter Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: cisco
 product: cloudcenter-installer
 published: '2025-08-01'
 poc: Public

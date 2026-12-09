@@ -3,6 +3,7 @@ title: LosFormatter 反序列化漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: ''
 product: LosFormatter
 published: '2024-10-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'unauthorized-printer-hp: Unauthorized HP office pro printer'
 cve: ''
 severity: 高危
 type: ''
+vendor: hp
 product: HP office pro printer
 published: '2025-08-01'
 poc: Public

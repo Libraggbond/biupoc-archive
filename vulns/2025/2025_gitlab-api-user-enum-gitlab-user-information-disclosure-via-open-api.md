@@ -3,6 +3,7 @@ title: 'gitlab-api-user-enum: GitLab - User Information Disclosure Via Open API'
 cve: ''
 severity: 中危
 type: ''
+vendor: gitlab
 product: GitLab
 published: '2025-09-01'
 poc: Public

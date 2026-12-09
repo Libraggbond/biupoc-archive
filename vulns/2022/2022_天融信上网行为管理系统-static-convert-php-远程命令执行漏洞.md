@@ -3,6 +3,7 @@ title: 天融信上网行为管理系统 static_convert.php 远程命令执行�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 天融信
 product: 天融信上网行为管理系统
 published: '2022-07-29'
 poc: Not yet public

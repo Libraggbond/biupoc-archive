@@ -3,6 +3,7 @@ title: 'bloofoxcms-default-login: bloofoxCMS - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: bloofox
 product: bloofoxCMS
 published: '2025-08-01'
 poc: Public

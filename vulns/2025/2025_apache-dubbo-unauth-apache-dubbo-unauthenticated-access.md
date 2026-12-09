@@ -3,6 +3,7 @@ title: 'apache-dubbo-unauth: Apache Dubbo - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Dubbo
 published: '2025-08-01'
 poc: Public

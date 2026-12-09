@@ -3,6 +3,7 @@ title: SuperMap-iServer login 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: ''
 product: SuperMap iServer
 published: '2024-08-28 14:57:40'
 poc: Public

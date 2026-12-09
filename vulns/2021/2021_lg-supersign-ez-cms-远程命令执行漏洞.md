@@ -3,6 +3,7 @@ title: LG SuperSign EZ CMS-远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: lg
 product: LG SuperSign EZ CMS
 published: '2021-01-19'
 poc: Not yet public

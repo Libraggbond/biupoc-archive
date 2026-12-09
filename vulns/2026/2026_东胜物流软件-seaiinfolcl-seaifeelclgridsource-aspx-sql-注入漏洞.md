@@ -3,6 +3,7 @@ title: 东胜物流软件 /SeaiInfoLCL/SeaiFeeLCLGridSource.aspx SQL 注入漏�
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 东胜
 product: 东胜物流软件
 published: '2026-01-30'
 poc: Public

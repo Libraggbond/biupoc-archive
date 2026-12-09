@@ -3,6 +3,7 @@ title: IBM Tivoli Provisioning Manager Express远程代码执行漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Express
 published: '2012-03-06'
 poc: Not yet public

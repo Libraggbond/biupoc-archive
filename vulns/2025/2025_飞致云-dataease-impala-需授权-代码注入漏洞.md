@@ -3,6 +3,7 @@ title: 飞致云 Dataease Impala 需授权 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: dataease
 product: 飞致云Dataease Impala
 published: '2025-09-15'
 poc: Not yet public

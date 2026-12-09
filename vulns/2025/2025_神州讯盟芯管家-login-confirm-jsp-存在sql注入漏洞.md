@@ -3,6 +3,7 @@ title: 神州讯盟芯管家 login_confirm.jsp 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 神州讯盟芯管家
 published: '2025-04-17'
 poc: Public

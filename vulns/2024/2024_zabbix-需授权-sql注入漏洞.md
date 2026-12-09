@@ -3,6 +3,7 @@ title: Zabbix 需授权 SQL注入漏洞
 cve: ''
 severity: 严重
 type: 其它
+vendor: zabbix
 product: Zabbix
 published: '2024-05-23'
 poc: Not yet public

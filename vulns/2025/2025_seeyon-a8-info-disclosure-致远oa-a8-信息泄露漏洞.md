@@ -3,6 +3,7 @@ title: 'seeyon-a8-info-disclosure: 致远OA A8 信息泄露漏洞'
 cve: ''
 severity: 中危
 type: ''
+vendor: 致远
 product: seeyon a8
 published: '2025-08-01'
 poc: Public

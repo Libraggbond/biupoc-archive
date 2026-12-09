@@ -3,6 +3,7 @@ title: 泛微 eoffice building 敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 泛微
 product: eoffice building
 published: '2023-10-30'
 poc: Not yet public

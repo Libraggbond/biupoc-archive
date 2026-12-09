@@ -3,6 +3,7 @@ title: 'node-express-status: Node Express Status - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Node Express
 published: '2025-08-01'
 poc: Public

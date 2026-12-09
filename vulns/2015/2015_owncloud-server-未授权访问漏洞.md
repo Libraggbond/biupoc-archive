@@ -3,6 +3,7 @@ title: OwnCloud Server 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: ownCloud Server
 published: '2015-10-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'kanboard-default-login: Kanboard - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: kanboard
 product: Kanboard
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'csl-login-unauth-db-leak: CSL Login unauthorized DB Leak'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: csl login
 published: '2025-08-01'
 poc: Public

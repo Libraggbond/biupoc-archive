@@ -3,6 +3,7 @@ title: 海洋CMS admin_smtp.php 后台远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 海洋CMS
 published: '2024-07-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PageOffice 存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: PageOffice
 published: '2024-05-20'
 poc: Not yet public

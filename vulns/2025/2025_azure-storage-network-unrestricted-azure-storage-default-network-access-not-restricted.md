@@ -3,6 +3,7 @@ title: 'azure-storage-network-unrestricted: Azure Storage Default Network Access
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure-storage-network-unrestricted
 published: '2025-08-01'
 poc: Public

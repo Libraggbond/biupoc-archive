@@ -3,6 +3,7 @@ title: 'apache-syncope-default-login: Apache Syncope - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Syncope
 published: '2026-03-09'
 poc: Public

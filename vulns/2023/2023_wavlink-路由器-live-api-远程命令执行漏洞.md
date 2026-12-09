@@ -3,6 +3,7 @@ title: Wavlink 路由器 live_api 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: wavlink
 product: Wavlink
 published: '2023-12-25 15:11:52'
 poc: Not yet public

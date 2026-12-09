@@ -3,6 +3,7 @@ title: TOTOLINK A3300R /cstecgi.cgi setDmzCfg 参数命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱
+vendor: totolink
 product: TOTOLINK A3300R
 published: '2024-09-14'
 poc: Not yet public

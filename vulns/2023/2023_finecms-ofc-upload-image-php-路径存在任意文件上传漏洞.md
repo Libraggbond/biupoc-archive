@@ -3,6 +3,7 @@ title: FineCMS /ofc_upload_image.php 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: finecms
 product: FineCMS
 published: '2023-03-23'
 poc: Not yet public

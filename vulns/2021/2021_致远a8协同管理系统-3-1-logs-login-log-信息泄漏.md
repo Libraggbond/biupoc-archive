@@ -3,6 +3,7 @@ title: 致远A8协同管理系统 3.1 /logs/login.log-信息泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 致远
 product: 致远A8协同管理系统
 published: '2021-01-19'
 poc: Not yet public

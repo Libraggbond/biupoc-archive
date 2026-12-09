@@ -3,6 +3,7 @@ title: Dreamer CMS内容管理系统任意文件删除漏洞v4.1.3
 cve: ''
 severity: 高危
 type: 任意文件删除
+vendor: ''
 product: Dreamer CMS
 published: '2023-12-28'
 poc: Not yet public

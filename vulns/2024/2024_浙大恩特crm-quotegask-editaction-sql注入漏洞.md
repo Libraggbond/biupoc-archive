@@ -3,6 +3,7 @@ title: 浙大恩特CRM Quotegask_editAction SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 浙大恩特
 product: 浙大恩特CRM
 published: '2024-04-08'
 poc: Not yet public

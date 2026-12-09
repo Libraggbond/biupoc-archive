@@ -3,6 +3,7 @@ title: 明源地产ERP系统SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 明源云
 product: 明源地产ERP
 published: '2023-10-17'
 poc: Not yet public

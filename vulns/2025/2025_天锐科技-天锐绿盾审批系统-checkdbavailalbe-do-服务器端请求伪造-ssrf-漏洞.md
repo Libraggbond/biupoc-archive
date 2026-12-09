@@ -3,6 +3,7 @@ title: 天锐科技 天锐绿盾审批系统 checkDbAvailalbe.do 服务器端请
 cve: ''
 severity: 中危
 type: ''
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-11-07'
 poc: Not yet public

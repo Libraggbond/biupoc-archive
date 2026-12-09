@@ -3,6 +3,7 @@ title: WP JobSearch WordPress plugin任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: wordpress
 product: WP JobSearch
 published: '2024-04-26'
 poc: Not yet public

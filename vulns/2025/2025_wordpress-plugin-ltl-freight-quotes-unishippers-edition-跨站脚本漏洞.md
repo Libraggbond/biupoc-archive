@@ -3,6 +3,7 @@ title: WordPress plugin LTL Freight Quotes – Unishippers Edition 跨站脚本�
 cve: ''
 severity: 高危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2025-02-19'
 poc: Not yet public

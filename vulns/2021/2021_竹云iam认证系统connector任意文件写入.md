@@ -3,6 +3,7 @@ title: 竹云iam认证系统connector任意文件写入
 cve: ''
 severity: 严重
 type: 任意文件写入
+vendor: ''
 product: 竹云iam认证系统
 published: '2021-09-26'
 poc: Not yet public

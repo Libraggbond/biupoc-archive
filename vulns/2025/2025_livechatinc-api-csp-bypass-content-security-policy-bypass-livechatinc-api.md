@@ -3,6 +3,7 @@ title: 'livechatinc-api-csp-bypass: Content-Security-Policy Bypass - LiveChatInc
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: LiveChatIncApi
 published: '2025-08-01'
 poc: Public

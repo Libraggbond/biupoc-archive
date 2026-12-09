@@ -3,6 +3,7 @@ title: 万户OA /RhinoScriptEngineService 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 万户
 product: 万户OA
 published: '2024-07-12'
 poc: Not yet public

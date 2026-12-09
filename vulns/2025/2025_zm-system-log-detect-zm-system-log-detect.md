@@ -3,6 +3,7 @@ title: 'zm-system-log-detect: zm-system-log-detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: zm-system-log-detect
 published: '2025-08-01'
 poc: Public

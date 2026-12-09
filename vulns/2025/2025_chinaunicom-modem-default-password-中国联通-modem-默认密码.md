@@ -3,6 +3,7 @@ title: 'chinaunicom-modem-default-password: 中国联通 modem 默认密码'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: chinaunicom-modem
 published: '2025-08-01'
 poc: Public

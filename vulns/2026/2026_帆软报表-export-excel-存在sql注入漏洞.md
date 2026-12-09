@@ -3,6 +3,7 @@ title: 帆软报表 export/excel 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 帆软
 product: 帆软报表export excel
 published: '2026-01-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友 NC /portal/pt/servlet/workflowService/doPost SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025
+vendor: 用友
 product: 用友NC
 published: '2025-07-18'
 poc: Not yet public

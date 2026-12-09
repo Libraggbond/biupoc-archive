@@ -3,6 +3,7 @@ title: 'symantec-messaging-gateway: Symantec Messaging Gateway <=10.6.1 - Local 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Symantec Messaging Gateway
 published: '2025-08-01'
 poc: Public

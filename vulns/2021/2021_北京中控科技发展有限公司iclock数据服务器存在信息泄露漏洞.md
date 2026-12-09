@@ -3,6 +3,7 @@ title: 北京中控科技发展有限公司iClock数据服务器存在信息泄�
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 北京中控科技发展有限公司iClock
 published: '2021-08-23'
 poc: Not yet public

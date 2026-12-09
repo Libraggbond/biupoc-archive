@@ -3,6 +3,7 @@ title: Cisco Unified Communications Manager多个SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: cisco
 product: Cisco Unified Communications Manager
 published: '2024-05-17'
 poc: Not yet public

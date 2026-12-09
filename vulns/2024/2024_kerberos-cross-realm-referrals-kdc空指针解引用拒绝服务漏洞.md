@@ -3,6 +3,7 @@ title: Kerberos Cross-Realm Referrals KDC空指针解引用拒绝服务漏洞
 cve: ''
 severity: ''
 type: Dos
+vendor: ''
 product: Kerberos
 published: '2024-06-21'
 poc: Not yet public

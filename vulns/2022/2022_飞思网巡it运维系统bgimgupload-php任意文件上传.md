@@ -3,6 +3,7 @@ title: 飞思网巡IT运维系统bgImgUpload.php任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 飞思网巡IT运维系统
 published: '2022-03-04'
 poc: Not yet public

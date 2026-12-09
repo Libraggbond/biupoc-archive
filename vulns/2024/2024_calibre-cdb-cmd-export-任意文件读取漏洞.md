@@ -3,6 +3,7 @@ title: Calibre /cdb/cmd/export 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: calibre-ebook
 product: Calibre
 published: '2024-08-08'
 poc: Not yet public

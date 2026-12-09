@@ -3,6 +3,7 @@ title: 'dagster-webserver-ui-exposure: Dagster - Webserver UI Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: dagster
 published: '2026-01-16'
 poc: Public

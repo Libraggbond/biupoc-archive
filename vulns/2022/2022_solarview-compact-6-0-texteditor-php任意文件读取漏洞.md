@@ -3,6 +3,7 @@ title: SolarView Compact 6.0 texteditor.php任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: contec
 product: SolarView Compact
 published: '2022-05-30'
 poc: Not yet public

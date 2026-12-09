@@ -3,6 +3,7 @@ title: Poultry Farm update_productimage.php 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: Poultry Farm
 published: '2024-08-20'
 poc: Not yet public

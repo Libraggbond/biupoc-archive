@@ -3,6 +3,7 @@ title: 全息AI弱电网络综合运维平台nslookup_hostname存在命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 全息AI弱电网络综合运维平台
 published: '2021-09-09'
 poc: Not yet public

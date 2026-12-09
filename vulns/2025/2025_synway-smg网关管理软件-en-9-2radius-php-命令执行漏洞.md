@@ -3,6 +3,7 @@ title: Synway SMG网关管理软件 /en/9-2radius.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: AI,命令执行
+vendor: ''
 product: Synway SMG网关管理软件
 published: '2025-04-25'
 poc: Not yet public

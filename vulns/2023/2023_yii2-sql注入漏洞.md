@@ -3,6 +3,7 @@ title: yii2 SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: Yii
 published: '2023-02-13'
 poc: Not yet public

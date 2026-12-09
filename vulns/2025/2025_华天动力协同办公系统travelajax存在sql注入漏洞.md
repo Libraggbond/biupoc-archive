@@ -3,6 +3,7 @@ title: 华天动力协同办公系统travelAjax存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 华天动力
 product: 华天动力协同办公系统travel Ajax
 published: '2025-11-28'
 poc: Public

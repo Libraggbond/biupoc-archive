@@ -3,6 +3,7 @@ title: 用友政务系统 /ma/api/selectMaUser SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友政务系统
 published: '2026-04-24'
 poc: Public

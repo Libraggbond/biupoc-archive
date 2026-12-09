@@ -3,6 +3,7 @@ title: 上邦电子文档安全管理系统 skins 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: ''
 product: 上邦电子文档安全管理系统
 published: '2025-10-23'
 poc: Public

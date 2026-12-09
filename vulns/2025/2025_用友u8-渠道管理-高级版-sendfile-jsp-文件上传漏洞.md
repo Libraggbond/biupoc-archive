@@ -3,6 +3,7 @@ title: 用友U8+渠道管理(高级版) /sendfile.jsp 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友U8
 published: '2025-08-21'
 poc: Not yet public

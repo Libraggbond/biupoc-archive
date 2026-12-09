@@ -3,6 +3,7 @@ title: 'lantronix-xport-unauth: Lantronix XPort 6.10.0.1 - Unauthenticated Acces
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Lantronix XPort
 published: '2025-08-01'
 poc: Public

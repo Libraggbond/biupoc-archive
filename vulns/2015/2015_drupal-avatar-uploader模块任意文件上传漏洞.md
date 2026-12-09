@@ -3,6 +3,7 @@ title: Drupal Avatar Uploader模块任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: drupal
 product: Drupal
 published: '2015-02-26'
 poc: Not yet public

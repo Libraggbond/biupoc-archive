@@ -3,6 +3,7 @@ title: 'gcloud-dns-dangling-records: Dangling DNS Records Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud dns dangling records
 published: '2025-08-01'
 poc: Public

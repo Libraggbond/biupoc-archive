@@ -3,6 +3,7 @@ title: 海康威视 IVMS8700 IWsBaseService 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 海康威视
 product: 海康威视IVMS8700IWsBaseService
 published: '2023-12-22'
 poc: Not yet public

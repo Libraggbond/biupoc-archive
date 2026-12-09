@@ -3,6 +3,7 @@ title: 一采通PriceComposition_Formula.aspx文件indexNum参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 一采通
 published: '2021-01-19'
 poc: Not yet public

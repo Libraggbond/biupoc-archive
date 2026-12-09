@@ -3,6 +3,7 @@ title: Kubernetes ingress-nginx 输入验证错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: nginx
 product: Gin
 published: '2025-03-26'
 poc: Not yet public

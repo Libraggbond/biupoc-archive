@@ -3,6 +3,7 @@ title: Gradio 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: gradio
 product: Gradio
 published: '2024-02-07'
 poc: Not yet public

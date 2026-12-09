@@ -3,6 +3,7 @@ title: 'python-app-sql-exceptions: Python App - SQL Exception'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Python App
 published: '2025-08-01'
 poc: Public

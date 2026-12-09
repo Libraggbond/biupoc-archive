@@ -3,6 +3,7 @@ title: 博硕控制系统接口ComboBoxAjaxHandler存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 博硕控制系统接口
 published: '2026-05-14'
 poc: Not yet public

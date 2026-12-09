@@ -3,6 +3,7 @@ title: 用友U9 cloud DoQuery接口存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U9
 published: '2024-08-01'
 poc: Not yet public

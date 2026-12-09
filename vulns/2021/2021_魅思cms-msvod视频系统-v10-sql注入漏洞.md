@@ -3,6 +3,7 @@ title: 魅思CMS(MSVOD视频系统 V10) SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 魅思CMS
 published: '2021-07-16'
 poc: Not yet public

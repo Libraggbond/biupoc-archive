@@ -3,6 +3,7 @@ title: Cmstop系统vote控制器contentid参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Cmstop系统
 published: '2021-01-19'
 poc: Not yet public

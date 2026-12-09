@@ -3,6 +3,7 @@ title: TOTOLINK 多款路由器未授权rce
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: totolink
 product: TOTOLINK路由器
 published: '2023-01-29'
 poc: Not yet public

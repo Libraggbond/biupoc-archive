@@ -3,6 +3,7 @@ title: WordPress MaxButtons和MaxButtons Pro 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: wordpress
 product: WordPress MaxButtons MaxButtons Pro
 published: '2017-05-22'
 poc: Not yet public

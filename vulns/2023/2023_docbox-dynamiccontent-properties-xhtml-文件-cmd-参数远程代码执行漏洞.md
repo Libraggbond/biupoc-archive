@@ -3,6 +3,7 @@ title: DOCBOX dynamiccontent.properties.xhtml 文件 cmd 参数远程代码执�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: DOCBOX
 published: '2023-07-13'
 poc: Not yet public

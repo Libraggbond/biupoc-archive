@@ -3,6 +3,7 @@ title: Spring Cloud Gateway SpEL 表达式注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: Spring Cloud Gateway
 published: '2025-10-17'
 poc: Not yet public

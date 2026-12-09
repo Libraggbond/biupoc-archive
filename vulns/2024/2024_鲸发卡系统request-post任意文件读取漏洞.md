@@ -3,6 +3,7 @@ title: 鲸发卡系统request_post任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 鲸发卡系统
 published: '2024-07-25'
 poc: Not yet public

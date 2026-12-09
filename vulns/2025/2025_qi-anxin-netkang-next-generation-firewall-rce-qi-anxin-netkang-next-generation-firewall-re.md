@@ -3,6 +3,7 @@ title: 'qi-anxin-netkang-next-generation-firewall-rce: Qi''anxin Netkang Next Ge
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: qi-anxin-netkang-next-generation-firewall
 published: '2025-08-01'
 poc: Public

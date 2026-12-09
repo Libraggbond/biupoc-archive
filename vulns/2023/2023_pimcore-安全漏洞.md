@@ -3,6 +3,7 @@ title: Pimcore 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: ''
 product: pimcore
 published: '2023-05-30'
 poc: Not yet public

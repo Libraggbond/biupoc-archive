@@ -3,6 +3,7 @@ title: PyTorch 反序列化漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: PyTorch
 published: '2024-11-05'
 poc: Not yet public

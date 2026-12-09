@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统GetFieldJson存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-08-02'
 poc: Not yet public

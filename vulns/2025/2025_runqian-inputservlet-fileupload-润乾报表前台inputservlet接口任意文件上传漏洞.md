@@ -3,6 +3,7 @@ title: 'runqian-inputservlet-fileupload: 润乾报表前台InputServlet接口任
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 润乾报表
 published: '2025-08-01'
 poc: Public

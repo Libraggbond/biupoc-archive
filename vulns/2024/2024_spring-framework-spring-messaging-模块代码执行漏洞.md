@@ -3,6 +3,7 @@ title: Spring Framework spring-messaging 模块代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: vmware
 product: Spring Framework
 published: '2024-05-17'
 poc: Not yet public

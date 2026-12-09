@@ -3,6 +3,7 @@ title: 'secgate-3600-obj-app-upfile-fileupload: 网神SecGate 3600防火墙index
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 网神SecGate 3600防火墙
 published: '2025-08-01'
 poc: Public

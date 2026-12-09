@@ -3,6 +3,7 @@ title: 泛微OA系统 SyncUserInfo.jsp接口信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 泛微
 product: 泛微OA
 published: '2021-01-19'
 poc: Not yet public

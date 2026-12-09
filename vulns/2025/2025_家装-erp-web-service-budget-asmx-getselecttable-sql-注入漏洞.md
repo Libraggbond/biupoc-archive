@@ -3,6 +3,7 @@ title: 家装 ERP /WEB_SERVICE/Budget.asmx/GetSelectTable SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 家装ERP
 published: '2025-11-21'
 poc: Not yet public

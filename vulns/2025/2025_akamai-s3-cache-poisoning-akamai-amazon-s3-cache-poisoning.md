@@ -3,6 +3,7 @@ title: 'akamai-s3-cache-poisoning: Akamai/Amazon S3 - Cache Poisoning'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Akamai Amazon S3
 published: '2025-08-01'
 poc: Public

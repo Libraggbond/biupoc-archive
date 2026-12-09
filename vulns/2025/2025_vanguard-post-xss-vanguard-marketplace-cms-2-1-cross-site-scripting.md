@@ -3,6 +3,7 @@ title: 'vanguard-post-xss: Vanguard Marketplace CMS 2.1 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Vanguard Marketplace CMS
 published: '2025-08-01'
 poc: Public

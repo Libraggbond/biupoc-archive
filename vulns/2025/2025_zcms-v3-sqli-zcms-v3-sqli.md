@@ -3,6 +3,7 @@ title: 'zcms-v3-sqli: zcms v3 sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: zcms v3
 published: '2025-09-01'
 poc: Not yet public

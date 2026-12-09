@@ -3,6 +3,7 @@ title: 'nsfocus-auth-bypass: Nsfocus - Arbitrary User Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: 绿盟
 product: Nsfocus
 published: '2025-08-01'
 poc: Public

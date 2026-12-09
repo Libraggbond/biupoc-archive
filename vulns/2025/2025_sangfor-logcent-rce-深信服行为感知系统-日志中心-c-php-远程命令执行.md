@@ -3,6 +3,7 @@ title: 'sangfor-logcent-rce: 深信服行为感知系统/日志中心 c.php 远�
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: 深信服行为感知系统 日志中心
 published: '2025-08-01'
 poc: Public

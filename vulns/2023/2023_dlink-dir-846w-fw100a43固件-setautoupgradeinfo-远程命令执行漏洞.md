@@ -3,6 +3,7 @@ title: Dlink DIR-846W FW100A43固件 SetAutoUpgradeInfo 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: d-link
 product: Dlink DIR-846W
 published: '2023-10-31 17:55:09'
 poc: Not yet public

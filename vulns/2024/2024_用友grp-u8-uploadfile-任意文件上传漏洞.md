@@ -3,6 +3,7 @@ title: 用友GRP-U8 UploadFile 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8
 published: '2024-02-22'
 poc: Not yet public

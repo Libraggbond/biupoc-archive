@@ -3,6 +3,7 @@ title: Ilevia EVE X1 Server /login/login.php 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: ''
 product: Ilevia EVE X1 Server
 published: '2025-09-12'
 poc: Not yet public

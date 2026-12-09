@@ -3,6 +3,7 @@ title: 新开普掌上校园服务管理平台/api/v3/login任意命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 新开普掌上校园服务管理平台
 published: '2023-10-10 17:01:16'
 poc: Not yet public

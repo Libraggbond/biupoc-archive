@@ -3,6 +3,7 @@ title: 网康 NS-ASG 安全网关 entries 路径存在信息泄露
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 网康
 product: 网康NS-ASG安全网关
 published: '2023-09-13'
 poc: Not yet public

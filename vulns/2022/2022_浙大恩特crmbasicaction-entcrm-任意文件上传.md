@@ -3,6 +3,7 @@ title: 浙大恩特CrmBasicAction.entcrm 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: cacti
 product: Cacti
 published: '2022-08-23'
 poc: Not yet public

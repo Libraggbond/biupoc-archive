@@ -3,6 +3,7 @@ title: Apple Safari IDN Punycode Canadian Syllabics URL欺骗漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: apple
 product: Apple Safari
 published: '2024-03-21'
 poc: Not yet public

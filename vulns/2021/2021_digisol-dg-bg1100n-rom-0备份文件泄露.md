@@ -3,6 +3,7 @@ title: DIGISOL DG-BG1100N ROM-0备份文件泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: DIGISOL DG-BG1100N
 published: '2021-01-19'
 poc: Not yet public

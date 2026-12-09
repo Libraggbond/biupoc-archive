@@ -3,6 +3,7 @@ title: FineCMS down_file 模块允许远程文件下载
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: finecms
 product: FineCMS
 published: '2023-03-23'
 poc: Not yet public

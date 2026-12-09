@@ -3,6 +3,7 @@ title: Windows 安全内核模式特权提升漏洞
 cve: ''
 severity: 高危
 type: 权限管理不当
+vendor: microsoft
 product: windows_server_2016
 published: '2021-04-13'
 poc: Not yet public

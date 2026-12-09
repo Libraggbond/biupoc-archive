@@ -3,6 +3,7 @@ title: KingPortal开发系统 externalConfig.json 存在信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: KingPortal
 published: '2024-04-30'
 poc: Not yet public

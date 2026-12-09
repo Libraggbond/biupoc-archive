@@ -3,6 +3,7 @@ title: TRENDnet TEW-652BRP ping_addr 命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: TRENDnet TEW-652BRP
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 联软安全摆渡系统 queryLinkInfo SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 联软安全摆渡系统
 published: '2025-07-11 14:05:05'
 poc: Not yet public

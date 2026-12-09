@@ -3,6 +3,7 @@ title: ZyXEL_ZyAIR_B500-配置下载漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: zyxel
 product: Zyxel
 published: '2021-01-19'
 poc: Not yet public

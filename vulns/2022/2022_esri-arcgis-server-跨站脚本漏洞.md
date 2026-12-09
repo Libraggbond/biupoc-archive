@@ -3,6 +3,7 @@ title: Esri Arcgis Server 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Esri ArcGIS
 published: '2022-10-26'
 poc: Not yet public

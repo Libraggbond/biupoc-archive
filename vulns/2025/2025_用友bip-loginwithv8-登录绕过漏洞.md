@@ -3,6 +3,7 @@ title: 用友BIP LoginWithV8 登录绕过漏洞
 cve: ''
 severity: 高危
 type: 失效的身份认证
+vendor: 用友
 product: 用友BIP
 published: '2025-12-10'
 poc: Not yet public

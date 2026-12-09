@@ -3,6 +3,7 @@ title: 'CNVD-2022-60632: 畅捷通T+ SetupAccount 任意文件上传'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 畅捷通T+ SetupAccount
 published: '2025-08-01'
 poc: Public

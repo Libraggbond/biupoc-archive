@@ -3,6 +3,7 @@ title: phpcms系统api.php文件cachefile参数-文件读取漏洞
 cve: ''
 severity: 低危
 type: 任意文件读取
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

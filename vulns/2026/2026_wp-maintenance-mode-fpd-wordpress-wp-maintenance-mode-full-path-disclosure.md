@@ -3,6 +3,7 @@ title: 'wp-maintenance-mode-fpd: WordPress WP Maintenance Mode - Full Path Discl
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WordPress WP Maintenance Mode
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 'cadvisor-exposure: cAdvisor - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: c Advisor
 published: '2025-08-01'
 poc: Public

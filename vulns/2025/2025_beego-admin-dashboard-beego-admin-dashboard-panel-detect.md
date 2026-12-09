@@ -3,6 +3,7 @@ title: 'beego-admin-dashboard: Beego Admin Dashboard Panel- Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: beego
 product: beego-admin-dashboard
 published: '2025-08-01'
 poc: Public

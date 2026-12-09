@@ -3,6 +3,7 @@ title: 蓝凌 EKP dataxml.tmpl存在代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: landray
 product: 蓝凌EKP
 published: '2024-08-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress plugin LTL Freight Quotes – FreightQuote Edition SQL注入漏
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: wordpress
 product: LTL Freight Quotes FreightQuote Edition
 published: '2025-02-19'
 poc: Not yet public

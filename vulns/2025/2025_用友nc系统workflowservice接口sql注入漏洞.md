@@ -3,6 +3,7 @@ title: 用友NC系统workflowService接口SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC系统
 published: '2025-09-01'
 poc: Not yet public

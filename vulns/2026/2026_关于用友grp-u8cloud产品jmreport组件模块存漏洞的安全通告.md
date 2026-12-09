@@ -3,6 +3,7 @@ title: 关于用友GRP-U8Cloud产品jmreport组件模块存漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8Cloud
 published: '2026-03-13'
 poc: Not yet public

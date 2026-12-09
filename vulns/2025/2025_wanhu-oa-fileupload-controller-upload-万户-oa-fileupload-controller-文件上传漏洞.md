@@ -3,6 +3,7 @@ title: 'wanhu-oa-fileupload-controller-upload: 万户 OA fileupload.controller �
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: wanhu-oa万户OA fileupload controller
 published: '2025-08-01'
 poc: Public

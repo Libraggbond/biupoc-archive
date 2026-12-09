@@ -3,6 +3,7 @@ title: 7-Zip 7Z File PPMd 属性解析整型下溢漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: 7-Zip
 published: '2024-03-21'
 poc: Not yet public

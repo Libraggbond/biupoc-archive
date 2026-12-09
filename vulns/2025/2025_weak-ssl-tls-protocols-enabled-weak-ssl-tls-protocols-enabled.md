@@ -3,6 +3,7 @@ title: 'weak-ssl-tls-protocols-enabled: Weak SSL/TLS Protocols Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Weak SSL TLS
 published: '2025-08-01'
 poc: Public

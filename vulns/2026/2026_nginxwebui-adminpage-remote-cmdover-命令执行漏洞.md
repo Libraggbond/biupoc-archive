@@ -3,6 +3,7 @@ title: NginxWebUI /Adminpage/Remote/cmdOver 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: NginxWebUI
 published: '2026-07-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: H3C智能管理中心 ViewState 参数远程代码执行漏洞 1
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: H3C智能管理中心
 published: '2024-08-20'
 poc: Not yet public

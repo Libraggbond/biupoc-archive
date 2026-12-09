@@ -3,6 +3,7 @@ title: GitLab gitlab-shell ‘SSH key upload’功能远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: gitlab
 product: GitLab
 published: '2014-05-13'
 poc: Not yet public

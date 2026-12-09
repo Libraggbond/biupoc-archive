@@ -3,6 +3,7 @@ title: 月子会所ERP管理云平台 /Page/MicroMall/ashx/Handler.ashx 文件�
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 月子会所ERP管理云平台
 published: '2025-12-05'
 poc: Not yet public

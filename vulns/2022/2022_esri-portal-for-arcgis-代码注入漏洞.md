@@ -3,6 +3,7 @@ title: Esri Portal For ArcGis 代码注入漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Esri Portal For ArcGis
 published: '2022-08-17'
 poc: Not yet public

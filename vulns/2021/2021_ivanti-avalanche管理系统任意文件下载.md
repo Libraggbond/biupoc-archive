@@ -3,6 +3,7 @@ title: Ivanti Avalanche管理系统任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2021-10-18'
 poc: Not yet public

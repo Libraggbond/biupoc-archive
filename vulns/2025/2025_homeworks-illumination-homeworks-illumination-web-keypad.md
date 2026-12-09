@@ -3,6 +3,7 @@ title: 'homeworks-illumination: HomeWorks Illumination Web Keypad'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: HomeWorks Illumination Web Keypad
 published: '2025-08-01'
 poc: Public

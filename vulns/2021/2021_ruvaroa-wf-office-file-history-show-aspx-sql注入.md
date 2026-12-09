@@ -3,6 +3,7 @@ title: RuvarOA wf_office_file_history_show.aspx-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: microsoft
 product: RuvarOA
 published: '2021-01-19'
 poc: Not yet public

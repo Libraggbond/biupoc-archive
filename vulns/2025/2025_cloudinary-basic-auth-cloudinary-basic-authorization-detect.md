@@ -3,6 +3,7 @@ title: 'cloudinary-basic-auth: Cloudinary Basic Authorization - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cloudinary basic auth
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 创客零售商城系统前台 shangchuan 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 创客零售商城系统前台
 published: '2024-07-25'
 poc: Not yet public

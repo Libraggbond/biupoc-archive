@@ -3,6 +3,7 @@ title: MeterSphere PluginController 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码注入
+vendor: metersphere
 product: MeterSphere
 published: '2022-01-13'
 poc: Not yet public

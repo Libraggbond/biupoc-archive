@@ -3,6 +3,7 @@ title: 'resin-viewfile-fileread: resin viewfile fileread'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: resin
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 泛微E-Cology 命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 泛微
 product: 泛微E-Cology
 published: '2023-10-24'
 poc: Not yet public

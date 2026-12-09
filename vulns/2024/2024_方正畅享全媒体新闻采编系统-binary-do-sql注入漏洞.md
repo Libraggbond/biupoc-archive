@@ -3,6 +3,7 @@ title: 方正畅享全媒体新闻采编系统 binary.do sql注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 方正
 product: 方正畅享全媒体新闻采编系统
 published: '2024-07-26'
 poc: Public

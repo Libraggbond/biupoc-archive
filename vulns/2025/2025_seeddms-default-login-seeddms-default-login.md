@@ -3,6 +3,7 @@ title: 'seeddms-default-login: SeedDMS Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: seeddms
 product: seeddms default login
 published: '2025-08-01'
 poc: Public

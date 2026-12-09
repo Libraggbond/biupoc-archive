@@ -3,6 +3,7 @@ title: 广联达OA系统接口 /m/mobileAction.ashx/do.asmx 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取,HW-2024
+vendor: 广联达
 product: 广联达OA
 published: '2024-10-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'CNVD-2021-34590: OpenSNS Application ShareController.class.php 远程命
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OpenSNS Application
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Netgear D/R系列路由命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: netgear
 product: Netgear
 published: '2024-02-07'
 poc: Not yet public

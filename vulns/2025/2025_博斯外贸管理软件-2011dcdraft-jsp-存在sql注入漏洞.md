@@ -3,6 +3,7 @@ title: 博斯外贸管理软件 2011DCdraft.jsp 存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 博斯外贸管理软件
 published: '2025-11-05'
 poc: Public

@@ -3,6 +3,7 @@ title: Esri Portal For ArcGIS 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: ''
 product: Esri Portal For ArcGIS
 published: '2024-04-10'
 poc: Not yet public

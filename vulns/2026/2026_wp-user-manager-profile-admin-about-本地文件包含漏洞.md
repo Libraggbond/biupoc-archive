@@ -3,6 +3,7 @@ title: WP User Manager /profile/admin/about 本地文件包含漏洞
 cve: ''
 severity: 高危
 type: 文件包含
+vendor: ''
 product: WP User Manager
 published: '2026-06-15'
 poc: Not yet public

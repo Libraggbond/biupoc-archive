@@ -3,6 +3,7 @@ title: 'jinhe-jc6-sqli: Jinhe OA - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: Jinhe OA
 published: '2025-08-01'
 poc: Public

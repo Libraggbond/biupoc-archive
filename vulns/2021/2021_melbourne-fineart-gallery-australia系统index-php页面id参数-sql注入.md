@@ -3,6 +3,7 @@ title: Melbourne FineArt Gallery Australia系统index.php页面id参数-SQL注�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Melbourne FineArt Gallery Australia
 published: '2021-01-19'
 poc: Not yet public

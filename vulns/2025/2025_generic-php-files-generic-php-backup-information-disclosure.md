@@ -3,6 +3,7 @@ title: 'generic-php-files: Generic PHP Backup Information Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: generic-php-files
 published: '2025-11-07'
 poc: Public

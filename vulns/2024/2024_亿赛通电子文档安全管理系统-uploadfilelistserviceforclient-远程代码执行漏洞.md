@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 UploadFileListServiceForClient �
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-04-09'
 poc: Not yet public

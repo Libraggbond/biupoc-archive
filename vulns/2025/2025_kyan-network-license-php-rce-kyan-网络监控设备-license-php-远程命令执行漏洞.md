@@ -3,6 +3,7 @@ title: 'kyan-network-license-php-rce: Kyan 网络监控设备 license.php 远程
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: kyan网络监控设备
 published: '2025-08-01'
 poc: Public

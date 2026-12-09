@@ -3,6 +3,7 @@ title: GitHub Enterprise Server 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: github
 product: GitHub Enterprise
 published: '2024-03-22'
 poc: Not yet public

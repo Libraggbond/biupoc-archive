@@ -3,6 +3,7 @@ title: NS-NGFW 网康防火墙 Usercenter_Import_LdapStoreModel 远程命令执�
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 网康
 product: NS-NGFW网康防火墙
 published: '2024-07-10'
 poc: Not yet public

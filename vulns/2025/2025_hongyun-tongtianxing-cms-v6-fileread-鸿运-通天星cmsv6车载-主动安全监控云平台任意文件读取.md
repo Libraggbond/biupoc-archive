@@ -3,6 +3,7 @@ title: 'hongyun-tongtianxing-cms-v6-fileread: 鸿运(通天星CMSV6车载)主动
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鸿运 通天星CMS V6
 published: '2025-08-01'
 poc: Public

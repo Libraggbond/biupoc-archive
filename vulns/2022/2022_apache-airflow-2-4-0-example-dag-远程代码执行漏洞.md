@@ -3,6 +3,7 @@ title: Apache Airflow < 2.4.0 example dag 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: apache
 product: Apache Airflow
 published: '2022-11-15'
 poc: Not yet public

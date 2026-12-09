@@ -3,6 +3,7 @@ title: Red Hat Keycloak 签名验证不当漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: Keycloak
 published: '2024-09-23'
 poc: Not yet public

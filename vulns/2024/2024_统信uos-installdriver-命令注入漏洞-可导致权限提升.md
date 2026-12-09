@@ -3,6 +3,7 @@ title: 统信uos installDriver 命令注入漏洞 可导致权限提升
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 统信UOS
 published: '2024-08-28'
 poc: Not yet public

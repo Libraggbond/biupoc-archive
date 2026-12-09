@@ -3,6 +3,7 @@ title: Yii Framework 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Yii
 published: '2017-07-22'
 poc: Not yet public

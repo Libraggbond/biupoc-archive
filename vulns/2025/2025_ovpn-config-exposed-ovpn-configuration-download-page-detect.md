@@ -3,6 +3,7 @@ title: 'ovpn-config-exposed: OVPN Configuration Download Page - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: openvpn
 product: OVPN
 published: '2025-08-01'
 poc: Public

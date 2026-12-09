@@ -3,6 +3,7 @@ title: OwnCloud for iOS 安全绕过漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: apple
 product: OwnCloud for iOS
 published: '2015-10-28'
 poc: Not yet public

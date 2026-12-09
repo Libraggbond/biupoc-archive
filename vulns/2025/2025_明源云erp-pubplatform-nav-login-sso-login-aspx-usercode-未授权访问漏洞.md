@@ -3,6 +3,7 @@ title: 明源云ERP /PubPlatform/Nav/Login/SSO/Login.aspx usercode 未授权访�
 cve: ''
 severity: 严重
 type: 未授权访问,HW-2023,两高一弱
+vendor: 明源云
 product: 明源云ERP
 published: '2025-07-04'
 poc: Not yet public

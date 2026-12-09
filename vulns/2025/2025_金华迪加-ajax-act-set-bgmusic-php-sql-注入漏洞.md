@@ -3,6 +3,7 @@ title: 金华迪加 ajax_act_set_bgmusic.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: 金华迪加
 published: '2025-11-14'
 poc: Not yet public

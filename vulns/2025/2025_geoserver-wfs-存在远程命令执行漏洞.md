@@ -3,6 +3,7 @@ title: geoserver wfs 存在远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: geoserver
 product: GeoServer
 published: '2025-02-24'
 poc: Not yet public

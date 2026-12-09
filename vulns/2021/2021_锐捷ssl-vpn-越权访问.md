@@ -3,6 +3,7 @@ title: 锐捷SSL VPN 越权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 锐捷
 product: ssl
 published: '2021-03-31'
 poc: Not yet public

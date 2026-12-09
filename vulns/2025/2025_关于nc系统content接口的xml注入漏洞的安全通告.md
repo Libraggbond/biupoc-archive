@@ -3,6 +3,7 @@ title: 关于NC系统content接口的XML注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2025-08-25'
 poc: Not yet public

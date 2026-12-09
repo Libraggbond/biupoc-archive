@@ -3,6 +3,7 @@ title: 管e通零售移动管理系统软件 /enjoyRMIS_WS/WS/BaseInfo/CWSSurvey
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 管e通零售移动管理系统软件
 published: '2025-11-28'
 poc: Not yet public

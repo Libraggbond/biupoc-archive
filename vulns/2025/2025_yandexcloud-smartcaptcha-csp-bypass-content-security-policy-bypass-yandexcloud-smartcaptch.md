@@ -3,6 +3,7 @@ title: 'yandexcloud-smartcaptcha-csp-bypass: Content-Security-Policy Bypass - Ya
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: yandexcloud-smartcaptcha
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 研華科技｜Hospital Queuing Management - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 研華科技Hospital Queuing Management
 published: '2026-06-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ncast盈可视 高清智能录播系统存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Ncast盈可视
 published: '2024-01-10'
 poc: Not yet public

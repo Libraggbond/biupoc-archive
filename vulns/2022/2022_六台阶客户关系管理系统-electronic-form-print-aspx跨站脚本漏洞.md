@@ -3,6 +3,7 @@ title: 六台阶客户关系管理系统 Electronic_Form_Print.aspx跨站脚本�
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: 六台阶
 published: '2022-05-13'
 poc: Not yet public

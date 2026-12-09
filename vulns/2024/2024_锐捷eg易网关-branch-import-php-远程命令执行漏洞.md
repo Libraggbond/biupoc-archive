@@ -3,6 +3,7 @@ title: 锐捷EG易网关 branch_import.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷EG易网关
 published: '2024-05-07 14:54:43'
 poc: Not yet public

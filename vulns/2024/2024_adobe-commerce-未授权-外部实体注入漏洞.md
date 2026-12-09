@@ -3,6 +3,7 @@ title: Adobe Commerce 未授权 外部实体注入漏洞
 cve: ''
 severity: 严重
 type: XML注入
+vendor: adobe
 product: Adobe Commerce
 published: '2024-06-18'
 poc: Not yet public

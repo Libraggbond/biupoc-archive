@@ -3,6 +3,7 @@ title: SchoolCMS 后台任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: SchoolCMS
 published: '2022-02-08'
 poc: Not yet public

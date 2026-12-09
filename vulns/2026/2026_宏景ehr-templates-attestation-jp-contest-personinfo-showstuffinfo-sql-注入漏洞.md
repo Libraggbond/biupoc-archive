@@ -3,6 +3,7 @@ title: 宏景eHR /templates/attestation/../../jp_contest/personinfo/ShowStuffInf
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 宏景
 product: 宏景eHR
 published: '2026-01-16'
 poc: Not yet public

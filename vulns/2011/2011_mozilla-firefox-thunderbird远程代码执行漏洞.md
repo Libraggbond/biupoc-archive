@@ -3,6 +3,7 @@ title: Mozilla Firefox/Thunderbird远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Mozilla Firefox Thunderbird
 published: '2011-12-21'
 poc: Not yet public

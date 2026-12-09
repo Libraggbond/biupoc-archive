@@ -3,6 +3,7 @@ title: 'wp-smushit-fpd: WP Smushit - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: wp-smushit
 published: '2026-01-08'
 poc: Public

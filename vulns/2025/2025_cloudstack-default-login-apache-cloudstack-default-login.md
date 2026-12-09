@@ -3,6 +3,7 @@ title: 'cloudstack-default-login: Apache CloudStack - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache CloudStack
 published: '2025-08-01'
 poc: Public

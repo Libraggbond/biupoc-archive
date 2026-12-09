@@ -3,6 +3,7 @@ title: Hanweb reg_2.jsp sysid-文件包含漏洞
 cve: ''
 severity: 低危
 type: 本地文件包含
+vendor: ''
 product: Hanweb
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'docker-remote-api: Docker Remote API'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: docker-remote-api
 published: '2025-08-01'
 poc: Public

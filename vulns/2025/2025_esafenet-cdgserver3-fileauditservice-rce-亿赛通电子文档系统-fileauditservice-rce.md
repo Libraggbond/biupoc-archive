@@ -3,6 +3,7 @@ title: 'esafenet-cdgserver3-fileauditservice-rce: 亿赛通电子文档系统 Fi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: esafenet cdg server file audit service
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 关于NC及NC Cloud的代码注入漏洞安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-10-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微-Ecology10 getFieldValueFun SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微Ecology10
 published: '2026-07-29 16:38:43'
 poc: Not yet public

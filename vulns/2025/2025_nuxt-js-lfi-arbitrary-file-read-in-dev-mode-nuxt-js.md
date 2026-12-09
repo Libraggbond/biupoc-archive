@@ -3,6 +3,7 @@ title: 'nuxt-js-lfi: Arbitrary File Read in Dev Mode - Nuxt.js'
 cve: ''
 severity: 高危
 type: ''
+vendor: nuxt
 product: nuxt js
 published: '2025-08-01'
 poc: Public

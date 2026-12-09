@@ -3,6 +3,7 @@ title: 致远互联分析云 DownloadFile 接口存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 致远
 product: 致远互联分析云
 published: '2026-09-24'
 poc: Not yet public

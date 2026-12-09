@@ -3,6 +3,7 @@ title: 'gcp-cloud-func-gen1-deprecated: Deprecated 1st Generation Google Cloud F
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Google Cloud Functions
 published: '2025-08-01'
 poc: Public

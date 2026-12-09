@@ -3,6 +3,7 @@ title: Vmware vSphere 基于log4J组件的远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: vmware
 product: Vmware vSphere
 published: '2021-12-14'
 poc: Not yet public

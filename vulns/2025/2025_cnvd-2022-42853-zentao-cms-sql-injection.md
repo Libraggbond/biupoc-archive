@@ -3,6 +3,7 @@ title: 'CNVD-2022-42853: ZenTao CMS - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: easycorp
 product: ZenTao CMS
 published: '2025-08-01'
 poc: Public

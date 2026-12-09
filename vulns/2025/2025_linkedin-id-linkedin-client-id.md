@@ -3,6 +3,7 @@ title: 'linkedin-id: Linkedin Client ID'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Linkedin Client ID
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'yahoo-search-csp-bypass: Content-Security-Policy Bypass - Yahoo Search'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Yahoo Search
 published: '2025-08-01'
 poc: Public

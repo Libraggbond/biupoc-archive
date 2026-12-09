@@ -3,6 +3,7 @@ title: 博斯外贸管理软件V6.0 /loginednew.jsp SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,AI
+vendor: ''
 product: 博斯外贸管理软件
 published: '2025-05-23'
 poc: Not yet public

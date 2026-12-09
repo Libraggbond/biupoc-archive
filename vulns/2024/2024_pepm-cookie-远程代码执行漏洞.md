@@ -3,6 +3,7 @@ title: PEPM Cookie 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: PEPM
 published: '2024-08-02'
 poc: Not yet public

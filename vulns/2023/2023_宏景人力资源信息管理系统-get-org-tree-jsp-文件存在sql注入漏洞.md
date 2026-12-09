@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 get_org_tree.jsp 文件存在SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2023-10-19'
 poc: Not yet public

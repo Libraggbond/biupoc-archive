@@ -3,6 +3,7 @@ title: Allegra SiteConfigAction 认证绕过漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: Allegra SiteConfigAction
 published: '2024-08-01'
 poc: Not yet public

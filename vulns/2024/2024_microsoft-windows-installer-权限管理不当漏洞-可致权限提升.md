@@ -3,6 +3,7 @@ title: Microsoft Windows Installer 权限管理不当漏洞 可致权限提升
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-09-11'
 poc: Not yet public

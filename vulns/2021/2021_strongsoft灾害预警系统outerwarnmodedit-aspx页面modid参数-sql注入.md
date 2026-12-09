@@ -3,6 +3,7 @@ title: Strongsoft灾害预警系统OuterWarnModEdit.aspx页面ModID参数-SQL注
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Strongsoft灾害预警系统
 published: '2021-01-19'
 poc: Not yet public

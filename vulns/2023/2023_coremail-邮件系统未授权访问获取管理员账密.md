@@ -3,6 +3,7 @@ title: Coremail 邮件系统未授权访问获取管理员账密
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Coremail
 published: '2023-08-16'
 poc: Not yet public

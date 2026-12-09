@@ -3,6 +3,7 @@ title: Grafana 竞争条件未授权访问
 cve: ''
 severity: 中危
 type: 条件竞争
+vendor: grafana
 product: Grafana
 published: '2022-11-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'lightstreamer-dashboard-exposure: Lightstreamer Dashboard Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Lightstreamer Dashboard Exposure
 published: '2026-01-16'
 poc: Public

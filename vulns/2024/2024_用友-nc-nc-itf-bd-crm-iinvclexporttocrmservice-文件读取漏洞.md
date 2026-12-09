@@ -3,6 +3,7 @@ title: 用友 NC /nc.itf.bd.crm.IInvclExportToCrmService 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 用友
 product: 用友NC
 published: '2024-12-06'
 poc: Not yet public

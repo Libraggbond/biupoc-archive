@@ -3,6 +3,7 @@ title: FastBee-开源物联网平台 download 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: fastbee
 product: FastBee
 published: '2024-09-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: H2db console /login.do 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: H2db console
 published: '2025-09-12'
 poc: Not yet public

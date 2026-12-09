@@ -3,6 +3,7 @@ title: GitLab CE/EE 需授权 身份验证缺陷漏洞
 cve: ''
 severity: 高危
 type: 安全模式绕过
+vendor: gitlab
 product: GitLab
 published: '2024-10-10'
 poc: Not yet public

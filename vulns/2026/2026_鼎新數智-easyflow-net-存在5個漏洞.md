@@ -3,6 +3,7 @@ title: 鼎新數智｜EasyFlow .NET - 存在5個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-30'
 poc: Not yet public

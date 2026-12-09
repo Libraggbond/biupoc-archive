@@ -3,6 +3,7 @@ title: AlienVault Unified Security Management 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: AlienVault Unified Security Management
 published: '2015-05-01'
 poc: Not yet public

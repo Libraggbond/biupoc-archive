@@ -3,6 +3,7 @@ title: Flowise /api/v1/chatflows 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: flowise
 product: ''
 published: '2026-09-29'
 poc: Public

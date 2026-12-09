@@ -3,6 +3,7 @@ title: 'thinkadmin-v6-readfile: Thinkadmin v6 readfile'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Thinkadmin v6
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: nginxWebUI addOver 任意用户创建漏洞
 cve: ''
 severity: 中危
 type: 远程命令执行
+vendor: ''
 product: Gin
 published: '2024-04-24'
 poc: Not yet public

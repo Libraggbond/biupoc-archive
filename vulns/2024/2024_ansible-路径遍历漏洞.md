@@ -3,6 +3,7 @@ title: Ansible 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: Ansible
 published: '2024-01-03'
 poc: Not yet public

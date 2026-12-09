@@ -3,6 +3,7 @@ title: SparkShop /api/Common/uploadFile 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: SHOP++
 published: '2024-07-16'
 poc: Not yet public

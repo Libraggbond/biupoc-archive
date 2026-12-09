@@ -3,6 +3,7 @@ title: 'elasticsearch5-log4j-rce: Elasticsearch 5 - Remote Code Execution (Apach
 cve: ''
 severity: 高危
 type: ''
+vendor: elastic
 product: Elasticsearch 5
 published: '2025-08-01'
 poc: Public

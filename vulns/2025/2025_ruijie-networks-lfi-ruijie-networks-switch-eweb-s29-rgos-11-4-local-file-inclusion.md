@@ -3,6 +3,7 @@ title: 'ruijie-networks-lfi: Ruijie Networks Switch eWeb S29_RGOS 11.4 - Local F
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: Ruijie Networks Switch
 published: '2025-08-01'
 poc: Public

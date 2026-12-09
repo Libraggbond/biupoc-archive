@@ -3,6 +3,7 @@ title: Owncast存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: owncast_project
 product: Owncast
 published: '2026-04-08'
 poc: Not yet public

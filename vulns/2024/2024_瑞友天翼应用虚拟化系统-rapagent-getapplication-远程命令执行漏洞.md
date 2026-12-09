@@ -3,6 +3,7 @@ title: 瑞友天翼应用虚拟化系统 RAPAgent GETApplication 远程命令执
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 瑞友天翼
 product: 瑞友天翼应用虚拟化系统
 published: '2024-04-09 17:57:21'
 poc: Not yet public

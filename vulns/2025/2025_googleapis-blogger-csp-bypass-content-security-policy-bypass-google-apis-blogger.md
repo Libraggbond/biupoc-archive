@@ -3,6 +3,7 @@ title: 'googleapis-blogger-csp-bypass: Content-Security-Policy Bypass - Google A
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: googleapis-blogger
 published: '2025-08-01'
 poc: Public

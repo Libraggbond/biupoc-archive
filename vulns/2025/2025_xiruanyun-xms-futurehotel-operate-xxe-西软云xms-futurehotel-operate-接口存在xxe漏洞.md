@@ -3,6 +3,7 @@ title: 'xiruanyun-xms-futurehotel-operate-xxe: 西软云XMS-futurehotel-operate 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: xiruanyun-xms-futurehotel-operate
 published: '2025-08-01'
 poc: Public

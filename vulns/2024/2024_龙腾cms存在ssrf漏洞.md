@@ -3,6 +3,7 @@ title: 龙腾CMS存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: 龙腾CMS
 published: '2024-08-07'
 poc: Not yet public

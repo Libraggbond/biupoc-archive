@@ -3,6 +3,7 @@ title: 'dlink-centralized-default-login: D-Link AC Centralized Management System
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: D-Link AC Centralized Management System
 published: '2025-08-01'
 poc: Public

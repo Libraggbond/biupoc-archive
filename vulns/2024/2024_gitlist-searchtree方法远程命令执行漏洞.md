@@ -3,6 +3,7 @@ title: GitList searchTree方法远程命令执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: gitlist
 product: GitList
 published: '2024-07-12'
 poc: Not yet public

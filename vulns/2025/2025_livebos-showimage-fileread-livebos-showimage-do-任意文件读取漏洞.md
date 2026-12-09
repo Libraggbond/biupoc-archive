@@ -3,6 +3,7 @@ title: 'livebos-showimage-fileread: LiveBOS ShowImage.do 任意文件读取漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: LiveBOS ShowImage
 published: '2025-08-01'
 poc: Public

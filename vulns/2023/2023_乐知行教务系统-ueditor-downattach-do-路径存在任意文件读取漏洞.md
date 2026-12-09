@@ -3,6 +3,7 @@ title: 乐知行教务系统 /ueditor/downAttach.do 路径存在任意文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 乐知行
 published: '2023-03-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Oracle WebLogic Server 未授权 输入验证不当漏洞 可导致敏感
 cve: ''
 severity: 高危
 type: 其它
+vendor: oracle
 product: Oracle
 published: '2024-10-16'
 poc: Not yet public

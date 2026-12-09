@@ -3,6 +3,7 @@ title: H3C-Web网管系统 aaa_portal_auth_free_submit 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: H3C-Web网管系统
 published: '2024-12-31 17:39:19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'chanjet-tplus-ufida-sqli: Chanjet TPluse Ufida.T.SM.Login.UIP - SQL inje
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: Chanjet TPlus Ufida
 published: '2025-08-01'
 poc: Public

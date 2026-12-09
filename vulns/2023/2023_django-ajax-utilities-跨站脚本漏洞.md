@@ -3,6 +3,7 @@ title: Django AJAX Utilities 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: djangoproject
 product: Django
 published: '2023-03-11'
 poc: Not yet public

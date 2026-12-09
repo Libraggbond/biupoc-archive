@@ -3,6 +3,7 @@ title: 亿赛通 /CDGServer3/workflowE/useractivate/update.jsp SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱2025,盲注
+vendor: ''
 product: 亿赛通
 published: '2025-08-22'
 poc: Not yet public

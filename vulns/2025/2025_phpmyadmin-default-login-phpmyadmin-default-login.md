@@ -3,6 +3,7 @@ title: 'phpmyadmin-default-login: phpMyAdmin - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpmyadmin
 product: phpMyAdmin
 published: '2025-08-01'
 poc: Public

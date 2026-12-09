@@ -3,6 +3,7 @@ title: Jeeplus /a/login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令,两高一弱
+vendor: jeeplus
 product: Jeeplus
 published: '2024-08-16'
 poc: Not yet public

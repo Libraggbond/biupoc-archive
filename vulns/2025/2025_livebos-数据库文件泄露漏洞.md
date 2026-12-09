@@ -3,6 +3,7 @@ title: LiveBos 数据库文件泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: LiveBos
 published: '2025-07-03 11:40:06'
 poc: Not yet public

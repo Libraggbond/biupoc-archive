@@ -3,6 +3,7 @@ title: 'sound4-directory-listing: SOUND4 Impact/Pulse/First/Eco <=2.x - Informat
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: sound4-directory-listing
 published: '2025-08-01'
 poc: Public

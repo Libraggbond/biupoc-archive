@@ -3,6 +3,7 @@ title: 用友NC querygoodsgridbycode SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,HW-2024
+vendor: 用友
 product: 用友NC
 published: '2024-07-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-storage-trusted-access-disabled: Azure Storage Trusted Microsoft S
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Storage
 published: '2025-08-01'
 poc: Public

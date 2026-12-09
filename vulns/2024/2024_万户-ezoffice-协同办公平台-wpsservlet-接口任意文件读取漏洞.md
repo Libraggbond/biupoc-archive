@@ -3,6 +3,7 @@ title: 万户 ezOFFICE 协同办公平台 wpsservlet 接口任意文件读取漏
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 万户
 product: ezOFFICE
 published: '2024-07-24'
 poc: Not yet public

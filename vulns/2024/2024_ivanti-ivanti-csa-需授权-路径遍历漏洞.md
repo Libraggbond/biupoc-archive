@@ -3,6 +3,7 @@ title: Ivanti Ivanti CSA 需授权 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载/读取
+vendor: ''
 product: Ivanti
 published: '2024-10-09'
 poc: Not yet public

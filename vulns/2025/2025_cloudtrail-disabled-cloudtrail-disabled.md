@@ -3,6 +3,7 @@ title: 'cloudtrail-disabled: CloudTrail Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CloudTrail
 published: '2025-08-01'
 poc: Public

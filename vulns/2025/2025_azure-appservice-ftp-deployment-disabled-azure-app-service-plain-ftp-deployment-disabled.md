@@ -3,6 +3,7 @@ title: 'azure-appservice-ftp-deployment-disabled: Azure App Service Plain FTP De
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure app service
 published: '2025-08-01'
 poc: Public

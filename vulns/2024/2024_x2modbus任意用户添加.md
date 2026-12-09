@@ -3,6 +3,7 @@ title: X2Modbus任意用户添加
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: X2Modbus
 published: '2024-04-09'
 poc: Not yet public

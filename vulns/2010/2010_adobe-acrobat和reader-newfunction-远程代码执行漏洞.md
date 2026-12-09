@@ -3,6 +3,7 @@ title: Adobe Acrobat和Reader 'newfunction'远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: adobe
 product: Reader
 published: '2010-07-01'
 poc: Not yet public

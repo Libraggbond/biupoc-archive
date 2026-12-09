@@ -3,6 +3,7 @@ title: 武汉思创易控科技有限公司Cetron无线网络控制器软件存�
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Cetron无线网络控制器软件
 published: '2026-02-26'
 poc: Not yet public

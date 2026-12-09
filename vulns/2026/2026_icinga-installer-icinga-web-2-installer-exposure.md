@@ -3,6 +3,7 @@ title: 'icinga-installer: Icinga Web 2 Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: icinga
 product: icinga web 2
 published: '2026-04-09'
 poc: Public

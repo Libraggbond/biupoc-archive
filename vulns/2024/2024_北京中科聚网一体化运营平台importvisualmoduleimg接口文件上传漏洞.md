@@ -3,6 +3,7 @@ title: 北京中科聚网一体化运营平台importVisualModuleImg接口文件�
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 中科聚网一体化运营平台
 published: '2024-07-27'
 poc: Public

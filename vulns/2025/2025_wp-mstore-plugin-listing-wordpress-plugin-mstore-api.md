@@ -3,6 +3,7 @@ title: 'wp-mstore-plugin-listing: Wordpress Plugin MStore API'
 cve: ''
 severity: 低危
 type: ''
+vendor: inspireui
 product: wp mstore plugin listing
 published: '2025-08-01'
 poc: Public

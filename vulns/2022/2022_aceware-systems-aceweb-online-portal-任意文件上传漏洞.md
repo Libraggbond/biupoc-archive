@@ -3,6 +3,7 @@ title: ACEware Systems ACEweb Online Portal 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: ''
 product: ACEware Systems ACEweb Online Portal
 published: '2022-06-04'
 poc: Not yet public

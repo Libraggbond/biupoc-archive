@@ -3,6 +3,7 @@ title: IBM Rational Rhapsody Design Manager和Rational Software Architect Design
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: IBM Rational Rhapsody Design Manager
 published: '2018-07-19'
 poc: Not yet public

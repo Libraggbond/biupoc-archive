@@ -3,6 +3,7 @@ title: vulhub httpd apache 解析漏洞
 cve: ''
 severity: 高危
 type: 代码问题
+vendor: apache
 product: apache_http_server
 published: '2025-12-12'
 poc: Not yet public

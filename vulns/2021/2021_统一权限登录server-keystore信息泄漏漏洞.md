@@ -3,6 +3,7 @@ title: 统一权限登录server.keystore信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Gin
 published: '2021-01-28'
 poc: Not yet public

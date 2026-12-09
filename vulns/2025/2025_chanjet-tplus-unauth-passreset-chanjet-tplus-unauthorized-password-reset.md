@@ -3,6 +3,7 @@ title: 'chanjet-tplus-unauth-passreset: Chanjet Tplus - Unauthorized Password Re
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: chanjet-tplus
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'skycaiji-install: SkyCaiji - Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: skycaiji
 published: '2025-08-01'
 poc: Public

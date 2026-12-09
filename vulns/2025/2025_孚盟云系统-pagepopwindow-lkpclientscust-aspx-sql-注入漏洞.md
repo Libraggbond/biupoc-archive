@@ -3,6 +3,7 @@ title: 孚盟云系统 /PagePopWindow/lkpClientsCust.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云系统
 published: '2025-12-19'
 poc: Not yet public

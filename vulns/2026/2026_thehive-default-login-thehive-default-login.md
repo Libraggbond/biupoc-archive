@@ -3,7 +3,8 @@ title: 'thehive-default-login: TheHive - Default Login'
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: strangebee
+product: thehive
 published: '2026-12-08'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：thehive
 - **收录日期**：2026-12-08
 - **PoC 状态**：Public
 

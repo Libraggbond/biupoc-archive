@@ -3,6 +3,7 @@ title: Cisco IOS WebVPN/SSLVPN HTTPS报文 远程拒绝服务漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: cisco
 product: Cisco IOS
 published: '2009-03-28'
 poc: Not yet public

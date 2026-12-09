@@ -3,6 +3,7 @@ title: 力软敏捷开发框架 CrawlerHandler 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 力软敏捷开发框架
 published: '2025-05-20'
 poc: Not yet public

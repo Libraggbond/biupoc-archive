@@ -3,6 +3,7 @@ title: 深科特 LEAN MES系统 MesATEApi.asmx 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: 深科特
 product: lean-mes
 published: '2026-01-15'
 poc: Not yet public

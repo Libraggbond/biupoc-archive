@@ -3,6 +3,7 @@ title: 'ojs-installer: Open Journal Systems Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: openjournalsystems
 product: Open Journal Systems Installer
 published: '2025-08-01'
 poc: Public

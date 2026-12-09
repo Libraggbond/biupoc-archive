@@ -3,6 +3,7 @@ title: 'easyimage-downphp-lfi: EasyImage down.php - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EasyImage
 published: '2025-08-01'
 poc: Public

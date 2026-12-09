@@ -3,6 +3,7 @@ title: Samsung NET-i ware多个拒绝服务和远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Samsung NET-i ware
 published: '2012-08-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gradio-lfi: Gradio - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: gradio_app
 product: Gradio
 published: '2025-11-07'
 poc: Public

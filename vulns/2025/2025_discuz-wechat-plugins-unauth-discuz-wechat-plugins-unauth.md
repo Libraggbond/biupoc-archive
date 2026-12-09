@@ -3,6 +3,7 @@ title: 'discuz-wechat-plugins-unauth: Discuz Wechat Plugins Unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Discuz Wechat Plugins Unauth
 published: '2025-08-01'
 poc: Public

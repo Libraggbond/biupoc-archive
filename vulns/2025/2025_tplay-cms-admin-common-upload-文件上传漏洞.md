@@ -3,6 +3,7 @@ title: Tplay-cms /admin/common/upload 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Tplay-cms
 published: '2025-11-21'
 poc: Not yet public

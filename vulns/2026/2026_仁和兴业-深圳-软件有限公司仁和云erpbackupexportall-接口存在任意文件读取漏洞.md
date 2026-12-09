@@ -3,6 +3,7 @@ title: 仁和兴业（深圳）软件有限公司仁和云ERPbackupexportall 接
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: ''
 published: '2026-08-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 短视频矩阵营销系统 /index.php/admin/Userinfo/poihuoqu 文件读�
 cve: ''
 severity: 低危
 type: 文件读取
+vendor: ''
 product: 短视频矩阵营销系统
 published: '2024-11-08'
 poc: Not yet public

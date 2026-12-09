@@ -3,6 +3,7 @@ title: 金和OA IsHaveFTask.aspx 存在XXE漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 金和
 product: 金和OA
 published: '2025-07-14'
 poc: Not yet public

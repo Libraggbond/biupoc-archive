@@ -3,6 +3,7 @@ title: SpaceLogic C-Bus Home Controller 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: ELOG
 published: '2024-02-22'
 poc: Not yet public

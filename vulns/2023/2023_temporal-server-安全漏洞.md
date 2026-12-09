@@ -3,6 +3,7 @@ title: Temporal Server 安全漏洞
 cve: ''
 severity: 高危
 type: 不安全的资源默认初始化
+vendor: ''
 product: temporal
 published: '2023-06-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-aks-use-private-kv: Azure AKS Encryption at Rest Not Using Private
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure AKS use private kv
 published: '2025-08-01'
 poc: Public

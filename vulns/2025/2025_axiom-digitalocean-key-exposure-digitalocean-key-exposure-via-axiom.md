@@ -3,6 +3,7 @@ title: 'axiom-digitalocean-key-exposure: DigitalOcean Key Exposure via Axiom'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: DigitalOcean
 published: '2025-08-01'
 poc: Public

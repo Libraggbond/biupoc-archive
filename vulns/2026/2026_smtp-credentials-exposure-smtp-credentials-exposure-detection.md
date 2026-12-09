@@ -3,6 +3,7 @@ title: 'smtp-credentials-exposure: SMTP Credentials Exposure - Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: smtp credentials exposure
 published: '2026-01-08'
 poc: Public

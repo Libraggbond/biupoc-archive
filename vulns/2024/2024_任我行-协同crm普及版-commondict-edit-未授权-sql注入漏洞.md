@@ -3,6 +3,7 @@ title: 任我行 协同CRM普及版 /CommonDict/Edit 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 任我行CRM
 published: '2024-11-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'springboot-log4j-rce: Spring Boot - Remote Code Execution (Apache Log4j)
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: Spring Boot
 published: '2025-08-01'
 poc: Public

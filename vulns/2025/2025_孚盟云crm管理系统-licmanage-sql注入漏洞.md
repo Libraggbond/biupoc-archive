@@ -3,6 +3,7 @@ title: 孚盟云CRM管理系统 LicManage SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云
 published: '2025-01-07'
 poc: Not yet public

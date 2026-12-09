@@ -3,6 +3,7 @@ title: 赛诸葛数字化智能中台系统 login 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 赛诸葛数字化智能中台系统
 published: '2024-12-26'
 poc: Not yet public

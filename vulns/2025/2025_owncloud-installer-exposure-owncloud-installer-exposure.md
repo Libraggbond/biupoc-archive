@@ -3,6 +3,7 @@ title: 'owncloud-installer-exposure: OwnCloud Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: owncloud
 product: owncloud
 published: '2025-08-01'
 poc: Public

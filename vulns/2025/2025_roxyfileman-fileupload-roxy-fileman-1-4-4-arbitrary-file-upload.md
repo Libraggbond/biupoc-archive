@@ -3,6 +3,7 @@ title: 'roxyfileman-fileupload: Roxy Fileman 1.4.4 - Arbitrary File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Roxy Fileman
 published: '2025-08-01'
 poc: Public

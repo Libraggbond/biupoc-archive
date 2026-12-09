@@ -3,6 +3,7 @@ title: 宇视科技视频监控 main-cgi 文件信息泄露漏洞
 cve: ''
 severity: 高危
 type: 命令执行,信息泄露
+vendor: ''
 product: 宇视科技视频监控
 published: '2023-09-15'
 poc: Not yet public

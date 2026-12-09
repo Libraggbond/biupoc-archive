@@ -3,6 +3,7 @@ title: 'crlf-injection-generic: CRLF - Injection Detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: crlf-injection-generic
 published: '2025-08-01'
 poc: Public

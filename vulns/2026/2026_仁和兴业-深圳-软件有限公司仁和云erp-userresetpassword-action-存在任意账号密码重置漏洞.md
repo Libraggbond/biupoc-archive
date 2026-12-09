@@ -3,6 +3,7 @@ title: 仁和兴业（深圳）软件有限公司仁和云ERP userresetPassword.
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: ''
 published: '2026-08-26'
 poc: Not yet public

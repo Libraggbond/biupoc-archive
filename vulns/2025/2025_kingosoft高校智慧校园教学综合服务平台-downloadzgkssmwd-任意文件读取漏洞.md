@@ -3,6 +3,7 @@ title: KINGOSOFT高校智慧校园教学综合服务平台 downloadzgkssmwd 任�
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: ''
 product: 高校智慧校园教学综合服务平台
 published: '2025-11-03'
 poc: Public

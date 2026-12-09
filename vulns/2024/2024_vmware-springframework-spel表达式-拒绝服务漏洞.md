@@ -3,6 +3,7 @@ title: Vmware SpringFramework SPEL表达式 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: vmware
 product: Vmware SpringFramework
 published: '2024-08-19'
 poc: Not yet public

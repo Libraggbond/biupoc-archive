@@ -3,6 +3,7 @@ title: 'opennms-dashboard-exposure: OpenNMS Dashboard - Exposure Detection'
 cve: ''
 severity: 中危
 type: ''
+vendor: opennms
 product: opennms dashboard exposure
 published: '2026-01-24'
 poc: Public

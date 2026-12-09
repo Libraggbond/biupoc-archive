@@ -3,6 +3,7 @@ title: SpringBlade /api/blade-log/error/list 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: spring
 product: SpringBlade
 published: '2024-03-06'
 poc: Not yet public

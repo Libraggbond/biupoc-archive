@@ -3,6 +3,7 @@ title: 学分制系统存在SQL注入漏洞导致Getshell
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 学分制系统
 published: '2024-06-19'
 poc: Not yet public

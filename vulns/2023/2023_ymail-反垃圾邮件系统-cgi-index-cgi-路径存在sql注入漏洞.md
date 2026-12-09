@@ -3,6 +3,7 @@ title: YMail 反垃圾邮件系统 /cgi/index.cgi 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: YMail
 published: '2023-03-27'
 poc: Not yet public

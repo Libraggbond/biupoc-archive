@@ -3,6 +3,7 @@ title: 城通科技 学生测评系统 /All_Clumn.aspx存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 城通科技学生测评系统
 published: '2022-04-12'
 poc: Not yet public

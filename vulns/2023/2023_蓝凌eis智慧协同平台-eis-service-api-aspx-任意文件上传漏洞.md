@@ -3,6 +3,7 @@ title: 蓝凌EIS智慧协同平台 /eis/service/api.aspx 任意文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2023-08-31'
 poc: Not yet public

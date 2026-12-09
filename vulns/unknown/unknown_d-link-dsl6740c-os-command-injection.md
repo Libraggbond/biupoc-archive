@@ -3,6 +3,7 @@ title: D-Link DSL6740C - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: D-Link DSL6740C
 published: ''
 poc: Not yet public

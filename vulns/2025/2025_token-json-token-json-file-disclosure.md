@@ -3,6 +3,7 @@ title: 'token-json: Token Json File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: tokenjson
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友U8 CRM changebgflag.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8+CRM
 published: '2026-02-02'
 poc: Not yet public

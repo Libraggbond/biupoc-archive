@@ -3,6 +3,7 @@ title: 多客圈子论坛系统 /index.php/api/login/httPGet 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 多客圈子论坛系统
 published: '2024-07-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友ISM系统 XXE 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友ISM系统
 published: '2025-07-14 17:08:37'
 poc: Not yet public

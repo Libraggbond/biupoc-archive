@@ -3,6 +3,7 @@ title: 'hazelcast-management-exposure: Hazelcast Management Center - Configurati
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Hazelcast Management Center
 published: '2026-06-17'
 poc: Public

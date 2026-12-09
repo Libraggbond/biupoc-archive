@@ -3,6 +3,7 @@ title: URVE Web Manager uploader.php任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: URVE Web Manager
 published: '2022-06-30'
 poc: Not yet public

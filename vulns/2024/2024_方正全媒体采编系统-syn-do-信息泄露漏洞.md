@@ -3,6 +3,7 @@ title: 方正全媒体采编系统 syn.do 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 方正
 product: 方正全媒体采编系统
 published: '2024-08-14'
 poc: Not yet public

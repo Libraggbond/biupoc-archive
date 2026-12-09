@@ -3,6 +3,7 @@ title: 'secrets-rotation-disabled: Secret Rotation Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: secrets-rotation-disabled
 published: '2025-08-01'
 poc: Public

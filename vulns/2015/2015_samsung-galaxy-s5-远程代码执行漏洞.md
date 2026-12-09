@@ -3,6 +3,7 @@ title: Samsung Galaxy S5 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Samsung Galaxy S5
 published: '2015-07-06'
 poc: Not yet public

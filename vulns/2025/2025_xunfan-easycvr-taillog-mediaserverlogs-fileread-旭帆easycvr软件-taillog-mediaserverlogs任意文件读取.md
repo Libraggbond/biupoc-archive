@@ -3,6 +3,7 @@ title: 'xunfan-easycvr-taillog-mediaserverlogs-fileread: 旭帆EasyCVR软件-tai
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: xunfan easycvr
 published: '2025-08-01'
 poc: Public

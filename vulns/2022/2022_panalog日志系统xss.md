@@ -3,6 +3,7 @@ title: Panalog日志系统XSS
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: Panalog
 published: '2022-09-22'
 poc: Not yet public

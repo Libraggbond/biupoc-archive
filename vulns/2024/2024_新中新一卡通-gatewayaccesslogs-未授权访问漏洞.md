@@ -3,6 +3,7 @@ title: 新中新一卡通 gatewayAccessLogs 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 新中新一卡通
 published: '2024-12-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PowerJob /job/list 接口未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: powerjob
 product: PowerJob
 published: '2023-05-12'
 poc: Not yet public

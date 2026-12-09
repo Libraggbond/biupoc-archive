@@ -3,6 +3,7 @@ title: 'CNVD-2021-43984: MPSec ISG1000 Security Gateway - Arbitrary File Downloa
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MPSec ISG1000 Security Gateway
 published: '2025-08-01'
 poc: Public

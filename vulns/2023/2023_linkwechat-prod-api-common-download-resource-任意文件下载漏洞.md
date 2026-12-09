@@ -3,6 +3,7 @@ title: LinkWechat /prod-api/common/download/resource 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: LinkWeChat
 published: '2023-09-04'
 poc: Not yet public

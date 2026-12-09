@@ -3,6 +3,7 @@ title: 'oracle-siebel-xss: Oracle Siebel Loyalty 8.1 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: Oracle Siebel Loyalty
 published: '2025-08-01'
 poc: Public

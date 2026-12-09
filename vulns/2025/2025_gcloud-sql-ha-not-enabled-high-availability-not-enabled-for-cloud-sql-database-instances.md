@@ -3,6 +3,7 @@ title: 'gcloud-sql-ha-not-enabled: High Availability Not Enabled for Cloud SQL D
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud sql
 published: '2025-08-01'
 poc: Public

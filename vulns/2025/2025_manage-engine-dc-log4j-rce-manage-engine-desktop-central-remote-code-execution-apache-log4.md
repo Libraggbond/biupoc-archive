@@ -3,6 +3,7 @@ title: 'manage-engine-dc-log4j-rce: Manage Engine Desktop Central - Remote Code 
 cve: ''
 severity: 高危
 type: ''
+vendor: zohocorp
 product: Manage Engine Desktop Central
 published: '2025-08-01'
 poc: Public

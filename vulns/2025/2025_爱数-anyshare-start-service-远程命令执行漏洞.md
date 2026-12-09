@@ -3,6 +3,7 @@ title: 爱数-AnyShare start_service 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 爱数AnyShare
 published: '2025-07-01 19:18:29'
 poc: Public

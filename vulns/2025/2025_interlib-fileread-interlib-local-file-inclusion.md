@@ -3,6 +3,7 @@ title: 'interlib-fileread: Interlib - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: interlib
 published: '2025-08-01'
 poc: Public

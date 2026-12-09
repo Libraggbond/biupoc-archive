@@ -3,6 +3,7 @@ title: 用友-FE系统plugin_form_edit.jsp文件key参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友
 published: '2021-01-19'
 poc: Not yet public

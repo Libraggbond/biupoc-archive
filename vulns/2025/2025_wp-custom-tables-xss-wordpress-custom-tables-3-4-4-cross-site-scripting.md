@@ -3,6 +3,7 @@ title: 'wp-custom-tables-xss: WordPress Custom Tables 3.4.4 - Cross-Site Scripti
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Custom Tables
 published: '2025-08-01'
 poc: Public

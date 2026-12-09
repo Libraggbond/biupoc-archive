@@ -3,7 +3,8 @@ title: 'star-printer-default-login: Star Micronics TSP100III Printer - Default L
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: starmicronics
+product: tsp100iii
 published: '2026-11-29'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：tsp100iii
 - **收录日期**：2026-11-29
 - **PoC 状态**：Public
 

@@ -3,6 +3,7 @@ title: 'wp-easy-wp-smtp-log-exposure: WordPress Easy WP SMTP - Log Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Easy WP SMTP
 published: '2026-01-24'
 poc: Public

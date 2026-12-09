@@ -3,6 +3,7 @@ title: 明源地产ERP PhoneHandler 接口SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 明源云
 product: 明源ERP
 published: '2023-10-23'
 poc: Not yet public

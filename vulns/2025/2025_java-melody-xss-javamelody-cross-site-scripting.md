@@ -3,6 +3,7 @@ title: 'java-melody-xss: JavaMelody - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: JavaMelody
 published: '2025-08-01'
 poc: Public

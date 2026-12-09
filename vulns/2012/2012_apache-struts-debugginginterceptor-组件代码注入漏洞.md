@@ -3,6 +3,7 @@ title: Apache Struts ‘DebuggingInterceptor’组件代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: apache
 product: Apache Struts
 published: '2012-01-08'
 poc: Not yet public

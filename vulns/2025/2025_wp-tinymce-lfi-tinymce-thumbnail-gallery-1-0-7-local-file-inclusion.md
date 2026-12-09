@@ -3,6 +3,7 @@ title: 'wp-tinymce-lfi: Tinymce Thumbnail Gallery <=1.0.7 - Local File Inclusion
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Tinymce Thumbnail Gallery
 published: '2025-08-01'
 poc: Public

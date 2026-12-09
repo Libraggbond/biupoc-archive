@@ -3,6 +3,7 @@ title: NetAlertX /php/components/logs.php 文件读取漏洞
 cve: ''
 severity: 严重
 type: 任意文件读取
+vendor: netalertx
 product: NetAlertX
 published: '2025-04-08'
 poc: Not yet public

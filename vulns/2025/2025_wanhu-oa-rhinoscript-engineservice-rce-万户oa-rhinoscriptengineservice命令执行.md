@@ -3,6 +3,7 @@ title: 'wanhu-oa-rhinoscript-engineservice-rce: 万户OA-RhinoScriptEngineServic
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: wanhu oa rhinoscript engineservice
 published: '2025-08-01'
 poc: Public

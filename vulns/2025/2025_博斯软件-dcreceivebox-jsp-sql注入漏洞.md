@@ -3,6 +3,7 @@ title: 博斯软件 DCreceiveBox.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 博斯软件
 published: '2025-04-07'
 poc: Not yet public

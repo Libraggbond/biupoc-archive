@@ -3,6 +3,7 @@ title: 'google-translate-csp-bypass: Content-Security-Policy Bypass - Google Tra
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: google translate
 published: '2025-08-01'
 poc: Public

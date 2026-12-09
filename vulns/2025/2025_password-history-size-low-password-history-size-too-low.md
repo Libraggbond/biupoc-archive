@@ -3,6 +3,7 @@ title: 'password-history-size-low: Password History Size Too Low'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: 未找到软件名称
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'crxde-lite: CRXDE Lite - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: CRXDE Lite
 published: '2025-08-01'
 poc: Public

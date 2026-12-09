@@ -3,6 +3,7 @@ title: 大汉JCMS /design/readxml.jsp 存在任意文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 大汉JCMS
 published: '2024-04-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 万欣高校管理系统OpenScience_ItemInfo.aspx页面tblOpenScienceItem
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 万欣高校管理系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 华天动力协同办公系统 /OAapp/WebObjects/OAapp.woa/ws/WSTraceCrea
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 华天动力
 product: 华天动力协同办公系统
 published: '2025-12-05'
 poc: Not yet public

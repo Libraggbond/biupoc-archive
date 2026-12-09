@@ -3,6 +3,7 @@ title: ECEMS企业微电网能效管理平台任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: ECEMS企业微电网能效管理平台
 published: '2024-12-17'
 poc: Not yet public

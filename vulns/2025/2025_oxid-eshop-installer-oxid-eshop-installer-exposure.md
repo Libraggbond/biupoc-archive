@@ -3,6 +3,7 @@ title: 'oxid-eshop-installer: Oxid EShop Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: oxid-esales
 product: Oxid EShop Installer
 published: '2025-08-01'
 poc: Public

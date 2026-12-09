@@ -3,6 +3,7 @@ title: pixelimity 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: pixelimity
 published: '2025-05-30'
 poc: Not yet public

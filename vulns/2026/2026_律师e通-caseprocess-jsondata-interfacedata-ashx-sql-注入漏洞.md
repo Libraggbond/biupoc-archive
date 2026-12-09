@@ -3,6 +3,7 @@ title: 律师e通 /caseprocess/jsonData/interfaceData.ashx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 律师e通
 published: '2026-04-30'
 poc: Public

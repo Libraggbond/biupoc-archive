@@ -3,6 +3,7 @@ title: Cisco Prime Infrastructure Log File 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: cisco
 product: Cisco Prime Infrastructure
 published: '2016-03-04'
 poc: Not yet public

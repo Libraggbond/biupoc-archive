@@ -3,6 +3,7 @@ title: 'phpunit-result-cache-exposure: PHPUnit Result Cache File Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: phpunit_project
 product: phpunit
 published: '2025-08-01'
 poc: Public

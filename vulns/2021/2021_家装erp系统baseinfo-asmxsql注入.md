@@ -3,6 +3,7 @@ title: 家装ERP系统BaseInfo.asmxsql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 家装ERP系统
 published: '2021-08-05'
 poc: Not yet public

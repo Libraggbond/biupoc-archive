@@ -3,6 +3,7 @@ title: 科荣 AIO 管理系统 UtilServlet 文件 fileName 参数文件读取漏
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: 科荣AIO管理系统
 published: '2023-07-06'
 poc: Not yet public

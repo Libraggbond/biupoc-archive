@@ -3,6 +3,7 @@ title: 通达OA action_crawler.php存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 通达
 product: 通达OA
 published: '2023-12-18'
 poc: Not yet public

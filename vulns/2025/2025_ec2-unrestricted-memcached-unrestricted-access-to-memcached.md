@@ -3,6 +3,7 @@ title: 'ec2-unrestricted-memcached: Unrestricted Access to Memcached'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ec2 unrestricted memcached
 published: '2025-08-01'
 poc: Public

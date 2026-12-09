@@ -3,6 +3,7 @@ title: vBulletin < 5.5.4 代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: vbulletin
 product: vBulletin
 published: '2019-10-04'
 poc: Not yet public

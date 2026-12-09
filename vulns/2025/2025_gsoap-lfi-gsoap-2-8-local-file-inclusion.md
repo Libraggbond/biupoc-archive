@@ -3,6 +3,7 @@ title: 'gsoap-lfi: gSOAP 2.8 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gSOAP
 published: '2025-08-01'
 poc: Public

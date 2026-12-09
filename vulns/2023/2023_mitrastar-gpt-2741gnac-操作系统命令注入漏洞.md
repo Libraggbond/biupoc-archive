@@ -3,6 +3,7 @@ title: MitraStar GPT-2741GNAC 操作系统命令注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: MitraStar GPT-2741GNAC
 published: '2023-06-07'
 poc: Not yet public

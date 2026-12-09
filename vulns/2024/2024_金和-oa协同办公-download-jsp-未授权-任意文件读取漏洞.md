@@ -3,6 +3,7 @@ title: 金和 OA协同办公 download.jsp 未授权 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2024-10-31'
 poc: Not yet public

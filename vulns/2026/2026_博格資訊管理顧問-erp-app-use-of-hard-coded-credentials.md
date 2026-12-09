@@ -3,6 +3,7 @@ title: 博格資訊管理顧問｜ERP App - Use of Hard-coded Credentials
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 博格資訊管理顧問ERP App
 published: '2026-07-06'
 poc: Not yet public

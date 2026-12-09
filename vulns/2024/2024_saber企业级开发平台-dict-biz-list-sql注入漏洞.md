@@ -3,6 +3,7 @@ title: Saber企业级开发平台 dict-biz/list sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Saber
 published: '2024-04-16'
 poc: Not yet public

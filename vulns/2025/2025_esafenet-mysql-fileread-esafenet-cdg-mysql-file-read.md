@@ -3,6 +3,7 @@ title: 'esafenet-mysql-fileread: Esafenet CDG mysql - File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: esafenet
 product: esafenet-mysql
 published: '2025-08-01'
 poc: Public

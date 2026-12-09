@@ -3,6 +3,7 @@ title: WordPress plugin The Enable Shortcodes inside Widgets,Comments and Expert
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: wordpress
 product: WordPress
 published: '2024-11-01'
 poc: Not yet public

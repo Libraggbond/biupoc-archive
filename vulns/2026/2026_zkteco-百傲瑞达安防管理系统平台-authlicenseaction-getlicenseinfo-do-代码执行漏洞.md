@@ -3,6 +3,7 @@ title: ZKTeco-百傲瑞达安防管理系统平台 /authLicenseAction!getLicense
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: ''
 published: '2026-09-29'
 poc: Not yet public

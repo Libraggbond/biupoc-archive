@@ -3,6 +3,7 @@ title: 锐明技术Crocus /MemoryState.do?Action=Query SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: 锐明技术Crocus
 published: '2025-11-14'
 poc: Not yet public

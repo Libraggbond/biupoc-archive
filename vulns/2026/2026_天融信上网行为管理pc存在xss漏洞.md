@@ -3,6 +3,7 @@ title: 天融信上网行为管理PC存在XSS漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: 天融信
 product: 天融信上网行为管理PC
 published: '2026-05-15'
 poc: Not yet public

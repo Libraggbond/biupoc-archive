@@ -3,6 +3,7 @@ title: 云盟智慧停车场后台管理系统 ToLogin SQL 注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 云盟智慧停车场后台管理系统
 published: '2024-08-19'
 poc: Not yet public

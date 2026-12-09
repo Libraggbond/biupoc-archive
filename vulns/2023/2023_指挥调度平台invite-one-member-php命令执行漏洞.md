@@ -3,6 +3,7 @@ title: 指挥调度平台invite_one_member.php命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 指挥调度平台
 published: '2023-07-07'
 poc: Not yet public

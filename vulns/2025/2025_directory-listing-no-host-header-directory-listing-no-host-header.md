@@ -3,6 +3,7 @@ title: 'directory-listing-no-host-header: Directory Listing - No Host header'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: directory-listing-no-host-header
 published: '2025-08-01'
 poc: Public

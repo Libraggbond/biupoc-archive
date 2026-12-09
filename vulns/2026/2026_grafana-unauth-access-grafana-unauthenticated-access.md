@@ -3,6 +3,7 @@ title: 'grafana-unauth-access: Grafana Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: grafana
 product: Grafana
 published: '2026-01-09'
 poc: Public

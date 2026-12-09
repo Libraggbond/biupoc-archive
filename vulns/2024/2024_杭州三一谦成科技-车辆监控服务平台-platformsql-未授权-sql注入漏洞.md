@@ -3,6 +3,7 @@ title: 杭州三一谦成科技 车辆监控服务平台 platformSql 未授权 S
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 车辆监控服务平台
 published: '2024-08-19'
 poc: Not yet public

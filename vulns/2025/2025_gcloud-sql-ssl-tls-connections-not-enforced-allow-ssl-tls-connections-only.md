@@ -3,6 +3,7 @@ title: 'gcloud-sql-ssl-tls-connections-not-enforced: Allow SSL/TLS Connections O
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud sql ssl tls connections not enforced
 published: '2025-08-01'
 poc: Public

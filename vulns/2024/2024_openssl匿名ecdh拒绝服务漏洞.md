@@ -3,6 +3,7 @@ title: OpenSSL匿名ECDH拒绝服务漏洞
 cve: ''
 severity: 中危
 type: Dos
+vendor: ''
 product: ssl
 published: '2024-06-13'
 poc: Not yet public

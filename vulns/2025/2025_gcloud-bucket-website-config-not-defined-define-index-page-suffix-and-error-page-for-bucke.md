@@ -3,6 +3,7 @@ title: 'gcloud-bucket-website-config-not-defined: Define Index Page Suffix and E
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Arris VAP2500 list_mac_address 未授权远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Arris VAP2500
 published: '2023-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'health-check-lfi: WordPress Health Check & Troubleshooting <1.24 - Local
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Health Check & Troubleshooting
 published: '2025-08-01'
 poc: Public

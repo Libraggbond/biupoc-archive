@@ -3,6 +3,7 @@ title: 多个Microsoft产品图形组件远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: microsoft
 product: Microsoft
 published: '2013-11-06'
 poc: Not yet public

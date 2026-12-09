@@ -3,6 +3,7 @@ title: 湖南建研质量检测系统 /Applications/Attachment/upload.ashx 文�
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 湖南建研质量检测系统
 published: '2024-05-13'
 poc: Not yet public

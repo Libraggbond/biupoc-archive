@@ -3,6 +3,7 @@ title: 大华DSS bitMap_uploadPic.action页面-获得Shell
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 大华
 product: 大华DSS
 published: '2021-01-19'
 poc: Not yet public

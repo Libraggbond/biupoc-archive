@@ -3,6 +3,7 @@ title: 绿盟ADS postrev.php RCE漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 绿盟
 product: 绿盟ADS
 published: '2023-10-17'
 poc: Not yet public

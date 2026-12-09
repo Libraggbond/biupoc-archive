@@ -3,6 +3,7 @@ title: 'elFinder-path-traversal: elFinder <=2.1.12 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: std42
 product: elFinder
 published: '2025-08-01'
 poc: Public

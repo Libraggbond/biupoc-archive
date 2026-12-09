@@ -3,6 +3,7 @@ title: 'aem-anonymous-write: Adobe Experience Manager (AEM) - Anonymous JCR Node
 cve: ''
 severity: 高危
 type: ''
+vendor: adobe
 product: Adobe Experience Manager
 published: '2025-12-02'
 poc: Public

@@ -3,6 +3,7 @@ title: TiTiler /cog/info存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: TiTiler
 published: '2025-08-11'
 poc: Not yet public

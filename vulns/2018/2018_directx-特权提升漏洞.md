@@ -3,6 +3,7 @@ title: DirectX 特权提升漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: microsoft
 product: windows_rt_8.1
 published: '2018-11-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: AWorld 命令注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: AWorld
 published: '2025-05-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'imo-file-download: IMO - Arbitrary File Download'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: IMO
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 万户OA /fileUpload.controller 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 万户
 product: 万OA
 published: '2022-04-27'
 poc: Not yet public

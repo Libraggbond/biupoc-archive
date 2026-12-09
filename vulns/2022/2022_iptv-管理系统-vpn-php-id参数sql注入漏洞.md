@@ -3,6 +3,7 @@ title: IPTV-管理系统-vpn.php id参数SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: IPTV
 published: '2022-03-21'
 poc: Not yet public

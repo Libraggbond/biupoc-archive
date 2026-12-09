@@ -3,6 +3,7 @@ title: 理正企业综合管理系统 /CustomExp.ashx 接口 SQL存在注入漏�
 cve: ''
 severity: 严重
 type: SQL注入,HW-2023
+vendor: ''
 product: 理正企业综合管理系统
 published: '2025-07-04'
 poc: Not yet public

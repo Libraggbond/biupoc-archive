@@ -3,6 +3,7 @@ title: 银达汇智智慧校园(安校易)管理系统 ReceiveClassVideo 任意�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 银达汇智智慧校园管理系统
 published: '2024-08-13'
 poc: Not yet public

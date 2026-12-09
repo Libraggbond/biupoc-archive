@@ -3,6 +3,7 @@ title: 方正畅享全媒体采编系统 outerfotobase/imageProxy.do SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: 方正
 product: 方正畅享全媒体采编系统
 published: '2025-01-03'
 poc: Not yet public

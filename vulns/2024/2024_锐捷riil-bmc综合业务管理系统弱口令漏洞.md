@@ -3,6 +3,7 @@ title: 锐捷RIIL-BMC综合业务管理系统弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 锐捷
 product: 锐捷RIIL BMC
 published: '2024-09-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 锐捷RG-BDS大数据平台远存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 锐捷
 product: 锐捷RG-BDS大数据平台
 published: '2024-08-01'
 poc: Not yet public

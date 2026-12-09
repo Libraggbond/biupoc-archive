@@ -3,6 +3,7 @@ title: 中卫信软件体检管理系统grdetail.asp-越权漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: ''
 product: 中卫信软件
 published: '2021-01-19'
 poc: Not yet public
