@@ -3,6 +3,7 @@ title: 昂捷CRM RptViewer.aspx存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: 昂捷CRM
 published: '2025-07-31'
 poc: Public

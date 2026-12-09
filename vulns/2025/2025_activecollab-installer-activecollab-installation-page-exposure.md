@@ -3,6 +3,7 @@ title: 'activecollab-installer: ActiveCollab Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: activecollab
 product: activecollab
 published: '2025-08-01'
 poc: Public

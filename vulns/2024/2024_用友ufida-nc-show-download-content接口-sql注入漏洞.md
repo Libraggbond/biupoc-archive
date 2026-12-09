@@ -3,6 +3,7 @@ title: 用友UFIDA NC show_download_content接口 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友UFIDA NC
 published: '2024-04-28'
 poc: Not yet public

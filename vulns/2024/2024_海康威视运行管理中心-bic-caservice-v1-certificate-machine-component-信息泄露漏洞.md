@@ -3,6 +3,7 @@ title: 海康威视运行管理中心 /bic/caService/v1/certificate/machine/comp
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 海康威视
 product: 海康威视
 published: '2024-04-02'
 poc: Not yet public

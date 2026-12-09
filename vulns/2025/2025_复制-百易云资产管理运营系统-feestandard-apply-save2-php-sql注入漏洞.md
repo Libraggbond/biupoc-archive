@@ -3,6 +3,7 @@ title: 【复制】百易云资产管理运营系统 feeStandard.Apply.save2.php
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 百易
 product: 百易云资产管理运营系统
 published: '2025-03-04'
 poc: Not yet public

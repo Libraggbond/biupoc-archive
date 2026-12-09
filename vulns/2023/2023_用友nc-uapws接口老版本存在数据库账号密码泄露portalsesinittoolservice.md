@@ -3,6 +3,7 @@ title: 用友nc uapws接口老版本存在数据库账号密码泄露PortalSESIn
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 用友
 product: 用友NC
 published: '2023-01-06'
 poc: Not yet public

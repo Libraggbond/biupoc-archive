@@ -3,6 +3,7 @@ title: 安美数字 酒店宽带运营系统 server_ping.php 远程命令执行�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 酒店宽带运营系统
 published: '2021-06-07'
 poc: Not yet public

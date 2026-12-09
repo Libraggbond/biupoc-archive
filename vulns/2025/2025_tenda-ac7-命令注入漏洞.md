@@ -3,6 +3,7 @@ title: Tenda AC7 命令注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Tenda AC7
 published: '2025-03-05'
 poc: Not yet public

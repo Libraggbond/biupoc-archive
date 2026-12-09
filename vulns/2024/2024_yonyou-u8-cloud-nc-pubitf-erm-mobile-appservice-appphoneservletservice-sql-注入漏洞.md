@@ -3,6 +3,7 @@ title: yonyou-U8-Cloud /nc.pubitf.erm.mobile.appservice.AppPhoneServletService S
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 用友
 product: yonyu
 published: '2024-08-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微E-Cology ktreeuploadaction 文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 泛微
 product: 泛微E-Cology
 published: '2025-04-23'
 poc: Not yet public

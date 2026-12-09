@@ -3,6 +3,7 @@ title: 三一谦成车辆监控综合管理系统 /platformSql SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 三一谦成车辆监控综合管理系统
 published: '2024-10-25'
 poc: Not yet public

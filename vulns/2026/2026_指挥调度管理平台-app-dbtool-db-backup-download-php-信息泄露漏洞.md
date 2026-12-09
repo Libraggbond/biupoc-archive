@@ -3,6 +3,7 @@ title: 指挥调度管理平台 /app/dbtool/db_backup_download.php 信息泄露�
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 指挥调度管理平台
 published: '2026-06-05'
 poc: Not yet public

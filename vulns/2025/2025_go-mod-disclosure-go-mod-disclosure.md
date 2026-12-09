@@ -3,6 +3,7 @@ title: 'go-mod-disclosure: Go.mod Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: golang
 product: go-mod-disclosure
 published: '2025-08-01'
 poc: Public

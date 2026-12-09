@@ -3,6 +3,7 @@ title: TPLINK 路由器-任意密码重置
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: tp-link
 product: TPLINK路由器
 published: '2021-01-19'
 poc: Not yet public

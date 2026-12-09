@@ -3,6 +3,7 @@ title: 'ghost-cms-installer: Ghost CMS Installation Setup - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ghostcmsinstaller
 published: '2026-03-25'
 poc: Public

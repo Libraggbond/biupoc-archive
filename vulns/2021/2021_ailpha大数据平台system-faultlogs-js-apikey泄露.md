@@ -3,6 +3,7 @@ title: Ailpha大数据平台system-faultLogs.js apikey泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Ailpha大数据平台
 published: '2021-10-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 file/uploadFile 接口文件上�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 亿赛通电子文档安全管理系统file upload
 published: '2023-12-13'
 poc: Not yet public

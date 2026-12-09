@@ -3,6 +3,7 @@ title: 金蝶EAS pdfviewlocal任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 金蝶
 product: 金蝶EAS
 published: '2024-01-08'
 poc: Not yet public

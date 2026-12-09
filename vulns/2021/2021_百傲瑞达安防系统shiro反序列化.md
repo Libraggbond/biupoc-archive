@@ -3,6 +3,7 @@ title: 百傲瑞达安防系统Shiro反序列化
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: apache
 product: 百傲瑞达安防系统Shiro
 published: '2021-07-07'
 poc: Not yet public

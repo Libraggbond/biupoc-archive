@@ -3,6 +3,7 @@ title: Contec SolarView Compact dl.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: contec
 product: SolarView Compact
 published: '2023-06-26'
 poc: Not yet public

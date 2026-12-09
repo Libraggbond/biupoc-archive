@@ -3,6 +3,7 @@ title: Hexojs Hexo includeCodeTag 路径遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hexojs Hexo
 published: '2024-02-07'
 poc: Not yet public

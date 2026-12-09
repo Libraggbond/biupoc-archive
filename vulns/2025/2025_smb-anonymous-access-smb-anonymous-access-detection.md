@@ -3,6 +3,7 @@ title: 'smb-anonymous-access: SMB Anonymous Access Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: dionaea
 product: SMB
 published: '2025-08-01'
 poc: Public

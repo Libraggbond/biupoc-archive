@@ -3,6 +3,7 @@ title: (ZKTime)安全精细化管理平台 get_visitor_info 接口存在信息�
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: ZKTime
 published: '2024-08-09'
 poc: Not yet public

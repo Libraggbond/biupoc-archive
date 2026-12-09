@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 /CDGServer3/MultiServerAjax SSRF�
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: 亿赛通
 published: '2024-05-21'
 poc: Not yet public

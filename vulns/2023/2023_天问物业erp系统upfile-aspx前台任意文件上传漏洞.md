@@ -3,6 +3,7 @@ title: 天问物业ERP系统UpFile.aspx前台任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 天问
 product: 天问物业ERP系统
 published: '2023-12-11'
 poc: Not yet public

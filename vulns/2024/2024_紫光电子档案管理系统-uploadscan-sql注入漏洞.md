@@ -3,6 +3,7 @@ title: 紫光电子档案管理系统 uploadScan SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 紫光
 product: 紫光电子档案管理系统
 published: '2024-12-03'
 poc: Not yet public

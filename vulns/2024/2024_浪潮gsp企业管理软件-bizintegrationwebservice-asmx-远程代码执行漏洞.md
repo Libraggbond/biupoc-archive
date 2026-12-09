@@ -3,6 +3,7 @@ title: 浪潮GSP企业管理软件 bizintegrationwebservice.asmx 远程代码执
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 浪潮
 product: 浪潮GSP企业 管理 软件
 published: '2024-07-22'
 poc: Not yet public

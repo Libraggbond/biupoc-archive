@@ -3,6 +3,7 @@ title: ShopEX api-本地包含漏洞
 cve: ''
 severity: 低危
 type: 本地文件包含
+vendor: ''
 product: SHOP++
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ns-icg-default-password: NS-ICG Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ns-icg-default-password
 published: '2025-08-01'
 poc: Public

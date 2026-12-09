@@ -3,6 +3,7 @@ title: 红帆OA非医院专版 ioRepPicAdd.aspx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 红帆
 product: 红帆OA
 published: '2023-04-07'
 poc: Not yet public

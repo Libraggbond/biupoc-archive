@@ -3,6 +3,7 @@ title: 锐明技术Crocus系统 DeviceFileUpload.do 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 锐明技术Crocus系统
 published: '2025-11-11'
 poc: Not yet public

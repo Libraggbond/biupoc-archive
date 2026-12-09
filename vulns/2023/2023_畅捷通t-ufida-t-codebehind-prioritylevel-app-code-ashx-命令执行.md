@@ -3,6 +3,7 @@ title: 畅捷通T+ Ufida.T.CodeBehind._PriorityLevel,App_Code.ashx 命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 用友
 product: 畅捷通T+
 published: '2023-09-11 14:38:45'
 poc: Not yet public

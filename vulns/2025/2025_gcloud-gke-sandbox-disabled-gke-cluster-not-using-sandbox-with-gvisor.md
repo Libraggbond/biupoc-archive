@@ -3,6 +3,7 @@ title: 'gcloud-gke-sandbox-disabled: GKE Cluster Not Using Sandbox with gVisor'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke sandbox disabled
 published: '2025-08-01'
 poc: Public

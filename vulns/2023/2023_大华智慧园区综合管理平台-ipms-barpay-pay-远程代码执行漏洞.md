@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 /ipms/barpay/pay 远程代码执行�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2023-08-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微E-Cology登录绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 泛微
 product: 泛微E-Cology
 published: '2023-06-02'
 poc: Not yet public

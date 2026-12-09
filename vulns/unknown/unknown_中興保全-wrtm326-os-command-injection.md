@@ -3,6 +3,7 @@ title: 中興保全 WRTM326 - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中興保全WRTM326
 published: ''
 poc: Not yet public

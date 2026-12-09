@@ -3,6 +3,7 @@ title: Sharp 多功能打印机 installed_emanual_list 未授权访问漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: Sharp多功能打印机
 published: '2024-07-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Docker Compose 未授权 路径遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Docker Compose
 published: '2025-10-30'
 poc: Not yet public

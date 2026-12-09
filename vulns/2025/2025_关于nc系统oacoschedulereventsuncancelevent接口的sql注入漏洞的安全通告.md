@@ -3,6 +3,7 @@ title: 关于NC系统oacoSchedulerEventsuncancelEvent接口的sql注入漏洞的
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2025-09-26'
 poc: Not yet public

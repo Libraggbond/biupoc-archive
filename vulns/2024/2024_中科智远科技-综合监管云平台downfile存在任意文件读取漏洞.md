@@ -3,6 +3,7 @@ title: 中科智远科技-综合监管云平台DownFile存在任意文件读取�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 综合监管云平台
 published: '2024-07-10'
 poc: Public

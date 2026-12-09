@@ -3,6 +3,7 @@ title: 'seeyon-oa-getajaxdataservlet-xxe: 致远OA getAjaxDataServlet XXE'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: seeyon oa
 published: '2025-09-01'
 poc: Not yet public

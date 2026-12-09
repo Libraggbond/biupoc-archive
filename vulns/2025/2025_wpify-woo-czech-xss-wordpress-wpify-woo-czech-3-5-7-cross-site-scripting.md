@@ -3,6 +3,7 @@ title: 'wpify-woo-czech-xss: WordPress WPify Woo Czech <3.5.7 - Cross-Site Scrip
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress WPify Woo Czech
 published: '2025-08-01'
 poc: Public

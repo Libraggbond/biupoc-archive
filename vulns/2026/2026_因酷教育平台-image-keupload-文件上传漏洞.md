@@ -3,6 +3,7 @@ title: 因酷教育平台 /image/keupload 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 因酷教育平台
 published: '2026-02-06'
 poc: Public

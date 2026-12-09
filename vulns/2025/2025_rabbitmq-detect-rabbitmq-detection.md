@@ -3,6 +3,7 @@ title: 'rabbitmq-detect: RabbitMQ Detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: RabbitMQ
 published: '2025-08-01'
 poc: Public

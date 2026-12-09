@@ -3,6 +3,7 @@ title: ASUS RT-AX55、RT-AX56U_V2 - Format String - 1
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS RT-AX55, RT-AX56U_V2
 published: ''
 poc: Not yet public

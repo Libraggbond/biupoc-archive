@@ -3,6 +3,7 @@ title: 亿邮电子邮件系统 storage_explore.php 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: 亿邮电子邮件系统
 published: '2024-08-08'
 poc: Not yet public

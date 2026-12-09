@@ -3,6 +3,7 @@ title: 'mfa-console-password-disabled: MFA For RAM Users With Console Password -
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: 未提取到有效软件名称
 published: '2025-08-01'
 poc: Public

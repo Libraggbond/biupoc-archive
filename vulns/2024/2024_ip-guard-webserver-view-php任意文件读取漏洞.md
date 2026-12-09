@@ -3,6 +3,7 @@ title: IP-guard WebServer view.php任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: IP-guard WebServer
 published: '2024-03-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'weak-csp-detect: Weak Content Security Policy - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: weak-csp-detect
 published: '2025-12-02'
 poc: Public

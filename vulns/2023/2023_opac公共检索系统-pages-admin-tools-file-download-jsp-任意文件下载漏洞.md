@@ -3,6 +3,7 @@ title: OPAC公共检索系统 /pages/admin/tools/file/download.jsp 任意文件�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: OPAC
 published: '2023-09-07'
 poc: Not yet public

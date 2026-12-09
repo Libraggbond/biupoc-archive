@@ -3,6 +3,7 @@ title: OpenPrinting CUPS-filters命令注入漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: OpenPrinting CUPS-filters
 published: '2024-09-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'k8s-root-user-id: Pods run with root user ID'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: k8s
 published: '2025-08-01'
 poc: Public

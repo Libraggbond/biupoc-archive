@@ -3,6 +3,7 @@ title: 趋势路由器 /getcfg.php 路径存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 趋势路由器
 published: '2023-03-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: TPLINK WR941N V2-调试后门
 cve: ''
 severity: 高危
 type: 后门
+vendor: tp-link
 product: TPLINK WR941N V2
 published: '2021-01-19'
 poc: Not yet public

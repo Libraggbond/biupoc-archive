@@ -3,6 +3,7 @@ title: Dasan Networks H64系列路由器-后台未鉴权访问
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: H64系列路由器
 published: '2021-01-19'
 poc: Not yet public

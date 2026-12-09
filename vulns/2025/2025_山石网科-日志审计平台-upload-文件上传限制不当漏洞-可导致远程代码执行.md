@@ -3,6 +3,7 @@ title: 山石网科 日志审计平台 upload 文件上传限制不当漏洞 可
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: 山石网科日志审计平台
 published: '2025-10-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gophish-default-login: Gophish < v0.10.1 Default Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Gophish
 published: '2025-08-01'
 poc: Public

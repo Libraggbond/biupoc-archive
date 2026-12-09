@@ -3,6 +3,7 @@ title: Apache HTTP Server mod_proxy 模块 SSRF漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: apache
 product: HTTP
 published: '2021-09-16'
 poc: Not yet public

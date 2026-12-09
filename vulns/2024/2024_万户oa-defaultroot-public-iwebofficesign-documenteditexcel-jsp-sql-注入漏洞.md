@@ -3,6 +3,7 @@ title: 万户OA /defaultroot/public/iWebOfficeSign/DocumentEditExcel.jsp SQL 注
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 万户
 product: 万户OA
 published: '2024-08-09'
 poc: Not yet public

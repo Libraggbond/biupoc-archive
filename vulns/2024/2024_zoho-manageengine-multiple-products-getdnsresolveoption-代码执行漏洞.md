@@ -3,6 +3,7 @@ title: Zoho ManageEngine Multiple Products getDNSResolveOption 代码执行漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Gin
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 三汇SMG 网关管理软件 9-2radius.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 三汇SMG网关管理软件
 published: '2025-05-06 16:43:53'
 poc: Not yet public

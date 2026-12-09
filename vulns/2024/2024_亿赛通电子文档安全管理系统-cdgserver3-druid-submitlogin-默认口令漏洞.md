@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 /CDGServer3/druid/submitLogin 默
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: apache
 product: 亿赛通电子文档安全管理系统
 published: '2024-12-20'
 poc: Not yet public

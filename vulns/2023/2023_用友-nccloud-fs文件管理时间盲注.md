@@ -3,6 +3,7 @@ title: 用友 NCCloud FS文件管理时间盲注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2023-01-06'
 poc: Not yet public

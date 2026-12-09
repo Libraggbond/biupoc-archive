@@ -3,6 +3,7 @@ title: 'multi-region-logging-disabled: Global Service (Multi-Region) Logging - D
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Global Service Multi Region
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: KubeSphere控制台弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: ''
 product: KubeSphere
 published: '2024-05-11'
 poc: Not yet public

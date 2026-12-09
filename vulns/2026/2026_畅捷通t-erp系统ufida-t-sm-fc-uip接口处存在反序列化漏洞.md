@@ -3,6 +3,7 @@ title: 畅捷通T+ERP系统Ufida.T.SM.FC.UIP接口处存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 用友
 product: ''
 published: '2026-08-11'
 poc: Not yet public

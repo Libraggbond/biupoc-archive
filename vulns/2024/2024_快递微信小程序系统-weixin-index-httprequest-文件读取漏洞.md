@@ -3,6 +3,7 @@ title: 快递微信小程序系统 /weixin/index/httpRequest 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 快递微信小程序系统
 published: '2024-11-08'
 poc: Not yet public

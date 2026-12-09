@@ -3,6 +3,7 @@ title: Mitsubishi Electric smartRTU / INEA ME-RTU 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Mitsubishi Electric smartRTU
 published: '2024-07-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Cockpit 内容平台默认口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: Cockpit
 published: '2024-02-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: OfficeWeb365 /PW/SaveDraw 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: OfficeWeb365
 published: '2023-06-09'
 poc: Not yet public

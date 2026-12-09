@@ -3,6 +3,7 @@ title: 金山KingGate防火墙default.php页面信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: 金山KingGate
 published: '2021-01-19'
 poc: Not yet public

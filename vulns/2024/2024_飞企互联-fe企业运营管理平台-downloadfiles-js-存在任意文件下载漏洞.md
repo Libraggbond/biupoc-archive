@@ -3,6 +3,7 @@ title: 飞企互联-FE企业运营管理平台 downLoadFiles.js 存在任意文�
 cve: ''
 severity: 中危
 type: 信息泄漏,任意文件下载
+vendor: 飞企互联
 product: 飞企互联FE企业运营管理平台
 published: '2024-04-29'
 poc: Not yet public

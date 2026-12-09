@@ -3,6 +3,7 @@ title: Ivanti Endpoint Manager SQL注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ivanti
 product: Ivanti Endpoint Manager
 published: '2024-11-14'
 poc: Not yet public

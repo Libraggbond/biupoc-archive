@@ -3,6 +3,7 @@ title: 新视窗新一代物业管理系统 /OfficeManagement/ 目录遍历漏�
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: 新视窗新一代
 published: '2024-06-04'
 poc: Not yet public

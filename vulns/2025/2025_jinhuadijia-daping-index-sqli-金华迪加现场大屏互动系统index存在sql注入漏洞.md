@@ -3,6 +3,7 @@ title: 'jinhuadijia-daping-index-sqli: 金华迪加现场大屏互动系统index
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 金华迪加现场大屏互动系统
 published: '2025-08-01'
 poc: Public

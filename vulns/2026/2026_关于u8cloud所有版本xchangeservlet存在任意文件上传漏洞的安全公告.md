@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本XChangeServlet存在任意文件上传漏洞的�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2026-03-12'
 poc: Not yet public

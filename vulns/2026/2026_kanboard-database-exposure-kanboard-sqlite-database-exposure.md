@@ -3,6 +3,7 @@ title: 'kanboard-database-exposure: Kanboard - SQLite Database Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: kanboard
 product: kanboard
 published: '2026-01-24'
 poc: Public

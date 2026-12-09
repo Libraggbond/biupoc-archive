@@ -3,6 +3,7 @@ title: 'audit-logs-not-archived: Audit Logs Not Archived When Full'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Audit Logs
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'user-management-system-sqli: User Management/Registration & Login v3.0 -
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: User Management System v3.0
 published: '2025-08-01'
 poc: Public

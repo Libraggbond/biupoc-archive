@@ -3,6 +3,7 @@ title: 致远互联FE addUser.jsp 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 致远
 product: 致远互联FE
 published: '2025-03-10'
 poc: Not yet public

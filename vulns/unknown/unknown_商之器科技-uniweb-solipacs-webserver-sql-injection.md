@@ -3,6 +3,7 @@ title: 商之器科技 Uniweb/SoliPACS WebServer - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 商之器科技UniwebSoliPACS WebServer
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 华硕 RT-AX56U RT-AC86U 路由器格式化字符串漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 华硕RT-AX56U RT-AC86U
 published: '2024-02-07'
 poc: Not yet public

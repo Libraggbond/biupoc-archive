@@ -3,6 +3,7 @@ title: 'webuzo-installer: Webuzo Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: softaculous
 product: Webuzo Installer
 published: '2025-08-01'
 poc: Public

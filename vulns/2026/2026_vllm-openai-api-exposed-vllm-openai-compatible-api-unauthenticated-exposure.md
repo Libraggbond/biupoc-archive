@@ -3,6 +3,7 @@ title: 'vllm-openai-api-exposed: vLLM OpenAI-Compatible API - Unauthenticated Ex
 cve: ''
 severity: 中危
 type: ''
+vendor: vllm
 product: vLLM
 published: '2026-07-31'
 poc: Public

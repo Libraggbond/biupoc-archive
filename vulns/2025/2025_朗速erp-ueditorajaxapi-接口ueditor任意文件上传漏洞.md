@@ -3,6 +3,7 @@ title: 朗速ERP UEditorAjaxApi 接口UEditor任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 朗速ERP
 published: '2025-01-03'
 poc: Not yet public

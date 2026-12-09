@@ -3,6 +3,7 @@ title: 网康-NS-ASG安全网关getsysdatetime.php-命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 网康
 product: 网康NS-ASG安全网关
 published: '2021-01-19'
 poc: Not yet public

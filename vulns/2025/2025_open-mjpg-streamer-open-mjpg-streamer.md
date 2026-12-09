@@ -3,6 +3,7 @@ title: 'open-mjpg-streamer: open-mjpg-streamer'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: open-mjpg-streamer
 published: '2025-08-01'
 poc: Public

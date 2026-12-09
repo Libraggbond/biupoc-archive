@@ -3,6 +3,7 @@ title: OpenSSL Elliptic Curve Public Key Handling拒绝服务漏洞
 cve: ''
 severity: 中危
 type: Dos
+vendor: ''
 product: ssl
 published: '2024-02-22'
 poc: Not yet public

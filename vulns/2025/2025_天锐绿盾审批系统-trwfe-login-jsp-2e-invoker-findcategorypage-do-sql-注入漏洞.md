@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 /trwfe/login.jsp/.%2e/invoker/findCategoryPage.d
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: 天锐绿盾
 product: 天锐绿盾
 published: '2025-11-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: ASUS RT-AX88U - Out-of-bounds Read - 1
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS RT-AX88U
 published: ''
 poc: Not yet public

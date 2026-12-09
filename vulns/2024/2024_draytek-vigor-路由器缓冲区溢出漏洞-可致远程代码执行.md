@@ -3,6 +3,7 @@ title: DrayTek Vigor 路由器缓冲区溢出漏洞 可致远程代码执行
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: draytek
 product: Draytek Vigor
 published: '2024-10-08'
 poc: Not yet public

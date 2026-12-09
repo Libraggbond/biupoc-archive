@@ -3,6 +3,7 @@ title: 'etc-services-permission-check: /etc/services Permission Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: etc-services
 published: '2025-08-01'
 poc: Public

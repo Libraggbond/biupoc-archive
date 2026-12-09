@@ -3,6 +3,7 @@ title: 红帆 ioffice iorepsavexml.aspx 文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 红帆
 product: 红帆iOffice
 published: '2023-10-26'
 poc: Not yet public

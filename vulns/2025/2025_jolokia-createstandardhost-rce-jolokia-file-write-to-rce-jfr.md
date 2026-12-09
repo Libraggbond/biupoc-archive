@@ -3,6 +3,7 @@ title: 'jolokia-createstandardhost-rce: Jolokia file write to RCE jfr'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Jolokia
 published: '2025-08-01'
 poc: Public

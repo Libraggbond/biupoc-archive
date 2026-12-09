@@ -3,6 +3,7 @@ title: EasyImage 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: EasyImage
 published: '2023-04-26'
 poc: Not yet public

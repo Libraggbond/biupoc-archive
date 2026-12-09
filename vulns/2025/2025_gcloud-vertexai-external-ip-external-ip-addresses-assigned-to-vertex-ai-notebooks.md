@@ -3,6 +3,7 @@ title: 'gcloud-vertexai-external-ip: External IP Addresses Assigned to Vertex AI
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-vertexai-external-ip
 published: '2025-08-01'
 poc: Public

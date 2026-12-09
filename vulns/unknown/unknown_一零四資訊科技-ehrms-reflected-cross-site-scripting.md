@@ -3,6 +3,7 @@ title: 一零四資訊科技 eHRMS - Reflected Cross-Site Scripting
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 一零四資訊科技eHRMS
 published: ''
 poc: Not yet public

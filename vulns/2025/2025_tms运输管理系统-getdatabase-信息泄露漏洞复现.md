@@ -3,6 +3,7 @@ title: TMS运输管理系统 GetDataBase 信息泄露漏洞复现
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: TMS运输管理系统
 published: '2025-01-03'
 poc: Not yet public

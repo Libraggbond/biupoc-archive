@@ -3,6 +3,7 @@ title: Google Chrome远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Google Chrome
 published: '2011-05-11'
 poc: Not yet public

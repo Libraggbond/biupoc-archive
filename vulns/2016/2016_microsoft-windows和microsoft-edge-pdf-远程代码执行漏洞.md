@@ -3,6 +3,7 @@ title: Microsoft Windows和Microsoft Edge PDF 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: microsoft
 product: Windows
 published: '2016-06-16'
 poc: Not yet public

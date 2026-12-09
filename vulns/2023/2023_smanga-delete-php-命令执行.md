@@ -3,6 +3,7 @@ title: smanga-delete.php-命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: lkw199711
 product: Smanga
 published: '2023-09-13 18:12:18'
 poc: Not yet public

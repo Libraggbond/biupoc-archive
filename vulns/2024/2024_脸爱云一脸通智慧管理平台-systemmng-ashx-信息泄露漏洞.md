@@ -3,6 +3,7 @@ title: 脸爱云一脸通智慧管理平台 SystemMng.ashx 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 脸爱云一脸通智慧管理平台
 published: '2024-05-09'
 poc: Not yet public

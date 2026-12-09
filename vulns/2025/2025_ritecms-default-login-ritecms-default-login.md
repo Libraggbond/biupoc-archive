@@ -3,6 +3,7 @@ title: 'ritecms-default-login: RiteCMS - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ritecms
 product: RiteCMS
 published: '2025-08-01'
 poc: Public

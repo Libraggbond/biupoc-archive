@@ -3,6 +3,7 @@ title: 索贝 template/api/styleList/3 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: 索贝
 product: 索贝template/api/styleList/3
 published: '2026-05-29'
 poc: Not yet public

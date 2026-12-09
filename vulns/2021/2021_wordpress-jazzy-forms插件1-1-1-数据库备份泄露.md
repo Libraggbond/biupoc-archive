@@ -3,6 +3,7 @@ title: WordPress jazzy-forms插件1.1.1-数据库备份泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

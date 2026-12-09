@@ -3,6 +3,7 @@ title: WordPress plugin Group Chat & Video Chat by AtomChat 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2024-11-03'
 poc: Not yet public

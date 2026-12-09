@@ -3,6 +3,7 @@ title: 'node-red-ui-base-anyfile-read: Node-RED ui_base 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Node-RED ui_base
 published: '2025-08-01'
 poc: Public

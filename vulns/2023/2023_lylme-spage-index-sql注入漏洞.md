@@ -3,6 +3,7 @@ title: LyLme Spage index SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: lylme
 product: LyLme Spage
 published: '2023-11-13'
 poc: Not yet public

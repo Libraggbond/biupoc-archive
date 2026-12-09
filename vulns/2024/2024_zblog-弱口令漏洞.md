@@ -3,6 +3,7 @@ title: zBlog 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: zBlog
 published: '2024-02-26'
 poc: Not yet public

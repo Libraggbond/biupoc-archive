@@ -3,6 +3,7 @@ title: 'lucee-rce: Lucee < 6.0.1.59 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Lucee
 published: '2025-08-01'
 poc: Public

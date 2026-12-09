@@ -3,6 +3,7 @@ title: 九思协同办公系统 /jsoa/workflow/dwr/exec/workflowSync.getUserStat
 cve: ''
 severity: 高危
 type: ''
+vendor: 九思
 product: 九思OA
 published: '2024-11-29'
 poc: Not yet public

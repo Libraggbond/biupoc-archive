@@ -3,6 +3,7 @@ title: 泛微ecology8 getCptInfoMap 存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 泛微
 product: ''
 published: '2026-09-18'
 poc: Not yet public

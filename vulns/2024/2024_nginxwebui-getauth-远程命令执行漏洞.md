@@ -3,6 +3,7 @@ title: nginxWebUI getAuth 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Gin
 published: '2024-09-20 18:23:16'
 poc: Not yet public

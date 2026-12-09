@@ -3,6 +3,7 @@ title: 朗新天霁人力资源管理系统 GetFunc_code.asmx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 朗新天霁人力资源管理系统
 published: '2024-07-24'
 poc: Not yet public

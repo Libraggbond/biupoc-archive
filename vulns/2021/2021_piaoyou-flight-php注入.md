@@ -3,6 +3,7 @@ title: piaoyou_flight_php注入
 cve: ''
 severity: 高危
 type: 代码注入
+vendor: ''
 product: piaoyuflight
 published: '2021-01-19'
 poc: Not yet public

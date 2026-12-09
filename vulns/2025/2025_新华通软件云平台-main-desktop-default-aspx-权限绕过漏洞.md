@@ -3,6 +3,7 @@ title: 新华通软件云平台 /Main/Desktop/Default.aspx 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过,AI,两高一弱2025
+vendor: ''
 product: 新华通软件云平台
 published: '2025-08-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: UniSharp laravel-filemanager 目录遍历漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: laravel
 product: Laravel
 published: '2024-02-22'
 poc: Not yet public

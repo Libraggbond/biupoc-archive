@@ -3,6 +3,7 @@ title: 安科瑞智能环保云平台 /Equipment/UpLoadPic 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 安科瑞智能环保云平台
 published: '2026-03-27'
 poc: Public

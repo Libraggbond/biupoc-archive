@@ -3,6 +3,7 @@ title: 广联达OA EmailAccountOrgUserService 接口 email 参数存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 广联达
 product: 广联达OA
 published: '2023-08-19'
 poc: Not yet public

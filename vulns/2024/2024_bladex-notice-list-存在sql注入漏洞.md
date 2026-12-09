@@ -3,6 +3,7 @@ title: Bladex notice/list 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Bladex
 published: '2024-08-02'
 poc: Not yet public

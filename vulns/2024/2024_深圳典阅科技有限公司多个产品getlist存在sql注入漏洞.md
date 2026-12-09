@@ -3,6 +3,7 @@ title: 深圳典阅科技有限公司多个产品GetList存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 深圳典阅科技有限公司GetList
 published: '2024-06-17'
 poc: Not yet public

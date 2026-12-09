@@ -3,6 +3,7 @@ title: 'bigant-db-install: Bigant DataBase - Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Bigant DataBase
 published: '2025-08-01'
 poc: Public

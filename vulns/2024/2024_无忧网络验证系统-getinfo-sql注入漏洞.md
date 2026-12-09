@@ -3,6 +3,7 @@ title: 无忧网络验证系统 getInfo SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 无忧网络验证系统
 published: '2024-04-09'
 poc: Not yet public

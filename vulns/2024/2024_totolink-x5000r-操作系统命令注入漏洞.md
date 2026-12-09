@@ -3,6 +3,7 @@ title: TOTOLINK X5000R 操作系统命令注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: totolink
 product: TOTOLINK X5000R
 published: '2024-08-14'
 poc: Not yet public

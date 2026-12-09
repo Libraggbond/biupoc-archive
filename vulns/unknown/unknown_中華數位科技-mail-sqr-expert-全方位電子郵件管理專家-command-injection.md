@@ -3,6 +3,7 @@ title: 中華數位科技 Mail SQR Expert 全方位電子郵件管理專家 - Co
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中華數位科技Mail SQR Expert全方位電子郵件管理專家
 published: ''
 poc: Not yet public

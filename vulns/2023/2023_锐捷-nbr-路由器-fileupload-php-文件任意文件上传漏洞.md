@@ -3,6 +3,7 @@ title: 锐捷 NBR 路由器 fileupload.php 文件任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 锐捷
 product: 锐捷NBR路由器
 published: '2023-08-11'
 poc: Not yet public

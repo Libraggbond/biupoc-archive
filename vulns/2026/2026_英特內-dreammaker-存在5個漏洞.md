@@ -3,6 +3,7 @@ title: 英特內｜DreamMaker - 存在5個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 英特內DreamMaker
 published: '2026-05-29'
 poc: Not yet public

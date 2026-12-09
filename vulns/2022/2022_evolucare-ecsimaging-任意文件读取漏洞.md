@@ -3,6 +3,7 @@ title: Evolucare Ecsimaging 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Gin
 published: '2022-02-23'
 poc: Not yet public

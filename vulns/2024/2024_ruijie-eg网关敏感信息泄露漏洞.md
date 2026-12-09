@@ -3,6 +3,7 @@ title: Ruijie EG网关敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: 锐捷
 product: Ruijie EG网关
 published: '2024-03-29'
 poc: Not yet public

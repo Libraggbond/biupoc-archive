@@ -3,6 +3,7 @@ title: 'gcloud-org-shared-vpc-subnets: Shared VPC Subnetworks Not Restricted'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud org shared vpc subnets
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'gcloud-func-cmek-not-used: No Customer-Managed Encryption Keys in Google
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud func cmek
 published: '2025-08-01'
 poc: Public

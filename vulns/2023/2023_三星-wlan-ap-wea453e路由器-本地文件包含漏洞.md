@@ -3,6 +3,7 @@ title: 三星 WLAN AP WEA453e路由器 本地文件包含漏洞
 cve: ''
 severity: 严重
 type: 文件包含
+vendor: ''
 product: Samsung WLAN AP
 published: '2023-01-05'
 poc: Not yet public

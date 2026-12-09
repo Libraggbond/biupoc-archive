@@ -3,6 +3,7 @@ title: Apache CXF 接口信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: apache
 product: Apache CXF
 published: '2024-02-29'
 poc: Not yet public

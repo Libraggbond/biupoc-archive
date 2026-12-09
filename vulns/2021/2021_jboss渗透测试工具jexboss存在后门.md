@@ -3,6 +3,7 @@ title: Jboss渗透测试工具jexboss存在后门
 cve: ''
 severity: 高危
 type: 后门
+vendor: ''
 product: Jboss
 published: '2021-01-19'
 poc: Not yet public

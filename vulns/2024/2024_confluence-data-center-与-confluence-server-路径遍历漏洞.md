@@ -3,6 +3,7 @@ title: Confluence Data Center 与 Confluence Server 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: atlassian
 product: Confluence Data Center
 published: '2024-03-21'
 poc: Not yet public

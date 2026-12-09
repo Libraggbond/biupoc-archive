@@ -3,6 +3,7 @@ title: 'debug-vars: Golang Expvar - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Golang
 published: '2025-08-01'
 poc: Public

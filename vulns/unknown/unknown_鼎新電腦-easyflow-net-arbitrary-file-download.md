@@ -3,6 +3,7 @@ title: 鼎新電腦 EasyFlow .NET - Arbitrary File Download
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鼎新電腦EasyFlow .NET
 published: ''
 poc: Not yet public

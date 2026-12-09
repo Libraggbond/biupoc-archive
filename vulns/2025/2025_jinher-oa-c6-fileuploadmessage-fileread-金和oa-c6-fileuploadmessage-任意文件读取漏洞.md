@@ -3,6 +3,7 @@ title: 'jinher-oa-c6-fileuploadmessage-fileread: 金和OA C6 fileuploadmessage �
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: jinher-oa-c6-fileuploadmessage
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'jenkins-stack-trace: Detect Jenkins in Debug Mode with Stack Traces Enab
 cve: ''
 severity: 低危
 type: ''
+vendor: jenkins
 product: jenkins
 published: '2025-08-01'
 poc: Public

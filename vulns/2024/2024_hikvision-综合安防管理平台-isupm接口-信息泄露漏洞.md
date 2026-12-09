@@ -3,6 +3,7 @@ title: HiKVISION 综合安防管理平台 isupm接口 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 海康威视
 product: HiKVISION综合安防管理平台
 published: '2024-07-25'
 poc: Not yet public

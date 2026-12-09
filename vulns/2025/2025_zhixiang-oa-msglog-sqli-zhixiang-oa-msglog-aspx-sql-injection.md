@@ -3,6 +3,7 @@ title: 'zhixiang-oa-msglog-sqli: Zhixiang OA msglog.aspx - SQL injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Zhixiang OA
 published: '2025-08-01'
 poc: Public

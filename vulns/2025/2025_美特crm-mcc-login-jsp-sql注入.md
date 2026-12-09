@@ -3,6 +3,7 @@ title: 美特CRM mcc_login.jsp SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 美特
 product: 美特CRM
 published: '2025-01-13'
 poc: Not yet public

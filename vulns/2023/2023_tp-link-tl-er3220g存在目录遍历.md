@@ -3,6 +3,7 @@ title: TP_LINK-TL-ER3220G存在目录遍历
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: TP_LINK-TL-ER3220G
 published: '2023-07-06'
 poc: Not yet public

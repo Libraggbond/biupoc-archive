@@ -3,6 +3,7 @@ title: 'azure-vm-ssh-auth-type: Azure VM SSH Authentication Type Not Using Keys'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure VM
 published: '2025-08-01'
 poc: Public

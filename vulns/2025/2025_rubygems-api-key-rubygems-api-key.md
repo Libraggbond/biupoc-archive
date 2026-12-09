@@ -3,6 +3,7 @@ title: 'rubygems-api-key: RubyGems API Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: rubygems
 product: RubyGems API Key
 published: '2025-08-01'
 poc: Public

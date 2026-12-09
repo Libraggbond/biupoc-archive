@@ -3,6 +3,7 @@ title: 'tencent-wechat-agentinfo-disclosure: 腾讯 企业微信 agentinfo 信�
 cve: ''
 severity: 高危
 type: ''
+vendor: 腾讯
 product: Tencent WeChat
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 东华医疗协同办公系统-templateFile-任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 东华医疗协同办公系统
 published: '2024-08-14'
 poc: Not yet public

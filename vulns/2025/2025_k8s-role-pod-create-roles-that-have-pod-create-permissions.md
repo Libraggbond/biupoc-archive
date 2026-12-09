@@ -3,6 +3,7 @@ title: 'k8s-role-pod-create: Roles that have pod create permissions'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s-role-pod-create
 published: '2025-08-01'
 poc: Public

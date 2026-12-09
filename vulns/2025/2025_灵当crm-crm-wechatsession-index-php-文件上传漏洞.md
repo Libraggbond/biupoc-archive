@@ -3,6 +3,7 @@ title: 灵当CRM /crm/wechatSession/index.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2023,HW-2025
+vendor: 灵当
 product: 灵当CRM
 published: '2025-07-15'
 poc: Not yet public

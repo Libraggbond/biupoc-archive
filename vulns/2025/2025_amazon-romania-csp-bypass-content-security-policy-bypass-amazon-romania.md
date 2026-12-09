@@ -3,6 +3,7 @@ title: 'amazon-romania-csp-bypass: Content-Security-Policy Bypass - Amazon Roman
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: amazon-romania
 published: '2025-08-01'
 poc: Public

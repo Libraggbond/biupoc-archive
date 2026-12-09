@@ -3,6 +3,7 @@ title: 用友政务财务系统 /billdesigner/office/downloadTemplate 文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: microsoft
 product: 用友政务财务系统
 published: '2026-04-10'
 poc: Not yet public

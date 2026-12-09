@@ -3,6 +3,7 @@ title: 腾讯 TDSQL 赤兔管理平台敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: 腾讯
 product: 腾讯TDSQL赤兔管理平台
 published: '2024-08-12'
 poc: Not yet public

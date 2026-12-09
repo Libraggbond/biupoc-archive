@@ -3,6 +3,7 @@ title: 'gcloud-pg-log-executor-stats-enabled: Log Executor Stats Enabled in Post
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: gcloud-pg-log-executor-stats-enabled
 published: '2025-08-01'
 poc: Public

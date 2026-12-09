@@ -3,6 +3,7 @@ title: 'nuxeo-ssti-rce: Nuxeo <10.3 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: nuxeo
 product: Nuxeo
 published: '2026-08-18'
 poc: Public

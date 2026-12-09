@@ -3,6 +3,7 @@ title: appRain CMF ‘uploadify.php’ 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: appRain CMF
 published: '2012-10-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-gke-workload-identity-disabled: GKE Clusters Without Workload Ide
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud gke workload identity disabled
 published: '2025-08-01'
 poc: Public

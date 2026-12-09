@@ -3,6 +3,7 @@ title: Alibaba Nacos 默认密钥身份伪造漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: alibaba
 product: Alibaba Nacos
 published: '2023-03-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SOPHOS-Netgenie 默认口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: SOPHOS Netgenie
 published: '2023-06-09'
 poc: Not yet public

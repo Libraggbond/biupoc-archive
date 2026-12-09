@@ -3,6 +3,7 @@ title: H3C SecPath 堡垒机 gui_detail_view.php 任意用户登录漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: H3C SecPath堡垒机
 published: '2021-07-07'
 poc: Not yet public

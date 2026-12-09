@@ -3,6 +3,7 @@ title: 西软云XMS /ItfServerRS/rest/ideas/getresponseasync XML 外部实体注
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: ''
 product: 西软云XMS
 published: '2026-06-05'
 poc: Not yet public

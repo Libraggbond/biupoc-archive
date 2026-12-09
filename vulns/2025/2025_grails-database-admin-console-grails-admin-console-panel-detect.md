@@ -3,6 +3,7 @@ title: 'grails-database-admin-console: Grails Admin Console Panel - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: grails
 product: grails database admin console
 published: '2025-08-01'
 poc: Public

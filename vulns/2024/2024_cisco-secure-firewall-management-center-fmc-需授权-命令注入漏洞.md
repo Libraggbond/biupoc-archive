@@ -3,6 +3,7 @@ title: Cisco Secure Firewall Management Center (FMC) 需授权 命令注入漏�
 cve: ''
 severity: 严重
 type: ''
+vendor: cisco
 product: Cisco Secure Firewall Management Center
 published: '2024-10-25'
 poc: Not yet public

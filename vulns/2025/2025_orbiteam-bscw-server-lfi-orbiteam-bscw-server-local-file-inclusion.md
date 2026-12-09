@@ -3,6 +3,7 @@ title: 'orbiteam-bscw-server-lfi: OrbiTeam BSCW Server - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OrbiTeam BSCW Server
 published: '2025-08-01'
 poc: Public

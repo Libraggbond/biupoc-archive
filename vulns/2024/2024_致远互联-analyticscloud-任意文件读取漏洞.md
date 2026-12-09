@@ -3,6 +3,7 @@ title: 致远互联 AnalyticsCloud 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: 致远
 product: 致远互联AnalyticsCloud
 published: '2024-07-25'
 poc: Not yet public

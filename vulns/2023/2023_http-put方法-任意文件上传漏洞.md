@@ -3,6 +3,7 @@ title: HTTP PUT方法 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: HTTP
 published: '2023-07-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 台灣智園 Tronclass ilearn - Broken Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 台灣智園Tronclass ilearn
 published: ''
 poc: Not yet public

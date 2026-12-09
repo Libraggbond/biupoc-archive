@@ -3,6 +3,7 @@ title: Zope cmd 参数远程命令执行漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Zope
 published: '2024-04-11'
 poc: Not yet public

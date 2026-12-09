@@ -3,6 +3,7 @@ title: 致远OA Log4j 组件存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: 致远OA
 published: '2023-11-13 19:02:42'
 poc: Not yet public

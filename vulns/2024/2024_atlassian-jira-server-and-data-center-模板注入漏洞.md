@@ -3,6 +3,7 @@ title: Atlassian Jira Server and Data Center 模板注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: atlassian
 product: Jira Server and Data Center
 published: '2024-02-22'
 poc: Not yet public

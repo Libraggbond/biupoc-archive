@@ -3,6 +3,7 @@ title: Mitsubishi Electric MELSEC iQ-F Series 安全漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: ''
 product: melsec_iq-fx5u-32mr/ds
 published: '2023-05-24'
 poc: Not yet public

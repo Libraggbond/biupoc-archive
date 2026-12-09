@@ -3,6 +3,7 @@ title: GitLab CE/EE 输入验证不当漏洞 可导致拒绝服务
 cve: ''
 severity: 中危
 type: ''
+vendor: gitlab
 product: GitLab
 published: '2024-11-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: BYTEVALUE智能流控路由器 /goform/webRead/open/ 远程命令执行�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: BYTEVALUE
 published: '2024-04-18 16:15:27'
 poc: Not yet public

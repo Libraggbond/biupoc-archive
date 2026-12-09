@@ -3,7 +3,8 @@ title: 'langflow-api-exposure: Langflow - Unauthenticated API Exposure'
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: langflow-ai
+product: langflow
 published: '2026-09-17'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：langflow
 - **收录日期**：2026-09-17
 - **PoC 状态**：Public
 

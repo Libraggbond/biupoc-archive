@@ -3,6 +3,7 @@ title: 用友NC /uapws/service/nc.itf.msgcenter.IMsgCenterWebService SQL 注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2026-05-22'
 poc: Not yet public

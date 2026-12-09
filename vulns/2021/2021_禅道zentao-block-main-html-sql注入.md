@@ -3,6 +3,7 @@ title: 禅道zentao block-main.html-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 禅道
 product: 禅道zentao
 published: '2021-01-19'
 poc: Not yet public

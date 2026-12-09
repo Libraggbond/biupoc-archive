@@ -3,6 +3,7 @@ title: 'max-test-command-executor-rce: 紫光档案管理系统 upload.html 后�
 cve: ''
 severity: 高危
 type: ''
+vendor: 紫光
 product: 紫光档案管理系统
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 泛微ecology 9 /ecology_dev.zip 信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄露,HW-2024
+vendor: 泛微
 product: 泛微ecology
 published: '2024-08-01'
 poc: Not yet public

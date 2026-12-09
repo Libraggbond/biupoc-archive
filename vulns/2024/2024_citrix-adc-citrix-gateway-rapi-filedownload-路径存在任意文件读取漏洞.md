@@ -3,6 +3,7 @@ title: Citrix ADC & Citrix Gateway /rapi/filedownload 路径存在任意文件�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: citrix
 product: Citrix ADC
 published: '2024-04-23'
 poc: Not yet public

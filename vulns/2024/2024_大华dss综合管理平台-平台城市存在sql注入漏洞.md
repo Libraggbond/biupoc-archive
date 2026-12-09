@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台-平台城市存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华DSS综合管理平台
 published: '2024-04-23'
 poc: Not yet public

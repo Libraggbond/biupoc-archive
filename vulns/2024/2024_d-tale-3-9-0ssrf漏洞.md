@@ -3,6 +3,7 @@ title: D-Tale<3.9.0SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: man-group
 product: D-Tale
 published: '2024-01-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Apache Superset < 2.1.1 后台远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 逻辑漏洞
+vendor: apache
 product: Apache Superset
 published: '2023-09-07'
 poc: Not yet public

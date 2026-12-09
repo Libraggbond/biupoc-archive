@@ -3,6 +3,7 @@ title: H3C CVM /cas/fileUpload/upload 前台任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: H3C CVM
 published: '2022-09-02'
 poc: Not yet public

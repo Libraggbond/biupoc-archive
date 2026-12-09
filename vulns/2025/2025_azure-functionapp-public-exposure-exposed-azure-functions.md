@@ -3,6 +3,7 @@ title: 'azure-functionapp-public-exposure: Exposed Azure Functions'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Function App
 published: '2025-08-01'
 poc: Public

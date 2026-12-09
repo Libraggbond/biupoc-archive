@@ -3,6 +3,7 @@ title: SDT-CS3B1 路由器 /cgi-bin/systemutil.cgi 路径存在敏感信息泄�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: SDT CS3B1
 published: '2023-03-22'
 poc: Not yet public

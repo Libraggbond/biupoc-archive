@@ -3,6 +3,7 @@ title: 东方通 TongWeb 应用服务器 ejbserver 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞,代码注入
+vendor: 东方通
 product: 东方通TongWeb
 published: '2025-11-14'
 poc: Not yet public

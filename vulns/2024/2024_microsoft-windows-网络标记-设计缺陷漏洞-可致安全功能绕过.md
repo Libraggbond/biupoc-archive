@@ -3,6 +3,7 @@ title: Microsoft Windows 网络标记 设计缺陷漏洞 可致安全功能绕�
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-09-11'
 poc: Not yet public

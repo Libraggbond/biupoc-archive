@@ -3,6 +3,7 @@ title: 用友NC及NC Cloud系统LDAP命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 用友
 product: 用友NC
 published: '2025-07-21 17:04:23'
 poc: Not yet public

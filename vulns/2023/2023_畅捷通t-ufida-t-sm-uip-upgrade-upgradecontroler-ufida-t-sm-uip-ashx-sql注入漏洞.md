@@ -3,6 +3,7 @@ title: 畅捷通T+ Ufida.T.SM.UIP.Upgrade.UpgradeControler,Ufida.T.SM.UIP.ashx S
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 畅捷通
 published: '2023-12-21'
 poc: Public

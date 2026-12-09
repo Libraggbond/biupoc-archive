@@ -3,6 +3,7 @@ title: Panabit流量分析管理系统libres_syn_delete.php文件命令执行漏
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Panabit流量分析管理系统
 published: '2024-07-10'
 poc: Not yet public

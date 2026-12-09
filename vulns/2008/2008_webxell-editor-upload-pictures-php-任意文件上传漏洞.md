@@ -3,6 +3,7 @@ title: WebXell Editor 'upload_pictures.php' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: WebXell Editor
 published: '2008-07-16'
 poc: Not yet public

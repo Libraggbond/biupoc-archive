@@ -3,6 +3,7 @@ title: 全識科技 空間管理系統 - SQL injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全識科技 空間管理系統
 published: ''
 poc: Not yet public

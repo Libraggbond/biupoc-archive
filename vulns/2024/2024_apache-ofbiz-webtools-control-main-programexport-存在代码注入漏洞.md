@@ -3,6 +3,7 @@ title: Apache OFBiz /webtools/control/main/ProgramExport 存在代码注入漏�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: apache
 product: Apache OFBiz
 published: '2024-08-05'
 poc: Not yet public

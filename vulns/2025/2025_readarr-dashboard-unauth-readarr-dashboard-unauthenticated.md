@@ -3,6 +3,7 @@ title: 'readarr-dashboard-unauth: Readarr Dashboard - Unauthenticated'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Readarr
 published: '2025-08-01'
 poc: Public

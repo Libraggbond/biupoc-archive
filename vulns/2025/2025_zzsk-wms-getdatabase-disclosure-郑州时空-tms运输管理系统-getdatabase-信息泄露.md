@@ -3,6 +3,7 @@ title: 'zzsk-wms-getdatabase-disclosure: 郑州时空-TMS运输管理系统 GetD
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: zzsk-wms-getdatabase
 published: '2025-08-01'
 poc: Public

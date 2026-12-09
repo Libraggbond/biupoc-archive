@@ -3,6 +3,7 @@ title: 广联达-Linkworks协同办公管理平台 /GB/LK/Document/DataExchange/
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 广联达
 product: 广联达Linkworks
 published: '2024-11-21'
 poc: Not yet public

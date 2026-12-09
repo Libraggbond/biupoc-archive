@@ -3,6 +3,7 @@ title: Sitecore Experience Manager和Experience Platform 安全漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: adobe
 product: experience_platform
 published: '2025-02-20'
 poc: Not yet public

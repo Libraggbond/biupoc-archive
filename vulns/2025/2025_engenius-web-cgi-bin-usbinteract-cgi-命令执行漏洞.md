@@ -3,6 +3,7 @@ title: EnGenius /web/cgi-bin/usbinteract.cgi 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱2025
+vendor: ''
 product: EnGenius
 published: '2025-08-29'
 poc: Not yet public

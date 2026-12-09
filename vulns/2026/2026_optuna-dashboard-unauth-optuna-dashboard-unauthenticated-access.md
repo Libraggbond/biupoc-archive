@@ -3,7 +3,8 @@ title: 'optuna-dashboard-unauth: Optuna Dashboard - Unauthenticated Access'
 cve: ''
 severity: 中危
 type: ''
-product: ''
+vendor: optuna
+product: optuna-dashboard
 published: '2026-12-08'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：中危
+- **影响产品**：optuna-dashboard
 - **收录日期**：2026-12-08
 - **PoC 状态**：Public
 

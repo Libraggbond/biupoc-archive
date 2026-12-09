@@ -3,6 +3,7 @@ title: 'ruijie-smartweb-password-disclosure: Ruijie smartweb password informatio
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: Ruijie SmartWeb
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Cisco Small Business RV Series Routers远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: cisco
 product: Cisco Small Business RV Series Router
 published: '2022-02-11'
 poc: Not yet public

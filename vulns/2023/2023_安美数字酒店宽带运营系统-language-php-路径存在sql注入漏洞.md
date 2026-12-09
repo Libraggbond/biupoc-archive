@@ -3,6 +3,7 @@ title: 安美数字酒店宽带运营系统 /language.php 路径存在SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 安美
 published: '2023-10-25'
 poc: Not yet public

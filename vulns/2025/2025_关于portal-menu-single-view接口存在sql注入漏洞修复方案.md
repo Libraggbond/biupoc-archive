@@ -3,6 +3,7 @@ title: 关于portal-menu-single-view接口存在sql注入漏洞修复方案
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: portal-menu-single-view
 published: '2025-04-26'
 poc: Not yet public

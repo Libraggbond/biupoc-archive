@@ -3,6 +3,7 @@ title: 畅捷通T+ /tplus/ajaxpro/Ufidar 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 用友
 product: 畅捷通T+
 published: '2024-06-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 企慧通培训系统dk_ShowImage.aspx文件srId参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 企慧通培训系统
 published: '2021-01-19'
 poc: Not yet public

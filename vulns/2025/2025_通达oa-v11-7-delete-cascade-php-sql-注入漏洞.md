@@ -3,6 +3,7 @@ title: 通达OA v11.7 delete_cascade.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: 两高一弱2025,盲注,SQL注入
+vendor: 通达
 product: 通达OA
 published: '2025-09-12'
 poc: Not yet public

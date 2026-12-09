@@ -3,6 +3,7 @@ title: JieLink+智能终端操作平台GetDataList存在敏感信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: JieLink+智能终端操作平台
 published: '2025-02-25'
 poc: Not yet public

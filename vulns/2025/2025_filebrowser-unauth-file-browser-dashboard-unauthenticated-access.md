@@ -3,6 +3,7 @@ title: 'filebrowser-unauth: File Browser Dashboard - Unauthenticated Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: filebrowser
 product: File Browser Dashboard
 published: '2025-08-01'
 poc: Public

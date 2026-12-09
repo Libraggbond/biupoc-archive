@@ -3,6 +3,7 @@ title: 大华智能物联综合管理平台 /evo-apigw/admin/API/Developer/GetCl
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 大华
 product: 大华智能物联综合管理平台
 published: '2025-01-10'
 poc: Not yet public

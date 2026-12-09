@@ -3,6 +3,7 @@ title: 'efs-encryption-disabled: EFS Encryption - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: efs
 published: '2025-08-01'
 poc: Public

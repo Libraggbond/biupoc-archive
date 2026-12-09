@@ -3,6 +3,7 @@ title: 用友 畅捷通T+ /getdecallusers 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露,两高一弱
+vendor: 用友
 product: 用友 畅捷通T+
 published: '2024-07-26'
 poc: Not yet public

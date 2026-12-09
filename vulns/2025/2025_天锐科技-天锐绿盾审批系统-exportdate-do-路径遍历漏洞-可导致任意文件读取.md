@@ -3,6 +3,7 @@ title: 天锐科技 天锐绿盾审批系统 exportDate.do 路径遍历漏洞 �
 cve: ''
 severity: 高危
 type: ''
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-12-19'
 poc: Not yet public

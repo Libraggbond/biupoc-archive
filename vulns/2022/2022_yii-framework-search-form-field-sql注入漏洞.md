@@ -3,6 +3,7 @@ title: Yii Framework ‘Search’ Form Field SQL注入漏洞
 cve: ''
 severity: 低危
 type: SQL注入
+vendor: ''
 product: Yii
 published: '2022-02-08'
 poc: Not yet public

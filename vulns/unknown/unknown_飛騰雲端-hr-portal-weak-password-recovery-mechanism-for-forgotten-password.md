@@ -3,6 +3,7 @@ title: 飛騰雲端 HR Portal - Weak Password Recovery Mechanism for Forgotten P
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 飛騰雲端HR Portal
 published: ''
 poc: Not yet public

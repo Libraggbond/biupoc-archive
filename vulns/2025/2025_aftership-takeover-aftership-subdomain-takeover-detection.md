@@ -3,6 +3,7 @@ title: 'aftership-takeover: Aftership - Subdomain Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Aftership
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Apache ActiveMQ Artemis Console存在默认账号密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Apache ActiveMQ Artemis Console
 published: '2025-08-25'
 poc: Not yet public

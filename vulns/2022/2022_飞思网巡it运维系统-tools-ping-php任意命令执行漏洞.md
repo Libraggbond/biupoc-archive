@@ -3,6 +3,7 @@ title: 飞思网巡IT运维系统/tools/ping.php任意命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 飞思网巡IT运维系统
 published: '2022-03-01'
 poc: Not yet public

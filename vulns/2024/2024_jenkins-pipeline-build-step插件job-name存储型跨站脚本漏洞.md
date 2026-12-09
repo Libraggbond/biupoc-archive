@@ -3,6 +3,7 @@ title: Jenkins Pipeline Build Step插件Job Name存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: jenkins
 product: Jenkins
 published: '2024-02-07'
 poc: Not yet public

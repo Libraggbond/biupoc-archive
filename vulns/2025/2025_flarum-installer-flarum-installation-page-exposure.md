@@ -3,6 +3,7 @@ title: 'flarum-installer: Flarum Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: flarum
 product: flarum installer
 published: '2025-08-01'
 poc: Public

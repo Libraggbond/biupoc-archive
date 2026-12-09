@@ -3,6 +3,7 @@ title: 'church-admin-lfi: WordPress Church Admin 0.33.2.1 - Local File Inclusion
 cve: ''
 severity: 高危
 type: ''
+vendor: church_admin_project
 product: WordPress Church Admin
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 万户 ezOFFICE SignatureEditFrm.jsp 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: ezOFFICE
 published: '2024-11-01'
 poc: Not yet public

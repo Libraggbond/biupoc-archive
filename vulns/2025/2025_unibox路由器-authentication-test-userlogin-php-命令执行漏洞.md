@@ -3,6 +3,7 @@ title: Unibox路由器 authentication/test_userlogin.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Unibox
 published: '2025-05-06'
 poc: Not yet public

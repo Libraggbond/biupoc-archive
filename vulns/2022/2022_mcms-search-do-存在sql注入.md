@@ -3,6 +3,7 @@ title: MCMS search.do 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: mingsoft
 product: MCMS
 published: '2022-03-02'
 poc: Not yet public

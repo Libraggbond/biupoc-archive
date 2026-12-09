@@ -3,6 +3,7 @@ title: Adobe Commerce and Magento Open Source Group.php XSS漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: Adobe Commerce
 published: '2024-02-07'
 poc: Not yet public

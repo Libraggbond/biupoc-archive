@@ -3,6 +3,7 @@ title: 'prtg-default-login: PRTG Network Monitor - Hardcoded Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: paessler
 product: PRTG Network Monitor
 published: '2025-08-01'
 poc: Public

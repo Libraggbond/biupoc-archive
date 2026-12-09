@@ -3,6 +3,7 @@ title: Microsoft Windows MSHTML Platform 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: 跨站脚本攻击
+vendor: microsoft
 product: Windows
 published: '2024-10-09'
 poc: Not yet public

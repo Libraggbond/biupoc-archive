@@ -3,6 +3,7 @@ title: 海康威视视频接入网关系统在页面/serverLog/showFile.php的�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 海康威视
 product: 海康威视
 published: '2022-04-26'
 poc: Not yet public

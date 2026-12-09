@@ -3,6 +3,7 @@ title: 苏亚星校园管理系统 ShowError.asp-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 苏亚星校园管理系统
 published: '2021-01-19'
 poc: Not yet public

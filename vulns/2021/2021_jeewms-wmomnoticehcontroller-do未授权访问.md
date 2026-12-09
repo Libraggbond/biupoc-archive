@@ -3,6 +3,7 @@ title: JEEWMS wmOmNoticeHController.do未授权访问
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: jeewms
 product: JeeWMS
 published: '2021-08-17'
 poc: Not yet public

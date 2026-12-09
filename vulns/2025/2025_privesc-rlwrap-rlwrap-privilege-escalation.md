@@ -3,6 +3,7 @@ title: 'privesc-rlwrap: rlwrap - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: rlwrap
 published: '2025-08-01'
 poc: Public

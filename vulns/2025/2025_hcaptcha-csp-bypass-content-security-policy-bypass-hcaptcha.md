@@ -3,6 +3,7 @@ title: 'hcaptcha-csp-bypass: Content-Security-Policy Bypass - hCaptcha'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: hCaptcha
 published: '2025-08-01'
 poc: Public

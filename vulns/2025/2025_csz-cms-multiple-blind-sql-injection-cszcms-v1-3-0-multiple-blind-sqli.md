@@ -3,6 +3,7 @@ title: 'csz-cms-multiple-blind-sql-injection: CSZCMS V1.3.0 - ''Multiple'' Blind
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CSZ CMS
 published: '2025-08-01'
 poc: Public

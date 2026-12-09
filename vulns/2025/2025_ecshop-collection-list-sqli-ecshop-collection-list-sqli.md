@@ -3,6 +3,7 @@ title: 'ecshop-collection-list-sqli: ECshop Collection List sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: shopex
 product: ECshop
 published: '2025-08-01'
 poc: Public

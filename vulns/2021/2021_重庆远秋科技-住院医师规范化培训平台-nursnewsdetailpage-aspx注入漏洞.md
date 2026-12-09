@@ -3,6 +3,7 @@ title: 重庆远秋科技 住院医师规范化培训平台 nursNewsDetailPage.a
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 重庆远秋科技 住院医师规范化培训平台nursNewsDetailPage
 published: '2021-07-27'
 poc: Not yet public

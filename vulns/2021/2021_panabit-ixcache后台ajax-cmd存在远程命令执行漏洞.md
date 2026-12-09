@@ -3,6 +3,7 @@ title: Panabit iXCache后台ajax_cmd存在远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Panabit
 published: '2021-08-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 明源云ERP WFWebService.asmx 反序列化致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 明源云
 product: 明源云ERP
 published: '2024-11-05'
 poc: Public

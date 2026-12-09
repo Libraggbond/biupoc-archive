@@ -3,6 +3,7 @@ title: 昂捷商业连锁管理信息系统 CWSFinanceCommon SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 昂捷商业连锁管理信息系统
 published: '2023-11-27'
 poc: Not yet public

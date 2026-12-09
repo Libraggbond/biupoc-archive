@@ -3,6 +3,7 @@ title: 視博網訊 SpotCam FHD 2 - Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 視博網訊SpotCam FHD 2
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'squirrelmail-vkeyboard-xss: SquirrelMail Virtual Keyboard <=0.9.1 - Cros
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SquirrelMail Virtual Keyboard
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Panalog accountlist.php 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Panalog
 published: '2024-02-29'
 poc: Not yet public

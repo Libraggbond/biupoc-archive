@@ -3,6 +3,7 @@ title: 'lingdang-crm-playforrecord-fileread: 灵当CRM Playforrecord.php 任意�
 cve: ''
 severity: 高危
 type: ''
+vendor: 灵当
 product: 灵当CRM Playforrecord
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Mitel /sysinfo.html 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: Mitel
 published: '2026-05-15'
 poc: Not yet public

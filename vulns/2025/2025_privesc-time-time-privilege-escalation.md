@@ -3,6 +3,7 @@ title: 'privesc-time: Time - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Time
 published: '2025-08-01'
 poc: Public

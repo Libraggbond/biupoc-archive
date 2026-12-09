@@ -3,6 +3,7 @@ title: Realtek rtl819x Jungle formIpQoS 栈缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Realtek rtl819x
 published: '2024-08-01'
 poc: Not yet public

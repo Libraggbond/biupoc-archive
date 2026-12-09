@@ -3,6 +3,7 @@ title: 'gcloud-org-default-network: Default Network Creation Not Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-org-default-network
 published: '2025-08-01'
 poc: Public

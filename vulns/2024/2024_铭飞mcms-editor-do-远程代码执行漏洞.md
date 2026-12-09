@@ -3,6 +3,7 @@ title: 铭飞MCms editor.do 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: mingsoft
 product: MCMS
 published: '2024-07-30'
 poc: Not yet public

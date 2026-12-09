@@ -3,6 +3,7 @@ title: 'businesso-installer: Businesso Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Businesso Installer
 published: '2025-08-01'
 poc: Public

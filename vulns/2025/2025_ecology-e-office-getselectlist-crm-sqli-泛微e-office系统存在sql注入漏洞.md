@@ -3,6 +3,7 @@ title: 'ecology-e-office-getselectlist-crm-sqli: 泛微e-office系统存在SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微e_office
 published: '2025-08-01'
 poc: Public

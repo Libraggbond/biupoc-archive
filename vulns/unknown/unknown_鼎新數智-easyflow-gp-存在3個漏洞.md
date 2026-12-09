@@ -3,6 +3,7 @@ title: 鼎新數智｜EasyFlow GP - 存在3個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鼎新數智EasyFlow GP
 published: ''
 poc: Not yet public

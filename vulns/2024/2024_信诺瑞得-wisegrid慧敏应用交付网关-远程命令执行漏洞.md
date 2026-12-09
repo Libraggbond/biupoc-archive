@@ -3,6 +3,7 @@ title: 信诺瑞得 WiseGrid慧敏应用交付网关 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: WiseGrid慧敏应用交付网关
 published: '2024-12-20 15:20:26'
 poc: Not yet public

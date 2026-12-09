@@ -3,6 +3,7 @@ title: 深科特 LEAN MES系统 WareHouseInOperation.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 深科特
 product: 深科特LEAN MES系统
 published: '2026-03-13'
 poc: Not yet public

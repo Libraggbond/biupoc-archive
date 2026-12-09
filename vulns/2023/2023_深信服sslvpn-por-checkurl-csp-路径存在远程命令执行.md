@@ -3,6 +3,7 @@ title: 深信服SSLVPN /por/checkurl.csp 路径存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 深信服
 product: 深信服
 published: '2023-03-13'
 poc: Not yet public

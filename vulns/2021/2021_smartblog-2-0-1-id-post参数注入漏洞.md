@@ -3,6 +3,7 @@ title: SmartBlog 2.0.1 id_post参数注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: SmartBlog
 published: '2021-01-19'
 poc: Not yet public

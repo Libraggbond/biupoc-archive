@@ -3,6 +3,7 @@ title: JNPF快速开发平台 /api/file/Image/userAvatar/aa 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: JNPF
 published: '2025-12-19'
 poc: Public

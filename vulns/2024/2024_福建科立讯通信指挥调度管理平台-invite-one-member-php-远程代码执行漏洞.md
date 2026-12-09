@@ -3,6 +3,7 @@ title: 福建科立讯通信指挥调度管理平台 invite_one_member.php 远�
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 福建科立讯通信指挥调度管理平台
 published: '2024-07-22'
 poc: Not yet public

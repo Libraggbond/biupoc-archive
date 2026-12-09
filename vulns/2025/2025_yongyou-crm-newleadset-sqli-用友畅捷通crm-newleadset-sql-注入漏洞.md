@@ -3,6 +3,7 @@ title: 'yongyou-crm-newleadset-sqli: 用友畅捷通CRM newleadset SQL 注入漏
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友畅捷通CRM
 published: '2025-08-01'
 poc: Public

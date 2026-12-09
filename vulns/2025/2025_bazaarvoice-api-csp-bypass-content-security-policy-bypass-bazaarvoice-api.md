@@ -3,6 +3,7 @@ title: 'bazaarvoice-api-csp-bypass: Content-Security-Policy Bypass - Bazaarvoice
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: bazaarvoice-api-csp-bypass
 published: '2025-08-01'
 poc: Public

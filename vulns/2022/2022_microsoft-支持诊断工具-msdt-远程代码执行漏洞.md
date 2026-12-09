@@ -3,6 +3,7 @@ title: Microsoft 支持诊断工具（MSDT）远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: microsoft
 product: Microsoft支持诊断工具
 published: '2022-06-04'
 poc: Not yet public

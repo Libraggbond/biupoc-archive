@@ -3,6 +3,7 @@ title: kkFileView 接口未授权访问漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: keking
 product: kkFileView
 published: '2023-12-04'
 poc: Not yet public

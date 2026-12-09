@@ -3,6 +3,7 @@ title: 万户-ezEIP AjaxUpload.ashx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 万户
 product: 万uezEIP
 published: '2024-05-28'
 poc: Not yet public

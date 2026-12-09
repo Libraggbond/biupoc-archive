@@ -3,6 +3,7 @@ title: WordPress plugin MyAnime Widget 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: MyAnime Widget
 published: '2025-01-18'
 poc: Not yet public

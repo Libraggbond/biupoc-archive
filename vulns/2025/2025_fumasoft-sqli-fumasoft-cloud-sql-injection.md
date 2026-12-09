@@ -3,6 +3,7 @@ title: 'fumasoft-sqli: Fumasoft Cloud - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Fumasoft Cloud
 published: '2025-08-01'
 poc: Public

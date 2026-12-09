@@ -3,6 +3,7 @@ title: 关于portal content pk_funnode 接口存在SQL注入漏洞的修复通�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: portal content
 published: '2025-06-21'
 poc: Not yet public

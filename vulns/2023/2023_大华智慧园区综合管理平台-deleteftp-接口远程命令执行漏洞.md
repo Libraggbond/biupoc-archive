@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 deleteFtp 接口远程命令执行�
 cve: ''
 severity: 严重
 type: 命令执行,信创
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2023-08-11'
 poc: Not yet public

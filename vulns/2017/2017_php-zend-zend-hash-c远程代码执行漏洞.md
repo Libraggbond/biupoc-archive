@@ -3,6 +3,7 @@ title: PHP Zend/zend_hash.c远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: php
 product: PHP
 published: '2017-01-11'
 poc: Not yet public

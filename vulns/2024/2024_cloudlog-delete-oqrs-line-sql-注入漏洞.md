@@ -3,6 +3,7 @@ title: Cloudlog /delete_oqrs_line SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: magicbug
 product: Cloudlog
 published: '2024-10-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 鼎游票务系统 /saleVersionUpdate.jsp 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: ''
 published: '2026-09-29'
 poc: Public

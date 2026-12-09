@@ -3,6 +3,7 @@ title: 'intercom-takeover: Intercom Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: intercom
 published: '2025-08-01'
 poc: Public

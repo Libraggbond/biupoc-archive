@@ -3,6 +3,7 @@ title: RAISECOM网关 list_vpn_web_custom.php 命令注入漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: RAISECOM
 published: '2024-08-07'
 poc: Not yet public

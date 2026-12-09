@@ -3,6 +3,7 @@ title: Esri ArcGIS Server 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Esri ArcGIS
 published: '2021-03-26'
 poc: Not yet public

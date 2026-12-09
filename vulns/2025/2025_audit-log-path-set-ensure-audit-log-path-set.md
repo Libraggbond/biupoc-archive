@@ -3,6 +3,7 @@ title: 'audit-log-path-set: Ensure audit-log-path set'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: audit log path set
 published: '2025-08-01'
 poc: Public

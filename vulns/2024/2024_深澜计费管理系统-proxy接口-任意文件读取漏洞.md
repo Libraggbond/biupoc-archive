@@ -3,6 +3,7 @@ title: 深澜计费管理系统 proxy接口 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 深澜计费管理系统
 published: '2024-04-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress plugin WP JobHunt 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress plugin WP JobHunt
 published: '2025-10-14 01:03:26'
 poc: Not yet public

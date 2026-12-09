@@ -3,6 +3,7 @@ title: 关于U8cloud系统3.1-5.1sp存在hrmobile接口任意文件上传漏洞�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2025-04-02'
 poc: Not yet public

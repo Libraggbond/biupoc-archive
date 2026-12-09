@@ -3,6 +3,7 @@ title: Flash CGI Mini Thread 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Flash CGI Mini Thread
 published: '2024-03-27'
 poc: Not yet public

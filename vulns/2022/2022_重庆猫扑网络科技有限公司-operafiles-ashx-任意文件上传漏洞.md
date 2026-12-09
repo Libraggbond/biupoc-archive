@@ -3,6 +3,7 @@ title: 重庆猫扑网络科技有限公司 OperaFiles.ashx 任意文件上传�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: OperaFiles
 published: '2022-09-16'
 poc: Not yet public

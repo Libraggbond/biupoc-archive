@@ -3,6 +3,7 @@ title: 蜂信物联(FastBee)物联网平台download存在任意文件下载漏�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 蜂信物联FastBee
 published: '2024-09-02'
 poc: Public

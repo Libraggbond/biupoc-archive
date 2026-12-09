@@ -3,6 +3,7 @@ title: 'mofi4500-default-login: MOFI4500-4GXeLTE-V2 Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: mofi4500-default
 published: '2025-08-01'
 poc: Public

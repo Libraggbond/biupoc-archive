@@ -3,6 +3,7 @@ title: 九思OA SAVEFILE 接口存在文件上传覆盖漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 九思
 product: 九思OA
 published: '2025-06-03'
 poc: Not yet public

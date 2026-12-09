@@ -3,6 +3,7 @@ title: 用友BIP数据应用服务存在SQL注入漏洞的安全补丁
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友BIP数据应用服务
 published: '2025-03-12'
 poc: Not yet public

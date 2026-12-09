@@ -3,6 +3,7 @@ title: 'secnet-ac-default-password: secnet ac - Default Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: secnet ac
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'auto-logon-enabled: AutoLogon Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: AutoLogon
 published: '2025-08-01'
 poc: Public

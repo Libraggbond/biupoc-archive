@@ -3,6 +3,7 @@ title: 用友U8CRM /import 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,命令执行,HW-2024
+vendor: 用友
 product: 用友U8CRM
 published: '2024-07-25'
 poc: Not yet public

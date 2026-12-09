@@ -3,6 +3,7 @@ title: 'zipline-installer: Zipline - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: zipline-installer
 published: '2025-08-01'
 poc: Public

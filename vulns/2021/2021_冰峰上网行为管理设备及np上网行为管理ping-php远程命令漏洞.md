@@ -3,6 +3,7 @@ title: 冰峰上网行为管理设备及NP上网行为管理ping.php远程命令
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 冰峰上网行为管理
 published: '2021-01-19'
 poc: Not yet public

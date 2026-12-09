@@ -3,6 +3,7 @@ title: 'wp-wpstatistics-log: WordPress Plugin WP Statistics Error Log Disclosure
 cve: ''
 severity: 中危
 type: ''
+vendor: veronalabs
 product: WordPress Plugin WP Statistics
 published: '2026-01-24'
 poc: Public

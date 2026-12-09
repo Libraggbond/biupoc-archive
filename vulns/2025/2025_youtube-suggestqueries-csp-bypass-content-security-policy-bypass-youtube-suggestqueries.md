@@ -3,6 +3,7 @@ title: 'youtube-suggestqueries-csp-bypass: Content-Security-Policy Bypass - YouT
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Youtube
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 关于NC系统查询报表对象时的sql注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2026-03-20'
 poc: Not yet public

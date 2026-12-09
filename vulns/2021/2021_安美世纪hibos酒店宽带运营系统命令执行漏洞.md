@@ -3,6 +3,7 @@ title: 安美世纪HiBOS酒店宽带运营系统命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: 安美世纪HiBOS
 published: '2021-12-02'
 poc: Not yet public

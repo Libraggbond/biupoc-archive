@@ -3,6 +3,7 @@ title: 万户协同办公平台ezoffice存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户协同办公平台ezoffice
 published: '2024-08-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 云供应链管理系统Upload.aspx存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 云供应链管理系统
 published: '2026-04-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-log-profile-all-activities: Azure Log Profile Missing Critical Act
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure-log-profile-all-activities
 published: '2025-08-01'
 poc: Public

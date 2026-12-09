@@ -3,6 +3,7 @@ title: AJ-Report开源BI平台 verification 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: anji-plus
 product: AJ-Report
 published: '2024-05-31'
 poc: Not yet public

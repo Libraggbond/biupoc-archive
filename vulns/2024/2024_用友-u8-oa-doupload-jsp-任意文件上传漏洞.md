@@ -3,6 +3,7 @@ title: 用友 U8-OA doUpload.jsp 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 用友
 product: 用友U8+
 published: '2024-08-14'
 poc: Not yet public

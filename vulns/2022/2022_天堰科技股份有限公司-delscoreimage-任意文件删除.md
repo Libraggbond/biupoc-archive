@@ -3,6 +3,7 @@ title: 天堰科技股份有限公司 delScoreImage 任意文件删除
 cve: ''
 severity: 中危
 type: 任意文件删除
+vendor: ''
 product: 天堰科技股份有限公司
 published: '2022-08-17'
 poc: Not yet public

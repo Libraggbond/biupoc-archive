@@ -3,6 +3,7 @@ title: 电信网关配置管理系统后台 /manager/teletext/material/upload.ph
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 电信网关配置管理系统
 published: '2023-06-15'
 poc: Not yet public

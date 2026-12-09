@@ -3,6 +3,7 @@ title: 多客圈子论坛系统 getGoodslist 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 多客圈子论坛系统
 published: '2025-09-16'
 poc: Not yet public

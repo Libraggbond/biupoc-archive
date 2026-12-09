@@ -3,6 +3,7 @@ title: 'gradio-image-ssrf: Gradio Image Component - Server-Side Request Forgery'
 cve: ''
 severity: 高危
 type: ''
+vendor: gradio_app
 product: Gradio Image Ssrf
 published: '2025-11-07'
 poc: Public

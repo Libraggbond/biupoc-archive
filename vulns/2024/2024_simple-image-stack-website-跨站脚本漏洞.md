@@ -3,6 +3,7 @@ title: Simple Image Stack Website 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Simple Image Stack
 published: '2024-05-20'
 poc: Not yet public

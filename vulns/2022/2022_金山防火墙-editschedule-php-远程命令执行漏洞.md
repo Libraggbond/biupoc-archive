@@ -3,6 +3,7 @@ title: 金山防火墙 editschedule.php 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: ''
 product: 金山防火墙
 published: '2022-10-27'
 poc: Not yet public

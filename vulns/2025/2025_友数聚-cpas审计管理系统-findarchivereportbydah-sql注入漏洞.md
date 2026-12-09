@@ -3,6 +3,7 @@ title: 友数聚 CPAS审计管理系统 findArchiveReportByDah SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: CPAS审计管理系统
 published: '2025-09-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-googlecaptcha-fpd: WordPress Plugin reCaptcha by BestWebSoft (google-
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: wp-googlecaptcha-fpd
 published: '2026-01-08'
 poc: Public

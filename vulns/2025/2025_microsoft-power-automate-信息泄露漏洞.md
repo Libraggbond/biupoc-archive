@@ -3,6 +3,7 @@ title: Microsoft Power Automate 信息泄露漏洞
 cve: ''
 severity: 严重
 type: 敏感信息泄露
+vendor: microsoft
 product: Microsoft Power Automate
 published: '2025-06-10'
 poc: Not yet public

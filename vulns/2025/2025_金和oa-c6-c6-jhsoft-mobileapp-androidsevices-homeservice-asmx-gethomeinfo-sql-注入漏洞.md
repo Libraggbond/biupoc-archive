@@ -3,6 +3,7 @@ title: 金和OA C6 /c6/jhsoft.mobileapp/AndroidSevices/HomeService.asmx/GetHomeI
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025,盲注
+vendor: 金和
 product: 金和OA
 published: '2025-08-08'
 poc: Not yet public

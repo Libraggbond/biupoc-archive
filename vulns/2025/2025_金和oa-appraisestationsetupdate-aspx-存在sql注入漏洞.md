@@ -3,6 +3,7 @@ title: 金和OA AppraiseStationSetUpdate.aspx 存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2025-11-06'
 poc: Not yet public

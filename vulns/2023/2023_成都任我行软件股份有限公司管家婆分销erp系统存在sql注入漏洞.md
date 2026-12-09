@@ -3,6 +3,7 @@ title: 成都任我行软件股份有限公司管家婆分销ERP系统存在sql�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 管家婆分销ERP系统
 published: '2023-10-08'
 poc: Not yet public

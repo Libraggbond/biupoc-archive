@@ -3,6 +3,7 @@ title: 'ruijie-eweb-route-auth-rce: 锐捷 EWEB auth 远程代码执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: ruijie eweb
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'prometheus-promtail: Prometheus Promtail - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: prometheus promtail
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 金和 OA协同办公 UploadFileEditor.aspx 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2024-08-22'
 poc: Not yet public

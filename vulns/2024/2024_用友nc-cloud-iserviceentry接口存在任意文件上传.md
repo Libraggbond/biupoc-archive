@@ -3,6 +3,7 @@ title: 用友NC Cloud IServiceEntry接口存在任意文件上传
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 用友
 product: 用友NC
 published: '2024-04-10'
 poc: Not yet public

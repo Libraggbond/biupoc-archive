@@ -3,6 +3,7 @@ title: 網擎資訊｜MailGates/MailAudit - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MailGates MailAudit
 published: '2026-04-16'
 poc: Not yet public

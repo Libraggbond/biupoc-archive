@@ -3,6 +3,7 @@ title: 中成科信票务管理平台 Introduction.ashx 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 中成科信票务管理平台
 published: '2024-05-04'
 poc: Not yet public

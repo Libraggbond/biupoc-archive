@@ -3,6 +3,7 @@ title: Apache Linkis 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: apache
 product: Apache Linkis
 published: '2024-03-19'
 poc: Not yet public

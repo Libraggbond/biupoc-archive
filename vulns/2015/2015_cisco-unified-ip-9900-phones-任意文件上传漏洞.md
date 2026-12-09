@@ -3,6 +3,7 @@ title: Cisco Unified IP 9900 phones 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: cisco
 product: Cisco Unified IP 9900 phones
 published: '2015-02-07'
 poc: Not yet public

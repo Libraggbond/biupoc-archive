@@ -3,6 +3,7 @@ title: 'jupyter-ipython-unauth: Jupyter ipython - Authorization Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Jupyter ipython
 published: '2025-08-01'
 poc: Public

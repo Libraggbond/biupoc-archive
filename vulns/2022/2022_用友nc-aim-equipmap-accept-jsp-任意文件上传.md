@@ -3,6 +3,7 @@ title: 用友NC /aim/equipmap/accept.jsp 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 用友
 product: 用友NC
 published: '2022-07-27'
 poc: Not yet public

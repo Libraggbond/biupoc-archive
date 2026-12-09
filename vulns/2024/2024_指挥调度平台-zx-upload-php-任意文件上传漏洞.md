@@ -3,6 +3,7 @@ title: 指挥调度平台 /zx/upload.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 指挥调度平台
 published: '2024-04-17'
 poc: Not yet public

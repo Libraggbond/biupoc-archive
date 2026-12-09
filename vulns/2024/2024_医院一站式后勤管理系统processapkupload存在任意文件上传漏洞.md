@@ -3,6 +3,7 @@ title: 医院一站式后勤管理系统processApkUpload存在任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 医院一站式后勤管理系统
 published: '2024-04-12'
 poc: Not yet public

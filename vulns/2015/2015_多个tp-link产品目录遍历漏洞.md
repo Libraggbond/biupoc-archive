@@ -3,6 +3,7 @@ title: 多个TP-LINK产品目录遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: tp-link
 product: tl-wdr3600_(1.0)
 published: '2015-04-22'
 poc: Not yet public

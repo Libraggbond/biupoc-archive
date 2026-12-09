@@ -3,6 +3,7 @@ title: 杭州新中大 NetcallServer 管理控制台默认口令
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: 杭州新中大NetcallServer
 published: '2023-06-01'
 poc: Not yet public

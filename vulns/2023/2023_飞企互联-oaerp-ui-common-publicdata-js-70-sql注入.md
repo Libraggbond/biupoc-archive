@@ -3,6 +3,7 @@ title: 飞企互联 /oaerp/ui/common/publicData.js%70 sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 飞企互联
 product: 飞企互联
 published: '2023-10-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'top-xss-params: Top 38 Parameters - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: top-xss-params
 published: '2025-08-01'
 poc: Public

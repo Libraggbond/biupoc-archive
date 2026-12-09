@@ -3,6 +3,7 @@ title: Coremail 邮件系统 /action.jsp 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Coremail
 published: '2022-02-09'
 poc: Not yet public

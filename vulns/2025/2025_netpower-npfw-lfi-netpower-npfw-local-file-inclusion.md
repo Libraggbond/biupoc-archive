@@ -3,6 +3,7 @@ title: 'netpower-npfw-lfi: Netpower NPFW - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Netpower NPFW
 published: '2025-08-01'
 poc: Public

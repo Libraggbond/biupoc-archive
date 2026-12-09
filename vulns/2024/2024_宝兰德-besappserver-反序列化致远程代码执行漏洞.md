@@ -3,6 +3,7 @@ title: 宝兰德-BESAppServer 反序列化致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 宝兰德BESAppServer
 published: '2024-11-18'
 poc: Not yet public

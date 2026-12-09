@@ -3,6 +3,7 @@ title: AVCON6 org_execl_download.action 任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: AVCON
 published: '2021-12-30'
 poc: Not yet public

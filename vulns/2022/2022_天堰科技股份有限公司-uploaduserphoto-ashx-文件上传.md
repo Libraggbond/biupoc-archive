@@ -3,6 +3,7 @@ title: 天堰科技股份有限公司 UploadUserPhoto.ashx 文件上传
 cve: ''
 severity: 中危
 type: 任意文件上传
+vendor: ''
 product: UploadUserPhoto
 published: '2022-08-17'
 poc: Not yet public

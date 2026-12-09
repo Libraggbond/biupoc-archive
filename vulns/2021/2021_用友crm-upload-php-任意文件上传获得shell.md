@@ -3,6 +3,7 @@ title: 用友CRM upload.php-任意文件上传获得Shell
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 用友
 product: 用友
 published: '2021-07-07'
 poc: Not yet public

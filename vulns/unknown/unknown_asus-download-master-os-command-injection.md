@@ -3,6 +3,7 @@ title: ASUS Download Master - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS Download Master
 published: ''
 poc: Not yet public

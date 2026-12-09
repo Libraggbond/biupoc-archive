@@ -3,6 +3,7 @@ title: AVTECH 监控产品-密码读取B
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: AVTECH监控产品
 published: '2021-01-19'
 poc: Not yet public

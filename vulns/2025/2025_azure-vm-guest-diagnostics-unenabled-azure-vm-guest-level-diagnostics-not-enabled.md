@@ -3,6 +3,7 @@ title: 'azure-vm-guest-diagnostics-unenabled: Azure VM Guest-Level Diagnostics N
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure-vm-guest-diagnostics
 published: '2025-08-01'
 poc: Public

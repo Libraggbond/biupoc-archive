@@ -3,6 +3,7 @@ title: OpenStack 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: openstack
 product: OpenStack
 published: '2024-06-04'
 poc: Not yet public

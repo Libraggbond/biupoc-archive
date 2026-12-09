@@ -3,6 +3,7 @@ title: 用友nc nc.ui.iufo.release.InfoReleaseAction-账号信息泄漏
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: 用友
 product: 用友NC
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sidekiq-dashboard: Sidekiq Dashboard Panel - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: contribsys
 product: Sidekiq Dashboard
 published: '2025-08-01'
 poc: Public

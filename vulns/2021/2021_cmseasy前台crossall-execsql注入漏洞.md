@@ -3,6 +3,7 @@ title: CmsEasy前台crossall-execsql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: CmsEasy
 published: '2021-09-27'
 poc: Not yet public

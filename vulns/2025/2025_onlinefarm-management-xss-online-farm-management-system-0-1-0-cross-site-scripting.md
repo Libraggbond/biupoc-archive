@@ -3,6 +3,7 @@ title: 'onlinefarm-management-xss: Online Farm Management System 0.1.0 - Cross-S
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Online Farm Management System
 published: '2025-08-01'
 poc: Public

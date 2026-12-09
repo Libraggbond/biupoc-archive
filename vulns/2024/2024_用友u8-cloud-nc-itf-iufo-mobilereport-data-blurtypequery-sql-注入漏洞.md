@@ -3,6 +3,7 @@ title: 用友U8 Cloud /nc.itf.iufo.mobilereport.data.BlurTypeQuery SQL 注入漏
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-11-21'
 poc: Not yet public

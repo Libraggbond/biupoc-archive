@@ -3,6 +3,7 @@ title: 启莱OA系统CloseMsg.aspx页面SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 启莱OA
 published: '2021-10-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'apache-polaris-metrics-exposure: Apache Polaris - Information Disclosure
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Polaris
 published: '2026-03-25'
 poc: Public

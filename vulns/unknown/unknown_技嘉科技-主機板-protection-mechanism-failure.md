@@ -3,6 +3,7 @@ title: 技嘉科技｜主機板 - Protection Mechanism Failure
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 技嘉科技主機板
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'vidyo-default-login: Vidyo Default Login'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Vidyo Default Login
 published: '2025-08-01'
 poc: Public

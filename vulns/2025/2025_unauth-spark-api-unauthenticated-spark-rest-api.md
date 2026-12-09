@@ -3,6 +3,7 @@ title: 'unauth-spark-api: Unauthenticated Spark REST API'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Spark
 published: '2025-08-01'
 poc: Public

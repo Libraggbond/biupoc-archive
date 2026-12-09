@@ -3,6 +3,7 @@ title: 'phpmyadmin-fpd: phpMyAdmin - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: phpmyadmin
 product: phpMyAdmin
 published: '2026-01-08'
 poc: Public

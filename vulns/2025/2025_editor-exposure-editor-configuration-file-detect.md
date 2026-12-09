@@ -3,6 +3,7 @@ title: 'editor-exposure: Editor Configuration File - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: editor
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'yeswiki-xss: YesWiki <2022-07-07 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: yeswiki
 product: YesWiki
 published: '2025-08-01'
 poc: Public

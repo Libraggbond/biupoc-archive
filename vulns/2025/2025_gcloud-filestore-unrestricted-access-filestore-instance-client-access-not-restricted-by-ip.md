@@ -3,6 +3,7 @@ title: 'gcloud-filestore-unrestricted-access: Filestore Instance Client Access N
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-filestore-unrestricted-access
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'prest-sqli-auth-bypass: pREST < 1.5.4 - SQL Injection Via Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: prest
 product: pREST
 published: '2025-08-01'
 poc: Public

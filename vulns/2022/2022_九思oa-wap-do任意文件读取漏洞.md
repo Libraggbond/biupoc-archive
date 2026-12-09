@@ -3,6 +3,7 @@ title: 九思OA wap.do任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 九思
 product: 九思OA
 published: '2022-10-18'
 poc: Not yet public

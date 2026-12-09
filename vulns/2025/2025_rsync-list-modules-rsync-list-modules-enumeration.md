@@ -3,6 +3,7 @@ title: 'rsync-list-modules: Rsync List Modules - Enumeration'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: rsync
 published: '2025-08-01'
 poc: Public

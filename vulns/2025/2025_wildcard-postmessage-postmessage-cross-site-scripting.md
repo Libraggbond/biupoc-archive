@@ -3,6 +3,7 @@ title: 'wildcard-postmessage: postMessage - Cross-Site Scripting'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: wildcard postmessage
 published: '2025-08-01'
 poc: Public

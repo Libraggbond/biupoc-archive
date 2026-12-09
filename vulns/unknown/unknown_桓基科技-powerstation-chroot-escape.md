@@ -3,6 +3,7 @@ title: 桓基科技 PowerStation - Chroot Escape
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 桓基科技PowerStation
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Tinycontrol LAN Controller 安全漏洞
 cve: ''
 severity: 高危
 type: 缺少授权
+vendor: ''
 product: Tinycontrol LAN Controller
 published: '2025-12-31'
 poc: Not yet public

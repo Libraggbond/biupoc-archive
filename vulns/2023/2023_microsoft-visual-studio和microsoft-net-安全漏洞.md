@@ -3,6 +3,7 @@ title: Microsoft Visual Studio和Microsoft .NET 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: microsoft
 product: visual_studio_2022
 published: '2023-06-14'
 poc: Not yet public

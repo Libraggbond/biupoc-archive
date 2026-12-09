@@ -3,6 +3,7 @@ title: 'alibaba-canal-config-leak: Alibaba Canal config 云密钥信息泄露漏
 cve: ''
 severity: 高危
 type: ''
+vendor: 阿里云
 product: Alibaba Canal config
 published: '2025-08-01'
 poc: Public

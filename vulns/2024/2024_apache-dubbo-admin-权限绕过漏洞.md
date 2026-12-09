@@ -3,6 +3,7 @@ title: Apache Dubbo Admin 权限绕过漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Dubbo
 published: '2024-01-25'
 poc: Not yet public

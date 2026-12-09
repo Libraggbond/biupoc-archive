@@ -3,6 +3,7 @@ title: 'wordpress-accessible-wpconfig: WordPress wp-config Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: wordpress
 published: '2025-08-01'
 poc: Public

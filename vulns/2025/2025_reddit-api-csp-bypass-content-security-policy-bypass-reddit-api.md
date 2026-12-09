@@ -3,6 +3,7 @@ title: 'reddit-api-csp-bypass: Content-Security-Policy Bypass - Reddit API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Reddit API CSP Bypass
 published: '2025-08-01'
 poc: Public

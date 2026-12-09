@@ -3,6 +3,7 @@ title: 'supershell-default-login: Supershell - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Supershell
 published: '2025-08-01'
 poc: Public

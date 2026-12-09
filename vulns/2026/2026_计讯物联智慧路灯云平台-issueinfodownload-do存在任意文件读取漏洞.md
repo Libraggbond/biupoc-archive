@@ -3,6 +3,7 @@ title: 计讯物联智慧路灯云平台 issueInfoDownload.do存在任意文件�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: ''
 published: '2026-12-01'
 poc: Not yet public

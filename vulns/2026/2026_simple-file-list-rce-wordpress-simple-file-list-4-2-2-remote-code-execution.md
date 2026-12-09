@@ -3,6 +3,7 @@ title: 'simple-file-list-rce: WordPress Simple File List <=4.2.2 - Remote Code E
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Simple File List
 published: '2026-08-18'
 poc: Public

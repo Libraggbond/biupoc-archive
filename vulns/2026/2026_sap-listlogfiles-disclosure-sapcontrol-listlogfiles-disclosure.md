@@ -3,6 +3,7 @@ title: 'sap-listlogfiles-disclosure: SAPControl ListLogFiles - Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: sap
 product: sap
 published: '2026-02-24'
 poc: Public

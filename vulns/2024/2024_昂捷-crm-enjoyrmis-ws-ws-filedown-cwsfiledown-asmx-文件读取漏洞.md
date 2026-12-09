@@ -3,6 +3,7 @@ title: 昂捷 CRM /EnjoyRMIS_WS/WS/FileDown/cwsfiledown.asmx 文件读取漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: 昂捷CRM
 published: '2024-12-06'
 poc: Not yet public

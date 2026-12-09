@@ -3,6 +3,7 @@ title: Cellinx CCTV Camera 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Cellinx CCTV Camera
 published: '2024-10-11'
 poc: Not yet public

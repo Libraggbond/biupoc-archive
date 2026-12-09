@@ -3,6 +3,7 @@ title: 'ruijie-eg-cli-rce: ruijie-eg-cli-rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: ruijie-eg-cli-rce
 published: '2025-08-01'
 poc: Public

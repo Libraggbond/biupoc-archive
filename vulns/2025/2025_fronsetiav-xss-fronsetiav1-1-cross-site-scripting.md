@@ -3,6 +3,7 @@ title: 'fronsetiav-xss: Fronsetiav1.1 - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: fronsetiav1.1
 product: Fronsetiav
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 关于usercode未授权访问漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-28'
 poc: Not yet public

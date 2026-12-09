@@ -3,6 +3,7 @@ title: ShowDoc zipslip 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: star7th
 product: ShowDoc
 published: '2024-12-13'
 poc: Not yet public

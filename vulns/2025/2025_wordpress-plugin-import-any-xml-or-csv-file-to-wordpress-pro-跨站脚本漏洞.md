@@ -3,6 +3,7 @@ title: WordPress plugin Import any XML or CSV File to WordPress PRO 跨站脚本
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2025-01-21'
 poc: Not yet public

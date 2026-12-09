@@ -3,6 +3,7 @@ title: Apache Jackrabbit 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Jackrabbit
 published: '2025-09-08'
 poc: Not yet public

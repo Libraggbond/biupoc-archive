@@ -3,6 +3,7 @@ title: 新华通工程质量检测试验中心网上委托系统ChannelViewMsg.a
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 新华通工程质量检测试验中心网上委托系统
 published: '2022-03-28'
 poc: Not yet public

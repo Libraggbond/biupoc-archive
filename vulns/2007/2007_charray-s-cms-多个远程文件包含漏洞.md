@@ -3,6 +3,7 @@ title: Charray's CMS 多个远程文件包含漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Charray's CMS
 published: '2007-11-30'
 poc: Not yet public

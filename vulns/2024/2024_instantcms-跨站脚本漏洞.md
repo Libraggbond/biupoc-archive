@@ -3,6 +3,7 @@ title: InstantCMS 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: InstantCMS
 published: '2024-11-01'
 poc: Not yet public

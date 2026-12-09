@@ -3,6 +3,7 @@ title: SIAM Industria de Automação e Monitoramento SIAM 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: SIAM Industria de Automação e Monitoramento SIAM
 published: '2025-02-18'
 poc: Not yet public

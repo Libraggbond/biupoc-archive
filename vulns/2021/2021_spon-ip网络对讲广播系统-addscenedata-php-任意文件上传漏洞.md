@@ -3,6 +3,7 @@ title: SPON IP网络对讲广播系统 addscenedata.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: SPON IP网络对讲广播系统
 published: '2021-08-30'
 poc: Public

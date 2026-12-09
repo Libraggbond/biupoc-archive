@@ -3,6 +3,7 @@ title: Node.js调试模式 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: nodejs
 product: node.js
 published: '2025-09-05'
 poc: Not yet public

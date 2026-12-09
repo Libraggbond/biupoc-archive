@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 editConfigVal fastjson 反序列化漏洞
 cve: ''
 severity: 高危
 type: 不安全的反序列化
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-12-25'
 poc: Public

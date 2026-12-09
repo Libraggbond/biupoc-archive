@@ -3,6 +3,7 @@ title: Elasticsearch Groovy Scripting Engine Sandbox 安全绕过漏洞
 cve: ''
 severity: 高危
 type: 代码问题
+vendor: elasticsearch
 product: elasticsearch
 published: '2015-02-18'
 poc: Not yet public

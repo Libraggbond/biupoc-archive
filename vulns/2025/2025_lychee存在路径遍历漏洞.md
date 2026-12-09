@@ -3,6 +3,7 @@ title: Lychee存在路径遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: Lychee
 published: '2025-06-18'
 poc: Not yet public

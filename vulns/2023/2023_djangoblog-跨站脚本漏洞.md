@@ -3,6 +3,7 @@ title: DjangoBlog 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: djangoproject
 product: Django
 published: '2023-05-30'
 poc: Not yet public

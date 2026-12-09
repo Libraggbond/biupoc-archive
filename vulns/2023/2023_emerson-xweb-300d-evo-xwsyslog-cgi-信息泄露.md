@@ -3,6 +3,7 @@ title: Emerson XWEB 300D EVO xwsyslog.cgi 信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: Emerson XWEB 300D EVO
 published: '2023-09-11'
 poc: Not yet public

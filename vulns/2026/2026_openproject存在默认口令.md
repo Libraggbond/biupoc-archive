@@ -3,6 +3,7 @@ title: OpenProject存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: OpenProject
 published: '2026-03-20'
 poc: Not yet public

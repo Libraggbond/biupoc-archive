@@ -3,6 +3,7 @@ title: 金蝶Apusic 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 金蝶
 product: 金蝶天燕Apusic应用服务器
 published: '2024-04-23'
 poc: Not yet public

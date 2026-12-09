@@ -3,6 +3,7 @@ title: 'opentsdb-status: OpenTSDB - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: opentsdb
 product: OpenTSDB
 published: '2025-08-01'
 poc: Public

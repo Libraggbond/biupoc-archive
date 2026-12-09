@@ -3,6 +3,7 @@ title: UBBThreads/WWWThreads任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: UBBThreadsWWWThreads
 published: '2002-05-16'
 poc: Not yet public

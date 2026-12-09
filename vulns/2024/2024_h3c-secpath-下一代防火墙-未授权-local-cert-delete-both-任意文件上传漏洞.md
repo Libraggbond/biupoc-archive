@@ -3,6 +3,7 @@ title: H3C SecPath 下一代防火墙 未授权 local_cert_delete_both 任意文
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: H3C SecPath
 published: '2024-08-13'
 poc: Not yet public

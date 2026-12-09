@@ -3,6 +3,7 @@ title: Tenda W30E VirtualSer 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: W30E VirtualSer
 published: '2024-07-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 满客宝智慧食堂系统 downloadWebFile 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2024
+vendor: ''
 product: 满客宝智慧食堂系统
 published: '2024-08-02'
 poc: Not yet public

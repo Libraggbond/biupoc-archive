@@ -3,6 +3,7 @@ title: 网神SecGate3600防火墙 /attachements/libcommon.log 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 网神SecGate3600防火墙
 published: '2026-06-25'
 poc: Not yet public

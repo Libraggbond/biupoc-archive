@@ -3,6 +3,7 @@ title: ServiceNow jvar_page_title 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: servicenow
 product: ServiceNow
 published: '2024-07-12'
 poc: Not yet public

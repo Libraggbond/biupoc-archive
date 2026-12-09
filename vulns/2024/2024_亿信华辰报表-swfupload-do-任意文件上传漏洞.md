@@ -3,6 +3,7 @@ title: 亿信华辰报表 swfupload.do 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 亿信华辰报表
 published: '2024-05-08'
 poc: Not yet public

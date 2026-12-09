@@ -3,6 +3,7 @@ title: 'jeecg-boot-jmreport-upload: jeecg-boot-jmreport接口任意文件上传�
 cve: ''
 severity: 高危
 type: ''
+vendor: jeecg
 product: jeecg-boot-jmreport-upload
 published: '2025-08-01'
 poc: Public

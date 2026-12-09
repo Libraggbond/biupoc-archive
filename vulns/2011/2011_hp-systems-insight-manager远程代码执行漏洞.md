@@ -3,6 +3,7 @@ title: HP Systems Insight Manager远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: HP Systems Insight Manager
 published: '2011-04-30'
 poc: Not yet public

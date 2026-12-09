@@ -3,6 +3,7 @@ title: Lenovo ThinkSystem 安全漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: ''
 product: thinkagile_hx_enclosure_certified_node
 published: '2023-06-26'
 poc: Not yet public

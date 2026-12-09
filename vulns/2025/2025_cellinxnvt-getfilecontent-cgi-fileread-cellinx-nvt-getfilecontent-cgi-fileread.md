@@ -3,6 +3,7 @@ title: 'cellinxnvt-getfilecontent-cgi-fileread: Cellinx NVT - GetFileContent.cgi
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Cellinx NVT
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'k8s-allow-privilege-escalation-set: Containers run with allowPrivilegeEs
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: k8s-allow-privilege-escalation-set
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: gn consulting系统news_detail.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: gn consulting
 published: '2021-01-19'
 poc: Not yet public

@@ -3,7 +3,8 @@ title: 'victoriametrics-vmagent-api-exposure: VictoriaMetrics vmagent - Unauthen
 cve: ''
 severity: 低危
 type: ''
-product: ''
+vendor: victoriametrics
+product: vmagent
 published: '2026-09-01'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：低危
+- **影响产品**：vmagent
 - **收录日期**：2026-09-01
 - **PoC 状态**：Public
 

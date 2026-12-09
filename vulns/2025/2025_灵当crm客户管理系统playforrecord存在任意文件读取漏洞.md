@@ -3,6 +3,7 @@ title: 灵当CRM客户管理系统Playforrecord存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 灵当
 product: 灵当CRM
 published: '2025-05-06'
 poc: Not yet public

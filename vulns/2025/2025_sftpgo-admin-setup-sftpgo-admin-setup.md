@@ -3,6 +3,7 @@ title: 'sftpgo-admin-setup: SFTPGo Admin - Setup'
 cve: ''
 severity: 高危
 type: ''
+vendor: sftpgo_project
 product: SFTPGo Admin Setup
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Dell NetVault Backup libnv6模块远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 整数溢出
+vendor: ''
 product: Dell NetVault Backup
 published: '2015-05-29'
 poc: Not yet public

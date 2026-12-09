@@ -3,6 +3,7 @@ title: 'harbor-default-login: Harbor Registry - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: goharbor
 product: Harbor Registry
 published: '2026-03-25'
 poc: Public

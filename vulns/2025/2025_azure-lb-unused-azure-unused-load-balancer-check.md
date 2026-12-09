@@ -3,6 +3,7 @@ title: 'azure-lb-unused: Azure Unused Load Balancer Check'
 cve: ''
 severity: 低危
 type: ''
+vendor: microsoft
 product: Azure Load Balancer
 published: '2025-08-01'
 poc: Public

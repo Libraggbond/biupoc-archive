@@ -3,6 +3,7 @@ title: 华视私云CDN直播加速服务器 ip_setnone.php 远程命令执行漏
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: CDN
 published: '2025-01-22 18:35:31'
 poc: Not yet public

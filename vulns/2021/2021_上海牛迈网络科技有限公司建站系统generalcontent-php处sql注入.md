@@ -3,6 +3,7 @@ title: 上海牛迈网络科技有限公司建站系统generalContent.php处sql�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 上海牛迈网络科技有限公司建站系统
 published: '2021-10-25'
 poc: Not yet public

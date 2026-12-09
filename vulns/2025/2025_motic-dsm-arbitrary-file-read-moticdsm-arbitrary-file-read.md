@@ -3,6 +3,7 @@ title: 'motic-dsm-arbitrary-file-read: MoticDSM - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: xiamen-motic
 product: MoticDSM
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Panabit-Panalog ipgrp_handle.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Panabit
 published: '2024-07-18'
 poc: Not yet public

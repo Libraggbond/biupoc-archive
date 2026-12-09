@@ -3,6 +3,7 @@ title: 'esafenet-noticeajax-sqli: Esafenet CDG NoticeAjax - Sql Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: esafenet
 product: esafenet-noticeajax
 published: '2025-08-01'
 poc: Public

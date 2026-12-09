@@ -3,6 +3,7 @@ title: 'chanjet-crm-sqli: Chanjet CRM - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: chanjet
 product: Chanjet CRM
 published: '2026-04-09'
 poc: Public

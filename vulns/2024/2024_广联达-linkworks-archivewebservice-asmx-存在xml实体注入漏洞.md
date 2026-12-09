@@ -3,6 +3,7 @@ title: 广联达-Linkworks ArchiveWebService.asmx 存在XML实体注入漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 广联达
 product: Linkworks
 published: '2024-07-15'
 poc: Public

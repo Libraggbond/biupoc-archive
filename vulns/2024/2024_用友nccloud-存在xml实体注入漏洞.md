@@ -3,6 +3,7 @@ title: 用友NCCloud 存在XML实体注入漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 用友
 product: 用友NC
 published: '2024-04-23'
 poc: Not yet public

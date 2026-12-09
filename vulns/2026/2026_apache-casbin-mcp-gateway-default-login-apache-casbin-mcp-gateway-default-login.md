@@ -3,6 +3,7 @@ title: 'apache-casbin-mcp-gateway-default-login: Apache Casbin MCP Gateway - Def
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Casbin MCP Gateway
 published: '2026-05-09'
 poc: Public

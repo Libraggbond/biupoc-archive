@@ -3,6 +3,7 @@ title: 方正畅享全媒体采编系统 getUserMailList 敏感信息泄露漏�
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 方正
 product: 方正畅享全媒体采编系统
 published: '2024-09-14'
 poc: Not yet public

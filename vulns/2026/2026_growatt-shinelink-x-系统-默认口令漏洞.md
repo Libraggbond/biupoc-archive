@@ -3,6 +3,7 @@ title: Growatt Shinelink/-X 系统 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: Growatt Shinelink X系统
 published: '2026-01-23'
 poc: Not yet public

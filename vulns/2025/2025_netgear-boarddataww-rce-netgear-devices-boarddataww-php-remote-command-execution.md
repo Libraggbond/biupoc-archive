@@ -3,6 +3,7 @@ title: 'netgear-boarddataww-rce: Netgear Devices boardDataWW.php - Remote Comman
 cve: ''
 severity: 高危
 type: ''
+vendor: netgear
 product: Netgear
 published: '2025-08-01'
 poc: Public

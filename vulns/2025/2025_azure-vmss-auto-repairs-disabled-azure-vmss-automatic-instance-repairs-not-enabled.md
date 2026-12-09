@@ -3,6 +3,7 @@ title: 'azure-vmss-auto-repairs-disabled: Azure VMSS Automatic Instance Repairs 
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure VMSS
 published: '2025-08-01'
 poc: Public

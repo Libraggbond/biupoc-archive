@@ -3,6 +3,7 @@ title: D-Link DAR-7000 /Tool/uploadfile.php 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: dlink
 product: D-Link
 published: '2023-09-25'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友政务系统 /ma/api/selectMaEmpByOrgCode 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 用友
 product: ''
 published: '2026-09-29'
 poc: Public

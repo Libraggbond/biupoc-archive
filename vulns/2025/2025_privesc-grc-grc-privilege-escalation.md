@@ -3,6 +3,7 @@ title: 'privesc-grc: grc - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: grc
 published: '2025-08-01'
 poc: Public

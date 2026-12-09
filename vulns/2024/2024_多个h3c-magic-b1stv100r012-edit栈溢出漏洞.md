@@ -3,6 +3,7 @@ title: 多个H3C Magic B1STV100R012 Edit栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: H3C Magic B1STV100R012 Edit
 published: '2024-04-26'
 poc: Not yet public

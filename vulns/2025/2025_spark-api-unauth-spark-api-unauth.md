@@ -3,6 +3,7 @@ title: 'spark-api-unauth: spark Api Unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: spark-api
 published: '2025-08-01'
 poc: Public

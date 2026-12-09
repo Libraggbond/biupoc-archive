@@ -3,6 +3,7 @@ title: 美特-crm /si/callcenter/solarun/mcc_login.jsp SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 美特
 product: 美特crm
 published: '2025-01-17'
 poc: Not yet public

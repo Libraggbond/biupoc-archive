@@ -3,6 +3,7 @@ title: 'netlify-takeover: netlify takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: netlify
 published: '2025-08-01'
 poc: Public

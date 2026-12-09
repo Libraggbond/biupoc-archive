@@ -3,6 +3,7 @@ title: 安财报销系统 GetFile-任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 安财报销系统
 published: '2021-01-19'
 poc: Not yet public

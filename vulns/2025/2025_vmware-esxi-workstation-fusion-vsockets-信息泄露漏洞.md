@@ -3,6 +3,7 @@ title: VMware ESXi、Workstation、Fusion vSockets 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 内存安全
+vendor: vmware
 product: VMware ESXi Workstation Fusion
 published: '2025-07-17 11:37:54'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wanhu-oa-ezoffice-sql-inject: 万户 ezoffice 前台sql注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: 万户ezoffice
 published: '2025-08-01'
 poc: Public

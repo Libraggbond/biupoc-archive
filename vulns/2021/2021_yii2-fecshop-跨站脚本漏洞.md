@@ -3,6 +3,7 @@ title: yii2_fecshop 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: SHOP++
 published: '2021-04-30'
 poc: Not yet public

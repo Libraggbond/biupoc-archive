@@ -3,6 +3,7 @@ title: 衡水金航计算机科技有限公司金航网上阅卷系统 druid 未
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: apache
 product: 金航网上阅卷系统
 published: '2024-07-18'
 poc: Not yet public

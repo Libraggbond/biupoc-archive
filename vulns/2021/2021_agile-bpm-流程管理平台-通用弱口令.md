@@ -3,6 +3,7 @@ title: AGILE-BPM 流程管理平台 通用弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: AGILE-BPM
 published: '2021-03-22'
 poc: Not yet public

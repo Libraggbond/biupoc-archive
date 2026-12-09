@@ -3,6 +3,7 @@ title: 'combodo-itop-installer: Combodo iTop Installer/Upgrade - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: combodo
 product: Combodo iTop Installer
 published: '2025-08-01'
 poc: Public

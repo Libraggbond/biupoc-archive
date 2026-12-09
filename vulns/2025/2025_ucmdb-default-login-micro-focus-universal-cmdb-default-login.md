@@ -3,6 +3,7 @@ title: 'ucmdb-default-login: Micro Focus Universal CMDB Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ucmdb-default-login
 published: '2025-08-01'
 poc: Public

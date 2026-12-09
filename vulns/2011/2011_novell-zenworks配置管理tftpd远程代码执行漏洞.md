@@ -3,6 +3,7 @@ title: Novell ZENworks配置管理TFTPD远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Novell ZENworks
 published: '2011-02-19'
 poc: Not yet public

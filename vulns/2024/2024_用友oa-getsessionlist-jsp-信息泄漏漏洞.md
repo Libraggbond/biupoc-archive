@@ -3,6 +3,7 @@ title: 用友OA getSessionList.jsp 信息泄漏漏洞
 cve: ''
 severity: 严重
 type: 敏感信息泄露
+vendor: 用友
 product: 用友OA
 published: '2024-04-10'
 poc: Not yet public

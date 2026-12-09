@@ -3,6 +3,7 @@ title: SoftEther VPN 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: softether
 product: SoftEther VPN
 published: '2023-10-13'
 poc: Not yet public

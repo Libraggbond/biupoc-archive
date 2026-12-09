@@ -3,6 +3,7 @@ title: 亿赛通-电子文档安全系统 notouchapprove.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 亿赛通 电子文档安全系统
 published: '2025-08-06 11:18:50'
 poc: Not yet public

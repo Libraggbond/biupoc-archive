@@ -3,6 +3,7 @@ title: 碧海云盒 /notice/confirm.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 碧海云盒
 published: '2021-08-25'
 poc: Not yet public

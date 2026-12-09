@@ -3,6 +3,7 @@ title: 'dom-invader-xss: DOM Invader - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: DOM Invader
 published: '2025-08-01'
 poc: Public

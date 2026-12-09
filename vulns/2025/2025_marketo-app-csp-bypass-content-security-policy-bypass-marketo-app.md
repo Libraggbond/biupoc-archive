@@ -3,6 +3,7 @@ title: 'marketo-app-csp-bypass: Content-Security-Policy Bypass - Marketo App'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: marketo app
 published: '2025-08-01'
 poc: Public

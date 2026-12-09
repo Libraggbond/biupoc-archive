@@ -3,6 +3,7 @@ title: 海康iVMS-8700综合安防管理平台ReportServer任意文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 海康威视
 product: 海康iVMS-8700综合安防管理平台
 published: '2023-10-10'
 poc: Not yet public

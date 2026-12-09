@@ -3,6 +3,7 @@ title: Ruijie EWEB管理系统远程命令执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: Ruijie EWEB
 published: '2024-02-07'
 poc: Not yet public

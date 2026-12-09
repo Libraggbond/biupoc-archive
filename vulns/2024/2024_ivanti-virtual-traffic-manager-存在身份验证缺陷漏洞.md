@@ -3,6 +3,7 @@ title: Ivanti Virtual Traffic Manager 存在身份验证缺陷漏洞
 cve: ''
 severity: 严重
 type: 登录绕过
+vendor: ''
 product: Ivanti Virtual Traffic Manager
 published: '2024-09-25'
 poc: Not yet public

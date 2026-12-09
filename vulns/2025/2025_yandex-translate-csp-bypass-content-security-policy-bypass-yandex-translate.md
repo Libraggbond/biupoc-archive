@@ -3,6 +3,7 @@ title: 'yandex-translate-csp-bypass: Content-Security-Policy Bypass - Yandex Tra
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: yandex-translate
 published: '2025-08-01'
 poc: Public

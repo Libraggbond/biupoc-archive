@@ -3,6 +3,7 @@ title: 'thinkphp-30-rce: Thinkphp 3.0 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Thinkphp 3.0
 published: '2025-09-01'
 poc: Not yet public

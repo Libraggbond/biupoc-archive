@@ -3,6 +3,7 @@ title: 用友U8 Cloud系统 smartweb2 SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-03-07'
 poc: Not yet public

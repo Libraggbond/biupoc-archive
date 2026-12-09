@@ -3,6 +3,7 @@ title: 'mingyuanyun-erp-apiupdate-fileupload: 明源云 ERP系统 接口管家 A
 cve: ''
 severity: 高危
 type: ''
+vendor: 明源云
 product: 明源云ERP系统 接口管家
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'hikvision-anfang-report-fileupload: HiKVISION 综合安防管理平台 r
 cve: ''
 severity: 高危
 type: ''
+vendor: hikvision
 product: hikvision
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: MIT krb5 libgssapi_krb5库远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: MIT krb5 libgssapi_krb5
 published: '2015-02-19'
 poc: Not yet public

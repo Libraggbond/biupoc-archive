@@ -3,6 +3,7 @@ title: 金华迪加网络科技有限公司现场大屏互动系统 /mobile/mobi
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 现场大屏互动系统
 published: '2024-11-01'
 poc: Not yet public

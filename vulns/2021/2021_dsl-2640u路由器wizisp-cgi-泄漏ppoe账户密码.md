@@ -3,6 +3,7 @@ title: DSL-2640U路由器wizisp.cgi-泄漏PPoE账户密码
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: DSL2640U
 published: '2021-01-19'
 poc: Not yet public

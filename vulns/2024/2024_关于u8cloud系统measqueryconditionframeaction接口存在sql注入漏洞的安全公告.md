@@ -3,6 +3,7 @@ title: 关于U8cloud系统MeasQueryConditionFrameAction接口存在SQL注入漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2024-07-03'
 poc: Not yet public

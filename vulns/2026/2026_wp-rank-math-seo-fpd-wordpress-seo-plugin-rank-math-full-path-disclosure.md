@@ -3,6 +3,7 @@ title: 'wp-rank-math-seo-fpd: WordPress SEO Plugin Rank Math - Full Path Disclos
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WordPress SEO Plugin Rank Math
 published: '2026-01-08'
 poc: Public

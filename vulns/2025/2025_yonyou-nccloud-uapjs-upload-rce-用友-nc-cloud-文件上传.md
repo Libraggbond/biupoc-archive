@@ -3,6 +3,7 @@ title: 'yonyou-nccloud-uapjs-upload-rce: 用友 NC Cloud 文件上传'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou-nccloud
 published: '2025-08-01'
 poc: Public

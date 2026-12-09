@@ -3,6 +3,7 @@ title: 'google-calendar-exposure: Google Calendar - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Google Calendar
 published: '2026-01-16'
 poc: Public

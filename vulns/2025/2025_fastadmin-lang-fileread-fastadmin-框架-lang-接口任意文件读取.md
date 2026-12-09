@@ -3,6 +3,7 @@ title: 'fastadmin-lang-fileread: Fastadmin 框架 lang 接口任意文件读取'
 cve: ''
 severity: 高危
 type: ''
+vendor: fastadmin
 product: Fastadmin
 published: '2025-08-01'
 poc: Public

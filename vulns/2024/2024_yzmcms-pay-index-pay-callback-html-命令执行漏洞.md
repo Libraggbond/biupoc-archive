@@ -3,6 +3,7 @@ title: YzmCMS /pay/index/pay_callback.html 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: yzmcms
 product: YzmCMS
 published: '2024-07-19'
 poc: Not yet public

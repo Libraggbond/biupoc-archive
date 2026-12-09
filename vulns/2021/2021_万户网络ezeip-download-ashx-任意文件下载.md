@@ -3,6 +3,7 @@ title: 万户网络ezeip download.ashx-任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: 万户
 product: 万用网络ezeip
 published: '2021-01-19'
 poc: Not yet public

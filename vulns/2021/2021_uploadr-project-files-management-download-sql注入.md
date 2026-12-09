@@ -3,6 +3,7 @@ title: Uploadr - Project Files Management download-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Uploadr
 published: '2021-01-19'
 poc: Not yet public

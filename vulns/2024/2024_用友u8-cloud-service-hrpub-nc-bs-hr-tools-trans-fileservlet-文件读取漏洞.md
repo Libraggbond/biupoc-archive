@@ -3,6 +3,7 @@ title: 用友U8 Cloud /service/~hrpub/nc.bs.hr.tools.trans.FileServlet 文件读
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-11-21'
 poc: Not yet public

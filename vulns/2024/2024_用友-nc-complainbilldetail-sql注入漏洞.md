@@ -3,6 +3,7 @@ title: 用友 NC complainbilldetail SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 用友
 product: 用友NC
 published: '2024-08-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: OrangeHRM RepViewController.php 远程安全绕过漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: OrangeHRM
 published: '2007-11-10'
 poc: Not yet public

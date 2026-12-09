@@ -3,6 +3,7 @@ title: 视联指挥调度平台 /api/client/fileupload.php 任意文件上传漏
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 视联指挥调度平台
 published: '2024-02-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Raonet SER-500 路由器 /inc/conn_db.inc 路径存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: Raonet SER-500
 published: '2023-03-13'
 poc: Not yet public

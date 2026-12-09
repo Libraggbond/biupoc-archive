@@ -3,6 +3,7 @@ title: 'windows-stored-network-credentials-allowed: Credentials storage for Netw
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Windows
 published: '2025-08-01'
 poc: Public

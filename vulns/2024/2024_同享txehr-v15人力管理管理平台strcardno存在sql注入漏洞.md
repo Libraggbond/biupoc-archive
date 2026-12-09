@@ -3,6 +3,7 @@ title: 同享TXEHR V15人力管理管理平台strCardNo存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 同享TXEHRV15
 published: '2024-07-17'
 poc: Not yet public

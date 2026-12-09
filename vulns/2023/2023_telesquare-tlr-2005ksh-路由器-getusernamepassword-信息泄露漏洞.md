@@ -3,6 +3,7 @@ title: Telesquare TLR-2005Ksh 路由器 getUsernamePassword 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: Telesquare TLR-2005Ksh路由器
 published: '2023-11-22'
 poc: Not yet public

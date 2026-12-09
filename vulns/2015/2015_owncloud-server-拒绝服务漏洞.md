@@ -3,6 +3,7 @@ title: OwnCloud Server 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: 拒绝服务
+vendor: ''
 product: ownCloud Server
 published: '2015-10-22'
 poc: Not yet public

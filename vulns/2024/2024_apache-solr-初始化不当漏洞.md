@@ -3,6 +3,7 @@ title: Apache Solr 初始化不当漏洞
 cve: ''
 severity: 中危
 type: 其它
+vendor: apache
 product: Apache Solr
 published: '2024-10-16'
 poc: Not yet public

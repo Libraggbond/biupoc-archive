@@ -3,6 +3,7 @@ title: 上海普华科技发展股份有限公司PowerPMS接口APPGetUser存在S
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: PowerPMS
 published: '2024-08-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: IBM BladeCenter高级管理模块 'private/login.ssi' 权限许可和访�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: IBM BladeCenter
 published: '2009-04-14'
 poc: Not yet public

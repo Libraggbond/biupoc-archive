@@ -3,6 +3,7 @@ title: 'gstatic-ssl-csp-bypass: Content-Security-Policy Bypass - GStatic SSL'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gstatic
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'lpsnmedia-accdn-csp-bypass: Content-Security-Policy Bypass - LPSN Media'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: LPSN Media
 published: '2025-08-01'
 poc: Public

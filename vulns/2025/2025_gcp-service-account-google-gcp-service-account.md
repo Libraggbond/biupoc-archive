@@ -3,6 +3,7 @@ title: 'gcp-service-account: Google (GCP) Service-account'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcp service account
 published: '2025-08-01'
 poc: Public

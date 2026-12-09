@@ -3,6 +3,7 @@ title: 用友TurboCRM reservationcomplete SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友TurboCRM
 published: '2024-08-19'
 poc: Not yet public

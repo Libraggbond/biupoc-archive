@@ -3,6 +3,7 @@ title: 碧海威 confirm.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 碧海威
 published: '2023-10-08 11:07:31'
 poc: Not yet public

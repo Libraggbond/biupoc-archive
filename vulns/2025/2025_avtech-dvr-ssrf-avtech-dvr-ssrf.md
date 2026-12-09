@@ -3,6 +3,7 @@ title: 'avtech-dvr-ssrf: AVTECH DVR - SSRF'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: AVTECH DVR
 published: '2025-08-01'
 poc: Public

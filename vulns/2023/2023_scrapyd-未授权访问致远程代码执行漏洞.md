@@ -3,6 +3,7 @@ title: Scrapyd 未授权访问致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: scrapy
 product: Scrapyd
 published: '2023-06-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'azure-aks-network-contrib-unassigned: Azure AKS Network Contributor Role
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure aks network contrib unassigned
 published: '2025-08-01'
 poc: Public

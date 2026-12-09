@@ -3,6 +3,7 @@ title: IBM Aspera Console 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: IBM Aspera Console
 published: '2025-04-17'
 poc: Not yet public

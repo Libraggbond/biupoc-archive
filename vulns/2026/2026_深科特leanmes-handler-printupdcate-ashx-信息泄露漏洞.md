@@ -3,6 +3,7 @@ title: 深科特LEANMES /Handler/PrintUpdcate.ashx 信息泄露漏洞
 cve: ''
 severity: ''
 type: 信息泄露
+vendor: 深科特
 product: 深科特LEANMES
 published: '2026-06-05'
 poc: Not yet public

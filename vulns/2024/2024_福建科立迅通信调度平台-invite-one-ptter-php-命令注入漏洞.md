@@ -3,6 +3,7 @@ title: 福建科立迅通信调度平台 invite_one_ptter.php 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 福建科立迅通信调度平台
 published: '2024-04-18'
 poc: Not yet public

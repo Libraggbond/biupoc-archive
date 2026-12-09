@@ -3,6 +3,7 @@ title: 资管云 task.create.php 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 资管云
 published: '2025-09-25'
 poc: Not yet public

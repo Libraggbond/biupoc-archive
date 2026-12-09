@@ -3,6 +3,7 @@ title: ReadyDesk 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: ReadyDesk
 published: '2016-08-27'
 poc: Not yet public

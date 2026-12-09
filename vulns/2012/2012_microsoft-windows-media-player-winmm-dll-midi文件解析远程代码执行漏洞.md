@@ -3,6 +3,7 @@ title: Microsoft Windows Media Player ‘winmm.dll’ MIDI文件解析远程代�
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: microsoft
 product: Windows
 published: '2012-01-11'
 poc: Not yet public

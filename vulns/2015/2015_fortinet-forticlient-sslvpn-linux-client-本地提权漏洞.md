@@ -3,6 +3,7 @@ title: Fortinet FortiClient SSLVPN Linux Client 本地提权漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: fortinet
 product: ssl
 published: '2015-07-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hongfan-ioffice-lfi: Hongfan OA ioFileExport.aspx - Arbitrary File Read'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: hongfan ioffice
 published: '2025-08-01'
 poc: Public

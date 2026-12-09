@@ -3,6 +3,7 @@ title: Drupal Hostmaster模块远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: drupal
 product: Drupal
 published: '2015-08-19'
 poc: Not yet public

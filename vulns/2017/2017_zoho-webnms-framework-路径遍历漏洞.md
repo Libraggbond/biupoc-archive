@@ -3,6 +3,7 @@ title: ZOHO WebNMS Framework 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: zohocorp
 product: ZOHO WebNMS Framework
 published: '2017-01-23'
 poc: Not yet public

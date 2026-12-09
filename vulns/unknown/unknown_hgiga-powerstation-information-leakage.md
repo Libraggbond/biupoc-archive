@@ -3,6 +3,7 @@ title: HGiga PowerStation - Information Leakage
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: HGiga PowerStation
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 神州数码DCME-320 /dcmecloud/phpinfo.php 信息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄露,AI
+vendor: 神州数码
 product: 神州数码DCME-320
 published: '2025-04-25'
 poc: Not yet public

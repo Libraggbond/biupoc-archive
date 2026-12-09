@@ -3,6 +3,7 @@ title: 'wp-image-widget-fpd: Image Widget - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: wp-image-widget-fpd
 published: '2026-01-08'
 poc: Public

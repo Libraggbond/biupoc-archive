@@ -3,6 +3,7 @@ title: Stable Diffusion web UI Install from URL 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Stable Diffusion web UI
 published: '2023-11-01'
 poc: Not yet public

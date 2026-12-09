@@ -3,6 +3,7 @@ title: Sierra Wireless ALEOS ACEManager 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: Sierra Wireless ALEOS ACEManager
 published: '2024-04-03'
 poc: Not yet public

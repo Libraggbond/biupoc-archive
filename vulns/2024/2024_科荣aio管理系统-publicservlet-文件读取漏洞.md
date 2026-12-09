@@ -3,6 +3,7 @@ title: 科荣AIO管理系统 /PublicServlet 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 科荣AIO管理系统
 published: '2024-05-24'
 poc: Not yet public

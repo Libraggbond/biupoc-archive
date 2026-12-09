@@ -3,6 +3,7 @@ title: 爱数 AnyShare /api/ShareMgnt/SMTP_GetConfig 信息泄露漏洞
 cve: ''
 severity: 严重
 type: 信息泄露
+vendor: ''
 product: 爱数AnyShare
 published: '2025-01-17'
 poc: Public

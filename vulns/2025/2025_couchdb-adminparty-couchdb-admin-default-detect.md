@@ -3,6 +3,7 @@ title: 'couchdb-adminparty: CouchDB Admin Default - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: couchdb admin party
 published: '2025-08-01'
 poc: Public

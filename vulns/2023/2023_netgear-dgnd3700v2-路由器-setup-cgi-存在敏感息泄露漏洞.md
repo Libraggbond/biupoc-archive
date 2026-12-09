@@ -3,6 +3,7 @@ title: NETGEAR DGND3700v2 路由器 setup.cgi 存在敏感息泄露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: netgear
 product: NETGEAR DGND3700v2路由器
 published: '2023-12-11'
 poc: Not yet public

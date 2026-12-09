@@ -3,6 +3,7 @@ title: 喰星云·数字化餐饮服务系统 stock.php存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 噬星云
 published: '2024-07-11'
 poc: Not yet public

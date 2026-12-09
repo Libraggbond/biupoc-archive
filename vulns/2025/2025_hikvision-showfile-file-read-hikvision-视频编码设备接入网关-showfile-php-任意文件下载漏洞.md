@@ -3,6 +3,7 @@ title: 'hikvision-showfile-file-read: HIKVISION 视频编码设备接入网关 s
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: HIKVISION视频编码设备接入网关
 published: '2025-08-01'
 poc: Public

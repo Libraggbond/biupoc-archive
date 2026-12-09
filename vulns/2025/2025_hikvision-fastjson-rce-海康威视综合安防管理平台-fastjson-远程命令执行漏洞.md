@@ -3,6 +3,7 @@ title: 'hikvision-fastjson-rce: ​海康威视综合安防管理平台 Fastjson
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 致远Vjoin api/fw存在Xstream反序列化漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: ''
 product: 致远Vjoin
 published: '2021-09-23'
 poc: Public

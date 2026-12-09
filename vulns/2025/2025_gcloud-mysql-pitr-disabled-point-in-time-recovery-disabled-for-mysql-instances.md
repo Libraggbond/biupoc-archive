@@ -3,6 +3,7 @@ title: 'gcloud-mysql-pitr-disabled: Point-in-Time Recovery Disabled for MySQL In
 cve: ''
 severity: 中危
 type: ''
+vendor: oracle
 product: gcloudmysqlpitrdisabled
 published: '2025-08-01'
 poc: Public

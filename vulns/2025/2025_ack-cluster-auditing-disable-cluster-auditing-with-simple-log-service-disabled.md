@@ -3,6 +3,7 @@ title: 'ack-cluster-auditing-disable: Cluster Auditing with Simple Log Service -
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Simple Log Service
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Code-Projects Blood Bank System SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Code-Projects Blood Bank System
 published: '2024-11-01'
 poc: Not yet public

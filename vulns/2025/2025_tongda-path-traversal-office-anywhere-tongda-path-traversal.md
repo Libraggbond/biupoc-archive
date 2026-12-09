@@ -3,6 +3,7 @@ title: 'tongda-path-traversal: Office Anywhere TongDa - Path Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: Office Anywhere TongDa
 published: '2025-08-01'
 poc: Public

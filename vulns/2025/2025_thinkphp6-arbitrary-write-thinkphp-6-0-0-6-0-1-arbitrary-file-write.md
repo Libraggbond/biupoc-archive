@@ -3,6 +3,7 @@ title: 'thinkphp6-arbitrary-write: ThinkPHP 6.0.0~6.0.1 - Arbitrary File Write'
 cve: ''
 severity: 高危
 type: ''
+vendor: thinkphp
 product: ThinkPHP 6.0.0~6.0.1
 published: '2025-08-01'
 poc: Public

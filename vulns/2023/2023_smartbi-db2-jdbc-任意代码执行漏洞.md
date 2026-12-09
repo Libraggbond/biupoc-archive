@@ -3,6 +3,7 @@ title: Smartbi DB2 JDBC 任意代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: smartbi
 product: Smartbi DB2 JDBC
 published: '2023-09-28'
 poc: Not yet public

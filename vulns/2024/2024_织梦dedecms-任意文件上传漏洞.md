@@ -3,6 +3,7 @@ title: 织梦DedeCMS 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: dedecms
 product: DedeCMS
 published: '2024-11-11'
 poc: Not yet public

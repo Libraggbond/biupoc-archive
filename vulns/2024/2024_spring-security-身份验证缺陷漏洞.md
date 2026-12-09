@@ -3,6 +3,7 @@ title: Spring Security 身份验证缺陷漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: spring
 product: Spring Security
 published: '2024-11-20'
 poc: Not yet public

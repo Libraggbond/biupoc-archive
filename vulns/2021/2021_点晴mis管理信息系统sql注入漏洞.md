@@ -3,6 +3,7 @@ title: 点晴MIS管理信息系统SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 点晴
 published: '2021-08-18'
 poc: Not yet public

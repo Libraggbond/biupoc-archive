@@ -3,6 +3,7 @@ title: 'arl-default-password: ARL Default Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ARL Default Password
 published: '2025-08-01'
 poc: Public

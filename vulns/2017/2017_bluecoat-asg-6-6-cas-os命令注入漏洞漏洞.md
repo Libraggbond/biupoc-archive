@@ -3,6 +3,7 @@ title: Bluecoat ASG 6.6/CAS OS命令注入漏洞漏洞
 cve: ''
 severity: 高危
 type: 操作系统命令注入
+vendor: ''
 product: advanced_secure_gateway
 published: '2017-04-06'
 poc: Not yet public

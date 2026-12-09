@@ -3,6 +3,7 @@ title: 'emby-installer: Emby Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: emby installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 华磊科技物流系统 getOrderTrackingNumber SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 华磊科技物流系统
 published: '2024-07-25'
 poc: Not yet public

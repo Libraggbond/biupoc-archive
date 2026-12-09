@@ -3,6 +3,7 @@ title: 'secure-boot-disabled: Secure Boot Not Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Secure Boot Disabled
 published: '2025-08-01'
 poc: Public

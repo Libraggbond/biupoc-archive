@@ -3,6 +3,7 @@ title: 浪潮云 财务系统 AllotOrderSrv.asmx 未授权 反序列化漏洞 �
 cve: ''
 severity: 严重
 type: ''
+vendor: 浪潮
 product: 浪潮云 财务系统
 published: '2025-10-11'
 poc: Not yet public

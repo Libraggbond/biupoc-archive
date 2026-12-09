@@ -3,6 +3,7 @@ title: '9router-default-login: 9Router - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: decolua
 product: 9Router
 published: '2026-07-31'
 poc: Public

@@ -3,6 +3,7 @@ title: 'jackett-installer: Jackett - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Jackett
 published: '2025-08-01'
 poc: Public

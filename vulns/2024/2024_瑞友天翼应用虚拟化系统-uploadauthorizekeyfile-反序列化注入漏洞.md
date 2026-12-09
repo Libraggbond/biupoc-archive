@@ -3,6 +3,7 @@ title: 瑞友天翼应用虚拟化系统 uploadAuthorizeKeyFile 反序列化注�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 瑞友天翼
 product: 瑞友天翼应用虚拟化系统
 published: '2024-05-21'
 poc: Not yet public

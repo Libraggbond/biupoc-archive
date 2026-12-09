@@ -3,6 +3,7 @@ title: Apache Airflow session伪造漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: apache
 product: Apache Airflow
 published: '2024-11-14'
 poc: Not yet public

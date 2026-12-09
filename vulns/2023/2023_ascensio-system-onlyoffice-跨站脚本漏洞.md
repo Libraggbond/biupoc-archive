@@ -3,6 +3,7 @@ title: Ascensio System ONLYOFFICE 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: ONLYOFFICE
 published: '2023-02-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Jeecg 存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: jeecg
 product: Jeecg
 published: '2024-10-09'
 poc: Public

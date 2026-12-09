@@ -3,6 +3,7 @@ title: 美特CRM toviewspecial.jsp 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 美特
 product: 美特CRM
 published: '2025-08-07'
 poc: Public

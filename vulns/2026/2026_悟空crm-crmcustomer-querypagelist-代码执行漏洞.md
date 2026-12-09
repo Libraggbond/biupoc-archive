@@ -3,6 +3,7 @@ title: 悟空CRM /CrmCustomer/queryPageList 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 悟空CRM
 published: '2026-01-16'
 poc: Not yet public

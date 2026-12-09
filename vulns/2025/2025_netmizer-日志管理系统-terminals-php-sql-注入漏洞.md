@@ -3,6 +3,7 @@ title: NetMizer 日志管理系统 /terminals.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,AI
+vendor: ''
 product: NetMizer日志管理系统
 published: '2025-05-23'
 poc: Not yet public

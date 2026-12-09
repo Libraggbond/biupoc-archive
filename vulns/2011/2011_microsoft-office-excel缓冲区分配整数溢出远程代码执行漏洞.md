@@ -3,6 +3,7 @@ title: Microsoft Office Excel缓冲区分配整数溢出远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 整数溢出
+vendor: microsoft
 product: Microsoft Office Excel
 published: '2011-04-14'
 poc: Not yet public

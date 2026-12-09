@@ -3,6 +3,7 @@ title: 天地伟业Easy7 /Easy7/rest/file/uploadMapServerBgImage 文件上传漏
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2025-11-07'
 poc: Not yet public

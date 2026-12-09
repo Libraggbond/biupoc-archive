@@ -3,6 +3,7 @@ title: WeiPHP 微信开发平台 _send_by_group 文件 group_id 参数 SQL 注�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: WeiPHP微信开发平台
 published: '2023-09-28'
 poc: Not yet public

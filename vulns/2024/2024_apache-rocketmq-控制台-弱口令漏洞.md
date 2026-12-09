@@ -3,6 +3,7 @@ title: Apache RocketMQ 控制台 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Apache RocketMQ
 published: '2024-06-14'
 poc: Not yet public

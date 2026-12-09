@@ -3,6 +3,7 @@ title: 万户OA wpsservlet 接口存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 万户
 product: 万户OA
 published: '2022-12-16'
 poc: Not yet public

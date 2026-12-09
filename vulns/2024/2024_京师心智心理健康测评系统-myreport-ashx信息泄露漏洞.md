@@ -3,6 +3,7 @@ title: 京师心智心理健康测评系统 MyReport.ashx信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 京师心智心理健康测评系统
 published: '2024-03-21'
 poc: Not yet public

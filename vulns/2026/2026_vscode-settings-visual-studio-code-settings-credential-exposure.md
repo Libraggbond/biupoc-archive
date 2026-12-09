@@ -3,6 +3,7 @@ title: 'vscode-settings: Visual Studio Code Settings - Credential Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: vscode-settings
 published: '2026-01-24'
 poc: Public

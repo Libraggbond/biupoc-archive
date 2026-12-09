@@ -3,6 +3,7 @@ title: open-scratch Teaching SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: open-scratch
 published: '2024-11-01'
 poc: Not yet public

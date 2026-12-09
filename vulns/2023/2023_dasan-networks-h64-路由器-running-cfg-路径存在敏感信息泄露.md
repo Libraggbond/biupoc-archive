@@ -3,6 +3,7 @@ title: Dasan Networks H64 路由器 /running.CFG 路径存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: Dasan Networks H64
 published: '2023-03-21'
 poc: Not yet public

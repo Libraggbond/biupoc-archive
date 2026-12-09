@@ -3,6 +3,7 @@ title: Xiuno BBS系统存在系统重装漏洞
 cve: ''
 severity: 低危
 type: 其他
+vendor: ''
 product: Xiuno BBS
 published: '2021-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 通达OA /vehicle/checkup/delete.php 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2023-11-18'
 poc: Not yet public

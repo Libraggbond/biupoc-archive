@@ -3,6 +3,7 @@ title: D-Link-DNS 多款产品 sc_mgr.cgi 存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: dlink
 product: D-Link
 published: '2024-11-15 19:04:52'
 poc: Not yet public

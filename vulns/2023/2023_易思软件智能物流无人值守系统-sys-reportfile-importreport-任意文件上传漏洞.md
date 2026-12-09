@@ -3,6 +3,7 @@ title: 易思软件智能物流无人值守系统 /Sys_ReportFile/ImportReport �
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 易思软件
 published: '2023-09-06'
 poc: Not yet public

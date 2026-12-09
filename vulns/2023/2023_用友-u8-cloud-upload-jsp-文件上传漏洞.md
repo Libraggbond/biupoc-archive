@@ -3,6 +3,7 @@ title: 用友 U8 Cloud upload.jsp 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友U8 Cloud
 published: '2023-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-filestore-no-vpc-controls: Filestore Instance Not Protected by VP
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud filestore
 published: '2025-08-01'
 poc: Public

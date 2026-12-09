@@ -3,6 +3,7 @@ title: TamronOSIPTV系统 detect命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: TamronOSIPTV
 published: '2023-10-13'
 poc: Not yet public

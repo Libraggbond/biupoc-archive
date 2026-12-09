@@ -3,6 +3,7 @@ title: 'drupal-avatar-xss: Drupal Avatar Uploader - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: drupal
 product: Drupal Avatar Uploader
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Zoho ManageEngine ADAudit Plus ProcessTrackingListener 外部实体注入
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Gin
 published: '2024-02-22'
 poc: Not yet public

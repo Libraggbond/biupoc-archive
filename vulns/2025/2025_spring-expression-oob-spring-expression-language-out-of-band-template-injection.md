@@ -3,6 +3,7 @@ title: 'spring-expression-oob: Spring Expression Language - Out of Band Template
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: Spring
 published: '2025-08-01'
 poc: Public

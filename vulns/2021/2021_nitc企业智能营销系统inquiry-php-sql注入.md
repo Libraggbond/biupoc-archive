@@ -3,6 +3,7 @@ title: NITC企业智能营销系统inquiry.php-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: NITC企业智能营销系统
 published: '2021-01-19'
 poc: Not yet public

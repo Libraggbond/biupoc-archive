@@ -3,6 +3,7 @@ title: 万户ezoffice pic.jsp SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 万户
 product: 万uezoffice
 published: '2023-10-23'
 poc: Not yet public

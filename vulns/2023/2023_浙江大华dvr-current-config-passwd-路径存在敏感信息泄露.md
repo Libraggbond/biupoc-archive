@@ -3,6 +3,7 @@ title: 浙江大华DVR /current_config/passwd 路径存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 大华
 product: 浙江大华
 published: '2023-03-21'
 poc: Not yet public

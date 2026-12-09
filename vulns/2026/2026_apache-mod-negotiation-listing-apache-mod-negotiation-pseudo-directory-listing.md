@@ -3,6 +3,7 @@ title: 'apache-mod-negotiation-listing: Apache mod_negotiation - Pseudo Director
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: apache-mod-negotiation
 published: '2026-01-08'
 poc: Public

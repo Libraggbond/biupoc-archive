@@ -3,6 +3,7 @@ title: siemens Nucleus 安全漏洞
 cve: ''
 severity: 高危
 type: 熵不足
+vendor: ''
 product: powerpc
 published: '2021-02-09'
 poc: Not yet public

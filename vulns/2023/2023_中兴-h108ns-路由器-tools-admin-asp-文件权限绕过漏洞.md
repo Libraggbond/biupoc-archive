@@ -3,6 +3,7 @@ title: 中兴 H108NS 路由器 tools_admin.asp 文件权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: 中兴
 product: 中兴H108NS路由器
 published: '2023-04-26'
 poc: Not yet public

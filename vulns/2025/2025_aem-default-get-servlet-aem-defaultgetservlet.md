@@ -3,6 +3,7 @@ title: 'aem-default-get-servlet: AEM DefaultGetServlet'
 cve: ''
 severity: 低危
 type: ''
+vendor: adobe
 product: aem-default-get-servlet
 published: '2025-08-01'
 poc: Public

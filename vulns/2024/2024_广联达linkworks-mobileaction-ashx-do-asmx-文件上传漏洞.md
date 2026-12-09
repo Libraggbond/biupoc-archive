@@ -3,6 +3,7 @@ title: 广联达Linkworks /mobileAction.ashx/do.asmx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 广联达
 product: 广联达Linkworks
 published: '2024-10-18'
 poc: Not yet public

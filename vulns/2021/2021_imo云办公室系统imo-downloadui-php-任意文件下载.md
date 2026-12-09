@@ -3,6 +3,7 @@ title: imo云办公室系统Imo_DownLoadUI.php-任意文件下载
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: ''
 product: IMO云办公室
 published: '2021-01-19'
 poc: Not yet public

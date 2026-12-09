@@ -3,6 +3,7 @@ title: XWiki XWikiRegister 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: xwiki
 product: XWiki
 published: '2024-08-14'
 poc: Not yet public

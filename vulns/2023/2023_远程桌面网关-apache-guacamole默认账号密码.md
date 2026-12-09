@@ -3,6 +3,7 @@ title: 远程桌面网关-Apache Guacamole默认账号密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: apache
 product: Apache Guacamole
 published: '2023-01-06'
 poc: Not yet public

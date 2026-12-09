@@ -3,6 +3,7 @@ title: 'fossbilling-installer: FOSSBilling - Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: fossbilling
 product: FOSSBilling
 published: '2025-08-01'
 poc: Public

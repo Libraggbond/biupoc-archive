@@ -3,6 +3,7 @@ title: 同享eHR人力资源管理系统 SFZService.asmx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 同享eHR人力资源管理系统
 published: '2024-08-21'
 poc: Not yet public

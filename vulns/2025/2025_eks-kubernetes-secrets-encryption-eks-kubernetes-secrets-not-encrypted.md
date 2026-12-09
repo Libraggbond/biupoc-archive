@@ -3,6 +3,7 @@ title: 'eks-kubernetes-secrets-encryption: EKS Kubernetes Secrets not Encrypted'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: eks kubernetes secrets encryption
 published: '2025-08-01'
 poc: Public

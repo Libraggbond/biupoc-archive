@@ -3,6 +3,7 @@ title: 'skimresources-r-csp-bypass: Content-Security-Policy Bypass - SkimResourc
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SkimResources R
 published: '2025-08-01'
 poc: Public

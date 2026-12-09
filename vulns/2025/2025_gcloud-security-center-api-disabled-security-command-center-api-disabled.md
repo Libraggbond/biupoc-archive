@@ -3,6 +3,7 @@ title: 'gcloud-security-center-api-disabled: Security Command Center API Disable
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud-security-center-api-disabled
 published: '2025-08-01'
 poc: Public

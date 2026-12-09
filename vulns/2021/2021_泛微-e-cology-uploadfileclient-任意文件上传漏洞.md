@@ -3,6 +3,7 @@ title: 泛微 E-cology uploadFileClient 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 泛微
 product: E-cology uploadFileClient
 published: '2021-12-09'
 poc: Not yet public

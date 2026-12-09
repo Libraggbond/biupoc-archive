@@ -3,6 +3,7 @@ title: 通天星主动安全监控云平台 xz_center 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 通天星主动安全监控云平台xz_center
 published: '2024-07-26'
 poc: Not yet public

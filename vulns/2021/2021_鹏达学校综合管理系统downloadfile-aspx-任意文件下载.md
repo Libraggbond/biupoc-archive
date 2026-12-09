@@ -3,6 +3,7 @@ title: 鹏达学校综合管理系统DownLoadFile.aspx-任意文件下载
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: ''
 product: 鹏达学校综合管理系统
 published: '2021-01-19'
 poc: Not yet public

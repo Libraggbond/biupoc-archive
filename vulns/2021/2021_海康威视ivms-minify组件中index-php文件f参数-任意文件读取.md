@@ -3,6 +3,7 @@ title: 海康威视iVMS minify组件中index.php文件f参数-任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 海康威视
 product: 海康威视iVMS
 published: '2021-01-19'
 poc: Not yet public

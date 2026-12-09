@@ -3,6 +3,7 @@ title: 'baidu-passport-csp-bypass: Content-Security-Policy Bypass - Baidu Passpo
 cve: ''
 severity: 中危
 type: ''
+vendor: 百度
 product: baidu passport
 published: '2025-08-01'
 poc: Public

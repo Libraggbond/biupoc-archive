@@ -3,6 +3,7 @@ title: GeoServer 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: geoserver
 product: GeoServer
 published: '2024-12-19'
 poc: Not yet public

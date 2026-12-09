@@ -3,6 +3,7 @@ title: 'wyse-devicegroup-register: Dell Wyse Management Suite - Unauthenticated 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Dell Wyse Management Suite
 published: '2026-04-09'
 poc: Public

@@ -3,6 +3,7 @@ title: ZTE corp 存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 中兴
 product: ZTE corp
 published: '2021-09-13'
 poc: Not yet public

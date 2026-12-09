@@ -3,6 +3,7 @@ title: 'dedecms-url-redirection: DedeCMS URL Redirection'
 cve: ''
 severity: 低危
 type: ''
+vendor: dedecms
 product: Dede CMS
 published: '2025-08-01'
 poc: Public

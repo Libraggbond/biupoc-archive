@@ -3,6 +3,7 @@ title: Bitbucket Server and Data Center 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: atlassian
 product: Bitbucket Server and Data Center
 published: '2024-02-22'
 poc: Not yet public

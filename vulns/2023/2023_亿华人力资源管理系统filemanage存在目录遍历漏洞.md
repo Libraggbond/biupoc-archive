@@ -3,6 +3,7 @@ title: 亿华人力资源管理系统filemanage存在目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: 亿华人力资源管理系统
 published: '2023-12-11'
 poc: Not yet public

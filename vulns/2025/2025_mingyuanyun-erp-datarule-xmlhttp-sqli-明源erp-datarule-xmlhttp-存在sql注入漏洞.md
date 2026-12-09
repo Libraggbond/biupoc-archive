@@ -3,6 +3,7 @@ title: 'mingyuanyun-erp-datarule-xmlhttp-sqli: 明源ERP-DataRule_XMLHTTP-存在
 cve: ''
 severity: 高危
 type: ''
+vendor: 明源云
 product: mingyuanyun-erp-datarule-xmlhttp-sqli
 published: '2025-08-01'
 poc: Public

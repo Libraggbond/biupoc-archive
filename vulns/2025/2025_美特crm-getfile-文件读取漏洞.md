@@ -3,6 +3,7 @@ title: 美特CRM /getFile 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 美特
 product: 美特CRM
 published: '2025-11-07'
 poc: Not yet public

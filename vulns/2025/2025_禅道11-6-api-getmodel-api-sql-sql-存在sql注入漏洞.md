@@ -3,6 +3,7 @@ title: 禅道11.6 api-getModel-api-sql-sql 存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证,SQL注入
+vendor: 禅道
 product: 禅道11.6
 published: '2025-09-01'
 poc: Not yet public

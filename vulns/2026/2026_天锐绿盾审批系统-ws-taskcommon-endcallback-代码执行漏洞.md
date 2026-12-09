@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 /ws/taskCommon/endCallback 代码执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2026-01-16'
 poc: Not yet public

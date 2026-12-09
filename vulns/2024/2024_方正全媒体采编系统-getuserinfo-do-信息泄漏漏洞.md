@@ -3,6 +3,7 @@ title: 方正全媒体采编系统 getUserInfo.do 信息泄漏漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 方正
 product: 方正全媒体采编系统
 published: '2024-05-22'
 poc: Not yet public

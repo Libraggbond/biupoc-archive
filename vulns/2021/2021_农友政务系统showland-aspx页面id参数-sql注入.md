@@ -3,6 +3,7 @@ title: 农友政务系统ShowLand.aspx页面id参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 农友政务系统
 published: '2021-01-19'
 poc: Not yet public

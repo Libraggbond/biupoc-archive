@@ -3,6 +3,7 @@ title: Advantech WebAccess 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Advantech WebAccess
 published: '2016-01-15'
 poc: Not yet public

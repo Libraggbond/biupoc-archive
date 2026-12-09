@@ -3,6 +3,7 @@ title: 易宝OA BasicService.asmx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 易宝
 product: 易宝OA
 published: '2024-08-17'
 poc: Not yet public

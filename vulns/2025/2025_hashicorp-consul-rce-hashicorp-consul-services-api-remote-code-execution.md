@@ -3,6 +3,7 @@ title: 'hashicorp-consul-rce: Hashicorp Consul Services API - Remote Code Execut
 cve: ''
 severity: 高危
 type: ''
+vendor: hashicorp
 product: Hashicorp Consul
 published: '2025-08-01'
 poc: Public

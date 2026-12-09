@@ -3,6 +3,7 @@ title: 昂捷CRM cwsuploadpicture.asmx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 昂捷CRM
 published: '2024-12-17'
 poc: Not yet public

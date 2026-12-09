@@ -3,6 +3,7 @@ title: 泛微E-office协同办公系统 download.php 文件 filename 参数文�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 泛微
 product: 泛微E-office协同办公系统
 published: '2023-06-15'
 poc: Not yet public

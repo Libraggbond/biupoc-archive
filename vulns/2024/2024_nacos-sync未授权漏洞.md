@@ -3,6 +3,7 @@ title: Nacos-Sync未授权漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: nacos
 product: Nacos-Sync
 published: '2024-01-08'
 poc: Not yet public

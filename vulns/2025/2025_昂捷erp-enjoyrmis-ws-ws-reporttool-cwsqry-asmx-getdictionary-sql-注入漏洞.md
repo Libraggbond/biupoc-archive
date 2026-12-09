@@ -3,6 +3,7 @@ title: 昂捷ERP /EnjoyRMIS_WS/WS/ReportTool/cwsqry.asmx GetDictionary SQL 注�
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: ''
 product: 昂捷ERP
 published: '2025-04-01'
 poc: Not yet public

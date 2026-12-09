@@ -3,6 +3,7 @@ title: 'wikipedia-api-csp-bypass: Content-Security-Policy Bypass - Wikipedia API
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Wikipedia API
 published: '2025-08-01'
 poc: Public

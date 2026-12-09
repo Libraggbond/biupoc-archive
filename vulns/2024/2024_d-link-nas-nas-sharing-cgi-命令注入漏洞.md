@@ -3,6 +3,7 @@ title: D-Link NAS nas_sharing.cgi 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: dlink
 product: D-Link
 published: '2024-07-18'
 poc: Not yet public

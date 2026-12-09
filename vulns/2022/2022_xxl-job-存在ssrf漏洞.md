@@ -3,6 +3,7 @@ title: XXL-JOB 存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: xuxueli
 product: XXL-JOB
 published: '2022-11-18'
 poc: Not yet public

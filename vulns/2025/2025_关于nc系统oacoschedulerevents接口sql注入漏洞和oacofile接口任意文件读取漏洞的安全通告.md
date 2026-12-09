@@ -3,6 +3,7 @@ title: 关于NC系统oacoSchedulerEvents接口sql注入漏洞和oacofile接口�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2025-06-26'
 poc: Not yet public

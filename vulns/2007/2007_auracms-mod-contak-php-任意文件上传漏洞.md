@@ -3,6 +3,7 @@ title: AuraCMS mod/contak.php 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: AuraCMS mod
 published: '2007-09-18'
 poc: Not yet public

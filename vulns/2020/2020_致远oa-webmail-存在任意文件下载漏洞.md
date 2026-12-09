@@ -3,6 +3,7 @@ title: 致远OA webmail 存在任意文件下载漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 致远
 product: 致远OA
 published: '2020-12-12'
 poc: Not yet public

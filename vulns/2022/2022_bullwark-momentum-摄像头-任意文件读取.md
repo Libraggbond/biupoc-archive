@@ -3,6 +3,7 @@ title: Bullwark Momentum 摄像头 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Bullwark Momentum
 published: '2022-01-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Apple Safari WebKit 释放后使用远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: apple
 product: Apple Safari WebKit
 published: '2010-06-12'
 poc: Not yet public

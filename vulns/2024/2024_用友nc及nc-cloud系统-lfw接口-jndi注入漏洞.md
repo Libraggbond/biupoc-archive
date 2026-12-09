@@ -3,6 +3,7 @@ title: 用友NC及NC Cloud系统 lfw接口 JNDI注入漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 用友
 product: 用友NC
 published: '2024-04-29'
 poc: Not yet public

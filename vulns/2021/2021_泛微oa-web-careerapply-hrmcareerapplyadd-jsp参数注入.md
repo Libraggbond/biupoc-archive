@@ -3,6 +3,7 @@ title: 泛微OA_/web/careerapply/HrmCareerApplyAdd.jsp参数注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微OA
 published: '2021-01-19'
 poc: Not yet public

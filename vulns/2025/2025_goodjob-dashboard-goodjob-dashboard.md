@@ -3,6 +3,7 @@ title: 'goodjob-dashboard: goodjob-dashboard'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: goodjob-dashboard
 published: '2025-08-01'
 poc: Public

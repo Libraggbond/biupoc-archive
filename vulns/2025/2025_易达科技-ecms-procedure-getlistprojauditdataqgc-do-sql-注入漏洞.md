@@ -3,6 +3,7 @@ title: 易达科技-ECMS /procedure/getlistProjAuditDataQGC.do SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: ''
 product: 易达科技
 published: '2025-11-21'
 poc: Not yet public

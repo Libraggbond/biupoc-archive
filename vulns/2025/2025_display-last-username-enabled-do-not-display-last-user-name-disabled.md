@@ -3,6 +3,7 @@ title: 'display-last-username-enabled: Do Not Display Last User Name Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: display-last-username-enabled
 published: '2025-08-01'
 poc: Public

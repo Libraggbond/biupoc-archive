@@ -3,6 +3,7 @@ title: pkpmbs 建设工程质量监督系统存在目录遍历漏洞
 cve: ''
 severity: 低危
 type: 目录遍历
+vendor: sigb
 product: PMB
 published: '2023-11-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'sitecore-debug-page: SiteCore Debug Page'
 cve: ''
 severity: 低危
 type: ''
+vendor: sitecore
 product: sitecore
 published: '2025-08-01'
 poc: Public

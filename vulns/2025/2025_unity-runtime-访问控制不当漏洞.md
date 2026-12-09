@@ -3,6 +3,7 @@ title: Unity Runtime 访问控制不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Unity Runtime
 published: '2025-10-10'
 poc: Not yet public

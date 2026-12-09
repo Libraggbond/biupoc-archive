@@ -3,6 +3,7 @@ title: Openfire /create-bookmark.jsp 路径存在跨站脚本漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: igniterealtime
 product: Openfire
 published: '2020-12-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Exponent CMS eaasController.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Exponent CMS
 published: '2024-02-07'
 poc: Not yet public

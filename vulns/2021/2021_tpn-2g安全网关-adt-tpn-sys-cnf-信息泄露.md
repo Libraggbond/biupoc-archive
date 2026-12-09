@@ -3,6 +3,7 @@ title: TPN-2G安全网关 ADT tpn_sys.cnf-信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: TPN-2G安全网关
 published: '2021-01-19'
 poc: Not yet public

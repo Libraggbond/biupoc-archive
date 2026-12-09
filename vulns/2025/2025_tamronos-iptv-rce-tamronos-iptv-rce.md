@@ -3,6 +3,7 @@ title: 'tamronos-iptv-rce: Tamronos iptv rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Tamronos iptv rce
 published: '2025-09-01'
 poc: Not yet public

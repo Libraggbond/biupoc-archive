@@ -3,6 +3,7 @@ title: 'seacms-before-v992-rce: Seacms Before V992 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Seacms
 published: '2025-09-01'
 poc: Not yet public

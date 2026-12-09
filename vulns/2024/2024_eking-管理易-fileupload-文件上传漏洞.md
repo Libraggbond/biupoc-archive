@@ -3,6 +3,7 @@ title: EKing-管理易 /FileUpload 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2024
+vendor: ''
 product: EKing
 published: '2024-08-01'
 poc: Not yet public

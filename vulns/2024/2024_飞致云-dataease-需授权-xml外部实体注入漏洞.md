@@ -3,6 +3,7 @@ title: 飞致云 DataEase 需授权 XML外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: dataease
 product: DataEase
 published: '2024-09-26'
 poc: Not yet public

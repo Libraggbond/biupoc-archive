@@ -3,6 +3,7 @@ title: Apache Traffic Server 逻辑缺陷漏洞 可致权限提升
 cve: ''
 severity: 严重
 type: ''
+vendor: apache
 product: Apache Traffic Server
 published: '2024-11-18'
 poc: Not yet public

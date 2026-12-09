@@ -3,6 +3,7 @@ title: 'password-reset-lock-screen-enabled: Password Reset from Lock Screen Enab
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: password reset lock screen enabled
 published: '2025-08-01'
 poc: Public

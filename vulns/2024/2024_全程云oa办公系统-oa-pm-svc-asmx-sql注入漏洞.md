@@ -3,6 +3,7 @@ title: 全程云oa办公系统/OA/PM/svc.asmx SQL注入漏洞
 cve: ''
 severity: ''
 type: SQL注入
+vendor: ''
 product: 全程云oa办公系统
 published: '2024-07-26'
 poc: Not yet public

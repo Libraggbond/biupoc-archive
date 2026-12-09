@@ -3,6 +3,7 @@ title: 'squirrelmail-lfi: SquirrelMail 1.2.11 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: squirrelmail
 product: SquirrelMail
 published: '2025-08-01'
 poc: Public

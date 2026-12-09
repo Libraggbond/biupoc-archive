@@ -3,6 +3,7 @@ title: 杭州新中大科技股份有限公司netcallServer弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: netcallServer
 published: '2024-10-11'
 poc: Not yet public

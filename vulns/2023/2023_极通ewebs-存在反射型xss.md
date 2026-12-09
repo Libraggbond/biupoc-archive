@@ -3,6 +3,7 @@ title: 极通EWEBS 存在反射型xss
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: 极通EWEBS
 published: '2023-10-16'
 poc: Not yet public

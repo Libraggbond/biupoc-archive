@@ -3,6 +3,7 @@ title: 南北软件ERP /snsoft/tool/ListDir.jsp 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历,AI,HW-2025
+vendor: ''
 product: 南北软件
 published: '2025-07-07'
 poc: Not yet public

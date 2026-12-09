@@ -3,6 +3,7 @@ title: 'seeyon-createmysql-exposure: Seeyon OA A6 createMysql.jsp Database - Inf
 cve: ''
 severity: 中危
 type: ''
+vendor: 致远
 product: Seeyon OA A6
 published: '2025-08-01'
 poc: Public

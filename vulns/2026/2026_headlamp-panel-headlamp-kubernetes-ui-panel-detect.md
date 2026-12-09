@@ -3,6 +3,7 @@ title: 'headlamp-panel: Headlamp Kubernetes UI Panel - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: kubernetes-sigs
 product: Headlamp Kubernetes UI
 published: '2026-02-24'
 poc: Public

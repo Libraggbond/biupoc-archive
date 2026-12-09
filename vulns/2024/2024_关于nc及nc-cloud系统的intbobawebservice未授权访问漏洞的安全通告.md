@@ -3,6 +3,7 @@ title: 关于NC及NC Cloud系统的INtbOBAWebService未授权访问漏洞的安�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC NC Cloud
 published: '2024-08-28'
 poc: Not yet public

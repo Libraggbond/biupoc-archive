@@ -3,6 +3,7 @@ title: MongoDB Server 证书校验绕过漏洞
 cve: ''
 severity: 中危
 type: 账户认证体系漏洞
+vendor: mongodb
 product: mongod
 published: '2024-03-19'
 poc: Not yet public

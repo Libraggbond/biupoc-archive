@@ -3,6 +3,7 @@ title: 用友CRM系统 downloadfile.php存在任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: 用友
 product: 用友CRM系统
 published: '2024-04-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'cloudfront-traffic-unencrypted: CloudFront Traffic To Origin Unencrypted
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CloudFront
 published: '2025-08-01'
 poc: Public

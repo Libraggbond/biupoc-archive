@@ -3,6 +3,7 @@ title: 大塚資訊科技｜雲端媒體分享平台 - Reflected Cross-site Scri
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 大塚資訊科技 雲端媒體分享平台
 published: ''
 poc: Not yet public

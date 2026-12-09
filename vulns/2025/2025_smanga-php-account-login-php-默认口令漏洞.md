@@ -3,6 +3,7 @@ title: Smanga /php/account/login.php 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令,AI
+vendor: lkw199711
 product: Smanga
 published: '2025-03-14'
 poc: Not yet public

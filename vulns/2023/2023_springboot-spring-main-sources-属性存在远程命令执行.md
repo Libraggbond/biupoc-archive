@@ -3,6 +3,7 @@ title: SpringBoot spring.main.sources 属性存在远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: spring
 product: SpringBoot
 published: '2023-12-21 10:45:11'
 poc: Not yet public

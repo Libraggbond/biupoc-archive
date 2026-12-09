@@ -3,6 +3,7 @@ title: Splunk Enterprise 需授权 反序列化漏洞 可导致远程代码执�
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: splunk
 product: Splunk
 published: '2024-10-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 禅道 /api.php/v1/users 未授权访问漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: 禅道
 product: 禅道
 published: '2024-04-28'
 poc: Not yet public

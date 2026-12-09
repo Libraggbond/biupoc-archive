@@ -3,6 +3,7 @@ title: 1000 Projects Online Notice Board 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: 1000 Projects Online Notice Board
 published: '2025-06-02'
 poc: Not yet public

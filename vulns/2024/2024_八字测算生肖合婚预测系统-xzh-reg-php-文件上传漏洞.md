@@ -3,6 +3,7 @@ title: 八字测算生肖合婚预测系统 /xzh/reg.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 八字测算生肖合婚预测系统
 published: '2024-11-21'
 poc: Not yet public

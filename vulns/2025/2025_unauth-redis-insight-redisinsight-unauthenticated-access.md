@@ -3,6 +3,7 @@ title: 'unauth-redis-insight: RedisInsight - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: redis
 product: RedisInsight
 published: '2025-08-01'
 poc: Public

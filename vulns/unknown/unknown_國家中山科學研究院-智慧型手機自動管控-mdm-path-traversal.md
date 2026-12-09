@@ -3,6 +3,7 @@ title: 國家中山科學研究院 智慧型手機自動管控(MDM) - Path Trave
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 國家中山科學研究院智慧型手機自動管控(MDM)
 published: ''
 poc: Not yet public

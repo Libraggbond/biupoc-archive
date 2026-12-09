@@ -3,6 +3,7 @@ title: 奇安信VPN SSRF
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 奇安信
 product: 奇安信VPN
 published: '2021-09-26'
 poc: Not yet public

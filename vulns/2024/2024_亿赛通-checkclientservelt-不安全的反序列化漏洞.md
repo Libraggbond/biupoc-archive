@@ -3,6 +3,7 @@ title: 亿赛通 CheckClientServelt 不安全的反序列化漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: 亿赛通CheckClientServelt
 published: '2024-07-18'
 poc: Not yet public

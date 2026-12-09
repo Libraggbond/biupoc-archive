@@ -3,6 +3,7 @@ title: 用友U8Cloud NCCloudGatewayServlet 命令注入漏洞
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2025-09-26'
 poc: Not yet public

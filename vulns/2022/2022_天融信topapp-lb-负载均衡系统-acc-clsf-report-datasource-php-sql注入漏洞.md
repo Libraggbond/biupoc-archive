@@ -3,6 +3,7 @@ title: 天融信TopApp-LB 负载均衡系统 /acc/clsf/report/datasource.php SQL
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天融信
 product: 天融信TopAppLB
 published: '2022-08-19'
 poc: Not yet public

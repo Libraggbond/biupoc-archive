@@ -3,6 +3,7 @@ title: 'easy-viserlabs-installer: Easy Installer by ViserLab - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ViserLab Installer
 published: '2025-08-01'
 poc: Public

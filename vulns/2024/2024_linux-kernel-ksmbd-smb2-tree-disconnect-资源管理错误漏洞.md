@@ -3,6 +3,7 @@ title: Linux Kernel ksmbd SMB2_TREE_DISCONNECT 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: Linux Kernel
 published: '2024-03-29'
 poc: Not yet public

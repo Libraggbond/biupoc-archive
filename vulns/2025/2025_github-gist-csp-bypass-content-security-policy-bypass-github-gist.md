@@ -3,6 +3,7 @@ title: 'github-gist-csp-bypass: Content-Security-Policy Bypass - GitHub Gist'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: github-gist
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 关于NC系统ComboOperTools存在XML实体注入漏洞的修复通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2025-08-12'
 poc: Not yet public

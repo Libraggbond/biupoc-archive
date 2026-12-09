@@ -3,6 +3,7 @@ title: Splunk Enterprise 需授权 权限管理不当漏洞 可导致敏感信�
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: splunk
 product: Splunk
 published: '2024-10-15'
 poc: Not yet public

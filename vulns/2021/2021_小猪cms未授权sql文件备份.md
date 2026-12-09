@@ -3,6 +3,7 @@ title: 小猪cms未授权sql文件备份
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: 小猪CMS
 published: '2021-11-23'
 poc: Not yet public

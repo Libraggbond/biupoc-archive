@@ -3,6 +3,7 @@ title: FortiRecorder 登陆认证拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: FortiRecorder
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'fumengyun-crm-geticon-sqli: 孚盟云CRM GetIcon.aspx接口存在SQL注�
 cve: ''
 severity: 高危
 type: ''
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2025-08-01'
 poc: Public

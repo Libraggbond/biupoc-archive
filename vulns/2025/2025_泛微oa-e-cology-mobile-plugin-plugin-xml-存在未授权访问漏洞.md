@@ -3,6 +3,7 @@ title: 泛微OA E-cology /mobile/plugin/plugin.xml 存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 泛微
 product: 泛微OA
 published: '2025-04-23'
 poc: Not yet public

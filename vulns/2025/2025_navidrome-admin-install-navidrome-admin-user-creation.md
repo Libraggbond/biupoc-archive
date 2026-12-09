@@ -3,6 +3,7 @@ title: 'navidrome-admin-install: Navidrome Admin User Creation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: navidrome admin install
 published: '2025-08-01'
 poc: Public

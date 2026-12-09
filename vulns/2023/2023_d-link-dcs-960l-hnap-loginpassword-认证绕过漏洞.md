@@ -3,6 +3,7 @@ title: D-Link DCS-960L HNAP LoginPassword 认证绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: d-link
 product: D-Link DCS-960L
 published: '2023-06-01'
 poc: Not yet public

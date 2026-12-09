@@ -3,6 +3,7 @@ title: 'azure-database-tier-cmk-absent: Customer-Managed Key Not Configured for 
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Database Tier
 published: '2025-08-01'
 poc: Public

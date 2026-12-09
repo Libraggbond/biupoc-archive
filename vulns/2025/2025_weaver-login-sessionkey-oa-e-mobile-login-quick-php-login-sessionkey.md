@@ -3,6 +3,7 @@ title: 'weaver-login-sessionkey: OA E-Mobile login_quick.php - Login SessionKey'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: weaver login sessionkey
 published: '2025-08-01'
 poc: Public

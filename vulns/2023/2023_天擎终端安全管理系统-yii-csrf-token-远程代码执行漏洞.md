@@ -3,6 +3,7 @@ title: 天擎终端安全管理系统 YII_CSRF_TOKEN 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 天擎终端安全管理系统
 published: '2023-07-06'
 poc: Not yet public

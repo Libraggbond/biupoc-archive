@@ -3,6 +3,7 @@ title: 时空用友 del_user sql 注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 用友
 product: 时空用友
 published: '2025-08-25'
 poc: Not yet public

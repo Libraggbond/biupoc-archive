@@ -3,6 +3,7 @@ title: SpringBoot Actuator SnakeYAML 远程命令执行
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: SpringBoot Actuator SnakeYAML
 published: '2023-06-12 18:08:37'
 poc: Not yet public

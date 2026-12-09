@@ -3,6 +3,7 @@ title: 天锐绿盘 starPermissionFlow.do 反序列化
 cve: ''
 severity: 高危
 type: 命令注入
+vendor: 天锐绿盾
 product: 天锐绿盘
 published: '2025-09-16'
 poc: Not yet public

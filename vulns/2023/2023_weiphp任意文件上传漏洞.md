@@ -3,6 +3,7 @@ title: Weiphp任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: php
 product: PHP
 published: '2023-05-26'
 poc: Not yet public

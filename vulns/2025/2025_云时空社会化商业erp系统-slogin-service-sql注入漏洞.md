@@ -3,6 +3,7 @@ title: 云时空社会化商业ERP系统 /slogin/service SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 云时空
 published: '2025-01-23'
 poc: Not yet public

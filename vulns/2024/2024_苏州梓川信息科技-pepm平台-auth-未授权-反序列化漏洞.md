@@ -3,6 +3,7 @@ title: 苏州梓川信息科技 PEPM平台 Auth 未授权 反序列化漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: PEPM平台
 published: '2024-08-06'
 poc: Not yet public

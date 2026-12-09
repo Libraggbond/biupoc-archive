@@ -3,7 +3,8 @@ title: 'ttyd-unauth: ttyd - Unauthenticated Web Terminal'
 cve: ''
 severity: 高危
 type: ''
-product: ''
+vendor: tsl0922
+product: ttyd
 published: '2026-12-08'
 poc: Public
 language: yaml
@@ -21,6 +22,7 @@ references:
 ## 概要
 
 - **危害等级**：高危
+- **影响产品**：ttyd
 - **收录日期**：2026-12-08
 - **PoC 状态**：Public
 

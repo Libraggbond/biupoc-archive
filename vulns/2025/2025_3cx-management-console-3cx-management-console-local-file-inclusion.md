@@ -3,6 +3,7 @@ title: '3cx-management-console: 3CX Management Console - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: 3cx
 product: 3CX Management Console
 published: '2025-08-01'
 poc: Public

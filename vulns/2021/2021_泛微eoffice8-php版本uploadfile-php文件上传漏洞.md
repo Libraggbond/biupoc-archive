@@ -3,6 +3,7 @@ title: 泛微eOFFice8 PHP版本UploadFile.php文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 泛微
 product: 泛微eOFFice8
 published: '2021-07-29'
 poc: Not yet public

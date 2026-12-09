@@ -3,6 +3,7 @@ title: 博华网龙防火墙系统 /firewall/arp_scan.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: 博华网龙防火墙系统
 published: '2025-03-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 短视频矩阵营销系统 poihuoqu 存在文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 短视频矩阵营销系统poihuoqu
 published: '2024-04-25'
 poc: Not yet public

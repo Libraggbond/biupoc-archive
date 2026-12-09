@@ -3,6 +3,7 @@ title: 秒优科技供应链管理系统 ReomveRows 存在SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 秒优科技供应链管理系统
 published: '2026-04-24'
 poc: Not yet public

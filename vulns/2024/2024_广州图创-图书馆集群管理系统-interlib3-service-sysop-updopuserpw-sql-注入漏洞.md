@@ -3,6 +3,7 @@ title: 广州图创 图书馆集群管理系统 /interlib3/service/sysop/updOpus
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 广州图创
 published: '2024-11-15'
 poc: Not yet public

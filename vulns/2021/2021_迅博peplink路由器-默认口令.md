@@ -3,6 +3,7 @@ title: 迅博peplink路由器-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: 迅博peplink路由器
 published: '2021-01-19'
 poc: Not yet public

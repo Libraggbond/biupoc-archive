@@ -3,6 +3,7 @@ title: 'oa8000-workflowservice-sql-inject: 华天动力OA 8000版 workFlowServic
 cve: ''
 severity: 高危
 type: ''
+vendor: 华天动力
 product: 华天动力OA 8000版workFlowService
 published: '2025-08-01'
 poc: Public

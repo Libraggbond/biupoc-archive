@@ -3,6 +3,7 @@ title: 宏景人力资源管理系统 FrCodeAddTreeServlet SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景人力资源管理系统
 published: '2024-03-28'
 poc: Public

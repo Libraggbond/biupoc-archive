@@ -3,6 +3,7 @@ title: 厦门四信通信科技有限公司水利信息化平台存在druid弱�
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: apache
 product: 水利信息化平台
 published: '2026-03-21'
 poc: Not yet public

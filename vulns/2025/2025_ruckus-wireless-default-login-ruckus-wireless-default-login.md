@@ -3,6 +3,7 @@ title: 'ruckus-wireless-default-login: Ruckus Wireless - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ruckus Wireless
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'ack-cluster-cloud-monitor-disable: Cloud Monitor for ACK Clusters - Disa
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ack cluster cloud monitor disable
 published: '2025-08-01'
 poc: Public

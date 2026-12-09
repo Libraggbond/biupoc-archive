@@ -3,6 +3,7 @@ title: XWiki Platform DatabaseSearch 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: xwiki
 product: XWiki
 published: '2024-04-12'
 poc: Not yet public

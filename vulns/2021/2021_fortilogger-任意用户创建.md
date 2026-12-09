@@ -3,6 +3,7 @@ title: FortiLogger 任意用户创建
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: fortilogger
 product: FortiLogger
 published: '2021-03-15'
 poc: Not yet public

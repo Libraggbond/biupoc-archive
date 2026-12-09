@@ -3,6 +3,7 @@ title: 'itflow-unfinished-installation: ITFlow Unfinished Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ITFlow Unfinished Installation
 published: '2026-01-24'
 poc: Public

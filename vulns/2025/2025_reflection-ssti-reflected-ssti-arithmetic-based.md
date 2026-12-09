@@ -3,6 +3,7 @@ title: 'reflection-ssti: Reflected SSTI Arithmetic Based'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: reflection-ssti
 published: '2025-08-01'
 poc: Public

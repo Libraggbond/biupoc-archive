@@ -3,6 +3,7 @@ title: 通天星CMSV6车载视频监控平台 /808gps/logger/downloadLogger.acti
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 通天星CMS V6
 published: '2024-07-26'
 poc: Public

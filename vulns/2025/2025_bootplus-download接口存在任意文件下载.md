@@ -3,6 +3,7 @@ title: bootplus download接口存在任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: bootplus
 published: '2025-02-19'
 poc: Not yet public

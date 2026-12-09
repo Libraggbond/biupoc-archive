@@ -3,6 +3,7 @@ title: Oracle Agile PLM 框架未授权 安全缺陷漏洞 可致敏感信息泄
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: Oracle
 published: '2024-11-20'
 poc: Not yet public

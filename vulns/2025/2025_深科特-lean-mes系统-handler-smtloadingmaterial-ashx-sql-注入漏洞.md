@@ -3,6 +3,7 @@ title: 深科特 LEAN MES系统 /handler/SMTLoadingMaterial.ashx SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 深科特
 product: 深科特
 published: '2025-01-17'
 poc: Not yet public

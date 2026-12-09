@@ -3,6 +3,7 @@ title: 'jinhe-oa-checkwwd-xxe: 金和OA CheckPwd.aspx XXE漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: jinhe-oa
 published: '2025-08-01'
 poc: Public

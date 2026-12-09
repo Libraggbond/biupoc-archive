@@ -3,6 +3,7 @@ title: 'password-warn-age: Ensure Password Expiration Warning Days is Configured
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: password-warn
 published: '2025-08-01'
 poc: Public

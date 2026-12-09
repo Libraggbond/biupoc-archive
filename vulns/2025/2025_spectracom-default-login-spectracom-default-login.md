@@ -3,6 +3,7 @@ title: 'spectracom-default-login: Spectracom Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: spectracom-default-login
 published: '2025-08-01'
 poc: Public

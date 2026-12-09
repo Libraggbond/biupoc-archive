@@ -3,6 +3,7 @@ title: 森鑫炬水务企业综合运营平台 /Forms/Instance/Get 文件读取�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 森鑫炬水务企业综合运营平台
 published: '2025-07-24'
 poc: Public

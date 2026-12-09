@@ -3,6 +3,7 @@ title: SolarWinds Network Performance Monitor WorkerControllerWCFProxy 不安全
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: SolarWinds
 published: '2024-03-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Samba 安全漏洞
 cve: ''
 severity: 高危
 type: 数据加密签名验证不当
+vendor: ''
 product: storage
 published: '2023-07-20'
 poc: Not yet public

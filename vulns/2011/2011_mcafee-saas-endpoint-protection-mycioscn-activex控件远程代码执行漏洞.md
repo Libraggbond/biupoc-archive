@@ -3,6 +3,7 @@ title: McAfee SaaS Endpoint Protection myCIOScn ActiveX控件远程代码执行�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: McAfee SaaS Endpoint Protection
 published: '2011-08-11'
 poc: Not yet public

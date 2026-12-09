@@ -3,6 +3,7 @@ title: 'druid-monitor-unauth: Druid Monitor Unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Druid Monitor
 published: '2025-09-01'
 poc: Not yet public

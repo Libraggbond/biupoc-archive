@@ -3,6 +3,7 @@ title: 'stack-termination-disabled: CloudFormation Termination Protection - Disa
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CloudFormation
 published: '2025-08-01'
 poc: Public

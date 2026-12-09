@@ -3,6 +3,7 @@ title: 'simatic-dashboard-exposed: Siemens SIMATIC 300 Dashboard - Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Siemens SIMATIC 300 Dashboard
 published: '2025-08-01'
 poc: Public

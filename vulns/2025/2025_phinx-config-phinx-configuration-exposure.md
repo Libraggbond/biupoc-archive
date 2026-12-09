@@ -3,6 +3,7 @@ title: 'phinx-config: Phinx Configuration Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Phinx
 published: '2025-08-01'
 poc: Public

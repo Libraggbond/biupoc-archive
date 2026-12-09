@@ -3,6 +3,7 @@ title: 广联达OA /DataExchange.ashx 路径存在XML实体注入漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 广联达
 product: 广联达OA
 published: '2024-02-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: OpenStack openstack-neutron 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: OpenStack openstack-neutron
 published: '2023-07-28'
 poc: Not yet public

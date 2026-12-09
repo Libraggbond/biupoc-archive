@@ -3,6 +3,7 @@ title: 'postgres-default-logins: Postgres - Default Logins'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Postgres
 published: '2025-08-01'
 poc: Public

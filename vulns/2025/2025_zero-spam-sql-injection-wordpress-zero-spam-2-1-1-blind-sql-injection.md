@@ -3,6 +3,7 @@ title: 'zero-spam-sql-injection: WordPress Zero Spam <= 2.1.1 - Blind SQL Inject
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Zero Spam
 published: '2025-08-01'
 poc: Public

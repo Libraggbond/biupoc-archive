@@ -3,6 +3,7 @@ title: 'pdf-signer-ssti-to-rce: PDF Signer 3.0 - Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PDF Signer 3.0
 published: '2025-08-01'
 poc: Public

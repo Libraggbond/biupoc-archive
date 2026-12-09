@@ -3,6 +3,7 @@ title: 大唐电信NVS3000综合视频监控平台 getDepResList 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 大唐电信NVS3000综合视频监控平台
 published: '2025-12-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-iam-least-privilege-nat: Least Privilege Access for Cloud NAT Man
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-iam-least-privilege-nat
 published: '2025-08-01'
 poc: Public

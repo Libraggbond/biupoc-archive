@@ -3,6 +3,7 @@ title: SpeedCMS系统guestbook页面cid参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Speed CMS
 published: '2021-01-19'
 poc: Not yet public

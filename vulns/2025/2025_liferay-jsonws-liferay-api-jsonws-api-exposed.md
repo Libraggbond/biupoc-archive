@@ -3,6 +3,7 @@ title: 'liferay-jsonws: Liferay /api/jsonws - API Exposed'
 cve: ''
 severity: 低危
 type: ''
+vendor: liferay
 product: Liferay
 published: '2025-08-01'
 poc: Public

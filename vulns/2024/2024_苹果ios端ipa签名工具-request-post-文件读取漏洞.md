@@ -3,6 +3,7 @@ title: 苹果IOS端IPA签名工具 /request_post 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: apple
 product: 苹果IOS
 published: '2024-10-12'
 poc: Not yet public

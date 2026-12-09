@@ -3,6 +3,7 @@ title: 力合科技-水质监测系统 /YunWei/Ajax/Alarm/GetMNAlarmData.ashx SQ
 cve: ''
 severity: 严重
 type: AI,HW-2025,SQL注入
+vendor: ''
 product: 力合科技-水质监测系统
 published: '2025-07-17'
 poc: Not yet public

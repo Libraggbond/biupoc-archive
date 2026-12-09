@@ -3,6 +3,7 @@ title: 'kingsoft-v8-file-read: Kingsoft V8 File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Kingsoft V8
 published: '2025-08-01'
 poc: Public

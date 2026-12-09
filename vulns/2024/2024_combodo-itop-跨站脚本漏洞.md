@@ -3,6 +3,7 @@ title: Combodo iTop 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: combodo
 product: Combodo iTop
 published: '2024-11-07'
 poc: Not yet public

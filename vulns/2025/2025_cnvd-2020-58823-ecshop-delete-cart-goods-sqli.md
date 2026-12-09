@@ -3,6 +3,7 @@ title: 'CNVD-2020-58823: ecshop-delete-cart-goods-sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: shopex
 product: ecshop
 published: '2025-08-01'
 poc: Public

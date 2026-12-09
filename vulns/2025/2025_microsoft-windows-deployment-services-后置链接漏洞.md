@@ -3,6 +3,7 @@ title: Microsoft Windows Deployment Services 后置链接漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: microsoft
 product: Windows
 published: '2025-02-14'
 poc: Not yet public

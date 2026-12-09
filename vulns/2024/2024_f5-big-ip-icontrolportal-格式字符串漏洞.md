@@ -3,6 +3,7 @@ title: F5 BIG-IP iControlPortal 格式字符串漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: f5
 product: F5 BIG-IP iControlPortal
 published: '2024-02-07'
 poc: Not yet public

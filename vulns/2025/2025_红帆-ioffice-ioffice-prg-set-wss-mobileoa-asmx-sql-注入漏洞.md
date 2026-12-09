@@ -3,6 +3,7 @@ title: 红帆 IOffice /iOffice/prg/set/wss/MobileOA.asmx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025
+vendor: 红帆
 product: 红帆IOffice
 published: '2025-07-11'
 poc: Public

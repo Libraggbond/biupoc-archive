@@ -3,6 +3,7 @@ title: 'earcms-download-php-exec: EarCMS Download PHP executable'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: earcms
 published: '2025-08-01'
 poc: Public

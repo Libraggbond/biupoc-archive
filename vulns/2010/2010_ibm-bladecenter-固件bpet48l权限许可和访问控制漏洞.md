@@ -3,6 +3,7 @@ title: IBM BladeCenter 固件BPET48L权限许可和访问控制漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: IBM BladeCenter
 published: '2010-07-08'
 poc: Not yet public

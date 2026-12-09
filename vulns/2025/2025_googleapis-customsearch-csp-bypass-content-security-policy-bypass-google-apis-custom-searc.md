@@ -3,6 +3,7 @@ title: 'googleapis-customsearch-csp-bypass: Content-Security-Policy Bypass - Goo
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: googleapis customsearch csp bypass
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: SNIProxy new_address 堆溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: SNIProxy
 published: '2024-05-31'
 poc: Not yet public

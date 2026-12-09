@@ -3,6 +3,7 @@ title: CrushFTP 存在服务端模板注入漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: FTP
 published: '2024-04-25'
 poc: Not yet public

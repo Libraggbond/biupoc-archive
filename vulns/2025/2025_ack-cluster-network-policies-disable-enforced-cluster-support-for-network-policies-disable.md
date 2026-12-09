@@ -3,6 +3,7 @@ title: 'ack-cluster-network-policies-disable: Enforced Cluster Support for Netwo
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ack cluster network policies disable
 published: '2025-08-01'
 poc: Public

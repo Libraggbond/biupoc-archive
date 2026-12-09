@@ -3,6 +3,7 @@ title: QNAP Systems QTS和QNAP Systems QuTS hero 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: QNAP Systems
 published: '2025-03-10'
 poc: Not yet public

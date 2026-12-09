@@ -3,6 +3,7 @@ title: Netgear DGN2200v3-信息泄漏
 cve: ''
 severity: 严重
 type: 信息泄漏
+vendor: netgear
 product: Netgear DGN2200v3
 published: '2021-01-19'
 poc: Not yet public

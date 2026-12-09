@@ -3,6 +3,7 @@ title: WordPress CF7插件cities存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2025-03-20'
 poc: Not yet public

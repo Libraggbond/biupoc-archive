@@ -3,6 +3,7 @@ title: 泛微 E-Cology /rest/ofs/ProcessDoneRequestByXml XXE漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 泛微
 product: 泛微E-Cology
 published: '2024-05-21 17:35:17'
 poc: Not yet public

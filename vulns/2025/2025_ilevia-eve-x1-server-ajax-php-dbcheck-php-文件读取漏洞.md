@@ -3,6 +3,7 @@ title: Ilevia EVE X1 Server /ajax/php/dbcheck.php 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Ilevia EVE X1 Server
 published: '2025-09-05'
 poc: Not yet public

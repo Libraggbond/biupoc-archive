@@ -3,6 +3,7 @@ title: 蓝凌 OA /sys/ui/extend/varkind/custom.jsp XMLDecoder 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,两高一弱,AI
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2025-04-03'
 poc: Not yet public

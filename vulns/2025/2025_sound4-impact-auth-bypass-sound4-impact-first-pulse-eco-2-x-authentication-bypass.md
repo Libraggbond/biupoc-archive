@@ -3,6 +3,7 @@ title: 'sound4-impact-auth-bypass: SOUND4 IMPACT/FIRST/PULSE/Eco <= 2.x - Authen
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Sound4 Impact
 published: '2025-08-01'
 poc: Public

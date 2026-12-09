@@ -3,6 +3,7 @@ title: 易宝 OA /SmartTradeScan/StockTake/SetScanQty txtBoxNo SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 易宝
 product: 易宝OA
 published: '2026-04-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wordpress-meta-box-fpd: WordPress Meta Box - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Meta Box
 published: '2026-01-08'
 poc: Public

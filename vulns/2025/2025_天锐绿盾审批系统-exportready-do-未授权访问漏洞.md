@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 exportReady.do 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 不正确的访问控制
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-11-06'
 poc: Public

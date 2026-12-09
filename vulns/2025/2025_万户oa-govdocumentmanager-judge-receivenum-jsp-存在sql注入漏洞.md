@@ -3,6 +3,7 @@ title: 万户OA govdocumentmanager_judge_receivenum.jsp 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2025-02-10'
 poc: Not yet public

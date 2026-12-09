@@ -3,6 +3,7 @@ title: 宏景eHR /templates/attestation/../../servlet/DisplayFiles 文件读取�
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 宏景
 product: 宏景eHR
 published: '2024-11-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: imo云办公室系统get_file.php-任意命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: IMO云办公室
 published: '2021-01-19'
 poc: Not yet public

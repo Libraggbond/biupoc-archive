@@ -3,6 +3,7 @@ title: 蟲洞科技GPM - Unverified Password Change
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 蟲洞科技GPM
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 快普M6 GetPositionOfStaff存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 快普M6
 published: '2025-09-01'
 poc: Public

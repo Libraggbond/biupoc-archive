@@ -3,6 +3,7 @@ title: 'linux-legacy-services-enabled: DoS Vulnerable Service Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: linux-legacy-services-enabled
 published: '2025-08-01'
 poc: Public

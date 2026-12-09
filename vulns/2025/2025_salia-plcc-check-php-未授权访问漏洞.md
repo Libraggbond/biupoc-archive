@@ -3,6 +3,7 @@ title: Salia PLCC /check.php 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 信息泄露,未授权访问
+vendor: ''
 product: Salia
 published: '2025-06-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友NC及NC Cloud系统 /uapws/service/nc.itf.bap.service.IBapIOService
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2025-12-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'cloudfront-logging-disabled: Cloudfront Logging Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Cloudfront
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 海康威视综合安全管理平台files任意文件读取漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: 海康威视
 product: 海康威视综合安全管理平台
 published: '2024-03-07'
 poc: Not yet public

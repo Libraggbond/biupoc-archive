@@ -3,6 +3,7 @@ title: 智邦国际ERP /SYSN/json/pcclient/GetAllPrintTemplate.ashx SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 智邦国际ERP
 published: '2026-06-05'
 poc: Not yet public

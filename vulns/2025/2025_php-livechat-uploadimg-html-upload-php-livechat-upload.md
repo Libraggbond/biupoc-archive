@@ -3,6 +3,7 @@ title: 'php-livechat-uploadimg-html-upload: PHP LiveChat Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PHP LiveChat
 published: '2025-09-01'
 poc: Not yet public

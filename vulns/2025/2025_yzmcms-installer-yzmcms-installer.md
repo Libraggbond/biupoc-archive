@@ -3,6 +3,7 @@ title: 'yzmcms-installer: YzmCMS - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: yzmcms
 product: yzmcms installer
 published: '2025-08-01'
 poc: Public

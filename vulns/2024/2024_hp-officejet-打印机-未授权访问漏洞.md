@@ -3,6 +3,7 @@ title: HP OfficeJet 打印机 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: HP OfficeJet
 published: '2024-10-14'
 poc: Not yet public

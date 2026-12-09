@@ -3,6 +3,7 @@ title: 新中大ERP企业管理软件 /filesrv/NGInterface/Index SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入,盲注
+vendor: ''
 product: 新中大ERP企业管理软件
 published: '2025-11-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Naviwebs Navigate CMS 认证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: Naviwebs
 published: '2024-05-31'
 poc: Not yet public

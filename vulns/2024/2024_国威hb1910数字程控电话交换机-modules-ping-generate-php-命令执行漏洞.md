@@ -3,6 +3,7 @@ title: 国威HB1910数字程控电话交换机 /modules/ping/generate.php 命令
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 国威HB1910数字程控电话交换机
 published: '2024-12-20'
 poc: Not yet public

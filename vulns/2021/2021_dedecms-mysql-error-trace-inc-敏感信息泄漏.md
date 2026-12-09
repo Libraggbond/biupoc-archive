@@ -3,6 +3,7 @@ title: DedeCms mysql_error_trace.inc-敏感信息泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: dedecms
 product: DedeCMS
 published: '2021-01-19'
 poc: Not yet public

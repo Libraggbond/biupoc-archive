@@ -3,6 +3,7 @@ title: 'cloudfront-csp-bypass: Content-Security-Policy Bypass - CloudFront'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: cloudfront
 published: '2025-08-01'
 poc: Public

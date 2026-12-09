@@ -3,6 +3,7 @@ title: 灵当CRM auth_info 敏感信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 灵当
 product: 灵当CRM
 published: '2024-09-04'
 poc: Not yet public

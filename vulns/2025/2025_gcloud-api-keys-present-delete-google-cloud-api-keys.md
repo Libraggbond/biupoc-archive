@@ -3,6 +3,7 @@ title: 'gcloud-api-keys-present: Delete Google Cloud API Keys'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud-api-keys-present
 published: '2025-08-01'
 poc: Public

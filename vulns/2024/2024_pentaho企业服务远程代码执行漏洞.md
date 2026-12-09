@@ -3,6 +3,7 @@ title: Pentaho企业服务远程代码执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Pentaho
 published: '2024-02-07'
 poc: Not yet public

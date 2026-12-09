@@ -3,6 +3,7 @@ title: 'yonyou-u8-datacache-disclosure: 用友u8-crm存在信息泄露漏洞'
 cve: ''
 severity: 中危
 type: ''
+vendor: 用友
 product: 用友u8-crm
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'copyparty-xss: Copyparty v1.8.6 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Copyparty v1.8.6
 published: '2025-08-01'
 poc: Public

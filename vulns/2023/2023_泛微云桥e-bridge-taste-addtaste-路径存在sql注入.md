@@ -3,6 +3,7 @@ title: 泛微云桥e-Bridge /taste/addTaste 路径存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微云桥
 published: '2023-07-18'
 poc: Not yet public

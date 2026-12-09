@@ -3,6 +3,7 @@ title: 'xxljob-executor-unauth: XXL-JOB executor - Unauthorized Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: xuxueli
 product: XXL-JOB
 published: '2025-08-01'
 poc: Public

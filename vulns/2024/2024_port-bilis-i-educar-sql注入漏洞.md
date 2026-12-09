@@ -3,6 +3,7 @@ title: Portábilis i-Educar SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Portábilis i-Educar
 published: '2024-11-09'
 poc: Not yet public

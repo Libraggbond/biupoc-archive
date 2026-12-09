@@ -3,6 +3,7 @@ title: 云优cms开源城市分站管理系统1.1.5前台-获得Shell
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 云优cms
 published: '2021-01-19'
 poc: Not yet public

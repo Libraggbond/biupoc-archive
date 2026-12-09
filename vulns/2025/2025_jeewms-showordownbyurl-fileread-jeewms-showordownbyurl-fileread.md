@@ -3,6 +3,7 @@ title: 'jeewms-showordownbyurl-fileread: Jeewms Showordownbyurl fileread'
 cve: ''
 severity: 高危
 type: ''
+vendor: jeewms
 product: Jeewms
 published: '2025-08-01'
 poc: Public

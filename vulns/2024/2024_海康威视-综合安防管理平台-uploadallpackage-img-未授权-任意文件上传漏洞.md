@@ -3,6 +3,7 @@ title: 海康威视 综合安防管理平台 uploadAllPackage/img 未授权 任�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 海康威视
 product: 海康威视 综合安防管理平台
 published: '2024-08-05'
 poc: Not yet public

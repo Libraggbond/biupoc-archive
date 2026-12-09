@@ -3,6 +3,7 @@ title: 鸿宇-商城前台 user.php 任意命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 鸿宇商城
 published: '2021-12-07'
 poc: Not yet public

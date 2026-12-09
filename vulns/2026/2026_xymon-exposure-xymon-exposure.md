@@ -3,6 +3,7 @@ title: 'xymon-exposure: Xymon - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: xymon exposure
 published: '2026-01-24'
 poc: Public

@@ -3,6 +3,7 @@ title: Check Point SSL VPN On-Demand应用程序远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: ssl
 published: '2011-10-05'
 poc: Not yet public

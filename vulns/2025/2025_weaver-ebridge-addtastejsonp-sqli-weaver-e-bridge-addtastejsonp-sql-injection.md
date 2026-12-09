@@ -3,6 +3,7 @@ title: 'weaver-ebridge-addTasteJsonp-sqli: Weaver e-Bridge addTasteJsonp SQL Inj
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: weaver-ebridge
 published: '2025-08-01'
 poc: Public

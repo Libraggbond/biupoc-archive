@@ -3,6 +3,7 @@ title: 紫光电子档案管理系统 System/WorkFlow/download.html 文件读取
 cve: ''
 severity: 高危
 type: 文件读取,HW-2025
+vendor: 紫光
 product: 紫光电子档案管理系统
 published: '2025-07-07'
 poc: Public

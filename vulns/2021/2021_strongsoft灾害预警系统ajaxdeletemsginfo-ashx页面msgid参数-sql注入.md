@@ -3,6 +3,7 @@ title: Strongsoft灾害预警系统AjaxDeleteMsgInfo.ashx页面msgid参数-SQL�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Strongsoft
 published: '2021-01-19'
 poc: Not yet public

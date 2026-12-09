@@ -3,6 +3,7 @@ title: 'ioffice-oa-iofileexport-read-file: 红帆OA ioFileExport.aspx 任意文�
 cve: ''
 severity: 高危
 type: ''
+vendor: 红帆
 product: ioffice-oa-iofileexport-read-file
 published: '2025-08-01'
 poc: Public

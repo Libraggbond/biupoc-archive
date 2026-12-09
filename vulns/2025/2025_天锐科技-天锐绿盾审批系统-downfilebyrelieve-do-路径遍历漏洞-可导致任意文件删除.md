@@ -3,6 +3,7 @@ title: 天锐科技 天锐绿盾审批系统 downFileByRelieve.do 路径遍历�
 cve: ''
 severity: 高危
 type: ''
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-12-18'
 poc: Not yet public

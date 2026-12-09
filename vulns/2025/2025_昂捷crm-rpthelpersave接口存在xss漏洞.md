@@ -3,6 +3,7 @@ title: 昂捷CRM RptHelperSave接口存在XSS漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: 昂捷CRM
 published: '2025-08-14'
 poc: Not yet public

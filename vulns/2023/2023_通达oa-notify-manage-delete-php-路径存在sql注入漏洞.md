@@ -3,6 +3,7 @@ title: 通达OA /notify/manage/delete.php 路径存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2023-12-09'
 poc: Not yet public

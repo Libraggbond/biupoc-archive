@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 /trwfe/login.jsp/.%2e/file/addUpFile.do 文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-11-21'
 poc: Not yet public

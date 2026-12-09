@@ -3,6 +3,7 @@ title: 'ecshop-sqli: ECShop 2.x/3.x - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: shopex
 product: ECShop
 published: '2025-08-01'
 poc: Public

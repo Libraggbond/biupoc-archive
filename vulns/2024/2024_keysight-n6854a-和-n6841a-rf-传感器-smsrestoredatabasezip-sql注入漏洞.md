@@ -3,6 +3,7 @@ title: KeySight N6854A 和 N6841A RF 传感器 smsRestoreDatabaseZip SQL注入�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: KeySight N6854A和N6841A RF传感器
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 广州拓波软件科技有限公司 TurboMail 邮件系统 outImg文件�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: TurboMail
 published: '2024-04-07'
 poc: Not yet public

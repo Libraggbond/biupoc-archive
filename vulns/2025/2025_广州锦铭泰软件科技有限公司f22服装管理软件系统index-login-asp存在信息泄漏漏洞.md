@@ -3,6 +3,7 @@ title: 广州锦铭泰软件科技有限公司F22服装管理软件系统index_l
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: F22服装管理软件系统
 published: '2025-02-19'
 poc: Not yet public

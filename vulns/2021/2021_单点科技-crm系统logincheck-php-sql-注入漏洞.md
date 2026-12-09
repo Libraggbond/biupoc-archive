@@ -3,6 +3,7 @@ title: 单点科技-CRM系统logincheck.php sql 注入漏洞
 cve: ''
 severity: 高危
 type: sql注入
+vendor: ''
 product: 单点科技CRM系统
 published: '2021-11-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 明源云-ERP sso/login.aspx 身份认证绕过漏洞
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: 明源云
 product: 明源云ERP
 published: '2025-07-03 18:27:47'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 英飞达影像存档与通讯系统 WebJobUpload 任意文件上传漏�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: WebJobUpload
 published: '2024-05-23'
 poc: Not yet public

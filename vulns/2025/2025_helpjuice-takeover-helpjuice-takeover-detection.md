@@ -3,6 +3,7 @@ title: 'helpjuice-takeover: helpjuice takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: helpjuice
 published: '2025-08-01'
 poc: Public

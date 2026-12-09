@@ -3,6 +3,7 @@ title: 'nsq-admin-panel-unauth: nsqadmin 未授权访问漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: nsqadmin
 published: '2025-08-01'
 poc: Public

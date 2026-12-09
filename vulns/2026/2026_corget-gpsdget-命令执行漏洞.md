@@ -3,6 +3,7 @@ title: Corget GpsDget / 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: ''
 published: '2026-08-31'
 poc: Not yet public

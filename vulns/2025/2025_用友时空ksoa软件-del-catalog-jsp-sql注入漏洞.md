@@ -3,6 +3,7 @@ title: 用友时空KSOA软件 del_catalog.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友时空KSOA软件
 published: '2025-08-14 16:00:42'
 poc: Not yet public

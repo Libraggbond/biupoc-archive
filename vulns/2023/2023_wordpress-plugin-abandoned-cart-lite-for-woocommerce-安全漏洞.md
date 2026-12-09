@@ -3,6 +3,7 @@ title: WordPress Plugin Abandoned Cart Lite for WooCommerce 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: wordpress
 product: abandoned_cart_lite_for_woocommerce
 published: '2023-06-08'
 poc: Not yet public

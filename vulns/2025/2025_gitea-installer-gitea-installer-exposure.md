@@ -3,6 +3,7 @@ title: 'gitea-installer: Gitea Installer Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: gitea
 product: Gitea Installer
 published: '2025-08-01'
 poc: Public

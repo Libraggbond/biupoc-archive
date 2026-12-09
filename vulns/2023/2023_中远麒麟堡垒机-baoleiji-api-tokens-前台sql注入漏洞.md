@@ -3,6 +3,7 @@ title: 中远麒麟堡垒机 /baoleiji/api/tokens 前台SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 中远麒麟
 published: '2023-08-16'
 poc: Not yet public

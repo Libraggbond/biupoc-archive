@@ -3,6 +3,7 @@ title: WebSCADA多个产品cgi-bin/read.cgi远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: WebSCADA
 published: '2011-02-15'
 poc: Not yet public

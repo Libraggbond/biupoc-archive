@@ -3,6 +3,7 @@ title: SolarWinds Access Rights Manager 需授权 反序列化漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: SolarWinds Access Rights Manager
 published: '2024-09-18'
 poc: Not yet public

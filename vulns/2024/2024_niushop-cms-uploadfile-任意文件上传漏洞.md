@@ -3,6 +3,7 @@ title: Niushop CMS UploadFile 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: SHOP++
 published: '2024-03-07'
 poc: Not yet public

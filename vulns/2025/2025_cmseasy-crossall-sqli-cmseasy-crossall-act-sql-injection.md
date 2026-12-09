@@ -3,6 +3,7 @@ title: 'cmseasy-crossall-sqli: CmsEasy crossall_act - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: cmseasy
 product: CmsEasy crossall_act
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'wapples-firewall-lfi: Wapples Web Application Firewall - Local File Incl
 cve: ''
 severity: 高危
 type: ''
+vendor: pentasecurity
 product: Wapples Web Application Firewall
 published: '2025-08-01'
 poc: Public

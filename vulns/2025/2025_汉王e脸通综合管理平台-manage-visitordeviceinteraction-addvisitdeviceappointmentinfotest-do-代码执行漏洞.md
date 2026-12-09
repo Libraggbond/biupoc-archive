@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 /manage/visitorDeviceInteraction/addVisit
 cve: ''
 severity: 严重
 type: 代码执行,AI,HW-2025
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-07-08'
 poc: Not yet public

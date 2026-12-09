@@ -3,6 +3,7 @@ title: Rconfig configcompare.crud.php 服务端请求伪造漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: rconfig
 product: rConfig
 published: '2024-04-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 维盟（WayOS）智能路由管理系统存在xss漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: ''
 product: 维盟WayOS智能路由管理系统
 published: '2024-08-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: FreeSWITCH 1.10.1 - 命令执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: FreeSWITCH 1.10.1
 published: '2024-03-29'
 poc: Not yet public

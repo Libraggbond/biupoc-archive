@@ -3,6 +3,7 @@ title: 武汉地大信息工程股份有限公司基础信息平台GetImg 接口
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 武汉地大信息工程股份有限公司基础信息平台
 published: '2024-09-19'
 poc: Not yet public

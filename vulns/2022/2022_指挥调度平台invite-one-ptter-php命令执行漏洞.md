@@ -3,6 +3,7 @@ title: 指挥调度平台invite_one_ptter.php命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 指挥调度平台
 published: '2022-03-15'
 poc: Not yet public

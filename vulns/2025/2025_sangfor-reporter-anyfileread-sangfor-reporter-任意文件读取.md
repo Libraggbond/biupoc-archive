@@ -3,6 +3,7 @@ title: 'sangfor-reporter-anyfileread: Sangfor reporter 任意文件读取'
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: Sangfor reporter
 published: '2025-09-01'
 poc: Not yet public

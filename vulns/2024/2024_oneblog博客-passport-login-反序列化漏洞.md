@@ -3,6 +3,7 @@ title: OneBlog博客 /passport/login 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: OneBlog
 published: '2024-04-18'
 poc: Not yet public

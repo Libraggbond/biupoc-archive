@@ -3,6 +3,7 @@ title: 网康NS-ASG应用安全网关 authrp.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 网康
 product: 网康NS ASG应用安全网关
 published: '2024-11-15'
 poc: Not yet public

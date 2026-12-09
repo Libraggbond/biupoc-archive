@@ -3,6 +3,7 @@ title: 'e-cology-workflowcentertreedata-sqli: 泛微OA E-Cology WorkflowCenterTr
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA E-Cology WorkflowCenterTreeData
 published: '2025-08-01'
 poc: Public

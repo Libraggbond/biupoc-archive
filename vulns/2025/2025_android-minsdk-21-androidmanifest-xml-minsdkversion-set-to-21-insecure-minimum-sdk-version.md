@@ -3,6 +3,7 @@ title: 'android-minsdk-21: AndroidManifest.xml minSdkVersion Set to 21 (Insecure
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Android
 published: '2025-08-01'
 poc: Public

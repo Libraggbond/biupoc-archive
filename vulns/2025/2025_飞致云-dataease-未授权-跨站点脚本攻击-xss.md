@@ -3,6 +3,7 @@ title: 飞致云 Dataease 未授权 跨站点脚本攻击(XSS)
 cve: ''
 severity: 高危
 type: ''
+vendor: dataease
 product: 飞致云Dataease
 published: '2025-10-17'
 poc: Not yet public

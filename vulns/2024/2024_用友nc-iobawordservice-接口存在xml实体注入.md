@@ -3,6 +3,7 @@ title: 用友NC IObaWordService 接口存在XML实体注入
 cve: ''
 severity: 高危
 type: XXE
+vendor: 用友
 product: 用友NC
 published: '2024-03-27'
 poc: Not yet public

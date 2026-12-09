@@ -3,6 +3,7 @@ title: 桓基科技HGiga OAKlouds - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 桓基科技HGiga OAKlouds
 published: ''
 poc: Not yet public

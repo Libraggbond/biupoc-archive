@@ -3,6 +3,7 @@ title: 繹宇數位科技 MailHunter Ultimate電子郵件行銷追蹤分析系�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 繹宇數位科技MailHunter Ultimate電子郵件行銷追蹤分析系統
 published: ''
 poc: Not yet public

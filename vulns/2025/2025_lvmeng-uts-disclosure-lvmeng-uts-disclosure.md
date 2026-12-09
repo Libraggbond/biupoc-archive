@@ -3,6 +3,7 @@ title: 'lvmeng-uts-disclosure: Lvmeng - UTS Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Lvmeng
 published: '2025-08-01'
 poc: Public

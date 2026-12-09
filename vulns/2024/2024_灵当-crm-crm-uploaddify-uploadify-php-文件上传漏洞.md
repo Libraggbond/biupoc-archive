@@ -3,6 +3,7 @@ title: 灵当 CRM /crm/uploaddify/uploadify.php 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 灵当
 product: 灵当CRM
 published: '2024-12-13'
 poc: Not yet public

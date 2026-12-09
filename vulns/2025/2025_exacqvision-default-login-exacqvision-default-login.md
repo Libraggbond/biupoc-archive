@@ -3,6 +3,7 @@ title: 'exacqvision-default-login: ExacqVision Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ExacqVision
 published: '2025-08-01'
 poc: Public

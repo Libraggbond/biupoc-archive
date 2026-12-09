@@ -3,6 +3,7 @@ title: Sup Attachment Filenames 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: Sup Attachment Filenames
 published: '2013-12-08'
 poc: Not yet public

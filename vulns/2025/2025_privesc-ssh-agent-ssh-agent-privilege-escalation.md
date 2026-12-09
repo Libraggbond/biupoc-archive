@@ -3,6 +3,7 @@ title: 'privesc-ssh-agent: ssh-agent - Privilege Escalation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ssh-agent
 published: '2025-08-01'
 poc: Public

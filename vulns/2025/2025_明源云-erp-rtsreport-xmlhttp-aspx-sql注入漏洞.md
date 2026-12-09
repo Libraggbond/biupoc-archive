@@ -3,6 +3,7 @@ title: 明源云-ERP RtsReport_XmlHttp.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 明源云
 product: 明源云ERP
 published: '2025-08-06 11:12:05'
 poc: Public

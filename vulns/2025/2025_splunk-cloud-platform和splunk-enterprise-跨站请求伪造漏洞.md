@@ -3,6 +3,7 @@ title: Splunk Cloud Platform和Splunk Enterprise 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: splunk
 product: Splunk
 published: '2025-03-30'
 poc: Not yet public

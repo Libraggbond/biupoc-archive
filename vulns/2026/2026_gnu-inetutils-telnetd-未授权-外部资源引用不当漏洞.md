@@ -3,6 +3,7 @@ title: GNU Inetutils Telnetd 未授权 外部资源引用不当漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: GNU Inetutils Telnetd
 published: '2026-03-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-cf7-data-source-fpd: WordPress Data Source for Contact Form 7 - Full 
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Data Source for Contact Form 7
 published: '2026-01-24'
 poc: Public

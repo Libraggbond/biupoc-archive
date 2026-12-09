@@ -3,6 +3,7 @@ title: D-Link Go-RT-AC750 /hedwig.cgi 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: dlink
 product: D-Link
 published: '2024-06-14'
 poc: Not yet public

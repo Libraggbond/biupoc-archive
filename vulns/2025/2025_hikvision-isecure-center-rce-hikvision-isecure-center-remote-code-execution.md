@@ -3,6 +3,7 @@ title: 'hikvision-isecure-center-rce: HIKVISION iSecure Center - Remote Code Exe
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: HIKVISION iSecure Center
 published: '2025-08-01'
 poc: Public

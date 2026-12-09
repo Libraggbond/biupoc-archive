@@ -3,6 +3,7 @@ title: 智互联WMS getsyspdaversionlistbyparams SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智互联WMS
 published: '2025-10-14'
 poc: Public

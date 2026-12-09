@@ -3,6 +3,7 @@ title: D-Link DIR-825 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: dlink
 product: D-Link
 published: '2024-02-22'
 poc: Not yet public

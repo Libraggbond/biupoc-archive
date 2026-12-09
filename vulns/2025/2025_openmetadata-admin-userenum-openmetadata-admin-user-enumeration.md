@@ -3,6 +3,7 @@ title: 'openmetadata-admin-userenum: OpenMetadata - Admin User Enumeration'
 cve: ''
 severity: 中危
 type: ''
+vendor: open-metadata
 product: OpenMetadata
 published: '2025-08-01'
 poc: Public

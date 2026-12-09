@@ -3,6 +3,7 @@ title: 'vesystem-upload-file: 和信云桌面未授权任意文件上传'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 和信云桌面
 published: '2025-08-01'
 poc: Public

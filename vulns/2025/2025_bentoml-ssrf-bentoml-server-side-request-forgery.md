@@ -3,6 +3,7 @@ title: 'bentoml-ssrf: Bentoml - Server Side Request Forgery'
 cve: ''
 severity: 高危
 type: ''
+vendor: bentoml
 product: Bentoml
 published: '2025-11-07'
 poc: Public

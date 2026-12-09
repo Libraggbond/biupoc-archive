@@ -3,6 +3,7 @@ title: 'ms-front-page-misconfig: Microsoft FrontPage Configuration - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: microsoft
 product: Microsoft FrontPage Configuration
 published: '2025-08-01'
 poc: Public

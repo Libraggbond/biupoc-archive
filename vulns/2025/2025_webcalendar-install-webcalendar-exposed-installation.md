@@ -3,6 +3,7 @@ title: 'webcalendar-install: WebCalendar Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: k5n
 product: WebCalendar
 published: '2025-08-01'
 poc: Public

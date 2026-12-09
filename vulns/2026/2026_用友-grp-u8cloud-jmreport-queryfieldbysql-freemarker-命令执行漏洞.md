@@ -3,6 +3,7 @@ title: 用友 GRP-U8Cloud /jmreport/queryFieldBySql Freemarker 命令执行漏�
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 用友
 product: 用友GRP-U8Cloud
 published: '2026-07-20'
 poc: Not yet public

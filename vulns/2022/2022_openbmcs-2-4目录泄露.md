@@ -3,6 +3,7 @@ title: OpenBMCS 2.4目录泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: OpenBMCS
 published: '2022-02-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jsdelivr-csp-bypass: Content-Security-Policy Bypass - jsDelivr'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: jsdelivr
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'thinkcmf-lfi: ThinkCMF - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ThinkCMF
 published: '2025-08-01'
 poc: Public

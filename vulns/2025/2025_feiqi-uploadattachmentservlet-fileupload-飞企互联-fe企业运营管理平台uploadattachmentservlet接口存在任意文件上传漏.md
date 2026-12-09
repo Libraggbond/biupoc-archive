@@ -3,6 +3,7 @@ title: 'feiqi-uploadattachmentservlet-fileupload: 飞企互联-FE企业运营管
 cve: ''
 severity: 高危
 type: ''
+vendor: 飞企互联
 product: feiqi-uploadattachmentservlet-fileupload
 published: '2025-08-01'
 poc: Public

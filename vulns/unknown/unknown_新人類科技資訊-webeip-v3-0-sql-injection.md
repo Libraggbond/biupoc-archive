@@ -3,6 +3,7 @@ title: 新人類科技資訊 WebEIP v3.0 - SQL injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 新人類科技資訊WebEIP v3.0
 published: ''
 poc: Not yet public

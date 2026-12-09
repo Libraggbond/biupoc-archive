@@ -3,6 +3,7 @@ title: 'gcloud-vpc-network-changes-monitoring-not-enabled: Enable VPC Network Ch
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud vpc network changes monitoring not enabled
 published: '2025-08-01'
 poc: Public

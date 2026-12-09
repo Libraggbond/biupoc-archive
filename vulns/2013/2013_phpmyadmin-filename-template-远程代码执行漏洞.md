@@ -3,6 +3,7 @@ title: phpMyAdmin ‘filename_template’远程代码执行漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: php
 product: PHP
 published: '2013-04-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress Plugin Duplicator 未经身份验证的信息泄露漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-22'
 poc: Not yet public

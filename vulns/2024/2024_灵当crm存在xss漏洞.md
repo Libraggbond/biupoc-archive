@@ -3,6 +3,7 @@ title: 灵当CRM存在xss漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: 灵当
 product: 灵当CRM
 published: '2024-01-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'postgres-history-exposure: PostgreSQL History - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: postgresql
 product: postgres history exposure
 published: '2026-01-16'
 poc: Public

@@ -3,6 +3,7 @@ title: Nette 框架未授权远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Nette框架
 published: '2020-10-02'
 poc: Not yet public

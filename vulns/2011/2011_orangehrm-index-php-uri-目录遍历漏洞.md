@@ -3,6 +3,7 @@ title: OrangeHRM index.php 'uri'目录遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: OrangeHRM
 published: '2011-04-27'
 poc: Not yet public

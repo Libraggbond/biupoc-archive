@@ -3,6 +3,7 @@ title: 金和OA portalwb-con-template-viewcontemplate 远程命令执行
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 金和
 product: 金和OA
 published: '2024-03-13'
 poc: Public

@@ -3,6 +3,7 @@ title: DataHub /logIn 默认口令漏洞
 cve: ''
 severity: 中危
 type: 默认口令
+vendor: ''
 product: DataHub
 published: '2025-10-10'
 poc: Not yet public

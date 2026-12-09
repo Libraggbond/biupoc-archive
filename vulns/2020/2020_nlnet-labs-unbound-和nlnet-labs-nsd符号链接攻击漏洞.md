@@ -3,6 +3,7 @@ title: NLnet Labs Unbound 和NLnet Labs NSD符号链接攻击漏洞
 cve: ''
 severity: 高危
 type: 后置链接
+vendor: ''
 product: unbound
 published: '2020-12-08'
 poc: Not yet public

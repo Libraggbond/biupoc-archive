@@ -3,6 +3,7 @@ title: 'shiro-detect: Shiro Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: shiro detect
 published: '2025-08-01'
 poc: Public

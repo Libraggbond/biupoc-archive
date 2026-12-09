@@ -3,6 +3,7 @@ title: 'atlassian-bitbucket-loginbypass: Atlassian Bitbucket 登录绕过漏洞'
 cve: ''
 severity: 中危
 type: ''
+vendor: atlassian
 product: Atlassian Bitbucket
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'xxl-job-default-token-bypass-rce: XXL-JOB 默认 accessToken 身份绕�
 cve: ''
 severity: 高危
 type: ''
+vendor: xuxueli
 product: XXL-JOB
 published: '2025-08-01'
 poc: Public

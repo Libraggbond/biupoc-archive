@@ -3,6 +3,7 @@ title: Rocket Servergraph管理中心userRequest和tsmRequest参数命令执行�
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: Rocket Servergraph
 published: '2024-06-21'
 poc: Not yet public

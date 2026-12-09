@@ -3,6 +3,7 @@ title: Joomla! ‘media.php’任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: joomla
 product: Joomla
 published: '2013-10-09'
 poc: Not yet public

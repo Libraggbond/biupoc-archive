@@ -3,6 +3,7 @@ title: Collectric CMU电子设备控制器-硬编码登录信息
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: Collectric CMU
 published: '2021-01-19'
 poc: Not yet public

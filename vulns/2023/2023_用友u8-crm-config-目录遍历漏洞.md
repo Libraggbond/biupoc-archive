@@ -3,6 +3,7 @@ title: 用友U8+ CRM /config/ 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 用友
 product: U8+ CRM
 published: '2023-10-11'
 poc: Not yet public

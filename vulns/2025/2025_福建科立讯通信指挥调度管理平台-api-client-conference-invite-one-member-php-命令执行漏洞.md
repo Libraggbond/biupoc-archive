@@ -3,6 +3,7 @@ title: 福建科立讯通信指挥调度管理平台 /api/client/conference/invi
 cve: ''
 severity: 高危
 type: AI,命令执行
+vendor: ''
 product: 福建科立讯通信指挥调度管理平台
 published: '2025-04-03'
 poc: Not yet public

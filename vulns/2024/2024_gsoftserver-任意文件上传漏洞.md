@@ -3,6 +3,7 @@ title: gsoftserver 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: gsoftserver
 published: '2024-03-12'
 poc: Not yet public

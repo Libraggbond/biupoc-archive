@@ -3,6 +3,7 @@ title: 'unauthenticated-prtg: PRTG Traffic Grapher - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PRTG Traffic Grapher
 published: '2025-08-01'
 poc: Public

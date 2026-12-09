@@ -3,6 +3,7 @@ title: 'symfony-conflicting-misconfig: Symfony Conflicting Headers - Information
 cve: ''
 severity: 中危
 type: ''
+vendor: sensiolabs
 product: symfony
 published: '2025-08-01'
 poc: Public

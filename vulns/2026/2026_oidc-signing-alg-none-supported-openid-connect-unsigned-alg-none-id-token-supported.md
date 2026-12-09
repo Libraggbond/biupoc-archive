@@ -3,6 +3,7 @@ title: 'oidc-signing-alg-none-supported: OpenID Connect - Unsigned (alg none) ID
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ''
 published: '2026-09-23'
 poc: Public

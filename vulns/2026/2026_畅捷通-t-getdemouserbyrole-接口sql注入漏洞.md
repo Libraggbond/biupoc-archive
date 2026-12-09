@@ -3,6 +3,7 @@ title: 畅捷通 T+ GetDemoUserByRole 接口SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-10-26'
 poc: Not yet public

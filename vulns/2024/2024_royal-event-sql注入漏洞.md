@@ -3,6 +3,7 @@ title: Royal Event SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: event_management_system_project
 product: Royal Event
 published: '2024-07-18'
 poc: Not yet public

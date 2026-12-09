@@ -3,6 +3,7 @@ title: 禅道项目管理系统 /block-main.html 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 禅道
 product: 禅道项目管理系统
 published: '2023-03-24'
 poc: Not yet public

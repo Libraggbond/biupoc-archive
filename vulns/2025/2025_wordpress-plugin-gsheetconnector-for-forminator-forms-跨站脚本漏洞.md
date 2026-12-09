@@ -3,6 +3,7 @@ title: WordPress plugin GSheetConnector for Forminator Forms 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: wordpress
 product: GSheetConnector for Forminator Forms
 published: '2025-01-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'microsoft-api-csp-bypass: Content-Security-Policy Bypass - Microsoft API
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Microsoft API
 published: '2025-08-01'
 poc: Public

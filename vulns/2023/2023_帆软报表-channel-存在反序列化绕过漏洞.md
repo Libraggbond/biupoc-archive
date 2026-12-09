@@ -3,6 +3,7 @@ title: 帆软报表 /channel 存在反序列化绕过漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2023-08-09'
 poc: Not yet public

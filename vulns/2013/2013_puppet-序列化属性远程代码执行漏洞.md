@@ -3,6 +3,7 @@ title: Puppet 序列化属性远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Puppet
 published: '2013-03-21'
 poc: Not yet public

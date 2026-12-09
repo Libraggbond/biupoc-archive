@@ -3,6 +3,7 @@ title: 'file-enable-ssh-privilege-separation: Enable Privilege Separation in SSH
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: file
 published: '2025-08-01'
 poc: Public

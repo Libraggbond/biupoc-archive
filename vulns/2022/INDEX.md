@@ -2055,12 +2055,12 @@
 | 2026-04-09 | CVE-2022-41678 | [CVE-2022-41678: Apache ActiveMQ < 5.16.5/5.17.3 - Remote Code Execution](CVE-2022-41678_apache-activemq-5-16-5-5-17-3-remote-code-execution.md) | 高危 | - | Apache ActiveMQ | ✅ |
 | 2026-06-17 | CVE-2022-44727 | [CVE-2022-44727: PrestaShop lgcookieslaw - SQL Injection](CVE-2022-44727_prestashop-lgcookieslaw-sql-injection.md) | 高危 | - | PrestaShop | ✅ |
 | 2026-08-21 | CVE-2022-1281 | [CVE-2022-1281: Photo Gallery WordPress v1.6.3 - SQL Injection](CVE-2022-1281_photo-gallery-wordpress-v1-6-3-sql-injection.md) | 高危 | - | Photo Gallery WordPress | ✅ |
-| 2026-09-01 | CVE-2022-39258 | [CVE-2022-39258: Mailcow Dockerized Swagger UI - Cross-Site Scripting](CVE-2022-39258_mailcow-dockerized-swagger-ui-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-10-08 | CVE-2022-27925 | [CVE-2022-27925: Zimbra Collaboration Suite 8.8.15/9.0 - Zip Path Traversal](CVE-2022-27925_zimbra-collaboration-suite-8-8-15-9-0-zip-path-traversal.md) | 高危 | - | - | ✅ |
-| 2026-10-15 | CVE-2022-28108 | [CVE-2022-28108: Selenium Grid < 4.0.0-alpha-7 - Remote Code Execution](CVE-2022-28108_selenium-grid-4-0-0-alpha-7-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-13 | CVE-2022-30047 | [CVE-2022-30047: Mingsoft MCMS 5.2.7 - SQL Injection](CVE-2022-30047_mingsoft-mcms-5-2-7-sql-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | CVE-2022-0142 | [CVE-2022-0142: Visual Form Builder < 3.0.8 - Unauthenticated Entry Export (CSV Injection)](CVE-2022-0142_visual-form-builder-3-0-8-unauthenticated-entry-export-csv-injection.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2022-23221 | [CVE-2022-23221: H2 Database Console - JDBC URL Pre-Auth RCE](CVE-2022-23221_h2-database-console-jdbc-url-pre-auth-rce.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2022-51031 | [CVE-2022-51031: PMB - Reflected XSS](CVE-2022-51031_pmb-reflected-xss.md) | 中危 | - | - | ✅ |
-| 2026-12-04 | CVE-2022-4972 | [CVE-2022-4972: Download Monitor <= 4.7.51 - Unauthenticated Information Disclosure](CVE-2022-4972_download-monitor-4-7-51-unauthenticated-information-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-12-06 | CVE-2022-28005 | [CVE-2022-28005: 3CX Management Console - Local File Inclusion](CVE-2022-28005_3cx-management-console-local-file-inclusion.md) | 高危 | - | - | ✅ |
+| 2026-09-01 | CVE-2022-39258 | [CVE-2022-39258: Mailcow Dockerized Swagger UI - Cross-Site Scripting](CVE-2022-39258_mailcow-dockerized-swagger-ui-cross-site-scripting.md) | 中危 | - | mailcow-dockerized | ✅ |
+| 2026-10-08 | CVE-2022-27925 | [CVE-2022-27925: Zimbra Collaboration Suite 8.8.15/9.0 - Zip Path Traversal](CVE-2022-27925_zimbra-collaboration-suite-8-8-15-9-0-zip-path-traversal.md) | 高危 | - | zimbra_collaboration_suite | ✅ |
+| 2026-10-15 | CVE-2022-28108 | [CVE-2022-28108: Selenium Grid < 4.0.0-alpha-7 - Remote Code Execution](CVE-2022-28108_selenium-grid-4-0-0-alpha-7-remote-code-execution.md) | 高危 | - | selenium_grid | ✅ |
+| 2026-11-13 | CVE-2022-30047 | [CVE-2022-30047: Mingsoft MCMS 5.2.7 - SQL Injection](CVE-2022-30047_mingsoft-mcms-5-2-7-sql-injection.md) | 高危 | - | mcms | ✅ |
+| 2026-11-16 | CVE-2022-0142 | [CVE-2022-0142: Visual Form Builder < 3.0.8 - Unauthenticated Entry Export (CSV Injection)](CVE-2022-0142_visual-form-builder-3-0-8-unauthenticated-entry-export-csv-injection.md) | 高危 | - | visual_form_builder | ✅ |
+| 2026-11-29 | CVE-2022-23221 | [CVE-2022-23221: H2 Database Console - JDBC URL Pre-Auth RCE](CVE-2022-23221_h2-database-console-jdbc-url-pre-auth-rce.md) | 高危 | - | h2 | ✅ |
+| 2026-11-29 | CVE-2022-51031 | [CVE-2022-51031: PMB - Reflected XSS](CVE-2022-51031_pmb-reflected-xss.md) | 中危 | - | pmb | ✅ |
+| 2026-12-04 | CVE-2022-4972 | [CVE-2022-4972: Download Monitor <= 4.7.51 - Unauthenticated Information Disclosure](CVE-2022-4972_download-monitor-4-7-51-unauthenticated-information-disclosure.md) | 高危 | - | download_monitor | ✅ |
+| 2026-12-06 | CVE-2022-28005 | [CVE-2022-28005: 3CX Management Console - Local File Inclusion](CVE-2022-28005_3cx-management-console-local-file-inclusion.md) | 高危 | - | 3cx | ✅ |

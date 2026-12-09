@@ -3,6 +3,7 @@ title: 'dameng-detect: 达梦数据库'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: 达梦数据库
 published: '2025-08-01'
 poc: Public

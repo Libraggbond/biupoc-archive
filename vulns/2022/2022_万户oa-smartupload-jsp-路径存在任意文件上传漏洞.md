@@ -3,6 +3,7 @@ title: 万户OA /smartUpload.jsp 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 万户
 product: Wanplus OA
 published: '2022-04-26'
 poc: Not yet public

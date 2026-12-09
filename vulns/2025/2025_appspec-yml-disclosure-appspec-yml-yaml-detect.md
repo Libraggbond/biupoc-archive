@@ -3,6 +3,7 @@ title: 'appspec-yml-disclosure: Appspec YML/YAML - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Appspec YML/YAML
 published: '2025-08-01'
 poc: Public

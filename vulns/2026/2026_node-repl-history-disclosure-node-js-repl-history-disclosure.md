@@ -3,6 +3,7 @@ title: 'node-repl-history-disclosure: Node.js REPL History Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: nodejs
 product: Node.js
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 'grafana-default-login: Grafana Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: grafana
 product: Grafana
 published: '2025-08-01'
 poc: Public

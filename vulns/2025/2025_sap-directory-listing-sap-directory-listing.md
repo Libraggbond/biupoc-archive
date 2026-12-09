@@ -3,6 +3,7 @@ title: 'sap-directory-listing: SAP Directory Listing'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: sap directory listing
 published: '2025-08-01'
 poc: Public

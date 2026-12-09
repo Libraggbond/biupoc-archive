@@ -3,6 +3,7 @@ title: Netgear wnr2000v5 securityquestions.cgi-密码泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: netgear
 product: Netgear wnr2000v5
 published: '2021-01-19'
 poc: Not yet public

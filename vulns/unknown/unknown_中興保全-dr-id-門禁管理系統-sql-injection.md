@@ -3,6 +3,7 @@ title: 中興保全 Dr.ID 門禁管理系統 - SQL injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中興保全Dr.ID門禁管理系統
 published: ''
 poc: Not yet public

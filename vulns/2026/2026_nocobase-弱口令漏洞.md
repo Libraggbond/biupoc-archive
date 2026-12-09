@@ -3,6 +3,7 @@ title: NocoBase 弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: nocobase
 product: NocoBase
 published: '2026-04-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'redirect-pizza-takeover: Redirect.pizza Subdomain Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: redirect-pizza
 published: '2025-08-01'
 poc: Public

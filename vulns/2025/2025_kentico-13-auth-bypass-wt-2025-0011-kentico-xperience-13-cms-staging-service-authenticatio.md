@@ -3,6 +3,7 @@ title: 'kentico-13-auth-bypass-wt-2025-0011: Kentico Xperience 13 CMS - Staging 
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: Kentico Xperience 13 CMS
 published: '2025-08-01'
 poc: Not yet public

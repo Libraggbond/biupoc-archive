@@ -3,6 +3,7 @@ title: 悟空CRM 9.0-fastjson文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 悟空CRM
 published: '2024-08-15'
 poc: Not yet public

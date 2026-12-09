@@ -3,6 +3,7 @@ title: 红海云eHR系统 kgFile.mob 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 红海云
 product: 红海云eHR
 published: '2024-07-29'
 poc: Not yet public

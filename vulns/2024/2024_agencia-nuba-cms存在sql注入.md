@@ -3,6 +3,7 @@ title: Agencia NUBA CMS存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Agencia NUBA CMS
 published: '2024-03-11'
 poc: Not yet public

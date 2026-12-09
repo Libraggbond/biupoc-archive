@@ -3,6 +3,7 @@ title: 'gcloud-gke-default-service-account: GKE Clusters Using Default Service A
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-gke-default-service-account
 published: '2025-08-01'
 poc: Public

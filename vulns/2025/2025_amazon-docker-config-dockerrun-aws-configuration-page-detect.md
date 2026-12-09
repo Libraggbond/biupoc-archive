@@ -3,6 +3,7 @@ title: 'amazon-docker-config: Dockerrun AWS Configuration Page - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: amazon-docker
 published: '2025-08-01'
 poc: Public

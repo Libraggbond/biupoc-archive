@@ -3,6 +3,7 @@ title: Linux Linux Kernel UAF漏洞 可致本地权限提升
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: Linux
 published: '2024-06-07'
 poc: Not yet public

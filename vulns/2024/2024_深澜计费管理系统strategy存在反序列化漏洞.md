@@ -3,6 +3,7 @@ title: 深澜计费管理系统strategy存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 深澜计费管理系统
 published: '2024-07-30'
 poc: Not yet public

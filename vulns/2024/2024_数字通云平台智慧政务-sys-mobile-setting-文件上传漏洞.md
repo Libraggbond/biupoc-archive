@@ -3,6 +3,7 @@ title: 数字通云平台智慧政务 /sys/mobile/setting 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 数字通云平台
 published: '2024-11-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 迈普ISG1000系列网关 /export.php 路径存在未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 迈普ISG1000
 published: '2023-03-14'
 poc: Not yet public

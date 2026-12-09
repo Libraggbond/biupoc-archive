@@ -3,6 +3,7 @@ title: 蓝凌EIS /frm/frm_awake_define.aspx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 蓝凌
 product: 蓝凌EIS
 published: '2026-05-09'
 poc: Public

@@ -3,6 +3,7 @@ title: 'wp-adivaha-xss: WordPress Adivaha Travel Plugin 2.3 - Cross-Site Scripti
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Adivaha Travel Plugin
 published: '2025-08-01'
 poc: Public

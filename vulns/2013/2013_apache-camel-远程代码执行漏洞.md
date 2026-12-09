@@ -3,6 +3,7 @@ title: Apache Camel 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: apache
 product: Apache Camel
 published: '2013-10-05'
 poc: Not yet public

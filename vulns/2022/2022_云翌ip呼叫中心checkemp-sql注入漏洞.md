@@ -3,6 +3,7 @@ title: 云翌IP呼叫中心Checkemp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Checkemp
 published: '2022-03-21'
 poc: Not yet public

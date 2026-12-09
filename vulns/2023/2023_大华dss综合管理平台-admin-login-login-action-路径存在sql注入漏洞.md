@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 /admin/login_login.action 路径存在SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华DSS综合管理平台
 published: '2023-10-17'
 poc: Not yet public

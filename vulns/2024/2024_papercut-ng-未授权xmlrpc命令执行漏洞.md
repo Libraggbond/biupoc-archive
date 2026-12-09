@@ -3,6 +3,7 @@ title: PaperCut NG 未授权XMLRPC命令执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: papercut
 product: PaperCut NG
 published: '2024-02-07'
 poc: Not yet public

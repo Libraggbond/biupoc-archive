@@ -3,6 +3,7 @@ title: 用友 TurboCRM strresview SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友TurboCRM
 published: '2023-06-12'
 poc: Not yet public

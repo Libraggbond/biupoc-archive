@@ -3,6 +3,7 @@ title: 点晴MIS file_upload.aspx 文件上传命令执行漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 点晴MIS
 published: '2022-04-20'
 poc: Not yet public

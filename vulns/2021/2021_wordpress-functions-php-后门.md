@@ -3,6 +3,7 @@ title: Wordpress functions.php-后门
 cve: ''
 severity: 高危
 type: 后门
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

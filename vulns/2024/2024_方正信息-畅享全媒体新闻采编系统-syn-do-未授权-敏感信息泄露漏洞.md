@@ -3,6 +3,7 @@ title: 方正信息 畅享全媒体新闻采编系统 syn.do 未授权 敏感信
 cve: ''
 severity: 中危
 type: ''
+vendor: 方正
 product: 方正信息 畅享全媒体新闻采编系统
 published: '2024-08-20'
 poc: Not yet public

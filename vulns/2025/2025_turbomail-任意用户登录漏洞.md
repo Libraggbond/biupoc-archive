@@ -3,6 +3,7 @@ title: TurboMail 任意用户登录漏洞
 cve: ''
 severity: 高危
 type: 账户认证体系漏洞
+vendor: ''
 product: TurboMail
 published: '2025-07-03 11:45:22'
 poc: Not yet public

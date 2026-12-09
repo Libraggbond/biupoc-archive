@@ -3,6 +3,7 @@ title: Huawei HG532系列路由器远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 华为
 product: Huawei HG532系列路由器
 published: '2018-03-20'
 poc: Not yet public

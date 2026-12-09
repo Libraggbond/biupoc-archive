@@ -3,6 +3,7 @@ title: 美特CRM getFile存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 美特
 product: 美特CRM
 published: '2025-06-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 易宝OA /WebService/BasicService.asmx 文件 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 易宝
 product: 易宝OA
 published: '2024-04-19'
 poc: Not yet public

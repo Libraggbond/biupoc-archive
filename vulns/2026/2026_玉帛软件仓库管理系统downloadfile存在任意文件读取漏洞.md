@@ -3,6 +3,7 @@ title: 玉帛软件仓库管理系统DownloadFile存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: ''
 published: '2026-08-14'
 poc: Not yet public

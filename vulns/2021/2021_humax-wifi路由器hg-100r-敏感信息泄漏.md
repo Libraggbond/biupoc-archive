@@ -3,6 +3,7 @@ title: Humax_WiFi路由器HG-100R-敏感信息泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: Humax WiFi
 published: '2021-01-19'
 poc: Not yet public

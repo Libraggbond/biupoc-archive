@@ -3,6 +3,7 @@ title: Adobe Reader和Acrobat Libtiff TIFFFetchShortPair栈缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: adobe
 product: Reader
 published: '2024-02-29'
 poc: Not yet public

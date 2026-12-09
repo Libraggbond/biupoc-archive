@@ -3,6 +3,7 @@ title: 大华智能物联综合管理平台 GetClassValue 远程代码执行漏�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 大华
 product: 大华智能物联综合管理平台
 published: '2025-01-03'
 poc: Public

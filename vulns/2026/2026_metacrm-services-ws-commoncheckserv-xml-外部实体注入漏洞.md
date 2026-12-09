@@ -3,6 +3,7 @@ title: MetaCRM /services/ws commonCheckServ XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: ''
 product: MetaCRM
 published: '2026-02-25'
 poc: Public

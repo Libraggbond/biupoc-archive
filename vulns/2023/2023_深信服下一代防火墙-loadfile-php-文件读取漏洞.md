@@ -3,6 +3,7 @@ title: 深信服下一代防火墙 loadfile.php 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 深信服
 product: 深信服下一代防火墙
 published: '2023-10-07'
 poc: Not yet public

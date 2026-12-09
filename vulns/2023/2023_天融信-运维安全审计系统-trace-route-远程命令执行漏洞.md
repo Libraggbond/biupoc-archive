@@ -3,6 +3,7 @@ title: 天融信 运维安全审计系统 trace_route 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: 天融信
 product: 天融信运维安全审计系统
 published: '2023-10-23 16:27:03'
 poc: Not yet public

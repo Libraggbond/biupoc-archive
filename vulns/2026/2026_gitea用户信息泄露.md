@@ -3,6 +3,7 @@ title: Gitea用户信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: gitea
 product: Gitea
 published: '2026-05-19'
 poc: Not yet public

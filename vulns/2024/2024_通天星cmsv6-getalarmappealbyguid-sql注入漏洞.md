@@ -3,6 +3,7 @@ title: 通天星CMSV6 getAlarmAppealByGuid SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 通天星CMS V6
 published: '2024-08-29'
 poc: Not yet public

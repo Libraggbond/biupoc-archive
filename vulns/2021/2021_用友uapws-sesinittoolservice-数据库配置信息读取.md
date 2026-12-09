@@ -3,6 +3,7 @@ title: 用友uapws SESInitToolService-数据库配置信息读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 用友
 product: 用友UAP
 published: '2021-01-19'
 poc: Not yet public

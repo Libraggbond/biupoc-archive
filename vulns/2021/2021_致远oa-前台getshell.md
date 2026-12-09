@@ -3,6 +3,7 @@ title: 致远OA 前台getshell
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 致远
 product: 致远OA
 published: '2021-04-29'
 poc: Not yet public

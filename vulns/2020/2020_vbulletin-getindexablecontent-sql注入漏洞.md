@@ -3,6 +3,7 @@ title: vBulletin getIndexableContent SQL注入漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: vbulletin
 product: vBulletin
 published: '2020-05-08'
 poc: Not yet public

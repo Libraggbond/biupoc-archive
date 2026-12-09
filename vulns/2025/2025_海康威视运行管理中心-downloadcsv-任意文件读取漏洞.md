@@ -3,6 +3,7 @@ title: 海康威视运行管理中心 downloadCsv 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 海康威视
 product: 海康威视运行管理中心
 published: '2025-02-06'
 poc: Not yet public

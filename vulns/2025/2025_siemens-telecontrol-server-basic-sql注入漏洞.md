@@ -3,6 +3,7 @@ title: Siemens TeleControl Server Basic SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Siemens TeleControl Server Basic
 published: '2025-04-19'
 poc: Not yet public

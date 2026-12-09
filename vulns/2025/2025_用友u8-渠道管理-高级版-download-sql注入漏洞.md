@@ -3,6 +3,7 @@ title: 用友U8+渠道管理(高级版) download SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8+渠道管理
 published: '2025-07-28 16:24:02'
 poc: Not yet public

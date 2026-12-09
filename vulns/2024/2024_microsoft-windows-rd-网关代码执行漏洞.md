@@ -3,6 +3,7 @@ title: Microsoft Windows RD 网关代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: microsoft
 product: Windows
 published: '2024-03-29'
 poc: Not yet public

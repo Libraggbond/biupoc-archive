@@ -3,6 +3,7 @@ title: Unibox路由器 confirmreset 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Unibox路由器
 published: '2025-06-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'kkfileview-upload-xss: kkFileView Upload - XSS'
 cve: ''
 severity: 中危
 type: ''
+vendor: keking
 product: kkFileView
 published: '2025-08-01'
 poc: Public

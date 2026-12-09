@@ -3,6 +3,7 @@ title: vBulletin 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: vbulletin
 product: vBulletin
 published: '2023-09-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: CRMEB products SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: crmeb
 product: CRMEB
 published: '2023-10-08'
 poc: Not yet public

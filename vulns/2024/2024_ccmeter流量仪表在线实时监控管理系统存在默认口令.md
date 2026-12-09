@@ -3,6 +3,7 @@ title: CCMeter流量仪表在线实时监控管理系统存在默认口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: CCMeter
 published: '2024-03-19'
 poc: Not yet public

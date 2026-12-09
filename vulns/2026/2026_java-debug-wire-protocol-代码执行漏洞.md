@@ -3,6 +3,7 @@ title: Java Debug Wire Protocol 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: Java Debug Wire Protocol
 published: '2026-08-07'
 poc: Not yet public

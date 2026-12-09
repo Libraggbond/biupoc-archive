@@ -3,6 +3,7 @@ title: 'azure-keyvault-audit-not-enabled: Enable AuditEvent Logging for Azure Ke
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Key Vaults
 published: '2025-08-01'
 poc: Public

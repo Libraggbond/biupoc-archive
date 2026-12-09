@@ -3,6 +3,7 @@ title: Acunetix Web 漏洞扫描器
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Acunetix Web
 published: '2024-01-18'
 poc: Not yet public

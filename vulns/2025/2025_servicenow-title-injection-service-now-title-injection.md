@@ -3,6 +3,7 @@ title: 'servicenow-title-injection: Service Now - Title Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: servicenow
 product: Service Now
 published: '2025-08-01'
 poc: Public

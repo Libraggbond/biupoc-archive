@@ -3,6 +3,7 @@ title: ilevia EVE X1 Server get_file_content 接口存在任意文件读取漏�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: ilevia EVE X1 Server
 published: '2025-08-15'
 poc: Not yet public

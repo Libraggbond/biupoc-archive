@@ -3,6 +3,7 @@ title: vBulletin Moderator Control Panel 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: vbulletin
 product: Panel
 published: '2015-01-03'
 poc: Not yet public

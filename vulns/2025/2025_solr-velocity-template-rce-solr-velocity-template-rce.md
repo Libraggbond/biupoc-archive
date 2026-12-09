@@ -3,6 +3,7 @@ title: 'solr-velocity-template-rce: solr velocity template rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: solr
 published: '2025-08-01'
 poc: Public

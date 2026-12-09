@@ -3,6 +3,7 @@ title: Django 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: djangoproject
 product: Django
 published: '2022-02-08'
 poc: Not yet public

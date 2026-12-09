@@ -3,6 +3,7 @@ title: 大华智慧园区system密码泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2021-09-28'
 poc: Not yet public

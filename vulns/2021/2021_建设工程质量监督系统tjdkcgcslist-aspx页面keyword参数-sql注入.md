@@ -3,6 +3,7 @@ title: 建设工程质量监督系统TJdKcgcsList.aspx页面keyword参数-SQL注
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 建设工程质量监督系统
 published: '2021-01-19'
 poc: Not yet public

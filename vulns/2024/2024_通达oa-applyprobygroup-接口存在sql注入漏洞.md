@@ -3,6 +3,7 @@ title: 通达OA /applyprobygroup 接口存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: tongda2000
 product: Tongda OA
 published: '2024-04-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: IBM SPSS Analytical Decision Management 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: IBM SPSS Analytical Decision Management
 published: '2013-09-17'
 poc: Not yet public

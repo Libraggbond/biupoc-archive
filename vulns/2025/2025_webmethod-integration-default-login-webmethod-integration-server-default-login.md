@@ -3,6 +3,7 @@ title: 'webmethod-integration-default-login: WebMethod Integration Server Defaul
 cve: ''
 severity: 高危
 type: ''
+vendor: softwareag
 product: WebMethod Integration Server
 published: '2025-08-01'
 poc: Public

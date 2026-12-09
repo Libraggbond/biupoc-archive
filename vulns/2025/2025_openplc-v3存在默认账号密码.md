@@ -3,6 +3,7 @@ title: OpenPLC V3存在默认账号密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: OpenPLC V3
 published: '2025-08-25'
 poc: Not yet public

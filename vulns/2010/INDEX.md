@@ -182,6 +182,6 @@
 | 2025-08-01 | CVE-2010-5278 | [CVE-2010-5278: MODx manager - Local File Inclusion](CVE-2010-5278_modx-manager-local-file-inclusion.md) | 中危 | - | MODx manager | ✅ |
 | 2025-08-01 | CVE-2010-5286 | [CVE-2010-5286: Joomla! Component Jstore - 'Controller' Local File Inclusion](CVE-2010-5286_joomla-component-jstore-controller-local-file-inclusion.md) | 高危 | - | Joomla Component Jstore | ✅ |
 | 2025-08-21 | CVE-2010-20103 | [（CVE-2010-20103）ProFTPD 1.3.3c后门导致远程代码执行漏洞](CVE-2010-20103_cve-2010-20103-proftpd-1-3-3c后门导致远程代码执行漏洞.md) | 高危 | 后门 | proftpd | — |
-| 2026-11-09 | CVE-2010-0738 | [CVE-2010-0738: JBoss JMX/Web Console - Authentication Bypass via HTTP Verb Tampering](CVE-2010-0738_jboss-jmx-web-console-authentication-bypass-via-http-verb-tampering.md) | 高危 | - | - | ✅ |
-| 2026-11-09 | CVE-2010-1428 | [CVE-2010-1428: Red Hat JBoss - Web/JMX Console Access](CVE-2010-1428_red-hat-jboss-web-jmx-console-access.md) | 高危 | - | - | ✅ |
+| 2026-11-09 | CVE-2010-0738 | [CVE-2010-0738: JBoss JMX/Web Console - Authentication Bypass via HTTP Verb Tampering](CVE-2010-0738_jboss-jmx-web-console-authentication-bypass-via-http-verb-tampering.md) | 高危 | - | jboss_enterprise_application_platform | ✅ |
+| 2026-11-09 | CVE-2010-1428 | [CVE-2010-1428: Red Hat JBoss - Web/JMX Console Access](CVE-2010-1428_red-hat-jboss-web-jmx-console-access.md) | 高危 | - | jboss_enterprise_application_platform | ✅ |
 | 2026-11-29 | CVE-2010-1871 | [CVE-2010-1871: JBoss Seam 2 - Expression Language Injection (Remote Code Execution)](CVE-2010-1871_jboss-seam-2-expression-language-injection-remote-code-execution.md) | 高危 | - | - | ✅ |

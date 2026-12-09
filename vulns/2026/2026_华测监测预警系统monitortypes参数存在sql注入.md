@@ -3,6 +3,7 @@ title: 华测监测预警系统monitorTypes参数存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 华测监测预警系统
 published: '2026-03-24'
 poc: Not yet public

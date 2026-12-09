@@ -3,6 +3,7 @@ title: 铭飞 MCMS editor 存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: mingsoft
 product: MCMS
 published: '2024-08-02'
 poc: Not yet public

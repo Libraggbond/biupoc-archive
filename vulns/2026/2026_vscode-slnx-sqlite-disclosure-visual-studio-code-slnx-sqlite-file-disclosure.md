@@ -3,6 +3,7 @@ title: 'vscode-slnx-sqlite-disclosure: Visual Studio Code - Slnx.SQLite File Dis
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Visual Studio Code
 published: '2026-01-08'
 poc: Public

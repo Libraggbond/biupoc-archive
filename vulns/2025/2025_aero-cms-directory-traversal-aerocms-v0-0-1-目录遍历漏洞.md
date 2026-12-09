@@ -3,6 +3,7 @@ title: 'aero-cms-directory-traversal: AeroCMS v0.0.1 目录遍历漏洞'
 cve: ''
 severity: 中危
 type: ''
+vendor: aerocms_project
 product: AeroCMS
 published: '2025-08-01'
 poc: Public

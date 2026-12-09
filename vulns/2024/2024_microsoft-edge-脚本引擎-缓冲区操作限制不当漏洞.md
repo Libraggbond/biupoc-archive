@@ -3,6 +3,7 @@ title: Microsoft Edge 脚本引擎 缓冲区操作限制不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Microsoft Edge
 published: '2024-08-14'
 poc: Not yet public

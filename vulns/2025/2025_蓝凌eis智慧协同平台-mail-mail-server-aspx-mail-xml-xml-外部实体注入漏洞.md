@@ -3,6 +3,7 @@ title: 蓝凌EIS智慧协同平台 /mail/mail_server.aspx/mail_xml XML 外部实
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2025-12-12'
 poc: Public

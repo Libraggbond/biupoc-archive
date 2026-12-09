@@ -3,6 +3,7 @@ title: Lost and Found Information System 访问控制错误漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: ''
 product: lost_and_found_information_system
 published: '2023-05-31'
 poc: Not yet public

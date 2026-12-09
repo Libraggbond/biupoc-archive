@@ -3,6 +3,7 @@ title: IBM DS8000 /help/topic/BPublications 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: IBM DS8000
 published: '2025-05-23'
 poc: Not yet public

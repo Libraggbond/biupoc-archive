@@ -3,6 +3,7 @@ title: Adobe Flash Player ActionScript 3内存错误引用漏洞
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: adobe
 product: mac_os_x
 published: '2015-07-09'
 poc: Not yet public

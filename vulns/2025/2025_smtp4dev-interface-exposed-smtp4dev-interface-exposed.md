@@ -3,6 +3,7 @@ title: 'smtp4dev-interface-exposed: SMTP4Dev Interface - Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: smtp4dev
 published: '2025-08-01'
 poc: Public

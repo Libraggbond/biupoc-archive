@@ -3,6 +3,7 @@ title: 'panabit-ixcache-default-password: Panabit Ixcache Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Panabit Ixcache
 published: '2025-08-01'
 poc: Public

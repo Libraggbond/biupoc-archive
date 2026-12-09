@@ -3,6 +3,7 @@ title: 金和 JC6 PathFile XML实体注入致任意文件读取漏洞
 cve: ''
 severity: 高危
 type: XML注入,任意文件读取
+vendor: 金和
 product: 金和JC6
 published: '2025-06-26'
 poc: Not yet public

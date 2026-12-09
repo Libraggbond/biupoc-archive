@@ -3,6 +3,7 @@ title: Cisco IOS XE Software 安全漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: cisco
 product: Cisco IOS
 published: '2023-10-27'
 poc: Not yet public

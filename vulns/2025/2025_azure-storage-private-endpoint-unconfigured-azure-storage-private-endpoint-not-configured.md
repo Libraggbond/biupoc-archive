@@ -3,6 +3,7 @@ title: 'azure-storage-private-endpoint-unconfigured: Azure Storage Private Endpo
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Storage Private Endpoint
 published: '2025-08-01'
 poc: Public

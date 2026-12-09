@@ -3,6 +3,7 @@ title: 六零导航页install_struct.sql敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 六零导航页
 published: '2024-05-29'
 poc: Not yet public

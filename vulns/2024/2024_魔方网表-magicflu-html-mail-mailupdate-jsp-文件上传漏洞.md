@@ -3,6 +3,7 @@ title: 魔方网表 /magicflu/html/mail/mailupdate.jsp 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 魔方网表
 published: '2024-04-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: CareFusion Pyxis SupplyStation 硬编码密码安全绕过漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: CareFusion Pyxis SupplyStation
 published: '2014-10-19'
 poc: Not yet public

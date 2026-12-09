@@ -3,6 +3,7 @@ title: 'selenium-grid-exposure: Selenium Grid Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Selenium Grid
 published: '2026-01-16'
 poc: Public

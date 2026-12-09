@@ -3,6 +3,7 @@ title: 'net-vision-default-login: Net Vision UPS Monitor - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: socomec
 product: Net Vision UPS Monitor
 published: '2026-08-16'
 poc: Public

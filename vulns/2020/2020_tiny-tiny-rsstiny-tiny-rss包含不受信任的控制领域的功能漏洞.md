@@ -3,6 +3,7 @@ title: Tiny Tiny RSSTiny Tiny RSS包含不受信任的控制领域的功能漏�
 cve: ''
 severity: 高危
 type: 输入来源不可控
+vendor: ''
 product: tiny_tiny_rss
 published: '2020-09-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微 E-office json_common.php tfs SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微E-office
 published: '2023-09-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 世邦通信 /php/addmediadatapath.php 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 世邦通信
 published: '2024-11-15'
 poc: Not yet public

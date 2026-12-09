@@ -3,6 +3,7 @@ title: 用友grp u8 /u8qx/SmartUpload01.jsp 任意文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友grp u8
 published: '2023-10-23'
 poc: Public

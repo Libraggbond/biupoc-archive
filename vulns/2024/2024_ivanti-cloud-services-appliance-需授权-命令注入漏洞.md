@@ -3,6 +3,7 @@ title: Ivanti Cloud Services Appliance 需授权 命令注入漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ivanti
 product: Ivanti Cloud Services Appliance
 published: '2024-09-14'
 poc: Not yet public

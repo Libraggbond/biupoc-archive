@@ -3,6 +3,7 @@ title: 'mailgun-takeover: Mailgun Takeover Detection'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Mailgun
 published: '2025-11-07'
 poc: Public

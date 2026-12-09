@@ -3,6 +3,7 @@ title: Intellinet-network IP CAMERA-任意添加账户
 cve: ''
 severity: 低危
 type: 任意用户注册
+vendor: ''
 product: Intellinet network
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微OA E-Cology XXE漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: 泛微
 product: 泛微OA
 published: '2023-06-12 17:57:55'
 poc: Not yet public

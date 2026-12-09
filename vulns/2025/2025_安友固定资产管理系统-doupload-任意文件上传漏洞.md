@@ -3,6 +3,7 @@ title: 安友固定资产管理系统 DoUpload 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: ''
 product: 安友固定资产管理系统
 published: '2025-12-18'
 poc: Not yet public

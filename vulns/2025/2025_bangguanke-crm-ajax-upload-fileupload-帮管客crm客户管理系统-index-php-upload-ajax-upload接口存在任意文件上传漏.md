@@ -3,6 +3,7 @@ title: 'bangguanke-crm-ajax-upload-fileupload: 帮管客CRM客户管理系统-/i
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: bangguanke-crm-ajax-upload-fileupload
 published: '2025-08-01'
 poc: Public

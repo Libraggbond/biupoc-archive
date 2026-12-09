@@ -3,6 +3,7 @@ title: 'iam-full-admin-privileges: Overly Permissive IAM Policies'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: iam full admin privileges
 published: '2025-08-01'
 poc: Public

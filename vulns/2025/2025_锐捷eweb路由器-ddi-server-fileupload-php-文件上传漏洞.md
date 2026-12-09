@@ -3,6 +3,7 @@ title: 锐捷EWEB路由器 /ddi/server/fileupload.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 锐捷
 product: 锐捷EWEB路由器
 published: '2025-11-21'
 poc: Not yet public

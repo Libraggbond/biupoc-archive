@@ -3,6 +3,7 @@ title: 'azure-cosmosdb-auto-failover-missing: Azure Cosmos DB Automatic Failover
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Cosmos DB
 published: '2025-08-01'
 poc: Public

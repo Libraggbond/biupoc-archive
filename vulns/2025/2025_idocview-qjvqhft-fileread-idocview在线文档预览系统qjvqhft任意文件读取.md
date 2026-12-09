@@ -3,6 +3,7 @@ title: 'idocview-qjvqhft-fileread: IDocView在线文档预览系统qJvqhFt任意
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: idocview-qjvqhft-fileread
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: dedecms tags.php-目录猜解漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: dedecms
 product: DedeCMS
 published: '2021-01-19'
 poc: Not yet public

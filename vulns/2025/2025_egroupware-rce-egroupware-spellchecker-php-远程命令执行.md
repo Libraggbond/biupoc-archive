@@ -3,6 +3,7 @@ title: 'egroupware-rce: eGroupWare spellchecker.php 远程命令执行'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: egroupware
 published: '2025-08-01'
 poc: Public

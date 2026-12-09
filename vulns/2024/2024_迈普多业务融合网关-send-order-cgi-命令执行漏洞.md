@@ -3,6 +3,7 @@ title: 迈普多业务融合网关 /send_order.cgi 命令执行漏洞
 cve: ''
 severity: 严重
 type: HW-2024,代码执行
+vendor: ''
 product: 迈普多业务融合网关
 published: '2024-07-31'
 poc: Not yet public

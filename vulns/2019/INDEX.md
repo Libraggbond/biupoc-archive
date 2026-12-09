@@ -439,4 +439,4 @@
 | 2026-08-25 | CVE-2019-11043 | [CVE-2019-11043: PHP-FPM Path Info Buffer Underflow - Remote Code Execution](CVE-2019-11043_php-fpm-path-info-buffer-underflow-remote-code-execution.md) | 高危 | - | PHP-FPM | ✅ |
 | 2026-11-20 | CVE-2019-25213 | [WordPress Advanced Access Manager 插件 /wp-admin/admin-ajax.php 文件读取漏洞（CVE-2019-25213）](CVE-2019-25213_wordpress-advanced-access-manager-插件-wp-admin-admin-ajax-php-文件读取漏洞-cve-2019-25213.md) | 高危 | 文件读取 | - | — |
 | 2026-11-29 | CVE-2019-19006 | [CVE-2019-19006: Sangoma FreePBX - Authentication Bypass (Broken Access Control)](CVE-2019-19006_sangoma-freepbx-authentication-bypass-broken-access-control.md) | 高危 | - | - | ✅ |
-| 2026-12-04 | CVE-2019-5513 | [CVE-2019-5513: VMware Horizon Connection Server - Information Disclosure](CVE-2019-5513_vmware-horizon-connection-server-information-disclosure.md) | 中危 | - | - | ✅ |
+| 2026-12-04 | CVE-2019-5513 | [CVE-2019-5513: VMware Horizon Connection Server - Information Disclosure](CVE-2019-5513_vmware-horizon-connection-server-information-disclosure.md) | 中危 | - | horizon | ✅ |

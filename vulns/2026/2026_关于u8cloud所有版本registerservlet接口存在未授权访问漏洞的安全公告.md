@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本RegisterServlet接口存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-11-10'
 poc: Not yet public

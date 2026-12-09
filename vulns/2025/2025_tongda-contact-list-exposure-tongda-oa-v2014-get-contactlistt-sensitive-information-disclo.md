@@ -3,6 +3,7 @@ title: 'tongda-contact-list-exposure: Tongda OA v2014 Get Contactlistt - Sensiti
 cve: ''
 severity: 中危
 type: ''
+vendor: tongda2000
 product: Tongda OA
 published: '2025-08-01'
 poc: Public

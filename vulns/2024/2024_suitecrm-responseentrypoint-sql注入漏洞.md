@@ -3,6 +3,7 @@ title: SuiteCRM responseEntryPoint sql注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: SuiteCRM
 published: '2024-08-12'
 poc: Not yet public

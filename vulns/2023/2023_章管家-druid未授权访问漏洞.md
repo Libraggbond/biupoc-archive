@@ -3,6 +3,7 @@ title: 章管家 Druid未授权访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: apache
 product: 章管家Druid
 published: '2023-06-19'
 poc: Not yet public

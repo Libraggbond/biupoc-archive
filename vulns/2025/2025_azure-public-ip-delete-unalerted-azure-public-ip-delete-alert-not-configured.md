@@ -3,6 +3,7 @@ title: 'azure-public-ip-delete-unalerted: Azure Public IP Delete Alert Not Confi
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Public IP Delete Unalerted
 published: '2025-08-01'
 poc: Public

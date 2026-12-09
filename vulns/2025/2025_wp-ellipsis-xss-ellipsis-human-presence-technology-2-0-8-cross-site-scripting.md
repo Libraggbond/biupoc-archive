@@ -3,6 +3,7 @@ title: 'wp-ellipsis-xss: Ellipsis Human Presence Technology <= 2.0.8 - Cross Sit
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: wp ellipsis
 published: '2025-08-01'
 poc: Public

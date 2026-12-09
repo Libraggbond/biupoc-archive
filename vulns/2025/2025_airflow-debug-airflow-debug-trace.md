@@ -3,6 +3,7 @@ title: 'airflow-debug: Airflow Debug Trace'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: airflow-debug
 published: '2025-08-01'
 poc: Public

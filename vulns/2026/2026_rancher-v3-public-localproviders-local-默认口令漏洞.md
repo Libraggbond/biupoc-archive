@@ -3,6 +3,7 @@ title: Rancher /v3-public/localProviders/local 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: suse
 product: Rancher
 published: '2026-06-12'
 poc: Not yet public

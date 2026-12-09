@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 uploadWxFile.do 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-07-29'
 poc: Public

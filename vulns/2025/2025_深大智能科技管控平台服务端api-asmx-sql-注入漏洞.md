@@ -3,6 +3,7 @@ title: 深大智能科技管控平台服务端API.asmx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025,AI
+vendor: ''
 product: 深大智能科技管控平台服务端API
 published: '2025-07-29'
 poc: Not yet public

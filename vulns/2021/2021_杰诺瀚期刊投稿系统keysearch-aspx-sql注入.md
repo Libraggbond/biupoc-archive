@@ -3,6 +3,7 @@ title: 杰诺瀚期刊投稿系统KeySearch.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 杰诺瀚期刊投稿系统
 published: '2021-01-19'
 poc: Not yet public

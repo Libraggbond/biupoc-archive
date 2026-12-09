@@ -3,6 +3,7 @@ title: Mesos_docker容器集群管理平台-未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: docker
 published: '2021-01-19'
 poc: Not yet public

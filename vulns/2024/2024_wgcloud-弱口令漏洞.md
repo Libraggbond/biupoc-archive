@@ -3,6 +3,7 @@ title: WGCLOUD 弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: ''
 product: WGCLOUD
 published: '2024-10-10'
 poc: Not yet public

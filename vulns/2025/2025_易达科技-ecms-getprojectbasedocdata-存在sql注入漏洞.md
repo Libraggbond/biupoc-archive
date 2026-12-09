@@ -3,6 +3,7 @@ title: 易达科技-ECMS getProjectBaseDocData 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 易达科技ECMS
 published: '2025-11-10'
 poc: Public

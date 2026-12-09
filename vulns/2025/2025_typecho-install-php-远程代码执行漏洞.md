@@ -3,6 +3,7 @@ title: Typecho /install.php 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,两高一弱
+vendor: typecho
 product: Typecho
 published: '2025-02-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: NETGEAR ProSAFE网络管理系统SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: netgear
 product: NETGEAR ProSAFE网络管理系统
 published: '2024-05-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 天钥运维安全网关前台sql注入index.php checkname参数
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 天钥运维安全网关
 published: '2021-09-30'
 poc: Not yet public

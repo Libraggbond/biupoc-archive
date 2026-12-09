@@ -3,6 +3,7 @@ title: 'idocview-cmd-rce: I Doc View cmd.json命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: idocview
 published: '2025-09-01'
 poc: Not yet public

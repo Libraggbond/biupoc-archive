@@ -3,6 +3,7 @@ title: 浙江大华技术股份有限公司DSS前台ssrf漏洞
 cve: ''
 severity: 低危
 type: SSRF
+vendor: 大华
 product: 浙江大华技术股份有限公司DSS前台
 published: '2024-08-02'
 poc: Not yet public

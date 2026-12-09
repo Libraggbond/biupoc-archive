@@ -3,6 +3,7 @@ title: 'apache-kyuubi-config: Apache Kyuubi - Configuration Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: Apache Kyuubi
 published: '2025-08-01'
 poc: Public

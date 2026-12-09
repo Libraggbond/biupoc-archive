@@ -3,6 +3,7 @@ title: WVP-GB28181-Pro /api/server/info 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: WVP-GB28181-Pro
 published: '2026-06-05'
 poc: Not yet public

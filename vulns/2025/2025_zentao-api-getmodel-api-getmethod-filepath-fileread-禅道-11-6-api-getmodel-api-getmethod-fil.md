@@ -3,6 +3,7 @@ title: 'zentao-api-getmodel-api-getmethod-filepath-fileread: 禅道 11.6 Api get
 cve: ''
 severity: 高危
 type: ''
+vendor: 禅道
 product: 禅道 11.6
 published: '2025-08-01'
 poc: Public

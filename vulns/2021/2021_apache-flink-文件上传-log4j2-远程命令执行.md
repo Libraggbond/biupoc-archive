@@ -3,6 +3,7 @@ title: Apache Flink 文件上传 Log4j2 远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: Apache Flink
 published: '2021-12-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 深信服应用交付报表 /sys/sys_user.conf 路径存在敏感信息�
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 深信服
 product: 深信服应用交付
 published: '2023-03-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'grafana-login-check: Grafana Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: grafana
 product: Grafana
 published: '2025-08-01'
 poc: Public

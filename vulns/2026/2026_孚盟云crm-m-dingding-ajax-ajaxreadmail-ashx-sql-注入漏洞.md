@@ -3,6 +3,7 @@ title: 孚盟云CRM /m/Dingding/Ajax/AjaxReadMail.ashx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-01-30'
 poc: Public

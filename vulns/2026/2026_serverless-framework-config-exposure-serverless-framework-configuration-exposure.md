@@ -3,6 +3,7 @@ title: 'serverless-framework-config-exposure: Serverless Framework - Configurati
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-08'
 poc: Public

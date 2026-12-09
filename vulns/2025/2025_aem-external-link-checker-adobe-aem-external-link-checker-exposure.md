@@ -3,6 +3,7 @@ title: 'aem-external-link-checker: Adobe AEM External Link Checker Exposure'
 cve: ''
 severity: ''
 type: ''
+vendor: adobe
 product: Adobe AEM
 published: '2025-08-01'
 poc: Public

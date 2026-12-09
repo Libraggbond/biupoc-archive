@@ -3,6 +3,7 @@ title: 世邦通信SPON-IP网络对讲广播系统 /php/getjson.php 文件读取
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 世邦通信
 published: '2026-06-05'
 poc: Not yet public

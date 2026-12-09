@@ -3,6 +3,7 @@ title: SolarView Compact 7.0 Solar_Image.php任意文件上传漏洞（bypass）
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: contec
 product: SolarView Compact
 published: '2022-07-11'
 poc: Not yet public

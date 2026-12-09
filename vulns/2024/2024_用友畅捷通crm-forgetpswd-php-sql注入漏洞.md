@@ -3,6 +3,7 @@ title: 用友畅捷通CRM forgetpswd.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友畅捷通CRM
 published: '2024-04-16'
 poc: Not yet public

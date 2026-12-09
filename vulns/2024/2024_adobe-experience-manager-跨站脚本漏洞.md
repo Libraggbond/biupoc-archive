@@ -3,6 +3,7 @@ title: Adobe Experience Manager 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: adobe
 product: Adobe Experience Manager
 published: '2024-11-09'
 poc: Not yet public

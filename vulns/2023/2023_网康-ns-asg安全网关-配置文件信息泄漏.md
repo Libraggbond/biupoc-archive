@@ -3,6 +3,7 @@ title: 网康 NS-ASG安全网关 配置文件信息泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 网康
 product: 网康NS-ASG安全网关
 published: '2023-09-08'
 poc: Not yet public

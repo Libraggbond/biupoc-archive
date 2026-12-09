@@ -3,6 +3,7 @@ title: 'secworld-secgate3600-obj-area-export-save-fileread: 网神SecGate 3600 �
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 网神SecGate 3600 防火墙
 published: '2025-08-01'
 poc: Public

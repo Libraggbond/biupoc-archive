@@ -3,6 +3,7 @@ title: 'ws-ftp-log: WS FTP File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ipswitch
 product: ws-ftp-log
 published: '2025-08-01'
 poc: Public

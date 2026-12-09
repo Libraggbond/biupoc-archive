@@ -3,6 +3,7 @@ title: Metinfo version<=6.0.0 index.php页面dir参数-任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: metinfo
 product: MetInfo
 published: '2021-01-19'
 poc: Not yet public

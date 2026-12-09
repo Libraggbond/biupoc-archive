@@ -3,6 +3,7 @@ title: 大华 EIMS swagger-ui api信息泄露存在绕过访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 大华
 product: 大华EIMS
 published: '2024-03-18'
 poc: Not yet public

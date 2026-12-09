@@ -3,6 +3,7 @@ title: 'gcloud-nat-logging-disabled: Logging Disabled for Cloud NAT Gateways'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: EMC HomeBase Server SSL服务目录遍历任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: EMC HomeBase Server
 published: '2010-02-25'
 poc: Not yet public

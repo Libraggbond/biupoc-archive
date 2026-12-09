@@ -3,6 +3,7 @@ title: 锐捷-EWEB /system_pi/timeout.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 锐捷
 product: 锐捷EWEB
 published: '2025-03-21'
 poc: Not yet public

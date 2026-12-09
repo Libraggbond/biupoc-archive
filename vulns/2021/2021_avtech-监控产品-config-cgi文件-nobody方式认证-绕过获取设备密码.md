@@ -3,6 +3,7 @@ title: AVTECH 监控产品-Config.cgi文件.nobody方式认证-绕过获取设�
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: AVTECH监控产品
 published: '2021-01-19'
 poc: Not yet public

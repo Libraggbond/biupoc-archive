@@ -3,6 +3,7 @@ title: 'guest-account-enabled: Guest Account Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Guest Account Enabled
 published: '2025-08-01'
 poc: Public

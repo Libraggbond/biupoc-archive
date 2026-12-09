@@ -3,6 +3,7 @@ title: Microsoft Windows QUIC Version Negotiation Packet Handling 拒绝服务�
 cve: ''
 severity: 高危
 type: Dos
+vendor: microsoft
 product: Windows
 published: '2024-03-14'
 poc: Not yet public

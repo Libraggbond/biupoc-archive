@@ -3,6 +3,7 @@ title: Apple OS X mageIO中的TIFFFetchAnyArray函数拒绝服务漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: apple
 product: Apple OS X
 published: '2006-07-07'
 poc: Not yet public

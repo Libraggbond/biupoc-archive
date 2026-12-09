@@ -3,6 +3,7 @@ title: 'ruijie-eg-rce: Ruijie EG - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: Ruijie EG
 published: '2025-08-01'
 poc: Public

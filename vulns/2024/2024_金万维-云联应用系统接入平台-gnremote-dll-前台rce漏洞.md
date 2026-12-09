@@ -3,6 +3,7 @@ title: 金万维-云联应用系统接入平台 GNRemote.dll 前台RCE漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 金万维云联应用系统接入平台
 published: '2024-07-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-socialfit-xss: WordPress SocialFit - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress SocialFit
 published: '2025-08-01'
 poc: Public

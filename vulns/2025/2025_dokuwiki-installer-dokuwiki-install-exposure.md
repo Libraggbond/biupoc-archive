@@ -3,6 +3,7 @@ title: 'dokuwiki-installer: DokuWiki Install Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: dokuwiki
 product: DokuWiki
 published: '2025-08-01'
 poc: Public

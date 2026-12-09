@@ -3,6 +3,7 @@ title: LG SupersignEz CMS的upload页面-任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: LG SupersignEz CMS
 published: '2021-01-19'
 poc: Not yet public

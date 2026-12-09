@@ -3,6 +3,7 @@ title: GeoServer /geoserver/topp/wfs 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: geoserver
 product: GeoServer
 published: '2026-05-22'
 poc: Not yet public

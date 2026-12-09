@@ -3,6 +3,7 @@ title: 'ntfy-web-exposure: NTFY Web - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ntfy web
 published: '2025-08-01'
 poc: Public

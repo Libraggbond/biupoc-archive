@@ -3,6 +3,7 @@ title: Apache Druid Log4j 远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: Apache Druid
 published: '2021-12-16'
 poc: Not yet public

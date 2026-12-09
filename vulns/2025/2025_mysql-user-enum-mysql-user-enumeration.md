@@ -3,6 +3,7 @@ title: 'mysql-user-enum: MySQL - User Enumeration'
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: MySQL
 published: '2025-08-01'
 poc: Public

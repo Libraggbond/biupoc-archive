@@ -3,6 +3,7 @@ title: Apache Arrow R Package 反序列化漏洞 可致远程代码执行
 cve: ''
 severity: 严重
 type: ''
+vendor: apache
 product: Apache Arrow R Package
 published: '2024-12-04'
 poc: Not yet public

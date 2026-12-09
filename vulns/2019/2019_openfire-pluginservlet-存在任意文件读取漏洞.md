@@ -3,6 +3,7 @@ title: Openfire PluginServlet 存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: igniterealtime
 product: Openfire
 published: '2019-10-24'
 poc: Not yet public

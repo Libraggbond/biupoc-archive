@@ -3,6 +3,7 @@ title: Delta Industrial Automation CNCSoft ScreenEditor DPB wTextLen栈缓冲区
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: Delta Industrial Automation CNCSoft
 published: '2024-03-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 健保卡網路服務元件 - Stack-based Buffer Overflow-1
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 健保卡網路服務元件
 published: ''
 poc: Not yet public

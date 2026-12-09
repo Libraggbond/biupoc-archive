@@ -3,6 +3,7 @@ title: 天问物业ERP ContractDownLoad.aspx 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 天问
 product: 天问物业ERP
 published: '2024-07-25'
 poc: Not yet public

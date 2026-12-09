@@ -3,6 +3,7 @@ title: 齐治堡垒机 /data_provider.php 后台路径存在命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 齐治堡垒机
 published: '2024-04-23 16:56:41'
 poc: Not yet public

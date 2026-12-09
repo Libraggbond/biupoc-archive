@@ -3,6 +3,7 @@ title: 汉明无线管理控制器 main.asp 鉴权绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 汉明无线管理控制器
 published: '2024-10-28'
 poc: Not yet public

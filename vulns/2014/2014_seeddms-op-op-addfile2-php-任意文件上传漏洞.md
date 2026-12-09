@@ -3,6 +3,7 @@ title: SeedDMS ‘/op/op.AddFile2.php’任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: SeedDMS
 published: '2014-10-18'
 poc: Not yet public

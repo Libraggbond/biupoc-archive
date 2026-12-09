@@ -3,6 +3,7 @@ title: 百易云资产管理运营系统 /comfileup.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2024
+vendor: 百易
 product: 百易云资产管理运营系统
 published: '2024-07-26'
 poc: Not yet public

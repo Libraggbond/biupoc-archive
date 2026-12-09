@@ -3,6 +3,7 @@ title: 'wecrm-smsdatalist-sqli: 任我行 CRM SmsDataList SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wecrm CRM
 published: '2025-08-01'
 poc: Public

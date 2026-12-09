@@ -3,6 +3,7 @@ title: 泛微emobile /install/updatePlugin.do 鉴权绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 泛微
 product: 泛微emobile
 published: '2024-08-08'
 poc: Not yet public

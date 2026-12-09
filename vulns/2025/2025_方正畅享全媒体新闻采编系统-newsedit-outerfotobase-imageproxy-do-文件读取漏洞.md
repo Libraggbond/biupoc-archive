@@ -3,6 +3,7 @@ title: 方正畅享全媒体新闻采编系统 /newsedit/outerfotobase/imageProx
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 方正
 product: 方正畅享全媒体新闻采编系统
 published: '2025-01-03'
 poc: Not yet public

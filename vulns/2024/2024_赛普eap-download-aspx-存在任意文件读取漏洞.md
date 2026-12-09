@@ -3,6 +3,7 @@ title: 赛普EAP Download.aspx 存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 赛普EAP
 published: '2024-10-31'
 poc: Not yet public

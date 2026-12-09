@@ -3,6 +3,7 @@ title: 鼎新數智｜SFT - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鼎新數智SFT
 published: ''
 poc: Not yet public

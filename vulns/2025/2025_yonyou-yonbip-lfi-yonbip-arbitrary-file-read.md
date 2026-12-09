@@ -3,6 +3,7 @@ title: 'yonyou-yonbip-lfi: YonBIP - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou-yonbip-lfi
 published: '2025-08-01'
 poc: Public

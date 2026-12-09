@@ -3,6 +3,7 @@ title: 'gcloud-api-key-restrictions-missing: Missing API Key API Restrictions'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: GCLOUD API Key Restrictions Missing
 published: '2025-08-01'
 poc: Public

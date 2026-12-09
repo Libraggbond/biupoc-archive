@@ -3,6 +3,7 @@ title: JumpServer 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: fit2cloud
 product: JumpServer
 published: '2024-04-11'
 poc: Not yet public

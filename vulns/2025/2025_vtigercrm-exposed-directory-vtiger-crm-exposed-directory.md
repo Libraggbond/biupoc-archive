@@ -3,6 +3,7 @@ title: 'vtigercrm-exposed-directory: Vtiger CRM - Exposed Directory'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Vtiger CRM
 published: '2025-11-21'
 poc: Public

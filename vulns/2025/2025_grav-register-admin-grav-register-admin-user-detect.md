@@ -3,6 +3,7 @@ title: 'grav-register-admin: Grav Register Admin User - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: getgrav
 product: Grav Register Admin
 published: '2025-08-01'
 poc: Public

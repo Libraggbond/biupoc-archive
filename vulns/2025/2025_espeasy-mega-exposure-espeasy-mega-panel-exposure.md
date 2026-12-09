@@ -3,6 +3,7 @@ title: 'espeasy-mega-exposure: ESPEasy Mega Panel Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: espeasy mega exposure
 published: '2025-08-01'
 poc: Public

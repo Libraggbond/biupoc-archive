@@ -3,6 +3,7 @@ title: Kubeflow 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Kubeflow
 published: '2023-12-14'
 poc: Not yet public

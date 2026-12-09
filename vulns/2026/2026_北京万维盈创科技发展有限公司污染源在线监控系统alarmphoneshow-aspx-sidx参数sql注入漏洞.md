@@ -3,6 +3,7 @@ title: 北京万维盈创科技发展有限公司污染源在线监控系统Alar
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 北京万维盈创科技发展有限公司污染源在线监控系统
 published: '2026-01-03'
 poc: Not yet public

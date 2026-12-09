@@ -3,6 +3,7 @@ title: 喰星云数字化餐饮服务系统 getList SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 呮星云数字化餐饮服务系统
 published: '2024-08-02'
 poc: Not yet public

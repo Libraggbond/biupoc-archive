@@ -3,6 +3,7 @@ title: 'dell-idrac9-default-password: DELL iDRAC9 Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: DELL iDRAC9
 published: '2025-09-01'
 poc: Not yet public

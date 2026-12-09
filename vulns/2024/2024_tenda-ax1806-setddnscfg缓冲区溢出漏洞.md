@@ -3,6 +3,7 @@ title: Tenda AX1806 SetDDNSCfg缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda AX1806
 published: '2024-02-22'
 poc: Not yet public

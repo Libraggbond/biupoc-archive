@@ -3,6 +3,7 @@ title: 浪潮财务管理系统 gspauditwebservice.asmx 存在反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 浪潮
 product: 浪潮财务管理系统
 published: '2024-08-01'
 poc: Not yet public

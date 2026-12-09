@@ -3,6 +3,7 @@ title: 上海建业信息科技 章管家 saveUser.htm 未授权 任意用户创
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: ''
 product: 章管家
 published: '2024-08-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Flowise Flowise 权限管理不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: flowiseai
 product: Flowise
 published: '2025-09-15'
 poc: Not yet public

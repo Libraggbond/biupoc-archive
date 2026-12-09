@@ -3,6 +3,7 @@ title: 'rockmongo-default-password: Rockmongo Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RockMongo
 published: '2025-08-01'
 poc: Public

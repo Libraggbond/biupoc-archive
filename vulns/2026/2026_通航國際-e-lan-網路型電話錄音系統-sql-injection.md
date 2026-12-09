@@ -3,6 +3,7 @@ title: 通航國際｜E-LAN 網路型電話錄音系統 - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 通航國際E-LAN網路型電話錄音系統
 published: '2026-05-19'
 poc: Not yet public

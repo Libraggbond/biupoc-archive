@@ -3,6 +3,7 @@ title: C-Lodop打印机任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: C Lodop
 published: '2021-05-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 飞致云 DataEase 需授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: dataease
 product: 飞致云DataEase
 published: '2024-09-26'
 poc: Not yet public

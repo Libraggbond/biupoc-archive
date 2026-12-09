@@ -3,6 +3,7 @@ title: 协众OA checkLoginQrCode SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 协众OA
 published: '2024-12-16'
 poc: Public

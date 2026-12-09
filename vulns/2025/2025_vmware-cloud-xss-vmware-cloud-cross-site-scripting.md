@@ -3,6 +3,7 @@ title: 'vmware-cloud-xss: VMWare Cloud - Cross Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: vmware
 product: VMWare Cloud
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 可道云KodBox 存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 可道云KodBox
 published: '2024-04-23'
 poc: Not yet public

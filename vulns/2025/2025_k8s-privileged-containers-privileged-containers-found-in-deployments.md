@@ -3,6 +3,7 @@ title: 'k8s-privileged-containers: Privileged Containers Found in Deployments'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: kubernetes
 published: '2025-08-01'
 poc: Public

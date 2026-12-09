@@ -3,6 +3,7 @@ title: WPS 文档中心和文档中台 /open/v6/api/etcd/operate 未授权访问
 cve: ''
 severity: 高危
 type: 未授权访问,HW-2025
+vendor: ''
 product: WPS
 published: '2025-07-17'
 poc: Not yet public

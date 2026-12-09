@@ -3,6 +3,7 @@ title: 海康威视-综合安防管理平台 /lm/api/file 路径 link 参数存�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 海康威视
 product: 海康威视
 published: '2024-01-18'
 poc: Not yet public

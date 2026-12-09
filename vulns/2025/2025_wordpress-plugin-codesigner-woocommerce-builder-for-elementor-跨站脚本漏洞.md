@@ -3,6 +3,7 @@ title: WordPress plugin CoDesigner WooCommerce Builder for Elementor 跨站脚�
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: CoDesigner WooCommerce Builder
 published: '2025-01-17'
 poc: Not yet public

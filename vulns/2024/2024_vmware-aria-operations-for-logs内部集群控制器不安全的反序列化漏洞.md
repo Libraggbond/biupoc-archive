@@ -3,6 +3,7 @@ title: VMware Aria Operations for Logs内部集群控制器不安全的反序列
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: VMware Aria Operations for Logs
 published: '2024-02-07'
 poc: Not yet public

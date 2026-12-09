@@ -3,6 +3,7 @@ title: 用友 GRP-U8 fastjson 远程代码漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: 用友
 product: 用友GRP-U8
 published: '2024-06-03'
 poc: Not yet public

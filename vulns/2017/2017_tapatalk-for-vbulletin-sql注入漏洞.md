@@ -3,6 +3,7 @@ title: Tapatalk for vBulletin SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: vbulletin
 product: Tapatalk
 published: '2017-10-27'
 poc: Not yet public

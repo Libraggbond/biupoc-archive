@@ -3,6 +3,7 @@ title: Wordpress Wp-Mobile-Edtion插件css.php文件file参数-任意文件读�
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

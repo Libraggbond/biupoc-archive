@@ -3,6 +3,7 @@ title: 广联达DataExchang接口存在xxe漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 广联达
 product: DataExchang接口
 published: '2024-01-09'
 poc: Not yet public

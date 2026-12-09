@@ -3,6 +3,7 @@ title: 万户OA /DocumentEdit.jsp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户
 published: '2022-09-02'
 poc: Not yet public

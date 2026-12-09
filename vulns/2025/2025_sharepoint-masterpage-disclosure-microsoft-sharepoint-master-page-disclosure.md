@@ -3,6 +3,7 @@ title: 'sharepoint-masterpage-disclosure: Microsoft SharePoint - Master Page Dis
 cve: ''
 severity: 低危
 type: ''
+vendor: microsoft
 product: Microsoft SharePoint
 published: '2025-12-02'
 poc: Public

@@ -3,6 +3,7 @@ title: DrayTek Vigor AP910C 路由器后台命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: Draytek Vigor AP910C
 published: '2023-09-01'
 poc: Not yet public

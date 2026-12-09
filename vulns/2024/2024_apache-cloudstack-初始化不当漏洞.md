@@ -3,6 +3,7 @@ title: Apache CloudStack 初始化不当漏洞
 cve: ''
 severity: 严重
 type: 其它
+vendor: apache
 product: Apache CloudStack
 published: '2024-07-09'
 poc: Not yet public

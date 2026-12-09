@@ -3,6 +3,7 @@ title: 佑友防火墙 index.php 后台命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 佑友防火墙
 published: '2024-04-01 21:24:53'
 poc: Not yet public

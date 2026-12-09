@@ -3,6 +3,7 @@ title: 泛微OA block_content.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 泛微
 product: 泛微OA
 published: '2025-07-10'
 poc: Not yet public

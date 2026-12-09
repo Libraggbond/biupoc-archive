@@ -3,6 +3,7 @@ title: 'wp-call-now-button-fpd: WordPress Call Now Button - Full Path Disclosure
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Call Now Button
 published: '2026-01-16'
 poc: Public

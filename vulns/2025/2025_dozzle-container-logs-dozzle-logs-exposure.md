@@ -3,6 +3,7 @@ title: 'dozzle-container-logs: Dozzle - Logs Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Dozzle
 published: '2025-08-01'
 poc: Public

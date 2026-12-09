@@ -3,6 +3,7 @@ title: 天地伟业easy7综合管理平台系统 addGateWayOptLog 存在SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天地伟业
 product: 天地伟业easy7综合管理平台系统
 published: '2025-12-09'
 poc: Not yet public

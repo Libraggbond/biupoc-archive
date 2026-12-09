@@ -3,6 +3,7 @@ title: 'app-manager-default-login: ManageEngine Applications Manager - Default C
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ManageEngine Applications Manager
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 辰信领创辰信景云终端安全管理系统 /api/user/login SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 辰信领创辰信景云
 published: '2023-08-11'
 poc: Not yet public

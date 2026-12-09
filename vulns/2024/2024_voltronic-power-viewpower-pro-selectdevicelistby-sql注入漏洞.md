@@ -3,6 +3,7 @@ title: Voltronic Power ViewPower Pro selectDeviceListBy SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: Voltronic Power ViewPower Pro
 published: '2024-08-01'
 poc: Not yet public

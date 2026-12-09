@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统AuthToken接口存在任意账号登录漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-08-02'
 poc: Public

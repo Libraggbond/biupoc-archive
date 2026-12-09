@@ -3,6 +3,7 @@ title: 'alfresco-default-login: Alfresco - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: alfresco
 product: Alfresco
 published: '2026-04-09'
 poc: Public

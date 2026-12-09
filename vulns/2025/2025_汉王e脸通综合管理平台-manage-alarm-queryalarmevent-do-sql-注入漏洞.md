@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 /manage/alarm/queryAlarmEvent.do SQL 注�
 cve: ''
 severity: 严重
 type: SQL注入,HW-2025,AI
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-07-07'
 poc: Not yet public

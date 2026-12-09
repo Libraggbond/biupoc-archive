@@ -3,6 +3,7 @@ title: 'sap-fiori-launchpad: SAP Fiori Launchpad Login Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: SAP Fiori Launchpad
 published: '2025-08-01'
 poc: Public

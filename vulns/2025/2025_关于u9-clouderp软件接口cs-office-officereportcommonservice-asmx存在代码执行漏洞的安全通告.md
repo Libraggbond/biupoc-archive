@@ -3,6 +3,7 @@ title: 关于U9 cloudERP软件接口CS/Office/OfficeReportCommonService.asmx存�
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: 用友U9
 published: '2025-06-09'
 poc: Public

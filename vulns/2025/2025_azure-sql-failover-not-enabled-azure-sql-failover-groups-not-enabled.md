@@ -3,6 +3,7 @@ title: 'azure-sql-failover-not-enabled: Azure SQL Failover Groups Not Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure sql failover not enabled
 published: '2025-08-01'
 poc: Public

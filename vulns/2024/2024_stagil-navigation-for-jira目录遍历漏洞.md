@@ -3,6 +3,7 @@ title: STAGIL Navigation for Jira目录遍历漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: stagil
 product: STAGIL Navigation for Jira
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 's3-username-disclosure: x-amz-meta-s3cmd-attrs Header Username Disclosur
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: s3
 published: '2026-01-24'
 poc: Public

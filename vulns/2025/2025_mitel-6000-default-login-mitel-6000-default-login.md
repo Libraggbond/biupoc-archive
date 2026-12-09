@@ -3,6 +3,7 @@ title: 'mitel-6000-default-login: Mitel 6000 - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: mitel
 product: Mitel 6000
 published: '2025-08-01'
 poc: Public

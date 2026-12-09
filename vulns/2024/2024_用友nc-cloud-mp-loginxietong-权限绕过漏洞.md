@@ -3,6 +3,7 @@ title: 用友NC Cloud /mp/loginxietong 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 用友
 product: 用友NC
 published: '2024-09-03'
 poc: Not yet public

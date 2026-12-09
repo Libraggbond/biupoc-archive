@@ -3,6 +3,7 @@ title: 'gibbon-installer: Gibbon Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: gibbonedu
 product: Gibbon Installer
 published: '2025-08-01'
 poc: Public

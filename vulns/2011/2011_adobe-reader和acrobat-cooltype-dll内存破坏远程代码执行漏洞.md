@@ -3,6 +3,7 @@ title: Adobe Reader和Acrobat CoolType.dll内存破坏远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: adobe
 product: Reader
 published: '2011-05-04'
 poc: Not yet public

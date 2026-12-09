@@ -3,6 +3,7 @@ title: 用友时空KSOA系统接口PrintZPYG.jsp存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友时空KSOA
 published: '2024-07-30'
 poc: Public

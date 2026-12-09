@@ -3,6 +3,7 @@ title: Panabit Panalog 日志系统 mailcious_down_fornode.php 存在远程命�
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Panabit
 published: '2024-09-27'
 poc: Not yet public

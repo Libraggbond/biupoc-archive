@@ -3,6 +3,7 @@ title: 'lesshst-history: Less History - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Less History
 published: '2025-08-01'
 poc: Public

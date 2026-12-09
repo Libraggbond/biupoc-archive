@@ -3,6 +3,7 @@ title: 三汇SMG系统debug.php命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 三汇SMG系统
 published: '2023-10-07 10:22:25'
 poc: Not yet public

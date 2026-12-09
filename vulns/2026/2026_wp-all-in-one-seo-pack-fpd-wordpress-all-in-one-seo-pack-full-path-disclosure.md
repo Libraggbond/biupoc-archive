@@ -3,6 +3,7 @@ title: 'wp-all-in-one-seo-pack-fpd: WordPress All in One SEO Pack - Full Path Di
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress All in One SEO Pack
 published: '2026-01-08'
 poc: Public

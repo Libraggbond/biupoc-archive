@@ -3,6 +3,7 @@ title: 挂号系统存在X-Forwarded-forSQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 挂号系统
 published: '2024-09-18'
 poc: Not yet public

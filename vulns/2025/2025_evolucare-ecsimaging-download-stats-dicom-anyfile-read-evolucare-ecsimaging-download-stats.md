@@ -3,6 +3,7 @@ title: 'evolucare-ecsimaging-download-stats-dicom-anyfile-read: Evolucare Ecsima
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Evolucare Ecsimaging
 published: '2025-08-01'
 poc: Public

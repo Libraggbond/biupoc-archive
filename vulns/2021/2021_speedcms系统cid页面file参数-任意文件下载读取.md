@@ -3,6 +3,7 @@ title: SpeedCMS系统cid页面file参数-任意文件下载读取
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: SpeedCMS系统
 published: '2021-01-19'
 poc: Not yet public

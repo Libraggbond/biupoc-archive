@@ -3,6 +3,7 @@ title: Strongsoft灾害预警系统FileType.aspx页面ID参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Strongsoft灾害预警系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'e-cology-oa-e-weaver-signature-download: 泛微 OA E-Weaver SignatureDow
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA E-Weaver
 published: '2025-08-01'
 poc: Public

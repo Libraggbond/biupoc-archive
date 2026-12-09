@@ -3,6 +3,7 @@ title: 明腾CMS /mingteng/ueditor/imageup/savePath/public/upload/temp/pictitle/
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 明腾CMS
 published: '2025-03-21'
 poc: Not yet public

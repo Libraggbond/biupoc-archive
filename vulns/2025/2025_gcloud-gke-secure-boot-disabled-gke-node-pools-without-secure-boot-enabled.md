@@ -3,6 +3,7 @@ title: 'gcloud-gke-secure-boot-disabled: GKE Node Pools Without Secure Boot Enab
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-gke-secure-boot-disabled
 published: '2025-08-01'
 poc: Public

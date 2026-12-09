@@ -3,6 +3,7 @@ title: SRM智联云采系统-download-任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: SRM智联云采系统
 published: '2024-08-14'
 poc: Not yet public

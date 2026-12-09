@@ -3,6 +3,7 @@ title: 金和OA ApproveRemindSetExec.aspx 存在XML实体注入漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 金和
 product: 金和OA
 published: '2024-10-24'
 poc: Not yet public

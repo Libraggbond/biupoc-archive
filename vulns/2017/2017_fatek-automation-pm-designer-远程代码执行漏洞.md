@@ -3,6 +3,7 @@ title: Fatek Automation PM Designer 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Fatek Automation PM Designer
 published: '2017-02-14'
 poc: Not yet public

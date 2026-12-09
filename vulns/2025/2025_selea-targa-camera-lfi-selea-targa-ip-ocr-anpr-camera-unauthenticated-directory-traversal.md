@@ -3,6 +3,7 @@ title: 'selea-targa-camera-lfi: Selea Targa IP OCR-ANPR Camera - Unauthenticated
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Selea Targa IP OCR-ANPR Camera
 published: '2025-08-01'
 poc: Public

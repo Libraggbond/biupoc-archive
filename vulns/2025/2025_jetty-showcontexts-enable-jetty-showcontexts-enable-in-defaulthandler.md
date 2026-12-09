@@ -3,6 +3,7 @@ title: 'jetty-showcontexts-enable: Jetty showContexts Enable in DefaultHandler'
 cve: ''
 severity: 低危
 type: ''
+vendor: eclipse
 product: Jetty
 published: '2025-08-01'
 poc: Public

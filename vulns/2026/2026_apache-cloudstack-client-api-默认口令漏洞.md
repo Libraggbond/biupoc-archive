@@ -3,6 +3,7 @@ title: Apache CloudStack /client/api/ 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: apache
 product: Apache CloudStack
 published: '2026-04-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: JEEWMS iconController.do 存在任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: jeewms
 product: JeeWMS
 published: '2025-02-25'
 poc: Not yet public

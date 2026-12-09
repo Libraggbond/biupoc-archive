@@ -3,6 +3,7 @@ title: LiveGBS系统 apidoc 接口文档未授权访问
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: LiveGBS系统
 published: '2023-04-21'
 poc: Not yet public

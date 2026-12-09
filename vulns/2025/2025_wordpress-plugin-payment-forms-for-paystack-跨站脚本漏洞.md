@@ -3,6 +3,7 @@ title: WordPress plugin Payment Forms for Paystack 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2025-04-13'
 poc: Not yet public

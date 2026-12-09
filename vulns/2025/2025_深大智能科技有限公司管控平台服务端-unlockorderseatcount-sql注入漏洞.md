@@ -3,6 +3,7 @@ title: 深大智能科技有限公司管控平台服务端 UnLockOrderSeatCount 
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 深大智能科技有限公司管控平台服务端
 published: '2025-09-23'
 poc: Not yet public

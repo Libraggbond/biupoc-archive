@@ -3,6 +3,7 @@ title: 通达 OA submenu.php 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: tongdaOA
 published: '2024-11-18'
 poc: Not yet public

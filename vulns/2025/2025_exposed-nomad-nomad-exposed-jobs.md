@@ -3,6 +3,7 @@ title: 'exposed-nomad: Nomad - Exposed Jobs'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Nomad
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 用友 NC /uapws/service/nc.itf.bap.service.IBapIOService GetBapTable SQL
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2025-03-21'
 poc: Not yet public

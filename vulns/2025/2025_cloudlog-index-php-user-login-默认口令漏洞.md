@@ -3,6 +3,7 @@ title: Cloudlog /index.php/user/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: magicbug
 product: Cloudlog
 published: '2025-02-08'
 poc: Not yet public

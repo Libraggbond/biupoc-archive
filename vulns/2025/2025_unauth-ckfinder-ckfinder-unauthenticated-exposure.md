@@ -3,6 +3,7 @@ title: 'unauth-ckfinder: CKFinder - Unauthenticated Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CKFinder
 published: '2025-08-01'
 poc: Public

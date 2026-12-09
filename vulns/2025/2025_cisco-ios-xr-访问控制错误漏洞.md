@@ -3,6 +3,7 @@ title: Cisco IOS XR 访问控制错误漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: cisco
 product: Cisco IOS XR
 published: '2025-09-10'
 poc: Not yet public

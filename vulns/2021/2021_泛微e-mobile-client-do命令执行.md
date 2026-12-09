@@ -3,6 +3,7 @@ title: 泛微e-mobile client.do命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 泛微
 product: 泛微emobile
 published: '2021-06-24'
 poc: Not yet public

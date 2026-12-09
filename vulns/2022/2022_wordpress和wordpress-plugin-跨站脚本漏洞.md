@@ -3,6 +3,7 @@ title: WordPress和WordPress plugin 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: wordpress
 product: wordpress_gdpr&ccpa
 published: '2022-02-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Atlassian Confluence 需授权 安全缺陷漏洞 可导致远程代码�
 cve: ''
 severity: 高危
 type: 其它
+vendor: atlassian
 product: Atlassian Confluence
 published: '2024-05-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 全程云 /OA/common/mod/ajax.ashx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 全程云
 published: '2024-11-29'
 poc: Not yet public

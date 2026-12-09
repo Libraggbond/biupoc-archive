@@ -3,6 +3,7 @@ title: 'gcloud-sql-auto-storage-disabled: Automatic Storage Increase Disabled fo
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Google Cloud SQL
 published: '2025-08-01'
 poc: Public

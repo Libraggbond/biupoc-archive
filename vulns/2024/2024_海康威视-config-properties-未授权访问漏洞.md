@@ -3,6 +3,7 @@ title: 海康威视 config.properties 未授权访问漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 海康威视
 product: 海康威视
 published: '2024-08-02'
 poc: Not yet public

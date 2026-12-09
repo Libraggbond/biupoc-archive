@@ -3,6 +3,7 @@ title: 致远互联FE协作办公平台 /ncsubjass.j%73p SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 致远
 product: FE协作办公平台
 published: '2024-11-01'
 poc: Not yet public

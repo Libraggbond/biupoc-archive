@@ -3,6 +3,7 @@ title: SmarterMail 存在任意密码重置漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: SmarterMail
 published: '2026-01-22'
 poc: Not yet public

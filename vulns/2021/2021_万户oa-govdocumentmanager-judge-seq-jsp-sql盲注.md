@@ -3,6 +3,7 @@ title: 万户OA govdocumentmanager_judge_seq.jsp-SQL盲注
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2021-01-19'
 poc: Not yet public

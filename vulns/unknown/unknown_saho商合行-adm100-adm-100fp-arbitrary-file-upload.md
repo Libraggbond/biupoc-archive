@@ -3,6 +3,7 @@ title: Saho商合行 ADM100 & ADM-100FP - Arbitrary File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Saho商合行ADM100 & ADM-100FP
 published: ''
 poc: Not yet public

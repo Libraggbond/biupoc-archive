@@ -3,6 +3,7 @@ title: 用友U9 cloudERP TransWebService.asmx 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 用友
 product: 用友U9
 published: '2024-07-25'
 poc: Not yet public

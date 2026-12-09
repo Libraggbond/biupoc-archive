@@ -3,6 +3,7 @@ title: 浪潮GS企业管理软件GSP_UnitDefineWebService存在反序列化漏�
 cve: ''
 severity: 严重
 type: 远程命令执行,反序列化漏洞
+vendor: 浪潮
 product: 浪潮GS企业管理软件
 published: '2024-08-09'
 poc: Not yet public

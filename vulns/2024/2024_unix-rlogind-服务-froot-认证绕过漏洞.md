@@ -3,6 +3,7 @@ title: UNIX rlogind 服务 -froot 认证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: Gin
 published: '2024-02-22'
 poc: Not yet public

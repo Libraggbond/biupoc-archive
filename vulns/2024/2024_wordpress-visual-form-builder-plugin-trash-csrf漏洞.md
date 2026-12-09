@@ -3,6 +3,7 @@ title: WordPress Visual Form Builder Plugin Trash CSRF漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-22'
 poc: Not yet public

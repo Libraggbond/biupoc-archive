@@ -3,6 +3,7 @@ title: FLIR-AX8热成像仪applyfirmware存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: FLIR AX8
 published: '2024-10-08'
 poc: Public

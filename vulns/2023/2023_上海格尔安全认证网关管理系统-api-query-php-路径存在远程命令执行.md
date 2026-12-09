@@ -3,6 +3,7 @@ title: 上海格尔安全认证网关管理系统 /api/query.php 路径存在远
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 格尔安全认证网关
 published: '2023-03-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'honeywell-scada-config: Honeywell Scada Configuration File - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Honeywell Scada
 published: '2025-08-01'
 poc: Public

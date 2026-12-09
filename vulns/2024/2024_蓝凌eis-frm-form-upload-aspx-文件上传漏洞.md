@@ -3,6 +3,7 @@ title: 蓝凌EIS frm_form_upload.aspx 文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: landray
 product: 蓝凌EIS智慧协同平台
 published: '2024-02-22'
 poc: Not yet public

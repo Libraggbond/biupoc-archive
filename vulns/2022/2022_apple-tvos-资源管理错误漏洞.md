@@ -3,6 +3,7 @@ title: Apple tvOS 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 内存泄漏
+vendor: apple
 product: ipados
 published: '2022-05-26'
 poc: Not yet public

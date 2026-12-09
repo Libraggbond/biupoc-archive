@@ -3,6 +3,7 @@ title: 'springboot-caches: Springboot Actuator Caches'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot-caches
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'ec2-unrestricted-telnet: Restrict EC2 Telnet Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EC2
 published: '2025-08-01'
 poc: Public

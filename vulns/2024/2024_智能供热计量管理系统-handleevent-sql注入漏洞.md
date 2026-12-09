@@ -3,6 +3,7 @@ title: 智能供热计量管理系统 HandleEvent SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 智能供热计量管理系统
 published: '2024-10-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 泛微云桥e-Bridge /saveYZJFile 路径任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 泛微
 product: 泛微云桥
 published: '2021-03-16'
 poc: Not yet public

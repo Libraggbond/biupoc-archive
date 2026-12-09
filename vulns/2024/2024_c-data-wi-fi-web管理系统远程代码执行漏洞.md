@@ -3,6 +3,7 @@ title: C-Data Wi-Fi Web管理系统远程代码执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: C-Data
 published: '2024-02-22'
 poc: Not yet public

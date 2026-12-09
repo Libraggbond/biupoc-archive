@@ -3,6 +3,7 @@ title: Google Chrome 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 缓冲区溢出
+vendor: ''
 product: Google Chrome
 published: '2024-11-08'
 poc: Not yet public

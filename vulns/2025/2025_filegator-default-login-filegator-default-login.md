@@ -3,6 +3,7 @@ title: 'filegator-default-login: Filegator - Default-Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: filegator
 product: Filegator
 published: '2025-08-01'
 poc: Public

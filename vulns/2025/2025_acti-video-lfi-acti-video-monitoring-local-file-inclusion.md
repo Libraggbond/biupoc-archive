@@ -3,6 +3,7 @@ title: 'acti-video-lfi: ACTi-Video Monitoring - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: acti
 product: acti video monitoring
 published: '2025-08-01'
 poc: Public

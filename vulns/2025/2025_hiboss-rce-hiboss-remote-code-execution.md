@@ -3,6 +3,7 @@ title: 'hiboss-rce: Hiboss - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: hiboss
 published: '2025-08-01'
 poc: Public

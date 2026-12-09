@@ -3,6 +3,7 @@ title: 'exposed-filezilla-config: Exposed FileZilla Configuration File - Exposur
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: filezilla
 published: '2026-01-27'
 poc: Public

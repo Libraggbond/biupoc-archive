@@ -3,6 +3,7 @@ title: CuppaCMS v1.0任意文件读取漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: cuppacms
 product: CuppaCMS
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: LVS精益价值管理系统 DownLoad.aspx 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: LVS精益价值管理系统
 published: '2024-05-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'raspberry-shake-config: Raspberry Shake Config Detection'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: raspberry shake config
 published: '2025-08-01'
 poc: Public

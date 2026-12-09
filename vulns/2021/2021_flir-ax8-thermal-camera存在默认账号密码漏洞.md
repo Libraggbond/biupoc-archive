@@ -3,6 +3,7 @@ title: FLIR AX8 Thermal Camera存在默认账号密码漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: FLIR AX8 Thermal Camera
 published: '2021-02-03'
 poc: Not yet public

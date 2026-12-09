@@ -3,6 +3,7 @@ title: 云课网校系统 /api/uploader/localupload 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 云课网校系统
 published: '2025-11-14'
 poc: Not yet public

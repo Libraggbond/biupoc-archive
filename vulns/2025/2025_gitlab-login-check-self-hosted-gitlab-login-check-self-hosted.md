@@ -3,6 +3,7 @@ title: 'gitlab-login-check-self-hosted: Gitlab Login Check Self Hosted'
 cve: ''
 severity: 高危
 type: ''
+vendor: gitlab
 product: gitlab login check self hosted
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 仓储系统和物流管理系统CommunicateLS.aspx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 仓储系统和物流管理系统
 published: '2025-12-30'
 poc: Not yet public

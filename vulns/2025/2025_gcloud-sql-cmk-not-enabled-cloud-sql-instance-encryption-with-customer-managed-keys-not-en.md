@@ -3,6 +3,7 @@ title: 'gcloud-sql-cmk-not-enabled: Cloud SQL Instance Encryption with Customer-
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Cloud SQL
 published: '2025-08-01'
 poc: Public

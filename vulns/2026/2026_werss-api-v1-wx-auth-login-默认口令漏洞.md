@@ -3,6 +3,7 @@ title: WeRSS /api/v1/wx/auth/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: WeRSS
 published: '2026-02-25'
 poc: Not yet public

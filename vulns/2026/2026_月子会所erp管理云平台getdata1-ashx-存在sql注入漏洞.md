@@ -3,6 +3,7 @@ title: 月子会所ERP管理云平台GetData1.ashx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 月子会所ERP管理云平台
 published: '2026-02-09'
 poc: Not yet public

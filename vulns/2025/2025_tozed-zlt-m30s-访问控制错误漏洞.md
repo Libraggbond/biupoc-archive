@@ -3,6 +3,7 @@ title: TOZED ZLT M30S 访问控制错误漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: TOZED ZLT M30S
 published: '2025-12-26'
 poc: Not yet public

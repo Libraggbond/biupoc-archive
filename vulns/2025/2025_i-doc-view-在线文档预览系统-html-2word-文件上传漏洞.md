@@ -3,6 +3,7 @@ title: I Doc View 在线文档预览系统 /html/2word 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传,两高一弱2025
+vendor: ''
 product: I Doc View
 published: '2025-07-29'
 poc: Not yet public

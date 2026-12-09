@@ -3,6 +3,7 @@ title: 殡仪馆管理系统 AshesSearch.jsp 信息泄露
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: 殡仪馆管理系统
 published: '2025-12-09'
 poc: Not yet public

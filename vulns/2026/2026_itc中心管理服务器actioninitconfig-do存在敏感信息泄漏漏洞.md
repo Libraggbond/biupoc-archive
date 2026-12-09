@@ -3,6 +3,7 @@ title: itc中心管理服务器actionInitConfig.do存在敏感信息泄漏漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: itc中心管理服务器
 published: '2026-06-03'
 poc: Not yet public

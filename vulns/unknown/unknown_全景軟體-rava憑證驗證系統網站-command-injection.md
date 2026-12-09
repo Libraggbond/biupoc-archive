@@ -3,6 +3,7 @@ title: 全景軟體 RAVA憑證驗證系統網站 - Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全景軟體RAVA憑證驗證系統
 published: ''
 poc: Not yet public

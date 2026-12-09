@@ -3,6 +3,7 @@ title: 'unauthenticated-mongo-express: Mongo Express - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: mongo-express_project
 product: Mongo Express
 published: '2025-08-01'
 poc: Public

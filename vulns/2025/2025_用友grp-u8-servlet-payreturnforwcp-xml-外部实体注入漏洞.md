@@ -3,6 +3,7 @@ title: 用友GRP-U8 /servlet/PayReturnForWcp XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入,两高一弱2025
+vendor: 用友
 product: 用友GRP U8
 published: '2025-08-08'
 poc: Not yet public

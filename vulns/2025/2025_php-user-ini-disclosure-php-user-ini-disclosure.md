@@ -3,6 +3,7 @@ title: 'php-user-ini-disclosure: Php User.ini Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: php
 product: Php
 published: '2025-08-01'
 poc: Public

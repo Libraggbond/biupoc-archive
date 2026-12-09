@@ -3,6 +3,7 @@ title: 视联指挥调度平台 invite2videoconf.php 任意命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 视联指挥调度平台
 published: '2023-10-30 11:18:37'
 poc: Not yet public

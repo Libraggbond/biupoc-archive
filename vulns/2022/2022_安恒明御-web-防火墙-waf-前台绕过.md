@@ -3,6 +3,7 @@ title: 安恒明御 Web 防火墙(WAF) 前台绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 安恒
 product: 安恒明御Web防火墙
 published: '2022-07-25'
 poc: Public

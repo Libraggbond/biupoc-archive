@@ -3,6 +3,7 @@ title: Citrix Citrix Workspace App For Windows 权限管理不当
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: microsoft
 product: Citrix Workspace App
 published: '2024-09-14'
 poc: Not yet public

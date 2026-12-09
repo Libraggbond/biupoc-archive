@@ -3,6 +3,7 @@ title: OwnCloud 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: owncloud
 product: OwnCloud
 published: '2014-03-15'
 poc: Not yet public

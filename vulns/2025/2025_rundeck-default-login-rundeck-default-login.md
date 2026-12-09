@@ -3,6 +3,7 @@ title: 'rundeck-default-login: Rundeck - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: pagerduty
 product: Rundeck
 published: '2025-08-01'
 poc: Public

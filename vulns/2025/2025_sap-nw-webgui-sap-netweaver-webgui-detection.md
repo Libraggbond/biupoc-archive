@@ -3,6 +3,7 @@ title: 'sap-nw-webgui: SAP NetWeaver WebGUI Detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: SAP NetWeaver WebGUI
 published: '2025-08-01'
 poc: Public

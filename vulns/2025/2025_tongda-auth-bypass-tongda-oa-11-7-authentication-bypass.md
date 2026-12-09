@@ -3,6 +3,7 @@ title: 'tongda-auth-bypass: Tongda OA 11.7 - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: tongda2000
 product: Tongda OA 11.7
 published: '2025-08-01'
 poc: Public

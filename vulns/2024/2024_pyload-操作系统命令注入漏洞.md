@@ -3,6 +3,7 @@ title: pyLoad 操作系统命令注入漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: pyload
 product: Pyload
 published: '2024-10-28'
 poc: Not yet public

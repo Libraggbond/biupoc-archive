@@ -3,6 +3,7 @@ title: Huawei HG630 2 Router 认证绕过导致信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 华为
 product: Huawei HG630 2 Router
 published: '2021-01-19'
 poc: Not yet public

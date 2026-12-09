@@ -3,6 +3,7 @@ title: Jeecg-Boot getDictItemsByTable接口 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeecg
 product: Jeecg
 published: '2024-04-11'
 poc: Not yet public

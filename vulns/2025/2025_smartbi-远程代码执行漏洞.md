@@ -3,6 +3,7 @@ title: Smartbi 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: smartbi
 product: Smartbi
 published: '2025-08-18 15:33:14'
 poc: Not yet public

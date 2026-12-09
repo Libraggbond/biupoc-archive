@@ -3,6 +3,7 @@ title: 'wp-adivaha-sqli: WordPress adivaha Travel Plugin 2.3 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress adivaha Travel Plugin
 published: '2025-08-01'
 poc: Public

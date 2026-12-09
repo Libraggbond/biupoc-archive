@@ -3,6 +3,7 @@ title: 'geniusocean-installer: GeniusOcean Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: geniusocean installer
 published: '2025-08-01'
 poc: Public

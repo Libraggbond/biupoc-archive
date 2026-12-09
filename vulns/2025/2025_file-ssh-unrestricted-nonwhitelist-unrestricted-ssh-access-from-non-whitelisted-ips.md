@@ -3,6 +3,7 @@ title: 'file-ssh-unrestricted-nonwhitelist: Unrestricted SSH Access from Non-Whi
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: file-ssh-unrestricted-nonwhitelist
 published: '2025-08-01'
 poc: Public

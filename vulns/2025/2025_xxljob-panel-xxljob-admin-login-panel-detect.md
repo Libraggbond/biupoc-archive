@@ -3,6 +3,7 @@ title: 'xxljob-panel: XXLJOB Admin Login Panel - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: xxljob-panel
 published: '2025-08-01'
 poc: Public

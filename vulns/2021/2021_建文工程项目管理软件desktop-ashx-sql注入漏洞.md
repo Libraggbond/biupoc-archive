@@ -3,6 +3,7 @@ title: 建文工程项目管理软件Desktop.ashx-SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 建文工程项目管理软件
 published: '2021-08-11'
 poc: Not yet public

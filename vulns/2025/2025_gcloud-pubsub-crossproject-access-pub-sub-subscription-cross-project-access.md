@@ -3,6 +3,7 @@ title: 'gcloud-pubsub-crossproject-access: Pub/Sub Subscription Cross-Project Ac
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud pubsub
 published: '2025-08-01'
 poc: Public

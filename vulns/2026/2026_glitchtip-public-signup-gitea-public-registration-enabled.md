@@ -3,6 +3,7 @@ title: 'glitchtip-public-signup: Gitea Public Registration Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: gitea
 product: Gitea
 published: '2026-04-09'
 poc: Public

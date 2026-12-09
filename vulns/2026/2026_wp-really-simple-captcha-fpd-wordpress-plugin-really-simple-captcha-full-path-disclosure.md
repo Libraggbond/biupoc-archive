@@ -3,6 +3,7 @@ title: 'wp-really-simple-captcha-fpd: WordPress Plugin Really Simple CAPTCHA - F
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Plugin Really Simple CAPTCHA
 published: '2026-01-16'
 poc: Public

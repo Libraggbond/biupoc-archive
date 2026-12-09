@@ -3,6 +3,7 @@ title: Jenkins Plugin CloudBees CD 后置链接漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: jenkins
 product: Jenkins
 published: '2023-10-26'
 poc: Not yet public

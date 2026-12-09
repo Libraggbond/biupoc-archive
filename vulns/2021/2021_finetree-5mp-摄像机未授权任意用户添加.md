@@ -3,6 +3,7 @@ title: Finetree-5MP-摄像机未授权任意用户添加
 cve: ''
 severity: 高危
 type: 任意用户注册
+vendor: ''
 product: Finetree
 published: '2021-07-29'
 poc: Not yet public

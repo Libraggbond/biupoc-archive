@@ -3,6 +3,7 @@ title: 'latte-oob: Latte 3.0.20 - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Latte
 published: '2025-08-01'
 poc: Public

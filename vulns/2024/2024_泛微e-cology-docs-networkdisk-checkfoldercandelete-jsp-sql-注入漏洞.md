@@ -3,6 +3,7 @@ title: 泛微e-cology /docs/networkdisk/checkFolderCanDelete.jsp SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱
+vendor: 泛微
 product: 泛微e-cology
 published: '2024-12-27'
 poc: Not yet public

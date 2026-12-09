@@ -3,6 +3,7 @@ title: 用友U8+crm bgt/recievesms.php存在sql注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友U8 crm
 published: '2025-07-24'
 poc: Not yet public

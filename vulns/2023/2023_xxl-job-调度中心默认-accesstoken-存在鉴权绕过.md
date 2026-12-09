@@ -3,6 +3,7 @@ title: XXL-JOB 调度中心默认 accessToken 存在鉴权绕过
 cve: ''
 severity: 中危
 type: 不安全的配置
+vendor: xuxueli
 product: XXL-JOB
 published: '2023-11-01'
 poc: Not yet public

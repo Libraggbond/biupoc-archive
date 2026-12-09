@@ -3,6 +3,7 @@ title: 'gcloud-vpc-unattached-static-ips: Unattached Static External IP Addresse
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: gcloud vpc unattached static ips
 published: '2025-08-01'
 poc: Public

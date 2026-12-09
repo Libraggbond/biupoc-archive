@@ -3,6 +3,7 @@ title: 'gitea-public-repo-exposure: Gitea Public Repository - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: gitea
 product: Gitea Public Repository
 published: '2026-01-24'
 poc: Public

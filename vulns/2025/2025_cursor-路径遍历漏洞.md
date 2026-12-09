@@ -3,6 +3,7 @@ title: Cursor 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: Cursor
 published: '2025-04-11'
 poc: Not yet public

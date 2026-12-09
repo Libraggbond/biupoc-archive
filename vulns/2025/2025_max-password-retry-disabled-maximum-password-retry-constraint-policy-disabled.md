@@ -3,6 +3,7 @@ title: 'max-password-retry-disabled: Maximum Password Retry Constraint Policy - 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Maximum Password Retry Constraint Policy
 published: '2025-08-01'
 poc: Public

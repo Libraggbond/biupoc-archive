@@ -3,6 +3,7 @@ title: 'freepbx-default-login: FreePBX - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: sangoma
 product: FreePBX
 published: '2026-04-09'
 poc: Public

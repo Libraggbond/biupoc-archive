@@ -3,6 +3,7 @@ title: Infinite Automation Systems Mango Automation 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Infinite Automation Systems Mango Automation
 published: '2015-10-28'
 poc: Not yet public

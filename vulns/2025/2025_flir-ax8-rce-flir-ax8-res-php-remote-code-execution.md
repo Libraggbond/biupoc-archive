@@ -3,6 +3,7 @@ title: 'flir-ax8-rce: FLIR-AX8 res.php - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: flir
 product: FLIR-AX8
 published: '2025-08-01'
 poc: Public

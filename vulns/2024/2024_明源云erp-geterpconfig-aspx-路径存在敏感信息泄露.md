@@ -3,6 +3,7 @@ title: 明源云ERP /GetErpConfig.aspx 路径存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 明源云
 product: 明源云ERP
 published: '2024-02-28'
 poc: Not yet public

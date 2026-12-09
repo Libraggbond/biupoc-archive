@@ -3,6 +3,7 @@ title: 'wp-related-post-xss: WordPress Related Posts <= 2.1.1 - Cross Site Scrip
 cve: ''
 severity: 中危
 type: ''
+vendor: never5
 product: WordPress Related Posts
 published: '2025-08-01'
 poc: Public

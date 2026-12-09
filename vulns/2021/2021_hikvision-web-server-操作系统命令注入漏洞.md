@@ -3,6 +3,7 @@ title: Hikvision Web Server 操作系统命令注入漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: 海康威视
 product: Hikvision Web Server
 published: '2021-09-22'
 poc: Not yet public

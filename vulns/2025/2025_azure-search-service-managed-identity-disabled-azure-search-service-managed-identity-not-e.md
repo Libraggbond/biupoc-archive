@@ -3,6 +3,7 @@ title: 'azure-search-service-managed-identity-disabled: Azure Search Service Man
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Search Service Managed Identity Disabled
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 海康威视-综合安防管理平台 /eps/api/triggerSnapshot/download �
 cve: ''
 severity: 高危
 type: SSRF
+vendor: 海康威视
 product: 海康威视
 published: '2023-09-05'
 poc: Not yet public

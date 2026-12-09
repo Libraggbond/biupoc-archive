@@ -3,6 +3,7 @@ title: Apache Commons IO 资源分配控制不当漏洞 可导致拒绝服务攻
 cve: ''
 severity: 高危
 type: 其它
+vendor: apache
 product: Apache Commons IO
 published: '2024-10-08'
 poc: Not yet public

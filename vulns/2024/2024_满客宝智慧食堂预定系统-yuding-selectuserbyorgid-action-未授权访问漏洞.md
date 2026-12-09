@@ -3,6 +3,7 @@ title: 满客宝智慧食堂预定系统 /yuding/selectUserByOrgId.action 未授
 cve: ''
 severity: 中危
 type: 未授权访问,HW-2024
+vendor: ''
 product: 满客宝智慧食堂预定系统
 published: '2024-10-25'
 poc: Not yet public

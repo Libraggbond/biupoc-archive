@@ -3,6 +3,7 @@ title: HA-Bridge 网关应用 /api/devices/backup/download 文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: HA-Bridge
 published: '2023-09-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 宇视科技视频监控设备EC.php任意文件漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 宇视科技视频监控设备
 published: '2021-01-19'
 poc: Not yet public

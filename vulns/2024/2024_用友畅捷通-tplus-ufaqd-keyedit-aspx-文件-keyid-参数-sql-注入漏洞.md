@@ -3,6 +3,7 @@ title: 用友畅捷通 /tplus/UFAQD/keyEdit.aspx 文件 KeyID 参数 SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友畅捷通
 published: '2024-05-24'
 poc: Not yet public

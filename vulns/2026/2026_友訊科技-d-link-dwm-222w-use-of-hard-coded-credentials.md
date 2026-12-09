@@ -3,6 +3,7 @@ title: 友訊科技｜D-Link DWM-222W - Use of Hard-coded Credentials
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: ''
 published: '2026-11-27'
 poc: Not yet public

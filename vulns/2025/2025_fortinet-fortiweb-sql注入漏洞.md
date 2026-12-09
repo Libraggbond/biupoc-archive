@@ -3,6 +3,7 @@ title: Fortinet FortiWeb SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: fortinet
 product: Fortinet FortiWeb
 published: '2025-07-15 16:12:37'
 poc: Not yet public

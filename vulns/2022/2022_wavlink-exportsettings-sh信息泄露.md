@@ -3,6 +3,7 @@ title: wavlink ExportSettings.sh信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: wavlink
 product: wavlink
 published: '2022-07-19'
 poc: Not yet public

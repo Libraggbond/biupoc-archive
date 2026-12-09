@@ -3,6 +3,7 @@ title: 全程云 /OA/PES/QCPES.asmx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 全程云
 published: '2024-11-08'
 poc: Not yet public

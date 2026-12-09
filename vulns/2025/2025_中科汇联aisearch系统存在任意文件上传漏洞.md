@@ -3,6 +3,7 @@ title: 中科汇联AiSearch系统存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 中科汇联AiSearch系统
 published: '2025-07-17 14:29:11'
 poc: Not yet public

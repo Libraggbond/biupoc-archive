@@ -3,6 +3,7 @@ title: 数字通云平台智慧政务DPA /index SQL 注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 数字通云平台智慧政务DPA
 published: '2024-10-25'
 poc: Not yet public

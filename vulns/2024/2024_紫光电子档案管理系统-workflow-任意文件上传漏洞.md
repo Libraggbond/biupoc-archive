@@ -3,6 +3,7 @@ title: 紫光电子档案管理系统 WorkFlow 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 紫光
 product: 紫光电子档案管理系统
 published: '2024-04-07'
 poc: Not yet public

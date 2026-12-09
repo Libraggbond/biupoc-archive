@@ -3,6 +3,7 @@ title: 金和OA JC6 UploadFileBlock 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 金和
 product: 金和OA
 published: '2024-03-31'
 poc: Not yet public

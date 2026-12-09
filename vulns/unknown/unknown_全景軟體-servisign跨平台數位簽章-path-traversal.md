@@ -3,6 +3,7 @@ title: 全景軟體 ServiSign跨平台數位簽章 - Path Traversal
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全景軟體ServiSign
 published: ''
 poc: Not yet public

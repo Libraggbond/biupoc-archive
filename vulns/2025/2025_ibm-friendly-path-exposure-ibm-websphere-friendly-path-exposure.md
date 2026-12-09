@@ -3,6 +3,7 @@ title: 'ibm-friendly-path-exposure: IBM Websphere Friendly Path Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ibm
 product: IBM Websphere
 published: '2025-08-01'
 poc: Public

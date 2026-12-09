@@ -3,6 +3,7 @@ title: 泛微 e-office UploadFile.php文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 泛微
 product: 泛微E-Office
 published: '2023-08-29'
 poc: Not yet public

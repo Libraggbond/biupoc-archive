@@ -3,6 +3,7 @@ title: Symfony 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: sensiolabs
 product: Symfony
 published: '2024-11-08'
 poc: Not yet public

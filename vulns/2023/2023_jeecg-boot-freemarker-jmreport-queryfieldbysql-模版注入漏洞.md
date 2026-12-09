@@ -3,6 +3,7 @@ title: Jeecg-Boot Freemarker /jmreport/queryFieldBySql 模版注入漏洞
 cve: ''
 severity: 严重
 type: SSTI
+vendor: jeecg
 product: Jeecg
 published: '2023-08-13'
 poc: Public

@@ -3,6 +3,7 @@ title: Eking管理易 FileDownload 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: Eking管理易FileDownload
 published: '2024-08-07'
 poc: Not yet public

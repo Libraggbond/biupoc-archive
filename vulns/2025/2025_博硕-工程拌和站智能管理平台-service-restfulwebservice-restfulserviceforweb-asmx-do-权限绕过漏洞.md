@@ -3,6 +3,7 @@ title: 博硕 工程拌和站智能管理平台 /Service/RESTFulWebService/RESTF
 cve: ''
 severity: 严重
 type: 权限绕过,HW-2023
+vendor: ''
 product: 博硕 工程拌和站智能管理平台
 published: '2025-11-07'
 poc: Not yet public

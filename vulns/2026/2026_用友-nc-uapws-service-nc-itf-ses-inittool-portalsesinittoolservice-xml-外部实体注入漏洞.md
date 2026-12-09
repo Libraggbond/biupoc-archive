@@ -3,6 +3,7 @@ title: 用友 NC /uapws/service/nc.itf.ses.inittool.PortalSESInitToolService XML
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 用友
 product: 用友NC
 published: '2026-02-06'
 poc: Public

@@ -3,6 +3,7 @@ title: Zyxel多款产品 操作系统命令注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: zyxel
 product: wax650s
 published: '2024-09-03'
 poc: Not yet public

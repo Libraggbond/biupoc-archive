@@ -3,6 +3,7 @@ title: 'quantserve-pixel-csp-bypass: Content-Security-Policy Bypass - Quantserve
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Quantserve Pixel
 published: '2025-08-01'
 poc: Public

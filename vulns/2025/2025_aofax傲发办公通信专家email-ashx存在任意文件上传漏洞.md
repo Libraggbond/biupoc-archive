@@ -3,6 +3,7 @@ title: AOFAX傲发办公通信专家email.ashx存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: AOFAX傲发办公通信专家
 published: '2025-05-27'
 poc: Not yet public

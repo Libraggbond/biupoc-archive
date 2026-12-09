@@ -3,6 +3,7 @@ title: 'wazuh-default-login: Wazuh - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: wazuh
 product: Wazuh
 published: '2025-08-01'
 poc: Public

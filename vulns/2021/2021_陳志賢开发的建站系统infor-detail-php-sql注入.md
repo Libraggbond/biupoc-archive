@@ -3,6 +3,7 @@ title: 陳志賢开发的建站系统infor_detail.php sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 陳志賢開發の建站系統
 published: '2021-12-01'
 poc: Not yet public

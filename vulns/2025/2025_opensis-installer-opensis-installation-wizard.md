@@ -3,6 +3,7 @@ title: 'opensis-installer: openSIS Installation Wizard'
 cve: ''
 severity: 高危
 type: ''
+vendor: os4ed
 product: openSIS
 published: '2025-08-01'
 poc: Public

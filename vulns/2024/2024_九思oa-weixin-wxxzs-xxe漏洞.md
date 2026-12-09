@@ -3,6 +3,7 @@ title: 九思OA weixin_Wxxzs XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 九思
 product: 九思OA
 published: '2024-11-22 18:15:27'
 poc: Not yet public

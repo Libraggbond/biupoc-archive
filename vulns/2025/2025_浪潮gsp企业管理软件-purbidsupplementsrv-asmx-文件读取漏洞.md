@@ -3,6 +3,7 @@ title: 浪潮GSP企业管理软件 PurBidsupplementsrv.asmx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 浪潮
 product: 浪潮GSP企业管理软件
 published: '2025-07-07 15:51:27'
 poc: Public

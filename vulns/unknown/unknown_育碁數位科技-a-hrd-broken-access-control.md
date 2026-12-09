@@ -3,6 +3,7 @@ title: 育碁數位科技 a+HRD - Broken Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 育碁數位科技a+HRD
 published: ''
 poc: Not yet public

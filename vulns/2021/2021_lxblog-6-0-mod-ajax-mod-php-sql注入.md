@@ -3,6 +3,7 @@ title: LxBlog 6.0 /mod/ajax_mod.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: LxBlog
 published: '2021-01-19'
 poc: Not yet public

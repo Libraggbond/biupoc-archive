@@ -3,6 +3,7 @@ title: 关于联查人员卡片viewPsnCard服务存在SQL注入漏洞修复方�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: viewPsnCard
 published: '2025-04-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Jeeplus快速开发平台 registerUser SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: jeeplus
 product: JeePlus
 published: '2024-02-06'
 poc: Not yet public

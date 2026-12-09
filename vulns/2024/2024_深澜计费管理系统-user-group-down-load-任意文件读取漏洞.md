@@ -3,6 +3,7 @@ title: 深澜计费管理系统 /user/group/down-load 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 深澜计费管理系统
 published: '2024-06-14'
 poc: Not yet public

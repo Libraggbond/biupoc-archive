@@ -3,6 +3,7 @@ title: 'tpshop-directory-traversal: Tpshop Directory Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Tpshop
 published: '2025-09-01'
 poc: Not yet public

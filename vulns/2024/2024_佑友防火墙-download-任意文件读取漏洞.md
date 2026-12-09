@@ -3,6 +3,7 @@ title: 佑友防火墙 download 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 佑友防火墙
 published: '2024-06-13'
 poc: Not yet public

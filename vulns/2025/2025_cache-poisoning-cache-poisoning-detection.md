@@ -3,6 +3,7 @@ title: 'cache-poisoning: Cache Poisoning Detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: cache poisoning
 published: '2025-08-01'
 poc: Public

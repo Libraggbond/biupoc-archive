@@ -3,6 +3,7 @@ title: 东胜物流软件 OpSailingDateListHtmlGridSource.aspx 存在SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2026-03-23'
 poc: Not yet public

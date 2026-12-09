@@ -3,6 +3,7 @@ title: TONGDA Office Anywhere SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 通达
 product: TONGDA Office Anywhere
 published: '2024-11-03'
 poc: Not yet public

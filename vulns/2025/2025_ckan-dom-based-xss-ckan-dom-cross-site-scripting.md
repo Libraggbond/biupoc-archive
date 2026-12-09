@@ -3,6 +3,7 @@ title: 'ckan-dom-based-xss: CKAN - DOM Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: okfn
 product: CKAN
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress plugin Easy Tynt 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: Easy Tynt
 published: '2025-01-18'
 poc: Not yet public

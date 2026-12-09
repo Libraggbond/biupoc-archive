@@ -3,6 +3,7 @@ title: KeySight N6854A和N6841A RF传感器不安全的反序列化漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: KeySight N6854A和N6841A RF传感器
 published: '2024-02-22'
 poc: Not yet public

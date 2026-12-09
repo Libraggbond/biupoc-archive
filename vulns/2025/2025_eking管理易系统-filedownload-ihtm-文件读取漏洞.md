@@ -3,6 +3,7 @@ title: Eking管理易系统 /FileDownload.ihtm 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Eking管理易系统
 published: '2025-03-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'loytec-default-password: Loytec PLC - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Loytec PLC
 published: '2025-08-01'
 poc: Public

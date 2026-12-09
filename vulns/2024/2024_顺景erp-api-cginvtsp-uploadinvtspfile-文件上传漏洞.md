@@ -3,6 +3,7 @@ title: 顺景ERP /api/cgInvtSp/UploadInvtSpFile 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 顺景ERP
 published: '2024-10-12'
 poc: Not yet public

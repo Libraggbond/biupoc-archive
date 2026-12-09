@@ -3,6 +3,7 @@ title: Adobe ColdFusion manager.cfc远程代码执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: adobe
 product: Adobe ColdFusion
 published: '2024-04-18'
 poc: Not yet public

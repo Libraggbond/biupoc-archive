@@ -3,6 +3,7 @@ title: 云网oa setup.jsp 存在系统重置
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: 云网OA
 published: '2025-02-18'
 poc: Not yet public

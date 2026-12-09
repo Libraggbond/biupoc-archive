@@ -3,6 +3,7 @@ title: 金山 V8/V9 终端安全系统 /upload.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 金山 终端安全系统V8 V9
 published: '2022-08-19'
 poc: Not yet public

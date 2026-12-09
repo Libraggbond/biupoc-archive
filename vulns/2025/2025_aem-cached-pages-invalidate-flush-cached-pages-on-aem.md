@@ -3,6 +3,7 @@ title: 'aem-cached-pages: Invalidate / Flush Cached Pages on AEM'
 cve: ''
 severity: 低危
 type: ''
+vendor: adobe
 product: aemcachedpages
 published: '2025-08-01'
 poc: Public

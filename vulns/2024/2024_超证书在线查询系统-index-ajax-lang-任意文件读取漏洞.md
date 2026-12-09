@@ -3,6 +3,7 @@ title: 超证书在线查询系统 /index/ajax/lang 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 超证书在线查询系统
 published: '2024-07-30'
 poc: Not yet public

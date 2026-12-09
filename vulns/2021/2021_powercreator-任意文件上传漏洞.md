@@ -3,6 +3,7 @@ title: Powercreator 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Powercreator
 published: '2021-03-11'
 poc: Not yet public

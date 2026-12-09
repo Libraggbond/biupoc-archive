@@ -3,6 +3,7 @@ title: 联软安渡 UniNXG 安全数据交换系统SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 联软安渡UniNXG
 published: '2024-07-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 世纪信通 DownLoadFiles 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏,任意文件读取
+vendor: ''
 product: 世纪信通DownLoadFiles
 published: '2024-04-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'EMQ-default-password: EMQ Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EMQ default password
 published: '2025-08-01'
 poc: Public

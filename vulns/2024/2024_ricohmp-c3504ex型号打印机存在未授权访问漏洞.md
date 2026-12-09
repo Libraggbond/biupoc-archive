@@ -3,6 +3,7 @@ title: RICOHMP C3504ex型号打印机存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: RICOHMP C3504ex
 published: '2024-12-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 杜特网上订单系统getUserImage存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 杜特网上订单系统
 published: '2024-12-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: X.Org libXxf86vm ‘XF86VidModeGetGammaRamp()’函数远程代码执行�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: X.Org libXxf86vm
 published: '2013-06-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: wordpress /wp-json/wp/v2/users 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: wordpress
 product: wordpress
 published: '2025-10-17'
 poc: Not yet public

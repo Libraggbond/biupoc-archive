@@ -3,6 +3,7 @@ title: Smanga动漫管理平台 /php/get-image-list.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: AI,命令执行
+vendor: ''
 product: Smanga动漫管理平台
 published: '2026-04-30'
 poc: Public

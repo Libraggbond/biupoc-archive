@@ -3,6 +3,7 @@ title: reNgine 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Gin
 published: '2025-02-06'
 poc: Not yet public

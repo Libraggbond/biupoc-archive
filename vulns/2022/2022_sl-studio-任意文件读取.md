@@ -3,6 +3,7 @@ title: SL-Studio 任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: SL-Studio
 published: '2022-01-18'
 poc: Not yet public

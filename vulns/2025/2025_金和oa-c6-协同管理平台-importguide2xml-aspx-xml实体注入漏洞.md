@@ -3,6 +3,7 @@ title: 金和OA C6 协同管理平台 ImportGuide2Xml.aspx XML实体注入漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 金和
 product: 金和OA
 published: '2025-05-26'
 poc: Not yet public

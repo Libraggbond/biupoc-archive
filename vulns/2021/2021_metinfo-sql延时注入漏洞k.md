@@ -3,6 +3,7 @@ title: metinfo SQL延时注入漏洞K
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: metinfo
 product: MetInfo
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 朗速ERP /WebDwgDefault.aspx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 朗速ERP
 published: '2026-03-09'
 poc: Not yet public

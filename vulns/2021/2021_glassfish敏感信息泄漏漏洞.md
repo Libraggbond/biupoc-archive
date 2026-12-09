@@ -3,6 +3,7 @@ title: Glassfish敏感信息泄漏漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: Glassfish
 published: '2021-01-19'
 poc: Not yet public

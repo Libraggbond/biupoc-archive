@@ -3,6 +3,7 @@ title: phpMyAdmin 安全漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: php
 product: PHP
 published: '2018-06-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'huawei-home-gateway-hg659-fileread: Huawei Home Gateway Hg659 Fileread'
 cve: ''
 severity: 高危
 type: ''
+vendor: 华为
 product: Huawei Home Gateway Hg659
 published: '2025-08-01'
 poc: Public

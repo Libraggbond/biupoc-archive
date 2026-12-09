@@ -21,4 +21,4 @@
 | 2025-08-01 | CVE-2005-3344 | [CVE-2005-3344: Horde Groupware Unauthenticated Admin Access](CVE-2005-3344_horde-groupware-unauthenticated-admin-access.md) | 高危 | - | Horde Groupware | ✅ |
 | 2025-08-01 | CVE-2005-3634 | [CVE-2005-3634: SAP Web Application Server 6.x/7.0 - Open Redirect](CVE-2005-3634_sap-web-application-server-6-x-7-0-open-redirect.md) | 中危 | - | SAP Web Application Server | ✅ |
 | 2025-08-01 | CVE-2005-4385 | [CVE-2005-4385: Cofax <=2.0RC3 - Cross-Site Scripting](CVE-2005-4385_cofax-2-0rc3-cross-site-scripting.md) | 中危 | - | Cofax | ✅ |
-| 2026-12-08 | CVE-2005-1921 | [CVE-2005-1921: PEAR XML_RPC <= 1.3.0 - PHP Eval Injection](CVE-2005-1921_pear-xml-rpc-1-3-0-php-eval-injection.md) | 高危 | - | - | ✅ |
+| 2026-12-08 | CVE-2005-1921 | [CVE-2005-1921: PEAR XML_RPC <= 1.3.0 - PHP Eval Injection](CVE-2005-1921_pear-xml-rpc-1-3-0-php-eval-injection.md) | 高危 | - | xml_rpc | ✅ |

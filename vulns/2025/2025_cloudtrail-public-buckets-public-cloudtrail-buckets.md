@@ -3,6 +3,7 @@ title: 'cloudtrail-public-buckets: Public CloudTrail Buckets'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cloudtrail-public-buckets
 published: '2025-08-01'
 poc: Public

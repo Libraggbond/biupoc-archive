@@ -3,6 +3,7 @@ title: delta enteliTOUCH存在登录绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: delta enteliTOUCH
 published: '2023-06-02'
 poc: Not yet public

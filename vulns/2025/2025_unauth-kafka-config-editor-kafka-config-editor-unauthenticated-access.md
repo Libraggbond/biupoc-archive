@@ -3,6 +3,7 @@ title: 'unauth-kafka-config-editor: Kafka Config Editor - Unauthenticated Access
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: kafka-config-editor
 published: '2025-12-02'
 poc: Public

@@ -3,6 +3,7 @@ title: 安全用电管理云平台 getDeviceInfoById SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 安全用电管理云平台
 published: '2024-11-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友NCCloud TtOpeningBalanceService 接口存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 用友
 product: 用友NC
 published: '2023-03-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 通天星CMSV6车载视频监控平台SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 通天星CMSV6车载视频监控平台
 published: '2024-07-22'
 poc: Not yet public

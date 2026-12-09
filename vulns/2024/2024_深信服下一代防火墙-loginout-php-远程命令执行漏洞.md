@@ -3,6 +3,7 @@ title: 深信服下一代防火墙 LogInOut.php 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: 深信服
 product: 下一代防火墙
 published: '2024-07-04'
 poc: Not yet public

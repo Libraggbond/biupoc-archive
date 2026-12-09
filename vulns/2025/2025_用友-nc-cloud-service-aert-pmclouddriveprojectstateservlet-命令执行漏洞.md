@@ -3,6 +3,7 @@ title: 用友 NC Cloud /service/~aert/PMCloudDriveProjectStateServlet 命令执�
 cve: ''
 severity: 高危
 type: 命令执行,AI
+vendor: 用友
 product: 用友NC Cloud
 published: '2025-05-23'
 poc: Not yet public

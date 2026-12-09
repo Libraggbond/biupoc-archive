@@ -3,6 +3,7 @@ title: 'fastjson-1-2-62-rce: Fastjson 1.2.62 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: alibaba
 product: Fastjson
 published: '2025-08-01'
 poc: Public

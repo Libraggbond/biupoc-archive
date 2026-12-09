@@ -3,6 +3,7 @@ title: 'spon-ip-intercom-file-read: Spon Ip Intercom File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Spon Ip Intercom
 published: '2025-09-01'
 poc: Not yet public

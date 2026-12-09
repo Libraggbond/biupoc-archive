@@ -3,6 +3,7 @@ title: 'marimo-proxy-abuse: Marimo > 0.9.20 - Proxy Abuse'
 cve: ''
 severity: 中危
 type: ''
+vendor: marimo-team
 product: Marimo Proxy Abuse
 published: '2026-04-09'
 poc: Public

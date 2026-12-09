@@ -3,6 +3,7 @@ title: 'laravel-debugbar-exposure: Laravel Debugbar - Sensitive Information Expo
 cve: ''
 severity: 中危
 type: ''
+vendor: laravel
 product: Laravel Debugbar
 published: '2026-06-17'
 poc: Public

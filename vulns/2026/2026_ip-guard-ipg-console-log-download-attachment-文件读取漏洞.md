@@ -3,6 +3,7 @@ title: IP-guard /ipg/console/Log/download_attachment 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: IP guard
 published: '2026-02-06'
 poc: Not yet public

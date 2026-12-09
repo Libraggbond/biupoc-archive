@@ -3,6 +3,7 @@ title: WordPress plugin Sticky Buttons 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: Sticky Buttons
 published: '2025-01-27'
 poc: Not yet public

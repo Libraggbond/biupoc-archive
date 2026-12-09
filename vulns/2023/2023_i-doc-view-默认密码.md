@@ -3,6 +3,7 @@ title: I Doc View 默认密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: I Doc View
 published: '2023-11-24'
 poc: Not yet public

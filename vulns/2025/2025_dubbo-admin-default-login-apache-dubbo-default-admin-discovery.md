@@ -3,6 +3,7 @@ title: 'dubbo-admin-default-login: Apache Dubbo - Default Admin Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Dubbo
 published: '2025-08-01'
 poc: Public

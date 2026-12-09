@@ -3,6 +3,7 @@ title: 金蝶Apusic应用服务器 未授权目录遍历漏洞
 cve: ''
 severity: 低危
 type: 目录遍历,信息泄漏
+vendor: 金蝶
 product: 金蝶天燕Apusic应用服务器
 published: '2024-04-05'
 poc: Not yet public

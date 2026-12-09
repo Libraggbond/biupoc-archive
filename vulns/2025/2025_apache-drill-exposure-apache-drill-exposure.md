@@ -3,6 +3,7 @@ title: 'apache-drill-exposure: Apache Drill Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Apache Drill
 published: '2025-08-01'
 poc: Public

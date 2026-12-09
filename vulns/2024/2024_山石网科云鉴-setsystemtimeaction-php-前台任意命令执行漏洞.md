@@ -3,6 +3,7 @@ title: 山石网科云鉴 setSystemTimeAction.php 前台任意命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 山石网科云鉴
 published: '2024-04-30 18:56:54'
 poc: Not yet public

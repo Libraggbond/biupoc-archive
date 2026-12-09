@@ -3,6 +3,7 @@ title: 'tongda-v2017-uploadfile: 通达OA v2017 action_upload.php 任意文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA v2017
 published: '2025-08-01'
 poc: Public

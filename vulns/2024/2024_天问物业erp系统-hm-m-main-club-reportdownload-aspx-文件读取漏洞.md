@@ -3,6 +3,7 @@ title: 天问物业ERP系统 /HM/M_Main/Club/ReportDownLoad.aspx 文件读取漏
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 天问
 product: 天问物业ERP系统
 published: '2024-09-14'
 poc: Not yet public

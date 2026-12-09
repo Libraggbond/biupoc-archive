@@ -3,6 +3,7 @@ title: 'jboss-web-service: JBoss Web Service Console - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: JBoss Web Service Console
 published: '2025-08-01'
 poc: Public

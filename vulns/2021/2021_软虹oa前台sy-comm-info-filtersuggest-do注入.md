@@ -3,6 +3,7 @@ title: 软虹OA前台SY_COMM_INFO.filterSuggest.do注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 軟虹OA
 published: '2021-09-27'
 poc: Not yet public

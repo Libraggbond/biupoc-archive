@@ -3,6 +3,7 @@ title: 星网锐捷某视频话机设备pwdsetting-管理密码泄漏
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 锐捷
 product: starunpdsetting
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 网神-SecGate-3600-防火墙 log_import_save 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 网神SecGate3600防火墙
 published: '2024-10-16'
 poc: Not yet public

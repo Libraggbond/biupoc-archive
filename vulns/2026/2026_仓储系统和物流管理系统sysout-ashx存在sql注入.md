@@ -3,6 +3,7 @@ title: 仓储系统和物流管理系统SysOut.ashx存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 仓储系统物流管理系统
 published: '2026-01-11'
 poc: Not yet public

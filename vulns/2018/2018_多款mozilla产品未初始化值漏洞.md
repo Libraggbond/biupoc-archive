@@ -3,6 +3,7 @@ title: 多款Mozilla产品未初始化值漏洞
 cve: ''
 severity: 高危
 type: 数组索引验证不当
+vendor: ''
 product: enterprise_linux_server_eus
 published: '2018-06-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-org-service-account-creation: Service Account Creation Not Disabl
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud org service account creation
 published: '2025-08-01'
 poc: Public

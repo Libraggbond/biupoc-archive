@@ -3,6 +3,7 @@ title: Atlassian Bamboo Data Center And Server 需授权 文件包含漏洞
 cve: ''
 severity: 高危
 type: 远程文件包含
+vendor: atlassian
 product: Atlassian Bamboo
 published: '2024-07-17'
 poc: Not yet public

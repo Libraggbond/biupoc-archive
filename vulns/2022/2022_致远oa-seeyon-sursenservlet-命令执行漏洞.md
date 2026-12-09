@@ -3,6 +3,7 @@ title: 致远OA /seeyon/sursenServlet 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 致远
 product: 致远
 published: '2022-01-26'
 poc: Public

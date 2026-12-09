@@ -3,6 +3,7 @@ title: 'amazon-s3-elysium-csp-bypass: Content-Security-Policy Bypass - Amazon S3
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: amazon s3
 published: '2025-08-01'
 poc: Public

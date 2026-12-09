@@ -3,6 +3,7 @@ title: TP-link-Wifi权限绕过
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: tp-link
 product: TP-link-Wifi
 published: '2022-01-04'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Sobey Solar网络管理系统 默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Sobey Solar
 published: '2021-07-26'
 poc: Not yet public

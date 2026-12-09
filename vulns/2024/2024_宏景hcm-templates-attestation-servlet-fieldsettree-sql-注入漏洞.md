@@ -3,6 +3,7 @@ title: 宏景HCM /templates/attestation/.. /.. /servlet/fieldsettree SQL 注入�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 宏景
 product: 宏景HCM
 published: '2024-11-15'
 poc: Not yet public

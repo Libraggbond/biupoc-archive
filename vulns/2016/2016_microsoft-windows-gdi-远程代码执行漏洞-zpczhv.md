@@ -3,6 +3,7 @@ title: Microsoft Windows GDI 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: microsoft
 product: Windows
 published: '2016-10-14'
 poc: Not yet public

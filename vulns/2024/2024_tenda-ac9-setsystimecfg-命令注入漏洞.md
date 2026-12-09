@@ -3,6 +3,7 @@ title: Tenda AC9 SetSysTimeCfg 命令注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: Tenda AC9
 published: '2024-02-22'
 poc: Not yet public

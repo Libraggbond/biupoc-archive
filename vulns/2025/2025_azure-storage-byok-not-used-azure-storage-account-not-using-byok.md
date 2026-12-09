@@ -3,6 +3,7 @@ title: 'azure-storage-byok-not-used: Azure Storage Account Not Using BYOK'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Storage
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: HP LaserJet M403dn存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: HP LaserJet M403dn
 published: '2023-12-05'
 poc: Not yet public

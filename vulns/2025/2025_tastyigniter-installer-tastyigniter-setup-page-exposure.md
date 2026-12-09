@@ -3,6 +3,7 @@ title: 'tastyigniter-installer: TastyIgniter Setup Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: tastyigniter
 product: TastyIgniter Installer
 published: '2025-08-01'
 poc: Public

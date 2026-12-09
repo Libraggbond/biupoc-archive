@@ -3,6 +3,7 @@ title: 联软IT安全运维管理系统Log4j远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: 联软IT安全运维管理系统
 published: '2021-12-21'
 poc: Not yet public

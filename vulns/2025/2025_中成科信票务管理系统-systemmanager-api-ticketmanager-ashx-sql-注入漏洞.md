@@ -3,6 +3,7 @@ title: 中成科信票务管理系统 /SystemManager/Api/TicketManager.ashx SQL 
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 中成科信票务管理系统
 published: '2025-11-28'
 poc: Not yet public

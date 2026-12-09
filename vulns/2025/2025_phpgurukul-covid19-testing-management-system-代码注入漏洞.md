@@ -3,6 +3,7 @@ title: PHPGurukul COVID19 Testing Management System 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: php
 product: PHP
 published: '2025-06-23 00:13:29'
 poc: Not yet public

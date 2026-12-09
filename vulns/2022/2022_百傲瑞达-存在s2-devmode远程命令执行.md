@@ -3,6 +3,7 @@ title: 百傲瑞达-存在S2-Devmode远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 百傲瑞达
 published: '2022-06-06'
 poc: Not yet public

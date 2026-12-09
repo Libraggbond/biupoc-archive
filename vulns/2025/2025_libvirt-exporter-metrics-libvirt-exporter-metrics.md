@@ -3,6 +3,7 @@ title: 'libvirt-exporter-metrics: Libvirt Exporter Metrics'
 cve: ''
 severity: 低危
 type: ''
+vendor: redhat
 product: libvirt exporter metrics
 published: '2025-08-01'
 poc: Public

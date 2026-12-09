@@ -3,6 +3,7 @@ title: 'justboil-me-image-upload: JustBoil.me Images Plugin - Exposed Image Uplo
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: justboil-me-image-upload
 published: '2025-08-01'
 poc: Public

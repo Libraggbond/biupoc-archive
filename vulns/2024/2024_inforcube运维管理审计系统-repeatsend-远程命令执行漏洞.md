@@ -3,6 +3,7 @@ title: InforCube运维管理审计系统 repeatsend 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: InforCube运维管理审计系统
 published: '2024-07-09 19:43:14'
 poc: Public

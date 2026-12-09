@@ -3,6 +3,7 @@ title: 'huawei-hg659-lfi: HUAWEI HG659 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: 华为
 product: Huawei HG659
 published: '2025-08-01'
 poc: Public

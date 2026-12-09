@@ -3,6 +3,7 @@ title: imo云办公室系统Imo_UpLoadUI.php-任意文件上传获得Shell
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: IMO云办公室
 published: '2021-01-19'
 poc: Not yet public

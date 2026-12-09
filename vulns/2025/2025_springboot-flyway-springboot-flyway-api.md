@@ -3,6 +3,7 @@ title: 'springboot-flyway: Springboot Flyway API'
 cve: ''
 severity: 低危
 type: ''
+vendor: spring
 product: Spring Boot Flyway
 published: '2025-08-01'
 poc: Public

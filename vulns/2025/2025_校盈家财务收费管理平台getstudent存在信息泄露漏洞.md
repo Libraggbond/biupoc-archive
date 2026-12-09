@@ -3,6 +3,7 @@ title: 校盈家财务收费管理平台getstudent存在信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 校盈家财务收费管理平台
 published: '2025-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Jeecg Boot JimuReport testConnection 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: jeecg
 product: Jeecg Boot JimuReport
 published: '2023-08-19'
 poc: Not yet public

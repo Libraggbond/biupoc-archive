@@ -3,6 +3,7 @@ title: 鼎新數智｜EasyFlow .NET與EasyFlow AiNet - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鼎新數智EasyFlow .NET與EasyFlow AiNet
 published: ''
 poc: Not yet public

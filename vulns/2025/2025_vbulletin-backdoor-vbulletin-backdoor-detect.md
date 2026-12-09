@@ -3,6 +3,7 @@ title: 'vbulletin-backdoor: vBulletin Backdoor - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: vbulletin
 product: vBulletin
 published: '2025-08-01'
 poc: Public

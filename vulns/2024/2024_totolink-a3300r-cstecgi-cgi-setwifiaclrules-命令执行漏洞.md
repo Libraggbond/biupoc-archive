@@ -3,6 +3,7 @@ title: TOTOLINK A3300R /cstecgi.cgi setWiFiAclRules 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱
+vendor: totolink
 product: TOTOLINK A3300R
 published: '2024-09-20'
 poc: Not yet public

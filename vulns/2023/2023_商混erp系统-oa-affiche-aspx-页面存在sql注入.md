@@ -3,6 +3,7 @@ title: 商混ERP系统 /OA/Affiche.aspx 页面存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ERP
 published: '2023-09-11'
 poc: Not yet public

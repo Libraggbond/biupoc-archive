@@ -3,6 +3,7 @@ title: 'azure-nsg-mysql-unrestricted: Unrestricted MySQL Database Access in Azur
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure NSG MySQL Unrestricted
 published: '2025-08-01'
 poc: Public

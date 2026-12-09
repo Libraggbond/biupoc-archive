@@ -3,6 +3,7 @@ title: TYPO3 Dictionary extension 未明任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: mmc
 product: TYPO3
 published: '2008-12-31'
 poc: Not yet public

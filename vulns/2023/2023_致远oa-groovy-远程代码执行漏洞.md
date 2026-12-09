@@ -3,6 +3,7 @@ title: 致远OA groovy 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 致远
 product: 致远OA
 published: '2023-08-04'
 poc: Not yet public

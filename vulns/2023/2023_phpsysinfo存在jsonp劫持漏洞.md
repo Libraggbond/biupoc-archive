@@ -3,6 +3,7 @@ title: phpsysinfo存在JSONP劫持漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: php
 product: PHP
 published: '2023-08-30'
 poc: Not yet public

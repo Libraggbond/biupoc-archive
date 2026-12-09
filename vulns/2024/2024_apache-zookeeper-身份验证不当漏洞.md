@@ -3,6 +3,7 @@ title: Apache ZooKeeper 身份验证不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Zookeeper
 published: '2024-11-07'
 poc: Not yet public

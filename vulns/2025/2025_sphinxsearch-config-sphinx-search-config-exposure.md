@@ -3,6 +3,7 @@ title: 'sphinxsearch-config: Sphinx Search Config - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: sphinxsearch-config
 published: '2025-08-01'
 poc: Public

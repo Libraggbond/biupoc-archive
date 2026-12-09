@@ -3,6 +3,7 @@ title: Aria2 webui管理端存在未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Aria2
 published: '2021-08-16'
 poc: Not yet public

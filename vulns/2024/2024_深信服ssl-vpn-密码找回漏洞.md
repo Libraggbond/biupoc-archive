@@ -3,6 +3,7 @@ title: 深信服SSL VPN 密码找回漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: 深信服
 product: ssl
 published: '2024-08-15'
 poc: Not yet public

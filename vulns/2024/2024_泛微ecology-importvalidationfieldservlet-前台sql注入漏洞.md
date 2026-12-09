@@ -3,6 +3,7 @@ title: 泛微ecology ImportValidationFieldServlet 前台SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 泛微
 product: 泛微ecology
 published: '2024-09-25'
 poc: Public

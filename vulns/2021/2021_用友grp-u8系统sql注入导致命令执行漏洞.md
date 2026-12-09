@@ -3,6 +3,7 @@ title: 用友GRP-U8系统SQL注入导致命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 用友
 product: 用友GRP-U8
 published: '2021-07-16'
 poc: Not yet public

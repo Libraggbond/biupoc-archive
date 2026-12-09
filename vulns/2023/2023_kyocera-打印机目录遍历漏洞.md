@@ -3,6 +3,7 @@ title: KYOCERA-打印机目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: KYOCERA
 published: '2023-07-08'
 poc: Not yet public

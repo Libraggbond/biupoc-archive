@@ -3,6 +3,7 @@ title: Apache Commons Text StringLookup 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: apache
 product: Apache Commons Text
 published: '2022-10-14'
 poc: Not yet public

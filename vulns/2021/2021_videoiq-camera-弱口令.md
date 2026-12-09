@@ -3,6 +3,7 @@ title: VideoIQ-Camera-弱口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: Video IQ Camera
 published: '2021-01-19'
 poc: Not yet public

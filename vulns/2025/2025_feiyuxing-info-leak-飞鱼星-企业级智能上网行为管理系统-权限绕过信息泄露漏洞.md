@@ -3,6 +3,7 @@ title: 'feiyuxing-info-leak: 飞鱼星 企业级智能上网行为管理系统 �
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 飞鱼星
 published: '2025-08-01'
 poc: Public

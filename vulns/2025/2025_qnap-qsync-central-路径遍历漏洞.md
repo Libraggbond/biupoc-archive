@@ -3,6 +3,7 @@ title: QNAP Qsync Central 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: QNAP Qsync Central
 published: '2025-09-18 18:08:04'
 poc: Not yet public

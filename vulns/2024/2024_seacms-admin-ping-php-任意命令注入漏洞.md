@@ -3,6 +3,7 @@ title: SeaCMS admin_ping.php 任意命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SEACMS
 published: '2024-02-07'
 poc: Not yet public

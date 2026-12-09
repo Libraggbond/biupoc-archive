@@ -3,6 +3,7 @@ title: JeeWMS duplicateCheckAction.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeewms
 product: JeeWMS
 published: '2025-04-07'
 poc: Not yet public

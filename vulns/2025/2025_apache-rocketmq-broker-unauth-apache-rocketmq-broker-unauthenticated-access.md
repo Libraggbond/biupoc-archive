@@ -3,6 +3,7 @@ title: 'apache-rocketmq-broker-unauth: Apache Rocketmq Broker - Unauthenticated 
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Rocketmq Broker
 published: '2025-08-01'
 poc: Public

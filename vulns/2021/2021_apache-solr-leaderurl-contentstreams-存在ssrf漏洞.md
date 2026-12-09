@@ -3,6 +3,7 @@ title: Apache Solr leaderUrl ContentStreams 存在SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: apache
 product: Apache Solr
 published: '2021-04-13'
 poc: Not yet public

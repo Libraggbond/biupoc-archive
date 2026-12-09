@@ -3,6 +3,7 @@ title: Django 至 1.10.28/2.2.10/3.0.3 tolerance sql 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: djangoproject
 product: Django
 published: '2020-03-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 宇视科技视频监控设备VM.php命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: php
 product: PHP
 published: '2021-07-15'
 poc: Not yet public

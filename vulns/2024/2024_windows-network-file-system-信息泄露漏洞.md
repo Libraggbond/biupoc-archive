@@ -3,6 +3,7 @@ title: Windows Network File System 信息泄露漏洞
 cve: ''
 severity: ''
 type: Info-Disclosure
+vendor: microsoft
 product: Windows
 published: '2024-04-03'
 poc: Not yet public

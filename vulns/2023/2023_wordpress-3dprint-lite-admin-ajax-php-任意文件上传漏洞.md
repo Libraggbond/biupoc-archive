@@ -3,6 +3,7 @@ title: Wordpress 3dprint-lite admin-ajax.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: wordpress
 product: WordPress
 published: '2023-08-19'
 poc: Not yet public

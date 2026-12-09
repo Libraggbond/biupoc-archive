@@ -3,6 +3,7 @@ title: 厦门四信通信科技有限公司设备管理平台Policy/AddEdit接�
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 厦门四信通信科技有限公司设备管理平台
 published: '2024-03-19'
 poc: Not yet public

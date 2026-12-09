@@ -3,6 +3,7 @@ title: Jxstar-Cloud 云开发平台 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: Jxstar Cloud
 published: '2023-08-30'
 poc: Not yet public

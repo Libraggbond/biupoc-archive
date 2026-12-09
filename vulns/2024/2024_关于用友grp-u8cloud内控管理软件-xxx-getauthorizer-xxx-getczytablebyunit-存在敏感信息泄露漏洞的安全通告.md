@@ -3,6 +3,7 @@ title: 关于用友GRP-U8Cloud内控管理软件(/XXX/getAuthorizer、/XXX/getCz
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8
 published: '2024-12-12'
 poc: Not yet public

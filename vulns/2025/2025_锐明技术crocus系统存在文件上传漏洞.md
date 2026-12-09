@@ -3,6 +3,7 @@ title: 锐明技术Crocus系统存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: Crocus
 published: '2025-07-27'
 poc: Not yet public

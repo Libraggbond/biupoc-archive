@@ -3,6 +3,7 @@ title: 'file-limit-max-auth-attempts: Limit Maximum SSH Authentication Attempts'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: file
 published: '2025-08-01'
 poc: Public

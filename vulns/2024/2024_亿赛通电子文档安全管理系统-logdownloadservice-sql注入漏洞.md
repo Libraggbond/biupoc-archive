@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 LogDownLoadService sql注入漏�
 cve: ''
 severity: 高危
 type: SQL注入,远程命令执行
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-08-16'
 poc: Not yet public

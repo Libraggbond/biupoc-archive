@@ -3,6 +3,7 @@ title: 'credentials-json: Credentials File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: credentials-json
 published: '2025-08-01'
 poc: Public

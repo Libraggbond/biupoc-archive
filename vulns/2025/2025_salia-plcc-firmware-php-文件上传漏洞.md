@@ -3,6 +3,7 @@ title: Salia PLCC /firmware.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,AI
+vendor: ''
 product: Salia PLCC
 published: '2025-07-22'
 poc: Not yet public

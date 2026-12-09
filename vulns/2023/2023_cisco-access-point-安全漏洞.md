@@ -3,6 +3,7 @@ title: Cisco access point 安全漏洞
 cve: ''
 severity: 高危
 type: 拒绝服务
+vendor: cisco
 product: catalyst_9800_embedded_wireless_controller
 published: '2023-09-27'
 poc: Not yet public

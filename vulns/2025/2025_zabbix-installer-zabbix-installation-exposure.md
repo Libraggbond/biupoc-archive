@@ -3,6 +3,7 @@ title: 'zabbix-installer: Zabbix Installation Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: zabbix
 product: zabbix
 published: '2025-08-01'
 poc: Public

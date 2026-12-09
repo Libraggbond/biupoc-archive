@@ -3,6 +3,7 @@ title: O2OA /x_program_center/jaxrs/config/open 后台任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: zoneland
 product: O2OA
 published: '2023-12-29'
 poc: Not yet public

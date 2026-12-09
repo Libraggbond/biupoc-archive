@@ -3,6 +3,7 @@ title: Microsoft Message Queuing (MSMQ) UAF漏洞
 cve: ''
 severity: 严重
 type: 其它
+vendor: microsoft
 product: Microsoft Message Queuing
 published: '2024-06-13'
 poc: Not yet public

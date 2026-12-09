@@ -3,6 +3,7 @@ title: 'members-list-xss: WordPress Members List <4.3.7 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Members List
 published: '2025-08-01'
 poc: Public

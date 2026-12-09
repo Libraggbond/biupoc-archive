@@ -3,6 +3,7 @@ title: 赛普EAP企业适配管理平台 Download.aspx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 赛普EAP企业适配管理平台
 published: '2024-11-01'
 poc: Not yet public

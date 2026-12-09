@@ -3,6 +3,7 @@ title: Telerik开发框架反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: Telerik开发框架
 published: '2024-12-12'
 poc: Not yet public

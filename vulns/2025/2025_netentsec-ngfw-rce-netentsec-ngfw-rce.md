@@ -3,6 +3,7 @@ title: 'netentsec-ngfw-rce: Netentsec Ngfw RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: 网康
 product: Netentsec Ngfw
 published: '2025-08-01'
 poc: Public

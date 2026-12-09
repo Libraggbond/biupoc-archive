@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本IUAPQueryBS接口存在sql注入漏洞的安全�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-11-24'
 poc: Not yet public

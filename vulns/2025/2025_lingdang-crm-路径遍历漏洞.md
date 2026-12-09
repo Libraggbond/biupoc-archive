@@ -3,6 +3,7 @@ title: Lingdang CRM 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: Lingdang CRM
 published: '2025-01-16'
 poc: Not yet public

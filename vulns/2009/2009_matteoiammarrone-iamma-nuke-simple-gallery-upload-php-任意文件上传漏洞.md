@@ -3,6 +3,7 @@ title: .Matteoiammarrone Iamma Nuke Simple Gallery 'upload.php ' 任意文件上
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: .Matteoiammarrone Iamma Nuke Simple Gallery
 published: '2009-02-06'
 poc: Not yet public

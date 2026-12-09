@@ -3,6 +3,7 @@ title: 'dockerfile-hidden-disclosure: Dockerfile - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Dockerfile
 published: '2025-08-01'
 poc: Public

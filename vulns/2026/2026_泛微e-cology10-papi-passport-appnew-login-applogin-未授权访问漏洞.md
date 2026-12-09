@@ -3,6 +3,7 @@ title: 泛微E-cology10 /papi/passport/appnew/login/appLogin 未授权访问漏�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 泛微
 product: 泛微E-cology
 published: '2026-08-14'
 poc: Public

@@ -3,6 +3,7 @@ title: 电信网关配置管理系统 device_add.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 电信网关配置管理系统
 published: '2025-01-07'
 poc: Not yet public

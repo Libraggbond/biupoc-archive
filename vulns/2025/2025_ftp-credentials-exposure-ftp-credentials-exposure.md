@@ -3,6 +3,7 @@ title: 'ftp-credentials-exposure: FTP Credentials Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: wftpserver
 product: ftp credentials exposure
 published: '2025-08-01'
 poc: Public

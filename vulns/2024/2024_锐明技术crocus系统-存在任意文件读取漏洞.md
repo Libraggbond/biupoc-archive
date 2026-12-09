@@ -3,6 +3,7 @@ title: 锐明技术Crocus系统 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 锐明技术Crocus系统
 published: '2024-07-02'
 poc: Not yet public

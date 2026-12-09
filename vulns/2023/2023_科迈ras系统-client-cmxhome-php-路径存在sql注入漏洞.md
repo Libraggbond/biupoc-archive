@@ -3,6 +3,7 @@ title: 科迈RAS系统 Client/CmxHome.php 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 科迈RAS系统
 published: '2023-03-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 昂捷ERP cwsapprove.asmx存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 昂捷ERP
 published: '2025-03-03'
 poc: Not yet public

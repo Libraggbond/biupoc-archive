@@ -3,6 +3,7 @@ title: 深圳市锐明技术股份有限公司Mangrove系统存在任意用户�
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: Mangrove
 published: '2024-10-10'
 poc: Not yet public

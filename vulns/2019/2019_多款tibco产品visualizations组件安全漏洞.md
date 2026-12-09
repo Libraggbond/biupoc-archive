@@ -3,6 +3,7 @@ title: 多款TIBCO产品Visualizations组件安全漏洞
 cve: ''
 severity: 高危
 type: 默认权限配置不当
+vendor: ''
 product: spotfire_analyst
 published: '2019-12-18'
 poc: Not yet public

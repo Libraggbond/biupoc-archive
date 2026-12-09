@@ -3,6 +3,7 @@ title: 'apollo-sandbox-ui-exposed: Apollo Sandbox UI - Exposed'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Apollo Sandbox UI
 published: '2025-08-01'
 poc: Public

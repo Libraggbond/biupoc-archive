@@ -3,6 +3,7 @@ title: kubepi存在默认口令
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: fit2cloud
 product: KubePi
 published: '2023-07-05'
 poc: Not yet public

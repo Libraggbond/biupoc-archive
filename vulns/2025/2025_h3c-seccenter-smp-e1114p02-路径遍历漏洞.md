@@ -3,6 +3,7 @@ title: H3C SecCenter SMP-E1114P02 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: H3C SecCenter SMP E1114P02
 published: '2025-05-29'
 poc: Not yet public

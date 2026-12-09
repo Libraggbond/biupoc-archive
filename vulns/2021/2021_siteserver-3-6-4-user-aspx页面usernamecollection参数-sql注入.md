@@ -3,6 +3,7 @@ title: SiteServer 3.6.4 user.aspx页面UserNameCollection参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SiteServer
 published: '2021-01-19'
 poc: Not yet public

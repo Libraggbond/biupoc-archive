@@ -3,6 +3,7 @@ title: 微商城系统 /goods.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,HW-2024
+vendor: ''
 product: 微商城系统
 published: '2024-08-21'
 poc: Not yet public

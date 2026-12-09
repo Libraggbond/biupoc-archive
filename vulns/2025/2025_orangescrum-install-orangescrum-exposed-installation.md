@@ -3,6 +3,7 @@ title: 'orangescrum-install: Orangescrum Exposed Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: orangescrum
 product: Orangescrum
 published: '2025-08-01'
 poc: Public

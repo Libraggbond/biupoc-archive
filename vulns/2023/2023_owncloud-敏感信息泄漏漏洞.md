@@ -3,6 +3,7 @@ title: OwnCloud 敏感信息泄漏漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: owncloud
 product: OwnCloud
 published: '2023-11-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'panabit-singleuser-action-adduser: panabit日志审计 singleuser_action
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: panabit日志审计
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 微商城系统 /api/api.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2024
+vendor: ''
 product: 微商城系统
 published: '2024-10-18'
 poc: Not yet public

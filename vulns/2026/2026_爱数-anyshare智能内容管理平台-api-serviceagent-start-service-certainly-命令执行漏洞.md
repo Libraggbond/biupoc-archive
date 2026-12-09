@@ -3,6 +3,7 @@ title: 爱数 AnyShare智能内容管理平台 /api/ServiceAgent/start_service_c
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 爱数AnyShare智能内容管理平台
 published: '2026-05-09'
 poc: Public

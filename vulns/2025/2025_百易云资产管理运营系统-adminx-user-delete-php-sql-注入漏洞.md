@@ -3,6 +3,7 @@ title: 百易云资产管理运营系统 /adminx/user.delete.php SQL 注入漏�
 cve: ''
 severity: 高危
 type: SQL注入,HW-2025
+vendor: 百易
 product: 百易云资产管理运营系统
 published: '2025-07-14'
 poc: Not yet public

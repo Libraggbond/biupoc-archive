@@ -3,6 +3,7 @@ title: 安博通 net_dynamic_pop_adv_submit 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2023
+vendor: ''
 product: 安博通
 published: '2025-06-06'
 poc: Not yet public

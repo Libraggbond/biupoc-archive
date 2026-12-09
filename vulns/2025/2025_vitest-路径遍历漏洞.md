@@ -3,6 +3,7 @@ title: Vitest 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: vitejs
 product: Vite
 published: '2025-02-06'
 poc: Not yet public

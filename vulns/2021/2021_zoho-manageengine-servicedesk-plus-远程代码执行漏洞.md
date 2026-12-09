@@ -3,6 +3,7 @@ title: Zoho ManageEngine ServiceDesk Plus 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Gin
 published: '2021-11-29'
 poc: Not yet public

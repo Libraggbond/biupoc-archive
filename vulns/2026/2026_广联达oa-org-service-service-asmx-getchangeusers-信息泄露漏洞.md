@@ -3,6 +3,7 @@ title: 广联达OA /Org/service/Service.asmx/GetChangeUsers 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露
+vendor: 广联达
 product: 广联达OA
 published: '2026-06-18'
 poc: Not yet public

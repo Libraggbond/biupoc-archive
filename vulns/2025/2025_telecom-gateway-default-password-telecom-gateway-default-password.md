@@ -3,6 +3,7 @@ title: 'telecom-gateway-default-password: Telecom Gateway Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Telecom Gateway
 published: '2025-09-01'
 poc: Not yet public

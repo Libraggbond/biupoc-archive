@@ -3,6 +3,7 @@ title: 用友NC-PaWfm存在sql注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-04-10'
 poc: Not yet public

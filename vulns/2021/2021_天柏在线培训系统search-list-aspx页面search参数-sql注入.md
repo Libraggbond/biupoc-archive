@@ -3,6 +3,7 @@ title: 天柏在线培训系统Search_List.aspx页面search参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 天柏在线培训系统
 published: '2021-01-19'
 poc: Not yet public

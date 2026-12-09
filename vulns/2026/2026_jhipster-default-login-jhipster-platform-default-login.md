@@ -3,6 +3,7 @@ title: 'jhipster-default-login: JHipster Platform - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: JHipster default login
 published: '2026-01-16'
 poc: Public

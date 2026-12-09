@@ -3,6 +3,7 @@ title: Cisco Firepower Management Center和ASA 5500-X Series with FirePOWER Serv
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: cisco
 product: Cisco Firepower Management Center
 published: '2016-08-19'
 poc: Not yet public

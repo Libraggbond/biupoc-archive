@@ -3,6 +3,7 @@ title: code-projects Responsive Hotel Site 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: codeprojects Responsive Hotel Site
 published: '2024-12-31'
 poc: Not yet public

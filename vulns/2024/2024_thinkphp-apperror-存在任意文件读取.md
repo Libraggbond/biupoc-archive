@@ -3,6 +3,7 @@ title: ThinkPHP appError 存在任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: php
 product: PHP
 published: '2024-04-25'
 poc: Not yet public

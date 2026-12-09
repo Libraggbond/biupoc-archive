@@ -3,6 +3,7 @@ title: 东方思维科技高速管理OA AutoUpdateFlow.aspx页面id参数-SQL注
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 东方思维科技高速管理OA
 published: '2021-01-19'
 poc: Not yet public

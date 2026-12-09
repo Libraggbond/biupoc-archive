@@ -3,6 +3,7 @@ title: 'inspur-clusterengine-rce: Inspur Clusterengine V4 SYSshell - Remote Comm
 cve: ''
 severity: 高危
 type: ''
+vendor: inspur
 product: Inspur Clusterengine V4 SYSshell
 published: '2025-08-01'
 poc: Public

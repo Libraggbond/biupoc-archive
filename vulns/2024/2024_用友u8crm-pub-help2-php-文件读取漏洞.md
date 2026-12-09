@@ -3,6 +3,7 @@ title: 用友U8CRM /pub/help2.php 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 用友
 product: 用友U8CRM
 published: '2024-06-28'
 poc: Not yet public

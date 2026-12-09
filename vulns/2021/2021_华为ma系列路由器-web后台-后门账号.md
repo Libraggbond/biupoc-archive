@@ -3,6 +3,7 @@ title: 华为MA系列路由器-web后台-后门账号
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 华为
 product: 华为MA系列路由器
 published: '2021-09-26'
 poc: Not yet public

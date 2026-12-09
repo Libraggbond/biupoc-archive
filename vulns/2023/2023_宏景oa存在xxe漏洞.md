@@ -3,6 +3,7 @@ title: 宏景oa存在xxe漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 宏景
 product: 宏景oa
 published: '2023-09-11'
 poc: Not yet public

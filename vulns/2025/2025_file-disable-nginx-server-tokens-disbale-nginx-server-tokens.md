@@ -3,6 +3,7 @@ title: 'file-disable-nginx-server-tokens: Disbale Nginx Server Tokens'
 cve: ''
 severity: 中危
 type: ''
+vendor: f5
 product: nginx
 published: '2025-08-01'
 poc: Public

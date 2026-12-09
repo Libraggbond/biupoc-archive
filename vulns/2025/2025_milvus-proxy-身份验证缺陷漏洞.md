@@ -3,6 +3,7 @@ title: Milvus Proxy 身份验证缺陷漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Milvus Proxy
 published: '2025-11-11'
 poc: Not yet public

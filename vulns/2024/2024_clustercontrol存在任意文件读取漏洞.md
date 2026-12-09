@@ -3,6 +3,7 @@ title: ClusterControl存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: ClusterControl
 published: '2024-08-01'
 poc: Public

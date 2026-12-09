@@ -3,6 +3,7 @@ title: 同享软件 人力管理管理平台 EmployeeInfoService.asmx 未授权 
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 同享软件
 published: '2024-08-06'
 poc: Not yet public

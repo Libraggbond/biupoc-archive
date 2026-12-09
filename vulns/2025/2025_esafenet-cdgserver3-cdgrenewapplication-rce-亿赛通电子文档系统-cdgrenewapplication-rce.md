@@ -3,6 +3,7 @@ title: 'esafenet-cdgserver3-cdgrenewapplication-rce: 亿赛通电子文档系统
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亿赛通电子文档系统
 published: '2025-09-01'
 poc: Not yet public

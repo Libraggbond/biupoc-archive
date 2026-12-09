@@ -3,6 +3,7 @@ title: 'baiyiyun-imaread-make-sqli: 百易云资管系统-imaRead.make.php-SQL�
 cve: ''
 severity: 高危
 type: ''
+vendor: 百易
 product: 百易云资管系统
 published: '2025-08-01'
 poc: Public

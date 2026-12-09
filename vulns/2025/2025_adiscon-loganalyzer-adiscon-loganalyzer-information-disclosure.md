@@ -3,6 +3,7 @@ title: 'adiscon-loganalyzer: Adiscon LogAnalyzer - Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: adiscon
 product: Adiscon LogAnalyzer
 published: '2025-08-01'
 poc: Public

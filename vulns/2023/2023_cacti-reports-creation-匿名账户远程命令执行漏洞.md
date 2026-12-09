@@ -3,6 +3,7 @@ title: Cacti Reports Creation 匿名账户远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: cacti
 product: Cacti
 published: '2023-08-30 11:18:08'
 poc: Not yet public

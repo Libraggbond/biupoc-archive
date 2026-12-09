@@ -3,6 +3,7 @@ title: U-Mail 'edit.php' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: U-Mail
 published: '2008-11-05'
 poc: Not yet public

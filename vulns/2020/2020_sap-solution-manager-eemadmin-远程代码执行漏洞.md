@@ -3,6 +3,7 @@ title: SAP Solution Manager EemAdmin 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: sap
 product: SAP Solution Manager
 published: '2020-03-11'
 poc: Not yet public

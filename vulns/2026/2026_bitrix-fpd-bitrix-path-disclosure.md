@@ -3,6 +3,7 @@ title: 'bitrix-fpd: Bitrix Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: bitrix
 published: '2026-01-08'
 poc: Public

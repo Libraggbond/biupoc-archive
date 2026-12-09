@@ -3,6 +3,7 @@ title: Windows TCP/IP 整数溢出漏洞 可致远程代码执行
 cve: ''
 severity: 严重
 type: ''
+vendor: microsoft
 product: Windows
 published: '2024-08-14'
 poc: Not yet public

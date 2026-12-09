@@ -3,6 +3,7 @@ title: Apache OFBiz XMLRPC 不安全的反序列化漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: apache
 product: Apache OFBiz
 published: '2024-03-21'
 poc: Not yet public

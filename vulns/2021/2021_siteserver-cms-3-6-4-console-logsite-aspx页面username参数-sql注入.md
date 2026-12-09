@@ -3,6 +3,7 @@ title: siteserver CMS 3.6.4 console_logSite.aspx页面UserName参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SiteServer CMS
 published: '2021-01-19'
 poc: Not yet public

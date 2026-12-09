@@ -3,6 +3,7 @@ title: 万户OA rssproxy.jsp SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 万户
 product: 万户OA
 published: '2025-02-12'
 poc: Not yet public

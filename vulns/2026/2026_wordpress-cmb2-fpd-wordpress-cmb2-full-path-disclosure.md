@@ -3,6 +3,7 @@ title: 'wordpress-cmb2-fpd: WordPress CMB2 - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WordPress CMB2
 published: '2026-01-08'
 poc: Public

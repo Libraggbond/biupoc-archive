@@ -3,6 +3,7 @@ title: 'k8s-cpu-limits-not-set: CPU limits not set in Deployments'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s-cpu-limits-not-set
 published: '2025-08-01'
 poc: Public

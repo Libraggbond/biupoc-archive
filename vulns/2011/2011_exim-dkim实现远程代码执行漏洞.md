@@ -3,6 +3,7 @@ title: Exim DKIM实现远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Exim DKIM
 published: '2011-05-17'
 poc: Not yet public

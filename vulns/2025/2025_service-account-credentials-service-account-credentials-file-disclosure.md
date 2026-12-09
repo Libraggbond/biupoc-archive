@@ -3,6 +3,7 @@ title: 'service-account-credentials: Service Account Credentials File Disclosure
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Service Account Credentials
 published: '2025-08-01'
 poc: Public

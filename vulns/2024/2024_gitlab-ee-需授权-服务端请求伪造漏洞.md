@@ -3,6 +3,7 @@ title: GitLab EE 需授权 服务端请求伪造漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: gitlab
 product: GitLab
 published: '2024-10-10'
 poc: Not yet public

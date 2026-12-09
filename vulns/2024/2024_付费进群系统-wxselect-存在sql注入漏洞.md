@@ -3,6 +3,7 @@ title: 付费进群系统 wxselect 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 付费进群系统wxselect
 published: '2024-09-20'
 poc: Not yet public

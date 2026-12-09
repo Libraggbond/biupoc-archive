@@ -3,6 +3,7 @@ title: 世邦通信SPON-IP网络对讲广播系统 /php/login.php 默认口令�
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: 世邦通信SPON-IP网络对讲广播系统
 published: '2026-06-05'
 poc: Not yet public

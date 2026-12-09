@@ -3,6 +3,7 @@ title: 'ubersmith-installer: Ubersmith Setup Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ubersmith
 published: '2025-08-01'
 poc: Public

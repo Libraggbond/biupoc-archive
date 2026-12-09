@@ -3,6 +3,7 @@ title: MetaCRM 客户关系管理系统 headimgsave SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: MetaCRM
 published: '2025-07-06 10:04:58'
 poc: Not yet public

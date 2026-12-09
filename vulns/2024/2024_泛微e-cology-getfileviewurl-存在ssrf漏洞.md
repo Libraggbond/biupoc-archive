@@ -3,6 +3,7 @@ title: 泛微e-cology getFileViewUrl 存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 泛微
 product: 泛微e-cology
 published: '2024-07-09'
 poc: Not yet public

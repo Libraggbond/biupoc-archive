@@ -3,6 +3,7 @@ title: 'samsung-wlan-ap-xss: Samsung WLAN AP WEA453e - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: samsung-wlan-ap-xss
 published: '2025-08-01'
 poc: Public

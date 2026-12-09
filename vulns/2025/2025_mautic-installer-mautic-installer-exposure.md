@@ -3,6 +3,7 @@ title: 'mautic-installer: Mautic Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: acquia
 product: mautic installer
 published: '2025-08-01'
 poc: Public

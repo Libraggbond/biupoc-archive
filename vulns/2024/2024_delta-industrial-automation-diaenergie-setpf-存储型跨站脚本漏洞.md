@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAEnergie SetPF 存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: Delta Industrial Automation DIAEnergie SetPF
 published: '2024-02-22'
 poc: Not yet public

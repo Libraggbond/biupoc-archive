@@ -3,6 +3,7 @@ title: Netgear ProSAFE NMS300 image.do目录遍历漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: netgear
 product: Netgear ProSAFE NMS300
 published: '2024-05-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'aem-acs-common: Adobe AEM ACS Common Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: adobe
 product: Adobe AEM ACS Common
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 天锐绿盾审批系统 /trwfe/login.jsp/.%2e/menu/findModulePage.do SQL
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 天锐绿盾
 product: 天锐绿盾审批系统
 published: '2025-12-12'
 poc: Not yet public

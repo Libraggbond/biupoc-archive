@@ -3,6 +3,7 @@ title: Geovision IP 摄像头JpegStream.cgi 文件存在命令执行漏洞
 cve: ''
 severity: 高危
 type: CGI漏洞,远程命令执行
+vendor: ''
 product: Geovision IP摄像头
 published: '2023-08-01'
 poc: Not yet public

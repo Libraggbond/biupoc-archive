@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 /CDGServer3/SystemService 反序�
 cve: ''
 severity: 严重
 type: 远程命令执行,反序列化漏洞
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-01-02'
 poc: Not yet public

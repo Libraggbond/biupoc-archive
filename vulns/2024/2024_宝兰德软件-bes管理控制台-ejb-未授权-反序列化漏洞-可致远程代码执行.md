@@ -3,6 +3,7 @@ title: 宝兰德软件 BES管理控制台 ejb 未授权 反序列化漏洞 可�
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: BES管理控制台
 published: '2024-08-15'
 poc: Not yet public

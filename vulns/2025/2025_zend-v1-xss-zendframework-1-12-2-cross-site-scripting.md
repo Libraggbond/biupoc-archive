@@ -3,6 +3,7 @@ title: 'zend-v1-xss: ZendFramework 1.12.2 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: zend
 product: ZendFramework
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Intellinet Professional Network IP Camera-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Intellinet Professional Network IP Camera
 published: '2021-01-19'
 poc: Not yet public

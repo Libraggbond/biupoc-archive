@@ -3,6 +3,7 @@ title: 'netmizer-log-management-cmd-php-rce: NetMizer 日志管理系统 cmd.php
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NetMizer
 published: '2025-08-01'
 poc: Public

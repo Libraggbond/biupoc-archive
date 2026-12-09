@@ -3,6 +3,7 @@ title: 'yonyou-ufida-ksoa-image-upload-file: 用友-时空KSOA ImageUpload 任�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou-ufida-ksoa-image-upload-file
 published: '2025-08-01'
 poc: Public

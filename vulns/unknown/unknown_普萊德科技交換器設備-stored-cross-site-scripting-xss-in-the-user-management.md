@@ -3,6 +3,7 @@ title: 普萊德科技交換器設備 - Stored cross-site scripting (XSS) in the
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 普萊德科技交換器設備
 published: ''
 poc: Not yet public

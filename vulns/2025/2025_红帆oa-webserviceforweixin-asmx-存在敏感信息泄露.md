@@ -3,6 +3,7 @@ title: 红帆OA WebServiceForWeixin.asmx 存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 红帆
 product: 红帆OA
 published: '2025-11-26'
 poc: Not yet public

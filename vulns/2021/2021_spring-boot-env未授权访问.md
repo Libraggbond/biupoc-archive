@@ -3,6 +3,7 @@ title: Spring Boot env未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: vmware
 product: Spring Boot
 published: '2021-05-26'
 poc: Not yet public

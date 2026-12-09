@@ -3,6 +3,7 @@ title: OwnCloud Android 本地安全绕过漏洞
 cve: ''
 severity: 低危
 type: 其他
+vendor: ''
 product: OwnCloud Android
 published: '2022-02-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友U8 Cloud queryAllWlSumMo SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2024-04-12'
 poc: Not yet public

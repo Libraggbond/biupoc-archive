@@ -3,6 +3,7 @@ title: 'flask-redis-docker: Flask Redis Queue Docker - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: redis
 product: Flask Redis Docker
 published: '2025-08-01'
 poc: Public

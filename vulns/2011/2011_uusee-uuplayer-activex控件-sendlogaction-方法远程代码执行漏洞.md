@@ -3,6 +3,7 @@ title: UUSee UUPlayer ActiveX控件'SendLogAction()'方法远程代码执行漏�
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: UUSee UUPlayer
 published: '2011-08-10'
 poc: Not yet public

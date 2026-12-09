@@ -3,6 +3,7 @@ title: Mailcow syncjob 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: mailcow
 product: Mailcow
 published: '2024-02-22'
 poc: Not yet public

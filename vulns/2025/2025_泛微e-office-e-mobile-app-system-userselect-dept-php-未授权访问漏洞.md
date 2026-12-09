@@ -3,6 +3,7 @@ title: 泛微e-office /E-mobile/App/System/UserSelect/dept.php 未授权访问�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 泛微
 product: 泛微e-office
 published: '2025-11-21'
 poc: Not yet public

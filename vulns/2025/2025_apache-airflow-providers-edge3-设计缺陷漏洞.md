@@ -3,6 +3,7 @@ title: Apache Airflow Providers Edge3 设计缺陷漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: apache
 product: Apache Airflow Providers Edge3
 published: '2025-12-18'
 poc: Not yet public

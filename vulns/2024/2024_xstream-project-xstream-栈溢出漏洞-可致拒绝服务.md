@@ -3,6 +3,7 @@ title: Xstream Project Xstream 栈溢出漏洞 可致拒绝服务
 cve: ''
 severity: 高危
 type: ''
+vendor: xstream_project
 product: XStream
 published: '2024-11-08'
 poc: Not yet public

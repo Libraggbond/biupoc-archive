@@ -3,6 +3,7 @@ title: Apache Axis 任意代码执行漏洞 (命令执行)
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Axis
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Kyan 网络监控设备 /license.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Kyan
 published: '2026-05-22'
 poc: Not yet public

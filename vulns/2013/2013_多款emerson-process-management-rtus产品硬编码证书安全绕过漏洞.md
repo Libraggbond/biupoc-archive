@@ -3,6 +3,7 @@ title: 多款Emerson Process Management RTUs产品硬编码证书安全绕过漏
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Emerson Process Management RTUs
 published: '2013-10-03'
 poc: Not yet public

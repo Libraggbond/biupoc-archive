@@ -3,6 +3,7 @@ title: 'sentinel-default-login: Alibaba Sentinel - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: hashicorp
 product: Alibaba Sentinel
 published: '2026-07-31'
 poc: Public

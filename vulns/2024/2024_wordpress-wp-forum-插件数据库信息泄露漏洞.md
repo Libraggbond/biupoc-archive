@@ -3,6 +3,7 @@ title: Wordpress WP-Forum 插件数据库信息泄露漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-01-18'
 poc: Not yet public

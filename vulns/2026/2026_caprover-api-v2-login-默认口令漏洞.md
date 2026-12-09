@@ -3,6 +3,7 @@ title: CapRover /api/v2/login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: CapRover
 published: '2026-04-30'
 poc: Not yet public

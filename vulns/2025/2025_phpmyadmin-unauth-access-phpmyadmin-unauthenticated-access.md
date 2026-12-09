@@ -3,6 +3,7 @@ title: 'phpmyadmin-unauth-access: PhpMyAdmin - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: phpmyadmin
 product: PhpMyAdmin
 published: '2025-08-01'
 poc: Public

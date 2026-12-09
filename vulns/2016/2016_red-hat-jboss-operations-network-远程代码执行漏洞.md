@@ -3,6 +3,7 @@ title: Red Hat JBoss Operations Network 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Red Hat
 published: '2016-08-02'
 poc: Not yet public

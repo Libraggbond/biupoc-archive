@@ -3,6 +3,7 @@ title: ProjectSend process-upload.php 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: projectsend
 product: ProjectSend
 published: '2015-01-08'
 poc: Not yet public

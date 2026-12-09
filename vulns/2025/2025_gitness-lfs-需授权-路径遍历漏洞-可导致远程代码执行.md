@@ -3,6 +3,7 @@ title: Gitness LFS 需授权 路径遍历漏洞 可导致远程代码执行
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Gitness LFS
 published: '2025-09-03'
 poc: Not yet public

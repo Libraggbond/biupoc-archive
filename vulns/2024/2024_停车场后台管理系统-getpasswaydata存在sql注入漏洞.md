@@ -3,6 +3,7 @@ title: 停车场后台管理系统 GetPasswayData存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 停车场后台管理系统GetPasswayData
 published: '2024-08-26'
 poc: Not yet public

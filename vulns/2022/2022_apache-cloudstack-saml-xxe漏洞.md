@@ -3,6 +3,7 @@ title: Apache CloudStack SAML XXE漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: apache
 product: Apache CloudStack
 published: '2022-07-29'
 poc: Not yet public

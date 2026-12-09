@@ -3,6 +3,7 @@ title: 杭州九麒科技BigAnt-Admin down存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: BigAnt
 published: '2025-07-17'
 poc: Not yet public

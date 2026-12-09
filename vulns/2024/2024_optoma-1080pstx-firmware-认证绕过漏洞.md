@@ -3,6 +3,7 @@ title: Optoma 1080PSTX Firmware 认证绕过漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Optoma 1080PSTX Firmware
 published: '2024-02-07'
 poc: Not yet public

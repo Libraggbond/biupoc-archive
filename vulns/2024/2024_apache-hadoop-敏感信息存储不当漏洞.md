@@ -3,6 +3,7 @@ title: Apache Hadoop 敏感信息存储不当漏洞
 cve: ''
 severity: 中危
 type: 其它
+vendor: apache
 product: Apache Hadoop
 published: '2024-09-25'
 poc: Not yet public

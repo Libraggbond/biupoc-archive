@@ -3,6 +3,7 @@ title: 泛微 E-cology10 xmReport 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,热点
+vendor: 泛微
 product: 泛微Ecology10 xmReport
 published: '2026-03-17'
 poc: Not yet public

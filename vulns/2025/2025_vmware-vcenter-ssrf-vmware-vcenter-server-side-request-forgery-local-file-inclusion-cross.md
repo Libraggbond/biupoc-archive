@@ -3,6 +3,7 @@ title: 'vmware-vcenter-ssrf: VMware vCenter - Server-Side Request Forgery/Local 
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: VMware vCenter
 published: '2025-08-01'
 poc: Public

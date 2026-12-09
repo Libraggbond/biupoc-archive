@@ -3,6 +3,7 @@ title: 智跃人力资源管理系统 zyconfig.txt 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 智跃人力资源管理系统
 published: '2025-11-17'
 poc: Not yet public

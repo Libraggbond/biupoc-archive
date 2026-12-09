@@ -3,6 +3,7 @@ title: Horde Groupware Webmail Edition PHP反序列化漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: Horde Groupware Webmail Edition
 published: '2024-02-22'
 poc: Not yet public

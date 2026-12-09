@@ -3,6 +3,7 @@ title: 锐捷统一上网行为与管理与审计系统等多款OEM产品get_dke
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 锐捷
 product: 锐捷统一上网行为与管理与审计系统
 published: '2021-11-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'zhiyuan-oa-session-leak: Zhiyuan OA Session Leak'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Zhiyuan OA
 published: '2025-08-01'
 poc: Public

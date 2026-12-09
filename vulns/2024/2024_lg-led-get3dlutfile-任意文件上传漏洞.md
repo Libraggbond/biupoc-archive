@@ -3,6 +3,7 @@ title: LG LED get3DLutFile 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: ''
 product: LG LED
 published: '2024-08-14'
 poc: Not yet public

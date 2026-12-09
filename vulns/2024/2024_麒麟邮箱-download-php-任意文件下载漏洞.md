@@ -3,6 +3,7 @@ title: 麒麟邮箱 download.php 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 麒麟邮箱
 published: '2024-11-04'
 poc: Not yet public

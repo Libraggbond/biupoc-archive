@@ -3,6 +3,7 @@ title: 'dynamic-container-host: Dynamics Container Host - Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Dynamics Container Host
 published: '2025-08-01'
 poc: Public

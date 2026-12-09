@@ -3,6 +3,7 @@ title: 奥威亚教育视频云平台 UploadFile.aspx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 奥威亚教育视频云平台
 published: '2024-04-08'
 poc: Not yet public

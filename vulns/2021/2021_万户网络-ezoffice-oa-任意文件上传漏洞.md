@@ -3,6 +3,7 @@ title: 万户网络 ezOffice OA 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 万户
 product: ezOffice OA
 published: '2021-03-16'
 poc: Not yet public

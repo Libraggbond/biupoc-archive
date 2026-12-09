@@ -3,6 +3,7 @@ title: 'suobei-rongmeiti-countjzt-articlegroupbychannel2-sqli: 索贝融媒体co
 cve: ''
 severity: 高危
 type: ''
+vendor: 索贝
 product: 索贝融媒体
 published: '2025-08-01'
 poc: Public

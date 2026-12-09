@@ -3,6 +3,7 @@ title: 金蝶EAS loadTree 接口存在 JNDI 注入
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 金蝶
 product: 金蝶EAS
 published: '2023-10-11'
 poc: Not yet public

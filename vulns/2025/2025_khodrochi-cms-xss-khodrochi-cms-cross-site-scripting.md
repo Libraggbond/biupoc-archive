@@ -3,6 +3,7 @@ title: 'khodrochi-cms-xss: Khodrochi CMS - Cross Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Khodrochi CMS
 published: '2025-08-01'
 poc: Public

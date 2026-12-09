@@ -3,6 +3,7 @@ title: 亞璿資訊｜BA-Workflow 工作流程表單平台 - 存在3個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-20'
 poc: Not yet public

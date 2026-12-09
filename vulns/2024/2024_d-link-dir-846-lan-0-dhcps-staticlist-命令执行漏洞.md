@@ -3,6 +3,7 @@ title: D-Link DIR-846 lan(0)_dhcps_staticlist 命令执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: dlink
 product: D-Link
 published: '2024-02-07'
 poc: Not yet public

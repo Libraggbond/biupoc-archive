@@ -3,6 +3,7 @@ title: 森鑫炬水务企业综合运营平台GetByName存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-09-19'
 poc: Not yet public

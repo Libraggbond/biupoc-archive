@@ -3,6 +3,7 @@ title: 锐捷校园网自助服务系统 /selfservice/selfservice/module/scgroup
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 锐捷
 product: 锐捷校园网自助服务系统
 published: '2026-06-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Qiuck Cms 6.5admin.php文件p参数-身份绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Quick CMS
 published: '2021-01-19'
 poc: Not yet public

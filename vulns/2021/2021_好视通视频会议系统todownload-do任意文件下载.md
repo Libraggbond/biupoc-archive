@@ -3,6 +3,7 @@ title: 好视通视频会议系统toDownload.do任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: 好视通视频会议系统
 published: '2021-04-08'
 poc: Not yet public

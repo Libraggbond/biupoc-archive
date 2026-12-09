@@ -3,6 +3,7 @@ title: 關於時間科技｜Herowatch Mini - Missing Authentication
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-11-04'
 poc: Not yet public

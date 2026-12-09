@@ -3,6 +3,7 @@ title: 锐捷Ruijie-UAC /view/vpn/autovpn/online_check.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱2025
+vendor: 锐捷
 product: 锐捷RuijieUAC
 published: '2025-07-21'
 poc: Not yet public

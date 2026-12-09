@@ -3,6 +3,7 @@ title: 'appveyor-configuration-file: AppVeyor Configuration Page - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: AppVeyor
 published: '2025-08-01'
 poc: Public

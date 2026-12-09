@@ -3,6 +3,7 @@ title: xdcms login存在sql注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: xdcms
 published: '2023-07-13'
 poc: Not yet public

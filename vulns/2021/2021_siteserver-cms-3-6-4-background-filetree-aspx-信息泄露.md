@@ -3,6 +3,7 @@ title: siteserver CMS 3.6.4 background_fileTree.aspx-信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: SiteServer CMS
 published: '2021-01-19'
 poc: Not yet public

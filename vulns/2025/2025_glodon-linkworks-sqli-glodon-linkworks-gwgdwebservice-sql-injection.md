@@ -3,6 +3,7 @@ title: 'glodon-linkworks-sqli: Glodon Linkworks GWGdWebService - SQL injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Glodon Linkworks
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: XXL-JOB accessToken 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: xuxueli
 product: XXL-JOB
 published: '2023-11-02'
 poc: Not yet public

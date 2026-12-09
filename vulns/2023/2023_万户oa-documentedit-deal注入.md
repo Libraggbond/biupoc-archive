@@ -3,6 +3,7 @@ title: 万户OA DocumentEdit_deal注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2023-09-28'
 poc: Not yet public

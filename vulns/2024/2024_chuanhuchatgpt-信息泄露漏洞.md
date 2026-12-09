@@ -3,6 +3,7 @@ title: ChuanhuChatGPT 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: ChuanhuChatGPT
 published: '2024-06-14'
 poc: Not yet public

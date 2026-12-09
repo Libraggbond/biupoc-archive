@@ -3,6 +3,7 @@ title: 泛微E-office group_xml.php-获得Shell
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: 泛微
 product: 泛微Eoffice
 published: '2021-01-19'
 poc: Not yet public

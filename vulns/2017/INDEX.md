@@ -317,12 +317,12 @@
 | 2026-05-09 | CVE-2017-6478 | [CVE-2017-6478: MaNGOSWebV4 < 4.0.8 - Cross-Site Scripting](CVE-2017-6478_mangoswebv4-4-0-8-cross-site-scripting.md) | 中危 | - | MaNGOSWebV4 | ✅ |
 | 2026-08-25 | CVE-2017-7504 | [CVE-2017-7504: JBossMQ HTTP Invocation Layer (HTTPServerILServlet) - Unauthenticated Java Deserialization](CVE-2017-7504_jbossmq-http-invocation-layer-httpserverilservlet-unauthenticated-java-deserialization.md) | 高危 | - | JBossMQ | ✅ |
 | 2026-09-01 | CVE-2017-8225 | [CVE-2017-8225: GoAhead Camera - Credential Disclosure](CVE-2017-8225_goahead-camera-credential-disclosure.md) | 高危 | - | - | ✅ |
-| 2026-11-12 | CVE-2017-1000226 | [CVE-2017-1000226: Stop User Enumeration <= 1.3.8 - REST API User Enumeration Bypass](CVE-2017-1000226_stop-user-enumeration-1-3-8-rest-api-user-enumeration-bypass.md) | 中危 | - | - | ✅ |
-| 2026-11-13 | CVE-2017-5963 | [CVE-2017-5963: TYPO3 Caddy Extension < 7.2.10 - Cross-Site Scripting](CVE-2017-5963_typo3-caddy-extension-7-2-10-cross-site-scripting.md) | 中危 | - | - | ✅ |
-| 2026-11-16 | CVE-2017-11467 | [CVE-2017-11467: OrientDB =< 2.2.22 - Remote Code Execution](CVE-2017-11467_orientdb-2-2-22-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | CVE-2017-16562 | [CVE-2017-16562: UserPro < 4.9.17.1 - Authentication Bypass](CVE-2017-16562_userpro-4-9-17-1-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2017-12636 | [CVE-2017-12636: Apache CouchDB < 1.7.0 / 2.x < 2.1.1 - Query Server Remote Code Execution](CVE-2017-12636_apache-couchdb-1-7-0-2-x-2-1-1-query-server-remote-code-execution.md) | 高危 | - | - | ✅ |
+| 2026-11-12 | CVE-2017-1000226 | [CVE-2017-1000226: Stop User Enumeration <= 1.3.8 - REST API User Enumeration Bypass](CVE-2017-1000226_stop-user-enumeration-1-3-8-rest-api-user-enumeration-bypass.md) | 中危 | - | stop-user-enumeration | ✅ |
+| 2026-11-13 | CVE-2017-5963 | [CVE-2017-5963: TYPO3 Caddy Extension < 7.2.10 - Cross-Site Scripting](CVE-2017-5963_typo3-caddy-extension-7-2-10-cross-site-scripting.md) | 中危 | - | caddy | ✅ |
+| 2026-11-16 | CVE-2017-11467 | [CVE-2017-11467: OrientDB =< 2.2.22 - Remote Code Execution](CVE-2017-11467_orientdb-2-2-22-remote-code-execution.md) | 高危 | - | orientdb | ✅ |
+| 2026-11-16 | CVE-2017-16562 | [CVE-2017-16562: UserPro < 4.9.17.1 - Authentication Bypass](CVE-2017-16562_userpro-4-9-17-1-authentication-bypass.md) | 高危 | - | userpro | ✅ |
+| 2026-11-29 | CVE-2017-12636 | [CVE-2017-12636: Apache CouchDB < 1.7.0 / 2.x < 2.1.1 - Query Server Remote Code Execution](CVE-2017-12636_apache-couchdb-1-7-0-2-x-2-1-1-query-server-remote-code-execution.md) | 高危 | - | couchdb | ✅ |
 | 2026-11-29 | CVE-2017-17733 | [CVE-2017-17733: Maccms 8.x - Remote Code Execution](CVE-2017-17733_maccms-8-x-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2017-7577 | [CVE-2017-7577: XiongMai uc-httpd - Path Traversal](CVE-2017-7577_xiongmai-uc-httpd-path-traversal.md) | 高危 | - | - | ✅ |
+| 2026-11-29 | CVE-2017-7577 | [CVE-2017-7577: XiongMai uc-httpd - Path Traversal](CVE-2017-7577_xiongmai-uc-httpd-path-traversal.md) | 高危 | - | uc-httpd | ✅ |
 | 2026-11-29 | CVE-2017-8295 | [CVE-2017-8295: WordPress < 5.5 - Password Reset Poisoning via Host Header Injection](CVE-2017-8295_wordpress-5-5-password-reset-poisoning-via-host-header-injection.md) | 中危 | - | - | ✅ |
-| 2026-12-08 | CVE-2017-7529 | [CVE-2017-7529: Nginx - Integer Overflow Range Filter Cache Leak](CVE-2017-7529_nginx-integer-overflow-range-filter-cache-leak.md) | 高危 | - | - | ✅ |
+| 2026-12-08 | CVE-2017-7529 | [CVE-2017-7529: Nginx - Integer Overflow Range Filter Cache Leak](CVE-2017-7529_nginx-integer-overflow-range-filter-cache-leak.md) | 高危 | - | nginx | ✅ |

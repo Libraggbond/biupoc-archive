@@ -3,6 +3,7 @@ title: SonicWall SSLVPN 操作系统命令注入漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: sonicwall
 product: ssl
 published: '2022-03-17'
 poc: Not yet public

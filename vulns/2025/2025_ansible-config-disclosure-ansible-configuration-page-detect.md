@@ -3,6 +3,7 @@ title: 'ansible-config-disclosure: Ansible Configuration Page - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ansible
 published: '2025-08-01'
 poc: Public

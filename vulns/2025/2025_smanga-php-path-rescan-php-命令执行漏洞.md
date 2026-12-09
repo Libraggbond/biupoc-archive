@@ -3,6 +3,7 @@ title: smanga /php/path/rescan.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: lkw199711
 product: smanga
 published: '2025-09-19'
 poc: Not yet public

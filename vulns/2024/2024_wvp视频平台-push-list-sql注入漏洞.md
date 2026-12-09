@@ -3,6 +3,7 @@ title: WVP视频平台 push list sql注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: WVPlanguageplatform
 published: '2024-07-29'
 poc: Not yet public

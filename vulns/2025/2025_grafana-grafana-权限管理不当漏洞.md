@@ -3,6 +3,7 @@ title: Grafana Grafana 权限管理不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: grafana
 product: Grafana
 published: '2025-11-24'
 poc: Not yet public

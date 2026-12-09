@@ -3,6 +3,7 @@ title: 'unnecessary-accounts-check: Unnecessary Accounts Detection'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: unnecessary accounts
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: In4Suite ERP CheckLogin.asp SQL 注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: ''
 product: In4Suite ERP
 published: '2024-05-09'
 poc: Not yet public

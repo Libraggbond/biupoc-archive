@@ -3,6 +3,7 @@ title: 孚盟云CRM AjaxWriteMail.ashx 存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2025-10-10'
 poc: Not yet public

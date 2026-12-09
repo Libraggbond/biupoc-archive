@@ -3,6 +3,7 @@ title: 'ffserver-status: FFserver Status Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: FFserver
 published: '2025-08-01'
 poc: Public

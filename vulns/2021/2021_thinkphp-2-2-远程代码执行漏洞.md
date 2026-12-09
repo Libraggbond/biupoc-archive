@@ -3,6 +3,7 @@ title: ThinkPHP <=2.2 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: php
 product: PHP
 published: '2021-03-11'
 poc: Not yet public

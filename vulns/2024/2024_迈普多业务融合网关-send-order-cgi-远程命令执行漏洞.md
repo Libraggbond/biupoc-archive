@@ -3,6 +3,7 @@ title: 迈普多业务融合网关 send_order.cgi 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 迈普多业务融合网关
 published: '2024-08-01 18:13:47'
 poc: Not yet public

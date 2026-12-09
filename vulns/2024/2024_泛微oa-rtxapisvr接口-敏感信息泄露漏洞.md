@@ -3,6 +3,7 @@ title: 泛微OA RTXAPISVR接口 敏感信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 泛微
 product: 泛微OA
 published: '2024-06-05'
 poc: Not yet public

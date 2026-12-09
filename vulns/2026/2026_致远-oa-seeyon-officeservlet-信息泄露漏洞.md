@@ -3,6 +3,7 @@ title: 致远 OA /seeyon/officeservlet 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 致远
 product: 致远OA
 published: '2026-03-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'iam-user-password-change: Enable Self-Service Password Change for IAM Us
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Iam User Password Change
 published: '2025-08-01'
 poc: Public

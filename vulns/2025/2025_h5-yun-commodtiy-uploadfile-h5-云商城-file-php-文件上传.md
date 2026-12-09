@@ -3,6 +3,7 @@ title: 'h5-yun-commodtiy-uploadfile: H5 云商城 file.php 文件上传'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: h5-yun-commodtiy-uploadfile
 published: '2025-08-01'
 poc: Public

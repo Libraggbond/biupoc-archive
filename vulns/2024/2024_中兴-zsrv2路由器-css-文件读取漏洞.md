@@ -3,6 +3,7 @@ title: 中兴 ZSRV2路由器 /css 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 中兴
 product: 中兴ZSRV2
 published: '2024-09-06'
 poc: Not yet public

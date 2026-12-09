@@ -3,6 +3,7 @@ title: 锐捷EWEB路由器 auth 远程命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 锐捷
 product: 锐捷EWEB路由器
 published: '2024-03-21'
 poc: Not yet public

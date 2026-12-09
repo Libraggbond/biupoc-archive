@@ -3,6 +3,7 @@ title: 'haproxy-status-info-leak: HAProxy status 负载均衡状态'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: HAProxy
 published: '2025-08-01'
 poc: Public

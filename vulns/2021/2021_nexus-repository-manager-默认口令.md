@@ -3,6 +3,7 @@ title: Nexus-Repository-Manager-默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: Nexus Repository Manager
 published: '2021-01-19'
 poc: Not yet public

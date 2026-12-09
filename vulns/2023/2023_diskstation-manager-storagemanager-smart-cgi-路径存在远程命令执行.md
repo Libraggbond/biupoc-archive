@@ -3,6 +3,7 @@ title: DiskStation Manager /StorageManager/smart.cgi 路径存在远程命令执
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: DiskStation
 published: '2023-03-22'
 poc: Not yet public

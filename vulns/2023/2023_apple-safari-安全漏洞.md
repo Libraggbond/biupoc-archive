@@ -3,6 +3,7 @@ title: Apple Safari 安全漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: apple
 product: safari
 published: '2023-06-23'
 poc: Not yet public

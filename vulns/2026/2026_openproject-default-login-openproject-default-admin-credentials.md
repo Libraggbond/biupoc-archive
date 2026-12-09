@@ -3,6 +3,7 @@ title: 'openproject-default-login: OpenProject - Default Admin Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OpenProject
 published: '2026-04-09'
 poc: Public

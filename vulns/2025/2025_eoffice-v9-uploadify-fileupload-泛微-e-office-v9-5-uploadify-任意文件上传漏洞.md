@@ -3,6 +3,7 @@ title: 'eoffice-v9-uploadify-fileupload: 泛微 E-Office v9.5 uploadify 任意�
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微E Office v9.5
 published: '2025-08-01'
 poc: Public

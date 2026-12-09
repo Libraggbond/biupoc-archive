@@ -3,6 +3,7 @@ title: 'zebra-default-login: Zebra - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Zebra
 published: '2025-08-01'
 poc: Public

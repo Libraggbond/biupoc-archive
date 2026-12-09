@@ -3,6 +3,7 @@ title: 用友-u8cloud fbpm-modeler未授权访问漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: 用友
 product: 用友U8 Cloud
 published: '2023-10-07'
 poc: Not yet public

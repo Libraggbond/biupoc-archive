@@ -3,6 +3,7 @@ title: 'dom-xss: DOM Cross Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: dom-xss
 published: '2025-08-01'
 poc: Public

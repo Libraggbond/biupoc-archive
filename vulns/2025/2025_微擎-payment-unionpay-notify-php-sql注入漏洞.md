@@ -3,6 +3,7 @@ title: 微擎 /payment/unionpay/notify.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 微擎
 published: '2025-09-02'
 poc: Not yet public

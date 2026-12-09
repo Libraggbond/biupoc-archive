@@ -3,6 +3,7 @@ title: 云供应链管理系统selectCardNo存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 云供应链管理系统
 published: '2026-06-22'
 poc: Not yet public

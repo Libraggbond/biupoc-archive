@@ -3,6 +3,7 @@ title: 'portal-api-ssrf: Portal API - Server Side Request Forgery'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Portal API
 published: '2025-08-01'
 poc: Public

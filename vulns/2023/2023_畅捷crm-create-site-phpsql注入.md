@@ -3,6 +3,7 @@ title: 畅捷CRM create_site.phpSQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 畅捷CRM
 published: '2023-06-15'
 poc: Not yet public

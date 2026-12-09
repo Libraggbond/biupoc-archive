@@ -3,6 +3,7 @@ title: Kafka Connect 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: Kafka Connect
 published: '2025-06-10'
 poc: Not yet public

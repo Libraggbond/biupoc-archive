@@ -3,6 +3,7 @@ title: Zabbix 命令注入漏洞
 cve: ''
 severity: 中危
 type: 命令执行
+vendor: zabbix
 product: Zabbix
 published: '2023-12-22'
 poc: Not yet public

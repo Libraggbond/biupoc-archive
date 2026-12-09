@@ -3,6 +3,7 @@ title: 明源地产ERP /MyWorkflowManagement/WebService/WFWebService.asmx 命令
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 明源云
 product: 明源地产ERP
 published: '2024-11-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Code-Projects Simple Scheduling System SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Simple Scheduling System
 published: '2025-10-02 00:25:57'
 poc: Not yet public

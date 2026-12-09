@@ -3,6 +3,7 @@ title: NETGEAR DGND3700v2 /setup.cgi 身份认证绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: netgear
 product: NETGEAR DGND3700v2
 published: '2023-09-06'
 poc: Not yet public

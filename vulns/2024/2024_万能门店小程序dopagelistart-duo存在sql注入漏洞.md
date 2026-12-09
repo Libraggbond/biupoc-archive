@@ -3,6 +3,7 @@ title: 万能门店小程序doPagelistArt_duo存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 万能门店小程序
 published: '2024-12-04'
 poc: Not yet public

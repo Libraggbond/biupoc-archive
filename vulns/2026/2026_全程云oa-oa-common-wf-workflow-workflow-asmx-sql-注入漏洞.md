@@ -3,6 +3,7 @@ title: 全程云OA /oa/Common/WF/WorkFlow/WorkFlow.asmx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 全程云OA
 published: '2026-05-09'
 poc: Public

@@ -3,6 +3,7 @@ title: 'seacms-sqli: SeaCMS sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SeaCMS
 published: '2025-09-01'
 poc: Not yet public

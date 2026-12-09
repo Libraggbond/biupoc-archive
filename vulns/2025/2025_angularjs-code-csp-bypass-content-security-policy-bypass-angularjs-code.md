@@ -3,6 +3,7 @@ title: 'angularjs-code-csp-bypass: Content-Security-Policy Bypass - AngularJS Co
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: angularjs
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'wp-blogroll-fun-xss: WordPress Blogroll Fun-Show Last Post and Last Upda
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Blogroll Fun Show Last Post and Last Update Time
 published: '2025-08-01'
 poc: Public

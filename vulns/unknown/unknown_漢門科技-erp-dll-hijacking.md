@@ -3,6 +3,7 @@ title: 漢門科技｜ERP - DLL Hijacking
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 漢門科技ERP
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 万户OA ezflow_gd.jsp SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 万户
 product: 万户OA
 published: '2024-07-25'
 poc: Not yet public

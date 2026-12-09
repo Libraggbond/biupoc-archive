@@ -3,6 +3,7 @@ title: 易思软件-智能物流无人值守系统 ExportReport SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 易思软件智能物流无人值守系统
 published: '2024-11-05'
 poc: Public

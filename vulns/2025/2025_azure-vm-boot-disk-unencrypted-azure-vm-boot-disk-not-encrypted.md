@@ -3,6 +3,7 @@ title: 'azure-vm-boot-disk-unencrypted: Azure VM Boot Disk Not Encrypted'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure VM
 published: '2025-08-01'
 poc: Public

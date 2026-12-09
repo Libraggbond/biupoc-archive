@@ -3,6 +3,7 @@ title: 天锐绿盘云文档安全管理平台findConfigForPage存在SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 天锐绿盾
 product: 天锐绿盘云文档安全管理平台
 published: '2025-08-08'
 poc: Not yet public

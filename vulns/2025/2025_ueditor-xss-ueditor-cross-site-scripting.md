@@ -3,6 +3,7 @@ title: 'ueditor-xss: ueditor - Cross Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: baidu
 product: ueditor
 published: '2025-08-01'
 poc: Public

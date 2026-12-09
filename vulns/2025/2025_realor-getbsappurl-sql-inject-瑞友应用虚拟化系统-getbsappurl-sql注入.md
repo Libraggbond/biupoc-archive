@@ -3,6 +3,7 @@ title: 'realor-getbsappurl-sql-inject: 瑞友应用虚拟化系统 GetBSAppUrl S
 cve: ''
 severity: 高危
 type: ''
+vendor: 瑞友天翼
 product: 瑞友应用虚拟化系统
 published: '2025-08-01'
 poc: Public

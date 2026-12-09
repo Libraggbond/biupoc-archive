@@ -3,6 +3,7 @@ title: Cambium Networks Services Server-任意密码下载
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: Cambium Networks Services Server
 published: '2021-01-19'
 poc: Not yet public

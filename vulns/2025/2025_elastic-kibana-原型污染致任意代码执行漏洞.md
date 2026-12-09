@@ -3,6 +3,7 @@ title: Elastic Kibana 原型污染致任意代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: elastic
 product: Kibana
 published: '2025-03-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'alibaba-ug-csp-bypass: Content-Security-Policy Bypass - Alibaba UG'
 cve: ''
 severity: 中危
 type: ''
+vendor: 阿里云
 product: Alibaba UG
 published: '2025-08-01'
 poc: Public

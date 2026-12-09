@@ -3,6 +3,7 @@ title: Hikvision Intercom Broadcasting System 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: 海康威视
 product: Hikvision Intercom Broadcasting System
 published: '2023-12-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-members-log-disclosure: WordPress Members Plugin - Debug/Error Log Di
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Members Plugin
 published: '2026-01-08'
 poc: Public

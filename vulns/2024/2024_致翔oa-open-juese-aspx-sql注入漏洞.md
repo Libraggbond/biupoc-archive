@@ -3,6 +3,7 @@ title: 致翔OA open_juese.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 致翔OA
 published: '2024-11-22'
 poc: Not yet public

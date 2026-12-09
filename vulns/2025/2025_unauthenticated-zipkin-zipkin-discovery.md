@@ -3,6 +3,7 @@ title: 'unauthenticated-zipkin: Zipkin Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Zipkin Discovery
 published: '2025-08-01'
 poc: Public

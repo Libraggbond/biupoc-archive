@@ -3,6 +3,7 @@ title: Oracle WebLogic Server 未授权 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: 其它
+vendor: oracle
 product: Oracle
 published: '2024-10-16'
 poc: Not yet public

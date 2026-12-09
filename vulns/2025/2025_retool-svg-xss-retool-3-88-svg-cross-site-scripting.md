@@ -3,6 +3,7 @@ title: 'retool-svg-xss: Retool < 3.88 - SVG Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Retool
 published: '2025-08-01'
 poc: Public

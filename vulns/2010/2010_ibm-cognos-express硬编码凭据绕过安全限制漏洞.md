@@ -3,6 +3,7 @@ title: IBM Cognos Express硬编码凭据绕过安全限制漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Express
 published: '2010-02-06'
 poc: Not yet public

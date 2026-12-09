@@ -3,6 +3,7 @@ title: 用友 U8 Cloud /service/~uap/nc.bs.pf.pub.MailApproveServlet SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2026-04-17'
 poc: Public

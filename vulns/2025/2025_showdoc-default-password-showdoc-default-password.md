@@ -3,6 +3,7 @@ title: 'showdoc-default-password: Showdoc Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: showdoc-default-password
 published: '2025-08-01'
 poc: Public

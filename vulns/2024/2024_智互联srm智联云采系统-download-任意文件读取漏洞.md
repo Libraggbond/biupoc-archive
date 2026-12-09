@@ -3,6 +3,7 @@ title: 智互联SRM智联云采系统 download 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 智互联SRM智联云采系统
 published: '2024-08-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友NC bill接口SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 用友
 product: 用友NC
 published: '2024-05-09'
 poc: Not yet public

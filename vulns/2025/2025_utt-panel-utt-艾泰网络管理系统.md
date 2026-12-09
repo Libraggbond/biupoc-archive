@@ -3,6 +3,7 @@ title: 'utt-panel: UTT 艾泰网络管理系统'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: utt-panel
 published: '2025-08-01'
 poc: Public

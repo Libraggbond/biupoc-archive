@@ -3,6 +3,7 @@ title: Apache ActiveMQ NMS AMQP Client 反序列化漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: apache
 product: Apache ActiveMQ NMS AMQP Client
 published: '2025-10-17'
 poc: Not yet public

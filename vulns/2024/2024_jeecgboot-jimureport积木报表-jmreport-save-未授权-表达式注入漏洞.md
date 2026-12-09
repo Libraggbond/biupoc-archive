@@ -3,6 +3,7 @@ title: JeecgBoot JimuReport积木报表 /jmreport/save 未授权 表达式注入
 cve: ''
 severity: 严重
 type: ''
+vendor: jeecg
 product: Jeecg
 published: '2024-08-12'
 poc: Not yet public

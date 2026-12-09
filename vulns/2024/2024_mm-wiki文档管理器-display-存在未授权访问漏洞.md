@@ -3,6 +3,7 @@ title: MM-Wiki文档管理器 display 存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: MM-Wiki
 published: '2024-04-25'
 poc: Not yet public

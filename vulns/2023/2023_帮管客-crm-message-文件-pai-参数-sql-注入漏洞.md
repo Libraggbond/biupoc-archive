@@ -3,6 +3,7 @@ title: 帮管客 CRM message 文件 pai 参数 SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 帮管客CRM
 published: '2023-09-07'
 poc: Not yet public

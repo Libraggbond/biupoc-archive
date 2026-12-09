@@ -3,6 +3,7 @@ title: PHP CGI 存在代码注入漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: php
 product: PHP
 published: '2024-06-08'
 poc: Not yet public

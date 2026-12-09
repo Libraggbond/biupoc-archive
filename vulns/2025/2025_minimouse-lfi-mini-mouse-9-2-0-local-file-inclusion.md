@@ -3,6 +3,7 @@ title: 'minimouse-lfi: Mini Mouse 9.2.0 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Mini Mouse
 published: '2025-08-01'
 poc: Public

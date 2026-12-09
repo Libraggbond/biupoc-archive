@@ -3,6 +3,7 @@ title: Siemens SIMATIC 代码注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: simatic_cp_1243-1
 published: '2022-07-12'
 poc: Not yet public

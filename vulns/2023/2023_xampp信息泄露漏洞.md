@@ -3,6 +3,7 @@ title: XAMPP信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: XAMPP
 published: '2023-06-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 锐捷EG易网关/EWEB系统 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 锐捷
 product: 锐捷EG易网关
 published: '2024-05-30'
 poc: Not yet public

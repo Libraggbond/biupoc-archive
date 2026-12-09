@@ -3,6 +3,7 @@ title: AvailScript Article Script "Add Pen/Author Name" 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: AvailScript Article Script
 published: '2009-08-06'
 poc: Not yet public

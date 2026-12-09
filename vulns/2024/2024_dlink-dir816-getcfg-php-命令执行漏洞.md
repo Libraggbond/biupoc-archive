@@ -3,6 +3,7 @@ title: DLink DIR816 getcfg php 命令执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: DLink DIR816
 published: '2024-02-22'
 poc: Not yet public

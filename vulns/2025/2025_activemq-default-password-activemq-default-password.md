@@ -3,6 +3,7 @@ title: 'activemq-default-password: ActiveMQ Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: ActiveMQ
 published: '2025-08-01'
 poc: Public

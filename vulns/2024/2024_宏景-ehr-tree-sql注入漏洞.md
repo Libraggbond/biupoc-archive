@@ -3,6 +3,7 @@ title: 宏景 eHR tree SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 宏景
 product: 宏景eHR tree
 published: '2024-04-26'
 poc: Not yet public

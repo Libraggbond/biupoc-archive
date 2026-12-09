@@ -3,6 +3,7 @@ title: 'confluence-xslt-macro-ssrf: Atlassian Confluence XSLT Macro - Server-Sid
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: Confluence XSLT Macro
 published: '2026-02-03'
 poc: Public

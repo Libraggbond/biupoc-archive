@@ -3,6 +3,7 @@ title: 'firebaseio-rentokil-csp-bypass: Content-Security-Policy Bypass - Firebas
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Firebaseio Rentokil
 published: '2025-08-01'
 poc: Public

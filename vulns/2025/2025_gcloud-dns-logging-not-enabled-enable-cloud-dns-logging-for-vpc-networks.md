@@ -3,6 +3,7 @@ title: 'gcloud-dns-logging-not-enabled: Enable Cloud DNS Logging for VPC Network
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

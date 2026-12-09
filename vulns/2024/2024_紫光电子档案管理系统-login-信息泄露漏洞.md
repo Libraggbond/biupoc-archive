@@ -3,6 +3,7 @@ title: 紫光电子档案管理系统 login 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露,HW-2024
+vendor: 紫光
 product: 紫光电子档案管理系统
 published: '2024-08-20'
 poc: Not yet public

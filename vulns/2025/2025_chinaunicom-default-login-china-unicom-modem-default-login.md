@@ -3,6 +3,7 @@ title: 'chinaunicom-default-login: China Unicom Modem Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: China Unicom Modem Default Login
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: OneBlog login 存在Shiro 反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: apache
 product: OneBlog
 published: '2023-12-20'
 poc: Not yet public

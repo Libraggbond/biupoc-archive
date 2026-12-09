@@ -3,6 +3,7 @@ title: Korenix JetWave拒绝服务漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Korenix JetWave
 published: '2024-02-07'
 poc: Not yet public

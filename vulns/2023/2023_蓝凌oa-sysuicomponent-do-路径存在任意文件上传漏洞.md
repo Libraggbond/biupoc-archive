@@ -3,6 +3,7 @@ title: 蓝凌OA /sysUIComponent.do 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: landray
 product: 蓝凌EKP
 published: '2023-08-21'
 poc: Not yet public

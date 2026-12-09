@@ -3,6 +3,7 @@ title: EasyCVR智能边缘网关 userlist 信息泄漏漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: EasyCVR
 published: '2023-10-09'
 poc: Not yet public

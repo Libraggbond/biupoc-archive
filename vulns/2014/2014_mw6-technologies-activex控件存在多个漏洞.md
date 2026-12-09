@@ -3,6 +3,7 @@ title: MW6 Technologies ActiveX控件存在多个漏洞
 cve: ''
 severity: 高危
 type: 代码问题
+vendor: ''
 product: aztec_activex_control
 published: '2014-01-21'
 poc: Not yet public

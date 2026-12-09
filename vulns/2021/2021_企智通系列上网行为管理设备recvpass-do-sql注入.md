@@ -3,6 +3,7 @@ title: 企智通系列上网行为管理设备recvpass.do-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 企智通系列上网行为管理设备
 published: '2021-01-19'
 poc: Not yet public

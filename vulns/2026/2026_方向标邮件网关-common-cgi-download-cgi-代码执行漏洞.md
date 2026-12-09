@@ -3,6 +3,7 @@ title: 方向标邮件网关 /common/cgi/download.cgi 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 方向标邮件网关
 published: '2026-07-03'
 poc: Not yet public

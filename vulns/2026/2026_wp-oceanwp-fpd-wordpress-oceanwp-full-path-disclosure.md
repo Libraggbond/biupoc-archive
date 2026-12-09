@@ -3,6 +3,7 @@ title: 'wp-oceanwp-fpd: WordPress OceanWP - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: developer
 product: WordPress OceanWP
 published: '2026-01-08'
 poc: Public

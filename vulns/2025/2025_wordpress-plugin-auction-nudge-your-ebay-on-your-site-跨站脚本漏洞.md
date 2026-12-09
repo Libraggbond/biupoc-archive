@@ -3,6 +3,7 @@ title: WordPress plugin Auction Nudge – Your eBay on Your Site 跨站脚本漏
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Auction Nudge
 published: '2025-01-27'
 poc: Not yet public

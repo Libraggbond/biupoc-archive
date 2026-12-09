@@ -3,6 +3,7 @@ title: 四零四科技 MiiNePort E1 - Broken Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 四零四科技MiiNePort E1
 published: ''
 poc: Not yet public

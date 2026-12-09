@@ -3,6 +3,7 @@ title: 'openbmcs-secret-disclosure: OpenBMCS 2.4 - Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OpenBMCS
 published: '2025-08-01'
 poc: Public

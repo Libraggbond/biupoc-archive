@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 cascade_modifyLinkedDev 命令执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 大华
 product: 大华DSS综合管理平台
 published: '2025-07-18 10:22:36'
 poc: Not yet public

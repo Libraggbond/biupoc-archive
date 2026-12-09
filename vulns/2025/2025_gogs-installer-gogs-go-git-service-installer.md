@@ -3,6 +3,7 @@ title: 'gogs-installer: Gogs (Go Git Service) - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: gogs
 product: Gogs
 published: '2025-08-01'
 poc: Public

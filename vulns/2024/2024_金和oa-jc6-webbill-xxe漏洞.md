@@ -3,6 +3,7 @@ title: 金和OA jc6 WebBill XXE漏洞
 cve: ''
 severity: 中危
 type: XXE
+vendor: 金和
 product: 金和OA
 published: '2024-02-21 14:55:11'
 poc: Not yet public

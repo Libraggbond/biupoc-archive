@@ -3,6 +3,7 @@ title: 'osticket-installer: osTicket Installer Panel - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: osticket
 product: osTicket
 published: '2026-07-09'
 poc: Public

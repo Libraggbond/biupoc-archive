@@ -3,6 +3,7 @@ title: 'jboss-seam-debug-page: Jboss Seam Debug Page Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: jboss seam debug page
 published: '2025-08-01'
 poc: Public

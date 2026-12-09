@@ -3,6 +3,7 @@ title: Seata /api/v1/auth/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: apache
 product: Seata
 published: '2024-07-12'
 poc: Not yet public

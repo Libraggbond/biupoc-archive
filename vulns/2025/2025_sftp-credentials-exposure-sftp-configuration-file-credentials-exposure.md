@@ -3,6 +3,7 @@ title: 'sftp-credentials-exposure: SFTP Configuration File - Credentials Exposur
 cve: ''
 severity: 高危
 type: ''
+vendor: southrivertech
 product: SFTP Configuration File
 published: '2025-08-01'
 poc: Public

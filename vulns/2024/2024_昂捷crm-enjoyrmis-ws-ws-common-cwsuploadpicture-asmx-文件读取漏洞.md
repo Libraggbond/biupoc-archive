@@ -3,6 +3,7 @@ title: 昂捷CRM /enjoyRMIS_WS/WS/Common/cwsuploadpicture.asmx 文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 昂捷CRM
 published: '2024-12-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 海康威视视频编码设备接入网关 /serverLog/downFile.php 路径
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 海康威视
 product: 海康威视
 published: '2023-03-23'
 poc: Not yet public

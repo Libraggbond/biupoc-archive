@@ -3,6 +3,7 @@ title: iMessage - NSArray Deserialization can Invoke Subclass that does not Reta
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: iMessage
 published: '2019-12-19'
 poc: Not yet public

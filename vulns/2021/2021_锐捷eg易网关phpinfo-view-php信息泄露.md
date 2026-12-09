@@ -3,6 +3,7 @@ title: 锐捷EG易网关phpinfo.view.php信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 锐捷
 product: 锐捷EG易网关
 published: '2021-09-01'
 poc: Not yet public

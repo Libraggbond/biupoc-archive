@@ -3,6 +3,7 @@ title: 'weaver-ktreeuploadaction-file-upload: Weaver E-Cology KtreeUploadAction 
 cve: ''
 severity: 高危
 type: ''
+vendor: weaver
 product: Weaver E-Cology KtreeUploadAction
 published: '2025-08-01'
 poc: Public

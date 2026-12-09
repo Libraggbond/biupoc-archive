@@ -3,6 +3,7 @@ title: 九麒科技 大蚂蚁通讯系统 plus_get_favicon 文件上传限制不
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 九麒科技 大蚂蚁通讯系统
 published: '2026-02-25'
 poc: Not yet public

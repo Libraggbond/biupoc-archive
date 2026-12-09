@@ -3,6 +3,7 @@ title: 软虹OA bsh.servlet.BshServlet 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 软虹OA
 published: '2021-09-24'
 poc: Not yet public

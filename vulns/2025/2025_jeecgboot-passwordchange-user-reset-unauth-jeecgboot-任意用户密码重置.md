@@ -3,6 +3,7 @@ title: 'jeecgboot-passwordchange-user-reset-unauth: JeecgBoot 任意用户密码
 cve: ''
 severity: 高危
 type: ''
+vendor: jeecg
 product: JeecgBoot
 published: '2025-08-01'
 poc: Public

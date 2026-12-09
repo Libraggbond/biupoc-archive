@@ -3,6 +3,7 @@ title: EmpireCMS手机插件list.php页面classid参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: EmpireCMS
 published: '2021-01-19'
 poc: Not yet public

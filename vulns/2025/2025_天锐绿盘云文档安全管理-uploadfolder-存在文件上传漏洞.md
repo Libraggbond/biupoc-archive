@@ -3,6 +3,7 @@ title: 天锐绿盘云文档安全管理 uploadFolder 存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 天锐绿盾
 product: 天锐绿盘
 published: '2025-08-11 18:25:21'
 poc: Public

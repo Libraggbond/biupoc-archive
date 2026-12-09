@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 /DecryptApplicationService2 任�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 亿赛通
 published: '2023-08-09'
 poc: Not yet public

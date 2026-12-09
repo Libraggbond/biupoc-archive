@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 queryById 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2026-08-31'
 poc: Not yet public

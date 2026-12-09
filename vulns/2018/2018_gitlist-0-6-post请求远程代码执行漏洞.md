@@ -3,6 +3,7 @@ title: GitList <= 0.6 POST请求远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: gitlist
 product: GitList
 published: '2018-06-27'
 poc: Not yet public

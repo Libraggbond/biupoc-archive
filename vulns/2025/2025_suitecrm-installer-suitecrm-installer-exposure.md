@@ -3,6 +3,7 @@ title: 'suitecrm-installer: SuiteCRM Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: salesagility
 product: suitecrm-installer SuiteCRM Installer
 published: '2025-08-01'
 poc: Public

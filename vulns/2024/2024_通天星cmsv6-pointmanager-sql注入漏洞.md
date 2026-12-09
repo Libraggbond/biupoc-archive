@@ -3,6 +3,7 @@ title: 通天星CMSV6 pointManager SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 通天星CMS
 published: '2024-05-16'
 poc: Not yet public

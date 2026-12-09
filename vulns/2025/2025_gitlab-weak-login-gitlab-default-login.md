@@ -3,6 +3,7 @@ title: 'gitlab-weak-login: Gitlab Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: gitlab
 product: Gitlab
 published: '2025-08-01'
 poc: Public

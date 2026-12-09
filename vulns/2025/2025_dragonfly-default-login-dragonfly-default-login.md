@@ -3,6 +3,7 @@ title: 'dragonfly-default-login: Dragonfly - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: linuxfoundation
 product: Dragonfly
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 非书资源管理平台disk_xxxx.aspx页面RUID参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 非书资源管理平台
 published: '2021-01-19'
 poc: Not yet public

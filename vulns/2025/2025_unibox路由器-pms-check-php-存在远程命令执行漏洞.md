@@ -3,6 +3,7 @@ title: Unibox路由器 pms_check.php 存在远程命令执行漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Unibox路由器
 published: '2025-07-03'
 poc: Not yet public

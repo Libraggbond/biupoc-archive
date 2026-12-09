@@ -3,6 +3,7 @@ title: Microsoft .NET/Visual Studio 类型混淆漏洞 可导致远程代码执�
 cve: ''
 severity: 严重
 type: ''
+vendor: microsoft
 product: Microsoft .NET Visual Studio
 published: '2024-11-13'
 poc: Not yet public

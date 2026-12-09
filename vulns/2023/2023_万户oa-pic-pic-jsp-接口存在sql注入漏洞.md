@@ -3,6 +3,7 @@ title: 万户OA /pic/pic.jsp 接口存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2023-08-29'
 poc: Not yet public

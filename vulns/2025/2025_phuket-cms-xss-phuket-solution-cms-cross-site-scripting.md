@@ -3,6 +3,7 @@ title: 'phuket-cms-xss: Phuket Solution CMS - Cross Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Phuket Solution CMS
 published: '2025-08-01'
 poc: Public

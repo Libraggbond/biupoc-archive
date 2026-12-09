@@ -3,6 +3,7 @@ title: IBM Rational DOORS Next Generation和IBM Rational DOORS Next Generation �
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: IBM Rational DOORS Next Generation
 published: '2017-11-27'
 poc: Not yet public

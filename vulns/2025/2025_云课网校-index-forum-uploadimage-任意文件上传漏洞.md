@@ -3,6 +3,7 @@ title: 云课网校 /index/forum/uploadImage 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 云课网校
 published: '2025-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Cisco Unified Computing System B Blade Server 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: 拒绝服务
+vendor: cisco
 product: Cisco Unified Computing System
 published: '2015-10-12'
 poc: Not yet public

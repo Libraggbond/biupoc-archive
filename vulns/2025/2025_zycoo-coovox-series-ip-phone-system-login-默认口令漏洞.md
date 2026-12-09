@@ -3,6 +3,7 @@ title: ZYCOO CooVox Series IP Phone System /login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: ZYCOO CooVox Series IP Phone System
 published: '2025-10-10'
 poc: Not yet public

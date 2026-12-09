@@ -3,6 +3,7 @@ title: 五车图书管系统kinweblistaction.action-文件任意下载
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: ''
 product: 五车图书管理系统
 published: '2021-01-19'
 poc: Not yet public

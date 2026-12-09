@@ -3,6 +3,7 @@ title: 九思OA SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: 九思
 product: 九思OA
 published: '2024-03-04'
 poc: Not yet public

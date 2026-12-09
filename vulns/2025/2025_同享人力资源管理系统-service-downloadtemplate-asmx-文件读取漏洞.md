@@ -3,6 +3,7 @@ title: 同享人力资源管理系统 /Service/DownloadTemplate.asmx 文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 同享人力资源管理系统
 published: '2025-11-28'
 poc: Not yet public

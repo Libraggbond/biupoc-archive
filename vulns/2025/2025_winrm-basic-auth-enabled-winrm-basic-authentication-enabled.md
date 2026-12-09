@@ -3,6 +3,7 @@ title: 'winrm-basic-auth-enabled: WinRM Basic Authentication Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: winrm-basic-auth-enabled
 published: '2025-08-01'
 poc: Public

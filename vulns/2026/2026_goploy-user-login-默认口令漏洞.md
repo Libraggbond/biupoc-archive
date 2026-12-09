@@ -3,6 +3,7 @@ title: Goploy /user/login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: ''
 product: Goploy
 published: '2026-07-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Laravel弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: laravel
 product: Laravel
 published: '2024-11-19'
 poc: Not yet public

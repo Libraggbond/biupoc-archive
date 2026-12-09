@@ -3,6 +3,7 @@ title: 科讯一卡通管理系统dormitoryHealthRanking存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 科讯一卡通管理系统
 published: '2024-07-22'
 poc: Public

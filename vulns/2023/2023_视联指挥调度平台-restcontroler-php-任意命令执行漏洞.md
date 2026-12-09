@@ -3,6 +3,7 @@ title: 视联指挥调度平台 restcontroler.php 任意命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 视联指挥调度平台
 published: '2023-10-16 17:43:18'
 poc: Not yet public

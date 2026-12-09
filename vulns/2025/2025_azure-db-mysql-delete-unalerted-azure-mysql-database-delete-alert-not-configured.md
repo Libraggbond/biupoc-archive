@@ -3,6 +3,7 @@ title: 'azure-db-mysql-delete-unalerted: Azure MySQL Database Delete Alert Not C
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure DB MySQL
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 关于U8cloud系统API接口pub.sql.query存在SQL注入漏洞的安全�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2025-01-08'
 poc: Not yet public

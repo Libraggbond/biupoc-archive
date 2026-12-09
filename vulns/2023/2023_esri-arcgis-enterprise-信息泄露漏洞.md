@@ -3,6 +3,7 @@ title: Esri ArcGIS Enterprise 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Esri ArcGIS
 published: '2023-08-29'
 poc: Not yet public

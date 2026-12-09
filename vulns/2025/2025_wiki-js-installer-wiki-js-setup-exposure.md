@@ -3,6 +3,7 @@ title: 'wiki-js-installer: Wiki.js Setup - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: requarks
 product: Wiki.js
 published: '2025-08-01'
 poc: Public

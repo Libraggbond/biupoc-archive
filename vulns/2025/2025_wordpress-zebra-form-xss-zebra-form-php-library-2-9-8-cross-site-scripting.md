@@ -3,6 +3,7 @@ title: 'wordpress-zebra-form-xss: Zebra_Form PHP Library <= 2.9.8 - Cross-Site S
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2025-08-01'
 poc: Public

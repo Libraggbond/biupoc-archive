@@ -3,6 +3,7 @@ title: 用友NC-warningDetailInfo接口存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-12-13'
 poc: Public

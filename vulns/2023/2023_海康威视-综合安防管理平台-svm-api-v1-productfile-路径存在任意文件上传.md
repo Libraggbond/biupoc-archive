@@ -3,6 +3,7 @@ title: 海康威视-综合安防管理平台 /svm/api/v1/productFile 路径存�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 海康威视
 product: 海康威视
 published: '2023-11-23'
 poc: Not yet public

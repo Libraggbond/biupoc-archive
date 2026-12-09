@@ -3,6 +3,7 @@ title: 金蝶天燕 /ormrpc/services/ServiceFactoryService 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行,两高一弱2025
+vendor: 金蝶
 product: 金蝶天燕
 published: '2025-08-22'
 poc: Not yet public

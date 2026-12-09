@@ -3,6 +3,7 @@ title: 普华科技-PowerPMS GetFilesData SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: PowerPMS
 published: '2025-07-14 11:28:48'
 poc: Not yet public

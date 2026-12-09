@@ -3,6 +3,7 @@ title: 'ec2-unrestricted-oracle: Unrestricted Oracle DB Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: oracle
 published: '2025-08-01'
 poc: Public

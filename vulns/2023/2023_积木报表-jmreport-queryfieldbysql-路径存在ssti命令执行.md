@@ -3,6 +3,7 @@ title: 积木报表 /jmreport/queryFieldBySql 路径存在SSTI命令执行
 cve: ''
 severity: 严重
 type: SSTI
+vendor: ''
 product: 积木报表
 published: '2023-09-11 14:34:31'
 poc: Not yet public

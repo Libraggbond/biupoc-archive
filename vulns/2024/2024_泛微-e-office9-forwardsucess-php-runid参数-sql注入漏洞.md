@@ -3,6 +3,7 @@ title: 泛微 E-Office9 forwardsucess.php runid参数 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微E-Office
 published: '2024-04-12'
 poc: Public

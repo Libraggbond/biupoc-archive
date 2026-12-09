@@ -3,6 +3,7 @@ title: 建研建设工程质量检测信息管理系统 /Scripts/admintool 文�
 cve: ''
 severity: 中危
 type: HW-2023,文件读取,HW-2025
+vendor: ''
 product: 建研建设工程质量检测信息管理系统
 published: '2025-07-24'
 poc: Public

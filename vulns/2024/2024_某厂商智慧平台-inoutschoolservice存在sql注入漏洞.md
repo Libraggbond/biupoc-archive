@@ -3,6 +3,7 @@ title: 某厂商智慧平台 InOutSchoolService存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: InOutSchoolService
 published: '2024-09-20'
 poc: Not yet public

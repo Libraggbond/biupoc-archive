@@ -3,6 +3,7 @@ title: 'alibaba-canal-default-password: Alibaba Canal Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: 阿里云
 product: Alibaba Canal Default Password
 published: '2025-08-01'
 poc: Public

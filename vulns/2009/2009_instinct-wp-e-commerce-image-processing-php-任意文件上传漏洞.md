@@ -3,6 +3,7 @@ title: Instinct WP e-Commerce 'image_processing.php'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Instinct WP e-Commerce
 published: '2009-05-18'
 poc: Not yet public

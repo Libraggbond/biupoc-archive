@@ -3,6 +3,7 @@ title: 飞企互联-FE企业运营管理平台 treeXml.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 飞企互联
 product: 飞企互联FE企业运营 管理 平台
 published: '2024-06-14'
 poc: Not yet public

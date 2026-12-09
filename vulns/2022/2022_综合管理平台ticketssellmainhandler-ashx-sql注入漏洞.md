@@ -3,6 +3,7 @@ title: 综合管理平台TicketsSellMainHandler.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: TicketsSellMainHandler
 published: '2022-03-04'
 poc: Not yet public

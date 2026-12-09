@@ -3,6 +3,7 @@ title: 亿赛通数据泄露防护系统 NetSecConfigAjax SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 亿赛通数据泄露防护系统
 published: '2024-07-24'
 poc: Not yet public

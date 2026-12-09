@@ -3,6 +3,7 @@ title: KodExplorer-企业网盘 弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: ''
 product: KodExplorer企业网盘
 published: '2024-04-08'
 poc: Not yet public

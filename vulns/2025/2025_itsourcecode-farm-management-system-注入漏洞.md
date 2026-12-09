@@ -3,6 +3,7 @@ title: itsourcecode Farm Management System 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: itsourcecode Farm Management System
 published: '2025-01-21'
 poc: Not yet public

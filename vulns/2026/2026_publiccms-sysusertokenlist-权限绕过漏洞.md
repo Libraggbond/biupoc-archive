@@ -3,6 +3,7 @@ title: PublicCMS sysUserTokenList 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过,代码执行
+vendor: ''
 product: PublicCMS
 published: '2026-05-09'
 poc: Not yet public

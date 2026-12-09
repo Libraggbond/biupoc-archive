@@ -3,6 +3,7 @@ title: 锐捷RG-ISG账号密码泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 锐捷
 product: 锐捷RG-ISG
 published: '2024-04-11'
 poc: Not yet public

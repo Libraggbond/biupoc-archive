@@ -3,6 +3,7 @@ title: Onlyit-WebServer文件遍历漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Onlyit WebServer
 published: '2021-12-01'
 poc: Not yet public

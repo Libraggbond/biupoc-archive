@@ -3,6 +3,7 @@ title: IBM API Connect 至 5.0.8.4 Management Server RBAC 信息泄漏漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: api_connect
 published: '2019-01-09'
 poc: Not yet public

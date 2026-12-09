@@ -3,6 +3,7 @@ title: 'pgsql-default-db: Postgresql Default Database - Enumeration'
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: Postgresql Default Database
 published: '2025-08-01'
 poc: Public

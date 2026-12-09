@@ -3,6 +3,7 @@ title: 昱能科技-微型逆变器控制软件 status_zigbee SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 昱能科技微型逆变器控制软件
 published: '2024-11-21'
 poc: Public

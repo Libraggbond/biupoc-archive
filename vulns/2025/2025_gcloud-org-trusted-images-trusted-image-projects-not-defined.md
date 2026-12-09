@@ -3,6 +3,7 @@ title: 'gcloud-org-trusted-images: Trusted Image Projects Not Defined'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud org trusted images
 published: '2025-08-01'
 poc: Public

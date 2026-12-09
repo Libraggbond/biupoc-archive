@@ -3,6 +3,7 @@ title: H3C SeaSQL DWS SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: H3C SeaSQL DWS
 published: '2024-06-22'
 poc: Not yet public

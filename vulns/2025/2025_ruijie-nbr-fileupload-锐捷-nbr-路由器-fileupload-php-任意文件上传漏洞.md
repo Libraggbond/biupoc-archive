@@ -3,6 +3,7 @@ title: 'ruijie-nbr-fileupload: 锐捷 NBR 路由器 fileupload.php 任意文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: 锐捷NBR
 published: '2025-08-01'
 poc: Public

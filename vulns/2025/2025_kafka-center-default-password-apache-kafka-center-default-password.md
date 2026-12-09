@@ -3,6 +3,7 @@ title: 'kafka-center-default-password: Apache Kafka Center Default Password'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Kafka Center
 published: '2025-08-01'
 poc: Public

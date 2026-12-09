@@ -3,6 +3,7 @@ title: 'config-json-exposure-fuzz: Exposed JSON Configuration Files'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: config json
 published: '2025-08-01'
 poc: Public

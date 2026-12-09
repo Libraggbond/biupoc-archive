@@ -3,6 +3,7 @@ title: 宝兰德-BESAppServer 管理控制台存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: 宝兰德BESAppServer
 published: '2023-10-13'
 poc: Not yet public

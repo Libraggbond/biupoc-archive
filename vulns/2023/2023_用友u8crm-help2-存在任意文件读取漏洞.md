@@ -3,6 +3,7 @@ title: 用友U8CRM help2 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 用友
 product: U8CRM help2
 published: '2023-12-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Softing edgeAggregator Restore Configuration 目录遍历漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Softing edgeAggregator
 published: '2024-02-07'
 poc: Not yet public

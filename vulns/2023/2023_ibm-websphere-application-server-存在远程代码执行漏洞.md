@@ -3,6 +3,7 @@ title: IBM WebSphere Application Server 存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: IBM WebSphere Application Server
 published: '2023-02-12'
 poc: Not yet public

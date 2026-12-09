@@ -3,6 +3,7 @@ title: 'laravel-sessions-exposure: Laravel Sessions Folder Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: Laravel
 published: '2026-01-24'
 poc: Public

@@ -3,6 +3,7 @@ title: 'audiocodes-default-login: AudioCodes 310HD, 320HD, 420HD, 430HD & 440HD 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AudioCodes
 published: '2025-08-01'
 poc: Public

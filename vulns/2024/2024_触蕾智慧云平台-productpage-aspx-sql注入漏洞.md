@@ -3,6 +3,7 @@ title: 触蕾智慧云平台 ProductPage.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 触蕾智慧云平台
 published: '2024-12-10'
 poc: Not yet public

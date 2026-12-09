@@ -3,6 +3,7 @@ title: 北斗主动安全云平台 downloadLogger.action 任意文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 北斗主动安全云平台
 published: '2024-03-15'
 poc: Not yet public

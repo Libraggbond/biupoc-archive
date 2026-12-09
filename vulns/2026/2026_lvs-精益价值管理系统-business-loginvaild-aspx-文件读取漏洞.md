@@ -3,6 +3,7 @@ title: LVS 精益价值管理系统 /Business/LoginVaild.aspx 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: LVS
 published: '2026-03-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'docker-remote-api-unauth: Docker remote api Unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Docker
 published: '2025-08-01'
 poc: Public

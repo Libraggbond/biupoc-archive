@@ -3,6 +3,7 @@ title: 'CNVD-2023-08743: Hongjing Human Resource Management System - SQL Injecti
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hongjing Human Resource Management System
 published: '2025-08-01'
 poc: Public

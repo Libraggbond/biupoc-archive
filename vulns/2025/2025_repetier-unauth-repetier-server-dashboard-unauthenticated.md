@@ -3,6 +3,7 @@ title: 'repetier-unauth: Repetier Server Dashboard - Unauthenticated'
 cve: ''
 severity: 高危
 type: ''
+vendor: repetier-server
 product: Repetier Server Dashboard
 published: '2025-08-01'
 poc: Public

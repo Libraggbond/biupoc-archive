@@ -3,6 +3,7 @@ title: 智联云采 SRM2.0 runtimeLog download 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: ZhiLianYunCaiSRM2.0
 published: '2024-08-19'
 poc: Not yet public

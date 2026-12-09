@@ -3,6 +3,7 @@ title: Langflow /api/v1/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: langflow
 product: Langflow
 published: '2026-03-13'
 poc: Not yet public

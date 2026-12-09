@@ -3,6 +3,7 @@ title: NS-ASG 安全网关存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: NS-ASG
 published: '2023-09-07'
 poc: Not yet public

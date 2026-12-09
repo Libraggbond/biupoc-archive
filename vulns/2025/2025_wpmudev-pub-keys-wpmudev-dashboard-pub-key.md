@@ -3,6 +3,7 @@ title: 'wpmudev-pub-keys: Wpmudev Dashboard Pub Key'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: wpmudev-pub-keys
 published: '2025-08-01'
 poc: Public

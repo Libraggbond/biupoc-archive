@@ -3,6 +3,7 @@ title: 泛微 e-cology CptInstock1Ajax 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微e-cology
 published: '2024-10-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 浙江宇视科技 uniview LogReport.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: uniview LogReport
 published: '2022-07-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Caucho Resin / 目录遍历漏洞（CNNVD-200705-315）
 cve: ''
 severity: 高危
 type: 目录遍历,两高一弱
+vendor: caucho
 product: Caucho Resin
 published: '2024-09-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 汇思-wizBank 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 汇思wizBank
 published: '2024-12-09'
 poc: Not yet public

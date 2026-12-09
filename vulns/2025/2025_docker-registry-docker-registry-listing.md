@@ -3,6 +3,7 @@ title: 'docker-registry: Docker Registry Listing'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: docker-registry
 published: '2025-09-01'
 poc: Public

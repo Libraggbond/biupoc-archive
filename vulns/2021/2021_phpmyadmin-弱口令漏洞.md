@@ -3,6 +3,7 @@ title: phpMyAdmin 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: php
 product: PHP
 published: '2021-08-03'
 poc: Not yet public

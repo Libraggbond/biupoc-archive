@@ -3,6 +3,7 @@ title: 'trs-mas-remote-command-exec: 拓尔思-MAS RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: trs mas
 published: '2025-08-01'
 poc: Public

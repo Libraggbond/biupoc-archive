@@ -3,6 +3,7 @@ title: secnet-智能路由系统信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: secnet智能路由系统
 published: '2023-11-30'
 poc: Not yet public

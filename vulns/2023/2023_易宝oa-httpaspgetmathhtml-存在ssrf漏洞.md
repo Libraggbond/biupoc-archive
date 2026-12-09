@@ -3,6 +3,7 @@ title: 易宝OA HttpAspGetMathHtml 存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: 易宝
 product: 易宝OA
 published: '2023-11-20'
 poc: Not yet public

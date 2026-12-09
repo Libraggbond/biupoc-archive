@@ -3,6 +3,7 @@ title: 'k8s-netpol-namespace: Network Policies specify namespace'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: k8s
 published: '2025-08-01'
 poc: Public

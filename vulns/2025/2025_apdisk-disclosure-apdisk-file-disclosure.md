@@ -3,6 +3,7 @@ title: 'apdisk-disclosure: Apdisk - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Apdisk
 published: '2025-08-01'
 poc: Public

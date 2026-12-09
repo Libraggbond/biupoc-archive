@@ -3,6 +3,7 @@ title: Yii Framework 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: ''
 product: Yii
 published: '2018-01-23'
 poc: Not yet public

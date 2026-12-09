@@ -3,6 +3,7 @@ title: SpringBlade notice list SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: spring
 product: SpringBlade
 published: '2024-08-06'
 poc: Not yet public

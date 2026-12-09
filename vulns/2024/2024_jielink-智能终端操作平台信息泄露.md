@@ -3,6 +3,7 @@ title: JieLink+智能终端操作平台信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: JieLink+
 published: '2024-05-13'
 poc: Not yet public

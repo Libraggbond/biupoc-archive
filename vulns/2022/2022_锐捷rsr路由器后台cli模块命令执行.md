@@ -3,6 +3,7 @@ title: 锐捷RSR路由器后台cli模块命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷RSR
 published: '2022-01-05'
 poc: Not yet public

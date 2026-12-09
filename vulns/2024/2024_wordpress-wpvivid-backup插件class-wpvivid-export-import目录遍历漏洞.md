@@ -3,6 +3,7 @@ title: WordPress WPvivid Backup插件class-wpvivid-export-import目录遍历漏�
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WPvivid Backup
 published: '2024-02-22'
 poc: Not yet public

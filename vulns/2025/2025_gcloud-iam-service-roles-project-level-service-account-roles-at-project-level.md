@@ -3,6 +3,7 @@ title: 'gcloud-iam-service-roles-project-level: Service Account Roles at Project
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud iam service roles project level
 published: '2025-08-01'
 poc: Public

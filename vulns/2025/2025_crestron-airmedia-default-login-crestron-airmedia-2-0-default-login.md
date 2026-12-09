@@ -3,6 +3,7 @@ title: 'crestron-airmedia-default-login: Crestron Airmedia 2.0 - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: crestron
 product: Crestron Airmedia
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: F22服装管理软件系统 /CuteSoft_Client/UploadHandler.ashx 文件上
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: F22服装管理软件系统
 published: '2024-11-01'
 poc: Public

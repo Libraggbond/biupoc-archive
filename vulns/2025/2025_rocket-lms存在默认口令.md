@@ -3,6 +3,7 @@ title: Rocket LMS存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: rocketsoft
 product: Rocket LMS
 published: '2025-08-27'
 poc: Not yet public

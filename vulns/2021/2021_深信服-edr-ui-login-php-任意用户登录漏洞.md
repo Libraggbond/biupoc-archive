@@ -3,6 +3,7 @@ title: 深信服 EDR /ui/login.php 任意用户登录漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: 深信服
 product: 深信服EDR
 published: '2021-03-11'
 poc: Public

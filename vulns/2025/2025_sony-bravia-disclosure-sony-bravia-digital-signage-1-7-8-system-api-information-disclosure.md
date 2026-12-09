@@ -3,6 +3,7 @@ title: 'sony-bravia-disclosure: Sony BRAVIA Digital Signage 1.7.8 System API Inf
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Sony BRAVIA Digital Signage
 published: '2025-08-01'
 poc: Public

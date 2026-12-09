@@ -3,6 +3,7 @@ title: 'clickhouse-unauth-api: ClickHouse API Database Interface - Improper Auth
 cve: ''
 severity: 高危
 type: ''
+vendor: clickhouse
 product: ClickHouse API Database Interface
 published: '2025-08-01'
 poc: Public

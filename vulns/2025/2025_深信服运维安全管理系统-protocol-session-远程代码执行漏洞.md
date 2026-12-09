@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 protocol_session 远程代码执行漏�
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2025-11-03'
 poc: Public

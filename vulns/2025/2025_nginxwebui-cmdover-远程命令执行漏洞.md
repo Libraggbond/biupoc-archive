@@ -3,6 +3,7 @@ title: nginxWebUI cmdOver 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: nginx
 product: nginx WebUI
 published: '2025-09-05'
 poc: Not yet public

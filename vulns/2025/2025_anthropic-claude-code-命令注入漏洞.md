@@ -3,6 +3,7 @@ title: Anthropic Claude Code 命令注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Anthropic Claude Code
 published: '2025-11-25'
 poc: Not yet public

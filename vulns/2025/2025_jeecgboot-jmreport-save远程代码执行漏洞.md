@@ -3,6 +3,7 @@ title: Jeecgboot /jmreport/save远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: jeecg
 product: Jeecgboot
 published: '2025-09-03'
 poc: Not yet public

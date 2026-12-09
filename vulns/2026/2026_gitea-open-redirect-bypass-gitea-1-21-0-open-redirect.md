@@ -3,6 +3,7 @@ title: 'gitea-open-redirect-bypass: Gitea < 1.21.0 - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: gitea
 product: Gitea
 published: '2026-05-09'
 poc: Public

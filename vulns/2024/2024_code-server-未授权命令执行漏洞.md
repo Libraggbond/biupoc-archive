@@ -3,6 +3,7 @@ title: code-server 未授权命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: code-server
 published: '2024-12-17 11:51:30'
 poc: Not yet public

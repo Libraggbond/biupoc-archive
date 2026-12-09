@@ -3,6 +3,7 @@ title: 'robomongo-credential: RoboMongo Credential - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: RoboMongo Credential
 published: '2025-08-01'
 poc: Public

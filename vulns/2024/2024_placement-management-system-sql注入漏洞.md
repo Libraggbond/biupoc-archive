@@ -3,6 +3,7 @@ title: Placement Management System SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Placement Management System
 published: '2024-08-06'
 poc: Not yet public

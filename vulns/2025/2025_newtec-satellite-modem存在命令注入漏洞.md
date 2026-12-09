@@ -3,6 +3,7 @@ title: Newtec Satellite Modem存在命令注入漏洞
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: ''
 product: Newtec Satellite Modem
 published: '2025-04-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'acemanager-login: ACEmanager Detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ace manager
 published: '2025-08-01'
 poc: Public

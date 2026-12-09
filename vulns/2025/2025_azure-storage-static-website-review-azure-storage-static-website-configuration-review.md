@@ -3,6 +3,7 @@ title: 'azure-storage-static-website-review: Azure Storage Static Website Config
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Storage Static Website Review
 published: '2025-08-01'
 poc: Public

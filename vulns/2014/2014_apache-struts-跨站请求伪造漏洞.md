@@ -3,6 +3,7 @@ title: Apache Struts 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: apache
 product: Apache Struts
 published: '2014-12-10'
 poc: Not yet public

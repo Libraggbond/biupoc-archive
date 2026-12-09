@@ -3,6 +3,7 @@ title: 傲盾信息安全管理系统 sichuan_login 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 傲盾信息安全管理系统
 published: '2023-08-22 13:38:37'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'litellm-unauth-model-exposure: LiteLLM Proxy - Model Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: berriai
 product: LiteLLM Proxy
 published: '2026-05-14'
 poc: Public

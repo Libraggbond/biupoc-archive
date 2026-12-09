@@ -3,6 +3,7 @@ title: 易正BPM Process.aspx存在登录绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 易正BPM
 published: '2025-05-20'
 poc: Not yet public

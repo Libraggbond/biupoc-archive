@@ -3,6 +3,7 @@ title: 蓝凌KEP sysUiComponent.do 目录遍历漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: 蓝凌
 product: 蓝凌
 published: '2024-07-24'
 poc: Not yet public

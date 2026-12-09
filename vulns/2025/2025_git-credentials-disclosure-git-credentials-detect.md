@@ -3,6 +3,7 @@ title: 'git-credentials-disclosure: Git Credentials - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Git Credentials
 published: '2025-08-01'
 poc: Public

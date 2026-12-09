@@ -3,6 +3,7 @@ title: 'gcloud-secure-cors-configuration: Secure CORS Configuration for Cloud St
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud secure cors configuration
 published: '2025-08-01'
 poc: Public

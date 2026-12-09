@@ -3,6 +3,7 @@ title: 索贝 /sobey-mchEditor/mch/AIInt/AITaskBack XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: HW-2025,XML外部实体注入
+vendor: 索贝
 product: 索贝
 published: '2025-07-17'
 poc: Not yet public

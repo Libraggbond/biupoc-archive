@@ -3,6 +3,7 @@ title: 'piaoyou-erp-kefu-list-fileread: 票友ERP系统kefu_list存在信息泄�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 票友ERP系统
 published: '2025-08-01'
 poc: Public

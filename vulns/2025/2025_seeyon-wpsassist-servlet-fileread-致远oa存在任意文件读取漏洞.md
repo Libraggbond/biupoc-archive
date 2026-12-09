@@ -3,6 +3,7 @@ title: 'seeyon-wpsassist-servlet-fileread: 致远OA存在任意文件读取漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: seeyon wps assist servlet fileread
 published: '2025-08-01'
 poc: Public

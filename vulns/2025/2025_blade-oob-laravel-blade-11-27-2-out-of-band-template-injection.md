@@ -3,6 +3,7 @@ title: 'blade-oob: Laravel Blade 11.27.2 - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: laravel
 product: Laravel Blade
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'alibaba-bucket-listing: Alibaba Cloud OSS Bucket - Public Listing Enable
 cve: ''
 severity: ''
 type: ''
+vendor: 阿里云
 product: Alibaba Cloud OSS Bucket
 published: '2026-01-24'
 poc: Public

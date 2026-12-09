@@ -3,6 +3,7 @@ title: 'ibm-api-csp-bypass: Content-Security-Policy Bypass - IBM API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: IBM API
 published: '2025-08-01'
 poc: Public

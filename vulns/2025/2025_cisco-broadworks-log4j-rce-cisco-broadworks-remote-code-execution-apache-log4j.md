@@ -3,6 +3,7 @@ title: 'cisco-broadworks-log4j-rce: Cisco BroadWorks - Remote Code Execution (Ap
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Cisco BroadWorks
 published: '2025-08-01'
 poc: Public

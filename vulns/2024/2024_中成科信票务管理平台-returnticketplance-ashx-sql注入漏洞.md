@@ -3,6 +3,7 @@ title: 中成科信票务管理平台 ReturnTicketPlance.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 中成科信票务管理平台
 published: '2024-12-03'
 poc: Not yet public

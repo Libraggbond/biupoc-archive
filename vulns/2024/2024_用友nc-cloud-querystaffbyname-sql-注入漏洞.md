@@ -3,6 +3,7 @@ title: 用友NC-Cloud queryStaffByName SQL 注入漏洞
 cve: ''
 severity: 高危
 type: HW-2024,SQL注入
+vendor: 用友
 product: 用友NC-Cloud
 published: '2024-08-06'
 poc: Not yet public

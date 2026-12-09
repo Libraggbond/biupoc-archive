@@ -3,6 +3,7 @@ title: 'config-rb: Ruby Configuration File - Detect'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: config
 published: '2025-08-01'
 poc: Public

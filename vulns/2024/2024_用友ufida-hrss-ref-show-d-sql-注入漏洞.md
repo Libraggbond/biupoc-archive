@@ -3,6 +3,7 @@ title: 用友Ufida /hrss/ref.show.d SQL 注入漏洞
 cve: ''
 severity: 严重
 type: 两高一弱,SQL注入
+vendor: 用友
 product: 用友Ufida
 published: '2024-12-27'
 poc: Not yet public

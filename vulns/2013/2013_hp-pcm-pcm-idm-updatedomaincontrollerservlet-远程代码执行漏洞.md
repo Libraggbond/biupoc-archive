@@ -3,6 +3,7 @@ title: HP PCM/PCM+/IDM ‘UpdateDomainControllerServlet’远程代码执行漏�
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: HP PCM
 published: '2013-09-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'log-duration-disabled: PostgreSQL "log_duration" Parameter - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: PostgreSQL
 published: '2025-08-01'
 poc: Public

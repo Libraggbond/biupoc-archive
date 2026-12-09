@@ -3,6 +3,7 @@ title: HPE Intelligent Management Center UrlAccessController认证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: HPE Intelligent Management Center
 published: '2024-05-23'
 poc: Not yet public

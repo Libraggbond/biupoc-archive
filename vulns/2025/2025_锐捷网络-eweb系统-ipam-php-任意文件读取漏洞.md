@@ -3,6 +3,7 @@ title: 锐捷网络-EWEB系统 ipam.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 锐捷
 product: 锐捷网络EWEB系统
 published: '2025-04-27'
 poc: Not yet public

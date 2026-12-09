@@ -3,6 +3,7 @@ title: 广联达OA mobileAction.ashx 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 广联达
 product: 广联达OA
 published: '2024-08-05'
 poc: Not yet public

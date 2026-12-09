@@ -3,6 +3,7 @@ title: Dreamer-CMS 未授权访问
 cve: ''
 severity: 低危
 type: 认证绕过/未认证,信息泄漏
+vendor: ''
 product: Dreamer-CMS
 published: '2023-09-04'
 poc: Not yet public

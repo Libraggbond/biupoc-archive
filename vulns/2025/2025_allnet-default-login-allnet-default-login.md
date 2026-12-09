@@ -3,6 +3,7 @@ title: 'allnet-default-login: Allnet - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: allnet
 published: '2025-08-01'
 poc: Public

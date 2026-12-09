@@ -3,6 +3,7 @@ title: 华为-VPN passwd 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 华为
 product: 华为VPN
 published: '2024-12-19'
 poc: Not yet public

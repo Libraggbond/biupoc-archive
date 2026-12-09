@@ -3,6 +3,7 @@ title: GeoMOOSE /php/download.php 路径存在任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: GeoMOOSE
 published: '2023-03-23'
 poc: Not yet public

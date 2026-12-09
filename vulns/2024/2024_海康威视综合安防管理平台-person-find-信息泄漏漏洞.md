@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台 /person/find 信息泄漏漏洞
 cve: ''
 severity: 严重
 type: 敏感信息泄露
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2024-06-06'
 poc: Not yet public

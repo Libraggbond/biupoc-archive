@@ -3,6 +3,7 @@ title: Cisco Crosswork Network Controller 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: cisco
 product: Cisco Crosswork Network Controller
 published: '2025-01-10'
 poc: Not yet public

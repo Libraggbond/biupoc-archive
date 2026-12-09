@@ -3,6 +3,7 @@ title: Szymon Kosok Best Top List 'banner-upload.php' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Szymon Kosok Best Top List
 published: '2007-08-17'
 poc: Not yet public

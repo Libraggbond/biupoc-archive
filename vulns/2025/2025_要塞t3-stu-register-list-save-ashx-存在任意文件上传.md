@@ -3,6 +3,7 @@ title: 要塞T3 STU_Register_List_Save.ashx 存在任意文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 要塞T3
 published: '2025-02-18'
 poc: Not yet public

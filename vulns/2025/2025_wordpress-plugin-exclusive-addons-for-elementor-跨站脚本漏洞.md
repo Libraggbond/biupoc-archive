@@ -3,6 +3,7 @@ title: WordPress plugin Exclusive Addons for Elementor 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: Exclusive Addons for Elementor
 published: '2025-05-30'
 poc: Not yet public

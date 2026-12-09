@@ -3,6 +3,7 @@ title: WordPress Plugin Ninja Forms 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: wordpress
 product: WordPress
 published: '2016-05-14'
 poc: Not yet public

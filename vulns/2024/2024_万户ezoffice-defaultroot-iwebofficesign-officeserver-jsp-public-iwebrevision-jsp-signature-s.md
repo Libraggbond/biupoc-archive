@@ -3,6 +3,7 @@ title: 万户ezOFFICE /defaultroot/iWebOfficeSign/OfficeServer.jsp/../../public/
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户ezOFFICE
 published: '2024-11-15'
 poc: Not yet public

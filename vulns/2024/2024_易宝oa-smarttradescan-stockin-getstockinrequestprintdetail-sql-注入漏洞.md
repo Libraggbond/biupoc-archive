@@ -3,6 +3,7 @@ title: 易宝OA /SmartTradeScan/StockIn/getStockInRequestPrintDetail SQL 注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 易宝
 product: 易宝OA
 published: '2024-11-08'
 poc: Not yet public

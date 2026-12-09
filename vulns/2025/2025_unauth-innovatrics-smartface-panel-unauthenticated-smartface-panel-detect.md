@@ -3,6 +3,7 @@ title: 'unauth-innovatrics-smartface-panel: Unauthenticated SmartFace Panel - De
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: innovatrics smartface panel
 published: '2025-08-01'
 poc: Public

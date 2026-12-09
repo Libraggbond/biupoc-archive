@@ -3,6 +3,7 @@ title: 'tornado-oob: Tornado - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Tornado
 published: '2025-08-01'
 poc: Public

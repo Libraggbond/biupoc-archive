@@ -3,6 +3,7 @@ title: OpenMetadata SPEL注入漏洞
 cve: ''
 severity: 中危
 type: 代码执行
+vendor: open-metadata
 product: OpenMetadata
 published: '2024-05-10'
 poc: Not yet public

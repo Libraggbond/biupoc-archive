@@ -3,6 +3,7 @@ title: 'magento-cacheleak: Magento Cacheleak'
 cve: ''
 severity: 高危
 type: ''
+vendor: magento
 product: Magento Cacheleak
 published: '2025-08-01'
 poc: Public

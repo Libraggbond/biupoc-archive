@@ -3,6 +3,7 @@ title: Photon Max设备 /goform/meta 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令,AI
+vendor: ''
 product: Photon Max
 published: '2025-05-30'
 poc: Not yet public

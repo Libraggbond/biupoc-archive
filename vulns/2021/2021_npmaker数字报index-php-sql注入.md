@@ -3,6 +3,7 @@ title: npmaker数字报index.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: npmaker数字报
 published: '2021-01-19'
 poc: Not yet public

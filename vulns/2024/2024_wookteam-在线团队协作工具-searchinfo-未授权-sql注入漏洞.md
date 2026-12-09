@@ -3,6 +3,7 @@ title: WookTeam 在线团队协作工具 Searchinfo 未授权 SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WookTeam
 published: '2024-08-15'
 poc: Not yet public

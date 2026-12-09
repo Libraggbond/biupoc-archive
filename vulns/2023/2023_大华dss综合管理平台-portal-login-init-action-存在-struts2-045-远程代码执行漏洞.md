@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 /portal/login_init.action 存在 Struts2-045 
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 大华
 product: 大华DSS
 published: '2023-09-13'
 poc: Not yet public

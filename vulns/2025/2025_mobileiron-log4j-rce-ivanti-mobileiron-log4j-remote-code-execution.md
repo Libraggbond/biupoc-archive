@@ -3,6 +3,7 @@ title: 'mobileiron-log4j-rce: Ivanti MobileIron (Log4j) - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ivanti
 product: Ivanti MobileIron
 published: '2025-08-01'
 poc: Public

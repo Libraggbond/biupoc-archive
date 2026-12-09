@@ -3,6 +3,7 @@ title: 'resin-inputfile-fileread: Caucho Resin LFR'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Caucho Resin LFR
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'perfsonar-toolkit: perfSONAR Toolkit - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: perfsonar
 product: perfSONAR Toolkit
 published: '2025-08-01'
 poc: Public

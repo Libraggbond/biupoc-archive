@@ -3,6 +3,7 @@ title: Gogs Git Endpoints 目录遍历漏洞
 cve: ''
 severity: 中危
 type: Dir-traversal
+vendor: gogs
 product: Gogs
 published: '2024-02-22'
 poc: Not yet public

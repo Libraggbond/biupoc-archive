@@ -3,6 +3,7 @@ title: 'gcloud-unrestricted-dns-access: Check for Unrestricted DNS Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

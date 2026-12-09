@@ -3,6 +3,7 @@ title: Arris路由器 basic_sett 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: Arris路由器
 published: '2024-08-07'
 poc: Not yet public

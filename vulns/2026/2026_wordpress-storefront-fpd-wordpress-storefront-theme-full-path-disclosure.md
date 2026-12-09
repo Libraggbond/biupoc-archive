@@ -3,6 +3,7 @@ title: 'wordpress-storefront-fpd: WordPress Storefront Theme - Full Path Disclos
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Storefront Theme
 published: '2026-01-08'
 poc: Public

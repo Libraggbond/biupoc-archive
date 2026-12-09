@@ -3,6 +3,7 @@ title: 微厦在线学习平台 OrganSetup 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 微厦在线学习平台OrganSetup
 published: '2024-06-14'
 poc: Not yet public

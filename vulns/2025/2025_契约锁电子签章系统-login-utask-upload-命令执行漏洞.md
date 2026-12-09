@@ -3,6 +3,7 @@ title: 契约锁电子签章系统 /login/../utask/upload 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,两高一弱
+vendor: ''
 product: 契约锁电子签章系统
 published: '2025-04-01'
 poc: Not yet public

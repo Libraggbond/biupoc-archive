@@ -3,6 +3,7 @@ title: 金蝶OA /file_download.jsp 路径存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 金蝶
 product: 金蝶OA
 published: '2023-03-14'
 poc: Not yet public

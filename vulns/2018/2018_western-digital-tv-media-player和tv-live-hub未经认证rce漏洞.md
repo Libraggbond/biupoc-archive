@@ -3,6 +3,7 @@ title: Western Digital TV Media Player和TV Live Hub未经认证RCE漏洞
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: ''
 product: tv_live_hub
 published: '2018-06-13'
 poc: Not yet public

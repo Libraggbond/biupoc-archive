@@ -3,6 +3,7 @@ title: 'versa-flexvnf-default-login: Versa FlexVNF - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: versa-networks
 product: Versa FlexVNF
 published: '2025-08-01'
 poc: Public

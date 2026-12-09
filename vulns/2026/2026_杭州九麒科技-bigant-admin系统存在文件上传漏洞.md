@@ -3,6 +3,7 @@ title: 杭州九麒科技 BigAnt-Admin系统存在文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 杭州九麒科技BigAnt-Admin系统
 published: '2026-03-12'
 poc: Not yet public

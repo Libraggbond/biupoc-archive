@@ -3,6 +3,7 @@ title: 'modula-image-gallery-xss: WordPress Modula Image Gallery <2.6.7 - Cross-
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Modula Image Gallery
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'nginx-proxy-manager-default-login: Nginx Proxy Manager - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: nginx
 product: Nginx Proxy Manager
 published: '2025-08-01'
 poc: Public

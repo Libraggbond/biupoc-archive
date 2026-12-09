@@ -3,6 +3,7 @@ title: 浙江大华技术股份有限公司DSS前台RCE
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 大华
 product: DSS
 published: '2024-07-26'
 poc: Not yet public

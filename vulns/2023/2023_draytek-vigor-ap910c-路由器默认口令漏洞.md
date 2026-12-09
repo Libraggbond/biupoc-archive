@@ -3,6 +3,7 @@ title: DrayTek Vigor AP910C 路由器默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: DrayTek Vigor AP910C
 published: '2023-09-01'
 poc: Not yet public

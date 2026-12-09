@@ -3,6 +3,7 @@ title: 'linux-nisplus-service: NIS+ Service Should Be Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: linux nis plus service
 published: '2025-08-01'
 poc: Public

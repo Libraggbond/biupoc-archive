@@ -139,4 +139,4 @@
 | 2025-08-01 | CVE-2014-9618 | [CVE-2014-9618: Netsweeper - Authentication Bypass](CVE-2014-9618_netsweeper-authentication-bypass.md) | 高危 | - | Netsweeper | ✅ |
 | 2025-08-01 | CVE-2014-9735 | [CVE-2014-9735: WordPress RevSlider - Remote Code Execution via File Upload](CVE-2014-9735_wordpress-revslider-remote-code-execution-via-file-upload.md) | 高危 | - | WordPress RevSlider | ✅ |
 | 2025-08-22 | CVE-2014-4210 | [Weblogic uddiexplorer 服务端请求伪造漏洞（CVE-2014-4210）](CVE-2014-4210_weblogic-uddiexplorer-服务端请求伪造漏洞-cve-2014-4210.md) | 高危 | 服务器端请求伪造,两高一弱,两高一弱2025 | Weblogic | — |
-| 2026-11-29 | CVE-2014-0780 | [CVE-2014-0780: InduSoft Web Studio NTWebServer - Directory Traversal](CVE-2014-0780_indusoft-web-studio-ntwebserver-directory-traversal.md) | 高危 | - | - | ✅ |
+| 2026-11-29 | CVE-2014-0780 | [CVE-2014-0780: InduSoft Web Studio NTWebServer - Directory Traversal](CVE-2014-0780_indusoft-web-studio-ntwebserver-directory-traversal.md) | 高危 | - | web_studio | ✅ |

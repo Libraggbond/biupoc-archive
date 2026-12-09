@@ -3,6 +3,7 @@ title: 泛微-EMobile cdnfile 任意文件读取致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: 泛微
 product: 泛微EMobile
 published: '2024-09-18'
 poc: Not yet public

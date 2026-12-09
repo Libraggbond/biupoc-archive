@@ -3,6 +3,7 @@ title: 'wems-manager-xss: WEMS Enterprise Manager - Cross-Site Scripting'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WEMS Enterprise Manager
 published: '2025-08-01'
 poc: Public

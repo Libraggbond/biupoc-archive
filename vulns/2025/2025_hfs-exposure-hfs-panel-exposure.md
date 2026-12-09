@@ -3,6 +3,7 @@ title: 'hfs-exposure: HFS Panel - Exposure'
 cve: ''
 severity: ''
 type: ''
+vendor: rejetto
 product: HFS Panel
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'azure-storage-table-logging-disabled: Azure Storage Table Logging Not En
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Storage Table
 published: '2025-08-01'
 poc: Public

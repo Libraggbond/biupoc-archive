@@ -3,6 +3,7 @@ title: 'azure-vm-standard-ssd-required: Azure VM Premium SSD Not Required'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure VM Standard SSD required
 published: '2025-08-01'
 poc: Public

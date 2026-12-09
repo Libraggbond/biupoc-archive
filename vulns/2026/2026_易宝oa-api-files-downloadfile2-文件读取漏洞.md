@@ -3,6 +3,7 @@ title: 易宝OA /api/files/DownloadFile2 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 易宝
 product: 易宝OA
 published: '2026-05-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Schneider Electric APC NMC /Forms/login1 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: schneider-electric
 product: Schneider Electric APC NMC
 published: '2026-04-17'
 poc: Not yet public

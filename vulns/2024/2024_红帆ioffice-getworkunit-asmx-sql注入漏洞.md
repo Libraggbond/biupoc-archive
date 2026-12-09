@@ -3,6 +3,7 @@ title: 红帆iOffice GetWorkUnit.asmx SQL注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: 红帆
 product: 红帆iOffice
 published: '2024-01-26'
 poc: Not yet public

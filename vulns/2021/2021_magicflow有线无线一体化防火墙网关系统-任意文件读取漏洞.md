@@ -3,6 +3,7 @@ title: MagicFlow有线无线一体化防火墙网关系统-任意文件读取漏
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: MagicFlow
 published: '2021-01-19'
 poc: Not yet public

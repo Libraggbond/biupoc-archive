@@ -3,6 +3,7 @@ title: 'concrete5-install: Concrete5 Install Panel'
 cve: ''
 severity: 高危
 type: ''
+vendor: concrete5
 product: Concrete5 Install
 published: '2025-08-01'
 poc: Public

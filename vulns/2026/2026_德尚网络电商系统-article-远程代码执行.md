@@ -3,6 +3,7 @@ title: 德尚网络电商系统-article-远程代码执行
 cve: ''
 severity: 严重
 type: 代码注入
+vendor: ''
 product: 德尚网络电商系统
 published: '2026-04-01'
 poc: Not yet public

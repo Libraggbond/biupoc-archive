@@ -3,6 +3,7 @@ title: 致远AnalyticsCloud 路径穿越任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 致远AnalyticsCloud
 published: '2023-11-10'
 poc: Not yet public

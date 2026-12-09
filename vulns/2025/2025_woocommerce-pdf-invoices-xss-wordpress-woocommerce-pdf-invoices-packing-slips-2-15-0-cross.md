@@ -3,6 +3,7 @@ title: 'woocommerce-pdf-invoices-xss: WordPress WooCommerce PDF Invoices & Packi
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress WooCommerce PDF Invoices & Packing Slips
 published: '2025-08-01'
 poc: Public

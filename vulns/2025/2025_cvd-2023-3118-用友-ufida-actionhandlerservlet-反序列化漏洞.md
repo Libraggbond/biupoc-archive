@@ -3,6 +3,7 @@ title: 'CVD-2023-3118: 用友 UFIDA ActionHandlerServlet 反序列化漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友UFIDA
 published: '2025-08-01'
 poc: Public

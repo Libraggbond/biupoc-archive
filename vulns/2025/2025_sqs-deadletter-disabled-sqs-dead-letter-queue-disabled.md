@@ -3,6 +3,7 @@ title: 'sqs-deadletter-disabled: SQS Dead Letter Queue - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SQS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: IBM WebSphere Portal 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: IBM Websphere Portal
 published: '2014-02-14'
 poc: Not yet public

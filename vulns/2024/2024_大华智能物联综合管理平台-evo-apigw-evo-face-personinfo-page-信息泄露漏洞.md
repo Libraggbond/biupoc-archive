@@ -3,6 +3,7 @@ title: 大华智能物联综合管理平台 /evo-apigw/evo-face/personInfo/page 
 cve: ''
 severity: 低危
 type: 信息泄露
+vendor: 大华
 product: 大华智能物联综合管理平台
 published: '2024-06-28'
 poc: Not yet public

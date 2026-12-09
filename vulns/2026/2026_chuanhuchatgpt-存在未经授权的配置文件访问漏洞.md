@@ -3,6 +3,7 @@ title: ChuanhuChatGPT 存在未经授权的配置文件访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: ChuanhuChatGPT
 published: '2026-03-11'
 poc: Not yet public

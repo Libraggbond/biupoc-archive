@@ -3,6 +3,7 @@ title: 'fcm-api-key: Firebase Cloud Messaging Token'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Firebase Cloud Messaging
 published: '2025-08-01'
 poc: Public

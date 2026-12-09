@@ -3,6 +3,7 @@ title: 'monstra-installer: Monstra Installation Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: monstra
 product: monstra-installer
 published: '2025-08-01'
 poc: Public

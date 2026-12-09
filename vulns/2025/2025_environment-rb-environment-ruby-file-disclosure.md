@@ -3,6 +3,7 @@ title: 'environment-rb: Environment Ruby File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ruby-lang
 product: Environment Ruby
 published: '2025-08-01'
 poc: Public

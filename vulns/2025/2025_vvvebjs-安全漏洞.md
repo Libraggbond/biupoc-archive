@@ -3,6 +3,7 @@ title: VvvebJs 安全漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: vvvebjs
 product: VvvebJs
 published: '2025-12-30'
 poc: Not yet public

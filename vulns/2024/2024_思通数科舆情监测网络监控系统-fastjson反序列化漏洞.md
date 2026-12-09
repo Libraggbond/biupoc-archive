@@ -3,6 +3,7 @@ title: 思通数科舆情监测网络监控系统 fastjson反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 思通数科舆情监测网络监控系统
 published: '2024-10-17'
 poc: Not yet public

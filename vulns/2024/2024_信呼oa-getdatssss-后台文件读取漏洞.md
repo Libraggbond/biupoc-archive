@@ -3,6 +3,7 @@ title: 信呼OA getdatssss 后台文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 信呼OA
 published: '2024-10-16'
 poc: Not yet public

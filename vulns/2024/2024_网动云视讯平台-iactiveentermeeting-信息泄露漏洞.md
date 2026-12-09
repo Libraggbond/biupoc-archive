@@ -3,6 +3,7 @@ title: 网动云视讯平台 iactiveEnterMeeting 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: 网动云视讯平台
 published: '2024-10-17'
 poc: Not yet public

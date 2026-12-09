@@ -3,6 +3,7 @@ title: 金和OA QuickMatch.aspx XXE漏洞
 cve: ''
 severity: 高危
 type: XML 外部实体注入
+vendor: 金和
 product: 金和OA
 published: '2026-01-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'password-cleartext-encryption: Store Passwords Using Reversible Encrypti
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: password cleartext encryption
 published: '2025-08-01'
 poc: Public

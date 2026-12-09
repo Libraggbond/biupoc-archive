@@ -3,6 +3,7 @@ title: Ivanti Avalanche Certificate Management Server 不安全的反序列化�
 cve: ''
 severity: 高危
 type: ''
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2024-02-07'
 poc: Not yet public

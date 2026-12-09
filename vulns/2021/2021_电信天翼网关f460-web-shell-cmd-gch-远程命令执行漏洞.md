@@ -3,6 +3,7 @@ title: 电信天翼网关F460 web_shell_cmd.gch 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 电信天翼网关F460
 published: '2021-07-12'
 poc: Not yet public

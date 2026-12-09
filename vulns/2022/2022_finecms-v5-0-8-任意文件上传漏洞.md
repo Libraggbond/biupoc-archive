@@ -3,6 +3,7 @@ title: FineCMS v5.0.8 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: finecms
 product: FineCMS
 published: '2022-06-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 无锡诚安 CitySec-H9205 网关系统 URI 路径存在敏感信息泄�
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: CitySec H9205
 published: '2023-03-21'
 poc: Not yet public

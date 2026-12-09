@@ -3,6 +3,7 @@ title: 'netsweeper-open-redirect: Netsweeper 4.0.9 - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Netsweeper 4.0.9
 published: '2025-08-01'
 poc: Public

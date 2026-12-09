@@ -3,6 +3,7 @@ title: Thinkphp3.1&3.2 debug模式-日志泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

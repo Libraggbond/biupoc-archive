@@ -3,6 +3,7 @@ title: 友加畅捷管理系统 GetZTList 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: 友加畅捷
 product: 友加畅捷管理系统
 published: '2025-12-03'
 poc: Not yet public

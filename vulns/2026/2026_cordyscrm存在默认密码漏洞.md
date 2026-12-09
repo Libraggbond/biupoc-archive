@@ -3,6 +3,7 @@ title: CordysCRM存在默认密码漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: CordysCRM
 published: '2026-02-12'
 poc: Not yet public

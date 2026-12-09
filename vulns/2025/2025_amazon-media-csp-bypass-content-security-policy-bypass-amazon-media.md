@@ -3,6 +3,7 @@ title: 'amazon-media-csp-bypass: Content-Security-Policy Bypass - Amazon Media'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Amazon Media
 published: '2025-08-01'
 poc: Public

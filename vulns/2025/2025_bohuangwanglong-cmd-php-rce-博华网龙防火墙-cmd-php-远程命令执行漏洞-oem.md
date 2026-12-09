@@ -3,6 +3,7 @@ title: 'bohuangwanglong-cmd-php-rce: 博华网龙防火墙 cmd.php 远程命令�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 博华网龙防火墙
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 斐讯路由器 /wirelessGetSecurity 路径存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: FeiXian Router
 published: '2023-03-14'
 poc: Not yet public

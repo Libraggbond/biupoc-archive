@@ -3,6 +3,7 @@ title: 'confluence-dashboard: Confluence Dashboard Exposed'
 cve: ''
 severity: 低危
 type: ''
+vendor: atlassian
 product: Confluence Dashboard
 published: '2025-08-01'
 poc: Public

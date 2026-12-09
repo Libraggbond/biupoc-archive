@@ -3,6 +3,7 @@ title: HP LoadRunner Virtual User Generator 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: HP LoadRunner Virtual User Generator
 published: '2013-11-05'
 poc: Not yet public

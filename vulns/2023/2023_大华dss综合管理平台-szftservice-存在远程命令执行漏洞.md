@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 SZFTService 存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 大华
 product: 大华DSS综合管理平台
 published: '2023-10-17 11:55:29'
 poc: Public

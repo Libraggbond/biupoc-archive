@@ -3,6 +3,7 @@ title: Dataease H2 JDBC 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: dataease
 product: Dataease H2 JDBC
 published: '2025-08-26 10:42:53'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ds-store-file: DS_Store File - Exposed'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: DS_Store File
 published: '2026-08-18'
 poc: Public

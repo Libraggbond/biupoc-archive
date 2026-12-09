@@ -3,6 +3,7 @@ title: 用友NC /ebvp/infopub/warningDetailInfo SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025,盲注
+vendor: 用友
 product: 用友NC
 published: '2025-08-08'
 poc: Not yet public

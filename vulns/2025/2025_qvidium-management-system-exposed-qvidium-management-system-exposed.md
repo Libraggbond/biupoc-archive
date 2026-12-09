@@ -3,6 +3,7 @@ title: 'qvidium-management-system-exposed: QVidium Management System Exposed'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: qvidium-management-system-exposed
 published: '2025-08-01'
 poc: Public

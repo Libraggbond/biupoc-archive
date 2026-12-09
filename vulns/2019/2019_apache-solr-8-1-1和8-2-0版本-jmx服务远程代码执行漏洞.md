@@ -3,6 +3,7 @@ title: Apache Solr 8.1.1和8.2.0版本 JMX服务远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 逻辑漏洞
+vendor: apache
 product: Apache Solr
 published: '2019-11-19'
 poc: Not yet public

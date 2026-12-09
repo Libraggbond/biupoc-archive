@@ -3,6 +3,7 @@ title: PHP Composer 命令注入漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: php
 product: PHP
 published: '2024-06-15'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Android Qualcomm crypto驱动程序远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Qualcomm crypto驱动程序
 published: '2016-11-26'
 poc: Not yet public

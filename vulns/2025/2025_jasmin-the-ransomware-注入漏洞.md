@@ -3,6 +3,7 @@ title: Jasmin The Ransomware 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Jasmin The Ransomware
 published: '2025-06-19 00:18:05'
 poc: Not yet public

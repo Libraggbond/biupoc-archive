@@ -3,6 +3,7 @@ title: VMware Spring Security 权限绕过漏洞
 cve: ''
 severity: 中危
 type: 鉴权绕过
+vendor: vmware
 product: VMware Spring Security
 published: '2024-02-21'
 poc: Not yet public

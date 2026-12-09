@@ -3,6 +3,7 @@ title: Apache Subversion mod_dav_svn 中和不当漏洞 可致拒绝服务
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: SVN
 published: '2024-12-09'
 poc: Not yet public

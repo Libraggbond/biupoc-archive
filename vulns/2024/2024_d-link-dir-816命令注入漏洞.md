@@ -3,6 +3,7 @@ title: D-Link DIR-816命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: dlink
 product: D-Link
 published: '2024-02-22'
 poc: Not yet public

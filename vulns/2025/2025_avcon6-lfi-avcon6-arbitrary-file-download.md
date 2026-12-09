@@ -3,6 +3,7 @@ title: 'avcon6-lfi: AVCON6 - Arbitrary File Download'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: avcon6
 published: '2025-08-01'
 poc: Public

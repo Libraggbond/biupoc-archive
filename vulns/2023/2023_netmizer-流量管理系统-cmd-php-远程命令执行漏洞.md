@@ -3,6 +3,7 @@ title: Netmizer 流量管理系统 /cmd.php 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Netmizer
 published: '2023-07-26 13:44:35'
 poc: Not yet public

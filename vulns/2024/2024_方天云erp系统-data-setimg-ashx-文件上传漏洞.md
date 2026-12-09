@@ -3,6 +3,7 @@ title: 方天云ERP系统 /Data/setImg.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2024
+vendor: ''
 product: 方天云ERP系统
 published: '2024-11-01'
 poc: Not yet public

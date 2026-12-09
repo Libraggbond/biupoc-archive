@@ -3,6 +3,7 @@ title: 'twitter-api-csp-bypass: Content-Security-Policy Bypass - Twitter API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: twitter-api-csp-bypass
 published: '2025-08-01'
 poc: Public

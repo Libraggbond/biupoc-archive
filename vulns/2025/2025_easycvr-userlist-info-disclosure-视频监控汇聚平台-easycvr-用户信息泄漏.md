@@ -3,6 +3,7 @@ title: 'easycvr-userlist-info-disclosure: 视频监控汇聚平台 EasyCVR 用�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: easycvr
 published: '2025-08-01'
 poc: Public

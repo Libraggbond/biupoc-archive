@@ -3,6 +3,7 @@ title: Pivotal Software RabbitMQ 需授权 访问控制不当漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RabbitMQ
 published: '2024-11-07'
 poc: Not yet public

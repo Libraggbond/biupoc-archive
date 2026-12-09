@@ -3,6 +3,7 @@ title: IP-COM 深度上网行为管理默认口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: IP-COM
 published: '2021-06-21'
 poc: Not yet public

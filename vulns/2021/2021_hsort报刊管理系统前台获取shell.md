@@ -3,6 +3,7 @@ title: Hsort报刊管理系统前台获取shell
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Hsort
 published: '2021-01-19'
 poc: Not yet public

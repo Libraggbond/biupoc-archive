@@ -3,6 +3,7 @@ title: 人工智能｜QbiCRMGateway - Arbitrary File Reading through Path Traver
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: QbiCRMGateway
 published: ''
 poc: Not yet public

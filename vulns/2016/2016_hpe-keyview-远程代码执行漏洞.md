@@ -3,6 +3,7 @@ title: HPE KeyView 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: HPE KeyView
 published: '2016-10-05'
 poc: Not yet public

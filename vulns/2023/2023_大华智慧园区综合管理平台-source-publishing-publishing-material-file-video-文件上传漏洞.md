@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 source/publishing/publishing/materia
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2023-07-28'
 poc: Not yet public

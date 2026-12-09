@@ -3,6 +3,7 @@ title: 广联达OA /GTP/IM/Services/Group/Broadcast/MsgBroadcastContent.aspx SQL
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 广联达
 product: 广联达OA
 published: '2026-06-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'kiwitcms-json-rpc: Kiwi TCMS Information Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: kiwitcms
 product: kiwitcms
 published: '2025-08-01'
 poc: Public

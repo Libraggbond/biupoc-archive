@@ -3,6 +3,7 @@ title: Cisco Secure Firewall Adaptive Security Appliance 缓冲区溢出漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: cisco
 product: Cisco Secure Firewall Adaptive Security Appliance
 published: '2025-09-29'
 poc: Not yet public

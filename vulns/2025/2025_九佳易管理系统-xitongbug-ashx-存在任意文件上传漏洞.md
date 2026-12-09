@@ -3,6 +3,7 @@ title: 九佳易管理系统 XiTongBug.ashx 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 九佳易管理系统
 published: '2025-11-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友U8 Cloud /service/XChangeServlet XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 用友
 product: 用友U8 Cloud
 published: '2026-02-06'
 poc: Not yet public

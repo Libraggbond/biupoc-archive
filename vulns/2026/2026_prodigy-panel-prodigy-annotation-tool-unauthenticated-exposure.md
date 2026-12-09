@@ -3,6 +3,7 @@ title: 'prodigy-panel: Prodigy Annotation Tool - Unauthenticated Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: explosion
 product: Prodigy Annotation Tool
 published: '2026-07-31'
 poc: Public

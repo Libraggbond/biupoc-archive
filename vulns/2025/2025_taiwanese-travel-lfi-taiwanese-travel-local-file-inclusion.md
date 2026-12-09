@@ -3,6 +3,7 @@ title: 'taiwanese-travel-lfi: Taiwanese Travel - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Taiwanese Travel
 published: '2025-08-01'
 poc: Public

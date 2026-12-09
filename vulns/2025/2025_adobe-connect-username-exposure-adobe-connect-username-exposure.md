@@ -3,6 +3,7 @@ title: 'adobe-connect-username-exposure: Adobe Connect Username Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: adobe
 product: Adobe Connect
 published: '2025-08-01'
 poc: Public

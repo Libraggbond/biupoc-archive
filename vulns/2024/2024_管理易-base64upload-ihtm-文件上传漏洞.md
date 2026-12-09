@@ -3,6 +3,7 @@ title: 管理易 /Base64Upload.ihtm 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 管理易
 published: '2024-10-12'
 poc: Not yet public

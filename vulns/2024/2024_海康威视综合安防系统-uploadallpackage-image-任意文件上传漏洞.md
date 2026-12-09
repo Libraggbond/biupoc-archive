@@ -3,6 +3,7 @@ title: 海康威视综合安防系统 /uploadAllPackage/image 任意文件上传
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 海康威视
 product: 海康威视综合安防系统
 published: '2024-04-19'
 poc: Not yet public

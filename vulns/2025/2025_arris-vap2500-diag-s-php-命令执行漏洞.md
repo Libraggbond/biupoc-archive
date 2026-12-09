@@ -3,6 +3,7 @@ title: Arris VAP2500 /diag_s.php 命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Arris VAP2500
 published: '2025-03-20'
 poc: Not yet public

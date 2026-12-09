@@ -3,6 +3,7 @@ title: JBOSS Netty SMTP 未授权 命令注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: JBOSS Netty SMTP
 published: '2025-10-17'
 poc: Not yet public

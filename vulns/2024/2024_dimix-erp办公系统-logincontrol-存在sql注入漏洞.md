@@ -3,6 +3,7 @@ title: Dimix ERP办公系统 LoginControl 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: DimixERP
 published: '2024-06-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'apache-hertzbeat-default-login: Apache HertzBeat - Default Credentials'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache HertzBeat
 published: '2025-08-01'
 poc: Public

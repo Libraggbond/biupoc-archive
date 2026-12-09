@@ -3,6 +3,7 @@ title: XunleiXiaZaiBao-非授权漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: XunleiXiaZaiBao
 published: '2021-01-19'
 poc: Not yet public

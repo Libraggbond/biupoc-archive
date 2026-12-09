@@ -3,6 +3,7 @@ title: 'unifi-wizard-install: UniFi Wizard Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: unifi wizard install
 published: '2025-08-01'
 poc: Public

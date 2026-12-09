@@ -3,6 +3,7 @@ title: ownCloud Desktop Client 本地代码注入漏洞
 cve: ''
 severity: 低危
 type: 远程代码执行
+vendor: ''
 product: ownCloud Desktop Client
 published: '2022-02-08'
 poc: Not yet public

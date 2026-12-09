@@ -3,6 +3,7 @@ title: 'dialogic-xms-default-login: Dialogic XMS Admin Console - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Dialogic XMS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'wooyun-2015-148227: Seeyon WooYun - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: Seeyon WooYun
 published: '2025-08-01'
 poc: Public

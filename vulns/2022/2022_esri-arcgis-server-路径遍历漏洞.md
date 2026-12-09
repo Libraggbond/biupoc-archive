@@ -3,6 +3,7 @@ title: Esri ArcGIS Server 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: Esri ArcGIS
 published: '2022-12-29'
 poc: Not yet public

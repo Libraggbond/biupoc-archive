@@ -3,6 +3,7 @@ title: 'pbs-urs-csp-bypass: Content-Security-Policy Bypass - PBS URS'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: pbs-urs
 published: '2025-08-01'
 poc: Public

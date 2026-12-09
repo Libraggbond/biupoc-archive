@@ -3,6 +3,7 @@ title: iDocview /view/url 任意文件读取及SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: ''
 product: iDocview
 published: '2023-12-15'
 poc: Not yet public

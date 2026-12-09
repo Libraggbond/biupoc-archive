@@ -3,6 +3,7 @@ title: 'geoserver-default-login: Geoserver Default Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: geoserver
 product: Geoserver
 published: '2025-08-01'
 poc: Public

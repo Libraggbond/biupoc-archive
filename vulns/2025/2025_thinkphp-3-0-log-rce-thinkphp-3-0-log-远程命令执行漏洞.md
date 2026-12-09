@@ -3,6 +3,7 @@ title: 'thinkphp-3-0-log-rce: Thinkphp 3.0 log 远程命令执行漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Thinkphp 3.0
 published: '2025-08-01'
 poc: Public

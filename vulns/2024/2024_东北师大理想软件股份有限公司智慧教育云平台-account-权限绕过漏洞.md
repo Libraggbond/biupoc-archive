@@ -3,6 +3,7 @@ title: 东北师大理想软件股份有限公司智慧教育云平台 /Account 
 cve: ''
 severity: 高危
 type: 权限绕过,HW-2024
+vendor: ''
 product: 智慧教育云平台
 published: '2024-08-20'
 poc: Not yet public

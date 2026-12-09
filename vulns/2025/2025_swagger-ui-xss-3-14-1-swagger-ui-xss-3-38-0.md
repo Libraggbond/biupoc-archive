@@ -3,6 +3,7 @@ title: 'Swagger-UI-XSS: 3.14.1<=Swagger-UI-XSS< 3.38.0'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Swagger-UI-XSS
 published: '2025-09-01'
 poc: Not yet public

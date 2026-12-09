@@ -3,6 +3,7 @@ title: 'joomla-fpd: Joomla! - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: joomla
 product: joomla
 published: '2026-01-08'
 poc: Public

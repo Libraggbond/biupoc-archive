@@ -3,6 +3,7 @@ title: 'aspose-pdf-file-download: WordPress Aspose PDF Exporter - Local File Inc
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Aspose PDF Exporter
 published: '2025-08-01'
 poc: Public

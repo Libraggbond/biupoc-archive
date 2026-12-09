@@ -3,6 +3,7 @@ title: WordPress plugin NOTICE BOARD BY TOWKIR 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: NOTICE BOARD BY TOWKIR
 published: '2025-01-27'
 poc: Not yet public

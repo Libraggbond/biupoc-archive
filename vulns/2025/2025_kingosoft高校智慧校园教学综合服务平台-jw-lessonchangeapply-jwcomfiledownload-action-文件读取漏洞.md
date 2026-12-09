@@ -3,6 +3,7 @@ title: KINGOSOFT高校智慧校园教学综合服务平台 /jw/lessonchangeapply
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: KINGOSOFT
 published: '2025-11-21'
 poc: Public

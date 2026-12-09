@@ -3,6 +3,7 @@ title: jeecg存在反射型XSS漏洞
 cve: ''
 severity: 低危
 type: XSS
+vendor: jeecg
 product: Jeecg
 published: '2024-07-27'
 poc: Not yet public

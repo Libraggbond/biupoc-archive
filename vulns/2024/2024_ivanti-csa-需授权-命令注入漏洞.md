@@ -3,6 +3,7 @@ title: Ivanti CSA 需授权 命令注入漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: ''
 product: Ivanti CSA
 published: '2024-10-09'
 poc: Not yet public

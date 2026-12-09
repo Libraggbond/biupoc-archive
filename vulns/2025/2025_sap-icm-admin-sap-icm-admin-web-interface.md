@@ -3,6 +3,7 @@ title: 'sap-icm-admin: SAP ICM Admin Web Interface'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: sap-icm-admin
 published: '2025-08-01'
 poc: Public

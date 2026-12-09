@@ -3,6 +3,7 @@ title: 泛微 E-Office10 /eoffice10/server/ext/qysw/index.php 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄露,两高一弱
+vendor: 泛微
 product: 泛微E Office10
 published: '2025-02-14'
 poc: Not yet public

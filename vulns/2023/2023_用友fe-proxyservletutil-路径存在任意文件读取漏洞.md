@@ -3,6 +3,7 @@ title: 用友FE /ProxyServletUtil 路径存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友FE
 published: '2023-03-24'
 poc: Not yet public

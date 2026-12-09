@@ -3,6 +3,7 @@ title: 'sslvpn-client-rce: SSL VPN Client - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SSL VPN Client
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 时空智友ERP /formservice/wf XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 时空智友
 product: 时空智友ERP
 published: '2026-01-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 赛普EAP企业适配管理平台 /IDWebSoft/Common/Handler/Download.aspx
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 赛普EAP企业适配管理平台
 published: '2024-11-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: phpPgAdmin /phppgadmin/redirect.php 默认口令漏洞
 cve: ''
 severity: 高危
 type: 两高一弱,默认口令
+vendor: phppgadmin
 product: phpPgAdmin
 published: '2024-09-30'
 poc: Not yet public

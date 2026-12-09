@@ -3,6 +3,7 @@ title: 关于用友A++V8系列产品gl/XXX/getCancelData接口SQL注入漏洞及
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友A++ V8 系列
 published: '2025-07-11'
 poc: Not yet public

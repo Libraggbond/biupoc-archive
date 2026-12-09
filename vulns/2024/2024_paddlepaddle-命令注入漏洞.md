@@ -3,6 +3,7 @@ title: PaddlePaddle 命令注入漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: PaddlePaddle
 published: '2024-01-25'
 poc: Not yet public

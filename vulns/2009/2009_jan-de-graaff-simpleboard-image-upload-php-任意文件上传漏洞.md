@@ -3,6 +3,7 @@ title: Jan_De_Graaff SimpleBoard 'image_upload.php'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: SimpleBoard
 published: '2009-05-28'
 poc: Not yet public

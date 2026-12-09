@@ -3,6 +3,7 @@ title: jeeCMS 3.X 后台默认口令
 cve: ''
 severity: 严重
 type: 默认口令,两高一弱2025,两高一弱
+vendor: ''
 product: jeeCMS
 published: '2026-02-25'
 poc: Not yet public

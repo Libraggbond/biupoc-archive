@@ -3,6 +3,7 @@ title: Rockwell Automation ThinManager ThinServer 缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Rockwell Automation ThinManager ThinServer
 published: '2024-02-29'
 poc: Not yet public

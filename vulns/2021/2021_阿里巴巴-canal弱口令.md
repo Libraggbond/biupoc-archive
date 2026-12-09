@@ -3,6 +3,7 @@ title: 阿里巴巴 Canal弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 阿里云
 product: Alibaba Canal
 published: '2021-02-05'
 poc: Not yet public

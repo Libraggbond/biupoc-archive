@@ -3,6 +3,7 @@ title: 'espeasy-installer: ESPEasy Installation Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: espeasy
 published: '2025-08-01'
 poc: Public

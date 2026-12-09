@@ -3,6 +3,7 @@ title: 畅捷通T+ DownLoadBlockFile 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 用友
 product: 畅捷通T+
 published: '2026-03-12'
 poc: Not yet public

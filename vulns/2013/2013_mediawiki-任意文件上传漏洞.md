@@ -3,6 +3,7 @@ title: MediaWiki 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: mediawiki
 product: MediaWiki
 published: '2013-11-18'
 poc: Not yet public

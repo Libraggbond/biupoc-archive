@@ -3,6 +3,7 @@ title: 用友-UFIDA-NC /portal/pt/servlet/saveImageServlet/doPost 文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友UFIDA NC
 published: '2024-05-31'
 poc: Not yet public

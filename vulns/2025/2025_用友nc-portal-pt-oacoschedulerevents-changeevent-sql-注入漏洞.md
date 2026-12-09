@@ -3,6 +3,7 @@ title: 用友NC /portal/pt/oacoSchedulerEvents/changeEvent SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入,盲注,两高一弱2025
+vendor: 用友
 product: 用友NC
 published: '2025-08-22'
 poc: Not yet public

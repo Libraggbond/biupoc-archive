@@ -3,6 +3,7 @@ title: 'maipu-wuxian-exportconfigbyhttp-disclosure: 迈普无线管理系统存�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 迈普无线管理系统
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 锐捷SSLVPN /authUserData.cgi 路径存在未授权下载漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 锐捷
 product: ssl
 published: '2024-04-23'
 poc: Not yet public

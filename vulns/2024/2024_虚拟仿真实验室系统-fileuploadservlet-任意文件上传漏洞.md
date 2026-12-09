@@ -3,6 +3,7 @@ title: 虚拟仿真实验室系统 FileUploadServlet 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 虚拟仿真实验室系统
 published: '2024-07-22'
 poc: Not yet public

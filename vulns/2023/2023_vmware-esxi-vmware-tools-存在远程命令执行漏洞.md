@@ -3,6 +3,7 @@ title: VMware ESXi vmware-tools 存在远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: vmware
 product: VMware ESXi vmware-tools
 published: '2023-06-15 23:11:09'
 poc: Not yet public

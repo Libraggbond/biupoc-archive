@@ -3,6 +3,7 @@ title: 'docker-cloud: Docker Cloud Yaml - File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Docker Cloud
 published: '2025-08-01'
 poc: Public

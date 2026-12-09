@@ -3,6 +3,7 @@ title: 中成科信票务管理平台 ReserveTicketManagerPlane.ashx 存在SQL�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 中成科信票务管理平台
 published: '2024-05-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: HP Application Information Optimizer 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: HP Application Information Optimizer
 published: '2013-12-29'
 poc: Not yet public

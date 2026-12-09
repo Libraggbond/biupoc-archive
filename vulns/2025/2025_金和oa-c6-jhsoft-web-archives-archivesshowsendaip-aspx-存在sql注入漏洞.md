@@ -3,6 +3,7 @@ title: 金和OA /c6/Jhsoft.Web.Archives/ArchivesShowSendAip.aspx 存在SQL注入
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2025-11-19'
 poc: Not yet public

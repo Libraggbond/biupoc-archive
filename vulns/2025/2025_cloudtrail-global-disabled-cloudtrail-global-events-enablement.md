@@ -3,6 +3,7 @@ title: 'cloudtrail-global-disabled: CloudTrail Global Events Enablement'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: CloudTrail
 published: '2025-08-01'
 poc: Public

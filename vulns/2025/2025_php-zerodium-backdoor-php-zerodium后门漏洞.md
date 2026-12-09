@@ -3,6 +3,7 @@ title: 'php-zerodium-backdoor: PHP zerodium后门漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: php zerodium backdoor
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Fastadmin lang接口 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: fastadmin
 product: FastAdmin
 published: '2024-06-18'
 poc: Not yet public

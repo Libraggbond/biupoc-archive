@@ -3,6 +3,7 @@ title: unibox路由器 update_byod.php sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: unibox
 published: '2025-07-02'
 poc: Not yet public

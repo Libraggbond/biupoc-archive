@@ -3,6 +3,7 @@ title: 泛微E-COLOGY XmlRpcServlet 文件读取漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微E-COLOGY
 published: '2023-09-08'
 poc: Not yet public

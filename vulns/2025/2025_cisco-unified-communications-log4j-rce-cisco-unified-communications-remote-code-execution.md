@@ -3,6 +3,7 @@ title: 'cisco-unified-communications-log4j-rce: Cisco Unified Communications - R
 cve: ''
 severity: 高危
 type: ''
+vendor: cisco
 product: Cisco Unified Communications
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: foosuncms风讯网站管理系统City_ajax.aspx页面Cityid参数-SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: foosuncms
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'github-refresh-token: Github Refresh Token'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Github Refresh Token
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'secworld-secips-3600-debuginfo-readfile: 网神 SecIPS 3600 debug_info_e
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 网神SecIPS 3600
 published: '2025-08-01'
 poc: Public

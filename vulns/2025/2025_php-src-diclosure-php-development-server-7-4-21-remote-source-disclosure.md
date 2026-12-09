@@ -3,6 +3,7 @@ title: 'php-src-diclosure: PHP Development Server <= 7.4.21 - Remote Source Disc
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PHP Development Server
 published: '2025-08-01'
 poc: Public

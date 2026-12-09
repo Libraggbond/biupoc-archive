@@ -3,6 +3,7 @@ title: 'gcloud-sql-publicly-accessible-instances: Publicly Accessible Cloud SQL 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud sql
 published: '2025-08-01'
 poc: Public

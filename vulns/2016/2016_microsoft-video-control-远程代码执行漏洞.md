@@ -3,6 +3,7 @@ title: Microsoft Video Control 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: microsoft
 product: Microsoft Video Control
 published: '2016-10-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SHDesigns Resident Download Manager 输入验证漏洞
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: ''
 product: SHDesigns Resident Download Manager
 published: '2018-07-13'
 poc: Not yet public

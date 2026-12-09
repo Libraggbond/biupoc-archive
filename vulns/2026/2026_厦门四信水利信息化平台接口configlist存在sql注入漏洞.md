@@ -3,6 +3,7 @@ title: 厦门四信水利信息化平台接口configList存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 厦门四信水利信息化平台
 published: '2026-05-29'
 poc: Not yet public

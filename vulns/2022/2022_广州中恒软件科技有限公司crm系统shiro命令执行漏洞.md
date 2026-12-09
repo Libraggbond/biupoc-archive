@@ -3,6 +3,7 @@ title: 广州中恒软件科技有限公司CRM系统Shiro命令执行漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: apache
 product: CRM系统Shiro
 published: '2022-06-23'
 poc: Not yet public

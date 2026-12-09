@@ -3,6 +3,7 @@ title: 网康 NS-ASG安全网关.svn敏感信息泄漏
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 网康
 product: NS-ASG
 published: '2023-09-07'
 poc: Not yet public

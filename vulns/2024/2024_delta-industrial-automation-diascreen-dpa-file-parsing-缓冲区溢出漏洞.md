@@ -3,6 +3,7 @@ title: Delta Industrial Automation DIAScreen DPA File Parsing 缓冲区溢出漏
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Delta Industrial Automation DIAScreen DPA
 published: '2024-02-07'
 poc: Not yet public

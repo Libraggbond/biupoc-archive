@@ -3,6 +3,7 @@ title: 'azure-vm-web-tier-disk-unencrypted: Azure VM Web-Tier Disk Volumes Not E
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure VM Web Tier Disk
 published: '2025-08-01'
 poc: Public

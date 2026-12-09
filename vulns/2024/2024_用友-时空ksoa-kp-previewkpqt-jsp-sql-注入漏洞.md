@@ -3,6 +3,7 @@ title: 用友-时空KSOA /kp/PreviewKPQT.jsp SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友-时空KSOA
 published: '2024-11-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ruijie-eg-login-rce: Ruijie EG Easy Gateway - Remote Command Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: Ruijie EG Easy Gateway
 published: '2025-08-01'
 poc: Public

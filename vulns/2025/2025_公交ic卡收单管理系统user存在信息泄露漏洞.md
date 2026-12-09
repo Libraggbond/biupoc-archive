@@ -3,6 +3,7 @@ title: 公交IC卡收单管理系统user存在信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 公交IC卡收单管理系统
 published: '2025-02-24'
 poc: Not yet public

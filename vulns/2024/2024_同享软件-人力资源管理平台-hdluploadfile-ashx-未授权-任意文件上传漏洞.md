@@ -3,6 +3,7 @@ title: 同享软件 人力资源管理平台 hdlUploadFile.ashx 未授权 任意
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: 同享软件
 published: '2024-08-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 网神 SecGate 3600 防火墙 obj_area_import_save 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 网神SecGate 3600 防火墙
 published: '2023-07-20'
 poc: Not yet public

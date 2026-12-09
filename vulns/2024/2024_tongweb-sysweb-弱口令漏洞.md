@@ -3,6 +3,7 @@ title: TongWeb sysweb 弱口令漏洞
 cve: ''
 severity: 严重
 type: 弱口令
+vendor: 东方通
 product: TongWeb
 published: '2024-10-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'fortra-filecatalyst-anonymous-access: Fortra FileCatalyst - Anonymous Ac
 cve: ''
 severity: 低危
 type: ''
+vendor: fortra
 product: Fortra FileCatalyst
 published: '2026-01-24'
 poc: Public

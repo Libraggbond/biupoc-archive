@@ -3,6 +3,7 @@ title: 'eks-node-group-remote-access: EKS Node Group Remote Access Configuration
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EKS Node Group Remote Access
 published: '2025-08-01'
 poc: Public

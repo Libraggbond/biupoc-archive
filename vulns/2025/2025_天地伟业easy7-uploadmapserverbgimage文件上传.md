@@ -3,6 +3,7 @@ title: 天地伟业Easy7 uploadMapServerBgImage文件上传
 cve: ''
 severity: 严重
 type: 任意文件写入
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2025-10-28'
 poc: Public

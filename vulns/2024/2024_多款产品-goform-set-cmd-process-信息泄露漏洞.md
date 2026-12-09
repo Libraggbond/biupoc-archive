@@ -3,6 +3,7 @@ title: 多款产品 goform_set_cmd_process 信息泄露漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: goform_set_cmd_process
 published: '2024-02-22'
 poc: Not yet public

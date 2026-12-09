@@ -3,6 +3,7 @@ title: LIMS管理系统 InquireList接口存在sql注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: LIMS
 published: '2024-03-19'
 poc: Not yet public

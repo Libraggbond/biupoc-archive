@@ -3,6 +3,7 @@ title: AstrBot 身份验证缺陷 可导致远程代码执行
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: AstrBot
 published: '2025-11-17'
 poc: Not yet public

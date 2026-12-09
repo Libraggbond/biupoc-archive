@@ -3,6 +3,7 @@ title: HP StorageWorks Storage Mirroring远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: HP StorageWorks Storage Mirroring
 published: '2010-12-22'
 poc: Not yet public

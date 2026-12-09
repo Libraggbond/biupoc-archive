@@ -3,6 +3,7 @@ title: 'git-exposure: Git Metadata Directory Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Git
 published: '2025-08-01'
 poc: Public

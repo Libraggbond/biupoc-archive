@@ -3,6 +3,7 @@ title: 'mailchimp-api-key: Mailchimp API Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: mailchimp-api-key
 published: '2025-08-01'
 poc: Public

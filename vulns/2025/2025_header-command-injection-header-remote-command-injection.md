@@ -3,6 +3,7 @@ title: 'header-command-injection: Header - Remote Command Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 无
 published: '2025-08-01'
 poc: Public

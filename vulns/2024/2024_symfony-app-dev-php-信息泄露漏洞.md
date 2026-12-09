@@ -3,6 +3,7 @@ title: Symfony app_dev.php 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: sensiolabs
 product: Symfony
 published: '2024-05-31'
 poc: Not yet public

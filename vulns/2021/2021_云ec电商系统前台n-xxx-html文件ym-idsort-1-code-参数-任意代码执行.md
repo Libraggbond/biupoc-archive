@@ -3,6 +3,7 @@ title: 云EC电商系统前台n-xxx.html文件ym_idsort[1][code]参数-任意代
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 云EC电商系统
 published: '2021-01-19'
 poc: Not yet public

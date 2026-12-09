@@ -3,6 +3,7 @@ title: SolarWinds Web Help Desk 反序列化漏洞 可致远程代码执行
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: solarwinds
 product: SolarWinds Web Help Desk
 published: '2024-10-21'
 poc: Not yet public

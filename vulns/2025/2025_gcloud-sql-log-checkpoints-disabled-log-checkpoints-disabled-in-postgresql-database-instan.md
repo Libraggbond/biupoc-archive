@@ -3,6 +3,7 @@ title: 'gcloud-sql-log-checkpoints-disabled: Log Checkpoints Disabled in Postgre
 cve: ''
 severity: 中危
 type: ''
+vendor: postgresql
 product: gcloud sql
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'kedacom-mts-file-read: 科达 MTS转码服务器 任意文件读取漏�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 科达MTS转码服务器
 published: '2025-08-01'
 poc: Public

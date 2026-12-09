@@ -3,6 +3,7 @@ title: OrangeHRM SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: OrangeHRM
 published: '2014-09-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 RegulatePriceAction SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2024-04-03'
 poc: Not yet public

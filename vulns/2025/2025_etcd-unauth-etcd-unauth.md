@@ -3,6 +3,7 @@ title: 'etcd-unauth: ETCD Unauth'
 cve: ''
 severity: 高危
 type: ''
+vendor: etcd
 product: etcd
 published: '2025-09-01'
 poc: Not yet public

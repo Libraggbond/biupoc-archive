@@ -3,6 +3,7 @@ title: Docker Desktop 代码注入漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: ''
 product: docker
 published: '2024-09-13'
 poc: Not yet public

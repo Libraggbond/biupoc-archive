@@ -3,6 +3,7 @@ title: BladeX swagger-resources 资源存在未授权访问
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: BladeX
 published: '2024-09-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Ivanti Cloud Service Appliance 路径穿越漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ''
 product: Ivanti Cloud Service Appliance
 published: '2024-09-21'
 poc: Not yet public

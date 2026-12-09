@@ -3,6 +3,7 @@ title: 蓝凌EIS meeting/Meet_View.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 蓝凌
 product: 蓝凌EIS
 published: '2026-08-20 14:57:02'
 poc: Not yet public

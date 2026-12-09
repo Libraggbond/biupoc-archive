@@ -3,6 +3,7 @@ title: 'chanjet-tplus-file-read: Chanjet TPlus DownloadProxy.aspx - Arbitrary Fi
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: Chanjet TPlus
 published: '2025-08-01'
 poc: Public

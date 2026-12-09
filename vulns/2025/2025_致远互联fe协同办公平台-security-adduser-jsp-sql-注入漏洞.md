@@ -3,6 +3,7 @@ title: 致远互联FE协同办公平台 /security/addUser.jsp SQL 注入漏洞
 cve: ''
 severity: 严重
 type: AI,SQL注入
+vendor: 致远
 product: 致远互联FE协同办公平台
 published: '2025-03-14'
 poc: Not yet public

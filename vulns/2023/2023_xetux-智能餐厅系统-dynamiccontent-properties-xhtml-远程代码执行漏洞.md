@@ -3,6 +3,7 @@ title: XETUX 智能餐厅系统 dynamiccontent.properties.xhtml 远程代码执�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: XETUX
 published: '2023-11-15'
 poc: Not yet public

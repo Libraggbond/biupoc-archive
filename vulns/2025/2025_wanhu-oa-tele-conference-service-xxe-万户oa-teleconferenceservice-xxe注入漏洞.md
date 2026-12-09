@@ -3,6 +3,7 @@ title: 'wanhu-oa-tele-conference-service-xxe: 万户OA TeleConferenceService XXE
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: 万户OA TeleConferenceService
 published: '2025-08-01'
 poc: Public

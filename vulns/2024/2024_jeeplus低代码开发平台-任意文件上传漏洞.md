@@ -3,6 +3,7 @@ title: JeePlus低代码开发平台 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: jeeplus
 product: JeePlus
 published: '2024-12-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Gimmie vBulletin SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: vbulletin
 product: vBulletin
 published: '2023-02-12'
 poc: Not yet public

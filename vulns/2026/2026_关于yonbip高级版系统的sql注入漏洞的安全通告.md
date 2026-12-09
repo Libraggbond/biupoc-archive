@@ -3,6 +3,7 @@ title: 关于YonBIP高级版系统的SQL注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-07-29'
 poc: Not yet public

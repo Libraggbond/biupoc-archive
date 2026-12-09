@@ -3,6 +3,7 @@ title: IP-guard /ipg/appr/MApplyList/downloadFile_client/getdatarecord 文件读
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: IP-guard
 published: '2024-04-28'
 poc: Not yet public

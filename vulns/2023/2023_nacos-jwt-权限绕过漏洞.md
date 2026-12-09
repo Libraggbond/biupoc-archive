@@ -3,6 +3,7 @@ title: Nacos jwt 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: nacos
 product: Nacos jwt
 published: '2023-10-19'
 poc: Not yet public

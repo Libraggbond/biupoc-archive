@@ -3,6 +3,7 @@ title: 'limesurvey-open-redirect: LimeSurvey - Open Redirect via editorLink'
 cve: ''
 severity: 中危
 type: ''
+vendor: limesurvey
 product: LimeSurvey
 published: '2026-03-05'
 poc: Public

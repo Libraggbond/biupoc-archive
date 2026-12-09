@@ -3,6 +3,7 @@ title: Jenkins OpenId Connect Authentication Plugin 身份验证缺陷漏洞
 cve: ''
 severity: 高危
 type: 安全模式绕过
+vendor: jenkins
 product: Jenkins
 published: '2024-10-08'
 poc: Not yet public

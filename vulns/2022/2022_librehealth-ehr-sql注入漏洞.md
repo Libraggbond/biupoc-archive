@@ -3,6 +3,7 @@ title: LibreHealth EHR SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: LibreHealth EHR
 published: '2022-05-09'
 poc: Not yet public

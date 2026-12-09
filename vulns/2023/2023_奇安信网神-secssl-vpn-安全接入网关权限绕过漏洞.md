@@ -3,6 +3,7 @@ title: 奇安信网神 SecSSL VPN 安全接入网关权限绕过漏洞
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: 奇安信
 product: 奇安信网神SecSSL VPN
 published: '2023-08-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hue-login-panel: Cloudera Hue Login Panel'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Cloudera Hue Login Panel
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 政高｜學生學習診斷輔導系統 - Exposure of Sensitive Informati
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 政高學生學習診斷輔導系統
 published: ''
 poc: Not yet public

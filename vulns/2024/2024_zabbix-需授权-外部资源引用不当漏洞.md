@@ -3,6 +3,7 @@ title: Zabbix 需授权 外部资源引用不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: zabbix
 product: Zabbix
 published: '2024-11-28'
 poc: Not yet public

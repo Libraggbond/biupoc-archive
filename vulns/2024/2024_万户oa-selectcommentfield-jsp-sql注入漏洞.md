@@ -3,6 +3,7 @@ title: 万户OA selectCommentField.jsp SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2024-08-22'
 poc: Not yet public

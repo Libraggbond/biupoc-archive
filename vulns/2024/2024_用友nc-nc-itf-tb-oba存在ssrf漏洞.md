@@ -3,6 +3,7 @@ title: 用友NC nc-itf-tb-oba存在SSRF漏洞
 cve: ''
 severity: 中危
 type: 命令注入
+vendor: 用友
 product: 用友NC
 published: '2024-02-28'
 poc: Not yet public

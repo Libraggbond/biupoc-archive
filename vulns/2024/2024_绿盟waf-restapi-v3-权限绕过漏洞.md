@@ -3,6 +3,7 @@ title: 绿盟WAF restapi-v3 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 绿盟
 product: WAF
 published: '2024-11-12'
 poc: Not yet public

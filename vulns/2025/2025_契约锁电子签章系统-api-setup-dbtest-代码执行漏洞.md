@@ -3,6 +3,7 @@ title: 契约锁电子签章系统 /api/setup/dbtest 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 契约锁电子签章系统
 published: '2025-06-20'
 poc: Not yet public

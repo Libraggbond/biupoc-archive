@@ -3,6 +3,7 @@ title: 海信智能公交企业管理系统GetSsCommonData.ashx存在SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 海信智能公交企业管理系统
 published: '2025-07-24'
 poc: Not yet public

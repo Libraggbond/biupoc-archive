@@ -3,6 +3,7 @@ title: Apache Ambari < 2.7.8 XXE漏洞
 cve: ''
 severity: 中危
 type: 逻辑漏洞
+vendor: apache
 product: Apache Ambari
 published: '2024-02-29 10:54:57'
 poc: Not yet public

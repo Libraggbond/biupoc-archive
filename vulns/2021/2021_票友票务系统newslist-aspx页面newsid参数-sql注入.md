@@ -3,6 +3,7 @@ title: 票友票务系统newslist.aspx页面newsid参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 票友票务系统
 published: '2021-01-19'
 poc: Not yet public

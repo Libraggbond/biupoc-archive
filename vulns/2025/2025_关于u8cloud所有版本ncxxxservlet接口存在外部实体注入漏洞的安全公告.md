@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本NCXXXServlet接口存在外部实体注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2025-11-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 安美数字酒店宽带运营系统 online_pubip.php SSRF漏洞
 cve: ''
 severity: 高危
 type: SSRF
+vendor: ''
 product: 安美数字酒店宽带运营系统
 published: '2023-10-30'
 poc: Not yet public

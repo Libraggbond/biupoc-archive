@@ -3,6 +3,7 @@ title: 智互联-SRM /adpweb/static/..;/api/authority/getUser 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: 智互联SRM
 published: '2025-10-17'
 poc: Not yet public

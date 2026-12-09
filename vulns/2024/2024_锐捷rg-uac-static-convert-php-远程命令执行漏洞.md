@@ -3,6 +3,7 @@ title: 锐捷RG-UAC static_convert.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷RG-UAC
 published: '2024-12-02 17:27:59'
 poc: Not yet public

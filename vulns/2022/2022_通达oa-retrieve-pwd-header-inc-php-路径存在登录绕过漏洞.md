@@ -3,6 +3,7 @@ title: 通达OA /retrieve_pwd/header.inc.php 路径存在登录绕过漏洞
 cve: ''
 severity: 高危
 type: 逻辑漏洞
+vendor: 通达
 product: 通达OA
 published: '2022-09-02'
 poc: Not yet public

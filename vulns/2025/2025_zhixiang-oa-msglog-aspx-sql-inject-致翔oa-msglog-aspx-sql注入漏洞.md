@@ -3,6 +3,7 @@ title: 'zhixiang-oa-msglog-aspx-sql-inject: 致翔OA msglog.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 致翔OA msglog aspx
 published: '2025-08-01'
 poc: Public

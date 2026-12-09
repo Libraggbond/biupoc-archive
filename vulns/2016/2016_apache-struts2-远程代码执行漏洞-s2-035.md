@@ -3,6 +3,7 @@ title: Apache Struts2 远程代码执行漏洞（S2-035）
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: apache
 product: Apache Struts2
 published: '2016-10-03'
 poc: Not yet public

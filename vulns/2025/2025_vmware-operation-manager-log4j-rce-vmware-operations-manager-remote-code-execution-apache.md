@@ -3,6 +3,7 @@ title: 'vmware-operation-manager-log4j-rce: VMware Operations Manager - Remote C
 cve: ''
 severity: 高危
 type: ''
+vendor: vmware
 product: VMware Operations Manager
 published: '2025-08-01'
 poc: Public

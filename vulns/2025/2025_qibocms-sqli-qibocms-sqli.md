@@ -3,6 +3,7 @@ title: 'qibocms-sqli: qibocms sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: qibocms
 published: '2025-08-01'
 poc: Public

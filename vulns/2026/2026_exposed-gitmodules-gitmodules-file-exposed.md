@@ -3,6 +3,7 @@ title: 'exposed-gitmodules: .gitmodules File Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: exposed gitmodules
 published: '2026-01-08'
 poc: Public

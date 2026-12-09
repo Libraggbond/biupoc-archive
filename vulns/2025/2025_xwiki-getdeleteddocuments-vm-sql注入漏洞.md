@@ -3,6 +3,7 @@ title: XWiki getdeleteddocuments.vm SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: xwiki
 product: XWiki
 published: '2025-07-25 18:01:40'
 poc: Not yet public

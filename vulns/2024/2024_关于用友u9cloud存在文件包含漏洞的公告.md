@@ -3,6 +3,7 @@ title: 关于用友U9Cloud存在文件包含漏洞的公告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2024-10-14'
 poc: Not yet public

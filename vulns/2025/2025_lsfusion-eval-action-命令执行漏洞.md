@@ -3,6 +3,7 @@ title: lsfusion /eval/action 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: lsfusion
 published: '2025-11-28'
 poc: Not yet public

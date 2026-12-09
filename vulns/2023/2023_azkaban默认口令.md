@@ -3,6 +3,7 @@ title: Azkaban默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: azkaban_project
 product: Azkaban
 published: '2023-11-28'
 poc: Not yet public

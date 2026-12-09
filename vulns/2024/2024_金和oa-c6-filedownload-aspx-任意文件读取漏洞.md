@@ -3,6 +3,7 @@ title: 金和OA C6 FileDownLoad.aspx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 金和
 product: 金和OA
 published: '2024-05-09'
 poc: Not yet public

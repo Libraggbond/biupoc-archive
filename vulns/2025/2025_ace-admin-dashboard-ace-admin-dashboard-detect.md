@@ -3,6 +3,7 @@ title: 'ace-admin-dashboard: Ace Admin Dashboard - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Ace Admin Dashboard
 published: '2025-08-01'
 poc: Public

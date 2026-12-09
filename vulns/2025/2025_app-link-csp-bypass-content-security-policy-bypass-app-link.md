@@ -3,6 +3,7 @@ title: 'app-link-csp-bypass: Content-Security-Policy Bypass - App Link'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: app-link
 published: '2025-08-01'
 poc: Public

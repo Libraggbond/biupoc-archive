@@ -3,6 +3,7 @@ title: 'leantime-install-page-exposed: Leantime - Unfinished Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: leantime
 product: Leantime
 published: '2026-04-16'
 poc: Public

@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 CDGAuthoriseTempletService1 接�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-03-07'
 poc: Not yet public

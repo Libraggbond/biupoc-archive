@@ -3,6 +3,7 @@ title: IBM FileNet Workplace XT 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: IBM FileNet Workplace XT
 published: '2017-02-02'
 poc: Not yet public

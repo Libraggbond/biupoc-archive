@@ -3,6 +3,7 @@ title: 'azure-storage-min-tls-version: Azure Storage Minimum TLS Version Not Set
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure Storage
 published: '2025-08-01'
 poc: Public

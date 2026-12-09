@@ -3,6 +3,7 @@ title: 腾达路由器 /goform/getStatus 路径存在敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: 腾达路由器
 published: '2023-03-22'
 poc: Not yet public

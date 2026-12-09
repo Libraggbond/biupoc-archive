@@ -3,6 +3,7 @@ title: 'magicflow-main-xp-file-read: MagicFlow 防火墙网关 main.xp 任意文
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MagicFlow防火墙网关
 published: '2025-08-01'
 poc: Public

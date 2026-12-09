@@ -3,6 +3,7 @@ title: 泛微e-Mobile login.do登录界面存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 泛微
 product: 泛微eMobile
 published: '2022-07-08'
 poc: Not yet public

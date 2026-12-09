@@ -3,6 +3,7 @@ title: Apple macOS Sonoma 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: apple
 product: macos
 published: '2024-02-21'
 poc: Not yet public

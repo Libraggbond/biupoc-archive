@@ -3,6 +3,7 @@ title: 'ampjuke-default-login: AmpJuke - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AmpJuke
 published: '2025-08-01'
 poc: Public

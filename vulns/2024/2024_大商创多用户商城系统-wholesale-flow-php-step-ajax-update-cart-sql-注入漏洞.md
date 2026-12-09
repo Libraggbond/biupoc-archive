@@ -3,6 +3,7 @@ title: 大商创多用户商城系统 /wholesale_flow.php?step=ajax_update_cart 
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 大商创多用户商城系统
 published: '2024-11-15'
 poc: Not yet public

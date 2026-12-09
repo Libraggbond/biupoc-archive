@@ -3,6 +3,7 @@ title: WECON LeviStudioU Alarm Tag WordAddr9 堆栈缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: WECON LeviStudioU
 published: '2024-03-14'
 poc: Not yet public

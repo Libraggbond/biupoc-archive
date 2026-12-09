@@ -3,6 +3,7 @@ title: vBulletin远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: vbulletin
 product: vBulletin
 published: '2015-11-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 浙大恩特客户资源管理系统 fileupload.jsp 任意文件上传漏
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 浙大恩特
 product: 浙大恩特客户资源管理系统
 published: '2023-09-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 雨诺调度客户端 UserList 存在未授权访问敏感信息泄露漏
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: ''
 published: '2026-08-11'
 poc: Not yet public

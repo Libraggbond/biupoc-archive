@@ -3,6 +3,7 @@ title: 用友GRP-U8 软件 U8AppProxy 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友GRP-U8
 published: '2023-06-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'k8s-readiness-probe-not-set: Readiness Probes not set in Deployments'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Readiness Probes
 published: '2025-08-01'
 poc: Public

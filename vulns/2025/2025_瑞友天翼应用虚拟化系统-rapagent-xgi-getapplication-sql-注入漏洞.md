@@ -3,6 +3,7 @@ title: 瑞友天翼应用虚拟化系统 /RAPAgent.XGI GETApplication SQL 注入
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱2025,盲注
+vendor: 瑞友天翼
 product: 瑞友天翼应用虚拟化系统
 published: '2025-08-22'
 poc: Not yet public

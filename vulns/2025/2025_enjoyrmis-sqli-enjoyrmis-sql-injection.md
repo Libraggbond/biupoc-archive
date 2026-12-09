@@ -3,6 +3,7 @@ title: 'enjoyrmis-sqli: EnjoyRMIS - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EnjoyRMIS
 published: '2025-08-01'
 poc: Public

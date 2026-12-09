@@ -3,6 +3,7 @@ title: 华平信息 AVCON系统管理平台 download.action 未授权 任意文�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AVCON系统管理平台
 published: '2024-08-19'
 poc: Not yet public

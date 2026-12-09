@@ -3,6 +3,7 @@ title: 'oneinstack-control-center: OneinStack Control Center Dashboard - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: oneinStack Control Center
 published: '2025-08-01'
 poc: Public

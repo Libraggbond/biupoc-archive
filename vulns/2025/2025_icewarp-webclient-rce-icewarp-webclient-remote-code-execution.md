@@ -3,6 +3,7 @@ title: 'icewarp-webclient-rce: IceWarp WebClient - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: icewarp
 product: IceWarp WebClient
 published: '2025-08-01'
 poc: Public

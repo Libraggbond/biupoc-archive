@@ -3,6 +3,7 @@ title: 中成科信票务管理系统 /SystemManager/TicketSystem/ReturnTicketPl
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-08-31'
 poc: Not yet public

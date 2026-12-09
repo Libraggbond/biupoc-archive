@@ -3,6 +3,7 @@ title: WordPress Elementor Page Builder 插件 / 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: wordpress
 product: WordPress Elementor Page Builder
 published: '2026-04-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-user-enum: WordPress REST API User Enumeration'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2025-08-01'
 poc: Public

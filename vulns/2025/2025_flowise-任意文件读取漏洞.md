@@ -3,6 +3,7 @@ title: Flowise 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: flowiseai
 product: Flowise
 published: '2025-09-17'
 poc: Not yet public

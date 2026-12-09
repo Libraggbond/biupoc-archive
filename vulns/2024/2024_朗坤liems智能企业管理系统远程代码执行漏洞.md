@@ -3,6 +3,7 @@ title: 朗坤Liems智能企业管理系统远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 朗坤LiEMS
 published: '2024-11-22'
 poc: Not yet public

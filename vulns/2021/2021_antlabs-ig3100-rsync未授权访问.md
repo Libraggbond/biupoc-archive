@@ -3,6 +3,7 @@ title: ANTlabs IG3100-rsync未授权访问
 cve: ''
 severity: 严重
 type: 认证绕过/未认证
+vendor: ''
 product: Rsync
 published: '2021-01-19'
 poc: Not yet public

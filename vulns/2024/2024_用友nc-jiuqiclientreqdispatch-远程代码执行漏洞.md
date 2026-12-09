@@ -3,6 +3,7 @@ title: 用友NC JiuQiClientReqDispatch 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 用友
 product: 用友NC
 published: '2024-07-18'
 poc: Not yet public

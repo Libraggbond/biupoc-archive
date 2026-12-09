@@ -3,6 +3,7 @@ title: 大汉JCMS /m_5_1/attach_dwn.jsp 路径存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: 大汉JCMS
 published: '2024-04-23'
 poc: Not yet public

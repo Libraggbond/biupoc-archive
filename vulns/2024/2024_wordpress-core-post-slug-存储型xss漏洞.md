@@ -3,6 +3,7 @@ title: WordPress Core Post Slug 存储型XSS漏洞
 cve: ''
 severity: ''
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-22'
 poc: Not yet public

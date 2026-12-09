@@ -3,6 +3,7 @@ title: 'ioncube-loader-wizard: ioncube Loader Wizard Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ioncube loader wizard
 published: '2025-08-01'
 poc: Public

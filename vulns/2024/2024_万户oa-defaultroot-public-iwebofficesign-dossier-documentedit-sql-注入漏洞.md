@@ -3,6 +3,7 @@ title: 万户OA /defaultroot/public/iWebOfficeSign/Dossier_DocumentEdit SQL 注�
 cve: ''
 severity: 中危
 type: SQL注入,两高一弱
+vendor: 万户
 product: 万户OA
 published: '2024-09-27'
 poc: Not yet public

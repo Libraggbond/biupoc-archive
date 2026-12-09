@@ -3,6 +3,7 @@ title: 金山KingGate防火墙远程命令执行漏洞B
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 金山KingGate防火墙
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Love-Yi情侣网站 /page.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: LoveYi
 published: '2024-10-18'
 poc: Not yet public

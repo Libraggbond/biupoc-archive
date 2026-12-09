@@ -3,6 +3,7 @@ title: XWiki Platform 未授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: xwiki
 product: XWiki
 published: '2024-07-04'
 poc: Not yet public

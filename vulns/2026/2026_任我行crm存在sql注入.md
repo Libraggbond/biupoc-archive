@@ -3,6 +3,7 @@ title: 任我行CRM存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 任我行CRM
 published: '2026-05-15'
 poc: Not yet public

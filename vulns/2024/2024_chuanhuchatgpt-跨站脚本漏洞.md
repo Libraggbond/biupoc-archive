@@ -3,6 +3,7 @@ title: ChuanhuChatGPT 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: ChuanhuChatGPT
 published: '2024-07-13'
 poc: Not yet public

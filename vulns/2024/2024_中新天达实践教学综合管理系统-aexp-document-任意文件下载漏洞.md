@@ -3,6 +3,7 @@ title: 中新天达实践教学综合管理系统 /aexp/document 任意文件下
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 中新天达实践教学综合管理系统
 published: '2024-10-15'
 poc: Not yet public

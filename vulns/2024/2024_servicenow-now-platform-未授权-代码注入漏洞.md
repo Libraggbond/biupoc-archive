@@ -3,6 +3,7 @@ title: ServiceNow Now Platform 未授权 代码注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: servicenow
 product: ServiceNow
 published: '2024-10-31'
 poc: Not yet public

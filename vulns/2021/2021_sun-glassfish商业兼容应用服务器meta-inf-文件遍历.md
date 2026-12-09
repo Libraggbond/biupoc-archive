@@ -3,6 +3,7 @@ title: Sun-GlassFish商业兼容应用服务器META-INF-文件遍历
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: ''
 product: Sun-GlassFish
 published: '2021-01-19'
 poc: Not yet public

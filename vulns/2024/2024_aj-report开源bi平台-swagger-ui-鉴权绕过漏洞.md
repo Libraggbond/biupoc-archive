@@ -3,6 +3,7 @@ title: AJ-Report开源BI平台 swagger-ui 鉴权绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: anji-plus
 product: AJ-Report
 published: '2024-05-31'
 poc: Not yet public

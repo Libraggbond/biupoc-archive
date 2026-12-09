@@ -3,6 +3,7 @@ title: Hanweb opr_individuation_unit.jsp-任意文件覆盖
 cve: ''
 severity: 低危
 type: 任意文件写入
+vendor: ''
 product: Hanweb
 published: '2021-01-19'
 poc: Not yet public

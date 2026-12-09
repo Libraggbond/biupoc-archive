@@ -3,6 +3,7 @@ title: Cisco B Blade Server Unified Computing System Manager组件操作系统�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: cisco
 product: Cisco UCS Manager
 published: '2015-07-21'
 poc: Not yet public

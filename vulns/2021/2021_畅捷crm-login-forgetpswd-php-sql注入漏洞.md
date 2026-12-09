@@ -3,6 +3,7 @@ title: 畅捷CRM /login/forgetpswd.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 畅捷CRM
 published: '2021-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Jenkins /cli?remoting=false 存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件下载/读取
+vendor: jenkins
 product: Jenkins
 published: '2024-01-26'
 poc: Not yet public

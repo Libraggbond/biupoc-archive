@@ -3,6 +3,7 @@ title: 思福迪运维安全管理系统 test_qrcode_b 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 思福迪运维安全管理系统
 published: '2023-09-07'
 poc: Not yet public

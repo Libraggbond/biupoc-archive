@@ -3,6 +3,7 @@ title: 用友-U8-Cloud /hrss/dorado/smartweb2.showRPCLoadingTip.d 文件读取�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 用友
 product: 用友U8-Cloud
 published: '2024-06-28'
 poc: Not yet public

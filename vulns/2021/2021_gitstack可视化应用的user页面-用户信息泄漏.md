@@ -3,6 +3,7 @@ title: GitStack可视化应用的user页面-用户信息泄漏
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: GitStack
 published: '2021-01-19'
 poc: Not yet public

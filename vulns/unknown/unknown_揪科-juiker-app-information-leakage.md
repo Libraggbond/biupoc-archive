@@ -3,6 +3,7 @@ title: 揪科 Juiker app - Information Leakage
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 揪科Juiker app
 published: ''
 poc: Not yet public

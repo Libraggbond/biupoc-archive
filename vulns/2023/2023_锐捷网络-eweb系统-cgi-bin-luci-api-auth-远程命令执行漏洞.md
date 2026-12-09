@@ -3,6 +3,7 @@ title: 锐捷网络 EWEB系统 /cgi-bin/luci/api/auth 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷网络EWEB系统
 published: '2023-09-05 14:51:17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-importer-log-disclosure: WordPress Importer - Error Log Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Importer
 published: '2025-12-12'
 poc: Public

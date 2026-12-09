@@ -3,6 +3,7 @@ title: 金华迪加 现场大屏互动系统 /mobile/index.php存在未授权SQL
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金华迪加
 published: '2025-04-03'
 poc: Not yet public

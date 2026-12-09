@@ -3,6 +3,7 @@ title: VMware vCenter Server json-rpc 敏感信息泄露
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: vmware
 product: VMware vCenter Server
 published: '2021-09-23'
 poc: Not yet public

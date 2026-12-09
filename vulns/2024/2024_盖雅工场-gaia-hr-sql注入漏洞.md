@@ -3,6 +3,7 @@ title: 盖雅工场 GAIA HR SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: GAIA HR
 published: '2024-10-15'
 poc: Not yet public

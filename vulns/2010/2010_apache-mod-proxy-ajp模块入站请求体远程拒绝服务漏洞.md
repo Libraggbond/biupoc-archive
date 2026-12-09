@@ -3,6 +3,7 @@ title: Apache mod_proxy_ajp模块入站请求体远程拒绝服务漏洞
 cve: ''
 severity: 中危
 type: 拒绝服务
+vendor: apache
 product: Apache
 published: '2010-03-06'
 poc: Not yet public

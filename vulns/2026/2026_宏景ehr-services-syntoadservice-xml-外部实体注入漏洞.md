@@ -3,6 +3,7 @@ title: 宏景eHR /services/SynToADService XML 外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML外部实体注入
+vendor: 宏景
 product: 宏景eHR
 published: '2026-06-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: phpMyAdmin-通用和默认口令B
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 铭飞-MCMS formData/list.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: mingsoft
 product: MCMS
 published: '2025-03-19'
 poc: Not yet public

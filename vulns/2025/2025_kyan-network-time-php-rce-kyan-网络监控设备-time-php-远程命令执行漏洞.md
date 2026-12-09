@@ -3,6 +3,7 @@ title: 'kyan-network-time-php-rce: Kyan 网络监控设备 time.php 远程命令
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Kyan网络监控设备
 published: '2025-08-01'
 poc: Public

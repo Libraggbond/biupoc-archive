@@ -3,6 +3,7 @@ title: Ivanti Avalanche 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2025-01-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 秒优科技-供应链管理系统 /zh/login/doAction SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,AI
+vendor: ''
 product: 秒优科技
 published: '2025-05-23'
 poc: Not yet public

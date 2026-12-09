@@ -3,6 +3,7 @@ title: 金和OA SetKPILevelXml.aspx 存在XML注入漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 金和
 product: 金和OA
 published: '2025-11-04'
 poc: Not yet public

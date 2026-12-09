@@ -3,6 +3,7 @@ title: 'memcache-unauthorized: Memcache unauthorized'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Memcache
 published: '2025-08-01'
 poc: Public

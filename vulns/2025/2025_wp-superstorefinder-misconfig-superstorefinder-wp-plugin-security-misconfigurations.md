@@ -3,6 +3,7 @@ title: 'wp-superstorefinder-misconfig: Superstorefinder WP-plugin - Security Mis
 cve: ''
 severity: 中危
 type: ''
+vendor: superstorefinder
 product: superstorefinder
 published: '2025-08-01'
 poc: Public

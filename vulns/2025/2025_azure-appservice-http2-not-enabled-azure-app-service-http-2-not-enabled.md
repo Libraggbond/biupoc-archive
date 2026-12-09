@@ -3,6 +3,7 @@ title: 'azure-appservice-http2-not-enabled: Azure App Service HTTP/2 Not Enabled
 cve: ''
 severity: 低危
 type: ''
+vendor: microsoft
 product: Azure App Service
 published: '2025-08-01'
 poc: Public

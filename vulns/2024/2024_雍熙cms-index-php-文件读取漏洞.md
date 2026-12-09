@@ -3,6 +3,7 @@ title: 雍熙CMS index.php 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 雍熙CMS
 published: '2024-11-08'
 poc: Not yet public

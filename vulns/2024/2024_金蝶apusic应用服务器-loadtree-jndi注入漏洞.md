@@ -3,6 +3,7 @@ title: 金蝶Apusic应用服务器 loadTree JNDI注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 金蝶
 product: 金蝶天燕Apusic应用服务器
 published: '2024-07-18'
 poc: Not yet public

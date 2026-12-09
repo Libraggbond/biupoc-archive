@@ -3,6 +3,7 @@ title: SourceCodester Online Hotel Reservation System SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SourceCodester Online Hotel Reservation System
 published: '2024-10-29'
 poc: Not yet public

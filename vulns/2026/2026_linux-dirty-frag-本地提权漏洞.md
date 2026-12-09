@@ -3,6 +3,7 @@ title: Linux Dirty Frag 本地提权漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Linux
 published: '2026-05-08'
 poc: Not yet public

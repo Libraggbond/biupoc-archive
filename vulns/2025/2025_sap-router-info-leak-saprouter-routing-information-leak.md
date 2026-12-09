@@ -3,6 +3,7 @@ title: 'sap-router-info-leak: SAPRouter - Routing information leak'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: SAPRouter
 published: '2025-08-01'
 poc: Public

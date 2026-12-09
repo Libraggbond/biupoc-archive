@@ -3,6 +3,7 @@ title: IBM Jazz Team Server 拒绝服务漏洞
 cve: ''
 severity: 高危
 type: 授权不当
+vendor: ''
 product: rational_quality_manager
 published: '2018-04-25'
 poc: Not yet public

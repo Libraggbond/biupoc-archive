@@ -3,6 +3,7 @@ title: CommaFeed邮箱用户名枚举
 cve: ''
 severity: 低危
 type: 用户枚举漏洞
+vendor: ''
 product: CommaFeed
 published: '2022-08-25'
 poc: Not yet public

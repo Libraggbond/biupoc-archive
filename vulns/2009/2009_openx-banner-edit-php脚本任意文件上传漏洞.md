@@ -3,6 +3,7 @@ title: OpenX banner-edit.php脚本任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: OpenX
 published: '2009-11-29'
 poc: Not yet public

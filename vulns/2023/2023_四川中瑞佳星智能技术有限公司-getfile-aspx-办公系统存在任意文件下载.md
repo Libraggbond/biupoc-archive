@@ -3,6 +3,7 @@ title: 四川中瑞佳星智能技术有限公司 GetFile.aspx 办公系统存�
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: GetFile.aspx
 published: '2023-04-21'
 poc: Not yet public

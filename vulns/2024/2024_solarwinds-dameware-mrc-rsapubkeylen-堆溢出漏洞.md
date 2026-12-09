@@ -3,6 +3,7 @@ title: SolarWinds DameWare MRC RsaPubKeyLen 堆溢出漏洞
 cve: ''
 severity: 中危
 type: Overflow
+vendor: ''
 product: SolarWinds DameWare MRC
 published: '2024-04-26'
 poc: Not yet public

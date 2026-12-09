@@ -3,6 +3,7 @@ title: 家装ERP系统Budget.asmxSQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 家装ERP系统
 published: '2021-08-06'
 poc: Not yet public

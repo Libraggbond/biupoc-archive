@@ -3,6 +3,7 @@ title: 泛微eoffice login_other.php 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 泛微
 product: 泛微eoffice
 published: '2021-01-19'
 poc: Not yet public

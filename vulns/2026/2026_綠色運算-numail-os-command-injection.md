@@ -3,6 +3,7 @@ title: 綠色運算｜NUMail - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-08-28'
 poc: Not yet public

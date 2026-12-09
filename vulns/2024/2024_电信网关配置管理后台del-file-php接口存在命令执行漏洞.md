@@ -3,6 +3,7 @@ title: 电信网关配置管理后台del_file.php接口存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 管理后台
 published: '2024-06-14'
 poc: Public

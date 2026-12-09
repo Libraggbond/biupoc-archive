@@ -3,6 +3,7 @@ title: Adobe Flash Player和AIR无效指针远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: adobe
 product: Adobe Flash Player AIR
 published: '2010-06-16'
 poc: Not yet public

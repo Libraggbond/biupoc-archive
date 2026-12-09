@@ -3,6 +3,7 @@ title: Redmine /login 默认口令漏洞
 cve: ''
 severity: 严重
 type: 默认口令
+vendor: redmine
 product: Redmine
 published: '2026-04-03'
 poc: Not yet public

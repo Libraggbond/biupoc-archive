@@ -3,6 +3,7 @@ title: yearning 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: yearning
 product: yearning
 published: '2024-09-03'
 poc: Not yet public

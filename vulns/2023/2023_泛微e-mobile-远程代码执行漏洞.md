@@ -3,6 +3,7 @@ title: 泛微E-Mobile 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2023-11-16'
 poc: Not yet public

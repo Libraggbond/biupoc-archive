@@ -3,6 +3,7 @@ title: JeeWMS /cgDynamGraphController.do SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: jeewms
 product: JeeWMS
 published: '2025-09-26'
 poc: Not yet public

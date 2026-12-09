@@ -3,6 +3,7 @@ title: GeoServer 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: geoserver
 product: GeoServer
 published: '2024-03-22'
 poc: Not yet public

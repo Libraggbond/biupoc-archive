@@ -3,6 +3,7 @@ title: 天融信TopApp-AD getMacAddr.php 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 天融信
 product: 天融信TopAppAD
 published: '2023-03-22'
 poc: Not yet public

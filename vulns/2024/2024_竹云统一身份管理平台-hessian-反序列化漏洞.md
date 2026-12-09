@@ -3,6 +3,7 @@ title: 竹云统一身份管理平台 hessian 反序列化漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行,反序列化漏洞
+vendor: ''
 product: 竹云统一身份管理平台
 published: '2024-07-16'
 poc: Public

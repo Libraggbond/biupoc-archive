@@ -3,6 +3,7 @@ title: Altenergy Power Control Software命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: apsystems
 product: Altenergy Power Control Software
 published: '2024-02-07'
 poc: Not yet public

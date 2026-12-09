@@ -3,6 +3,7 @@ title: 'ftp-directory-permission-check: FTP Directory Access Permission Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ftp-directory-permission-check
 published: '2025-08-01'
 poc: Public

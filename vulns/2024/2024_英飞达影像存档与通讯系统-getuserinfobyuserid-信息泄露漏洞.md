@@ -3,6 +3,7 @@ title: 英飞达影像存档与通讯系统 GetUserInfoByUserID 信息泄露漏�
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: 英飞达影像存档与通讯系统
 published: '2024-10-09'
 poc: Not yet public

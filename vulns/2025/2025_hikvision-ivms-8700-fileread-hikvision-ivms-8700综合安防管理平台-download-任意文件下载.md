@@ -3,6 +3,7 @@ title: 'hikvision-ivms-8700-fileread: HIKVISION iVMS-8700综合安防管理平�
 cve: ''
 severity: 高危
 type: ''
+vendor: 海康威视
 product: HIKVISION iVMS-8700
 published: '2025-08-01'
 poc: Public

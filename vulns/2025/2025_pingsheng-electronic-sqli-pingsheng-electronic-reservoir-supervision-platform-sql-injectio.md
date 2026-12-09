@@ -3,6 +3,7 @@ title: 'pingsheng-electronic-sqli: Pingsheng Electronic Reservoir Supervision Pl
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Pingsheng Electronic Reservoir Supervision Platform
 published: '2025-08-01'
 poc: Public

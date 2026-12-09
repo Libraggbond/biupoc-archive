@@ -3,6 +3,7 @@ title: Hospital Management System SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: hospital_management_system_project
 product: Hospital Management System
 published: '2023-04-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 MailMessageLogServices 接口远�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-02-01'
 poc: Not yet public

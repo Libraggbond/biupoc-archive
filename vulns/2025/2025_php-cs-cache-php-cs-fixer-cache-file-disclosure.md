@@ -3,6 +3,7 @@ title: 'php-cs-cache: PHP-CS-Fixer Cache - File Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: php cs cache
 published: '2025-08-01'
 poc: Public

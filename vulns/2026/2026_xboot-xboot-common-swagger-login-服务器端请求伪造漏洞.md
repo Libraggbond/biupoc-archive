@@ -3,6 +3,7 @@ title: Xboot /xboot/common/swagger/login 服务器端请求伪造漏洞
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: ''
 product: ''
 published: '2026-09-29'
 poc: Public

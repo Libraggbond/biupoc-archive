@@ -3,6 +3,7 @@ title: VMware vCenter Server 存在文件删除漏洞
 cve: ''
 severity: 高危
 type: 文件删除
+vendor: vmware
 product: VMware vCenter Server
 published: '2021-09-23'
 poc: Not yet public

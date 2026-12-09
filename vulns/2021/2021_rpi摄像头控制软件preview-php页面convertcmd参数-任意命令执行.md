@@ -3,6 +3,7 @@ title: RPi摄像头控制软件preview.php页面convertcmd参数-任意命令执
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: RPi摄像头控制软件
 published: '2021-01-19'
 poc: Not yet public

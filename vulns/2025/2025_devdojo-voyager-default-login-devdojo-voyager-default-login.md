@@ -3,6 +3,7 @@ title: 'devdojo-voyager-default-login: DevDojo Voyager - Default login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: DevDojo Voyager
 published: '2025-08-01'
 poc: Public

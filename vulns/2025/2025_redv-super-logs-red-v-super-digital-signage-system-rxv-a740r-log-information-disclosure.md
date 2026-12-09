@@ -3,6 +3,7 @@ title: 'redv-super-logs: RED-V Super Digital Signage System RXV-A740R - Log Info
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RED-V Super Digital Signage System RXV-A740R
 published: '2025-08-01'
 poc: Public

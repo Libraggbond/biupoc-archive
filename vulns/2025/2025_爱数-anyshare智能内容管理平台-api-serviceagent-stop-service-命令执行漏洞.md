@@ -3,6 +3,7 @@ title: 爱数 AnyShare智能内容管理平台 /api/ServiceAgent/stop_service �
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 爱数AnyShare
 published: '2025-09-19'
 poc: Public

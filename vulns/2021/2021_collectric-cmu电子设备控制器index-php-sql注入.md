@@ -3,6 +3,7 @@ title: Collectric CMU电子设备控制器index.php-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Collectric CMU
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'panabit-singleuser-action-sqli: panabit日志审计 singleuser_action.ph
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: panabit singleuser action
 published: '2025-08-01'
 poc: Public

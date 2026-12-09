@@ -3,6 +3,7 @@ title: 'shiro-deserialization-detection: Shiro <= 1.2.4 Deserialization Detectio
 cve: ''
 severity: ''
 type: ''
+vendor: apache
 product: Shiro
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'exposed-jquery-file-upload: BlueImp jQuery-File-Upload - Arbitrary File 
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: BlueImp jQuery-File-Upload
 published: '2025-08-01'
 poc: Public

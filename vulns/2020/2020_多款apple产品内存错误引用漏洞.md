@@ -3,6 +3,7 @@ title: 多款Apple产品内存错误引用漏洞
 cve: ''
 severity: 高危
 type: 内存释放后再次引用
+vendor: apple
 product: macos
 published: '2020-12-09'
 poc: Not yet public

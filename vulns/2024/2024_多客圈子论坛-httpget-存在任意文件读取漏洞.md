@@ -3,6 +3,7 @@ title: 多客圈子论坛 httpGet 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 多客圈子论坛
 published: '2024-06-07'
 poc: Not yet public

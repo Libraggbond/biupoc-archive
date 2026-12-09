@@ -3,6 +3,7 @@ title: 致远互联-M1移动协同办公管理软件 /index.jsp 默认口令漏�
 cve: ''
 severity: 高危
 type: 默认口令,HW-2024
+vendor: 致远
 product: 致远互联M1 移动协同办公管理软件
 published: '2024-08-22'
 poc: Not yet public

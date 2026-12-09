@@ -3,6 +3,7 @@ title: 通达OA /get_columns.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 通达
 product: 通达OA
 published: '2024-09-27'
 poc: Not yet public

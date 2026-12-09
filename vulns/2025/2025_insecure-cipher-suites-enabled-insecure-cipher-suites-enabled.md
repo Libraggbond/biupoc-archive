@@ -3,6 +3,7 @@ title: 'insecure-cipher-suites-enabled: Insecure Cipher Suites Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: insecure cipher suites enabled
 published: '2025-08-01'
 poc: Public

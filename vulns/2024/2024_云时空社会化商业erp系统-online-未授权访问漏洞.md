@@ -3,6 +3,7 @@ title: 云时空社会化商业ERP系统 online 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 云时空社会化商业ERP系统
 published: '2024-08-07'
 poc: Not yet public

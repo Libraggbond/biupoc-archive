@@ -3,6 +3,7 @@ title: 'chamilo-lms-sqli: Chamilo 1.11.14 - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: chamilo-lms
 published: '2025-08-01'
 poc: Public

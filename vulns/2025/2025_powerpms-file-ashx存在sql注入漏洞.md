@@ -3,6 +3,7 @@ title: PowerPMS File.ashx存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: PowerPMS
 published: '2025-10-13'
 poc: Not yet public

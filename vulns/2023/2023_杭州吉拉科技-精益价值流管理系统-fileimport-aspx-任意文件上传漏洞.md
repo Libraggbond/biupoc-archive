@@ -3,6 +3,7 @@ title: 杭州吉拉科技 精益价值流管理系统 FileImport.aspx 任意文�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 精益价值流管理系统
 published: '2023-11-15'
 poc: Not yet public

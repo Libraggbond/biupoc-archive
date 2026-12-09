@@ -3,6 +3,7 @@ title: Microsoft Windows Kernel Mode Driver权限提升漏洞
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: microsoft
 product: windows_rt_8.1
 published: '2015-09-09'
 poc: Not yet public

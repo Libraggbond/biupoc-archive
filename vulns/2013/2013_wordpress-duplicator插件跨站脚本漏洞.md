@@ -3,6 +3,7 @@ title: WordPress Duplicator插件跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: wordpress
 product: WordPress Duplicator插件
 published: '2013-08-09'
 poc: Not yet public

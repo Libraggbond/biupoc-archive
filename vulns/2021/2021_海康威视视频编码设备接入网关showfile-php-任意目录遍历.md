@@ -3,6 +3,7 @@ title: 海康威视视频编码设备接入网关showFile.php-任意目录遍历
 cve: ''
 severity: 低危
 type: 目录遍历
+vendor: 海康威视
 product: 海康威视 视频编码设备 接入网关
 published: '2021-01-19'
 poc: Not yet public

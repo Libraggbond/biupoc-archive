@@ -3,6 +3,7 @@ title: 'rainloop-default-login: Rainloop WebMail - Default Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: rainloop
 product: Rainloop WebMail
 published: '2025-08-01'
 poc: Public

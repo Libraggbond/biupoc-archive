@@ -3,6 +3,7 @@ title: 'soplanning-default-login: SOPlanning - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: soplanning
 product: soplanning-default-login
 published: '2025-08-01'
 poc: Public

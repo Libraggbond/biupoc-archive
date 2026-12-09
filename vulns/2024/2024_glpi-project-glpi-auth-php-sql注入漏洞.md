@@ -3,6 +3,7 @@ title: GLPI-Project GLPI Auth.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: glpi-project
 product: GLPI
 published: '2024-02-22'
 poc: Not yet public

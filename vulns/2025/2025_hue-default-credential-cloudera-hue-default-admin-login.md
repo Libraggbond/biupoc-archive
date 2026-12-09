@@ -3,6 +3,7 @@ title: 'hue-default-credential: Cloudera Hue Default Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: cloudera
 product: Cloudera Hue
 published: '2025-09-01'
 poc: Public

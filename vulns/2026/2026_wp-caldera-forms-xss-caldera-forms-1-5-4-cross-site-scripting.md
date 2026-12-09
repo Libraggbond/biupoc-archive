@@ -3,6 +3,7 @@ title: 'wp-caldera-forms-xss: Caldera Forms <= 1.5.4 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: calderaf
 product: Caldera Forms
 published: '2026-01-08'
 poc: Public

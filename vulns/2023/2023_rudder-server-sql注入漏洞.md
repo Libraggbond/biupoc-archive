@@ -3,6 +3,7 @@ title: rudder-server SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: rudder-server
 published: '2023-06-16'
 poc: Not yet public

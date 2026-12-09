@@ -3,6 +3,7 @@ title: YouPHPTube Encoder getImageMP4.php 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: php
 product: PHP
 published: '2024-03-07'
 poc: Not yet public

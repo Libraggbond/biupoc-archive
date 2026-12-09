@@ -3,6 +3,7 @@ title: SKYOA 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: SKYOA
 published: '2024-10-24'
 poc: Not yet public

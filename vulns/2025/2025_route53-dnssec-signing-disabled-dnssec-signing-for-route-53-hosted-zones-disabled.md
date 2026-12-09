@@ -3,6 +3,7 @@ title: 'route53-dnssec-signing-disabled: DNSSEC Signing for Route 53 Hosted Zone
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: route53
 published: '2025-08-01'
 poc: Public

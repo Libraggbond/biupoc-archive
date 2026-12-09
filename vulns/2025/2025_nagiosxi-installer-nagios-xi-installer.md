@@ -3,6 +3,7 @@ title: 'nagiosxi-installer: Nagios XI Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: nagios
 product: nagiosxi-installer
 published: '2025-08-01'
 poc: Public

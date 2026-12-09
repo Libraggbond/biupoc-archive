@@ -3,6 +3,7 @@ title: 绿盟运维安全管理系统 GetFile/index 接口 path 参数文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 绿盟
 product: 绿盟运维安全管理系统
 published: '2023-08-09'
 poc: Public

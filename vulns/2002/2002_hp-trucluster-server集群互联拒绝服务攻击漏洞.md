@@ -3,6 +3,7 @@ title: HP TruCluster Server集群互联拒绝服务攻击漏洞
 cve: ''
 severity: 低危
 type: 未授权访问
+vendor: ''
 product: HP TruCluster Server
 published: '2002-11-12'
 poc: Not yet public

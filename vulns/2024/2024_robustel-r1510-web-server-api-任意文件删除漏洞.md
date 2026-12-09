@@ -3,6 +3,7 @@ title: Robustel R1510 web_server API 任意文件删除漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: ''
 product: Robustel R1510
 published: '2024-02-22'
 poc: Not yet public

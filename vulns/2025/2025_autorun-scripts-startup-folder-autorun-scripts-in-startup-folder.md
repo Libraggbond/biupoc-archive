@@ -3,6 +3,7 @@ title: 'autorun-scripts-startup-folder: Autorun Scripts in Startup Folder'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: autorun scripts startup folder
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: BrightSign Digital Signage /speedtest SSRF 漏洞
 cve: ''
 severity: 低危
 type: SSRF
+vendor: ''
 product: BrightSign
 published: '2026-06-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'zfsoft-createcafile-rce: 正方软件RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 正方软件
 published: '2025-09-01'
 poc: Not yet public

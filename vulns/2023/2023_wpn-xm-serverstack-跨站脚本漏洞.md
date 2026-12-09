@@ -3,6 +3,7 @@ title: WPN-XM Serverstack 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: WPN-XM Serverstack
 published: '2023-11-04'
 poc: Not yet public

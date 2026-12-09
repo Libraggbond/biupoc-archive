@@ -3,6 +3,7 @@ title: 'wptouch-xss: WordPress WPtouch <4.3.44 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: bravenewcode
 product: WordPress WPtouch
 published: '2025-08-01'
 poc: Public

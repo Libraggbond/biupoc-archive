@@ -3,6 +3,7 @@ title: TongWeb nameCheck JNDI注入漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 东方通
 product: TongWeb
 published: '2024-10-25'
 poc: Not yet public

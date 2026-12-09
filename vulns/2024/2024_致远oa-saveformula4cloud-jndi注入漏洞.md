@@ -3,6 +3,7 @@ title: 致远OA saveFormula4Cloud JNDI注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 致远
 product: 致远OA
 published: '2024-07-18'
 poc: Not yet public

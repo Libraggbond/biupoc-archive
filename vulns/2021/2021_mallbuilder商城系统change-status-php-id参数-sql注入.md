@@ -3,6 +3,7 @@ title: Mallbuilder商城系统change_status.php id参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Mallbuilder
 published: '2021-01-19'
 poc: Not yet public

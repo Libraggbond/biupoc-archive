@@ -3,6 +3,7 @@ title: ZTE光猫 getpage.gch-泄漏路由器配置信息
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: 中兴
 product: zte光猫
 published: '2021-01-19'
 poc: Not yet public

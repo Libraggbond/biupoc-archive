@@ -3,6 +3,7 @@ title: 红帆ioffice iocomGetAtt.aspx SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 红帆
 product: 红帆iOffice
 published: '2024-04-18'
 poc: Not yet public

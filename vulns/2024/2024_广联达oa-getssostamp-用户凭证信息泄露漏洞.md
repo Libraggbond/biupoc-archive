@@ -3,6 +3,7 @@ title: 广联达OA GetSSOStamp 用户凭证信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 广联达
 product: 广联达OA
 published: '2024-02-29'
 poc: Not yet public

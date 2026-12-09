@@ -3,6 +3,7 @@ title: 用友NC /registerServlet 接口存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 用友
 product: 用友NC
 published: '2024-01-18 10:34:03'
 poc: Not yet public

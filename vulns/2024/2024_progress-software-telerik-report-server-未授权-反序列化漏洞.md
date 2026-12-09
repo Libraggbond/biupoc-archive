@@ -3,6 +3,7 @@ title: Progress Software Telerik Report Server 未授权 反序列化漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: Progress Software Telerik Report Server
 published: '2024-06-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Tenda-路由器 /cgi-bin/DownloadCfg/RouterCfm.jpg 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: Tenda
 published: '2025-04-30'
 poc: Not yet public

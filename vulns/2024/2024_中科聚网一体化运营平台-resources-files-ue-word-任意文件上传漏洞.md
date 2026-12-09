@@ -3,6 +3,7 @@ title: 中科聚网一体化运营平台 /resources/files/ue/word 任意文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 中科聚网一体化运营平台
 published: '2024-06-14'
 poc: Not yet public

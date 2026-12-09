@@ -3,6 +3,7 @@ title: 海康威视iVMS download.action 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 海康威视
 product: 海康威视iVMS
 published: '2025-05-21'
 poc: Not yet public

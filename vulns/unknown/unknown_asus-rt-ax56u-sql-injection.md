@@ -3,6 +3,7 @@ title: ASUS RT-AX56U - SQL Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS RT-AX56U
 published: ''
 poc: Not yet public

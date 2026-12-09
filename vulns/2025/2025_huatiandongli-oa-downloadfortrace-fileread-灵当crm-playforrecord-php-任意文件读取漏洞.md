@@ -3,6 +3,7 @@ title: 'huatiandongli-oa-downloadfortrace-fileread: 灵当CRM Playforrecord.php 
 cve: ''
 severity: 高危
 type: ''
+vendor: 灵当
 product: 灵当CRM
 published: '2025-08-01'
 poc: Public

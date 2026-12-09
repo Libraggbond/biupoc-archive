@@ -3,6 +3,7 @@ title: 'yongyou-changjietong-addresssettingcontroller-ssrf: 用友畅捷通Addre
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友畅捷通
 published: '2025-08-01'
 poc: Public

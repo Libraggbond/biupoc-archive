@@ -3,6 +3,7 @@ title: 'flow-flow-social-stream-xss: WordPress Flow-Flow Social Stream <=3.0.71 
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: Flow Flow Social Stream
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 全景軟體 TCBServiSign Windows版本 - Inadequate Encryption Strength
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: 全景軟體TCBServiSign Windows版本
 published: ''
 poc: Not yet public

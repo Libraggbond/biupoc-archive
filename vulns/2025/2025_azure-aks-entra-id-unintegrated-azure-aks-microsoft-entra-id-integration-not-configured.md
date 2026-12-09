@@ -3,6 +3,7 @@ title: 'azure-aks-entra-id-unintegrated: Azure AKS Microsoft Entra ID Integratio
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure AKS Entra ID
 published: '2025-08-01'
 poc: Public

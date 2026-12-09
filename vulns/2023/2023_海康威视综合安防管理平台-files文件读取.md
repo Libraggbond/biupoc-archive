@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台 files文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2023-11-09'
 poc: Not yet public

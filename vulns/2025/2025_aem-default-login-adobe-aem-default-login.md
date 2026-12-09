@@ -3,6 +3,7 @@ title: 'aem-default-login: Adobe AEM Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: adobe
 product: Adobe AEM
 published: '2025-08-01'
 poc: Public

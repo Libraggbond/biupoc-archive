@@ -3,6 +3,7 @@ title: Netmizer流量管理系统 mail.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: NetMizer流量管理系统
 published: '2025-05-20 17:29:58'
 poc: Not yet public

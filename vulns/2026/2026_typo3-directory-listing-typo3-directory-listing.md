@@ -3,6 +3,7 @@ title: 'typo3-directory-listing: Typo3 Directory Listing'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: typo3-directory-listing
 published: '2026-01-24'
 poc: Public

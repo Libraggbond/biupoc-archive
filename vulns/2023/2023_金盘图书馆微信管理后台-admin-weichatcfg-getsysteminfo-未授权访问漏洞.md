@@ -3,6 +3,7 @@ title: 金盘图书馆微信管理后台 /admin/weichatcfg/getsysteminfo 未授�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 管理后台
 published: '2023-08-13'
 poc: Not yet public

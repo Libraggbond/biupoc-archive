@@ -3,6 +3,7 @@ title: 'amtt-hiboss-language-sqli: 安美数字酒店宽带运营系统SQL注入
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 安美数字酒店宽带运营系统
 published: '2025-09-01'
 poc: Not yet public

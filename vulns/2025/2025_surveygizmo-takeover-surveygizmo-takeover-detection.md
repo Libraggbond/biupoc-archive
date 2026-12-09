@@ -3,6 +3,7 @@ title: 'surveygizmo-takeover: surveygizmo takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: surveygizmo
 published: '2025-08-01'
 poc: Public

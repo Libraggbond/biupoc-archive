@@ -3,6 +3,7 @@ title: 用友时空KSOA软件 /servlet/imagefield SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: KSOA软件
 published: '2023-08-13'
 poc: Not yet public

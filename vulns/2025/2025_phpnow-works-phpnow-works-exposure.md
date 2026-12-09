@@ -3,6 +3,7 @@ title: 'phpnow-works: PHPnow works - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: phpnow-works
 published: '2025-08-01'
 poc: Public

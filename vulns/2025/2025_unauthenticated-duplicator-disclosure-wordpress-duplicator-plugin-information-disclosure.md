@@ -3,6 +3,7 @@ title: 'unauthenticated-duplicator-disclosure: WordPress Duplicator Plugin - Inf
 cve: ''
 severity: 中危
 type: ''
+vendor: snapcreek
 product: WordPress Duplicator Plugin
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'processwire-installer: ProcessWire 3.x Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: processwire
 product: ProcessWire
 published: '2025-08-01'
 poc: Public

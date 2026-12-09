@@ -3,6 +3,7 @@ title: OpenEMR share_template.php list_id 反射型XSS漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OpenEMR
 published: '2024-02-07'
 poc: Not yet public

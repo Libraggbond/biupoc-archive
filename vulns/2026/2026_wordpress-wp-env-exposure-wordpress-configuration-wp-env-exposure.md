@@ -3,6 +3,7 @@ title: 'wordpress-wp-env-exposure: WordPress Configuration wp-env - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: wordpress
 published: '2026-01-24'
 poc: Public

@@ -3,6 +3,7 @@ title: iKuai 流控路由SQL注入漏洞,可登录后台
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: iKuai
 published: '2021-06-30'
 poc: Not yet public

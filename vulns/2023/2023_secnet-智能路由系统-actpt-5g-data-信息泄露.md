@@ -3,6 +3,7 @@ title: secnet-智能路由系统 actpt_5g.data 信息泄露
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: secnet智能路由系统
 published: '2023-05-11'
 poc: Not yet public

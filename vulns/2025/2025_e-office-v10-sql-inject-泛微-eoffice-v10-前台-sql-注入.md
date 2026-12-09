@@ -3,6 +3,7 @@ title: 'e-office-v10-sql-inject: 泛微 eoffice v10 前台 SQL 注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微eoffice v10
 published: '2025-08-01'
 poc: Public

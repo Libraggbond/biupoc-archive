@@ -3,6 +3,7 @@ title: 深信服运维安全管理系统 /isomp-protocol/protocol/getCmd 命令�
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: 深信服
 product: 深信服运维安全管理系统
 published: '2026-01-23'
 poc: Public

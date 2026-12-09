@@ -3,6 +3,7 @@ title: 华为AnyOffice MDM组件反序列化漏洞
 cve: ''
 severity: 低危
 type: 反序列化漏洞
+vendor: 华为
 product: AnyOffice
 published: '2021-10-09'
 poc: Public

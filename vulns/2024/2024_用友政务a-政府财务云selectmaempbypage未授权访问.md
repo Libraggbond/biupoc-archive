@@ -3,6 +3,7 @@ title: 用友政务A++政府财务云selectMaEmpByPage未授权访问
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 用友
 product: 用友政务A++政府财务云
 published: '2024-03-06'
 poc: Not yet public

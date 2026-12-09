@@ -3,6 +3,7 @@ title: 九思OA upload_l.jsp 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 九思
 product: 九思OA
 published: '2024-09-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gnuboard5-xss: Gnuboard 5 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: gnuboard
 product: Gnuboard 5
 published: '2025-08-01'
 poc: Public

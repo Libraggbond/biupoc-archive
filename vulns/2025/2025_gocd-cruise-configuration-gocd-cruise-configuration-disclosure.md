@@ -3,6 +3,7 @@ title: 'gocd-cruise-configuration: GoCd Cruise Configuration disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: thoughtworks
 product: gocd-cruise-configuration
 published: '2025-08-01'
 poc: Public

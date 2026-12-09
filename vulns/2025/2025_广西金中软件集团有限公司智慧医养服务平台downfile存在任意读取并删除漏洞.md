@@ -3,6 +3,7 @@ title: 广西金中软件集团有限公司智慧医养服务平台DownFile存�
 cve: ''
 severity: 严重
 type: 任意文件读取
+vendor: ''
 product: 广西金中软件集团有限公司智慧医养服务平台
 published: '2025-09-09'
 poc: Not yet public

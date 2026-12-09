@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台 productFile 命令注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 海康威视
 product: 海康威视综合安防管理平台
 published: '2024-06-13'
 poc: Not yet public

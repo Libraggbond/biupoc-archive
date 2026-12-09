@@ -3,6 +3,7 @@ title: 数字通指尖云平台 /sys/mobile/setting 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 数字通
 published: '2024-04-22'
 poc: Not yet public

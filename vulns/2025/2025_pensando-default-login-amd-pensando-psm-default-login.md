@@ -3,6 +3,7 @@ title: 'pensando-default-login: AMD Pensando PSM - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: AMD Pensando PSM
 published: '2025-08-01'
 poc: Public

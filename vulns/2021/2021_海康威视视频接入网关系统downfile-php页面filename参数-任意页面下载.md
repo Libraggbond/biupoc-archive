@@ -3,6 +3,7 @@ title: 海康威视视频接入网关系统downFile.php页面filename参数-任�
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: 海康威视
 product: 海康威视
 published: '2021-01-19'
 poc: Not yet public

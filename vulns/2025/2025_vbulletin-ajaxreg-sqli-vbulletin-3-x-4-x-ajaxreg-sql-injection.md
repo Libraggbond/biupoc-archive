@@ -3,6 +3,7 @@ title: 'vbulletin-ajaxreg-sqli: vBulletin 3.x / 4.x AjaxReg - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: vbulletin
 product: vBulletin
 published: '2025-08-01'
 poc: Public

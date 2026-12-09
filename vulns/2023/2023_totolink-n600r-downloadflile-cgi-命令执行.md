@@ -3,6 +3,7 @@ title: TOTOLINK N600R-downloadFlile.cgi-命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: totolink
 product: TOTOLINK N600R
 published: '2023-09-13 16:49:53'
 poc: Not yet public

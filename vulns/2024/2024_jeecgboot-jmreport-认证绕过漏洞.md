@@ -3,6 +3,7 @@ title: JeecgBoot jmreport 认证绕过漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: jeecg
 product: Jeecg
 published: '2024-08-05'
 poc: Not yet public

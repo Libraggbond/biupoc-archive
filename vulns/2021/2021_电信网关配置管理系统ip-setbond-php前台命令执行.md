@@ -3,6 +3,7 @@ title: 电信网关配置管理系统ip_setbond.php前台命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 电信网关配置管理系统
 published: '2021-11-24'
 poc: Not yet public

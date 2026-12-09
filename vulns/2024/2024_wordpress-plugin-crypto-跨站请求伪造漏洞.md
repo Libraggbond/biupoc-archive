@@ -3,6 +3,7 @@ title: WordPress plugin Crypto 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: wordpress
 product: WordPress
 published: '2024-10-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金蝶EAS logoImgServlet-任意文件读取
 cve: ''
 severity: 低危
 type: 任意文件读取
+vendor: 金蝶
 product: 金蝶EAS
 published: '2021-01-19'
 poc: Not yet public

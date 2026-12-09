@@ -3,6 +3,7 @@ title: 金蝶-EAS easWebClient 任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 金蝶
 product: 金蝶EAS easWebClient
 published: '2023-07-13'
 poc: Not yet public

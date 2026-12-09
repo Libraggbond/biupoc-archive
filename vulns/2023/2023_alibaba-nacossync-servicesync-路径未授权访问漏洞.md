@@ -3,6 +3,7 @@ title: Alibaba NacosSync /serviceSync 路径未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: alibaba
 product: Alibaba Nacos
 published: '2023-08-13'
 poc: Not yet public

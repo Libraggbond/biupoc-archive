@@ -3,6 +3,7 @@ title: 'CNVD-2019-19299: Zhiyuan A8 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Zhiyuan A8
 published: '2025-08-01'
 poc: Public

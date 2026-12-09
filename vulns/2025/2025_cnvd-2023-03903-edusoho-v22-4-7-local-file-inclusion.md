@@ -3,6 +3,7 @@ title: 'CNVD-2023-03903: EduSoho < v22.4.7 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: hagzhou-kuozhi-network-technology
 product: EduSoho
 published: '2025-08-01'
 poc: Public

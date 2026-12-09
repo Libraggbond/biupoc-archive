@@ -3,6 +3,7 @@ title: 用友政务财务云A++ V8 /lp/gwzjConfig/getTableColumn SQL 注入漏�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友政务财务云A++ V8
 published: '2026-06-25'
 poc: Not yet public

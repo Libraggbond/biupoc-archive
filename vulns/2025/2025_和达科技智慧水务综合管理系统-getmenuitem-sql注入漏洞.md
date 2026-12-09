@@ -3,6 +3,7 @@ title: 和达科技智慧水务综合管理系统 GetMenuItem SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 和达科技智慧水务综合管理系统
 published: '2025-01-16'
 poc: Public

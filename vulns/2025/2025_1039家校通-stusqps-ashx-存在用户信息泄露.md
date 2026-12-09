@@ -3,6 +3,7 @@ title: 1039家校通 StuSQPS.ashx 存在用户信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: 家校通
 published: '2025-02-07'
 poc: Not yet public

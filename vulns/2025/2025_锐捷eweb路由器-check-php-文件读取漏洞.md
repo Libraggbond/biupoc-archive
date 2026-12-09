@@ -3,6 +3,7 @@ title: 锐捷EWEB路由器 /check.php 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 锐捷
 product: 锐捷EWEB
 published: '2025-11-21'
 poc: Not yet public

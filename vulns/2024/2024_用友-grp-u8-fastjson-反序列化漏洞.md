@@ -3,6 +3,7 @@ title: 用友 GRP-U8 fastjson 反序列化漏洞
 cve: ''
 severity: 高危
 type: 反序列化漏洞
+vendor: 用友
 product: 用友GRP-U8
 published: '2024-07-04'
 poc: Not yet public

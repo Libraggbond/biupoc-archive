@@ -3,6 +3,7 @@ title: 关于U9 cloud存在接口XML注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友U9
 published: '2026-09-08'
 poc: Not yet public

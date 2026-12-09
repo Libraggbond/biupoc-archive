@@ -3,6 +3,7 @@ title: Microsoft .NET CRLF注入任意文件写入漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: microsoft
 product: Microsoft .NET
 published: '2024-08-14'
 poc: Not yet public

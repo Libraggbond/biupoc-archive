@@ -3,6 +3,7 @@ title: Metinfo_v5.3.10_logincheck_rfi-远程文件包含
 cve: ''
 severity: 中危
 type: 远程文件包含
+vendor: metinfo
 product: MetInfo
 published: '2021-01-19'
 poc: Not yet public

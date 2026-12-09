@@ -3,6 +3,7 @@ title: Cisco Emergency Responder 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: cisco
 product: Cisco Emergency Responder
 published: '2015-12-13'
 poc: Not yet public

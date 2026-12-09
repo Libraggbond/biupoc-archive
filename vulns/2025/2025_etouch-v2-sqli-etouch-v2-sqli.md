@@ -3,6 +3,7 @@ title: 'etouch-v2-sqli: ETouch v2 sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ETouch v2
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Dubbo Admin jwt signSecret 硬编码漏洞
 cve: ''
 severity: 高危
 type: 不安全的配置
+vendor: ''
 product: Dubbo Admin
 published: '2023-11-17'
 poc: Not yet public

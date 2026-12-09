@@ -3,6 +3,7 @@ title: Apache ActiveMQ Jolokia 远程代码执行漏洞 - 配置修改
 cve: ''
 severity: 中危
 type: ''
+vendor: apache
 product: EMQ
 published: '2024-02-07'
 poc: Not yet public

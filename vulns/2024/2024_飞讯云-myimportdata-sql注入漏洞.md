@@ -3,6 +3,7 @@ title: 飞讯云 MyImportData sql注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 飞讯云MyImportData
 published: '2024-07-26'
 poc: Not yet public

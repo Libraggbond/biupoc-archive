@@ -3,6 +3,7 @@ title: 'weblogic-ssrf: weblogic ssrf'
 cve: ''
 severity: 高危
 type: ''
+vendor: oracle
 product: weblogic
 published: '2025-09-01'
 poc: Not yet public

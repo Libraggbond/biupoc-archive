@@ -3,6 +3,7 @@ title: 东胜物流软件 /MvcShipping/MsBaseInfo/SaveUserQuerySetting 接口 fo
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 东胜
 product: 东胜物流软件
 published: '2023-09-07'
 poc: Not yet public

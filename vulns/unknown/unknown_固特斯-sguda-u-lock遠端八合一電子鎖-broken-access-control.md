@@ -3,6 +3,7 @@ title: 固特斯 SGUDA U-Lock遠端八合一電子鎖 - Broken Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 固特斯SGUDA U-Lock遠端八合一電子鎖
 published: ''
 poc: Not yet public

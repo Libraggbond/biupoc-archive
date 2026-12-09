@@ -3,6 +3,7 @@ title: 方天科技 方天云智慧平台系统 GetSalQuatation 未授权 SQL注
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 方天云智慧平台系统
 published: '2024-08-08'
 poc: Not yet public

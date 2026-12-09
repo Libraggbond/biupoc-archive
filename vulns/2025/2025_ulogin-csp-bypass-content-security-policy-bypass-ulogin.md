@@ -3,6 +3,7 @@ title: 'ulogin-csp-bypass: Content-Security-Policy Bypass - ULogin'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ULogin
 published: '2025-08-01'
 poc: Public

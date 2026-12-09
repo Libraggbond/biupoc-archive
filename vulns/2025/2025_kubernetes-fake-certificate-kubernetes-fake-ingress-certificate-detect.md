@@ -3,6 +3,7 @@ title: 'kubernetes-fake-certificate: Kubernetes Fake Ingress Certificate - Detec
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Kubernetes
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: SeleaOCR-ANPR摄像机 get file.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: SeleaOCR
 published: '2021-08-09'
 poc: Not yet public

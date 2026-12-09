@@ -3,6 +3,7 @@ title: adminMongo可视化MongoDB管理工具未授权访问漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: adminMongo
 published: '2023-06-09'
 poc: Not yet public

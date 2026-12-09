@@ -3,6 +3,7 @@ title: 畅捷通T+ /tplus/ajaxpro/Ufida.T.SM.UIP.Upgrade.UpgradeControler,Ufida.
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱,AI
+vendor: 用友
 product: 畅捷通T+
 published: '2025-02-28'
 poc: Not yet public

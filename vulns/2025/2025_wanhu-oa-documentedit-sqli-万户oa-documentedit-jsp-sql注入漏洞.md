@@ -3,6 +3,7 @@ title: 'wanhu-oa-documentedit-sqli: 万户OA DocumentEdit.jsp SQL注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: 万户OA
 published: '2025-09-01'
 poc: Not yet public

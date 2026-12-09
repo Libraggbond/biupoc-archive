@@ -3,6 +3,7 @@ title: 全程云oa QCHMS.asmx存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 全程云oa
 published: '2024-07-01'
 poc: Not yet public

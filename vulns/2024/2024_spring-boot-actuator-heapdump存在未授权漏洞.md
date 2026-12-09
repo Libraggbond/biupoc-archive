@@ -3,6 +3,7 @@ title: Spring Boot actuator heapdump存在未授权漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: spring-boot-actuator-logview_project
 product: Spring Boot actuator
 published: '2024-08-19'
 poc: Not yet public

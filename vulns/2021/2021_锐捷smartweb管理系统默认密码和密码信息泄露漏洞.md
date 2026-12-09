@@ -3,6 +3,7 @@ title: 锐捷Smartweb管理系统默认密码和密码信息泄露漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 锐捷
 product: 锐捷Smartweb
 published: '2021-04-06'
 poc: Not yet public

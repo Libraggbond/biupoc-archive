@@ -3,6 +3,7 @@ title: 'wufoo-takeover: wufoo takeover detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: wufoo
 published: '2025-08-01'
 poc: Public

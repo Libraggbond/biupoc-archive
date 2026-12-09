@@ -3,6 +3,7 @@ title: REALTEK 1GE+Wifi formPing 远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: REALTEK 1GE+Wifi
 published: '2022-02-10'
 poc: Not yet public

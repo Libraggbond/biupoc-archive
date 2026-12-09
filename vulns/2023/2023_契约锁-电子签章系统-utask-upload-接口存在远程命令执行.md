@@ -3,6 +3,7 @@ title: 契约锁-电子签章系统 /utask/upload 接口存在远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 契约锁
 published: '2023-10-08 14:16:46'
 poc: Not yet public

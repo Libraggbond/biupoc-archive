@@ -3,6 +3,7 @@ title: 'kong-manager-exposure: Kong Manager OSS/Admin - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Kong Manager OSS
 published: '2025-08-01'
 poc: Public

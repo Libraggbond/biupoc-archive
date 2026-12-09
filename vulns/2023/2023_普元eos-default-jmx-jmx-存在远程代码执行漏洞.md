@@ -3,6 +3,7 @@ title: 普元EOS /default/jmx.jmx 存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 普元EOS
 published: '2023-08-22'
 poc: Not yet public

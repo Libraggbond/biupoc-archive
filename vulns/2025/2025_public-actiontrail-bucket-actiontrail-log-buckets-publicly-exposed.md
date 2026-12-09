@@ -3,6 +3,7 @@ title: 'public-actiontrail-bucket: ActionTrail Log Buckets - Publicly Exposed'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ActionTrail
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 快云服务器助手 /FileMenu/filemana.aspx/GetDetail 文件读取漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 快云服务器助手
 published: '2025-01-03'
 poc: Not yet public

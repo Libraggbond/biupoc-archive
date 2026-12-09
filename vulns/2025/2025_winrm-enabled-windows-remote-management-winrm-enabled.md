@@ -3,6 +3,7 @@ title: 'winrm-enabled: Windows Remote Management (WinRM) Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Windows Remote Management
 published: '2025-08-01'
 poc: Public

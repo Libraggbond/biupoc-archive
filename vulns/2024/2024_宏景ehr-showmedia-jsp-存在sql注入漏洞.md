@@ -3,6 +3,7 @@ title: 宏景eHR showmedia.jsp 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景eHR
 published: '2024-05-28'
 poc: Not yet public

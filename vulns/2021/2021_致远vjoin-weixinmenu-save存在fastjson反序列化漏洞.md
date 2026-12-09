@@ -3,6 +3,7 @@ title: 致远Vjoin weixinMenu/save存在fastjson反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 致远Vjoin
 published: '2021-09-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'rdp-connections-without-password-allowed: Remote Desktop Connections All
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Remote Desktop Connections
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'unsigned-kernel-mode-drivers-allowed: Installation of Unsigned Kernel-Mo
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Unsigned Kernel-Mode Drivers
 published: '2025-08-01'
 poc: Public

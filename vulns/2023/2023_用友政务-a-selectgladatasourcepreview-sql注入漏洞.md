@@ -3,6 +3,7 @@ title: 用友政务 A++ selectGlaDatasourcePreview SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友政务A++
 published: '2023-10-16'
 poc: Public

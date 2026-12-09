@@ -3,6 +3,7 @@ title: 'mapgis-cloud-manager-local-file-read: MapGis Cloud Manager Local File Re
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MapGis Cloud Manager
 published: '2025-09-01'
 poc: Not yet public

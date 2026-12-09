@@ -3,6 +3,7 @@ title: 'improper-certificate-validation: Android Improper Certificate Validation
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Android
 published: '2025-08-01'
 poc: Public

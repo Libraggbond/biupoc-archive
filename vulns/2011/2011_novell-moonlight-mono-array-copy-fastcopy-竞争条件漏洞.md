@@ -3,6 +3,7 @@ title: Novell Moonlight Mono Array.Copy 'FastCopy'竞争条件漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Moonlight Mono
 published: '2011-04-14'
 poc: Not yet public

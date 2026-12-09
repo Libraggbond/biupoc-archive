@@ -3,6 +3,7 @@ title: 锐捷EG易网关 export.php 任意文件写入漏洞
 cve: ''
 severity: 严重
 type: 文件写入
+vendor: 锐捷
 product: 锐捷EG易网关
 published: '2024-05-07'
 poc: Not yet public

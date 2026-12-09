@@ -3,6 +3,7 @@ title: 'cacti-log-exposure: Cacti Log - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: cacti
 product: cacti-log-exposure
 published: '2026-01-16'
 poc: Public

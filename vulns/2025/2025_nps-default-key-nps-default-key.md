@@ -3,6 +3,7 @@ title: 'nps-default-key: NPS default key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: NPS default key
 published: '2025-08-01'
 poc: Public

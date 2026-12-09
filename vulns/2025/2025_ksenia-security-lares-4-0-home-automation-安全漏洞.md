@@ -3,6 +3,7 @@ title: Ksenia Security Lares 4.0 Home Automation 安全漏洞
 cve: ''
 severity: 高危
 type: 未受保护的凭证存储
+vendor: ''
 product: Ksenia Security Lares 4.0 Home Automation
 published: '2025-12-31'
 poc: Not yet public

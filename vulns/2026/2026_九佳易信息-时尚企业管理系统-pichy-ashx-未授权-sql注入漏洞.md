@@ -3,6 +3,7 @@ title: 九佳易信息 时尚企业管理系统 picHY.ashx 未授权 SQL注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 九佳易信息 时尚企业管理系统
 published: '2026-03-03'
 poc: Not yet public

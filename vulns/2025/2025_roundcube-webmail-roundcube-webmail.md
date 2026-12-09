@@ -3,6 +3,7 @@ title: 'roundcube-webmail: Roundcube webmail'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: roundcube-webmail
 published: '2025-08-01'
 poc: Public

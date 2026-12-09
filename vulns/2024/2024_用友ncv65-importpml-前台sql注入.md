@@ -3,6 +3,7 @@ title: 用友NCV65 importPml 前台sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-04-09'
 poc: Not yet public

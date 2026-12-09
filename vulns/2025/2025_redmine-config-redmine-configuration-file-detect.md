@@ -3,6 +3,7 @@ title: 'redmine-config: Redmine Configuration File - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: redmine
 product: Redmine
 published: '2025-08-01'
 poc: Public

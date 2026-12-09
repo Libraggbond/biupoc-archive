@@ -3,6 +3,7 @@ title: Kentico CMS up to 9.0.50/10.0.47 CMS Administration Dashboard CMSInstall/
 cve: ''
 severity: 高危
 type: 直接请求（'强制浏览'）
+vendor: ''
 product: kentico_cms
 published: '2018-03-24'
 poc: Not yet public

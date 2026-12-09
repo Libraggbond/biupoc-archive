@@ -3,6 +3,7 @@ title: 'justfans-installer: JustFans Installation Page - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: JustFansInstaller
 published: '2025-08-01'
 poc: Public

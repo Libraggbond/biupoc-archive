@@ -3,6 +3,7 @@ title: 'cmdsv6-disable-sqli: 通天星存在disable SQL注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cmdsv6-disable
 published: '2025-08-01'
 poc: Public

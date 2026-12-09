@@ -3,6 +3,7 @@ title: WordPress Core 4.6 mail函数远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: wordpress
 product: WordPress
 published: '2016-12-31'
 poc: Not yet public

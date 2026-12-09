@@ -3,6 +3,7 @@ title: 'topsec-topapplb-auth-bypass: Topsec TopAppLB - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: 天融信
 product: Topsec TopAppLB
 published: '2025-08-01'
 poc: Public

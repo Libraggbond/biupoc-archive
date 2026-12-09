@@ -3,6 +3,7 @@ title: 'gradio-component-server-lfi: Gradio 3.47/3.50.2 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: gradio_project
 product: Gradio
 published: '2025-08-01'
 poc: Public

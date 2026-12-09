@@ -3,6 +3,7 @@ title: 'azure-nsg-create-update-unalerted: Azure Network Security Group Create/U
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: azure-nsg-create-update-unalerted
 published: '2025-08-01'
 poc: Public

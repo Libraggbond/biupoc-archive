@@ -3,6 +3,7 @@ title: 's3-bucket-policy-public-access: Public Access of S3 Buckets via Policy'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: s3 bucket policy
 published: '2025-08-01'
 poc: Public

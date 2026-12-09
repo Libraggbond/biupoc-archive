@@ -3,6 +3,7 @@ title: 浪潮ClusterEngineV4.1 sysFile 存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 浪潮
 product: Gin
 published: '2024-04-29'
 poc: Not yet public

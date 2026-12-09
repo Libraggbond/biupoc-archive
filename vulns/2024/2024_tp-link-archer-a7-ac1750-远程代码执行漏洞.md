@@ -3,6 +3,7 @@ title: TP-Link Archer A7 AC1750 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: tp-link
 product: TP-LinkArcherA7AC1750
 published: '2024-07-12'
 poc: Not yet public

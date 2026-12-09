@@ -3,6 +3,7 @@ title: HP 3COM/H3C Intelligent Management Center tftpserver opcode_table远程�
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: H3C Intelligent Management Center
 published: '2011-05-14'
 poc: Not yet public

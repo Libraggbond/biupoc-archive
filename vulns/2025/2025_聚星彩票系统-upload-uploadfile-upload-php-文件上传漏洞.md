@@ -3,6 +3,7 @@ title: 聚星彩票系统 /upload/uploadfile/upload.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 聚星彩票系统
 published: '2025-02-08'
 poc: Not yet public

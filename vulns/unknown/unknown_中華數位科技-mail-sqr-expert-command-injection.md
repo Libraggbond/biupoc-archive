@@ -3,6 +3,7 @@ title: 中華數位科技 Mail SQR Expert - Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中華數位科技Mail SQR Expert
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-sql-user-options: User Options Flag Enabled in Google Cloud SQL S
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: gcloud-sql-user-options
 published: '2025-08-01'
 poc: Public

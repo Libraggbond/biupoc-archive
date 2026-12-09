@@ -3,6 +3,7 @@ title: Vivotek摄像头远程栈溢出漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: ''
 published: '2026-10-30'
 poc: Not yet public

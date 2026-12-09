@@ -3,6 +3,7 @@ title: GeoServer GetMap XML外部实体注入漏洞
 cve: ''
 severity: 高危
 type: XML注入,任意文件读取,信息泄漏,SSRF
+vendor: geoserver
 product: GeoServer
 published: '2025-11-26'
 poc: Not yet public

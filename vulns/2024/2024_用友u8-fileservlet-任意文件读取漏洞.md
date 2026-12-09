@@ -3,6 +3,7 @@ title: 用友U8 FileServlet 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 用友
 product: 用友U8+
 published: '2024-04-11'
 poc: Not yet public

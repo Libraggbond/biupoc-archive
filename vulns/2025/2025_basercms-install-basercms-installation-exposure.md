@@ -3,6 +3,7 @@ title: 'basercms-install: baserCMS Installation - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: baserCMS
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 程曦資訊整合 文字客服 - Reflected XSS
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 程曦資訊整合 文字客服
 published: ''
 poc: Not yet public

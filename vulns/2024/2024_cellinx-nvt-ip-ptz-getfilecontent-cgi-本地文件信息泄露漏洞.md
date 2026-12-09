@@ -3,6 +3,7 @@ title: Cellinx NVT IP PTZ GetFileContent.cgi 本地文件信息泄露漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Cellinx NVT
 published: '2024-02-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'phpldapadmin-xss: PHP LDAP Admin < 1.2.5 - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: phpldapadmin_project
 product: phpldapadmin
 published: '2025-08-01'
 poc: Public

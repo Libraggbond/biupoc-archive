@@ -3,6 +3,7 @@ title: 企智通系列上网行为管理设备downTcpdumpFile.jsp-任意文件�
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: ''
 product: 企智通
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'nginxwebui-admin-bypass: NginxWebUI admin认证绕过（全版本通杀�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: nginxwebui
 published: '2025-08-01'
 poc: Public

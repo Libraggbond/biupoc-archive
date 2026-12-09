@@ -3,6 +3,7 @@ title: 'jeeplus-sys-user-validate-sqli: JeePlus低代码开发平台SQL注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: jeeplus
 product: JeePlus低代码开发平台
 published: '2025-08-01'
 poc: Public

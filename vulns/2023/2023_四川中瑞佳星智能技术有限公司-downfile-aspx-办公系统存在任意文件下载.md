@@ -3,6 +3,7 @@ title: 四川中瑞佳星智能技术有限公司 DownFile.aspx 办公系统存�
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: 四川中瑞佳星智能技术有限公司
 published: '2023-04-21'
 poc: Not yet public

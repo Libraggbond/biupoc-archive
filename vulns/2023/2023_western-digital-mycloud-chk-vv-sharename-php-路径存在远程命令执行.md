@@ -3,6 +3,7 @@ title: Western Digital MyCloud /chk_vv_sharename.php 路径存在远程命令执
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: Western Digital MyCloud
 published: '2023-03-27 17:41:07'
 poc: Not yet public

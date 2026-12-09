@@ -3,6 +3,7 @@ title: 用友 畅捷通T+ GetRecordAll 敏感信息泄露漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友 畅捷通T+
 published: '2025-10-11'
 poc: Not yet public

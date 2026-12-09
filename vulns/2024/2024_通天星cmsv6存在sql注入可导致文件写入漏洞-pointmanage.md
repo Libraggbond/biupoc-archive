@@ -3,6 +3,7 @@ title: 通天星CMSV6存在SQL注入可导致文件写入漏洞（pointManage）
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 通天星CMSV6
 published: '2024-06-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 蓝凌OA webservice 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: landray
 product: 蓝凌EKP
 published: '2024-08-13'
 poc: Not yet public

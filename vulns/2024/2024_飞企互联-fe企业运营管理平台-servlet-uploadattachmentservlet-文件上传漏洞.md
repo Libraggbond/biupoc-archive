@@ -3,6 +3,7 @@ title: 飞企互联-FE企业运营管理平台 /servlet/uploadAttachmentServlet 
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 飞企互联
 product: 飞企互联FE企业运营管理平台
 published: '2024-05-24'
 poc: Not yet public

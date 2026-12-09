@@ -3,6 +3,7 @@ title: 'qianxin-360tianqing-adminlogconf-disclosure: 360新天擎终端安全管
 cve: ''
 severity: 高危
 type: ''
+vendor: 奇安信
 product: 360天擎
 published: '2025-08-01'
 poc: Public

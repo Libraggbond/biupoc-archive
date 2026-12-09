@@ -3,6 +3,7 @@ title: SourceCodester Best Online News Portal 注入漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: SourceCodester
 published: '2025-05-19'
 poc: Not yet public

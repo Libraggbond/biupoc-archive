@@ -3,6 +3,7 @@ title: 友加畅捷管理系统 DataHandler.ashx XXE漏洞
 cve: ''
 severity: 高危
 type: XML 外部实体注入
+vendor: 友加畅捷
 product: 友加畅捷管理系统
 published: '2025-12-19'
 poc: Public

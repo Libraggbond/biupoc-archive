@@ -3,6 +3,7 @@ title: 'sofneta-mecdream-pacs-lfi: Softneta MedDream PACS Server Premium 6.7.1.1
 cve: ''
 severity: 高危
 type: ''
+vendor: softneta
 product: Softneta MedDream PACS Server Premium
 published: '2025-08-01'
 poc: Public

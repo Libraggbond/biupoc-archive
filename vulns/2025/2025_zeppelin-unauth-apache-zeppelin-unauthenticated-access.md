@@ -3,6 +3,7 @@ title: 'zeppelin-unauth: Apache Zeppelin - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache Zeppelin
 published: '2025-08-01'
 poc: Public

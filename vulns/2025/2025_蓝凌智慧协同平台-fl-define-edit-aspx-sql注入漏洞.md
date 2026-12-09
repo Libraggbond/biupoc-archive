@@ -3,6 +3,7 @@ title: 蓝凌智慧协同平台 fl_define_edit.aspx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 蓝凌
 product: 蓝凌智慧协同平台
 published: '2025-01-09'
 poc: Public

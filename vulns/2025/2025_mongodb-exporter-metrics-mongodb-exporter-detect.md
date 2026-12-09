@@ -3,6 +3,7 @@ title: 'mongodb-exporter-metrics: MongoDB Exporter - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: MongoDB Exporter
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'azure-appservice-client-cert-disabled: Azure App Service Client Certific
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: Azure App Service
 published: '2025-08-01'
 poc: Public

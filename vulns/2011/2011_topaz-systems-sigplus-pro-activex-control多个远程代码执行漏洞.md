@@ -3,6 +3,7 @@ title: Topaz Systems SigPlus Pro ActiveX Control多个远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: SigPlus Pro
 published: '2011-02-08'
 poc: Not yet public

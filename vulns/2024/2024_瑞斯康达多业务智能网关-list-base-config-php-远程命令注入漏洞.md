@@ -3,6 +3,7 @@ title: 瑞斯康达多业务智能网关 list_base_config.php 远程命令注入
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 瑞斯康达多业务智能网关
 published: '2024-08-02'
 poc: Not yet public

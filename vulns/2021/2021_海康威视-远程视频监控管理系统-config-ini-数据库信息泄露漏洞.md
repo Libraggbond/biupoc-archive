@@ -3,6 +3,7 @@ title: 海康威视 远程视频监控管理系统 /config.ini 数据库信息�
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 海康威视
 product: 海康威视
 published: '2021-05-26'
 poc: Not yet public

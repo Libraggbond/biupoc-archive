@@ -3,6 +3,7 @@ title: 'jinher-c6-getsqldata-sqli: 金和 OA C6-GetSqlData.aspx SQL注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA C6-GetSqlData.aspx
 published: '2025-08-01'
 poc: Public

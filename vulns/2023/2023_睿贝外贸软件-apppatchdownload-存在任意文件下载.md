@@ -3,6 +3,7 @@ title: 睿贝外贸软件 appPatchDownLoad 存在任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: 睿贝外贸软件appPatchDownLoad
 published: '2023-04-21'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'hp-ilo-serial-key-disclosure: HP iLO Serial Key - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: HP iLO
 published: '2025-08-01'
 poc: Public

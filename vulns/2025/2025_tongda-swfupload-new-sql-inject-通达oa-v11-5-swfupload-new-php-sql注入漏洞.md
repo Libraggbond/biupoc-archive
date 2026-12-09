@@ -3,6 +3,7 @@ title: 'tongda-swfupload-new-sql-inject: 通达OA v11.5 swfupload_new.php SQL注
 cve: ''
 severity: 高危
 type: ''
+vendor: 通达
 product: 通达OA
 published: '2025-08-01'
 poc: Public

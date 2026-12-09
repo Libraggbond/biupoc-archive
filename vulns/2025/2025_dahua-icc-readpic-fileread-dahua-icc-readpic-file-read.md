@@ -3,6 +3,7 @@ title: 'dahua-icc-readpic-fileread: Dahua Icc Readpic File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: 大华
 product: Dahua Icc Readpic File Read
 published: '2025-08-01'
 poc: Public

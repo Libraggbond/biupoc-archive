@@ -3,6 +3,7 @@ title: 华天动力OA HtEntranceService.do 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 鉴权绕过
+vendor: 华天动力
 product: 华天动力OA
 published: '2024-06-14'
 poc: Not yet public

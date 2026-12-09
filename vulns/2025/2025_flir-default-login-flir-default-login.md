@@ -3,6 +3,7 @@ title: 'flir-default-login: Flir Default Login'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Flir Default Login
 published: '2025-08-01'
 poc: Public

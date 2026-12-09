@@ -3,6 +3,7 @@ title: '1panel-loadfile-fileread: 1Panel loadfile 后台文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: fit2cloud
 product: 1Panel
 published: '2025-08-01'
 poc: Public

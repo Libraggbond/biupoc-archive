@@ -3,6 +3,7 @@ title: 'protractor-config: Protractor Configuration Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: protractor-config
 published: '2025-08-01'
 poc: Public

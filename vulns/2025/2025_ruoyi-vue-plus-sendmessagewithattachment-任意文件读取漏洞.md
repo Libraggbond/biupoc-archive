@@ -3,6 +3,7 @@ title: RuoYi-Vue-Plus sendMessageWithAttachment 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ruoyi
 product: Vue
 published: '2025-07-03 10:55:25'
 poc: Not yet public

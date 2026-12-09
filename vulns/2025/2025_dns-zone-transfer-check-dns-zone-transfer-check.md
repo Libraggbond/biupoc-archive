@@ -3,6 +3,7 @@ title: 'dns-zone-transfer-check: DNS Zone Transfer Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: dns-zone-transfer-check
 published: '2025-08-01'
 poc: Public

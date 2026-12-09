@@ -3,6 +3,7 @@ title: 用友网络 U8+CRM getsrvtemplate.php SQL注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: 用友
 product: 用友网络U8+CRM
 published: '2024-11-04'
 poc: Not yet public

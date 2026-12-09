@@ -3,6 +3,7 @@ title: 'xbackbone-installer: XBackBone Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: XBackBone Installer
 published: '2025-08-01'
 poc: Public

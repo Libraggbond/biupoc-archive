@@ -3,6 +3,7 @@ title: Trendnet家庭摄像头后台存在命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: Trendnet家庭摄像头
 published: '2021-08-05'
 poc: Not yet public

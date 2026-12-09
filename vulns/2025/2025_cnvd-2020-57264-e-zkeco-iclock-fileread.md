@@ -3,6 +3,7 @@ title: 'CNVD-2020-57264: e-zkeco-iclock-fileread'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: e-zkeco iclock
 published: '2025-08-01'
 poc: Public

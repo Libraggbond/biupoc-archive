@@ -3,6 +3,7 @@ title: WordPress plugin Grid Accordion Lite 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: wordpress
 product: WordPress
 published: '2025-01-13'
 poc: Not yet public

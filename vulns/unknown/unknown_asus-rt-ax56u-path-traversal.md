@@ -3,6 +3,7 @@ title: ASUS RT-AX56U - Path Traversal
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS RT-AX56U
 published: ''
 poc: Not yet public

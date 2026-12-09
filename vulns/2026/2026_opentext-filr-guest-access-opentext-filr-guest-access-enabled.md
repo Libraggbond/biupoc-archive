@@ -3,6 +3,7 @@ title: 'opentext-filr-guest-access: OpenText Filr - Guest Access Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: opentext
 product: OpenText Filr
 published: '2026-04-09'
 poc: Public

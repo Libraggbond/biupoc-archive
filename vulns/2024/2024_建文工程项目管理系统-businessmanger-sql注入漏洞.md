@@ -3,6 +3,7 @@ title: 建文工程项目管理系统 BusinessManger SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 建文工程项目管理系统BusinessManger
 published: '2024-07-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 深圳市易宇通科技有限公司kingtrans物流管理系统ClientInfo
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: kingtrans物流管理系统
 published: '2025-12-26'
 poc: Not yet public

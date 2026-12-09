@@ -3,6 +3,7 @@ title: 用友时空 KSOA servlet/imagefield 文件 sKeyvalue 参数 SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友时空
 published: '2023-08-10'
 poc: Not yet public

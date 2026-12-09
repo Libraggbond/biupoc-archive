@@ -3,6 +3,7 @@ title: DedeCMS article_template_rand.php 远程代码执行漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: dedecms
 product: DedeCMS
 published: '2024-07-26'
 poc: Not yet public

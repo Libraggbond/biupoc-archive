@@ -3,6 +3,7 @@ title: 'bentoml-open-redirect: BentoML v1.3.9 - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: bentoml
 product: BentoML
 published: '2026-08-18'
 poc: Public

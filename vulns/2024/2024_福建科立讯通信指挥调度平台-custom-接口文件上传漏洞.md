@@ -3,6 +3,7 @@ title: 福建科立讯通信指挥调度平台 custom 接口文件上传漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: 福建科立讯通信指挥调度平台
 published: '2024-08-03'
 poc: Not yet public

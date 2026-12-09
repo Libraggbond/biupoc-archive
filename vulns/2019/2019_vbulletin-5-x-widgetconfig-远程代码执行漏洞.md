@@ -3,6 +3,7 @@ title: vBulletin 5.x widgetConfig 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: vbulletin
 product: vBulletin
 published: '2019-09-25'
 poc: Not yet public

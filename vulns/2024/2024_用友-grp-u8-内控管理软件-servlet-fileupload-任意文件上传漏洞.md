@@ -3,6 +3,7 @@ title: 用友 GRP-U8 内控管理软件 /servlet/FileUpload 任意文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友GRP-U8
 published: '2024-06-05'
 poc: Not yet public

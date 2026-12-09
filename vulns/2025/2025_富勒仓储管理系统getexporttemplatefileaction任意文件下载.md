@@ -3,6 +3,7 @@ title: 富勒仓储管理系统getExportTemplateFileAction任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: ''
 product: 富勒仓储管理系统
 published: '2025-08-20'
 poc: Not yet public

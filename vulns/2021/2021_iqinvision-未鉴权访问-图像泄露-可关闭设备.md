@@ -3,6 +3,7 @@ title: IQinVision 未鉴权访问/图像泄露/可关闭设备
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: IQinVision
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress plugin Content Snippet Manager 跨站请求伪造漏洞
 cve: ''
 severity: 高危
 type: CSRF
+vendor: wordpress
 product: WordPress
 published: '2025-02-19'
 poc: Not yet public

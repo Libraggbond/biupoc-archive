@@ -3,6 +3,7 @@ title: WordPress plugin SIP Reviews Shortcode for WooCommerce SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: wordpress
 product: SIP Reviews Shortcode for WooCommerce
 published: '2024-11-03'
 poc: Not yet public

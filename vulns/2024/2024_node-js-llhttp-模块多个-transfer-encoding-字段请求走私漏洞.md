@@ -3,6 +3,7 @@ title: Node.js llhttp 模块多个 Transfer-Encoding 字段请求走私漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: nodejs
 product: Node.js
 published: '2024-07-18'
 poc: Not yet public

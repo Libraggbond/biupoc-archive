@@ -3,6 +3,7 @@ title: Drupal /jsonapi/user/user 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: drupal
 product: Drupal
 published: '2025-07-26'
 poc: Not yet public

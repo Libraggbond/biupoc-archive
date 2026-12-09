@@ -3,6 +3,7 @@ title: 帆软报表v9任意文件写入（绕过JSP不解析的情况，上传dl
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2024-08-12'
 poc: Not yet public

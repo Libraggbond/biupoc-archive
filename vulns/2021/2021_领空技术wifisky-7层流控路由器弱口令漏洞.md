@@ -3,6 +3,7 @@ title: 领空技术WIFISKY 7层流控路由器弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: WIFISKY
 published: '2021-12-02'
 poc: Not yet public

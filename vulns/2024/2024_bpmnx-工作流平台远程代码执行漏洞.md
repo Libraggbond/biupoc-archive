@@ -3,6 +3,7 @@ title: BPMNX-工作流平台远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: BPMNX工作流平台
 published: '2024-12-13'
 poc: Not yet public

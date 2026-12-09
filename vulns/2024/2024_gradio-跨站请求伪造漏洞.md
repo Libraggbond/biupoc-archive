@@ -3,6 +3,7 @@ title: Gradio 跨站请求伪造漏洞
 cve: ''
 severity: 中危
 type: CSRF
+vendor: gradio
 product: Gradio
 published: '2024-03-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友 U8 Cloud ServiceDispatcher 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 用友
 product: 用友U8
 published: '2023-09-22'
 poc: Not yet public

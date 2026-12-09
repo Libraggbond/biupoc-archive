@@ -3,6 +3,7 @@ title: 畅捷通T+ Upload.aspx 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 畅捷通T+
 published: '2022-08-30'
 poc: Not yet public

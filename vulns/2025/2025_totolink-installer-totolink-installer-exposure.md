@@ -3,6 +3,7 @@ title: 'totolink-installer: TOTOLINK Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: totolink
 product: totolinkinstaller
 published: '2025-08-01'
 poc: Public

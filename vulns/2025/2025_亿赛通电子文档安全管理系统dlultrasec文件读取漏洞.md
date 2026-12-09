@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统dlUltrasec文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2025-09-01'
 poc: Public

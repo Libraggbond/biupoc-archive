@@ -3,6 +3,7 @@ title: 'vault-unsealed-unauth: HashiCorp Vault API - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: HashiCorp Vault API
 published: '2025-08-01'
 poc: Not yet public

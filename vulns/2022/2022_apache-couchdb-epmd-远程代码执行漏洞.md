@@ -3,6 +3,7 @@ title: Apache CouchDB epmd 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: apache
 product: Apache CouchDB
 published: '2022-05-05'
 poc: Not yet public

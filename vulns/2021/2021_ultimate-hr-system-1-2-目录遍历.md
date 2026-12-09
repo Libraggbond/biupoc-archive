@@ -3,6 +3,7 @@ title: Ultimate HR System 1.2-目录遍历
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: Ultimate HR System
 published: '2021-01-19'
 poc: Not yet public

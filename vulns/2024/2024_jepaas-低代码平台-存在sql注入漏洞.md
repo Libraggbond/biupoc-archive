@@ -3,6 +3,7 @@ title: JEPaaS 低代码平台 存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: JEPaas低代码平台
 published: '2024-05-29'
 poc: Not yet public

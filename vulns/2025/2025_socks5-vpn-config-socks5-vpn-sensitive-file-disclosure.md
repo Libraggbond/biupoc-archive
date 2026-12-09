@@ -3,6 +3,7 @@ title: 'socks5-vpn-config: Socks5 VPN - Sensitive File Disclosure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: socks5 vpn
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'pmb-xss: PMB v7.4.1 - Cross Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: sigb
 product: PMB v7.4.1
 published: '2025-08-01'
 poc: Public

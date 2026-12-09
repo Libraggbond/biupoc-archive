@@ -3,6 +3,7 @@ title: Alibaba AnyProxy fetchBody 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 阿里云
 product: AnyProxy
 published: '2021-11-03'
 poc: Not yet public

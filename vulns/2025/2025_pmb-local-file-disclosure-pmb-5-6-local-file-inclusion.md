@@ -3,6 +3,7 @@ title: 'pmb-local-file-disclosure: PMB 5.6 - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PMB 5.6
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'elgg-installer: Elgg - Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: elgg
 product: elgg installer
 published: '2025-08-01'
 poc: Public

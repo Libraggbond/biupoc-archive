@@ -3,6 +3,7 @@ title: Grafana 需授权 SQL注入漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: grafana
 product: Grafana
 published: '2024-10-23'
 poc: Not yet public

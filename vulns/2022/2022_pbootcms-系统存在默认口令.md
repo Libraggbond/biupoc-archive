@@ -3,6 +3,7 @@ title: PbootCMS 系统存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: pbootcms
 product: PbootCMS
 published: '2022-05-13'
 poc: Not yet public

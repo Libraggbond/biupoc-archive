@@ -3,6 +3,7 @@ title: 'fastly-storemapper-csp-bypass: Content-Security-Policy Bypass - Fastly S
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Fastly StoreMapper
 published: '2025-08-01'
 poc: Public

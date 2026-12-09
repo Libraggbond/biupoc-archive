@@ -3,6 +3,7 @@ title: 宏景HCM人力资源信息管理系统 ShowStuffInfo 存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 宏景
 product: 宏景HCM人力资源信息管理系统
 published: '2025-12-04'
 poc: Not yet public

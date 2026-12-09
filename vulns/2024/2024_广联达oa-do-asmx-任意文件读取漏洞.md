@@ -3,6 +3,7 @@ title: 广联达OA do.asmx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 广联达
 product: 广联达OA
 published: '2024-09-24'
 poc: Not yet public

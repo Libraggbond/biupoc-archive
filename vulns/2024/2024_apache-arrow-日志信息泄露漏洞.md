@@ -3,6 +3,7 @@ title: Apache Arrow 日志信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: apache
 product: Apache Arrow
 published: '2024-07-25'
 poc: Not yet public

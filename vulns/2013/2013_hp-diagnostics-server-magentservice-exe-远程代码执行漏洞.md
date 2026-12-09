@@ -3,6 +3,7 @@ title: HP Diagnostics Server ‘magentservice.exe’远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 缓冲区溢出
+vendor: ''
 product: HP Diagnostics Server
 published: '2013-01-26'
 poc: Not yet public

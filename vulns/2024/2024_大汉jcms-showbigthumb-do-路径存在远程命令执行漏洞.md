@@ -3,6 +3,7 @@ title: 大汉JCMS /showBigThumb.do 路径存在远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: 大汉JCMS
 published: '2024-04-23 17:20:01'
 poc: Not yet public

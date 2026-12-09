@@ -3,6 +3,7 @@ title: 泛微Eoffice uploadify.php文件任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 泛微
 product: 泛微Eoffice
 published: '2021-03-31'
 poc: Not yet public

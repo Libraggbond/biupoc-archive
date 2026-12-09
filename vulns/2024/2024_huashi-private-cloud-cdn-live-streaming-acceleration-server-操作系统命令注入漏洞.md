@@ -3,6 +3,7 @@ title: Huashi Private Cloud CDN Live Streaming Acceleration Server 操作系统�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: CDN
 published: '2024-05-27'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'chameleon-oob: Chameleon - Out of Band Template Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: chameleon-oob
 published: '2025-08-01'
 poc: Public

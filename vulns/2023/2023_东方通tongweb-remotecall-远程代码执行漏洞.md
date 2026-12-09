@@ -3,6 +3,7 @@ title: 东方通TongWeb remotecall 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: 东方通
 product: TongWeb
 published: '2023-08-16'
 poc: Not yet public

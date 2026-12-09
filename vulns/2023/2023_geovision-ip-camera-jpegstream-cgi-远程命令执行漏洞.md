@@ -3,6 +3,7 @@ title: Geovision IP Camera /JpegStream.cgi 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: GeoVision IP Camera
 published: '2023-09-06 14:07:40'
 poc: Not yet public

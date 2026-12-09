@@ -3,6 +3,7 @@ title: 关于NC系统的xml注入漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2026-11-06'
 poc: Not yet public

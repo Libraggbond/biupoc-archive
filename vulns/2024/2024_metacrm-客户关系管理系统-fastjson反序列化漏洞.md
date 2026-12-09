@@ -3,6 +3,7 @@ title: MetaCRM 客户关系管理系统 fastjson反序列化漏洞
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: MetaCRM
 published: '2024-05-30'
 poc: Not yet public

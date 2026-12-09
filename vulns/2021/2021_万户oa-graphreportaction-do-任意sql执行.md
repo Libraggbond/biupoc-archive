@@ -3,6 +3,7 @@ title: 万户oa GraphReportAction.do-任意sql执行
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户oa
 published: '2021-01-19'
 poc: Not yet public

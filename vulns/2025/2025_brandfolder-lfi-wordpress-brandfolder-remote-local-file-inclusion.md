@@ -3,6 +3,7 @@ title: 'brandfolder-lfi: Wordpress Brandfolder - Remote/Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: Wordpress Brandfolder
 published: '2025-08-01'
 poc: Public

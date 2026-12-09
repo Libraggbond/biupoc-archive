@@ -3,6 +3,7 @@ title: Liferay Portal 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: liferay
 product: Liferay Portal
 published: '2023-05-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 电信网关 /bak_manager/upload_channels.php 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: ''
 product: 电信
 published: '2024-11-21'
 poc: Not yet public

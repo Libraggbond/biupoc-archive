@@ -3,6 +3,7 @@ title: 'wp-social-warfare-rce: Social Warfare <= 3.5.2 - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: warfareplugins
 product: Social Warfare
 published: '2025-08-01'
 poc: Public

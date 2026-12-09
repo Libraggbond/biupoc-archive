@@ -3,6 +3,7 @@ title: MM-Wiki /page/display 文件信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: MM-Wiki
 published: '2023-11-30'
 poc: Not yet public

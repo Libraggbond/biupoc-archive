@@ -3,6 +3,7 @@ title: 'nginx-auto-installer: NginX Auto Installer Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: nginx
 product: nginx auto installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'nfs-daemon-service: NFS Service Daemon Should Be Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: nfs daemon service
 published: '2025-08-01'
 poc: Public

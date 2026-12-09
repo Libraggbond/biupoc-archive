@@ -3,6 +3,7 @@ title: 富通天下外贸ERP UploadEmailAttr任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 富通天下外贸ERP
 published: '2023-10-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 易思智能物流无人值守系统 /api/PhoneLogin/login SQL 注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 易思智能物流无人值守系统
 published: '2024-11-08'
 poc: Not yet public

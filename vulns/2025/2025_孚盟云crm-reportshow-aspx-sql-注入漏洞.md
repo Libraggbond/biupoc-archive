@@ -3,6 +3,7 @@ title: 孚盟云CRM ReportShow.aspx SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2025-10-17'
 poc: Public

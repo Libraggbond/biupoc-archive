@@ -3,6 +3,7 @@ title: 'ht-deployment: .htdeployment - Files Tree Cache File'
 cve: ''
 severity: 中危
 type: ''
+vendor: dg
 product: ht deployment
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'yonyou-nc-portalsesInittoolservice-disclosure: 用友 portalsesInittools
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: yonyou nc portalsesInittoolservice
 published: '2025-08-01'
 poc: Public

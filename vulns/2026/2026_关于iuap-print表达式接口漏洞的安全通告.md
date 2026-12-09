@@ -3,6 +3,7 @@ title: 关于iuap-print表达式接口漏洞的安全通告
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: iuap-print
 published: '2026-09-14'
 poc: Not yet public

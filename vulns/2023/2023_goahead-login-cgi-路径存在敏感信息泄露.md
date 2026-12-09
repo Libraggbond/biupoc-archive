@@ -3,6 +3,7 @@ title: GoAhead /login.cgi 路径存在敏感信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: Go Ahead
 published: '2023-03-23'
 poc: Not yet public

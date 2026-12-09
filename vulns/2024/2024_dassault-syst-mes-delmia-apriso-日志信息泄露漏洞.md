@@ -3,6 +3,7 @@ title: Dassault Systèmes DELMIA Apriso 日志信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: DELMIA Apriso
 published: '2024-02-02'
 poc: Not yet public

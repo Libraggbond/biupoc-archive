@@ -3,6 +3,7 @@ title: KLog Server后台命令注入
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: klogserver
 product: KLog Server
 published: '2021-12-07'
 poc: Not yet public

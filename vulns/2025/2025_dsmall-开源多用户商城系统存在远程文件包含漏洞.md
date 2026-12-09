@@ -3,6 +3,7 @@ title: DSMall 开源多用户商城系统存在远程文件包含漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: DSMall
 published: '2025-01-23'
 poc: Not yet public

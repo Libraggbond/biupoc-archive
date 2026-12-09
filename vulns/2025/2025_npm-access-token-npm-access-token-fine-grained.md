@@ -3,6 +3,7 @@ title: 'npm-access-token: NPM Access Token (fine-grained)'
 cve: ''
 severity: 高危
 type: ''
+vendor: npmjs
 product: npm
 published: '2025-08-01'
 poc: Public

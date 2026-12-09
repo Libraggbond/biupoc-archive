@@ -3,6 +3,7 @@ title: 天擎终端安全管理系统 getsimilarlist status SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 天擎终端安全管理系统
 published: '2023-10-12'
 poc: Not yet public

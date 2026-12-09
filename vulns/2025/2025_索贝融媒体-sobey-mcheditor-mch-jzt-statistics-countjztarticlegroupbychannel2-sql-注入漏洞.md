@@ -3,6 +3,7 @@ title: 索贝融媒体 /sobey-mchEditor/mch/Jzt/statistics/countJztArticleGroupB
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 索贝
 product: 索贝融媒体
 published: '2025-10-10'
 poc: Public

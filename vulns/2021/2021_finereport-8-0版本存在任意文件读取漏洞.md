@@ -3,6 +3,7 @@ title: FineReport 8.0版本存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2021-04-28'
 poc: Not yet public

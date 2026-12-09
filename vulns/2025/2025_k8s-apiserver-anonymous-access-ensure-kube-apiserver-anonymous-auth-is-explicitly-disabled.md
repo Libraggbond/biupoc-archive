@@ -3,6 +3,7 @@ title: 'k8s-apiserver-anonymous-access: Ensure kube-apiserver --anonymous-auth i
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: k8s apiserver
 published: '2025-08-01'
 poc: Public

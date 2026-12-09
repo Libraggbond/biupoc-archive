@@ -3,6 +3,7 @@ title: Vite safe_module存在远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: ''
 product: ''
 published: '2026-12-01'
 poc: Not yet public

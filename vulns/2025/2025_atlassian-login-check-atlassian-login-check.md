@@ -3,6 +3,7 @@ title: 'atlassian-login-check: Atlassian Login Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: Atlassian Login Check
 published: '2025-08-01'
 poc: Public

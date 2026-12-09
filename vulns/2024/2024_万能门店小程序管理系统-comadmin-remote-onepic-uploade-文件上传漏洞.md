@@ -3,6 +3,7 @@ title: 万能门店小程序管理系统 /comadmin/Remote/onepic_uploade 文件�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 万能门店小程序管理系统
 published: '2024-11-29'
 poc: Not yet public

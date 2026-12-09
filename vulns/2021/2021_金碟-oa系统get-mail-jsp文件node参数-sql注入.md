@@ -3,6 +3,7 @@ title: 金碟-OA系统get_mail.jsp文件node参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 金碟OA系统
 published: '2021-01-19'
 poc: Not yet public

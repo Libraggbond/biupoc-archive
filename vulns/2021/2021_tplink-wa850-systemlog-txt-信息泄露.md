@@ -3,6 +3,7 @@ title: TPLINK WA850 systemlog.txt-信息泄露
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: tp-link
 product: TPLINK WA850
 published: '2021-01-19'
 poc: Not yet public

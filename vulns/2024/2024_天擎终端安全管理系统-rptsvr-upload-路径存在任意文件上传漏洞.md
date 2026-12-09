@@ -3,6 +3,7 @@ title: 天擎终端安全管理系统 /rptsvr/upload 路径存在任意文件上
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 天擎终端安全管理系统
 published: '2024-02-20'
 poc: Not yet public

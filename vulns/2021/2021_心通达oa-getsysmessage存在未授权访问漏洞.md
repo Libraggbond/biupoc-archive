@@ -3,6 +3,7 @@ title: 心通达OA getSysMessage存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: 通达
 product: 通达OA
 published: '2021-12-07'
 poc: Not yet public

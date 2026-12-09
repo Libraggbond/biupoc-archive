@@ -3,6 +3,7 @@ title: Mozilla Firefox/Thunderbird/SeaMonkey nsCSSValue::Array索引整数溢出
 cve: ''
 severity: 严重
 type: 整数溢出
+vendor: ''
 product: Mozilla Firefox
 published: '2010-07-31'
 poc: Not yet public

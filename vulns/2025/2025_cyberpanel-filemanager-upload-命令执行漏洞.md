@@ -3,6 +3,7 @@ title: CyberPanel /filemanager/upload 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行
+vendor: cyberpanel
 product: CyberPanel
 published: '2025-07-29'
 poc: Not yet public

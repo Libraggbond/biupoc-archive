@@ -3,6 +3,7 @@ title: Hikvision Intercom Broadcasting System 操作系统命令注入漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: 海康威视
 product: Hikvision Intercom Broadcasting System
 published: '2023-12-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'password-never-expires: Password Expiry Setting Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: password never expires
 published: '2025-08-01'
 poc: Public

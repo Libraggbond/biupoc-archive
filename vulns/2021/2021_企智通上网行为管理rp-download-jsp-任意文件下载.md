@@ -3,6 +3,7 @@ title: 企智通上网行为管理rp_download.jsp-任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: 企智通上网行为管理
 published: '2021-01-19'
 poc: Not yet public

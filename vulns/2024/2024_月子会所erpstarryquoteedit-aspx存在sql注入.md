@@ -3,6 +3,7 @@ title: 月子会所ERPStarryQuoteEdit.aspx存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 月子会所ERP
 published: '2024-04-07'
 poc: Public

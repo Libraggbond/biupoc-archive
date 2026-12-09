@@ -3,6 +3,7 @@ title: 万户OA GeneralWeb 接口存在XML实体注入漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: 万户
 product: 万户OA
 published: '2023-10-07'
 poc: Not yet public

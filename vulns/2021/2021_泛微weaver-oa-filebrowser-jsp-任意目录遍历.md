@@ -3,6 +3,7 @@ title: 泛微weaver_oa filebrowser.jsp-任意目录遍历
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: 泛微
 product: 泛微weaver_oa
 published: '2021-01-19'
 poc: Not yet public

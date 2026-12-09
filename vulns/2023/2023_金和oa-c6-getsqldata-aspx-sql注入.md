@@ -3,6 +3,7 @@ title: 金和OA_C6-GetSqlData.aspx-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 金和
 product: 金和OA
 published: '2023-07-18'
 poc: Not yet public

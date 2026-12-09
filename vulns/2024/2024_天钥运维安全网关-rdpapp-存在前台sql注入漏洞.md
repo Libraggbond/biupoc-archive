@@ -3,6 +3,7 @@ title: 天钥运维安全网关 rdpapp 存在前台sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 天钥运维安全网关rdpapp
 published: '2024-04-29'
 poc: Not yet public

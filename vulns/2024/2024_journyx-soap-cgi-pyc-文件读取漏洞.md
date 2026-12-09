@@ -3,6 +3,7 @@ title: Journyx soap_cgi.pyc 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2024
+vendor: journyx
 product: Journyx
 published: '2024-08-09'
 poc: Not yet public

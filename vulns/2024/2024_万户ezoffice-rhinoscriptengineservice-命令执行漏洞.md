@@ -3,6 +3,7 @@ title: 万户ezOffice RhinoScriptEngineService 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 万户
 product: ezOffice
 published: '2024-02-26'
 poc: Not yet public

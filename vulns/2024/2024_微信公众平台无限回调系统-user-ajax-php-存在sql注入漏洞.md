@@ -3,6 +3,7 @@ title: 微信公众平台无限回调系统 /user/ajax.php 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 微信公众平台
 published: '2024-07-12'
 poc: Not yet public

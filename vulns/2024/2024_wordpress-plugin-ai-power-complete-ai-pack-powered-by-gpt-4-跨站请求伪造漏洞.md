@@ -3,6 +3,7 @@ title: 'WordPress Plugin AI Power: Complete AI Pack – Powered by GPT-4 跨站�
 cve: ''
 severity: 中危
 type: CSRF
+vendor: wordpress
 product: WordPress
 published: '2024-03-19'
 poc: Not yet public

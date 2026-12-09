@@ -3,6 +3,7 @@ title: 'prototype-pollution-check: Prototype Pollution Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: prototype
 published: '2025-08-01'
 poc: Public

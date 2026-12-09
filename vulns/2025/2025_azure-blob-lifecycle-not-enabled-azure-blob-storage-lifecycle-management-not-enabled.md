@@ -3,6 +3,7 @@ title: 'azure-blob-lifecycle-not-enabled: Azure Blob Storage Lifecycle Managemen
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure blob
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 湖南建研工程质量检测系统 InstrumentUsageRecordExport 任意�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 湖南建研工程质量检测系统
 published: '2024-05-08'
 poc: Not yet public

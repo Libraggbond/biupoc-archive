@@ -3,6 +3,7 @@ title: ff4j framework 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: ''
 product: ff4j framework
 published: '2022-12-10'
 poc: Not yet public

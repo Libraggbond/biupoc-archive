@@ -3,6 +3,7 @@ title: Atlassian Questions For Confluence 硬编码凭据漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: atlassian
 product: Atlassian Questions For Confluence
 published: '2024-02-22'
 poc: Not yet public

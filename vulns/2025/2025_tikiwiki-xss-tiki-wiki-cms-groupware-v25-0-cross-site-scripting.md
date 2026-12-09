@@ -3,6 +3,7 @@ title: 'tikiwiki-xss: Tiki Wiki CMS Groupware v25.0 - Cross Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: tiki
 product: tikiwiki
 published: '2025-08-01'
 poc: Public

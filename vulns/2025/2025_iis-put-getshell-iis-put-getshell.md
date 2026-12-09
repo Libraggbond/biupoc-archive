@@ -3,6 +3,7 @@ title: 'iis-put-getshell: IIS Put Getshell'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: IIS
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友NC psnImage SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 用友
 product: 用友NC
 published: '2024-08-17'
 poc: Not yet public

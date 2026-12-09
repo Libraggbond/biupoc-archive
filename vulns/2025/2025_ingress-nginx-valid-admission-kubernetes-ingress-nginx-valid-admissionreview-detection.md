@@ -3,6 +3,7 @@ title: 'ingress-nginx-valid-admission: Kubernetes Ingress-Nginx Valid AdmissionR
 cve: ''
 severity: ''
 type: ''
+vendor: nginx
 product: ingress-nginx
 published: '2025-08-01'
 poc: Public

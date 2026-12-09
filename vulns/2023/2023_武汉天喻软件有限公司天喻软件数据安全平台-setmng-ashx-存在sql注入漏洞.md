@@ -3,6 +3,7 @@ title: 武汉天喻软件有限公司天喻软件数据安全平台 Setmng.ashx 
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 天喻软件数据安全平台
 published: '2023-11-15'
 poc: Not yet public

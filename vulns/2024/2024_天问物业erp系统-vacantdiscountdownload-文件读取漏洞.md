@@ -3,6 +3,7 @@ title: 天问物业ERP系统 VacantDiscountDownLoad 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,HW-2024
+vendor: 天问
 product: 天问物业ERP系统
 published: '2024-08-08'
 poc: Not yet public

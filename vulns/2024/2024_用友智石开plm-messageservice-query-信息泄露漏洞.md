@@ -3,6 +3,7 @@ title: 用友智石开PLM MessageService/query 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 用友
 product: 用友智石开PLM
 published: '2024-05-28'
 poc: Not yet public

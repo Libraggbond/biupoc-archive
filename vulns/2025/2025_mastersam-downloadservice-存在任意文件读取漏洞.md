@@ -3,6 +3,7 @@ title: MasterSAM downloadService 存在任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: MasterSAM
 published: '2025-01-06'
 poc: Not yet public

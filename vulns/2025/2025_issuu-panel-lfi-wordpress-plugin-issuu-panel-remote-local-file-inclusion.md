@@ -3,6 +3,7 @@ title: 'issuu-panel-lfi: Wordpress Plugin Issuu Panel Remote/Local File Inclusio
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: Issuu Panel
 published: '2025-08-01'
 poc: Public

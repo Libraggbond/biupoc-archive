@@ -3,6 +3,7 @@ title: 索贝融媒体 /sobey-mchEditor/count/getCountByCode SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 索贝
 product: 索贝融媒体
 published: '2025-11-03'
 poc: Not yet public

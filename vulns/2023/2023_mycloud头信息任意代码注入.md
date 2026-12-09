@@ -3,6 +3,7 @@ title: MyCloud头信息任意代码注入
 cve: ''
 severity: 严重
 type: 命令注入
+vendor: ''
 product: MyCloud
 published: '2023-04-06'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: ruoyi-vue-pro 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ruoyi
 product: Vue
 published: '2025-03-26'
 poc: Not yet public

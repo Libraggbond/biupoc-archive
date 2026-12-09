@@ -3,6 +3,7 @@ title: Juniper Networks Junos OS SRX 信息泄露漏洞
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: ''
 product: Juniper Networks Junos OS SRX
 published: '2025-01-11'
 poc: Not yet public

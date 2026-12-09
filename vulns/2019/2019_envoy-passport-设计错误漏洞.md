@@ -3,6 +3,7 @@ title: Envoy Passport 设计错误漏洞
 cve: ''
 severity: 高危
 type: 身份凭据保护不当
+vendor: ''
 product: passport
 published: '2019-03-22'
 poc: Not yet public

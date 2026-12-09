@@ -3,6 +3,7 @@ title: 中识云平台 sys_user_list 接口存在信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: 中识云平台
 published: '2024-08-09'
 poc: Not yet public

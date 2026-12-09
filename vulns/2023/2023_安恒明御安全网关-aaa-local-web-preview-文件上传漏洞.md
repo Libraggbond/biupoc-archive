@@ -3,6 +3,7 @@ title: 安恒明御安全网关 aaa_local_web_preview 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 安恒
 product: 安恒明御安全网关
 published: '2023-08-10'
 poc: Not yet public

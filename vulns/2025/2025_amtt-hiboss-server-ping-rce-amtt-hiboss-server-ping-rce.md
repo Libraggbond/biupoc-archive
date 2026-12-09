@@ -3,6 +3,7 @@ title: 'amtt-hiboss-server-ping-rce: Amtt hiboss Server Ping RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: amtt-hiboss-server-ping-rce
 published: '2025-09-01'
 poc: Not yet public

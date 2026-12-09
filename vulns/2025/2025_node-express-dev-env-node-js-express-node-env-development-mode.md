@@ -3,6 +3,7 @@ title: 'node-express-dev-env: Node.js Express NODE_ENV Development Mode'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: node express dev env
 published: '2025-08-01'
 poc: Public

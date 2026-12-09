@@ -3,6 +3,7 @@ title: 金蝶Apusic应用服务器监控管理平台中间件-配置文件读取
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: 金蝶
 product: 金蝶天燕Apusic应用服务器
 published: '2021-01-19'
 poc: Not yet public

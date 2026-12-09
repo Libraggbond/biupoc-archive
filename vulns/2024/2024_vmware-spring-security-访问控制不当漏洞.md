@@ -3,6 +3,7 @@ title: Vmware Spring Security 访问控制不当漏洞
 cve: ''
 severity: 严重
 type: ''
+vendor: vmware
 product: Vmware Spring Security
 published: '2024-10-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'zqnb-educationcloud-exposure: ZhongQing Education Cloud Platform - Infor
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ZhongQing Education Cloud Platform
 published: '2026-04-09'
 poc: Public

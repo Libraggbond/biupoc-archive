@@ -3,6 +3,7 @@ title: 'wanhuoa-officeserverservlet-file-upload: Wanhu OA OfficeServerServlet - 
 cve: ''
 severity: 高危
 type: ''
+vendor: 万户
 product: Wanhu OA OfficeServerServlet
 published: '2025-08-01'
 poc: Public

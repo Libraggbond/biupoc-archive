@@ -3,6 +3,7 @@ title: HAProxy Set-Cookie2 Header Handling 拒绝服务漏洞
 cve: ''
 severity: 中危
 type: Dos
+vendor: ''
 product: HAProxy
 published: '2024-02-22'
 poc: Not yet public

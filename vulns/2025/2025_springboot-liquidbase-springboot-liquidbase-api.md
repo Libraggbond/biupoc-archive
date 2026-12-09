@@ -3,6 +3,7 @@ title: 'springboot-liquidbase: Springboot Liquidbase API'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot liquidbase
 published: '2025-08-01'
 poc: Public

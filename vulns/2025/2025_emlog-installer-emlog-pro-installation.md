@@ -3,6 +3,7 @@ title: 'emlog-installer: Emlog Pro - Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: emlog
 published: '2025-08-01'
 poc: Public

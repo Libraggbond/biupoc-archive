@@ -3,6 +3,7 @@ title: 新开普智慧校园系统 service.action 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行,文件上传
+vendor: ''
 product: 新开普智慧校园系统
 published: '2023-08-15'
 poc: Not yet public

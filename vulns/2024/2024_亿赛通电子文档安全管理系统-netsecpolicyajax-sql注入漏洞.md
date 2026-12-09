@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 NetSecPolicyAjax SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-05-16'
 poc: Public

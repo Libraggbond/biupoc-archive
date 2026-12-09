@@ -3,6 +3,7 @@ title: 贝尔金路由器 /proxy.cgi 路径存在SSRF漏洞
 cve: ''
 severity: 中危
 type: SSRF
+vendor: ''
 product: 贝尔金路由器
 published: '2023-03-08'
 poc: Not yet public

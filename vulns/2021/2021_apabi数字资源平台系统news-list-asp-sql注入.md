@@ -3,6 +3,7 @@ title: apabi数字资源平台系统news_list.asp-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: apabi数字资源平台系统news_list
 published: '2021-01-19'
 poc: Not yet public

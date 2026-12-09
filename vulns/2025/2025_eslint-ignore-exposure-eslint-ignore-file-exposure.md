@@ -3,6 +3,7 @@ title: 'eslint-ignore-exposure: Eslint Ignore File Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: eslint
 published: '2025-12-12'
 poc: Public

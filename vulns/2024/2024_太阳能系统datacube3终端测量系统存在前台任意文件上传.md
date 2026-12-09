@@ -3,6 +3,7 @@ title: 太阳能系统DataCube3终端测量系统存在前台任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: DataCube3终端测量系统
 published: '2024-03-20'
 poc: Not yet public

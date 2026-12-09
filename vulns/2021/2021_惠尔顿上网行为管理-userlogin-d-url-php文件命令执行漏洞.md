@@ -3,6 +3,7 @@ title: 惠尔顿上网行为管理 userlogin_d_url.php文件命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 惠尔顿上网行为管理
 published: '2021-04-28'
 poc: Not yet public

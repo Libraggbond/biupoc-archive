@@ -3,6 +3,7 @@ title: 'wordfence-waf-logs-disclosure: WordPress Wordfence - WAF Logs and Data D
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: Wordfence WordPress
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress 插件 Formidable PRO2PDF SQL注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: Formidable PRO2PDF
 published: '2024-02-07'
 poc: Not yet public

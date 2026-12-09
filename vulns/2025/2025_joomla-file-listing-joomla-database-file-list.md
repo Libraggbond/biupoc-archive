@@ -3,6 +3,7 @@ title: 'joomla-file-listing: Joomla! Database File List'
 cve: ''
 severity: 中危
 type: ''
+vendor: joomla
 product: Joomla Database File List
 published: '2025-08-01'
 poc: Public

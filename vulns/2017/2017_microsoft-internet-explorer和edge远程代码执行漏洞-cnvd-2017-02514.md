@@ -3,6 +3,7 @@ title: Microsoft Internet Explorer和Edge远程代码执行漏洞（CNVD-2017-02
 cve: ''
 severity: 高危
 type: 类型转换不正确
+vendor: microsoft
 product: Microsoft Internet Explorer和Edge
 published: '2017-02-26'
 poc: Not yet public

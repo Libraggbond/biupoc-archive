@@ -3,6 +3,7 @@ title: Apache Tomcat CGIServlet远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: apache
 product: Apache Tomcat
 published: '2019-04-15'
 poc: Not yet public

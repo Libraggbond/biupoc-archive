@@ -3,6 +3,7 @@ title: 北京中控科技发展有限公司iClock数据服务器后台任意命�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: ''
 product: iClock
 published: '2021-08-31'
 poc: Not yet public

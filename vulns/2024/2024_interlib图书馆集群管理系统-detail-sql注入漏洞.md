@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统 detail SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Interlib图书馆 集群 管理系统
 published: '2024-11-13'
 poc: Not yet public

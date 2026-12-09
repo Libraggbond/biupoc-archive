@@ -3,6 +3,7 @@ title: 'ecology-springframework-directory-traversal: Ecology Springframework - L
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ecology Springframework
 published: '2025-08-01'
 poc: Public

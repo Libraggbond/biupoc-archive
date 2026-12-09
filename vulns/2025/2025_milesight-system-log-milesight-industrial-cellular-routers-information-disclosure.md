@@ -3,6 +3,7 @@ title: 'milesight-system-log: Milesight Industrial Cellular Routers - Informatio
 cve: ''
 severity: 高危
 type: ''
+vendor: milesight
 product: Milesight
 published: '2025-08-01'
 poc: Public

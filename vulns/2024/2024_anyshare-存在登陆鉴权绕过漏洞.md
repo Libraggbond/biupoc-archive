@@ -3,6 +3,7 @@ title: AnyShare 存在登陆鉴权绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: AnyShare
 published: '2024-04-23'
 poc: Not yet public

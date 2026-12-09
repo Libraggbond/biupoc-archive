@@ -3,6 +3,7 @@ title: 'alertmanager-unauth: Alertmanager 未授权访问'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: alertmanager
 published: '2025-09-01'
 poc: Not yet public

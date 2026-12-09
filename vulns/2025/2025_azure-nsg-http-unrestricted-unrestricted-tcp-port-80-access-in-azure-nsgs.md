@@ -3,6 +3,7 @@ title: 'azure-nsg-http-unrestricted: Unrestricted TCP Port 80 Access in Azure NS
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure NSG HTTP Unrestricted
 published: '2025-08-01'
 poc: Public

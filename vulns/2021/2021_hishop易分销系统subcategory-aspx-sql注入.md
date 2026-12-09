@@ -3,6 +3,7 @@ title: HiShop易分销系统SubCategory.aspx-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SHOP++
 published: '2021-01-19'
 poc: Not yet public

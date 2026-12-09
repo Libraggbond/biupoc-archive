@@ -3,6 +3,7 @@ title: Homebridge Config UI X /api/auth/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: ''
 product: Homebridge Config UI X
 published: '2026-04-10'
 poc: Not yet public

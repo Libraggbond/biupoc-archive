@@ -3,6 +3,7 @@ title: Kubeflow Dashboard /api/workgroup/env-info 未授权访问漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Kubeflow Dashboard
 published: '2026-05-29'
 poc: Not yet public

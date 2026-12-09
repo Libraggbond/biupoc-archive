@@ -3,6 +3,7 @@ title: 知识吾爱纯净版小程序系统 /app/zm/leibiao SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 知识吾爱纯净版小程序系统
 published: '2024-11-15'
 poc: Not yet public

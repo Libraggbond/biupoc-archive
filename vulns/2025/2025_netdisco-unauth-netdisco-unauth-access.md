@@ -3,6 +3,7 @@ title: 'netdisco-unauth: Netdisco - Unauth Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Netdisco
 published: '2025-08-01'
 poc: Public

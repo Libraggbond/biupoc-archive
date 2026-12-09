@@ -3,6 +3,7 @@ title: 'seeyon-oa-fastjson-rce: Seeyon OA Fastjson Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: Seeyon OA Fastjson
 published: '2025-08-01'
 poc: Public

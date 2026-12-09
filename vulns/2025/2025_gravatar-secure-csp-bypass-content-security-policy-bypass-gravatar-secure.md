@@ -3,6 +3,7 @@ title: 'gravatar-secure-csp-bypass: Content-Security-Policy Bypass - Gravatar Se
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Gravatar Secure
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 关于NC Cloud系统的mob接口tenantId参数sql注入漏洞的安全通
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC Cloud
 published: '2024-12-31'
 poc: Not yet public

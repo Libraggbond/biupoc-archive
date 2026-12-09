@@ -3,6 +3,7 @@ title: 帆软 FineReport /webroot/decision/view/duchamp/reuse/item 代码执行�
 cve: ''
 severity: 严重
 type: 代码执行,热点
+vendor: 帆软
 product: ''
 published: '2026-11-25'
 poc: Not yet public

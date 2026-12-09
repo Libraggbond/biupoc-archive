@@ -3,6 +3,7 @@ title: 'saizhuge-login-sqli: 赛诸葛数字化智能中台系统 login SQL注�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: saizhuge
 published: '2025-08-01'
 poc: Public

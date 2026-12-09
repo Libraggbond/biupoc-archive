@@ -3,6 +3,7 @@ title: ASUS 路由器 - Stack-based Buffer Overflow
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS路由器
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: HIKVISION iVMS /eps/triggerSnapshot/download.action 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 海康威视
 product: HIKVISION iVMS
 published: '2025-03-14'
 poc: Not yet public

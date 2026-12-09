@@ -3,6 +3,7 @@ title: 'openshift-log4j-rce: OpenShift - Remote Code Execution (Apache Log4j)'
 cve: ''
 severity: 高危
 type: ''
+vendor: redhat
 product: OpenShift
 published: '2025-08-01'
 poc: Public

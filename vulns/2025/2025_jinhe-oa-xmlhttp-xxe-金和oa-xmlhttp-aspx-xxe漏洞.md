@@ -3,6 +3,7 @@ title: 'jinhe-oa-xmlhttp-xxe: 金和OA-XmlHttp.aspx-XXE漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 金和
 product: 金和OA
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Oracle Weblogic远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: oracle
 product: Oracle
 published: '2018-10-17'
 poc: Not yet public

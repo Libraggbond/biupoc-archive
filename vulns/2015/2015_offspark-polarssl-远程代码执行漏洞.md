@@ -3,6 +3,7 @@ title: Offspark PolarSSL 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: ssl
 published: '2015-01-28'
 poc: Not yet public

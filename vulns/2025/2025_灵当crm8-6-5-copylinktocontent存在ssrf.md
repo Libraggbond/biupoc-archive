@@ -3,6 +3,7 @@ title: 灵当CRM8.6.5 copyLinkToContent存在SSRF
 cve: ''
 severity: 高危
 type: SSRF
+vendor: 灵当
 product: 灵当CRM
 published: '2025-06-11'
 poc: Not yet public

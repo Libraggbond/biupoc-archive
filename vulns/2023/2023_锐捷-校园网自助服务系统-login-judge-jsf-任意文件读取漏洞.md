@@ -3,6 +3,7 @@ title: 锐捷-校园网自助服务系统 login_judge.jsf 任意文件读取漏�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: 锐捷
 product: 校园网自助服务系统
 published: '2023-10-06'
 poc: Not yet public

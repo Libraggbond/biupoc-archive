@@ -3,6 +3,7 @@ title: GeoServer 存在默认口令登录
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: geoserver
 product: GeoServer
 published: '2022-01-19'
 poc: Not yet public

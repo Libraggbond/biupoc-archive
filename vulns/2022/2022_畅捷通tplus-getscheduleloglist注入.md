@@ -3,6 +3,7 @@ title: 畅捷通TPlus GetScheduleLogList注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 畅捷通T+
 published: '2022-04-13'
 poc: Not yet public

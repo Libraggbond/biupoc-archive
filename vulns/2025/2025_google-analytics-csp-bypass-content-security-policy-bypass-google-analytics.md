@@ -3,6 +3,7 @@ title: 'google-analytics-csp-bypass: Content-Security-Policy Bypass - Google Ana
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: google-analytics
 published: '2025-08-01'
 poc: Public

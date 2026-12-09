@@ -3,6 +3,7 @@ title: 'gcloud-ssl-policy-insecure-ciphers: Insecure SSL Cipher Suites in GCP Lo
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: GCP Load Balancers
 published: '2025-08-01'
 poc: Public

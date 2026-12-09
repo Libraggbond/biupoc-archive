@@ -3,6 +3,7 @@ title: 'seatreg-redirect: WordPress Plugin ‘SeatReg’ - Open Redirect'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Plugin SeatReg
 published: '2025-08-01'
 poc: Public

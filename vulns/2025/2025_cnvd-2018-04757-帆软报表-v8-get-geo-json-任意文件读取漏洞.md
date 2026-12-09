@@ -3,6 +3,7 @@ title: 'CNVD-2018-04757: 帆软报表 V8 get_geo_json 任意文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2025-08-01'
 poc: Public

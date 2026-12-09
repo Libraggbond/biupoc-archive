@@ -3,6 +3,7 @@ title: 用友u8 cloud 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 用友
 product: 用友U8+
 published: '2022-09-27'
 poc: Not yet public

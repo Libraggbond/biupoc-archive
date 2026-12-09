@@ -3,6 +3,7 @@ title: 'consul-rexec-rce: Consul rexec RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Consul rexec
 published: '2025-08-01'
 poc: Public

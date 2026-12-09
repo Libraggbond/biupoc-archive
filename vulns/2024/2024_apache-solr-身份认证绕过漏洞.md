@@ -3,6 +3,7 @@ title: Apache Solr 身份认证绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: apache
 product: Apache Solr
 published: '2024-10-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: TOTOLINK EX200 /cgi-bin/cstecgi.cgi NTPSyncWithHost 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: totolink
 product: TOTOLINK EX200
 published: '2026-04-24'
 poc: Not yet public

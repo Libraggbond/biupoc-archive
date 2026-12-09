@@ -3,6 +3,7 @@ title: 鴻名企業｜BPMFlowWebkit - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 鴻名企業BPMFlowWebkit
 published: ''
 poc: Not yet public

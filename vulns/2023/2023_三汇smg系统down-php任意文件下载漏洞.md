@@ -3,6 +3,7 @@ title: 三汇SMG系统down.php任意文件下载漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 三汇SMG
 published: '2023-10-07'
 poc: Not yet public

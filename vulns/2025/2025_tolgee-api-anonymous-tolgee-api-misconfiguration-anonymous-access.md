@@ -3,6 +3,7 @@ title: 'tolgee-api-anonymous: Tolgee API - Misconfiguration Anonymous Access'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Tolgee API
 published: '2025-08-01'
 poc: Public

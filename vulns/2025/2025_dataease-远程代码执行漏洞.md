@@ -3,6 +3,7 @@ title: DataEase 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: dataease
 product: DataEase
 published: '2025-06-05'
 poc: Not yet public

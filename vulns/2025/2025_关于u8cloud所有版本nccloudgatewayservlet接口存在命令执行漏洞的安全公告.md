@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本NCCloudGatewayServlet接口存在命令执行漏
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: ''
 published: '2025-09-24'
 poc: Not yet public

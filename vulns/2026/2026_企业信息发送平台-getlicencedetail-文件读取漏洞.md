@@ -3,6 +3,7 @@ title: 企业信息发送平台 /getLicenceDetail 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取,目录遍历
+vendor: ''
 product: 企业信息发送平台
 published: '2026-07-20'
 poc: Not yet public

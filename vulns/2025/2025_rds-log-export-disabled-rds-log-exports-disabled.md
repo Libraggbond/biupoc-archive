@@ -3,6 +3,7 @@ title: 'rds-log-export-disabled: RDS Log Exports - Disabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: RDS Log Exports
 published: '2025-08-01'
 poc: Public

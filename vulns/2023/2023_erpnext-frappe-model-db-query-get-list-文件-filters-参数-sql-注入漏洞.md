@@ -3,6 +3,7 @@ title: ERPNext frappe.model.db_query.get_list 文件 filters 参数 SQL 注入�
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: frappe
 product: ERPNext
 published: '2023-10-12'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 关于U8cloud系统API接口uapbd.refdef.query存在SQL注入漏洞的安
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud系统
 published: '2024-08-08'
 poc: Not yet public

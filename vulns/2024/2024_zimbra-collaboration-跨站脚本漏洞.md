@@ -3,6 +3,7 @@ title: Zimbra Collaboration 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: zimbra
 product: Zimbra
 published: '2024-05-23'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: LVS精益价值管理系统 gridid 存在SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: LVS
 published: '2024-05-21'
 poc: Not yet public

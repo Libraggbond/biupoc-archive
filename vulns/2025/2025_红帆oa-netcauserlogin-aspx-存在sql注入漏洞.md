@@ -3,6 +3,7 @@ title: 红帆OA NetCAUserLogin.aspx 存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 红帆
 product: 红帆OA
 published: '2025-07-29'
 poc: Public

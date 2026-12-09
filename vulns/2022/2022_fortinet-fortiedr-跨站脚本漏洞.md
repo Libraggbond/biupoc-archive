@@ -3,6 +3,7 @@ title: Fortinet FortiEDR 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: fortinet
 product: Fortinet FortiEDR
 published: '2022-07-19'
 poc: Not yet public

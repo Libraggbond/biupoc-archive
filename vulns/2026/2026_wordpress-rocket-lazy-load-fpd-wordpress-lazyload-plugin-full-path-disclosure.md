@@ -3,6 +3,7 @@ title: 'wordpress-rocket-lazy-load-fpd: WordPress LazyLoad Plugin - Full Path Di
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Rocket Lazy Load
 published: '2026-02-03'
 poc: Public

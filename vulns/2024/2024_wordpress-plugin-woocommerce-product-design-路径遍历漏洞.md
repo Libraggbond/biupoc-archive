@@ -3,6 +3,7 @@ title: WordPress plugin Woocommerce Product Design 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: wordpress
 product: WordPress
 published: '2024-11-01'
 poc: Not yet public

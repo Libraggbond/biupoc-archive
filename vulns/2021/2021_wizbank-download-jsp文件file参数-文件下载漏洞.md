@@ -3,6 +3,7 @@ title: wizbank download.jsp文件file参数-文件下载漏洞
 cve: ''
 severity: 低危
 type: 任意文件下载
+vendor: ''
 product: wizbank
 published: '2021-01-19'
 poc: Not yet public

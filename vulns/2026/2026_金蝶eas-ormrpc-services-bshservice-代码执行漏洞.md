@@ -3,6 +3,7 @@ title: 金蝶EAS /ormrpc/services/BSHService 代码执行漏洞
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: 金蝶
 product: 金蝶EAS
 published: '2026-07-24'
 poc: Not yet public

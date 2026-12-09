@@ -3,6 +3,7 @@ title: 'redpanda-console: Redpanda Console - Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Redpanda Console
 published: '2025-08-01'
 poc: Public

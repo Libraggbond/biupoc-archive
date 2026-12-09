@@ -3,6 +3,7 @@ title: 'livenvr-channeltree-fileread: LiveNVR流媒体服务软件接口存在�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: LiveNVR流媒体服务软件
 published: '2025-08-01'
 poc: Public

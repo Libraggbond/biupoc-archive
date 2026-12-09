@@ -3,6 +3,7 @@ title: Room Alert 管理页面默认口令
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: Room Alert
 published: '2024-02-27'
 poc: Not yet public

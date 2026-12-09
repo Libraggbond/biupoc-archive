@@ -3,6 +3,7 @@ title: 'crocus-service-do-fileread: 锐明技术Crocus系统存在任意文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 锐明技术Crocus系统
 published: '2025-08-01'
 poc: Public

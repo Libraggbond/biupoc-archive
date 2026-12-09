@@ -195,8 +195,8 @@
 | 2025-10-17 | CVE-2016-15043 | [（CVE-2016-15043）WP Mobile Detector插件任意文件上传漏洞](CVE-2016-15043_cve-2016-15043-wp-mobile-detector插件任意文件上传漏洞.md) | 高危 | 任意上传 | wp_mobile_detector | — |
 | 2026-01-08 | CVE-2016-15043 | [CVE-2016-15043: WP Mobile Detector <= 3.5 - Unrestricted File Upload](CVE-2016-15043_wp-mobile-detector-3-5-unrestricted-file-upload.md) | 高危 | - | WP Mobile Detector | ✅ |
 | 2026-01-16 | CVE-2016-15041 | [CVE-2016-15041: MainWP Dashboard <= 3.1.2 - Stored Cross-Site Scripting](CVE-2016-15041_mainwp-dashboard-3-1-2-stored-cross-site-scripting.md) | 高危 | - | MainWP Dashboard | ✅ |
-| 2026-11-16 | CVE-2016-5734 | [CVE-2016-5734: phpMyAdmin 4.0.x/4.4.x/4.6.x - Authenticated Remote Code Execution](CVE-2016-5734_phpmyadmin-4-0-x-4-4-x-4-6-x-authenticated-remote-code-execution.md) | 高危 | - | - | ✅ |
-| 2026-11-16 | CVE-2016-8870 | [CVE-2016-8870: Joomla! - Authentication Bypass](CVE-2016-8870_joomla-authentication-bypass.md) | 高危 | - | - | ✅ |
-| 2026-11-29 | CVE-2016-2388 | [CVE-2016-2388: SAP NetWeaver - Information Disclosure](CVE-2016-2388_sap-netweaver-information-disclosure.md) | 中危 | - | - | ✅ |
-| 2026-11-29 | CVE-2016-3976 | [CVE-2016-3976: SAP NetWeaver AS Java (CrashFileDownloadServlet) - Directory Traversal](CVE-2016-3976_sap-netweaver-as-java-crashfiledownloadservlet-directory-traversal.md) | 高危 | - | - | ✅ |
+| 2026-11-16 | CVE-2016-5734 | [CVE-2016-5734: phpMyAdmin 4.0.x/4.4.x/4.6.x - Authenticated Remote Code Execution](CVE-2016-5734_phpmyadmin-4-0-x-4-4-x-4-6-x-authenticated-remote-code-execution.md) | 高危 | - | phpmyadmin | ✅ |
+| 2026-11-16 | CVE-2016-8870 | [CVE-2016-8870: Joomla! - Authentication Bypass](CVE-2016-8870_joomla-authentication-bypass.md) | 高危 | - | joomla\! | ✅ |
+| 2026-11-29 | CVE-2016-2388 | [CVE-2016-2388: SAP NetWeaver - Information Disclosure](CVE-2016-2388_sap-netweaver-information-disclosure.md) | 中危 | - | netweaver_application_server_java | ✅ |
+| 2026-11-29 | CVE-2016-3976 | [CVE-2016-3976: SAP NetWeaver AS Java (CrashFileDownloadServlet) - Directory Traversal](CVE-2016-3976_sap-netweaver-as-java-crashfiledownloadservlet-directory-traversal.md) | 高危 | - | netweaver_application_server_java | ✅ |
 | 2026-11-29 | CVE-2016-8869 | [CVE-2016-8869: Joomla! 3.4.4-3.6.3 - Account Creation / Privilege Escalation](CVE-2016-8869_joomla-3-4-4-3-6-3-account-creation-privilege-escalation.md) | 高危 | - | - | ✅ |

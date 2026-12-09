@@ -3,6 +3,7 @@ title: TeleEye 摄像头弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: TeleEye
 published: '2024-12-25'
 poc: Not yet public

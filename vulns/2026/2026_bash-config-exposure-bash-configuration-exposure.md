@@ -3,6 +3,7 @@ title: 'bash-config-exposure: Bash Configuration - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: bash config exposure
 published: '2026-01-08'
 poc: Public

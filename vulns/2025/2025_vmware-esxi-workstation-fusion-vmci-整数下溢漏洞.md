@@ -3,6 +3,7 @@ title: VMware ESXi、Workstation、Fusion VMCI 整数下溢漏洞
 cve: ''
 severity: 严重
 type: 整数溢出
+vendor: vmware
 product: VMware ESXi、Workstation、Fusion
 published: '2025-07-17 11:38:54'
 poc: Not yet public

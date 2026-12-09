@@ -3,6 +3,7 @@ title: Supermap iServer 存在文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: SuperMap iServer
 published: '2024-08-07'
 poc: Not yet public

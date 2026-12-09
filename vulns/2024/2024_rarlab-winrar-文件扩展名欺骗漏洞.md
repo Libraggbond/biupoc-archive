@@ -3,6 +3,7 @@ title: RARLAB WinRAR 文件扩展名欺骗漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: ''
 product: RARLAB WinRAR
 published: '2024-04-18'
 poc: Not yet public

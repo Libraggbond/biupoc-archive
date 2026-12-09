@@ -3,6 +3,7 @@ title: Selea Targa IP OCR-ANPR 相机未经身份验证的任意文件读取
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: Selea Targa
 published: '2021-10-09'
 poc: Not yet public

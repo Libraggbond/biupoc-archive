@@ -3,6 +3,7 @@ title: Coremail 邮件系统任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: Coremail
 published: '2021-04-30'
 poc: Not yet public

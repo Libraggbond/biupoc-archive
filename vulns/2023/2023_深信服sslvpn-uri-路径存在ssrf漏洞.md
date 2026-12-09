@@ -3,6 +3,7 @@ title: 深信服SSLVPN URI 路径存在SSRF漏洞
 cve: ''
 severity: 严重
 type: SSRF
+vendor: 深信服
 product: ssl
 published: '2023-05-11'
 poc: Not yet public

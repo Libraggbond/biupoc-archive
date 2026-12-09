@@ -3,6 +3,7 @@ title: 灵当CRM uploadfile 任意文件写入漏洞
 cve: ''
 severity: 严重
 type: 文件写入
+vendor: 灵当
 product: 灵当CRM
 published: '2024-08-21'
 poc: Not yet public

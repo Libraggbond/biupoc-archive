@@ -3,6 +3,7 @@ title: 雲端數位科技 MinMax CMS - Hidden Functionality
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 雲端數位科技MinMax CMS
 published: ''
 poc: Not yet public

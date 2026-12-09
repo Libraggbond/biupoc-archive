@@ -3,6 +3,7 @@ title: 'jianwen-desktop-ashx-sqli: 建文工程管理系统desktop.ashx存在SQL
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 建文desktop
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 禅道项目管理系统 /zahost-create.html 路径存在命令注入漏�
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 禅道
 product: 禅道项目管理系统
 published: '2023-08-18'
 poc: Not yet public

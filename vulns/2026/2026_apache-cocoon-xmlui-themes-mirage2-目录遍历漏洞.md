@@ -3,6 +3,7 @@ title: Apache Cocoon /xmlui/themes/Mirage2 目录遍历漏洞
 cve: ''
 severity: 中危
 type: 目录遍历
+vendor: apache
 product: ''
 published: '2026-09-29'
 poc: Public

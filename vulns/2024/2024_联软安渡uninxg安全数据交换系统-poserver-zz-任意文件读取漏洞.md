@@ -3,6 +3,7 @@ title: 联软安渡UniNXG安全数据交换系统 poserver.zz 任意文件读取
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 联软安渡UniNXG安全数据交换系统
 published: '2024-05-23'
 poc: Public

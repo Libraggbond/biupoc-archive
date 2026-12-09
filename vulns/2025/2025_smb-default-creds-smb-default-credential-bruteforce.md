@@ -3,6 +3,7 @@ title: 'smb-default-creds: SMB Default Credential - Bruteforce'
 cve: ''
 severity: 高危
 type: ''
+vendor: dionaea
 product: SMB Default Creds
 published: '2025-08-01'
 poc: Public

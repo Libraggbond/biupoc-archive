@@ -3,6 +3,7 @@ title: 'jd-api-csp-bypass: Content-Security-Policy Bypass - JD API'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: jd-api
 published: '2025-08-01'
 poc: Public

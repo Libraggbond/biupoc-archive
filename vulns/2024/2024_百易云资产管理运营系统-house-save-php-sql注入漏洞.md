@@ -3,6 +3,7 @@ title: 百易云资产管理运营系统 house.save.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 百易
 product: 百易云资产管理运营系统
 published: '2024-09-12'
 poc: Not yet public

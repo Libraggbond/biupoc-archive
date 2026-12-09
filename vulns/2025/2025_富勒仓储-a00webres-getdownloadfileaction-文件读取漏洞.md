@@ -3,6 +3,7 @@ title: 富勒仓储 /a00webres/getDownloadFileAction 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 富勒仓储
 published: '2025-11-28'
 poc: Not yet public

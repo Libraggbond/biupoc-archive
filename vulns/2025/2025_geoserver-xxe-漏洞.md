@@ -3,6 +3,7 @@ title: GeoServer XXE 漏洞
 cve: ''
 severity: 高危
 type: XXE
+vendor: geoserver
 product: GeoServer
 published: '2025-06-12 18:54:19'
 poc: Not yet public

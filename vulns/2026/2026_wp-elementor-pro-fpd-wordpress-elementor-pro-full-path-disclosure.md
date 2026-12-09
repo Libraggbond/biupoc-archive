@@ -3,6 +3,7 @@ title: 'wp-elementor-pro-fpd: WordPress Elementor Pro - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Elementor Pro
 published: '2026-01-16'
 poc: Public

@@ -3,6 +3,7 @@ title: 锐明技术 Crocus系统 HardwareConfig.do SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: crocus
 published: '2026-01-15'
 poc: Not yet public

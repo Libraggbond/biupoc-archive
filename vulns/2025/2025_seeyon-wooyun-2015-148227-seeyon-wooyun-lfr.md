@@ -3,6 +3,7 @@ title: 'seeyon-wooyun-2015-148227: Seeyon WooYun LFR'
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: Seeyon WooYun
 published: '2025-09-01'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: TIBCO Spotfire Analytics Platform for AWS Marketplace和TIBCO Spotfire Se
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: spotfire_analytics_platform_for_aws
 published: '2019-12-18'
 poc: Not yet public

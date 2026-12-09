@@ -3,6 +3,7 @@ title: 'nagiosxi-default-login: Nagios XI Default Admin Login - Detect'
 cve: ''
 severity: 高危
 type: ''
+vendor: nagios
 product: nagiosxi-default-login
 published: '2025-08-01'
 poc: Public

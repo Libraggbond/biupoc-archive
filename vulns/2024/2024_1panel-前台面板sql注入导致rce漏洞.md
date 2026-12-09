@@ -3,6 +3,7 @@ title: 1Panel 前台面板SQL注入导致RCE漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Panel
 published: '2024-07-19'
 poc: Not yet public

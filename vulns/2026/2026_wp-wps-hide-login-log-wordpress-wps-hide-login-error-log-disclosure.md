@@ -3,6 +3,7 @@ title: 'wp-wps-hide-login-log: WordPress WPS Hide Login - Error Log Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: wpserveur
 product: WordPress WPS Hide Login
 published: '2026-01-08'
 poc: Public

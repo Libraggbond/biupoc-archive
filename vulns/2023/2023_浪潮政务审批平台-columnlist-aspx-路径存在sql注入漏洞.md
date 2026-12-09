@@ -3,6 +3,7 @@ title: 浪潮政务审批平台 /ColumnList.aspx 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 浪潮
 product: 浪潮政务审批平台
 published: '2023-03-13'
 poc: Not yet public

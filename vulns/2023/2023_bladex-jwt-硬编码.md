@@ -3,6 +3,7 @@ title: BladeX jwt 硬编码
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: BladeX
 published: '2023-08-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: PostgreSQL 需授权 权限管理不当漏洞 可导致远程代码执行
 cve: ''
 severity: 高危
 type: ''
+vendor: postgresql
 product: PostgreSQL
 published: '2024-11-15'
 poc: Not yet public

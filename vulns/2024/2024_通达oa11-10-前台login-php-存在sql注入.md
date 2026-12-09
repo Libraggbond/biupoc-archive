@@ -3,6 +3,7 @@ title: 通达oa11.10 前台login.php 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2024-07-18'
 poc: Not yet public

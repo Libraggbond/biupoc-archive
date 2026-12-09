@@ -3,6 +3,7 @@ title: ThinkSNS v4 Debug参数-信息泄露
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: ThinkSNS+
 published: '2021-01-19'
 poc: Not yet public

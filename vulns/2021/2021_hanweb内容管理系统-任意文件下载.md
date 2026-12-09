@@ -3,6 +3,7 @@ title: hanweb内容管理系统-任意文件下载
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: ''
 product: hanweb内容管理系统
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Quicksilver Forums本地文件包含和任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: Quicksilver Forums
 published: '2009-08-25'
 poc: Not yet public

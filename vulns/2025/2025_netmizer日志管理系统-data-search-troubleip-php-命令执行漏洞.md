@@ -3,6 +3,7 @@ title: NetMizer日志管理系统 /data/search/troubleip.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: NetMizer
 published: '2025-07-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 锐捷EG350 cli.php 后台远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷EG350
 published: '2021-04-09'
 poc: Not yet public

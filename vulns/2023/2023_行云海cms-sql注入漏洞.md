@@ -3,6 +3,7 @@ title: 行云海CMS SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 行云海CMS
 published: '2023-12-06'
 poc: Not yet public

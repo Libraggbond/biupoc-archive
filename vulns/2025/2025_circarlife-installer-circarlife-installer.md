@@ -3,6 +3,7 @@ title: 'circarlife-installer: CirCarLife - Installer'
 cve: ''
 severity: 高危
 type: ''
+vendor: circontrol
 product: CirCarLife
 published: '2025-08-01'
 poc: Public

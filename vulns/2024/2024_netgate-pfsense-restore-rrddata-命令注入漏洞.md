@@ -3,6 +3,7 @@ title: Netgate pfSense restore_rrddata 命令注入漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: pfSense
 published: '2024-02-07'
 poc: Not yet public

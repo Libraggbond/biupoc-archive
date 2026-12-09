@@ -3,6 +3,7 @@ title: WaYOS维盟交换机集中管理平台存在默认口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: WaYOS
 published: '2021-12-17'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'codeigniter-env: Codeigniter - .env File Discovery'
 cve: ''
 severity: 高危
 type: ''
+vendor: codeigniter
 product: codeigniter
 published: '2025-08-01'
 poc: Public

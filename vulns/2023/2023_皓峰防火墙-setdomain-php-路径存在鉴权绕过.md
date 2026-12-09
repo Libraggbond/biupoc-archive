@@ -3,6 +3,7 @@ title: 皓峰防火墙 /setdomain.php 路径存在鉴权绕过
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: 皓峰
 published: '2023-03-21'
 poc: Not yet public

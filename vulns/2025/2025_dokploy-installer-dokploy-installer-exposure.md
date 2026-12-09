@@ -3,6 +3,7 @@ title: 'dokploy-installer: Dokploy Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: dokploy-installer
 published: '2025-08-01'
 poc: Public

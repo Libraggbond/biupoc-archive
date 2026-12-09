@@ -3,6 +3,7 @@ title: EnterpriseDT CompleteFTP Server HttpFile任意文件删除漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: FTP
 published: '2024-02-07'
 poc: Not yet public

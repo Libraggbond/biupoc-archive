@@ -3,6 +3,7 @@ title: 'nginx-module-vts-xss: Nginx Virtual Host Traffic Status Module - Cross-S
 cve: ''
 severity: 高危
 type: ''
+vendor: nginx
 product: nginx-module-vts-xss
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 同鑫T9eHR信息化管理系统 GetFlowDropDownListItems SQL 注入漏�
 cve: ''
 severity: 高危
 type: SQL注入,HW-2024
+vendor: ''
 product: 同鑫T9eHR信息化管理系统
 published: '2024-08-28'
 poc: Not yet public

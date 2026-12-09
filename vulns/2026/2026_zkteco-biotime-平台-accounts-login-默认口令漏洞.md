@@ -3,6 +3,7 @@ title: ZKTeco BioTime 平台 /accounts/login 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: zkteco
 product: ZKTeco BioTime
 published: '2026-08-07'
 poc: Not yet public

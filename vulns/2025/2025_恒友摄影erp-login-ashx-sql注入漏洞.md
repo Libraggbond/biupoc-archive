@@ -3,6 +3,7 @@ title: 恒友摄影ERP login.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 恒友摄影ERP
 published: '2025-12-15'
 poc: Not yet public

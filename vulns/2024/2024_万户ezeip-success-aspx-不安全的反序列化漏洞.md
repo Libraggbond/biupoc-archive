@@ -3,6 +3,7 @@ title: 万户ezEIP success.aspx 不安全的反序列化漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 万户
 product: 万usezeip
 published: '2024-06-06'
 poc: Not yet public

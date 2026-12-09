@@ -3,6 +3,7 @@ title: 杭州九麒科技-BigAnt即时通讯系统 /home/login/loginByToken 权�
 cve: ''
 severity: 严重
 type: 权限绕过
+vendor: ''
 product: BigAnt即时通讯系统
 published: '2026-02-25'
 poc: Public

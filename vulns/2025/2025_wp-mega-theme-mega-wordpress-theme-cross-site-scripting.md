@@ -3,6 +3,7 @@ title: 'wp-mega-theme: Mega Wordpress Theme - Cross site scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: wp mega theme
 published: '2025-08-01'
 poc: Public

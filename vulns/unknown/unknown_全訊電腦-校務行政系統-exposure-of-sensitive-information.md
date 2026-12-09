@@ -3,6 +3,7 @@ title: 全訊電腦 校務行政系統 - Exposure of Sensitive Information
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 全訊電腦 校務行政系統
 published: ''
 poc: Not yet public

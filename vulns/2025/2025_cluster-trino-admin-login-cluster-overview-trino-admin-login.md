@@ -3,6 +3,7 @@ title: 'cluster-trino-admin-login: Cluster Overview Trino - Admin Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Cluster Overview Trino
 published: '2025-12-02'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress Shield Security Plugin Activity Log 存储型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress
 published: '2024-02-07'
 poc: Not yet public

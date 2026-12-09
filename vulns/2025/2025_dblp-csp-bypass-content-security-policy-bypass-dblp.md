@@ -3,6 +3,7 @@ title: 'dblp-csp-bypass: Content-Security-Policy Bypass - DBLP'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: dblp
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'sangfor-sysuser-conf: Sangfor Application sys_user.conf Account Password
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: sangfor-sysuser-conf
 published: '2025-08-01'
 poc: Public

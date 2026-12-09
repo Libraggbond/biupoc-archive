@@ -3,6 +3,7 @@ title: 'netman-default-login: Riello UPS NetMan 204 Network Card - Default Login
 cve: ''
 severity: 高危
 type: ''
+vendor: riello-ups
 product: Riello UPS NetMan 204 Network Card
 published: '2025-08-01'
 poc: Public

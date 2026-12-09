@@ -3,6 +3,7 @@ title: 金和OA EpassInitTakenSnInva接口存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: 金和
 product: ''
 published: '2026-08-05'
 poc: Not yet public

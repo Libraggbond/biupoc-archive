@@ -3,6 +3,7 @@ title: 'CNVD-2020-68596: WeiPHP 5.0 - Path Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: WeiPHP 5.0
 published: '2025-08-01'
 poc: Not yet public

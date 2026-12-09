@@ -3,6 +3,7 @@ title: Supershell登录绕过漏洞
 cve: ''
 severity: 严重
 type: 不安全的配置
+vendor: ''
 product: Supershell
 published: '2023-09-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'terraformrc-credentials-exposure: Terraform CLI Configuration - Credenti
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ''
 published: '2026-10-08'
 poc: Public

@@ -3,6 +3,7 @@ title: 'rancher-incomplete-setup: Rancher - Incomplete Setup Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: suse
 product: Rancher
 published: '2026-01-24'
 poc: Public

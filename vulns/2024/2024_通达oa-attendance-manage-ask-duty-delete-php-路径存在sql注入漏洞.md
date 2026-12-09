@@ -3,6 +3,7 @@ title: 通达OA /attendance/manage/ask_duty/delete.php 路径存在SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 通达
 product: 通达OA
 published: '2024-02-08'
 poc: Not yet public

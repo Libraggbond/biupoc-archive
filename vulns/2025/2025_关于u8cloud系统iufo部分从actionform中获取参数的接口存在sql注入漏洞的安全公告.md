@@ -3,6 +3,7 @@ title: 关于U8cloud系统IUFO部分从ActionForm中获取参数的接口存在S
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud
 published: '2025-03-05'
 poc: Not yet public

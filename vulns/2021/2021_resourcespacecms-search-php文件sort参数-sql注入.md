@@ -3,6 +3,7 @@ title: ResourceSpaceCMS search.php文件sort参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: ResourceSpaceCMS
 published: '2021-01-19'
 poc: Not yet public

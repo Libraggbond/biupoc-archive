@@ -3,6 +3,7 @@ title: 'file-disable-empty-password: Disable SSH Empty Password'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: file-disable-empty-password
 published: '2025-08-01'
 poc: Public

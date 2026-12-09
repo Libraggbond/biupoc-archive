@@ -3,6 +3,7 @@ title: Siemens Simatic WinCC和PCS 7 SCADA系统硬编码密码权限许可和�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Siemens Simatic WinCC PCS 7 SCADA系统
 published: '2010-07-22'
 poc: Not yet public

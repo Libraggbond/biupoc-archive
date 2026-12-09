@@ -3,6 +3,7 @@ title: 金和OA CustomerImport.aspx 存在XML注入漏洞
 cve: ''
 severity: 高危
 type: XML注入
+vendor: 金和
 product: 金和OA
 published: '2025-12-09'
 poc: Not yet public

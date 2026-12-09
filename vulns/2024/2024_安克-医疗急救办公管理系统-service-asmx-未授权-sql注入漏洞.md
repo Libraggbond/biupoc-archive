@@ -3,6 +3,7 @@ title: 安克 医疗急救办公管理系统 Service.asmx 未授权 SQL注入漏
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 安克医疗急救办公管理系统
 published: '2024-11-14'
 poc: Not yet public

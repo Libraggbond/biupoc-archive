@@ -3,6 +3,7 @@ title: Project-Online-Shopping-Website SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: Project Online Shopping Website
 published: '2025-10-15 00:55:30'
 poc: Not yet public

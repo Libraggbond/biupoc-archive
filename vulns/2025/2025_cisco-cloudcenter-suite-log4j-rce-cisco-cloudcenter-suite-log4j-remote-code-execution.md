@@ -3,6 +3,7 @@ title: 'cisco-cloudcenter-suite-log4j-rce: Cisco CloudCenter Suite (Log4j) - Rem
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Cisco CloudCenter Suite
 published: '2025-08-01'
 poc: Public

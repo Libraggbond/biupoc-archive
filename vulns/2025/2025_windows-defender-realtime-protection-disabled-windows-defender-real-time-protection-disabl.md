@@ -3,6 +3,7 @@ title: 'windows-defender-realtime-protection-disabled: Windows Defender Real-Tim
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Windows Defender
 published: '2025-08-01'
 poc: Public

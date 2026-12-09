@@ -3,6 +3,7 @@ title: SRM智联云采系统 /adpweb/druid/submitLogin 弱口令漏洞
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: apache
 product: SRM智联云采系统
 published: '2024-11-01'
 poc: Not yet public

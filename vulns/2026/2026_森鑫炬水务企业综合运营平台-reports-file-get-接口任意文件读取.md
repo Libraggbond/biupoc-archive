@@ -3,6 +3,7 @@ title: 森鑫炬水务企业综合运营平台 Reports/File/Get 接口任意文�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: ''
 published: '2026-08-27'
 poc: Not yet public

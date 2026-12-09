@@ -3,6 +3,7 @@ title: 厦门四信通信科技有限公司水利信息化平台stcd_query参数
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 水利信息化平台
 published: '2025-12-31'
 poc: Not yet public

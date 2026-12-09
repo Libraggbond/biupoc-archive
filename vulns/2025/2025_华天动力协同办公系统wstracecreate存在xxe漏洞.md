@@ -3,6 +3,7 @@ title: 华天动力协同办公系统WSTraceCreate存在XXE漏洞
 cve: ''
 severity: 中危
 type: XML注入
+vendor: 华天动力
 product: 华天动力协同办公系统
 published: '2025-11-27'
 poc: Not yet public

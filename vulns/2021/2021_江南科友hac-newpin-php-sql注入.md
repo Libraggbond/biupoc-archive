@@ -3,6 +3,7 @@ title: 江南科友HAC newpin.php-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 江南科友HAC
 published: '2021-01-19'
 poc: Not yet public

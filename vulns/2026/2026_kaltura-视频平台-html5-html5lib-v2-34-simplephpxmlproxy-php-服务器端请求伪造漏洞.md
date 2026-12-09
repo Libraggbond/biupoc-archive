@@ -3,6 +3,7 @@ title: Kaltura 视频平台 /html5/html5lib/v2.34/simplePhpXMLProxy.php 服务�
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: ''
 product: Kaltura
 published: '2026-01-30'
 poc: Not yet public

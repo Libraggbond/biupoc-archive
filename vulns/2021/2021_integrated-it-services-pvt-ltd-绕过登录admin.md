@@ -3,6 +3,7 @@ title: Integrated IT Services Pvt. Ltd-绕过登录admin
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: Integrated IT Services Pvt. Ltd
 published: '2021-01-19'
 poc: Not yet public

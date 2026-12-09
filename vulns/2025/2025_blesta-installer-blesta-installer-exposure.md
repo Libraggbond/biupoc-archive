@@ -3,6 +3,7 @@ title: 'blesta-installer: Blesta Installer Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: blesta installer
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Apache RocketMQ NameServer 远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: apache
 product: Apache RocketMQ NameServer
 published: '2023-07-13 10:05:27'
 poc: Not yet public

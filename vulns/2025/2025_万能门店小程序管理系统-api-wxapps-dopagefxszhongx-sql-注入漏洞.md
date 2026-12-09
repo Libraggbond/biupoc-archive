@@ -3,6 +3,7 @@ title: 万能门店小程序管理系统 /api/wxapps/dopagefxszhongx SQL 注入�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 万能门店小程序管理系统
 published: '2025-01-10'
 poc: Not yet public

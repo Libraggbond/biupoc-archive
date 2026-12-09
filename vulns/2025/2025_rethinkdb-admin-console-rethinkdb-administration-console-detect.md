@@ -3,6 +3,7 @@ title: 'rethinkdb-admin-console: RethinkDB Administration Console - Detect'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: RethinkDB Administration Console
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'founder-newsedit-detect: 方正全媒体采编系统'
 cve: ''
 severity: 低危
 type: ''
+vendor: 方正
 product: Founder方正全媒体采编系统
 published: '2025-08-01'
 poc: Public

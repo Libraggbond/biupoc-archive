@@ -3,6 +3,7 @@ title: 'springboot-logfile: Detects Springboot Logfile Actuator'
 cve: ''
 severity: 低危
 type: ''
+vendor: vmware
 product: Spring Boot
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 东胜物流信息管理系统 Upload 存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 东胜
 product: 东胜物流管理软件
 published: '2025-07-08'
 poc: Not yet public

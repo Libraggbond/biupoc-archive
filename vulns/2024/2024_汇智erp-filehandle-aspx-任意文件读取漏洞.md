@@ -3,6 +3,7 @@ title: 汇智ERP filehandle.aspx 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 汇智ERP
 published: '2024-07-26'
 poc: Not yet public

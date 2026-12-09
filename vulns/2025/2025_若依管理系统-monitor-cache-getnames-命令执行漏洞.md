@@ -3,6 +3,7 @@ title: 若依管理系统 /monitor/cache/getNames 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 若依管理系统
 published: '2025-12-12'
 poc: Not yet public

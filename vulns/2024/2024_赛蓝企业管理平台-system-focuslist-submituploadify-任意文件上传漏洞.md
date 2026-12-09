@@ -3,6 +3,7 @@ title: 赛蓝企业管理平台 System_FocusList/SubmitUploadify 任意文件上
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 赛蓝
 product: 赛蓝企业管理平台
 published: '2024-08-14'
 poc: Not yet public

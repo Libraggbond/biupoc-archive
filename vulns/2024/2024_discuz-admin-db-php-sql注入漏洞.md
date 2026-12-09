@@ -3,6 +3,7 @@ title: Discuz admin_db.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Discuz
 published: '2024-11-26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'avchat-video-chat-xss: WordPress AVChat Video Chat 1.4.1 - Cross-Site Sc
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress AVChat Video Chat
 published: '2025-08-01'
 poc: Public

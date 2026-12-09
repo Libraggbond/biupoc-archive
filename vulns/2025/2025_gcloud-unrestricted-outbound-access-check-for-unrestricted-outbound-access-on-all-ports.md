@@ -3,6 +3,7 @@ title: 'gcloud-unrestricted-outbound-access: Check for Unrestricted Outbound Acc
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

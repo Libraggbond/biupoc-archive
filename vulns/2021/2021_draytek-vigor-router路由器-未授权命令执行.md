@@ -3,6 +3,7 @@ title: DrayTek-Vigor-Router路由器-未授权命令执行
 cve: ''
 severity: 严重
 type: 认证绕过/未认证
+vendor: draytek
 product: DrayTek
 published: '2021-01-19'
 poc: Not yet public

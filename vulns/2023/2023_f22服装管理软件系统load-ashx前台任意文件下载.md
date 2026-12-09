@@ -3,6 +3,7 @@ title: F22服装管理软件系统Load.ashx前台任意文件下载
 cve: ''
 severity: 中危
 type: 任意文件下载
+vendor: ''
 product: F22服装管理软件系统
 published: '2023-11-29'
 poc: Not yet public

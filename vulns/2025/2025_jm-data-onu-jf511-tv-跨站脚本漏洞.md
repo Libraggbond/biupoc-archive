@@ -3,6 +3,7 @@ title: JM-DATA ONU JF511-TV 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: JMDATA ONU JF511 TV
 published: '2025-12-31'
 poc: Not yet public

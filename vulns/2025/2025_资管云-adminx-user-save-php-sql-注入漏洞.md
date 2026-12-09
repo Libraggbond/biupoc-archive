@@ -3,6 +3,7 @@ title: 资管云 /adminx/user.save.php SQL 注入漏洞
 cve: ''
 severity: 严重
 type: AI,HW-2025,SQL注入
+vendor: ''
 product: 资管云
 published: '2025-07-09'
 poc: Not yet public

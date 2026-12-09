@@ -3,6 +3,7 @@ title: 同享人力资源管理系统-TXEHR V15 /Service/SFZService.asmx SQL 注
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: 同享人力资源管理系统TXEHR
 published: '2025-11-28'
 poc: Not yet public

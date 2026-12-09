@@ -3,6 +3,7 @@ title: OpenLDAP 'ud'群组可写漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: LDAP
 published: '2000-10-20'
 poc: Not yet public

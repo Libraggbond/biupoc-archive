@@ -3,6 +3,7 @@ title: NetMizer流量管理系统 connect.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: NetMizer流量管理系统
 published: '2025-05-07 16:22:23'
 poc: Not yet public

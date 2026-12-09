@@ -3,6 +3,7 @@ title: 'datang-ac-disclosure: 大唐电信AC集中管理平台信息泄漏'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: datang-ac-disclosure
 published: '2025-08-01'
 poc: Public

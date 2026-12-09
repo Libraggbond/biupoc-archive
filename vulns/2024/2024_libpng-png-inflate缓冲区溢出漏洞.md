@@ -3,6 +3,7 @@ title: libpng png_inflate缓冲区溢出漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: libpng
 published: '2024-06-21'
 poc: Not yet public

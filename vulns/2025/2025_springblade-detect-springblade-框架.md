@@ -3,6 +3,7 @@ title: 'springblade-detect: SpringBlade 框架'
 cve: ''
 severity: 低危
 type: ''
+vendor: spring
 product: springblade-detect
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: FoxCMS 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: FoxCMS
 published: '2025-06-19 00:18:05'
 poc: Not yet public

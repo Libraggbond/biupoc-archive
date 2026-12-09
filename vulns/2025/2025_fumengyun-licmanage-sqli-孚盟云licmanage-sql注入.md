@@ -3,6 +3,7 @@ title: 'fumengyun-licmanage-sqli: 孚盟云LicManage SQL注入'
 cve: ''
 severity: 高危
 type: ''
+vendor: 孚盟云
 product: 孚盟云LicManage
 published: '2025-09-01'
 poc: Not yet public

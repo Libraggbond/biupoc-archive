@@ -3,6 +3,7 @@ title: LiveBos系统数据库存在文件泄漏漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: LiveBos系统
 published: '2024-04-02'
 poc: Not yet public

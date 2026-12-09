@@ -3,6 +3,7 @@ title: 'django-debug-config-enabled: Django Debug Configuration Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: django
 product: django-debug-config-enabled
 published: '2025-08-01'
 poc: Public

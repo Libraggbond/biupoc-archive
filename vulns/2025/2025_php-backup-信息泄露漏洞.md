@@ -3,6 +3,7 @@ title: PHP backup 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 信息泄露
+vendor: ''
 product: PHP backup
 published: '2025-06-20'
 poc: Not yet public

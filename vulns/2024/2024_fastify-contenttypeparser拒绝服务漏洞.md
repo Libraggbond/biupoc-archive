@@ -3,6 +3,7 @@ title: Fastify ContentTypeParser拒绝服务漏洞
 cve: ''
 severity: 高危
 type: Dos
+vendor: ''
 product: Fastify
 published: '2024-07-18'
 poc: Not yet public

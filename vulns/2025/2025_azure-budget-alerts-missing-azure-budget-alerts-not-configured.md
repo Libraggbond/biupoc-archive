@@ -3,6 +3,7 @@ title: 'azure-budget-alerts-missing: Azure Budget Alerts Not Configured'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: azure-budget-alerts-missing
 published: '2025-08-01'
 poc: Public

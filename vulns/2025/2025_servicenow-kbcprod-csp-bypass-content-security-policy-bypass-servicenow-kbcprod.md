@@ -3,6 +3,7 @@ title: 'servicenow-kbcprod-csp-bypass: Content-Security-Policy Bypass - ServiceN
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: ServiceNow KBCProd
 published: '2025-08-01'
 poc: Public

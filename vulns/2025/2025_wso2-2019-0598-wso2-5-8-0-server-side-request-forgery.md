@@ -3,6 +3,7 @@ title: 'WSO2-2019-0598: WSO2 <5.8.0 - Server Side Request Forgery'
 cve: ''
 severity: 中危
 type: ''
+vendor: wso2
 product: WSO2
 published: '2025-08-01'
 poc: Public

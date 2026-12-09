@@ -3,6 +3,7 @@ title: 百卓-Smart管理平台 /autheditpwd.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 百卓Smart管理平台
 published: '2025-01-16'
 poc: Not yet public

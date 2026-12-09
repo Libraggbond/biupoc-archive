@@ -3,6 +3,7 @@ title: Tenda Router AdvSetMacMtuWan 缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: tendacn
 product: Tenda Router
 published: '2024-07-18'
 poc: Not yet public

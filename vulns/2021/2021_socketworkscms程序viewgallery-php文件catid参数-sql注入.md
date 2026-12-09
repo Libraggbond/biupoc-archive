@@ -3,6 +3,7 @@ title: SocketWorksCMS程序viewGallery.php文件catId参数-SQL注入
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: SocketWorksCMS
 published: '2021-01-19'
 poc: Not yet public

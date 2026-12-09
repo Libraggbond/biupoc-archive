@@ -3,6 +3,7 @@ title: Netgear 多款设备 boardDataWW.php 文件命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: netgear
 product: Netgear
 published: '2024-03-22'
 poc: Not yet public

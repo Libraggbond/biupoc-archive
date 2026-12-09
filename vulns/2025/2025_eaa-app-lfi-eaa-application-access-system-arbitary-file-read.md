@@ -3,6 +3,7 @@ title: 'eaa-app-lfi: EAA Application Access System - Arbitary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: EAA Application Access System
 published: '2025-08-01'
 poc: Public

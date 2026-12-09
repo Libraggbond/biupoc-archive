@@ -3,6 +3,7 @@ title: WordPress FCChat Widget插件任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: wordpress
 product: WordPress
 published: '2012-06-17'
 poc: Not yet public

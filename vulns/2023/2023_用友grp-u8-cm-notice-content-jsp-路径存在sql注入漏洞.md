@@ -3,6 +3,7 @@ title: 用友GRP-U8 /cm_notice_content.jsp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友GRP-U8
 published: '2023-03-24'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SpringBlade /api/blade-log/error/list 未授权漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: spring
 product: SpringBlade
 published: '2024-02-27'
 poc: Not yet public

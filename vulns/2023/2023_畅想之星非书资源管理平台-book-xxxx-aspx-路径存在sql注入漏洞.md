@@ -3,6 +3,7 @@ title: 畅想之星非书资源管理平台 /book_xxxx.aspx 路径存在SQL注�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 畅想之星非书资源管理平台
 published: '2023-03-21'
 poc: Not yet public

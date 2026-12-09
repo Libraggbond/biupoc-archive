@@ -3,6 +3,7 @@ title: AlilG Application AliBoard 'usercp.php'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: AlilG Application AliBoard
 published: '2009-08-24'
 poc: Not yet public

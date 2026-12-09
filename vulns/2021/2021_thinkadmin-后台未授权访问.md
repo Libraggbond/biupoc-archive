@@ -3,6 +3,7 @@ title: ThinkAdmin 后台未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: ThinkAdmin
 published: '2021-08-02'
 poc: Not yet public

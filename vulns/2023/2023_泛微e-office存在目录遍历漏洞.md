@@ -3,6 +3,7 @@ title: 泛微e-office存在目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: 泛微
 product: 泛微E-Office
 published: '2023-09-20'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'erensoft-sqli: ErenSoft - SQL Injection'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ErenSoft
 published: '2025-08-01'
 poc: Public

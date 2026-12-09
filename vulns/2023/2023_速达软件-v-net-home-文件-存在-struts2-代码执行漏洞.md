@@ -3,6 +3,7 @@ title: 速达软件 V.NET home 文件 存在 Struts2 代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: 速达软件V.NET
 published: '2023-06-12'
 poc: Not yet public

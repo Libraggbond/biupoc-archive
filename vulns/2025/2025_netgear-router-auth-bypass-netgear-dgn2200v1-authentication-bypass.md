@@ -3,6 +3,7 @@ title: 'netgear-router-auth-bypass: NETGEAR DGN2200v1 - Authentication Bypass'
 cve: ''
 severity: 高危
 type: ''
+vendor: netgear
 product: NETGEAR DGN2200v1
 published: '2025-08-01'
 poc: Public

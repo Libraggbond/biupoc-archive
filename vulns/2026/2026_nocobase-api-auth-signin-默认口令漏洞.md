@@ -3,6 +3,7 @@ title: NocoBase /api/auth:signIn 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令
+vendor: nocobase
 product: NocoBase
 published: '2026-03-09'
 poc: Not yet public

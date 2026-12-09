@@ -3,6 +3,7 @@ title: 'ibm-dcec-default-login: IBM Decision Center Enterprise Console - Default
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Ibm Decision Center Enterprise Console
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: CoreDial sipXcom sipXopenfire 参数注入漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: CoreDial
 published: '2023-03-10'
 poc: Not yet public

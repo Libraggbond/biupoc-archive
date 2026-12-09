@@ -3,6 +3,7 @@ title: 锐捷以及天融信上网行为管理系统 static_convert.php 远程�
 cve: ''
 severity: 高危
 type: Injection
+vendor: 天融信
 product: 锐捷新天融信上网行为管理系统
 published: '2024-08-16'
 poc: Not yet public

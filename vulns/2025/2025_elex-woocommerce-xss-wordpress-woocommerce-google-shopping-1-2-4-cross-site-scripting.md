@@ -3,6 +3,7 @@ title: 'elex-woocommerce-xss: WordPress WooCommerce Google Shopping < 1.2.4 - Cr
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WooCommerce Google Shopping
 published: '2025-08-01'
 poc: Public

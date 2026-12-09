@@ -3,6 +3,7 @@ title: NginxWebUI /Adminpage/Conf/loadOrg 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: NginxWebUI
 published: '2026-07-24'
 poc: Public

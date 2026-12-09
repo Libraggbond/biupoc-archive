@@ -3,6 +3,7 @@ title: 中華電信 電子投標程式 - Arbitrary File Copy and Paste
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 中華電信 電子投標程式
 published: ''
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'eks-aws-managed-iam-policy: Use AWS-managed policy to manage AWS resourc
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: eks
 published: '2025-08-01'
 poc: Public

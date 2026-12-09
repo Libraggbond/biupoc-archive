@@ -3,6 +3,7 @@ title: 联软IT安全运维管理系统 queryPolicyUseConditionDetail 接口存�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 联软IT安全运维管理系统
 published: '2023-08-28'
 poc: Public

@@ -3,6 +3,7 @@ title: Novell ZENworks Configuration Management Control Center 任意文件上�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Novell ZENworks Configuration Management Control Center
 published: '2013-03-30'
 poc: Not yet public

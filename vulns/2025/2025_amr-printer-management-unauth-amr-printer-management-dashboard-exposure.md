@@ -3,6 +3,7 @@ title: 'amr-printer-management-unauth: AMR Printer Management Dashboard - Exposu
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: amr printer management
 published: '2025-08-01'
 poc: Public

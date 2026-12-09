@@ -3,6 +3,7 @@ title: 'mDNS-enum: mDNS Enumeration'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: mDNS enum
 published: '2025-08-01'
 poc: Public

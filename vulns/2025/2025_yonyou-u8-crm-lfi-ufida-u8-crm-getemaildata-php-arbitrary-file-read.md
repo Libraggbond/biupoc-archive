@@ -3,6 +3,7 @@ title: 'yonyou-u8-crm-lfi: UFIDA U8 CRM getemaildata.php - Arbitrary File Read'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: UFIDA U8 CRM
 published: '2025-08-01'
 poc: Public

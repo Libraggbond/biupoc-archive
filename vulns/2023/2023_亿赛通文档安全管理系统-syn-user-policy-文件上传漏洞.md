@@ -3,6 +3,7 @@ title: 亿赛通文档安全管理系统 syn_user_policy 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,信创
+vendor: ''
 product: 亿赛通文档安全管理系统
 published: '2023-08-14'
 poc: Not yet public

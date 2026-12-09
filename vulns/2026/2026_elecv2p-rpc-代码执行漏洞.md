@@ -3,6 +3,7 @@ title: elecV2P /rpc 代码执行漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: ''
 product: elecV2P
 published: '2026-04-10'
 poc: Not yet public

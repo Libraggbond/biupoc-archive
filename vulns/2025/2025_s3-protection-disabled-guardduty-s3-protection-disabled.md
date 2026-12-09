@@ -3,6 +3,7 @@ title: 's3-protection-disabled: GuardDuty S3 Protection - Disabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: GuardDuty S3 Protection
 published: '2025-08-01'
 poc: Public

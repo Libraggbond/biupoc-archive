@@ -3,6 +3,7 @@ title: ioQuake3引擎远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: ioQuake3引擎
 published: '2011-08-10'
 poc: Not yet public

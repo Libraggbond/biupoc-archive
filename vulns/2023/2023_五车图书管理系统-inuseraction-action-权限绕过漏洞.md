@@ -3,6 +3,7 @@ title: 五车图书管理系统 /Inuseraction.action 权限绕过漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 五车图书管理系统
 published: '2023-10-24'
 poc: Not yet public

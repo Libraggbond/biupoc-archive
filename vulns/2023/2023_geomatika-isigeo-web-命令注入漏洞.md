@@ -3,6 +3,7 @@ title: Geomatika IsiGeo Web 命令注入漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: Geomatika IsiGeo Web
 published: '2023-08-29'
 poc: Not yet public

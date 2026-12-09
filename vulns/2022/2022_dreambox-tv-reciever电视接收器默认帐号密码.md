@@ -3,6 +3,7 @@ title: dreambox-TV-Reciever电视接收器默认帐号密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: dreambox
 published: '2022-01-20'
 poc: Not yet public

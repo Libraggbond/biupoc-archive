@@ -3,6 +3,7 @@ title: 东胜物流软件 /Account/Chfee_payapplication/FileUpload 文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 东胜
 product: 东胜物流软件
 published: '2026-01-30'
 poc: Not yet public

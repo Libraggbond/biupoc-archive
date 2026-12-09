@@ -3,6 +3,7 @@ title: 中成科信票务管理系统 /SystemManager/OrderManager/OrderManager.a
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 中成科信票务管理系统
 published: '2025-11-07'
 poc: Not yet public

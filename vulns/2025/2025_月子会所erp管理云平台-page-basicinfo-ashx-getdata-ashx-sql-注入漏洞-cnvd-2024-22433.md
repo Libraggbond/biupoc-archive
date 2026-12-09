@@ -3,6 +3,7 @@ title: 月子会所ERP管理云平台 /Page/BasicInfo/ashx/GetData.ashx SQL 注�
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: ''
 product: 月子会所ERP管理云平台
 published: '2025-05-23'
 poc: Not yet public

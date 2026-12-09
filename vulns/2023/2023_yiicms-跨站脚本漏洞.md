@@ -3,6 +3,7 @@ title: YiiCMS 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: iCMS
 published: '2023-06-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'drupal-directory-listing: Drupal Directory Listing'
 cve: ''
 severity: 低危
 type: ''
+vendor: drupal
 product: Drupal Directory Listing
 published: '2026-01-09'
 poc: Public

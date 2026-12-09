@@ -3,6 +3,7 @@ title: 'powershell-default-login: PowerShell Universal - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: PowerShell Universal
 published: '2025-08-01'
 poc: Public

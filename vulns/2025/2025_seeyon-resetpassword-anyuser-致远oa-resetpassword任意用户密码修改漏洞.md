@@ -3,6 +3,7 @@ title: 'seeyon-resetpassword-anyuser: 致远OA resetPassword任意用户密码�
 cve: ''
 severity: 高危
 type: ''
+vendor: 致远
 product: seeyon致远OA
 published: '2025-08-01'
 poc: Public

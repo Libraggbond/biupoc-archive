@@ -3,6 +3,7 @@ title: 'cloudtrail-data-events: CloudTrail S3 Data Events Logging'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: CloudTrail
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: OpenSSL c_rehash脚本命令注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ssl
 published: '2024-02-22'
 poc: Not yet public

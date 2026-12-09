@@ -3,6 +3,7 @@ title: 用友GRP U8 /u8qx/SmartUpload01.jsp 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行,两高一弱2025
+vendor: 用友
 product: 用友GRP U8
 published: '2025-07-25'
 poc: Not yet public

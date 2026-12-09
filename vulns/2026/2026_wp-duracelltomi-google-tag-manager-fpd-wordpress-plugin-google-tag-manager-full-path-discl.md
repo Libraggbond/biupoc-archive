@@ -3,6 +3,7 @@ title: 'wp-duracelltomi-google-tag-manager-fpd: WordPress Plugin Google Tag Mana
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Plugin Google Tag Manager
 published: '2026-01-08'
 poc: Public

@@ -3,6 +3,7 @@ title: NUUO Crystal Server /upload.php 文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: ''
 published: '2026-11-20'
 poc: Not yet public

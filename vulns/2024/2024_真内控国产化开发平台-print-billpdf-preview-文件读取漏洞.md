@@ -3,6 +3,7 @@ title: 真内控国产化开发平台 /print/billPdf/preview 文件读取漏洞
 cve: ''
 severity: 中危
 type: HW-2024,文件读取
+vendor: ''
 product: 真内控国产化开发平台
 published: '2024-08-05'
 poc: Not yet public

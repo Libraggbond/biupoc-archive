@@ -3,6 +3,7 @@ title: 'zzcms-zsmanage-sqli: ZzCMS zsmanage sqli'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ZzCMS zsmanage
 published: '2025-09-01'
 poc: Not yet public

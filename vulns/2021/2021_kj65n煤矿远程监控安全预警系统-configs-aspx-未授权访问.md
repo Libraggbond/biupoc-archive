@@ -3,6 +3,7 @@ title: KJ65N煤矿远程监控安全预警系统 configs.aspx-未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: KJ65N煤矿远程监控安全预警系统
 published: '2021-01-19'
 poc: Not yet public

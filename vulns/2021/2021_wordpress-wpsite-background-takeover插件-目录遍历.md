@@ -3,6 +3,7 @@ title: wordpress wpsite-background-takeover插件-目录遍历
 cve: ''
 severity: 低危
 type: 目录遍历
+vendor: wordpress
 product: WordPress
 published: '2021-01-19'
 poc: Not yet public

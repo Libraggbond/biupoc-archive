@@ -3,6 +3,7 @@ title: Apache Struts 安全漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: apache
 product: Apache Struts
 published: '2024-12-11'
 poc: Not yet public

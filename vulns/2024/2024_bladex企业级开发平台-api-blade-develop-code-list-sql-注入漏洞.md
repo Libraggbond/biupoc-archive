@@ -3,6 +3,7 @@ title: BladeX企业级开发平台 /api/blade-develop/code/list SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: BladeX企业级开发平台
 published: '2024-11-08'
 poc: Public

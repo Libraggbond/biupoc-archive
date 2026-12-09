@@ -3,6 +3,7 @@ title: 泛微e-cology 9 /weaver/weaver.email.FileDownloadLocation/login/LoginSSO
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 泛微
 product: 泛微e-cology
 published: '2024-12-20'
 poc: Not yet public

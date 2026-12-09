@@ -3,6 +3,7 @@ title: Inductive Automation Ignition AbstractGatewayFunction 不安全反序列�
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: ''
 product: Inductive Automation Ignition
 published: '2024-05-17'
 poc: Not yet public

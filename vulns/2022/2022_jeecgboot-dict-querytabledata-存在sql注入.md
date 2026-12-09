@@ -3,6 +3,7 @@ title: JeecgBoot /dict/queryTableData 存在SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeecg
 product: Jeecg
 published: '2022-12-10'
 poc: Not yet public

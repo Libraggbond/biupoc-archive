@@ -3,6 +3,7 @@ title: H3C-Imc flexFileUpload 任意文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: H3C-Imc flexFileUpload
 published: '2021-10-08'
 poc: Not yet public

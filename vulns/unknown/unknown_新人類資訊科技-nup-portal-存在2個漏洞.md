@@ -3,6 +3,7 @@ title: 新人類資訊科技｜NUP Portal - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 新人類資訊科技NUP Portal
 published: ''
 poc: Not yet public

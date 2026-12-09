@@ -3,6 +3,7 @@ title: spina 跨站脚本漏洞
 cve: ''
 severity: 高危
 type: 跨站脚本攻击
+vendor: ''
 product: spina
 published: '2023-06-28'
 poc: Not yet public

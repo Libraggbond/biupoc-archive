@@ -3,6 +3,7 @@ title: SpringBlade JWT硬编码漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: spring
 product: SpringBlade
 published: '2024-03-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'netstat-service-expose: Netstat Service - Expose'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: Netstat Service
 published: '2025-08-01'
 poc: Public

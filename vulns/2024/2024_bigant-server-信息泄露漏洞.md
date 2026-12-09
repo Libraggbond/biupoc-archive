@@ -3,6 +3,7 @@ title: BigAnt Server 信息泄露漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: BigAnt
 published: '2024-02-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 亿赛通电子文档安全管理系统 linkfilterservice 权限绕过漏
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 亿赛通电子文档安全管理系统
 published: '2024-06-07'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Jeecg-Boot getTotalData SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: jeecg
 product: Jeecg
 published: '2024-11-01'
 poc: Not yet public

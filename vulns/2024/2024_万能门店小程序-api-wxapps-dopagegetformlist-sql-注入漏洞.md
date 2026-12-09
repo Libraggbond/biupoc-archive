@@ -3,6 +3,7 @@ title: 万能门店小程序 /api/wxapps/doPageGetFormList SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 万能门店小程序
 published: '2024-11-29'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 网御上网行为管理系统 Leadsec ACM账号密码泄露(CNVD-2016-08
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: 网御上网行为管理系统
 published: '2021-10-25'
 poc: Not yet public

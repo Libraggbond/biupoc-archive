@@ -3,6 +3,7 @@ title: 海康威视综合安防管理平台 /image 文件上传漏洞
 cve: ''
 severity: 严重
 type: HW-2024,文件上传
+vendor: 海康威视
 product: 海康威视
 published: '2024-08-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 绿盟堡垒机 webconf/Exec 命令执行 漏洞
 cve: ''
 severity: 严重
 type: 命令执行,HW-2024
+vendor: 绿盟
 product: 绿盟堡垒机
 published: '2024-08-16'
 poc: Not yet public

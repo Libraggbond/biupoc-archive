@@ -3,6 +3,7 @@ title: 'hyperv-enhanced-session-mode-enabled: Hyper-V Enhanced Session Mode Enab
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Hyper-V
 published: '2025-08-01'
 poc: Public

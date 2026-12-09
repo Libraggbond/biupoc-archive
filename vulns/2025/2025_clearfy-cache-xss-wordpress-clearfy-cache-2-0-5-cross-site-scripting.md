@@ -3,6 +3,7 @@ title: 'clearfy-cache-xss: WordPress Clearfy Cache <2.0.5 - Cross-Site Scripting
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Clearfy Cache
 published: '2025-08-01'
 poc: Public

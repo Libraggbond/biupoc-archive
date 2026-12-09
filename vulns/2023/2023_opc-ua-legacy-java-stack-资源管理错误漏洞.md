@@ -3,6 +3,7 @@ title: OPC UA Legacy Java Stack 资源管理错误漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Java
 published: '2023-05-16'
 poc: Not yet public

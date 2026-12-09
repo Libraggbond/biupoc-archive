@@ -3,6 +3,7 @@ title: joomla /configuration.php 反序列化代码执行漏洞（CNVD-2019-3413
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: joomla
 product: joomla
 published: '2024-07-12'
 poc: Not yet public

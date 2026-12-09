@@ -3,6 +3,7 @@ title: 盛源｜DMS+ (非行動端) - Use of Hard-coded Credentials
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 盛源DMS+(非行動端)
 published: '2026-07-31'
 poc: Not yet public

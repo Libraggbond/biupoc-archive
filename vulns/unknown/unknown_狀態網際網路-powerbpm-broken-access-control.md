@@ -3,6 +3,7 @@ title: 狀態網際網路 PowerBPM - Broken Access Control
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 狀態網際網路PowerBPM
 published: ''
 poc: Not yet public

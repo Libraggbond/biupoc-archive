@@ -3,6 +3,7 @@ title: 'nacl-outbound-restrict: Unrestricted NACL Outbound Traffic'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: nacl outbound restrict
 published: '2025-08-01'
 poc: Public

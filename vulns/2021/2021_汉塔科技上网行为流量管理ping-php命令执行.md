@@ -3,6 +3,7 @@ title: 汉塔科技上网行为流量管理ping.php命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 汉塔科技上网行为流量管理
 published: '2021-11-04'
 poc: Not yet public

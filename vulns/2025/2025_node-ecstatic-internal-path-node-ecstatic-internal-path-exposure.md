@@ -3,6 +3,7 @@ title: 'node-ecstatic-internal-path: Node ecstatic Internal Path - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: node-ecstatic
 published: '2025-08-01'
 poc: Public

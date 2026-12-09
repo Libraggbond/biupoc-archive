@@ -3,6 +3,7 @@ title: 瑞友天翼应用虚拟化系统GetBSAppUrl SQL注入漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 瑞友天翼
 product: 瑞友天翼应用虚拟化系统
 published: '2023-04-13'
 poc: Not yet public

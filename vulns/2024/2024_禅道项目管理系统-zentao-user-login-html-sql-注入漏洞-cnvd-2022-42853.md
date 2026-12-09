@@ -3,6 +3,7 @@ title: 禅道项目管理系统 /zentao/user-login.html SQL 注入漏洞（CNVD-
 cve: ''
 severity: 严重
 type: SQL注入,两高一弱
+vendor: 禅道
 product: 禅道项目管理系统
 published: '2024-12-20'
 poc: Not yet public

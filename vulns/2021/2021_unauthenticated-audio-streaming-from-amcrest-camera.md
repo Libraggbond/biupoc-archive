@@ -3,6 +3,7 @@ title: Unauthenticated Audio Streaming from Amcrest Camera
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: Amcrest
 published: '2021-01-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 全程云 ajax.ashx OA SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: ''
 product: 全程云
 published: '2024-07-25'
 poc: Not yet public

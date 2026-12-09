@@ -3,6 +3,7 @@ title: CTM-ONE工业LTE蜂窝无线网关未授权访问
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: CTM-ONE
 published: '2021-11-16'
 poc: Not yet public

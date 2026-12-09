@@ -3,6 +3,7 @@ title: 'log4-properties: Log4j Properties - File Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: apache
 product: Log4j
 published: '2025-08-01'
 poc: Public

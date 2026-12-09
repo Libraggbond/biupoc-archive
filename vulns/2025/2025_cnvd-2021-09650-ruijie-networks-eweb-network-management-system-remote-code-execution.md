@@ -3,6 +3,7 @@ title: 'CNVD-2021-09650: Ruijie Networks-EWEB Network Management System - Remote
 cve: ''
 severity: 高危
 type: ''
+vendor: 锐捷
 product: Ruijie Networks-EWEB Network Management System
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 三汇网关 down.php 任意文件下载漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 三汇网关
 published: '2024-08-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'unauth-etcd-server: Etcd Server - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Etcd Server
 published: '2025-08-01'
 poc: Public

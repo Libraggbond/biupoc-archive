@@ -3,6 +3,7 @@ title: Cisco路由器-弱口令
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: cisco
 product: Cisco路由器
 published: '2021-01-19'
 poc: Not yet public

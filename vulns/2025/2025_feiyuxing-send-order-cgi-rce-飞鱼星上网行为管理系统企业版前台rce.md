@@ -3,6 +3,7 @@ title: 'feiyuxing-send-order-cgi-rce: 飞鱼星上网行为管理系统企业版
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 飞鱼星上网行为管理系统企业版
 published: '2025-08-01'
 poc: Public

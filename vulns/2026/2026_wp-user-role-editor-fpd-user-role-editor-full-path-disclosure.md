@@ -3,6 +3,7 @@ title: 'wp-user-role-editor-fpd: User Role Editor - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: User Role Editor
 published: '2026-01-08'
 poc: Public

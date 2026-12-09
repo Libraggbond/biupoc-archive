@@ -3,6 +3,7 @@ title: Microsoft Visual Studio Code Remote Containers 插件远程代码执行�
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: microsoft
 product: Microsoft Visual Studio Code
 published: '2024-03-29'
 poc: Not yet public

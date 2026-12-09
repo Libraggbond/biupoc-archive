@@ -3,6 +3,7 @@ title: 九麒科技 BigAnt 即时通讯系统 upload_file 任意文件上传漏�
 cve: ''
 severity: 高危
 type: 任意上传
+vendor: ''
 product: 即时通讯系统
 published: '2026-02-06'
 poc: Public

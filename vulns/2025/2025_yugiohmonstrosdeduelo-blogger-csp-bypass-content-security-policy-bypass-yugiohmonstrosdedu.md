@@ -3,6 +3,7 @@ title: 'yugiohmonstrosdeduelo-blogger-csp-bypass: Content-Security-Policy Bypass
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Yugiohmonstrosdeduelo Blogger
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Tizag Countdown Creater 'process.php' 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: Tizag Countdown Creater
 published: '2009-03-20'
 poc: Not yet public

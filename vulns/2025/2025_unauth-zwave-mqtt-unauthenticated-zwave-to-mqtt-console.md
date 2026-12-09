@@ -3,6 +3,7 @@ title: 'unauth-zwave-mqtt: Unauthenticated ZWave To MQTT Console'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: ZWave To MQTT Console
 published: '2025-08-01'
 poc: Public

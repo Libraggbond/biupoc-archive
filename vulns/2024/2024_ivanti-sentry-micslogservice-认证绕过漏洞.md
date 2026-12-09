@@ -3,6 +3,7 @@ title: Ivanti Sentry MICSLogService 认证绕过漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: ''
 product: Sentry
 published: '2024-07-25'
 poc: Not yet public

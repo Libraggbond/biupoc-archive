@@ -3,6 +3,7 @@ title: 'cobbler-exposed-directory: Exposed Cobbler Directories'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: cobbler
 published: '2025-08-01'
 poc: Public

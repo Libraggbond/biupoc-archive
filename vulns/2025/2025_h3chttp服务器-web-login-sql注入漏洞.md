@@ -3,6 +3,7 @@ title: H3Chttp服务器 /web/login SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: H3C
 published: '2025-02-13'
 poc: Not yet public

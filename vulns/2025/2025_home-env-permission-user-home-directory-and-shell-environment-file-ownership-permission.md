@@ -3,6 +3,7 @@ title: 'home-env-permission: User Home Directory and Shell Environment File Owne
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: home env permission
 published: '2025-08-01'
 poc: Public

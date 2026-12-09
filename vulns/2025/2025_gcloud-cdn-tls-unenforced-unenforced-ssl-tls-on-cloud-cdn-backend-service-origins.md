@@ -3,6 +3,7 @@ title: 'gcloud-cdn-tls-unenforced: Unenforced SSL/TLS on Cloud CDN Backend Servi
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-cdn
 published: '2025-08-01'
 poc: Public

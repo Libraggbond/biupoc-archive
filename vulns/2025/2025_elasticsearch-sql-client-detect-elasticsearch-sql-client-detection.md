@@ -3,6 +3,7 @@ title: 'elasticsearch-sql-client-detect: Elasticsearch - SQL Client Detection'
 cve: ''
 severity: 低危
 type: ''
+vendor: elastic
 product: Elasticsearch
 published: '2025-08-01'
 poc: Public

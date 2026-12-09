@@ -3,6 +3,7 @@ title: 'hikvision-info-leak: hikvision 配置文件泄露'
 cve: ''
 severity: 高危
 type: ''
+vendor: hikvision
 product: hikvision
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 灵当 CRM /crm/weixinmp/index.php 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 灵当
 product: 灵当CRM
 published: '2025-01-17'
 poc: Not yet public

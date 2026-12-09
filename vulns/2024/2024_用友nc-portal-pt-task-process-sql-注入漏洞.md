@@ -3,6 +3,7 @@ title: 用友NC /portal/pt/task/process SQL 注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-11-29'
 poc: Not yet public

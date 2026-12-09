@@ -3,6 +3,7 @@ title: 泛微e-office /iWebOffice/Signature/SignatureDel.php SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,盲注
+vendor: 泛微
 product: 泛微e-office
 published: '2026-04-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gloo-unauth: Unauthenticated Gloo UI'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: gloounauth
 published: '2025-08-01'
 poc: Public

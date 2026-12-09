@@ -3,6 +3,7 @@ title: 'wp-woocommerce-file-download: Product Input Fields for WooCommerce < 1.2
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Wp WooCommerce File Download
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: JEEWMS未授权任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: jeewms
 product: JeeWMS
 published: '2021-07-07'
 poc: Not yet public

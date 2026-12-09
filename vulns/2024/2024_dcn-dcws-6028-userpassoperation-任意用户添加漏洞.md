@@ -3,6 +3,7 @@ title: DCN-DCWS-6028 UserPassOperation 任意用户添加漏洞
 cve: ''
 severity: 中危
 type: Other
+vendor: ''
 product: UserPassOperation
 published: '2024-06-06'
 poc: Not yet public

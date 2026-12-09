@@ -3,6 +3,7 @@ title: 用友畅捷通CRM newleadset SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 用友
 product: 用友畅捷通CRM
 published: '2024-08-19'
 poc: Not yet public

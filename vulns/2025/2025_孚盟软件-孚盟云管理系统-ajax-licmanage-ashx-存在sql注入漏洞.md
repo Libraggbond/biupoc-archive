@@ -3,6 +3,7 @@ title: 孚盟软件 孚盟云管理系统 /Ajax/LicManage.ashx 存在SQL注入�
 cve: ''
 severity: 高危
 type: ''
+vendor: 孚盟云
 product: 孚盟软件
 published: '2025-10-17'
 poc: Not yet public

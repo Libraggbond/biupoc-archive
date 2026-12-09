@@ -3,6 +3,7 @@ title: 'wp-newsletter-log-exposure: WordPress Newsletter - Log File Exposure'
 cve: ''
 severity: 中危
 type: ''
+vendor: wordpress
 product: WordPress Newsletter
 published: '2026-01-08'
 poc: Public

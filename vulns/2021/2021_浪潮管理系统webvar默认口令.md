@@ -3,6 +3,7 @@ title: 浪潮管理系统WEBVAR默认口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: 浪潮
 product: 浪潮管理系统
 published: '2021-01-19'
 poc: Not yet public

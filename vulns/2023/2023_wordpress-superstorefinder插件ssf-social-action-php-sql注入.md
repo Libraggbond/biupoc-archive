@@ -3,6 +3,7 @@ title: Wordpress superstorefinder插件ssf-social-action.php SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: wordpress
 product: WordPress
 published: '2023-01-29'
 poc: Not yet public

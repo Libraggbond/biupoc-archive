@@ -3,6 +3,7 @@ title: Microsoft Visual Studio Code Arduino扩展 权限管理不当漏洞 可�
 cve: ''
 severity: 高危
 type: 越权访问
+vendor: microsoft
 product: Microsoft Visual Studio Code
 published: '2024-10-09'
 poc: Not yet public

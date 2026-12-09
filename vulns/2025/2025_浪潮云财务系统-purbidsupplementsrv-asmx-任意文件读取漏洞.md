@@ -3,6 +3,7 @@ title: 浪潮云财务系统 PurBidSupplementSrv.asmx 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 任意文件或目录访问
+vendor: 浪潮
 product: 浪潮云财务系统
 published: '2025-09-25'
 poc: Public

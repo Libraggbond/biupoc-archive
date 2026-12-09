@@ -3,6 +3,7 @@ title: IBM BladeCenter管理模块远程拒绝服务漏洞
 cve: ''
 severity: 中危
 type: 拒绝服务
+vendor: ''
 product: IBM BladeCenter
 published: '2010-04-17'
 poc: Not yet public

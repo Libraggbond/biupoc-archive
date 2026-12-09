@@ -3,6 +3,7 @@ title: 南昊网上阅卷系统 monitor 存在未授权访问漏洞
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: ''
 product: 南昊网上阅卷系统
 published: '2025-07-11'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SPON IP网络对讲广播系统目录遍历漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: SPON IP网络 对讲 广播系统
 published: '2024-02-22'
 poc: Not yet public

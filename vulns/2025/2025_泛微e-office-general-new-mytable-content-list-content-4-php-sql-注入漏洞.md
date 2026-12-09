@@ -3,6 +3,7 @@ title: 泛微E-Office /general/new_mytable/content_list/content_-4.php SQL 注�
 cve: ''
 severity: 严重
 type: SQL注入,AI
+vendor: 泛微
 product: 泛微E Office
 published: '2025-03-21'
 poc: Not yet public

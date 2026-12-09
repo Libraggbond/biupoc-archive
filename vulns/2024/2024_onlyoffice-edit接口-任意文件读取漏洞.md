@@ -3,6 +3,7 @@ title: ONLYOFFICE edit接口 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: ONLYOFFICE
 published: '2024-04-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'netgear-wac124-router-auth-bypass: NETGEAR WAC124 - Authentication Bypas
 cve: ''
 severity: 高危
 type: ''
+vendor: netgear
 product: NETGEAR WAC124
 published: '2025-08-01'
 poc: Public

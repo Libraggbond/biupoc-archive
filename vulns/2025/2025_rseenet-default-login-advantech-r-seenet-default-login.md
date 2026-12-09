@@ -3,6 +3,7 @@ title: 'rseenet-default-login: Advantech R-SeeNet Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: advantech
 product: Advantech R SeeNet
 published: '2025-08-01'
 poc: Public

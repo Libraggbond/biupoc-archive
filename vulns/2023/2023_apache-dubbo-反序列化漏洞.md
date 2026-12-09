@@ -3,6 +3,7 @@ title: Apache Dubbo 反序列化漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: apache
 product: Apache Dubbo
 published: '2023-12-19'
 poc: Not yet public

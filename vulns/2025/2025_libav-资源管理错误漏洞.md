@@ -3,6 +3,7 @@ title: libav 资源管理错误漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: libav
 published: '2025-08-07 15:34:26'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 圣乔ERP系统 /erp/wap/../uploadFile.action 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 圣乔ERP系统
 published: '2025-01-03'
 poc: Not yet public

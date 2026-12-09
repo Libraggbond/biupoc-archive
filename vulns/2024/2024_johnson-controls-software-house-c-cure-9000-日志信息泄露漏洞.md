@@ -3,6 +3,7 @@ title: Johnson Controls Software House C•CURE 9000 日志信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: Johnson Controls Software House C CURE 9000
 published: '2024-06-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: HP PCM/PCM+/IDM Agent 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: ''
 product: HP PCM PCM+ IDM Agent
 published: '2013-09-16'
 poc: Not yet public

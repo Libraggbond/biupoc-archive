@@ -3,6 +3,7 @@ title: 'wordpress-simple-social-icons-fpd: WordPress Simple Social Icons - Full 
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Simple Social Icons
 published: '2026-01-27'
 poc: Public

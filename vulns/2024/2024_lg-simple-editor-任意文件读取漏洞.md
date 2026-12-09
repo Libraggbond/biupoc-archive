@@ -3,6 +3,7 @@ title: LG Simple Editor 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: lg
 product: LG Simple Editor
 published: '2024-05-17'
 poc: Not yet public

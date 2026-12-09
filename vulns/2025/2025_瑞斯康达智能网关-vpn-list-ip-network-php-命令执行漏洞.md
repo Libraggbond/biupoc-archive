@@ -3,6 +3,7 @@ title: 瑞斯康达智能网关 /vpn/list_ip_network.php 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: 瑞斯康达智能网关
 published: '2025-02-08'
 poc: Not yet public

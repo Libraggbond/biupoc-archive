@@ -3,6 +3,7 @@ title: DeDecms sys_sql_query.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: dedecms
 product: DedeCMS
 published: '2024-12-25'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'jenkins-openuser-register: Jenkins Open User registration'
 cve: ''
 severity: 中危
 type: ''
+vendor: jenkins
 product: jenkins-openuser-register
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: OpenSSH 远程命令执行漏洞
 cve: ''
 severity: 中危
 type: 远程命令执行
+vendor: ''
 product: SSH
 published: '2023-12-23 23:13:41'
 poc: Not yet public

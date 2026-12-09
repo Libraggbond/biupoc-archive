@@ -3,6 +3,7 @@ title: 新中新智慧校园信息管理系统 /PSE/Delete 任意文件删除漏
 cve: ''
 severity: 高危
 type: 文件删除
+vendor: ''
 product: 新中新智慧校园信息管理系统
 published: '2024-11-13'
 poc: Not yet public

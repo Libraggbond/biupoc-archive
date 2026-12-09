@@ -3,6 +3,7 @@ title: 'metadata-service-openstack: Openstack Metadata Service Check'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Metadata Service OpenStack
 published: '2025-08-01'
 poc: Public

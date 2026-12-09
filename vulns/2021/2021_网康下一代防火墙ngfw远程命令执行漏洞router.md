@@ -3,6 +3,7 @@ title: 网康下一代防火墙NGFW远程命令执行漏洞router
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 网康
 product: 下一代防火墙
 published: '2021-09-23'
 poc: Not yet public

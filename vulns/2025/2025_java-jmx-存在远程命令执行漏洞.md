@@ -3,6 +3,7 @@ title: Java JMX 存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: Java JMX
 published: '2025-07-31'
 poc: Not yet public

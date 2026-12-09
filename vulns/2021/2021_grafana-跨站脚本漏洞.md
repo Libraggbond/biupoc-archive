@@ -3,6 +3,7 @@ title: grafana 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: grafana
 product: Grafana
 published: '2021-11-04'
 poc: Not yet public

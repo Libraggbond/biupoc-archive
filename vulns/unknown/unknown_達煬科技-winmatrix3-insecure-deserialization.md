@@ -3,6 +3,7 @@ title: 達煬科技｜WinMatrix3 - Insecure Deserialization
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 達煬科技WinMatrix3
 published: ''
 poc: Not yet public

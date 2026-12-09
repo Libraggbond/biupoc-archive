@@ -3,6 +3,7 @@ title: 大华DSS城市安防监控平台 login_init.action 命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 大华
 product: 大华DSS
 published: '2025-01-09'
 poc: Not yet public

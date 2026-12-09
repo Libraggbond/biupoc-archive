@@ -3,6 +3,7 @@ title: 'apache-nifi-rce: Apache NiFi - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache NiFi
 published: '2025-08-01'
 poc: Public

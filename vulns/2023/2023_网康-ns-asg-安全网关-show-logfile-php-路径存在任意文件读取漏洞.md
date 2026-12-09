@@ -3,6 +3,7 @@ title: 网康 NS-ASG 安全网关 /show_logfile.php 路径存在任意文件读�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 网康
 product: 网康NS-ASG
 published: '2023-03-14'
 poc: Not yet public

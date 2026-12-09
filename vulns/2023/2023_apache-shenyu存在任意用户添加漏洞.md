@@ -3,6 +3,7 @@ title: Apache Shenyu存在任意用户添加漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: apache
 product: Apache ShenYu
 published: '2023-12-03'
 poc: Not yet public

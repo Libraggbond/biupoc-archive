@@ -3,6 +3,7 @@ title: 万户ezOFFICE协同管理平台download_old.jsp页面FileName参数-页�
 cve: ''
 severity: 高危
 type: 任意文件下载
+vendor: 万户
 product: ezOFFICE
 published: '2021-01-19'
 poc: Not yet public

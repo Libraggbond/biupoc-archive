@@ -3,6 +3,7 @@ title: 'azure-vnet-ddos-protection: Azure VNet DDoS Unprotected Check'
 cve: ''
 severity: 中危
 type: ''
+vendor: microsoft
 product: azure vnet ddos protection
 published: '2025-08-01'
 poc: Public

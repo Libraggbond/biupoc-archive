@@ -3,6 +3,7 @@ title: LyLme Spage /include/file.php 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: LyLme
 published: '2024-05-20'
 poc: Not yet public

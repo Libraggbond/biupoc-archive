@@ -3,6 +3,7 @@ title: 'file-missing-nginx-rate-limiting: Missing Nginx Rate Limiting Configurat
 cve: ''
 severity: 中危
 type: ''
+vendor: f5
 product: Nginx
 published: '2025-08-01'
 poc: Public

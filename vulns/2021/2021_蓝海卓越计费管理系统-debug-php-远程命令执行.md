@@ -3,6 +3,7 @@ title: 蓝海卓越计费管理系统 debug.php 远程命令执行
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 蓝海卓越计费管理系统
 published: '2021-05-20'
 poc: Not yet public

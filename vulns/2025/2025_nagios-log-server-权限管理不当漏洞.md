@@ -3,6 +3,7 @@ title: Nagios Log Server 权限管理不当漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Nagios Log Server
 published: '2025-11-27'
 poc: Not yet public

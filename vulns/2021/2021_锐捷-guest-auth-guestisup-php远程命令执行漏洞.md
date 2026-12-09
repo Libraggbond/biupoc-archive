@@ -3,6 +3,7 @@ title: 锐捷_/guest_auth/guestIsUp.php远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: 锐捷
 product: 锐捷
 published: '2021-01-19'
 poc: Not yet public

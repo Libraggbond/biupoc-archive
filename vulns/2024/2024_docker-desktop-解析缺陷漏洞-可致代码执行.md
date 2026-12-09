@@ -3,6 +3,7 @@ title: Docker Desktop 解析缺陷漏洞 可致代码执行
 cve: ''
 severity: 高危
 type: 其它
+vendor: ''
 product: docker
 published: '2024-09-13'
 poc: Not yet public

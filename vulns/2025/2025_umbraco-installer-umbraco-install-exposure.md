@@ -3,6 +3,7 @@ title: 'umbraco-installer: Umbraco Install - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: umbraco
 product: umbraco-installer
 published: '2025-08-01'
 poc: Public

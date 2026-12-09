@@ -3,6 +3,7 @@ title: SolarView Compact through 6.00 命令执行漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: contec
 product: SolarView Compact
 published: '2024-02-07'
 poc: Not yet public

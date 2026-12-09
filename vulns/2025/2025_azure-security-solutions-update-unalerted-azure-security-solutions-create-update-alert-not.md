@@ -3,6 +3,7 @@ title: 'azure-security-solutions-update-unalerted: Azure Security Solutions Crea
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Security Solutions
 published: '2025-08-01'
 poc: Public

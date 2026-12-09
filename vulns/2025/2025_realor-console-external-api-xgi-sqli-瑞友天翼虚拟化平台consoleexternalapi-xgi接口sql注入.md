@@ -3,6 +3,7 @@ title: 'realor-console-external-api-xgi-sqli: 瑞友天翼虚拟化平台Console
 cve: ''
 severity: 高危
 type: ''
+vendor: 瑞友天翼
 product: 瑞友天翼虚拟化平台
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 速达软件OA /report/DesignReportSave.jsp 文件写入漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2023
+vendor: ''
 product: 速达软件OA
 published: '2024-07-10'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'solar-log-authbypass: Solar-Log 500 2.8.2 - Incorrect Access Control'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Solar Log
 published: '2025-08-01'
 poc: Public

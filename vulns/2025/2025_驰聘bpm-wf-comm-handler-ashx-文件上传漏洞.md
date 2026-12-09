@@ -3,6 +3,7 @@ title: 驰聘BPM /WF/Comm/Handler.ashx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2023
+vendor: ''
 product: 驰聘BPM
 published: '2025-07-19'
 poc: Public

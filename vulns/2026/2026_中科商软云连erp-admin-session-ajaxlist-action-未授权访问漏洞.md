@@ -3,6 +3,7 @@ title: 中科商软云连ERP /admin/session!ajaxList.action 未授权访问漏�
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: ''
 published: '2026-09-29'
 poc: Not yet public

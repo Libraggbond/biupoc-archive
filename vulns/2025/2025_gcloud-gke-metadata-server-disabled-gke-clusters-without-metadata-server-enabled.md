@@ -3,6 +3,7 @@ title: 'gcloud-gke-metadata-server-disabled: GKE Clusters Without Metadata Serve
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-gke-metadata-server-disabled
 published: '2025-08-01'
 poc: Public

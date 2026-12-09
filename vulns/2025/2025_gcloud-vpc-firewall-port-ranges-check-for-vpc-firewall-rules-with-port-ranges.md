@@ -3,6 +3,7 @@ title: 'gcloud-vpc-firewall-port-ranges: Check for VPC Firewall Rules with Port 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud vpc firewall port ranges
 published: '2025-08-01'
 poc: Public

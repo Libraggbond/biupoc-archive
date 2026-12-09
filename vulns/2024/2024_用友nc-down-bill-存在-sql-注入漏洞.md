@@ -3,6 +3,7 @@ title: 用友NC down/bill 存在 SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2024-05-01'
 poc: Not yet public

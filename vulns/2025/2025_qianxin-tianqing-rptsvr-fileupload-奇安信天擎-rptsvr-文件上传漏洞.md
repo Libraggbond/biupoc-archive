@@ -3,6 +3,7 @@ title: 'qianxin-tianqing-rptsvr-fileupload: 奇安信天擎 RPTSVR 文件上传�
 cve: ''
 severity: 高危
 type: ''
+vendor: 奇安信
 product: 奇安信天擎RPTSVR
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 蓝凌OA /sys/ui/sys_ui_component/sysUiComponent.do 命令执行漏洞
 cve: ''
 severity: 高危
 type: 命令执行,两高一弱2025
+vendor: 蓝凌
 product: 蓝凌OA
 published: '2025-08-29'
 poc: Not yet public

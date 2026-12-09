@@ -3,6 +3,7 @@ title: 铭飞CMS /mcms/search.do SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 铭飞CMS
 published: '2024-11-21'
 poc: Not yet public

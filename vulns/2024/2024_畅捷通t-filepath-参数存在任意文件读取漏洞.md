@@ -3,6 +3,7 @@ title: 畅捷通T+ filepath 参数存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: 用友
 product: 畅捷通T+
 published: '2024-03-01'
 poc: Not yet public

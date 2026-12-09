@@ -3,6 +3,7 @@ title: 'esafenet-cdgserver3-hiddenwatermark-fileupload: 亿赛通电子文档管
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 亿赛通电子文档管理系统
 published: '2025-08-01'
 poc: Public

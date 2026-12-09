@@ -3,6 +3,7 @@ title: 'lvm-exporter-metrics: LVM Exporter Metrics'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: lvm-exporter
 published: '2025-08-01'
 poc: Public

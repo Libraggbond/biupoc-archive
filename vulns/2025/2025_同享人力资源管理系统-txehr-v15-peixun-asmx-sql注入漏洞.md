@@ -3,6 +3,7 @@ title: 同享人力资源管理系统 TXEHR V15 PeiXun.asmx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 同享人力资源管理系统
 published: '2025-10-22'
 poc: Public

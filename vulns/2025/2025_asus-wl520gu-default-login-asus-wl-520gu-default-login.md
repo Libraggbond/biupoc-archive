@@ -3,6 +3,7 @@ title: 'asus-wl520GU-default-login: ASUS WL-520GU - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: asus-wl520gu
 published: '2025-08-01'
 poc: Public

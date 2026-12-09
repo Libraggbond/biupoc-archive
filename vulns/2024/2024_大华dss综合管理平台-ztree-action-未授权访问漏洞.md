@@ -3,6 +3,7 @@ title: 大华DSS综合管理平台 ztree.action 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: 大华
 product: 大华DSS综合管理平台
 published: '2024-11-22'
 poc: Not yet public

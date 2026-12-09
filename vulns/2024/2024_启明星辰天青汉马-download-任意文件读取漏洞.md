@@ -3,6 +3,7 @@ title: 启明星辰天青汉马 download 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: 启明星辰
 product: 启明星辰天青汉马
 published: '2024-07-25'
 poc: Not yet public

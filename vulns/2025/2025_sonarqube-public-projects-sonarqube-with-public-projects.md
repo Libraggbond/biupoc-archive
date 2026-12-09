@@ -3,6 +3,7 @@ title: 'sonarqube-public-projects: Sonarqube with public projects'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: sonarqube public projects
 published: '2025-08-01'
 poc: Public

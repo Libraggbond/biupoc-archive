@@ -3,6 +3,7 @@ title: 'saltbo-zpan-installer: Saltbo/zpan Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: saltbo
 product: Saltbo zpan installer
 published: '2025-08-01'
 poc: Public

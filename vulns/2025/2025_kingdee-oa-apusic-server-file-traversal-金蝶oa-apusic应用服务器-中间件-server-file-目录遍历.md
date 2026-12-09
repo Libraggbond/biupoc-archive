@@ -3,6 +3,7 @@ title: 'kingdee-oa-apusic-server-file-traversal: 金蝶OA Apusic应用服务器(
 cve: ''
 severity: 低危
 type: ''
+vendor: 金蝶
 product: 金蝶天燕Apusic应用服务器
 published: '2025-08-01'
 poc: Public

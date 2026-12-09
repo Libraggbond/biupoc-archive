@@ -3,6 +3,7 @@ title: 'ruby-on-rails-framework-exceptions: Ruby on Rails Framework Exceptions'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Ruby on Rails Framework
 published: '2025-08-01'
 poc: Public

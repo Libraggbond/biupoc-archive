@@ -3,6 +3,7 @@ title: 'optilink-ont1gew-gpon-rce: OptiLink ONT1GEW GPON Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OptiLink ONT1GEW GPON
 published: '2025-08-01'
 poc: Public

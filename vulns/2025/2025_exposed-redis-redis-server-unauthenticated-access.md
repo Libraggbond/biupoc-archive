@@ -3,6 +3,7 @@ title: 'exposed-redis: Redis Server - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: redis
 product: Redis Server
 published: '2025-08-01'
 poc: Public

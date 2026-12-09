@@ -3,6 +3,7 @@ title: 'cloudfront-viewer-policy: CloudFront Viewer Protocol Policy'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: CloudFront Viewer Policy
 published: '2025-08-01'
 poc: Public

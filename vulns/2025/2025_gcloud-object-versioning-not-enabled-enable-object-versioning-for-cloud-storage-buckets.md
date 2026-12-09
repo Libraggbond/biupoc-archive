@@ -3,6 +3,7 @@ title: 'gcloud-object-versioning-not-enabled: Enable Object Versioning for Cloud
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud
 published: '2025-08-01'
 poc: Public

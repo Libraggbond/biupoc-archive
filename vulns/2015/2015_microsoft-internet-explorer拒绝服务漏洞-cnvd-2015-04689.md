@@ -3,6 +3,7 @@ title: Microsoft Internet Explorer拒绝服务漏洞（CNVD-2015-04689）
 cve: ''
 severity: 高危
 type: 内存损坏
+vendor: microsoft
 product: internet_explorer
 published: '2015-07-15'
 poc: Not yet public

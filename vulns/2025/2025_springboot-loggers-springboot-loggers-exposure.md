@@ -3,6 +3,7 @@ title: 'springboot-loggers: Springboot Loggers - Exposure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot loggers
 published: '2025-08-01'
 poc: Public

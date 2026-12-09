@@ -3,6 +3,7 @@ title: 'putty-private-key-disclosure: Putty Private Key Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: putty
 product: Putty
 published: '2025-08-01'
 poc: Public

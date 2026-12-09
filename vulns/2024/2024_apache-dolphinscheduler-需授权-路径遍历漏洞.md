@@ -3,6 +3,7 @@ title: Apache DolphinScheduler 需授权 路径遍历漏洞
 cve: ''
 severity: 高危
 type: 任意文件下载/读取
+vendor: apache
 product: Apache DolphinScheduler
 published: '2024-09-24'
 poc: Not yet public

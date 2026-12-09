@@ -3,6 +3,7 @@ title: 'officeweb365-savedraw-fileupload: OfficeWeb365 SaveDraw 任意文件上�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: OfficeWeb365 SaveDraw
 published: '2025-08-01'
 poc: Public

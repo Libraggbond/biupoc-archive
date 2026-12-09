@@ -3,6 +3,7 @@ title: 宏景人力资源信息管理系统 HrSoapService 存在XML实体注入�
 cve: ''
 severity: 严重
 type: XXE
+vendor: 宏景
 product: 宏景人力资源信息管理系统
 published: '2023-01-12'
 poc: Not yet public

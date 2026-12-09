@@ -3,6 +3,7 @@ title: WebCards '添加图像宏指令'任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: WebCards
 published: '2008-11-01'
 poc: Not yet public

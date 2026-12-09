@@ -3,6 +3,7 @@ title: 金碟OA系统get_nodes.jsp文件node参数-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: oasys
 published: '2021-01-19'
 poc: Not yet public

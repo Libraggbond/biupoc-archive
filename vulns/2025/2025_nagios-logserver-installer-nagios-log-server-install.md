@@ -3,6 +3,7 @@ title: 'nagios-logserver-installer: Nagios Log Server - Install'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Nagios Log Server
 published: '2025-08-01'
 poc: Public

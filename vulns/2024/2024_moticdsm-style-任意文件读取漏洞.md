@@ -3,6 +3,7 @@ title: MoticDSM style 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: xiamen-motic
 product: MoticDSM
 published: '2024-08-20'
 poc: Not yet public

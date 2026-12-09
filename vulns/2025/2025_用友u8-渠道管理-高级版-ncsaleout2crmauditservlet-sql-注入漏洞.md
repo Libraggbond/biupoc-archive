@@ -3,6 +3,7 @@ title: 用友U8 渠道管理(高级版) /NCSaleOut2CRMAuditServlet SQL 注入漏
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: 用友
 product: 用友U8
 published: '2025-11-14'
 poc: Not yet public

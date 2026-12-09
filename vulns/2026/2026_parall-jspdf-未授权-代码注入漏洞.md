@@ -3,6 +3,7 @@ title: Parall Jspdf 未授权 代码注入漏洞
 cve: ''
 severity: 高危
 type: 代码执行
+vendor: ''
 product: Parall Jspdf
 published: '2026-02-26'
 poc: Not yet public

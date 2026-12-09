@@ -3,6 +3,7 @@ title: 'nginx-api-traversal: Nginx Plus Rest API - Traversal'
 cve: ''
 severity: 高危
 type: ''
+vendor: nginx
 product: nginx-api-traversal
 published: '2025-08-01'
 poc: Public

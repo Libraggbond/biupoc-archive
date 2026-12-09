@@ -3,6 +3,7 @@ title: Sybase M-Business Anywhere Server agd.exe encodeUsername远程代码执�
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: ''
 product: Sybase M-Business Anywhere Server
 published: '2022-02-08'
 poc: Not yet public

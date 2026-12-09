@@ -3,6 +3,7 @@ title: 'azure-takeover-detection: Microsoft Azure Takeover Detection'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Microsoft Azure Takeover Detection
 published: '2025-08-01'
 poc: Public

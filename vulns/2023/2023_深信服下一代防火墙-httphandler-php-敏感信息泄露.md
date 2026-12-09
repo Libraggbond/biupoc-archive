@@ -3,6 +3,7 @@ title: 深信服下一代防火墙 HttpHandler.php 敏感信息泄露
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: 深信服
 product: 下一代防火墙
 published: '2023-10-07'
 poc: Not yet public

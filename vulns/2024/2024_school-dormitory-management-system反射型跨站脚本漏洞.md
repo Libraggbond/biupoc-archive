@@ -3,6 +3,7 @@ title: School Dormitory Management System反射型跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: school_dormitory_management_system_project
 product: School Dormitory Management System
 published: '2024-02-22'
 poc: Not yet public

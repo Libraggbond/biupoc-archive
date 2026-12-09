@@ -3,6 +3,7 @@ title: 'samsung-wlan-default-login: Samsung Wlan AP (WEA453e) Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Samsung Wlan
 published: '2025-08-01'
 poc: Public

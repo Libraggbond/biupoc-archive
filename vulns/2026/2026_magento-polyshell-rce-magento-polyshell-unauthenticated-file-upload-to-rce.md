@@ -3,6 +3,7 @@ title: 'magento-polyshell-rce: Magento PolyShell – Unauthenticated File Upload
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Magento PolyShell
 published: '2026-04-09'
 poc: Public

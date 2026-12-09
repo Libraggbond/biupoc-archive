@@ -3,6 +3,7 @@ title: QNAP VioStor NVR和QNAP NAS 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 远程代码执行
+vendor: ''
 product: QNAP VioStor NVR和QNAP NAS
 published: '2013-06-08'
 poc: Not yet public

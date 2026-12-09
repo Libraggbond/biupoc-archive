@@ -3,6 +3,7 @@ title: 多个OEM安全接入网关 /sslvpn/sslvpn_client.php 任意文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: OEM安全 接入 网关
 published: '2024-03-31'
 poc: Not yet public

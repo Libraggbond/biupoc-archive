@@ -3,6 +3,7 @@ title: Froxlor SImExporter.php 任意文件上传漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: froxlor
 product: Froxlor
 published: '2024-02-07'
 poc: Not yet public

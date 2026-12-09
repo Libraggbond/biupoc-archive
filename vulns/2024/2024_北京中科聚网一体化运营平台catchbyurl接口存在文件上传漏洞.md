@@ -3,6 +3,7 @@ title: 北京中科聚网一体化运营平台catchByUrl接口存在文件上传
 cve: ''
 severity: 高危
 type: 任意文件上传
+vendor: ''
 product: 中科聚网一体化运营平台
 published: '2024-05-03'
 poc: Not yet public

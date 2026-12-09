@@ -3,6 +3,7 @@ title: 用友时空KSOA /servlet/com.sksoft.bill.QueryService SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友时空KSOA
 published: '2023-09-01'
 poc: Not yet public

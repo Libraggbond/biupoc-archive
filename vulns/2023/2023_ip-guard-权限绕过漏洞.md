@@ -3,6 +3,7 @@ title: IP-guard 权限绕过漏洞
 cve: ''
 severity: 严重
 type: 鉴权绕过
+vendor: ''
 product: IpGuard
 published: '2023-11-16'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Altenergy 电力系统控制软件 set_timezone 未授权 命令注入漏
 cve: ''
 severity: 严重
 type: ''
+vendor: ''
 product: Altenergy电力系统控制软件
 published: '2024-08-22'
 poc: Not yet public

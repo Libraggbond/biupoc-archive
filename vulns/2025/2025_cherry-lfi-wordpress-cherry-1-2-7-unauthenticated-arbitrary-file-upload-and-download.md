@@ -3,6 +3,7 @@ title: 'cherry-lfi: WordPress Cherry < 1.2.7 - Unauthenticated Arbitrary File Up
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Cherry
 published: '2025-08-01'
 poc: Public

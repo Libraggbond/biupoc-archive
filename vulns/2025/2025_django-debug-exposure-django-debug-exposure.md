@@ -3,6 +3,7 @@ title: 'django-debug-exposure: Django Debug Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: django
 product: django-debug-exposure
 published: '2025-08-01'
 poc: Public

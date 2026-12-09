@@ -3,6 +3,7 @@ title: 'file-mongodb-http-interface-enabled: MongoDB HTTP Interface Enabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: MongoDB
 published: '2025-08-01'
 poc: Public

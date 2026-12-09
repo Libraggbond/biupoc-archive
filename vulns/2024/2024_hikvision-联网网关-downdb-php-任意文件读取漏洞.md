@@ -3,6 +3,7 @@ title: HIKVISION 联网网关 downdb.php 任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: hikvision
 product: HIKVISION
 published: '2024-04-23'
 poc: Not yet public

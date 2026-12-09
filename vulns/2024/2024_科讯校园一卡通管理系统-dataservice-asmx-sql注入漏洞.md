@@ -3,6 +3,7 @@ title: 科讯校园一卡通管理系统 DataService.asmx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 科讯校园一卡通管理系统
 published: '2024-08-09'
 poc: Not yet public

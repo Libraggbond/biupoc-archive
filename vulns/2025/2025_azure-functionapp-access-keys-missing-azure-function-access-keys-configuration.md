@@ -3,6 +3,7 @@ title: 'azure-functionapp-access-keys-missing: Azure Function Access Keys Config
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure Function App
 published: '2025-08-01'
 poc: Public

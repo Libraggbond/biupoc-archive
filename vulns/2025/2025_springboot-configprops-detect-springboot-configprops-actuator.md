@@ -3,6 +3,7 @@ title: 'springboot-configprops: Detect Springboot Configprops Actuator'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot configprops
 published: '2025-08-01'
 poc: Public

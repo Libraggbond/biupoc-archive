@@ -3,6 +3,7 @@ title: NetgearProSafeVPN防火墙FVS318型号默认口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: netgear
 product: Netgear ProSafeVPN
 published: '2021-01-19'
 poc: Not yet public

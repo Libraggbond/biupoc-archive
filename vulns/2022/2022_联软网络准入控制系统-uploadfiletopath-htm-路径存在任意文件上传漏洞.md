@@ -3,6 +3,7 @@ title: 联软网络准入控制系统 /uploadfileToPath.htm 路径存在任意�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 联软网络准入控制系统
 published: '2022-08-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Guns快速开发平台 Shiro反序列化
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: apache
 product: Guns
 published: '2023-12-12'
 poc: Not yet public

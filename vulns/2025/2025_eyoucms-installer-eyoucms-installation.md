@@ -3,6 +3,7 @@ title: 'eyoucms-installer: EyouCMS - Installation'
 cve: ''
 severity: 高危
 type: ''
+vendor: eyoucms
 product: eyoucms
 published: '2025-08-01'
 poc: Public

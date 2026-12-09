@@ -3,6 +3,7 @@ title: Minio 服务器默认账户密码
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: minio
 product: MinIO
 published: '2021-02-07'
 poc: Not yet public

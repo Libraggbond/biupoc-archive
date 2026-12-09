@@ -3,6 +3,7 @@ title: 正方教务管理系统 RzptManage 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: ''
 product: 正方教务管理系统
 published: '2023-11-01'
 poc: Public

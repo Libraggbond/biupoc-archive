@@ -3,6 +3,7 @@ title: 关于NC系统工作桌面状态查询存在SQL注入漏洞的安全通�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: NC系统
 published: '2025-02-18'
 poc: Not yet public

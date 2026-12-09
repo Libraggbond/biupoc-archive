@@ -3,6 +3,7 @@ title: 用友NC filePath 参数存在路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: 用友
 product: 用友NC
 published: '2023-09-06'
 poc: Not yet public

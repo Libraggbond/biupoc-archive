@@ -3,6 +3,7 @@ title: Bug Finder MineStack 跨站脚本漏洞
 cve: ''
 severity: 中危
 type: XSS
+vendor: ''
 product: MineStack
 published: '2023-07-24'
 poc: Not yet public

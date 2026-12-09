@@ -3,6 +3,7 @@ title: 'slims-xss: Senayan Library Management System v9.4.0(SLIMS 9) - Cross Sit
 cve: ''
 severity: 中危
 type: ''
+vendor: slims
 product: Senayan Library Management System
 published: '2025-08-01'
 poc: Public

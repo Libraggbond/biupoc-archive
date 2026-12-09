@@ -3,6 +3,7 @@ title: 致远M3 Server /mobile_portal/api/pns/message/send/batch/6_1sp1 反序�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: ''
 product: 致远M3 Server
 published: '2023-08-14'
 poc: Not yet public

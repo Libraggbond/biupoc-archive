@@ -3,6 +3,7 @@ title: 上海普华科技发展股份有限公司PowerPMS接口GetFilesData处�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: PowerPMS
 published: '2025-02-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'cs-cart-unauthenticated-lfi: CS-Cart - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cs-cart
 published: '2025-08-01'
 poc: Public

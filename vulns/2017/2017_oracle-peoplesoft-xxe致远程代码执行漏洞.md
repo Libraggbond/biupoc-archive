@@ -3,6 +3,7 @@ title: Oracle PeopleSoft XXE致远程代码执行漏洞
 cve: ''
 severity: 严重
 type: XXE
+vendor: oracle
 product: Oracle
 published: '2017-04-25 03:59:00'
 poc: Not yet public

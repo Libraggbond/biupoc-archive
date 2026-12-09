@@ -3,6 +3,7 @@ title: 'gocd-encryption-key: GoCd Encryption Key'
 cve: ''
 severity: 低危
 type: ''
+vendor: thoughtworks
 product: gocd
 published: '2025-08-01'
 poc: Public

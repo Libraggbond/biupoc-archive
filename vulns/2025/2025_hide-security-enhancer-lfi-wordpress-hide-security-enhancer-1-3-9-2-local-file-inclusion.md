@@ -3,6 +3,7 @@ title: 'hide-security-enhancer-lfi: WordPress Hide Security Enhancer 1.3.9.2 Loc
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: WordPress Hide Security Enhancer
 published: '2025-08-01'
 poc: Public

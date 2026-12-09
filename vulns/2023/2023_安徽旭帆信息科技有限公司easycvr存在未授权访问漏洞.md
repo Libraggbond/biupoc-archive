@@ -3,6 +3,7 @@ title: 安徽旭帆信息科技有限公司EasyCVR存在未授权访问漏洞
 cve: ''
 severity: 中危
 type: 认证绕过/未认证
+vendor: ''
 product: EasyCVR
 published: '2023-11-22'
 poc: Not yet public

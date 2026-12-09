@@ -3,6 +3,7 @@ title: KindEditor /upload_json.php 路径存在任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: kindsoft
 product: KindEditor
 published: '2023-03-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 金蝶云星空 /MOBFileUpload.ashx 路径存在任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件上传
+vendor: 金蝶
 product: 金蝶云星空
 published: '2022-09-09'
 poc: Public

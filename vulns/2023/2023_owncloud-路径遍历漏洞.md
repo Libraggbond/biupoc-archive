@@ -3,6 +3,7 @@ title: ownCloud 路径遍历漏洞
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: owncloud
 product: ownCloud
 published: '2023-02-15'
 poc: Not yet public

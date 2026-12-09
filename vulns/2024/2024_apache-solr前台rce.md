@@ -3,6 +3,7 @@ title: Apache Solr前台RCE
 cve: ''
 severity: 高危
 type: 远程命令执行
+vendor: apache
 product: Apache Solr
 published: '2024-08-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'generic-rfi: Generic Remote File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: generic-rfi
 published: '2025-08-01'
 poc: Public

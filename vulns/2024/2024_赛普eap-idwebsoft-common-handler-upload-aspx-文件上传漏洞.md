@@ -3,6 +3,7 @@ title: 赛普EAP /IDWebSoft/Common/Handler/Upload.aspx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: 赛普EAP
 published: '2024-11-21'
 poc: Not yet public

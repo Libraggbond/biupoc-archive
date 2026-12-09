@@ -3,6 +3,7 @@ title: MagicFlow 防火墙网关 /msa/main.xp 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: MagicFlow
 published: '2023-03-14'
 poc: Not yet public

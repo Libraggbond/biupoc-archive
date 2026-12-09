@@ -3,6 +3,7 @@ title: Oracle WebLogic Core 组件远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程代码执行
+vendor: oracle
 product: Oracle
 published: '2023-10-18'
 poc: Not yet public

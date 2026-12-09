@@ -3,6 +3,7 @@ title: 廣達電腦 QOCA aim - Authorization Bypass
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 廣達電腦QOCA aim
 published: ''
 poc: Not yet public

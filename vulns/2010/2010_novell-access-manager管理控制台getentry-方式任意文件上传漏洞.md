@@ -3,6 +3,7 @@ title: Novell Access Manager管理控制台getEntry()方式任意文件上传漏
 cve: ''
 severity: 中危
 type: 路径遍历
+vendor: ''
 product: Novell Access Manager
 published: '2010-06-19'
 poc: Not yet public

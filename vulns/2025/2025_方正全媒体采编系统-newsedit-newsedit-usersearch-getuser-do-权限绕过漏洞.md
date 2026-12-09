@@ -3,6 +3,7 @@ title: 方正全媒体采编系统 /newsedit/newsedit/userSearch/getUser.do 权�
 cve: ''
 severity: 高危
 type: 权限绕过,HW-2025
+vendor: 方正
 product: 方正全媒体采编系统
 published: '2025-07-22'
 poc: Not yet public

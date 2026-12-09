@@ -3,6 +3,7 @@ title: lsfusion /login_check 默认口令漏洞
 cve: ''
 severity: 高危
 type: 默认口令,AI
+vendor: ''
 product: lsfusion
 published: '2025-11-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: TYPO3 Backend File Upload/FAL扩展任意文件上传漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: mmc
 product: TYPO3
 published: '2014-05-20'
 poc: Not yet public

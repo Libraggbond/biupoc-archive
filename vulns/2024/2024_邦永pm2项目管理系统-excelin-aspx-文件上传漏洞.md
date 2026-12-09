@@ -3,6 +3,7 @@ title: 邦永PM2项目管理系统 /ExcelIn.aspx 文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传,HW-2024
+vendor: ''
 product: 邦永PM2项目管理系统
 published: '2024-08-07'
 poc: Not yet public

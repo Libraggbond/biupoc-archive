@@ -3,6 +3,7 @@ title: 孚盟云CRM Price_detail.aspx 存在SQL注入漏洞.docx
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 孚盟云
 product: 孚盟云CRM
 published: '2026-06-03'
 poc: Not yet public

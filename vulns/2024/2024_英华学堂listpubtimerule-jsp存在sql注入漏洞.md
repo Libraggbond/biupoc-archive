@@ -3,6 +3,7 @@ title: 英华学堂listpubtimerule.jsp存在sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 英华学堂
 published: '2024-08-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'httpbin-contenttype-xss: HTTPBin - Cross-Site Scripting'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: httpbin
 published: '2025-08-01'
 poc: Public

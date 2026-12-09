@@ -3,6 +3,7 @@ title: 新中新中小学智慧校园信息管理系统Upload接口存在任意�
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: 新中新中小学智慧校园信息管理系统
 published: '2024-07-15'
 poc: Public

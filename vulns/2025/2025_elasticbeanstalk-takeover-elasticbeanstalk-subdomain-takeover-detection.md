@@ -3,6 +3,7 @@ title: 'elasticbeanstalk-takeover: ElasticBeanstalk Subdomain Takeover Detection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ElasticBeanstalk Subdomain Takeover Detection
 published: '2025-08-01'
 poc: Public

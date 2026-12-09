@@ -3,6 +3,7 @@ title: EPP Server /cities 文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: EPP Server
 published: '2026-04-30'
 poc: Public

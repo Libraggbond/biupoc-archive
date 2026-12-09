@@ -3,6 +3,7 @@ title: 'nifi-unauth: Apache NiFi - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: apache
 product: Apache NiFi
 published: '2025-08-01'
 poc: Public

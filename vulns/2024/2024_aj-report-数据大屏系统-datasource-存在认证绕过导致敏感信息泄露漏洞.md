@@ -3,6 +3,7 @@ title: AJ-Report 数据大屏系统 dataSource 存在认证绕过导致敏感信
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: anji-plus
 product: AJ-Report
 published: '2024-06-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: WordPress Welcart e-Commerce 插件 content-log.php 文件 logfile 参数
 cve: ''
 severity: 严重
 type: 文件读取
+vendor: wordpress
 product: WordPress Welcart e-Commerce插件
 published: '2023-05-11'
 poc: Not yet public

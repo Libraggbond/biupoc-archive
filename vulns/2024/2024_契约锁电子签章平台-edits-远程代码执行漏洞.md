@@ -3,6 +3,7 @@ title: 契约锁电子签章平台 edits 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行,HW-2024
+vendor: ''
 product: 契约锁电子签章平台
 published: '2024-08-06'
 poc: Not yet public

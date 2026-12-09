@@ -3,6 +3,7 @@ title: pigcms前台任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: pigcms
 published: '2022-04-26'
 poc: Not yet public

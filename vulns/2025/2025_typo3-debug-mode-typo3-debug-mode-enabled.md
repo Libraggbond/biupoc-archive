@@ -3,6 +3,7 @@ title: 'typo3-debug-mode: TYPO3 Debug Mode Enabled'
 cve: ''
 severity: 低危
 type: ''
+vendor: typo3
 product: typo3 debug mode
 published: '2025-08-01'
 poc: Public

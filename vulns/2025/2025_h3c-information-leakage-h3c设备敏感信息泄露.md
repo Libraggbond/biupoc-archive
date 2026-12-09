@@ -3,6 +3,7 @@ title: 'h3c-information-leakage: H3C设备敏感信息泄露'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: h3c information leakage
 published: '2025-08-01'
 poc: Public

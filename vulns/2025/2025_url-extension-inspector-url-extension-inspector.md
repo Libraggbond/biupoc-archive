@@ -3,6 +3,7 @@ title: 'url-extension-inspector: URL Extension Inspector'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: URL Extension Inspector
 published: '2025-08-01'
 poc: Public

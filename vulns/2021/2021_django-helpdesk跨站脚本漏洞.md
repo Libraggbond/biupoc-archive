@@ -3,6 +3,7 @@ title: django-helpdesk跨站脚本漏洞
 cve: ''
 severity: 高危
 type: XSS
+vendor: djangoproject
 product: Django
 published: '2021-12-01'
 poc: Not yet public

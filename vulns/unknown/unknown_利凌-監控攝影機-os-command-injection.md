@@ -3,6 +3,7 @@ title: 利凌｜監控攝影機 - OS Command Injection
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 利凌監控攝影機
 published: ''
 poc: Not yet public

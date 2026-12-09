@@ -3,6 +3,7 @@ title: 'cs141-default-login: UPS Adapter CS141 SNMP Module Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: generex
 product: cs141-default-login
 published: '2025-08-01'
 poc: Public

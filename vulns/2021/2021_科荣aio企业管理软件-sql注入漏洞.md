@@ -3,6 +3,7 @@ title: 科荣AIO企业管理软件 SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 科荣AIO企业管理软件
 published: '2021-07-26'
 poc: Not yet public

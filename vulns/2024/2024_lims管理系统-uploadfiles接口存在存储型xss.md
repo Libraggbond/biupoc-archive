@@ -3,6 +3,7 @@ title: LIMS管理系统 UploadFiles接口存在存储型XSS
 cve: ''
 severity: 中危
 type: 任意文件上传
+vendor: ''
 product: LIMS管理
 published: '2024-03-19'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'gcloud-vm-ip-forwarding-enabled: IP Forwarding Not Disabled for VM Insta
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: gcloud-vm-ip-forwarding-enabled
 published: '2025-08-01'
 poc: Public

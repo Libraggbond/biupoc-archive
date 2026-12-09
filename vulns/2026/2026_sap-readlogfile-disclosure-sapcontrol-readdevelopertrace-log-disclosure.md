@@ -3,6 +3,7 @@ title: 'sap-readlogfile-disclosure: SAPControl ReadDeveloperTrace Log - Disclosu
 cve: ''
 severity: 中危
 type: ''
+vendor: sap
 product: SAP
 published: '2026-02-24'
 poc: Public

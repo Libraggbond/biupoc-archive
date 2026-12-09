@@ -3,6 +3,7 @@ title: Apache Struts 多个开放重定向漏洞
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: apache
 product: Apache Struts
 published: '2013-07-20'
 poc: Not yet public

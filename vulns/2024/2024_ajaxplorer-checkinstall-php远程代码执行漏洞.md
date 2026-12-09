@@ -3,6 +3,7 @@ title: AjaXplorer checkInstall.php远程代码执行漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: AjaXplorer
 published: '2024-01-18'
 poc: Not yet public

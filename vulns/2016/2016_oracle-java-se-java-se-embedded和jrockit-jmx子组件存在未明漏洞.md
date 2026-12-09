@@ -3,6 +3,7 @@ title: Oracle Java SE、Java SE Embedded和JRockit JMX子组件存在未明漏�
 cve: ''
 severity: 高危
 type: 代码问题
+vendor: oracle
 product: jre
 published: '2016-04-22'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'ollama-improper-authorization: Ollama - Improper Authorization'
 cve: ''
 severity: 中危
 type: ''
+vendor: ollama
 product: Ollama
 published: '2026-01-16'
 poc: Public

@@ -3,6 +3,7 @@ title: 'google-maps-api-ssl-csp-bypass: Content-Security-Policy Bypass - Google 
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: google-maps-api
 published: '2025-08-01'
 poc: Public

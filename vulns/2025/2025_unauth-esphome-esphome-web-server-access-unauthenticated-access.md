@@ -3,6 +3,7 @@ title: 'unauth-esphome: ESPHome Web Server access - Unauthenticated Access'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ESPHome Web Server
 published: '2025-08-01'
 poc: Public

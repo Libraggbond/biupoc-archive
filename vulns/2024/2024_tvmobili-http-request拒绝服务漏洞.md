@@ -3,6 +3,7 @@ title: TVMOBili HTTP Request拒绝服务漏洞
 cve: ''
 severity: 中危
 type: Dos
+vendor: ''
 product: TVMOBili
 published: '2024-03-29'
 poc: Not yet public

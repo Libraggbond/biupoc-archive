@@ -3,6 +3,7 @@ title: 赛蓝企业管理系统 EHR_Holidays/SubmitUploadify 任意文件上传�
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: 赛蓝
 product: 赛蓝企业管理系统
 published: '2024-08-07'
 poc: Not yet public

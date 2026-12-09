@@ -3,6 +3,7 @@ title: 天地伟业Easy7 /Easy7/apps/WebService/GetOtherDomainServer.jsp 服务�
 cve: ''
 severity: 高危
 type: 服务器端请求伪造
+vendor: 天地伟业
 product: 天地伟业Easy7
 published: '2026-04-24'
 poc: Public

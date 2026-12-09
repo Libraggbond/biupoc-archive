@@ -3,6 +3,7 @@ title: WordPress plugin VikBooking Hotel Booking Engine & PMS 跨站请求伪造
 cve: ''
 severity: 高危
 type: CSRF
+vendor: wordpress
 product: VikBooking
 published: '2025-01-28'
 poc: Not yet public

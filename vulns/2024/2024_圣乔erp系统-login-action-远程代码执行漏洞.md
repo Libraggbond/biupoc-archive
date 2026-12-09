@@ -3,6 +3,7 @@ title: 圣乔ERP系统 login.action 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 圣乔ERP系统
 published: '2024-12-25'
 poc: Not yet public

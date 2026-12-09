@@ -3,6 +3,7 @@ title: 雲發互動科技有限公司 Super 8 livechat SDK - Cross-site Scriptin
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Super 8 livechat SDK
 published: ''
 poc: Not yet public

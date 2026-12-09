@@ -3,6 +3,7 @@ title: 'gcp-func-default-svc-acc: Google Cloud Functions Using Default Service A
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Google Cloud Functions
 published: '2025-08-01'
 poc: Public

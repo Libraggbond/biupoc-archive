@@ -3,6 +3,7 @@ title: 万户OA jsFileUpload-任意文件上传获得Shell
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: 万户
 product: 万户OA
 published: '2021-07-06'
 poc: Not yet public

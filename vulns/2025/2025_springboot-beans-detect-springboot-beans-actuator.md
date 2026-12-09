@@ -3,6 +3,7 @@ title: 'springboot-beans: Detect Springboot Beans Actuator'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: springboot beans
 published: '2025-08-01'
 poc: Public

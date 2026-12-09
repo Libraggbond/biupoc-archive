@@ -3,6 +3,7 @@ title: 苹果IOS端IPA签名工具 /api/sign/sign 命令执行漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: apple
 product: 苹果IOS端IPA签名工具
 published: '2024-11-21'
 poc: Not yet public

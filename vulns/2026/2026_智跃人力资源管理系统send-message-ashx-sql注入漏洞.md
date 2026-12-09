@@ -3,6 +3,7 @@ title: 智跃人力资源管理系统send_message.ashx SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: ''
 published: '2026-11-08'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友NC-Cloud blobRefClassSearch 不安全的反序列化漏洞
 cve: ''
 severity: 中危
 type: Code-execution
+vendor: 用友
 product: 用友NC
 published: '2024-07-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Microsoft DirectX DirectPlay 堆溢出远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 未授权访问
+vendor: microsoft
 product: Tplay
 published: '2012-12-12'
 poc: Not yet public

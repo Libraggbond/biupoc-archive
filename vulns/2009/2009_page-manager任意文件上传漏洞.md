@@ -3,6 +3,7 @@ title: Page Manager任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: ''
 product: Page Manager
 published: '2009-09-08'
 poc: Not yet public

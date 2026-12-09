@@ -3,6 +3,7 @@ title: 'dlink-ac-default-password: D-Link AC管理系统默认账号密码'
 cve: ''
 severity: 高危
 type: ''
+vendor: d-link
 product: D-Link AC
 published: '2025-08-01'
 poc: Public

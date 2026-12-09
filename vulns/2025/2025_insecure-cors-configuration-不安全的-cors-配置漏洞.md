@@ -3,6 +3,7 @@ title: 'insecure-cors-configuration: 不安全的 CORS 配置漏洞'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: insecure-cors-configuration
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: Array Networks APV应用交付系统 ping_hosts 存在命令注入漏洞
 cve: ''
 severity: 严重
 type: 命令执行
+vendor: ''
 product: Array Networks APV
 published: '2024-09-18'
 poc: Not yet public

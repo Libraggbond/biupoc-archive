@@ -3,6 +3,7 @@ title: 云连ERP管理系统 /gateway/download!download.action 代码执行漏�
 cve: ''
 severity: 严重
 type: 代码执行
+vendor: ''
 product: 云连ERP管理系统
 published: '2026-07-20'
 poc: Not yet public

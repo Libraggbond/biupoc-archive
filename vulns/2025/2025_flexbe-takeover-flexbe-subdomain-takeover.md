@@ -3,6 +3,7 @@ title: 'flexbe-takeover: Flexbe Subdomain Takeover'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Flexbe
 published: '2025-08-01'
 poc: Public

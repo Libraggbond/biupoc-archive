@@ -3,6 +3,7 @@ title: 'hasura-graphql-psql-exec: Hasura GraphQL Engine - Remote Code Execution'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Hasura GraphQL Engine
 published: '2025-08-01'
 poc: Public

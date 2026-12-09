@@ -3,6 +3,7 @@ title: 'tongda-session-disclosure: Tongda User Session Disclosure'
 cve: ''
 severity: 中危
 type: ''
+vendor: 通达
 product: Tongda
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'slims-8-akasia-xss: Senayan Library Management System v8.3.1 (Akasia) - 
 cve: ''
 severity: 中危
 type: ''
+vendor: slims
 product: slims 8 akasia
 published: '2025-08-01'
 poc: Public

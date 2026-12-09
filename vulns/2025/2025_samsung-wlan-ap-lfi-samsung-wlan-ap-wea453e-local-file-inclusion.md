@@ -3,6 +3,7 @@ title: 'samsung-wlan-ap-lfi: Samsung WLAN AP WEA453e - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Samsung WLAN AP WEA453e
 published: '2025-08-01'
 poc: Public

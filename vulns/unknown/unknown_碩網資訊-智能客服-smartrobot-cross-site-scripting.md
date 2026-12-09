@@ -3,6 +3,7 @@ title: 碩網資訊 智能客服 SmartRobot - Cross-site Scripting
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 碩網資訊 智能客服SmartRobot
 published: ''
 poc: Not yet public

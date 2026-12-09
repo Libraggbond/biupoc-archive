@@ -3,6 +3,7 @@ title: 联软 UniSDP 零信任访问控制系统 token 信息泄露漏洞
 cve: ''
 severity: 中危
 type: Info-Disclosure
+vendor: ''
 product: 联软UniSDP
 published: '2024-08-09'
 poc: Public

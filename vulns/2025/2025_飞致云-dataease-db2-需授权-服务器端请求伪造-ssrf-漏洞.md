@@ -3,6 +3,7 @@ title: 飞致云 Dataease DB2 需授权 服务器端请求伪造(SSRF)漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: dataease
 product: 飞致云Dataease DB2
 published: '2025-09-15'
 poc: Not yet public

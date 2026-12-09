@@ -3,6 +3,7 @@ title: Lepus数据库监控系统-弱口令
 cve: ''
 severity: 中危
 type: 弱口令
+vendor: ''
 product: Lepus数据库监控系统
 published: '2021-01-19'
 poc: Not yet public

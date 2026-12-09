@@ -3,6 +3,7 @@ title: OurPhp ourphp_bannerview.php SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2024-12-18'
 poc: Not yet public

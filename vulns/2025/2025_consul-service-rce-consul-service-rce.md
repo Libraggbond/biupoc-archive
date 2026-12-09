@@ -3,6 +3,7 @@ title: 'consul-service-rce: Consul Service RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: consul-service-rce
 published: '2025-09-01'
 poc: Not yet public

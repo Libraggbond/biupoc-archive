@@ -3,6 +3,7 @@ title: 'cloudflare-cdn-csp-bypass: Content-Security-Policy Bypass - Cloudflare C
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Cloudflare CDN
 published: '2025-08-01'
 poc: Public

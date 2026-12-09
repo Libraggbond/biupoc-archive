@@ -3,6 +3,7 @@ title: 锐捷vpn /cgi-bin/main.cgi 未授权访问漏洞
 cve: ''
 severity: 中危
 type: 未授权访问,两高一弱2025
+vendor: 锐捷
 product: 锐捷vpn
 published: '2025-09-05'
 poc: Not yet public

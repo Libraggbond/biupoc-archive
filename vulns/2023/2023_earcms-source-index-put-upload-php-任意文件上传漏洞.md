@@ -3,6 +3,7 @@ title: EarCMS /source/index/put_upload.php 任意文件上传漏洞
 cve: ''
 severity: 严重
 type: 文件上传
+vendor: ''
 product: EarCMS
 published: '2023-09-05'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Tenda FH1202 SetClientState 栈溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Tenda FH1202
 published: '2024-06-28'
 poc: Not yet public

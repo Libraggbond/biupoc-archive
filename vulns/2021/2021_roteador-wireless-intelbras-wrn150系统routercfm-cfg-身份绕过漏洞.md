@@ -3,6 +3,7 @@ title: Roteador Wireless Intelbras WRN150系统RouterCfm.cfg-身份绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Roteador Wireless Intelbras WRN150
 published: '2021-01-19'
 poc: Not yet public

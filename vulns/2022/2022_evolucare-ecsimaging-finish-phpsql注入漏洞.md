@@ -3,6 +3,7 @@ title: Evolucare Ecsimaging finish.phpSQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Gin
 published: '2022-03-04'
 poc: Not yet public

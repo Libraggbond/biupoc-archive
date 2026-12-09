@@ -3,6 +3,7 @@ title: Office365 Autodiscover 开放重定向漏洞
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Office365
 published: '2024-02-07'
 poc: Not yet public

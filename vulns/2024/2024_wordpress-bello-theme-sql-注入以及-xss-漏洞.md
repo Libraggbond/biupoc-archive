@@ -3,6 +3,7 @@ title: WordPress Bello Theme SQL 注入以及 XSS 漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: wordpress
 product: WordPress
 published: '2024-07-04'
 poc: Not yet public

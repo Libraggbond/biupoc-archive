@@ -3,6 +3,7 @@ title: WordPress Plugin BookIt 安全漏洞
 cve: ''
 severity: 高危
 type: 权限绕过
+vendor: wordpress
 product: bookit
 published: '2023-06-30'
 poc: Not yet public

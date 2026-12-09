@@ -3,6 +3,7 @@ title: 万户OA freemarkerQa 接口存在远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: 万户
 product: 万户OA
 published: '2023-10-08 15:06:34'
 poc: Not yet public

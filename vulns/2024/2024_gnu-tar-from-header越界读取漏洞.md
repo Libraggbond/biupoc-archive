@@ -3,6 +3,7 @@ title: GNU Tar from_header越界读取漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: GNU Tar
 published: '2024-05-31'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'cnzxsoft-default-login: Cnzxsoft System - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Cnzxsoft System
 published: '2025-08-01'
 poc: Public

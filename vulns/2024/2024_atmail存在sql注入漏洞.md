@@ -3,6 +3,7 @@ title: Atmail存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: atmail
 product: Atmail
 published: '2024-08-09'
 poc: Public

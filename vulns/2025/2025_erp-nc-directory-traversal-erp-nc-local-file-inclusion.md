@@ -3,6 +3,7 @@ title: 'erp-nc-directory-traversal: ERP-NC - Local File Inclusion'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ERP NC
 published: '2025-08-01'
 poc: Public

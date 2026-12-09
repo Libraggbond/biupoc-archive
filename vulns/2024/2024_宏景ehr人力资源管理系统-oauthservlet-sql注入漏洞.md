@@ -3,6 +3,7 @@ title: 宏景eHR人力资源管理系统 oauthservlet SQL注入漏洞
 cve: ''
 severity: 中危
 type: Injection
+vendor: 宏景
 product: 宏景eHR人力资源管理系统
 published: '2024-07-18'
 poc: Not yet public

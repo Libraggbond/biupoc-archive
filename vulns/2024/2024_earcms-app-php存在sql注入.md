@@ -3,6 +3,7 @@ title: earcms app.php存在sql注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: EarCMS
 published: '2024-02-27'
 poc: Not yet public

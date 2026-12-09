@@ -3,6 +3,7 @@ title: 金宇恒内容管理系统 /common/downLoadFile.jsp 路径存在任意�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 金宇恒
 published: '2023-03-23'
 poc: Not yet public

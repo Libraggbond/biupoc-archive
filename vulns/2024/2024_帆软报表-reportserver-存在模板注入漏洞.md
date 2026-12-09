@@ -3,6 +3,7 @@ title: 帆软报表 ReportServer 存在模板注入漏洞
 cve: ''
 severity: 严重
 type: 代码注入
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2024-07-24'
 poc: Not yet public

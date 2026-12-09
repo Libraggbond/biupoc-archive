@@ -3,6 +3,7 @@ title: H3C H100路由器 /h3c/local/ssidName 信息泄露漏洞
 cve: ''
 severity: 高危
 type: 敏感信息泄露
+vendor: ''
 product: H3C H100 路由器
 published: '2024-06-03'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'concretecms-9-1-3-xpath-injection: concretecms-9.1.3 - XPath注入 - 文
 cve: ''
 severity: 高危
 type: ''
+vendor: concretecms
 product: ConcreteCMS
 published: '2025-08-01'
 poc: Public

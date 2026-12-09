@@ -3,6 +3,7 @@ title: 'fine-report-v9-file-upload: FineReport v9 Arbitrary File Overwrite'
 cve: ''
 severity: 高危
 type: ''
+vendor: 帆软
 product: 帆软FineReport报表
 published: '2025-08-01'
 poc: Public

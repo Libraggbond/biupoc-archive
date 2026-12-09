@@ -3,6 +3,7 @@ title: 世邦IP广播系统 /php/rj_get_token.php 任意文件读取漏洞
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: ''
 product: 世邦IP广播系统
 published: '2024-03-29'
 poc: Public

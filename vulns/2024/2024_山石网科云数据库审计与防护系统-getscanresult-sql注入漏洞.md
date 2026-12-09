@@ -3,6 +3,7 @@ title: 山石网科云数据库审计与防护系统 getScanResult SQL注入漏�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 山石网科云数据库审计与防护系统
 published: '2024-04-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'yonyou-nc-monitorservlet-rce: Yonyou NC monitors servlet RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: Yonyou NC monitors servlet
 published: '2025-09-01'
 poc: Not yet public

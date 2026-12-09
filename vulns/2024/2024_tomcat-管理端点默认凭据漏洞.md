@@ -3,6 +3,7 @@ title: Tomcat 管理端点默认凭据漏洞
 cve: ''
 severity: 高危
 type: Other
+vendor: apache
 product: Tomcat
 published: '2024-07-18'
 poc: Not yet public

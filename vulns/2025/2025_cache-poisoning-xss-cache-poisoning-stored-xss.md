@@ -3,6 +3,7 @@ title: 'cache-poisoning-xss: Cache Poisoning - Stored XSS'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: cache poisoning xss
 published: '2025-09-01'
 poc: Public

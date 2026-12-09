@@ -3,6 +3,7 @@ title: Kingdee 金蝶 协同办公平台存在任意文件读取
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 金蝶
 product: Kingdee
 published: '2024-01-10'
 poc: Not yet public

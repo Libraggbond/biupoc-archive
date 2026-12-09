@@ -3,6 +3,7 @@ title: 百择唯供应链存在RankingGoodsList2存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 百择唯供应链
 published: '2024-12-12'
 poc: Public

@@ -3,6 +3,7 @@ title: 'aspose-file-download: Wordpress Aspose Cloud eBook Generator - Local Fil
 cve: ''
 severity: 高危
 type: ''
+vendor: wordpress
 product: aspose-file-download
 published: '2025-08-01'
 poc: Public

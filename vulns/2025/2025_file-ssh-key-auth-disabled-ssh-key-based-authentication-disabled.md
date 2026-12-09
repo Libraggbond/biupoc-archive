@@ -3,6 +3,7 @@ title: 'file-ssh-key-auth-disabled: SSH Key-Based Authentication - Disabled'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: SSH Key Based Authentication
 published: '2025-08-01'
 poc: Public

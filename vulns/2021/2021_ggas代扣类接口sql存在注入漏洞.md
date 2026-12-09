@@ -3,6 +3,7 @@ title: GGAS代扣类接口Sql存在注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: GGAS
 published: '2021-10-22'
 poc: Not yet public

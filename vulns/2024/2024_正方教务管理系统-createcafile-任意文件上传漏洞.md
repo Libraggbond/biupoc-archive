@@ -3,6 +3,7 @@ title: 正方教务管理系统 CreateCaFile 任意文件上传漏洞
 cve: ''
 severity: 高危
 type: 文件写入
+vendor: ''
 product: 正方教务管理系统
 published: '2024-11-21'
 poc: Public

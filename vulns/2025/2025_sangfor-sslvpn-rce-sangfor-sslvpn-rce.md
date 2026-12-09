@@ -3,6 +3,7 @@ title: 'sangfor-sslvpn-rce: Sangfor SSLVPN RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: 深信服
 product: Sangfor SSLVPN
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: JeeSpringCloud文件上传
 cve: ''
 severity: 严重
 type: 任意文件上传
+vendor: ''
 product: JeeSpringCloud
 published: '2023-10-16'
 poc: Not yet public

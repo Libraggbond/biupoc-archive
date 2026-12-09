@@ -3,6 +3,7 @@ title: 用友NC OAUserAuthenticationServlet 反序列化漏洞
 cve: ''
 severity: 高危
 type: 不安全的反序列化
+vendor: 用友
 product: 用友NC
 published: '2025-10-13'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: Discuz 路径暴露漏洞
 cve: ''
 severity: 低危
 type: 信息泄漏
+vendor: ''
 product: Discuz
 published: '2021-01-19'
 poc: Not yet public

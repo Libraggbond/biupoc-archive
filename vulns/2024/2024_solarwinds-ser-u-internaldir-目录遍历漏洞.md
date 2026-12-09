@@ -3,6 +3,7 @@ title: Solarwinds Ser-U /?InternalDir 目录遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: ''
 product: Solarwinds Ser-U
 published: '2024-06-14'
 poc: Not yet public

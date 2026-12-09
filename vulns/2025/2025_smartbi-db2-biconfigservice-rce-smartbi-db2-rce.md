@@ -3,6 +3,7 @@ title: 'smartbi-db2-biconfigservice-rce: Smartbi DB2 RCE'
 cve: ''
 severity: 高危
 type: ''
+vendor: smartbi
 product: smartbi db2
 published: '2025-08-01'
 poc: Public

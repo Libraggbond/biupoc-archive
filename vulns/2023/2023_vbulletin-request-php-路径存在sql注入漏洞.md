@@ -3,6 +3,7 @@ title: vBulletin /request.php 路径存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: vbulletin
 product: vBulletin
 published: '2023-03-27'
 poc: Not yet public

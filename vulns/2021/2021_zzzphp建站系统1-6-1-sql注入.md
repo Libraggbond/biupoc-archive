@@ -3,6 +3,7 @@ title: zzzphp建站系统1.6.1-SQL注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: php
 product: PHP
 published: '2021-01-19'
 poc: Not yet public

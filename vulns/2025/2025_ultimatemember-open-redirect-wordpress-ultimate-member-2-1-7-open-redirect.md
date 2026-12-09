@@ -3,6 +3,7 @@ title: 'ultimatemember-open-redirect: WordPress Ultimate Member <2.1.7 - Open Re
 cve: ''
 severity: 中危
 type: ''
+vendor: ultimatemember
 product: WordPress Ultimate Member
 published: '2025-08-01'
 poc: Public

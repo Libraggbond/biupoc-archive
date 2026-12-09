@@ -3,6 +3,7 @@ title: 'file-idle-timeout-interval: Set SSH Idle Timeout Interval'
 cve: ''
 severity: ''
 type: ''
+vendor: ''
 product: file-idle-timeout-interval
 published: '2025-08-01'
 poc: Public

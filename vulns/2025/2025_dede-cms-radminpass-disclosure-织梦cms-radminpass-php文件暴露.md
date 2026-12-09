@@ -3,6 +3,7 @@ title: 'dede-cms-radminpass-disclosure: 织梦CMS radminpass.php文件暴露'
 cve: ''
 severity: 高危
 type: ''
+vendor: dedecms
 product: dede cms
 published: '2025-08-01'
 poc: Public

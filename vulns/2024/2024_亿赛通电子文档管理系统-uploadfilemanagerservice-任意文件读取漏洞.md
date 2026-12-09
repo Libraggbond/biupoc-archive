@@ -3,6 +3,7 @@ title: 亿赛通电子文档管理系统 UploadFileManagerService 任意文件�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: 亿赛通电子文档管理系统UploadFileManagerService
 published: '2024-04-26'
 poc: Not yet public

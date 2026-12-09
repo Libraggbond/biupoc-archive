@@ -3,6 +3,7 @@ title: Ivanti Avalanche SecureFilter 认证绕过漏洞
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ivanti
 product: Ivanti Avalanche
 published: '2024-08-14'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: SiberianCMS 代码注入漏洞
 cve: ''
 severity: 中危
 type: 远程代码执行
+vendor: ''
 product: SiberianCMS
 published: '2025-02-09'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 万户OA SignatureEditFrm SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 万户
 product: 万户OA
 published: '2024-10-28'
 poc: Not yet public

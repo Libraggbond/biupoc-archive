@@ -3,6 +3,7 @@ title: 'mybb-full-path-disclosure: MyBB - Full Path Disclosure'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: MyBB
 published: '2026-01-16'
 poc: Public

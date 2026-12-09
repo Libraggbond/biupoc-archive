@@ -3,6 +3,7 @@ title: 'zenscrape-api-key: Zenscrape API Key'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Zenscrape API
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 大华智慧园区综合管理平台 access modifyOrg.action 反序列化
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 大华
 product: 大华智慧园区综合管理平台
 published: '2026-01-07'
 poc: Not yet public

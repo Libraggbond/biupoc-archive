@@ -3,6 +3,7 @@ title: 'windows-firewall-disabled: Windows Firewall Disabled'
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Windows Firewall
 published: '2025-08-01'
 poc: Public

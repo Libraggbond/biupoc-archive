@@ -3,6 +3,7 @@ title: 关于用友GRP-U8内控管理软件WSDL接口(或services/xx)存在信�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: 用友GRP-U8
 published: '2025-02-17'
 poc: Not yet public

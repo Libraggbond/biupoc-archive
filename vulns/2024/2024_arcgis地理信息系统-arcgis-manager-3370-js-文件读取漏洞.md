@@ -3,6 +3,7 @@ title: ArcGIS地理信息系统 /arcgis/manager/3370/js 文件读取漏洞
 cve: ''
 severity: 中危
 type: 文件读取
+vendor: ''
 product: ArcGIS
 published: '2024-11-08'
 poc: Not yet public

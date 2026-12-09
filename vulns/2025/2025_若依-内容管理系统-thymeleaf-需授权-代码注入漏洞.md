@@ -3,6 +3,7 @@ title: 若依 内容管理系统 Thymeleaf 需授权 代码注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 若依
 published: '2025-11-27'
 poc: Not yet public

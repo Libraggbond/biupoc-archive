@@ -3,6 +3,7 @@ title: Netgear ProSAFE fileUpload.do任意文件上传漏洞
 cve: ''
 severity: 高危
 type: Code-execution
+vendor: netgear
 product: Netgear ProSAFE
 published: '2024-05-17'
 poc: Not yet public

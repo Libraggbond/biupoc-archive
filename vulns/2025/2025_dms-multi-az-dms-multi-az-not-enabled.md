@@ -3,6 +3,7 @@ title: 'dms-multi-az: DMS Multi-AZ Not Enabled'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: dms
 published: '2025-08-01'
 poc: Public

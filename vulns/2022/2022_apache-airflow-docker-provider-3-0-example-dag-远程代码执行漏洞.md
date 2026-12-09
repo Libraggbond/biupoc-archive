@@ -3,6 +3,7 @@ title: Apache Airflow Docker Provider <3.0 example dag 远程代码执行漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: apache
 product: Apache Airflow
 published: '2022-08-19'
 poc: Not yet public

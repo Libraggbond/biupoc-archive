@@ -3,6 +3,7 @@ title: 深信服EDR登录权限绕过漏洞(0day)
 cve: ''
 severity: 高危
 type: 鉴权绕过
+vendor: 深信服
 product: 深信服EDR
 published: '2021-01-19'
 poc: Not yet public

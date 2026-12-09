@@ -3,6 +3,7 @@ title: 'idocview-fileread: I Doc View任意文件读取漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: I Doc View
 published: '2025-08-01'
 poc: Public

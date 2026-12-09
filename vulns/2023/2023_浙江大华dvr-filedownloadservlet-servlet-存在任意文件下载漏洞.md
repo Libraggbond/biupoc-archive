@@ -3,6 +3,7 @@ title: 浙江大华DVR /FileDownloadServlet Servlet 存在任意文件下载漏�
 cve: ''
 severity: 高危
 type: 文件读取
+vendor: 大华
 product: 浙江大华
 published: '2023-03-21'
 poc: Not yet public

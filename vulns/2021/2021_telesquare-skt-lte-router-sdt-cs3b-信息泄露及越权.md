@@ -3,6 +3,7 @@ title: Telesquare SKT LTE Router SDT-CS3B-信息泄露及越权
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: ''
 product: Telesquare SKT LTE Router
 published: '2021-01-19'
 poc: Not yet public

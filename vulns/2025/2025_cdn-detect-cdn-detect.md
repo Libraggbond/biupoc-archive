@@ -3,6 +3,7 @@ title: 'cdn-detect: CDN Detect'
 cve: ''
 severity: 低危
 type: ''
+vendor: ''
 product: cdn-detect
 published: '2025-08-01'
 poc: Public

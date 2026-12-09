@@ -3,6 +3,7 @@ title: 亮钻科技-iDS联网数字标牌管理系统存在SQL注入漏洞
 cve: ''
 severity: 中危
 type: SQL注入
+vendor: ''
 product: 亮钻科技iDS
 published: '2024-01-31'
 poc: Not yet public

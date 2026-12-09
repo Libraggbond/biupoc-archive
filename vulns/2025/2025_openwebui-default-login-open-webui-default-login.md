@@ -3,6 +3,7 @@ title: 'openwebui-default-login: Open WebUI - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: openwebui
 product: Open WebUI
 published: '2025-11-21'
 poc: Public

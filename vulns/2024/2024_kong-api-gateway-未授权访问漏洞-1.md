@@ -3,6 +3,7 @@ title: Kong API Gateway 未授权访问漏洞 1
 cve: ''
 severity: 高危
 type: Info-Disclosure
+vendor: ''
 product: Kong
 published: '2024-08-02'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: TPLINK TD-W8901G rom-0-固件包泄露
 cve: ''
 severity: 高危
 type: 信息泄漏
+vendor: tp-link
 product: TPLINK TD-W8901G
 published: '2021-01-19'
 poc: Not yet public

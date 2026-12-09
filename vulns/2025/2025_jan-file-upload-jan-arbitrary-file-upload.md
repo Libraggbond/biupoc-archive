@@ -3,6 +3,7 @@ title: 'jan-file-upload: Jan - Arbitrary File Upload'
 cve: ''
 severity: 高危
 type: ''
+vendor: homebrew
 product: Jan
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: WordPress plugin Slider & Popup Builder by Depicter SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: wordpress
 product: Slider Popup Builder by Depicter
 published: '2025-05-09'
 poc: Not yet public

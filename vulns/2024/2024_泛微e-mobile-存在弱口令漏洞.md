@@ -3,6 +3,7 @@ title: 泛微E-Mobile 存在弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: 泛微
 product: 泛微E-Mobile
 published: '2024-04-23'
 poc: Not yet public

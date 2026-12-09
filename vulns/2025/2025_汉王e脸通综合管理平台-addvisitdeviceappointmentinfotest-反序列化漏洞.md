@@ -3,6 +3,7 @@ title: 汉王e脸通综合管理平台 addVisitDeviceAppointmentInfoTest 反序�
 cve: ''
 severity: 严重
 type: 反序列化漏洞
+vendor: 汉王
 product: 汉王e脸通综合管理平台
 published: '2025-07-08'
 poc: Not yet public

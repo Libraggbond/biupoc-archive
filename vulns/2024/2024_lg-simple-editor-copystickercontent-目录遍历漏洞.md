@@ -3,6 +3,7 @@ title: LG Simple Editor copyStickerContent 目录遍历漏洞
 cve: ''
 severity: 高危
 type: Dir-traversal
+vendor: lg
 product: LG Simple Editor
 published: '2024-05-23'
 poc: Not yet public

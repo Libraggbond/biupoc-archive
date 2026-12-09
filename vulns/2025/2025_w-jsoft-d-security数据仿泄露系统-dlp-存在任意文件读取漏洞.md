@@ -3,6 +3,7 @@ title: W&Jsoft-D-Security数据仿泄露系统(DLP)存在任意文件读取漏�
 cve: ''
 severity: 高危
 type: 任意文件读取
+vendor: ''
 product: W&Jsoft-D-Security数据仿泄露系统(DLP)
 published: '2025-01-03'
 poc: Not yet public

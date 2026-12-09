@@ -3,6 +3,7 @@ title: Microsoft OneDrive 后置链接漏洞
 cve: ''
 severity: 高危
 type: 路径遍历
+vendor: microsoft
 product: Microsoft OneDrive
 published: '2020-09-12'
 poc: Not yet public

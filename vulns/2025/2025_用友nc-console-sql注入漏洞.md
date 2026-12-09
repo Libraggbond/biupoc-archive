@@ -3,6 +3,7 @@ title: 用友NC console sql注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: 用友
 product: 用友NC
 published: '2025-07-22 14:57:43'
 poc: Not yet public

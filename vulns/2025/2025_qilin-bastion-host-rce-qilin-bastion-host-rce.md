@@ -3,6 +3,7 @@ title: 'qilin-bastion-host-rce: qilin bastion host rce'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: qilin bastion host
 published: '2025-08-01'
 poc: Public

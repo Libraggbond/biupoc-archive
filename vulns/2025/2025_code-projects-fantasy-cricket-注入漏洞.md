@@ -3,6 +3,7 @@ title: Code-Projects Fantasy-Cricket 注入漏洞
 cve: ''
 severity: 中危
 type: 其他
+vendor: ''
 product: Code Projects Fantasy Cricket
 published: '2025-01-21'
 poc: Not yet public

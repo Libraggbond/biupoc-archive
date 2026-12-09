@@ -3,6 +3,7 @@ title: 科荣AIO存在SQL注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 科荣AIO
 published: '2023-12-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 叡揚資訊｜Vitals ESP - 存在2個漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Vitals ESP
 published: '2026-03-23'
 poc: Not yet public

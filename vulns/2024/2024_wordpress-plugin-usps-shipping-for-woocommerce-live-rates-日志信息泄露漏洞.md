@@ -3,6 +3,7 @@ title: WordPress plugin USPS Shipping for WooCommerce – Live Rates 日志信�
 cve: ''
 severity: 中危
 type: 敏感信息泄露
+vendor: wordpress
 product: USPS Shipping for WooCommerce
 published: '2024-06-14'
 poc: Not yet public

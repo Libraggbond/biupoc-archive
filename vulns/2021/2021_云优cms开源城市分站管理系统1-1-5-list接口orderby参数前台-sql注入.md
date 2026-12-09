@@ -3,6 +3,7 @@ title: 云优cms开源城市分站管理系统1.1.5 list接口orderby参数前�
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: iCMS
 published: '2021-01-19'
 poc: Not yet public

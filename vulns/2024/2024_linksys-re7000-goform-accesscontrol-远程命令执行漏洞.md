@@ -3,6 +3,7 @@ title: Linksys RE7000 /goform/AccessControl 远程命令执行漏洞
 cve: ''
 severity: 高危
 type: 其他
+vendor: ''
 product: Linksys
 published: '2024-04-13 23:14:34'
 poc: Not yet public

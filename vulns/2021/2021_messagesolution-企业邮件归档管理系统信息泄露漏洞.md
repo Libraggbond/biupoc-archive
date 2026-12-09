@@ -3,6 +3,7 @@ title: MessageSolution 企业邮件归档管理系统信息泄露漏洞
 cve: ''
 severity: 中危
 type: 信息泄漏
+vendor: ''
 product: MessageSolution
 published: '2021-03-22'
 poc: Not yet public

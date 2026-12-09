@@ -3,6 +3,7 @@ title: 'bohuawanglong-arp-scan-fileread: 中科博华网龙网关 arp_scan.php �
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: 博华网龙网关
 published: '2025-08-01'
 poc: Public

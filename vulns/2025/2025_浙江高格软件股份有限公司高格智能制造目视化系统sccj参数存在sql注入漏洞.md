@@ -3,6 +3,7 @@ title: 浙江高格软件股份有限公司高格智能制造目视化系统SCCJ
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: 高格智能制造目视化系统SCCJ
 published: '2025-12-09'
 poc: Not yet public

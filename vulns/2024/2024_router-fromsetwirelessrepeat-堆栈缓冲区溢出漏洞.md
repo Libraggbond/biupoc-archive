@@ -3,6 +3,7 @@ title: Router fromSetWirelessRepeat 堆栈缓冲区溢出漏洞
 cve: ''
 severity: 高危
 type: Overflow
+vendor: ''
 product: Router from SetWireless Repeat
 published: '2024-05-09'
 poc: Not yet public

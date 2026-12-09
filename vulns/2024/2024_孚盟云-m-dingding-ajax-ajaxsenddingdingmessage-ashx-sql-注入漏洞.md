@@ -3,6 +3,7 @@ title: 孚盟云 /m/Dingding/Ajax/AjaxSendDingdingMessage.ashx SQL 注入漏洞
 cve: ''
 severity: 高危
 type: SQL注入,两高一弱
+vendor: 孚盟云
 product: 孚盟云
 published: '2024-08-02'
 poc: Not yet public

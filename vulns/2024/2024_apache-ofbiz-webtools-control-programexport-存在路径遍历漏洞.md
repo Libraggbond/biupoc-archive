@@ -3,6 +3,7 @@ title: Apache OFBiz /webtools/control/ProgramExport 存在路径遍历漏洞
 cve: ''
 severity: 高危
 type: 目录遍历
+vendor: apache
 product: Apache OFBiz
 published: '2024-06-04'
 poc: Not yet public

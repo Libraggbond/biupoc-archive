@@ -3,6 +3,7 @@ title: edusoho 教培系统 classroom-course-statistics 任意文件读取漏洞
 cve: ''
 severity: 严重
 type: 命令执行,目录遍历,文件读取
+vendor: ''
 product: edusoho教培系统
 published: '2023-06-28'
 poc: Not yet public

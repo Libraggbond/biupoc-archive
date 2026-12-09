@@ -3,6 +3,7 @@ title: 'samsung-shop-csp-bypass: Content-Security-Policy Bypass - Samsung Shop'
 cve: ''
 severity: 中危
 type: ''
+vendor: ''
 product: Samsung Shop
 published: '2025-08-01'
 poc: Public

@@ -3,6 +3,7 @@ title: 'ec2-sg-ingress: Unrestricted Access on Uncommon EC2 Ports'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ec2-sg-ingress
 published: '2025-08-01'
 poc: Public

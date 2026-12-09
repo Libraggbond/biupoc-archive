@@ -3,6 +3,7 @@ title: WinVerifyTrust 签名验证漏洞
 cve: ''
 severity: 高危
 type: 未正确校验输入
+vendor: microsoft
 product: windows_rt_8.1
 published: '2022-01-21'
 poc: Not yet public

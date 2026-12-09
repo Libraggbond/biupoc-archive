@@ -3,6 +3,7 @@ title: 'qianxin-netkang-next-generation-firewall-rce: Qianxin Netkang Next Gener
 cve: ''
 severity: 高危
 type: ''
+vendor: 奇安信
 product: qianxin-netkang-next-generation-firewall
 published: '2025-08-01'
 poc: Public

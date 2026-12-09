@@ -3,6 +3,7 @@ title: 关于U8cloud所有版本IUFO报表系统存在信息泄露漏洞的安�
 cve: ''
 severity: 高危
 type: ''
+vendor: 用友
 product: U8cloud IUFO报表系统
 published: '2025-12-24'
 poc: Not yet public

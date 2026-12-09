@@ -3,6 +3,7 @@ title: 'bagisto-csti: Bagisto 2.1.2 Client-Side Template Injection'
 cve: ''
 severity: 中危
 type: ''
+vendor: webkul
 product: Bagisto
 published: '2025-08-01'
 poc: Public

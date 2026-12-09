@@ -3,6 +3,7 @@ title: 'pypirc-credentials-exposure: Python .pypirc Credentials - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Python
 published: '2026-09-01'
 poc: Public

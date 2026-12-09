@@ -3,6 +3,7 @@ title: OpenShift-ConSole 弱口令漏洞
 cve: ''
 severity: 高危
 type: 弱口令
+vendor: ''
 product: OpenShift-ConSole
 published: '2024-06-03'
 poc: Not yet public

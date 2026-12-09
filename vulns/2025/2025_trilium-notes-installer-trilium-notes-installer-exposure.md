@@ -3,6 +3,7 @@ title: 'trilium-notes-installer: Trilium Notes Installer - Exposure'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: Trilium Notes Installer
 published: '2025-08-01'
 poc: Public

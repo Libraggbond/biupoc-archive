@@ -3,6 +3,7 @@ title: 浙江宇视视频管理系统 setNatConfig 存在命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: ''
 product: 浙江宇视视频管理系统
 published: '2026-01-06'
 poc: Not yet public

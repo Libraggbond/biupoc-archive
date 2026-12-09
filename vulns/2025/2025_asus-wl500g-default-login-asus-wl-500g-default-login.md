@@ -3,6 +3,7 @@ title: 'asus-wl500g-default-login: ASUS WL-500G - Default Login'
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: ASUS WL 500G
 published: '2025-08-01'
 poc: Public

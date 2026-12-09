@@ -3,6 +3,7 @@ title: Interlib图书馆集群管理系统 webbooknew sql 注入
 cve: ''
 severity: 高危
 type: SQL注入
+vendor: ''
 product: Interlib webbooknew
 published: '2024-03-01'
 poc: Not yet public

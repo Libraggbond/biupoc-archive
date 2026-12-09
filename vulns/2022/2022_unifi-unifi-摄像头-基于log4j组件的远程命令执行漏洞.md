@@ -3,6 +3,7 @@ title: UNIFI-unifi-摄像头 基于log4J组件的远程命令执行漏洞
 cve: ''
 severity: 严重
 type: 远程命令执行
+vendor: apache
 product: UNIFI unifi
 published: '2022-01-04'
 poc: Not yet public

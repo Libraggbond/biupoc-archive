@@ -3,6 +3,7 @@ title: 'kedacom-gateway-file-read: KEDACOM数字系统接入网关 任意文件�
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: KEDACOM数字系统接入网关
 published: '2025-08-01'
 poc: Public

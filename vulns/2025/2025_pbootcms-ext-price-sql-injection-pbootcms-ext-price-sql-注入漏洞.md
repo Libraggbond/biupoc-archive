@@ -3,6 +3,7 @@ title: 'pbootcms-ext-price-sql-injection: PbootCMS ext_price SQL 注入漏洞'
 cve: ''
 severity: 高危
 type: ''
+vendor: pbootcms
 product: PbootCMS ext_price
 published: '2025-08-01'
 poc: Public

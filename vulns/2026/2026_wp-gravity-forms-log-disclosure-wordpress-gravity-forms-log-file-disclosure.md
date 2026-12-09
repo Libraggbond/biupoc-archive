@@ -3,6 +3,7 @@ title: 'wp-gravity-forms-log-disclosure: WordPress Gravity Forms - Log File Disc
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Gravity Forms
 published: '2026-01-16'
 poc: Public

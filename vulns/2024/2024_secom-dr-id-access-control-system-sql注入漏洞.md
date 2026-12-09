@@ -3,6 +3,7 @@ title: SECOM Dr.ID Access Control System SQL注入漏洞
 cve: ''
 severity: 严重
 type: SQL注入
+vendor: ''
 product: SECOM Dr.ID Access Control System
 published: '2024-08-17'
 poc: Not yet public

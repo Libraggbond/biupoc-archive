@@ -3,6 +3,7 @@ title: 金和OA ExamineNodSingletonXml.aspx XXE漏洞
 cve: ''
 severity: 高危
 type: XML 外部实体注入
+vendor: 金和
 product: 金和OA
 published: '2025-10-24'
 poc: Public

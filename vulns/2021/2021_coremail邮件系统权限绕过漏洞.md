@@ -3,6 +3,7 @@ title: Coremail邮件系统权限绕过漏洞
 cve: ''
 severity: 高危
 type: 认证绕过/未认证
+vendor: ''
 product: Coremail
 published: '2021-04-28'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'e-office-v10-officeserver-upload: 泛微OA E-Office OfficeServer.php 任
 cve: ''
 severity: 高危
 type: ''
+vendor: 泛微
 product: 泛微OA E Office
 published: '2025-09-01'
 poc: Not yet public

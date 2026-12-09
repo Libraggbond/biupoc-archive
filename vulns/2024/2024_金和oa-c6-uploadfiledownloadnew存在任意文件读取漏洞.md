@@ -3,6 +3,7 @@ title: 金和OA_C6_UploadFileDownLoadnew存在任意文件读取漏洞
 cve: ''
 severity: 中危
 type: 任意文件读取
+vendor: 金和
 product: 金和OA
 published: '2024-07-06'
 poc: Public

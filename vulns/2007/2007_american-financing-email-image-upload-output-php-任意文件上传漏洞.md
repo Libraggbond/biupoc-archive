@@ -3,6 +3,7 @@ title: American Financing eMail Image Upload'output.php' 任意文件上传漏�
 cve: ''
 severity: 中危
 type: 未授权访问
+vendor: ''
 product: American Financing
 published: '2007-08-24'
 poc: Not yet public

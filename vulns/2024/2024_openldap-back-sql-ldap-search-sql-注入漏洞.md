@@ -3,6 +3,7 @@ title: OpenLDAP back-sql LDAP Search SQL 注入漏洞
 cve: ''
 severity: 高危
 type: ''
+vendor: ''
 product: LDAP
 published: '2024-02-22'
 poc: Not yet public

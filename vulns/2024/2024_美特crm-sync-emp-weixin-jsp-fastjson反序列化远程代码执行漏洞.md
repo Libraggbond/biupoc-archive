@@ -3,6 +3,7 @@ title: 美特CRM sync_emp_weixin.jsp FastJson反序列化远程代码执行漏�
 cve: ''
 severity: 高危
 type: 远程命令执行,反序列化漏洞
+vendor: 美特
 product: 美特CRM
 published: '2024-11-05'
 poc: Not yet public

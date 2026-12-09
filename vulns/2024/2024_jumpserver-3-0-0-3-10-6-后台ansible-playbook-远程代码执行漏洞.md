@@ -3,6 +3,7 @@ title: Jumpserver 3.0.0～3.10.6 后台Ansible Playbook 远程代码执行漏洞
 cve: ''
 severity: 严重
 type: 其他
+vendor: fit2cloud
 product: Jumpserver
 published: '2024-03-30'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 'wp-ssl-insecure-content-fixer-fpd: WordPress Plugin SSL Insecure Content
 cve: ''
 severity: 低危
 type: ''
+vendor: wordpress
 product: WordPress Plugin SSL Insecure Content Fixer
 published: '2026-01-08'
 poc: Public

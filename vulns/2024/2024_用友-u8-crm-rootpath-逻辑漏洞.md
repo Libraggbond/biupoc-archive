@@ -3,6 +3,7 @@ title: 用友 U8 CRM rootpath 逻辑漏洞
 cve: ''
 severity: 高危
 type: 未授权访问
+vendor: 用友
 product: 用友U8+
 published: '2024-04-18'
 poc: Not yet public

@@ -3,6 +3,7 @@ title: 用友U8 CRM reservationcomplete SQL注入漏洞
 cve: ''
 severity: 高危
 type: Injection
+vendor: 用友
 product: 用友U8+
 published: '2024-08-16'
 poc: Not yet public

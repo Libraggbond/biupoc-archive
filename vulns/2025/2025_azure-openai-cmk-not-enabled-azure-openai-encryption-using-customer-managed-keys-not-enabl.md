@@ -3,6 +3,7 @@ title: 'azure-openai-cmk-not-enabled: Azure OpenAI Encryption using Customer-Man
 cve: ''
 severity: 高危
 type: ''
+vendor: microsoft
 product: Azure OpenAI
 published: '2025-08-01'
 poc: Public
